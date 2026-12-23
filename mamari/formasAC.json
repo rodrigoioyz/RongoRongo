@@ -1,0 +1,1063 @@
+[
+  {
+    "rows": [
+      {
+        "id": "Ab3",
+        "form": "050.003a",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 6,
+        "group": [
+          50,
+          3
+        ],
+        "W": 8,
+        "offsets": []
+      },
+      {
+        "id": "Ab3",
+        "form": "050.003a",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 21,
+        "group": [
+          50,
+          3
+        ],
+        "W": 27,
+        "offsets": []
+      },
+      {
+        "id": "Ab3",
+        "form": "448.050t",
+        "tag": "050t",
+        "isolated": false,
+        "same": true,
+        "G": 44,
+        "group": [
+          448,
+          50
+        ],
+        "W": 58,
+        "offsets": []
+      },
+      {
+        "id": "Ab3",
+        "form": "447f.050t.044b.003a",
+        "tag": "050t",
+        "isolated": false,
+        "same": true,
+        "G": 48,
+        "group": [
+          447,
+          50,
+          44,
+          3
+        ],
+        "W": 63,
+        "offsets": []
+      },
+      {
+        "id": "Ab5",
+        "form": "003a.050",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 16,
+        "group": [
+          3,
+          50
+        ],
+        "W": 20,
+        "offsets": []
+      },
+      {
+        "id": "Ab5",
+        "form": "050.003a",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 29,
+        "group": [
+          50,
+          3
+        ],
+        "W": 36,
+        "offsets": []
+      },
+      {
+        "id": "Ab6",
+        "form": "050",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 90,
+        "group": [
+          50
+        ],
+        "W": 115,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ab6",
+        "form": "050",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 91,
+        "group": [
+          50
+        ],
+        "W": 116,
+        "offsets": [
+          -1
+        ]
+      },
+      {
+        "id": "Ab7",
+        "form": "050f",
+        "tag": "050f",
+        "isolated": true,
+        "same": true,
+        "G": 32,
+        "group": [
+          50
+        ],
+        "W": 36,
+        "offsets": []
+      },
+      {
+        "id": "Ab8",
+        "form": "050f",
+        "tag": "050f",
+        "isolated": true,
+        "same": true,
+        "G": 49,
+        "group": [
+          50
+        ],
+        "W": 58,
+        "offsets": []
+      },
+      {
+        "id": "Aa2",
+        "form": "50",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 10,
+        "group": [
+          50
+        ],
+        "W": 10,
+        "offsets": []
+      },
+      {
+        "id": "Aa5",
+        "form": "050V",
+        "tag": "050V",
+        "isolated": true,
+        "same": true,
+        "G": 13,
+        "group": [
+          50
+        ],
+        "W": 14,
+        "offsets": []
+      },
+      {
+        "id": "Aa6",
+        "form": "074x.050.010",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 17,
+        "group": [
+          74,
+          50,
+          10
+        ],
+        "W": 17,
+        "offsets": []
+      },
+      {
+        "id": "Aa6",
+        "form": "050t",
+        "tag": "050t",
+        "isolated": true,
+        "same": true,
+        "G": 30,
+        "group": [
+          50
+        ],
+        "W": 31,
+        "offsets": []
+      },
+      {
+        "id": "Aa8",
+        "form": "050.010",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 48,
+        "group": [
+          50,
+          10
+        ],
+        "W": 58,
+        "offsets": [
+          -1
+        ]
+      },
+      {
+        "id": "Aa8",
+        "form": "380.050",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 55,
+        "group": [
+          380,
+          50
+        ],
+        "W": 67,
+        "offsets": []
+      },
+      {
+        "id": "Aa8",
+        "form": "050",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 68,
+        "group": [
+          50
+        ],
+        "W": 83,
+        "offsets": []
+      },
+      {
+        "id": "Cb10",
+        "form": "003.050",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 21,
+        "group": [
+          3,
+          50
+        ],
+        "W": 28,
+        "offsets": [
+          1
+        ]
+      },
+      {
+        "id": "Cb12",
+        "form": "003.050",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 14,
+        "group": [
+          3,
+          50
+        ],
+        "W": 15,
+        "offsets": [
+          1
+        ]
+      },
+      {
+        "id": "Cb13",
+        "form": "050V",
+        "tag": "050V",
+        "isolated": true,
+        "same": true,
+        "G": 22,
+        "group": [
+          50
+        ],
+        "W": 21,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ca12",
+        "form": "050",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 15,
+        "group": [
+          50
+        ],
+        "W": 16,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ca3",
+        "form": "050.010",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 20,
+        "group": [
+          50,
+          10
+        ],
+        "W": 22,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ca1",
+        "form": "050.010.037",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 4,
+        "group": [
+          50,
+          10,
+          37
+        ],
+        "W": 4,
+        "offsets": [
+          -1
+        ]
+      },
+      {
+        "id": "Ca1",
+        "form": "370.050V",
+        "tag": "050V",
+        "isolated": false,
+        "same": true,
+        "G": 29,
+        "group": [
+          370,
+          50
+        ],
+        "W": 26,
+        "offsets": []
+      }
+    ],
+    "summary": [
+      {
+        "piece": "A",
+        "tag": "050",
+        "all": {
+          "n": 11,
+          "center": 1,
+          "near": 3,
+          "matched": 2
+        },
+        "same": {
+          "n": 11,
+          "center": 1,
+          "near": 3,
+          "matched": 2
+        },
+        "isolated": {
+          "n": 4,
+          "center": 1,
+          "near": 2,
+          "matched": 1
+        }
+      },
+      {
+        "piece": "A",
+        "tag": "050V",
+        "all": {
+          "n": 1,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 1,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 1,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      },
+      {
+        "piece": "A",
+        "tag": "050t",
+        "all": {
+          "n": 3,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 3,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 1,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      },
+      {
+        "piece": "A",
+        "tag": "050f",
+        "all": {
+          "n": 2,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 2,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 2,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      },
+      {
+        "piece": "C",
+        "tag": "050",
+        "all": {
+          "n": 5,
+          "center": 2,
+          "near": 5,
+          "matched": 5
+        },
+        "same": {
+          "n": 5,
+          "center": 2,
+          "near": 5,
+          "matched": 5
+        },
+        "isolated": {
+          "n": 1,
+          "center": 1,
+          "near": 1,
+          "matched": 1
+        }
+      },
+      {
+        "piece": "C",
+        "tag": "050V",
+        "all": {
+          "n": 2,
+          "center": 1,
+          "near": 1,
+          "matched": 1
+        },
+        "same": {
+          "n": 2,
+          "center": 1,
+          "near": 1,
+          "matched": 1
+        },
+        "isolated": {
+          "n": 1,
+          "center": 1,
+          "near": 1,
+          "matched": 1
+        }
+      },
+      {
+        "piece": "C",
+        "tag": "050t",
+        "all": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      },
+      {
+        "piece": "C",
+        "tag": "050f",
+        "all": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      }
+    ]
+  },
+  {
+    "rows": [
+      {
+        "id": "Ab3",
+        "form": "050.003a",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 6,
+        "group": [
+          50,
+          3
+        ],
+        "W": 8,
+        "offsets": []
+      },
+      {
+        "id": "Ab3",
+        "form": "050.003a",
+        "tag": "050",
+        "isolated": false,
+        "same": false,
+        "G": 22,
+        "group": [
+          50
+        ],
+        "W": 28,
+        "offsets": []
+      },
+      {
+        "id": "Ab3",
+        "form": "448.050t",
+        "tag": "050t",
+        "isolated": false,
+        "same": true,
+        "G": 46,
+        "group": [
+          448,
+          50
+        ],
+        "W": 60,
+        "offsets": []
+      },
+      {
+        "id": "Ab3",
+        "form": "447f.050t.044b.003a",
+        "tag": "050t",
+        "isolated": false,
+        "same": true,
+        "G": 50,
+        "group": [
+          447,
+          50,
+          44,
+          3
+        ],
+        "W": 65,
+        "offsets": []
+      },
+      {
+        "id": "Ab5",
+        "form": "003a.050",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 15,
+        "group": [
+          3,
+          50
+        ],
+        "W": 19,
+        "offsets": []
+      },
+      {
+        "id": "Ab5",
+        "form": "050.003a",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 28,
+        "group": [
+          50,
+          3
+        ],
+        "W": 35,
+        "offsets": []
+      },
+      {
+        "id": "Ab6",
+        "form": "050",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 92,
+        "group": [
+          50
+        ],
+        "W": 115,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ab6",
+        "form": "050",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 93,
+        "group": [
+          50
+        ],
+        "W": 116,
+        "offsets": [
+          -1
+        ]
+      },
+      {
+        "id": "Ab7",
+        "form": "050f",
+        "tag": "050f",
+        "isolated": true,
+        "same": true,
+        "G": 33,
+        "group": [
+          50
+        ],
+        "W": 37,
+        "offsets": []
+      },
+      {
+        "id": "Ab8",
+        "form": "050f",
+        "tag": "050f",
+        "isolated": true,
+        "same": true,
+        "G": 51,
+        "group": [
+          50
+        ],
+        "W": 57,
+        "offsets": []
+      },
+      {
+        "id": "Aa2",
+        "form": "50",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 10,
+        "group": [
+          50
+        ],
+        "W": 10,
+        "offsets": []
+      },
+      {
+        "id": "Aa5",
+        "form": "050V",
+        "tag": "050V",
+        "isolated": true,
+        "same": true,
+        "G": 13,
+        "group": [
+          50
+        ],
+        "W": 15,
+        "offsets": []
+      },
+      {
+        "id": "Aa6",
+        "form": "074x.050.010",
+        "tag": "050",
+        "isolated": false,
+        "same": false,
+        "G": 16,
+        "group": [
+          17,
+          17,
+          74,
+          50,
+          10
+        ],
+        "W": 17,
+        "offsets": []
+      },
+      {
+        "id": "Aa6",
+        "form": "050t",
+        "tag": "050t",
+        "isolated": true,
+        "same": true,
+        "G": 29,
+        "group": [
+          50
+        ],
+        "W": 30,
+        "offsets": []
+      },
+      {
+        "id": "Aa8",
+        "form": "050.010",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 47,
+        "group": [
+          50,
+          10
+        ],
+        "W": 58,
+        "offsets": [
+          -1
+        ]
+      },
+      {
+        "id": "Aa8",
+        "form": "380.050",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 52,
+        "group": [
+          380,
+          50
+        ],
+        "W": 65,
+        "offsets": []
+      },
+      {
+        "id": "Aa8",
+        "form": "050",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 63,
+        "group": [
+          50
+        ],
+        "W": 78,
+        "offsets": []
+      },
+      {
+        "id": "Cb10",
+        "form": "003.050",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 21,
+        "group": [
+          3,
+          50
+        ],
+        "W": 28,
+        "offsets": [
+          1
+        ]
+      },
+      {
+        "id": "Cb12",
+        "form": "003.050",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 14,
+        "group": [
+          3,
+          50
+        ],
+        "W": 15,
+        "offsets": [
+          1
+        ]
+      },
+      {
+        "id": "Cb13",
+        "form": "050V",
+        "tag": "050V",
+        "isolated": true,
+        "same": true,
+        "G": 22,
+        "group": [
+          50
+        ],
+        "W": 21,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ca12",
+        "form": "050",
+        "tag": "050",
+        "isolated": true,
+        "same": true,
+        "G": 15,
+        "group": [
+          50
+        ],
+        "W": 16,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ca3",
+        "form": "050.010",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 22,
+        "group": [
+          50,
+          10
+        ],
+        "W": 22,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ca1",
+        "form": "050.010.037",
+        "tag": "050",
+        "isolated": false,
+        "same": true,
+        "G": 3,
+        "group": [
+          50,
+          10,
+          37
+        ],
+        "W": 3,
+        "offsets": [
+          0
+        ]
+      },
+      {
+        "id": "Ca1",
+        "form": "370.050V",
+        "tag": "050V",
+        "isolated": false,
+        "same": true,
+        "G": 26,
+        "group": [
+          370,
+          50
+        ],
+        "W": 26,
+        "offsets": []
+      }
+    ],
+    "summary": [
+      {
+        "piece": "A",
+        "tag": "050",
+        "all": {
+          "n": 11,
+          "center": 1,
+          "near": 3,
+          "matched": 2
+        },
+        "same": {
+          "n": 9,
+          "center": 1,
+          "near": 3,
+          "matched": 2
+        },
+        "isolated": {
+          "n": 4,
+          "center": 1,
+          "near": 2,
+          "matched": 1
+        }
+      },
+      {
+        "piece": "A",
+        "tag": "050V",
+        "all": {
+          "n": 1,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 1,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 1,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      },
+      {
+        "piece": "A",
+        "tag": "050t",
+        "all": {
+          "n": 3,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 3,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 1,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      },
+      {
+        "piece": "A",
+        "tag": "050f",
+        "all": {
+          "n": 2,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 2,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 2,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      },
+      {
+        "piece": "C",
+        "tag": "050",
+        "all": {
+          "n": 5,
+          "center": 3,
+          "near": 5,
+          "matched": 5
+        },
+        "same": {
+          "n": 5,
+          "center": 3,
+          "near": 5,
+          "matched": 5
+        },
+        "isolated": {
+          "n": 1,
+          "center": 1,
+          "near": 1,
+          "matched": 1
+        }
+      },
+      {
+        "piece": "C",
+        "tag": "050V",
+        "all": {
+          "n": 2,
+          "center": 1,
+          "near": 1,
+          "matched": 1
+        },
+        "same": {
+          "n": 2,
+          "center": 1,
+          "near": 1,
+          "matched": 1
+        },
+        "isolated": {
+          "n": 1,
+          "center": 1,
+          "near": 1,
+          "matched": 1
+        }
+      },
+      {
+        "piece": "C",
+        "tag": "050t",
+        "all": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      },
+      {
+        "piece": "C",
+        "tag": "050f",
+        "all": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "same": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        },
+        "isolated": {
+          "n": 0,
+          "center": 0,
+          "near": 0,
+          "matched": 0
+        }
+      }
+    ]
+  }
+]
