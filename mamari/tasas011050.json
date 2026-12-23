@@ -1,0 +1,5744 @@
+[
+  [
+    {
+      "r": 1,
+      "byScope": {
+        "BC": [
+          {
+            "code": 11,
+            "total": 8,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 6,
+            "h": 5,
+            "expected": 1.00268,
+            "rate": 0.83333,
+            "delta": 0.66622
+          },
+          {
+            "code": 50,
+            "total": 20,
+            "filter": 4,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 16,
+            "h": 11,
+            "expected": 5.2588,
+            "rate": 0.6875,
+            "delta": 0.35883
+          }
+        ],
+        "AE": [
+          {
+            "code": 11,
+            "total": 18,
+            "filter": 5,
+            "mixed": 0,
+            "overlap": 1,
+            "n": 12,
+            "h": 7,
+            "expected": 2.53307,
+            "rate": 0.58333,
+            "delta": 0.37224
+          },
+          {
+            "code": 50,
+            "total": 22,
+            "filter": 1,
+            "mixed": 0,
+            "overlap": 3,
+            "n": 18,
+            "h": 5,
+            "expected": 3.57717,
+            "rate": 0.27778,
+            "delta": 0.07905
+          }
+        ],
+        "A": [
+          {
+            "code": 11,
+            "total": 15,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 1,
+            "n": 12,
+            "h": 7,
+            "expected": 2.53307,
+            "rate": 0.58333,
+            "delta": 0.37224
+          },
+          {
+            "code": 50,
+            "total": 14,
+            "filter": 0,
+            "mixed": 0,
+            "overlap": 3,
+            "n": 11,
+            "h": 0,
+            "expected": 1.59508,
+            "rate": 0,
+            "delta": -0.14501
+          }
+        ],
+        "B": [
+          {
+            "code": 11,
+            "total": 4,
+            "filter": 0,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 4,
+            "h": 3,
+            "expected": 0.81833,
+            "rate": 0.75,
+            "delta": 0.54542
+          },
+          {
+            "code": 50,
+            "total": 13,
+            "filter": 3,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 10,
+            "h": 5,
+            "expected": 2.82311,
+            "rate": 0.5,
+            "delta": 0.21769
+          }
+        ],
+        "C": [
+          {
+            "code": 11,
+            "total": 4,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 2,
+            "h": 2,
+            "expected": 0.18435,
+            "rate": 1,
+            "delta": 0.90782
+          },
+          {
+            "code": 50,
+            "total": 7,
+            "filter": 1,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 6,
+            "h": 6,
+            "expected": 2.43569,
+            "rate": 1,
+            "delta": 0.59405
+          }
+        ],
+        "E": [
+          {
+            "code": 11,
+            "total": 3,
+            "filter": 3,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 0,
+            "h": 0,
+            "expected": 0,
+            "rate": null,
+            "delta": null
+          },
+          {
+            "code": 50,
+            "total": 8,
+            "filter": 1,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 7,
+            "h": 5,
+            "expected": 1.98209,
+            "rate": 0.71429,
+            "delta": 0.43113
+          }
+        ],
+        "ABCE": [
+          {
+            "code": 11,
+            "total": 26,
+            "filter": 7,
+            "mixed": 0,
+            "overlap": 1,
+            "n": 18,
+            "h": 12,
+            "expected": 3.53576,
+            "rate": 0.66667,
+            "delta": 0.47024
+          },
+          {
+            "code": 50,
+            "total": 42,
+            "filter": 5,
+            "mixed": 0,
+            "overlap": 3,
+            "n": 34,
+            "h": 16,
+            "expected": 8.83597,
+            "rate": 0.47059,
+            "delta": 0.21071
+          }
+        ]
+      },
+      "paired": [
+        {
+          "id": "Ab3",
+          "s": [
+            {
+              "code": 11,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.05769,
+              "rate": 0,
+              "delta": -0.05769
+            },
+            {
+              "code": 50,
+              "total": 4,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 4,
+              "h": 0,
+              "expected": 0.23077,
+              "rate": 0,
+              "delta": -0.05769
+            }
+          ]
+        },
+        {
+          "id": "Aa2",
+          "s": [
+            {
+              "code": 11,
+              "total": 6,
+              "filter": 1,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 5,
+              "h": 5,
+              "expected": 1.38889,
+              "rate": 1,
+              "delta": 0.72222
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.27778,
+              "rate": 0,
+              "delta": -0.27778
+            }
+          ]
+        },
+        {
+          "id": "Aa5",
+          "s": [
+            {
+              "code": 11,
+              "total": 2,
+              "filter": 1,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 1,
+              "expected": 0.31183,
+              "rate": 1,
+              "delta": 0.68817
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.31183,
+              "rate": 0,
+              "delta": -0.31183
+            }
+          ]
+        },
+        {
+          "id": "Aa6",
+          "s": [
+            {
+              "code": 11,
+              "total": 2,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 2,
+              "h": 0,
+              "expected": 0.33333,
+              "rate": 0,
+              "delta": -0.16667
+            },
+            {
+              "code": 50,
+              "total": 2,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 2,
+              "h": 0,
+              "expected": 0.33333,
+              "rate": 0,
+              "delta": -0.16667
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "Br1",
+          "G": 3,
+          "group": [
+            50,
+            394
+          ],
+          "signs": [
+            50
+          ],
+          "W": 3,
+          "hits": [
+            2
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": "filter"
+        },
+        {
+          "id": "Br1",
+          "G": 7,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [
+            6
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": "filter"
+        },
+        {
+          "id": "Br1",
+          "G": 20,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 17,
+          "hits": [
+            17
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br1",
+          "G": 25,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 22,
+          "hits": [],
+          "shifts": 24,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br1",
+          "G": 32,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 28,
+          "hits": [
+            27,
+            29
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br3",
+          "G": 6,
+          "group": [
+            330,
+            43,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [],
+          "shifts": 11,
+          "n": 41,
+          "reason": null
+        },
+        {
+          "id": "Br3",
+          "G": 26,
+          "group": [
+            43,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 27,
+          "hits": [],
+          "shifts": 11,
+          "n": 41,
+          "reason": null
+        },
+        {
+          "id": "Br6",
+          "G": 17,
+          "group": [
+            43,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 21,
+          "hits": [],
+          "shifts": 8,
+          "n": 60,
+          "reason": null
+        },
+        {
+          "id": "Br7",
+          "G": 21,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 24,
+          "hits": [],
+          "shifts": 9,
+          "n": 48,
+          "reason": null
+        },
+        {
+          "id": "Br10",
+          "G": 15,
+          "group": [
+            380,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [],
+          "shifts": 10,
+          "n": 36,
+          "reason": "filter"
+        },
+        {
+          "id": "Bv2",
+          "G": 15,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 19,
+          "hits": [
+            19
+          ],
+          "shifts": 6,
+          "n": 59,
+          "reason": null
+        },
+        {
+          "id": "Bv3",
+          "G": 5,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [
+            6
+          ],
+          "shifts": 9,
+          "n": 51,
+          "reason": null
+        },
+        {
+          "id": "Bv3",
+          "G": 40,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 46,
+          "hits": [
+            45
+          ],
+          "shifts": 9,
+          "n": 51,
+          "reason": null
+        },
+        {
+          "id": "Bv5",
+          "G": 10,
+          "group": [
+            11,
+            6
+          ],
+          "signs": [
+            11
+          ],
+          "W": 12,
+          "hits": [
+            12
+          ],
+          "shifts": 9,
+          "n": 50,
+          "reason": null
+        },
+        {
+          "id": "Bv5",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 47,
+          "hits": [
+            48
+          ],
+          "shifts": 9,
+          "n": 50,
+          "reason": null
+        },
+        {
+          "id": "Bv6",
+          "G": 23,
+          "group": [
+            11,
+            209
+          ],
+          "signs": [
+            11
+          ],
+          "W": 27,
+          "hits": [
+            26
+          ],
+          "shifts": 13,
+          "n": 48,
+          "reason": null
+        },
+        {
+          "id": "Bv10",
+          "G": 36,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 39,
+          "hits": [],
+          "shifts": 6,
+          "n": 45,
+          "reason": null
+        },
+        {
+          "id": "Ab2",
+          "G": 39,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 41,
+          "hits": [],
+          "shifts": 14,
+          "n": 92,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 6,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 8,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 21,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 27,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 37,
+          "group": [
+            11,
+            3
+          ],
+          "signs": [
+            11
+          ],
+          "W": 49,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 44,
+          "group": [
+            448,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 58,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 48,
+          "group": [
+            447,
+            50,
+            44,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 63,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab5",
+          "G": 16,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 20,
+          "hits": [],
+          "shifts": 9,
+          "n": 101,
+          "reason": null
+        },
+        {
+          "id": "Ab5",
+          "G": 29,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 36,
+          "hits": [],
+          "shifts": 9,
+          "n": 101,
+          "reason": null
+        },
+        {
+          "id": "Ab6",
+          "G": 90,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 115,
+          "hits": [
+            115
+          ],
+          "shifts": 24,
+          "n": 116,
+          "reason": "overlap"
+        },
+        {
+          "id": "Ab6",
+          "G": 91,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 116,
+          "hits": [
+            115
+          ],
+          "shifts": 16,
+          "n": 116,
+          "reason": "overlap"
+        },
+        {
+          "id": "Ab7",
+          "G": 32,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 36,
+          "hits": [],
+          "shifts": 25,
+          "n": 95,
+          "reason": null
+        },
+        {
+          "id": "Ab8",
+          "G": 48,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 56,
+          "hits": [],
+          "shifts": 27,
+          "n": 93,
+          "reason": "overlap"
+        },
+        {
+          "id": "Ab8",
+          "G": 49,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 58,
+          "hits": [],
+          "shifts": 27,
+          "n": 93,
+          "reason": "overlap"
+        },
+        {
+          "id": "Aa2",
+          "G": 10,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 10,
+          "hits": [],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 35,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 36,
+          "hits": [
+            37
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 43,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 44,
+          "hits": [
+            44,
+            45
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": "filter"
+        },
+        {
+          "id": "Aa2",
+          "G": 50,
+          "group": [
+            11,
+            670
+          ],
+          "signs": [
+            11
+          ],
+          "W": 52,
+          "hits": [
+            51
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 54,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 56,
+          "hits": [
+            56
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 60,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 62,
+          "hits": [
+            62
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 79,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 82,
+          "hits": [
+            83
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa3",
+          "G": 11,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 12,
+          "hits": [
+            13
+          ],
+          "shifts": 12,
+          "n": 83,
+          "reason": null
+        },
+        {
+          "id": "Aa3",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 41,
+          "hits": [],
+          "shifts": 12,
+          "n": 83,
+          "reason": null
+        },
+        {
+          "id": "Aa5",
+          "G": 13,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 14,
+          "hits": [],
+          "shifts": 29,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa5",
+          "G": 39,
+          "group": [
+            200,
+            200,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 43,
+          "hits": [],
+          "shifts": 29,
+          "n": 93,
+          "reason": "filter"
+        },
+        {
+          "id": "Aa5",
+          "G": 46,
+          "group": [
+            11,
+            10
+          ],
+          "signs": [
+            11
+          ],
+          "W": 50,
+          "hits": [
+            49
+          ],
+          "shifts": 29,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 17,
+          "group": [
+            74,
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 17,
+          "hits": [],
+          "shifts": 15,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 30,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 31,
+          "hits": [],
+          "shifts": 15,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 61,
+          "group": [
+            410,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 62,
+          "hits": [],
+          "shifts": 15,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 82,
+          "group": [
+            11,
+            77
+          ],
+          "signs": [
+            11
+          ],
+          "W": 84,
+          "hits": [],
+          "shifts": 15,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Cb6",
+          "G": 32,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 29,
+          "hits": [
+            29
+          ],
+          "shifts": 2,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Cb10",
+          "G": 21,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 28,
+          "hits": [
+            29
+          ],
+          "shifts": 6,
+          "n": 30,
+          "reason": null
+        },
+        {
+          "id": "Cb12",
+          "G": 14,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 15,
+          "hits": [
+            16
+          ],
+          "shifts": 9,
+          "n": 27,
+          "reason": null
+        },
+        {
+          "id": "Cb13",
+          "G": 22,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 21,
+          "hits": [
+            21
+          ],
+          "shifts": 6,
+          "n": 31,
+          "reason": null
+        },
+        {
+          "id": "Ca12",
+          "G": 15,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [
+            16
+          ],
+          "shifts": 3,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Ca9",
+          "G": 16,
+          "group": [
+            6,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 15,
+          "hits": [
+            15
+          ],
+          "shifts": 3,
+          "n": 26,
+          "reason": null
+        },
+        {
+          "id": "Ca3",
+          "G": 20,
+          "group": [
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 22,
+          "hits": [
+            22
+          ],
+          "shifts": 24,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Ca1",
+          "G": 4,
+          "group": [
+            50,
+            10,
+            37
+          ],
+          "signs": [
+            50
+          ],
+          "W": 4,
+          "hits": [
+            3
+          ],
+          "shifts": 21,
+          "n": 27,
+          "reason": null
+        },
+        {
+          "id": "Ca1",
+          "G": 19,
+          "group": [
+            220,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 17,
+          "hits": [
+            17
+          ],
+          "shifts": 21,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Ca1",
+          "G": 20,
+          "group": [
+            380,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 18,
+          "hits": [
+            17,
+            19
+          ],
+          "shifts": 21,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Ca1",
+          "G": 29,
+          "group": [
+            370,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 26,
+          "hits": [],
+          "shifts": 21,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Er7",
+          "G": 9,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 10,
+          "hits": [],
+          "shifts": 6,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er7",
+          "G": 12,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 13,
+          "hits": [
+            12
+          ],
+          "shifts": 6,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er7",
+          "G": 15,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [],
+          "shifts": 6,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er8",
+          "G": 33,
+          "group": [
+            11,
+            208
+          ],
+          "signs": [
+            11
+          ],
+          "W": 44,
+          "hits": [
+            44
+          ],
+          "shifts": 9,
+          "n": 47,
+          "reason": "filter"
+        },
+        {
+          "id": "Er9",
+          "G": 27,
+          "group": [
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 29,
+          "hits": [
+            29
+          ],
+          "shifts": 12,
+          "n": 39,
+          "reason": null
+        },
+        {
+          "id": "Ev1",
+          "G": 3,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 3,
+          "hits": [],
+          "shifts": 9,
+          "n": 41,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev3",
+          "G": 2,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 2,
+          "hits": [
+            2
+          ],
+          "shifts": 24,
+          "n": 49,
+          "reason": null
+        },
+        {
+          "id": "Ev3",
+          "G": 5,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [
+            5
+          ],
+          "shifts": 24,
+          "n": 49,
+          "reason": null
+        },
+        {
+          "id": "Ev5",
+          "G": 9,
+          "group": [
+            581,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 10,
+          "hits": [
+            9
+          ],
+          "shifts": 25,
+          "n": 43,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev8",
+          "G": 22,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 23,
+          "hits": [
+            24
+          ],
+          "shifts": 12,
+          "n": 42,
+          "reason": null
+        },
+        {
+          "id": "Ev8",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 39,
+          "hits": [
+            40
+          ],
+          "shifts": 12,
+          "n": 42,
+          "reason": "filter"
+        }
+      ]
+    },
+    {
+      "r": 0,
+      "byScope": {
+        "BC": [
+          {
+            "code": 11,
+            "total": 8,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 6,
+            "h": 3,
+            "expected": 0.35961,
+            "rate": 0.5,
+            "delta": 0.44006
+          },
+          {
+            "code": 50,
+            "total": 20,
+            "filter": 4,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 16,
+            "h": 6,
+            "expected": 1.9767,
+            "rate": 0.375,
+            "delta": 0.25146
+          }
+        ],
+        "AE": [
+          {
+            "code": 11,
+            "total": 18,
+            "filter": 5,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 13,
+            "h": 2,
+            "expected": 0.99613,
+            "rate": 0.15385,
+            "delta": 0.07722
+          },
+          {
+            "code": 50,
+            "total": 22,
+            "filter": 1,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 21,
+            "h": 3,
+            "expected": 1.45586,
+            "rate": 0.14286,
+            "delta": 0.07353
+          }
+        ],
+        "A": [
+          {
+            "code": 11,
+            "total": 15,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 13,
+            "h": 2,
+            "expected": 0.99613,
+            "rate": 0.15385,
+            "delta": 0.07722
+          },
+          {
+            "code": 50,
+            "total": 14,
+            "filter": 0,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 14,
+            "h": 1,
+            "expected": 0.79516,
+            "rate": 0.07143,
+            "delta": 0.01463
+          }
+        ],
+        "B": [
+          {
+            "code": 11,
+            "total": 4,
+            "filter": 0,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 4,
+            "h": 1,
+            "expected": 0.28667,
+            "rate": 0.25,
+            "delta": 0.17833
+          },
+          {
+            "code": 50,
+            "total": 13,
+            "filter": 3,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 10,
+            "h": 3,
+            "expected": 1.09329,
+            "rate": 0.3,
+            "delta": 0.19067
+          }
+        ],
+        "C": [
+          {
+            "code": 11,
+            "total": 4,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 2,
+            "h": 2,
+            "expected": 0.07294,
+            "rate": 1,
+            "delta": 0.96353
+          },
+          {
+            "code": 50,
+            "total": 7,
+            "filter": 1,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 6,
+            "h": 3,
+            "expected": 0.88342,
+            "rate": 0.5,
+            "delta": 0.35276
+          }
+        ],
+        "E": [
+          {
+            "code": 11,
+            "total": 3,
+            "filter": 3,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 0,
+            "h": 0,
+            "expected": 0,
+            "rate": null,
+            "delta": null
+          },
+          {
+            "code": 50,
+            "total": 8,
+            "filter": 1,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 7,
+            "h": 2,
+            "expected": 0.6607,
+            "rate": 0.28571,
+            "delta": 0.19133
+          }
+        ],
+        "ABCE": [
+          {
+            "code": 11,
+            "total": 26,
+            "filter": 7,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 19,
+            "h": 5,
+            "expected": 1.35574,
+            "rate": 0.26316,
+            "delta": 0.1918
+          },
+          {
+            "code": 50,
+            "total": 42,
+            "filter": 5,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 37,
+            "h": 9,
+            "expected": 3.43256,
+            "rate": 0.24324,
+            "delta": 0.15047
+          }
+        ]
+      },
+      "paired": [
+        {
+          "id": "Ab3",
+          "s": [
+            {
+              "code": 11,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.01923,
+              "rate": 0,
+              "delta": -0.01923
+            },
+            {
+              "code": 50,
+              "total": 4,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 4,
+              "h": 0,
+              "expected": 0.07692,
+              "rate": 0,
+              "delta": -0.01923
+            }
+          ]
+        },
+        {
+          "id": "Ab8",
+          "s": [
+            {
+              "code": 11,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.09677,
+              "rate": 0,
+              "delta": -0.09677
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.09677,
+              "rate": 0,
+              "delta": -0.09677
+            }
+          ]
+        },
+        {
+          "id": "Aa2",
+          "s": [
+            {
+              "code": 11,
+              "total": 6,
+              "filter": 1,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 5,
+              "h": 2,
+              "expected": 0.5,
+              "rate": 0.4,
+              "delta": 0.3
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.1,
+              "rate": 0,
+              "delta": -0.1
+            }
+          ]
+        },
+        {
+          "id": "Aa5",
+          "s": [
+            {
+              "code": 11,
+              "total": 2,
+              "filter": 1,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.11828,
+              "rate": 0,
+              "delta": -0.11828
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.11828,
+              "rate": 0,
+              "delta": -0.11828
+            }
+          ]
+        },
+        {
+          "id": "Aa6",
+          "s": [
+            {
+              "code": 11,
+              "total": 2,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 2,
+              "h": 0,
+              "expected": 0.11111,
+              "rate": 0,
+              "delta": -0.05556
+            },
+            {
+              "code": 50,
+              "total": 2,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 2,
+              "h": 0,
+              "expected": 0.11111,
+              "rate": 0,
+              "delta": -0.05556
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "Br1",
+          "G": 3,
+          "group": [
+            50,
+            394
+          ],
+          "signs": [
+            50
+          ],
+          "W": 3,
+          "hits": [],
+          "shifts": 10,
+          "n": 46,
+          "reason": "filter"
+        },
+        {
+          "id": "Br1",
+          "G": 7,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [
+            6
+          ],
+          "shifts": 10,
+          "n": 46,
+          "reason": "filter"
+        },
+        {
+          "id": "Br1",
+          "G": 20,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 17,
+          "hits": [
+            17
+          ],
+          "shifts": 10,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br1",
+          "G": 25,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 22,
+          "hits": [],
+          "shifts": 10,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br1",
+          "G": 32,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 28,
+          "hits": [],
+          "shifts": 10,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br3",
+          "G": 6,
+          "group": [
+            330,
+            43,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [],
+          "shifts": 4,
+          "n": 41,
+          "reason": null
+        },
+        {
+          "id": "Br3",
+          "G": 26,
+          "group": [
+            43,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 27,
+          "hits": [],
+          "shifts": 4,
+          "n": 41,
+          "reason": null
+        },
+        {
+          "id": "Br6",
+          "G": 17,
+          "group": [
+            43,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 21,
+          "hits": [],
+          "shifts": 3,
+          "n": 60,
+          "reason": null
+        },
+        {
+          "id": "Br7",
+          "G": 21,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 24,
+          "hits": [],
+          "shifts": 3,
+          "n": 48,
+          "reason": null
+        },
+        {
+          "id": "Br10",
+          "G": 15,
+          "group": [
+            380,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [],
+          "shifts": 4,
+          "n": 36,
+          "reason": "filter"
+        },
+        {
+          "id": "Bv2",
+          "G": 15,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 19,
+          "hits": [
+            19
+          ],
+          "shifts": 2,
+          "n": 59,
+          "reason": null
+        },
+        {
+          "id": "Bv3",
+          "G": 5,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [
+            6
+          ],
+          "shifts": 3,
+          "n": 51,
+          "reason": null
+        },
+        {
+          "id": "Bv3",
+          "G": 40,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 46,
+          "hits": [],
+          "shifts": 3,
+          "n": 51,
+          "reason": null
+        },
+        {
+          "id": "Bv5",
+          "G": 10,
+          "group": [
+            11,
+            6
+          ],
+          "signs": [
+            11
+          ],
+          "W": 12,
+          "hits": [
+            12
+          ],
+          "shifts": 3,
+          "n": 50,
+          "reason": null
+        },
+        {
+          "id": "Bv5",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 47,
+          "hits": [],
+          "shifts": 3,
+          "n": 50,
+          "reason": null
+        },
+        {
+          "id": "Bv6",
+          "G": 23,
+          "group": [
+            11,
+            209
+          ],
+          "signs": [
+            11
+          ],
+          "W": 27,
+          "hits": [],
+          "shifts": 5,
+          "n": 48,
+          "reason": null
+        },
+        {
+          "id": "Bv10",
+          "G": 36,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 39,
+          "hits": [],
+          "shifts": 2,
+          "n": 45,
+          "reason": null
+        },
+        {
+          "id": "Ab2",
+          "G": 39,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 41,
+          "hits": [],
+          "shifts": 5,
+          "n": 92,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 6,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 8,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 21,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 27,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 37,
+          "group": [
+            11,
+            3
+          ],
+          "signs": [
+            11
+          ],
+          "W": 49,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 44,
+          "group": [
+            448,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 58,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 48,
+          "group": [
+            447,
+            50,
+            44,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 63,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab5",
+          "G": 16,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 20,
+          "hits": [],
+          "shifts": 3,
+          "n": 101,
+          "reason": null
+        },
+        {
+          "id": "Ab5",
+          "G": 29,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 36,
+          "hits": [],
+          "shifts": 3,
+          "n": 101,
+          "reason": null
+        },
+        {
+          "id": "Ab6",
+          "G": 90,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 115,
+          "hits": [
+            115
+          ],
+          "shifts": 8,
+          "n": 116,
+          "reason": null
+        },
+        {
+          "id": "Ab6",
+          "G": 91,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 116,
+          "hits": [],
+          "shifts": 8,
+          "n": 116,
+          "reason": null
+        },
+        {
+          "id": "Ab7",
+          "G": 32,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 36,
+          "hits": [],
+          "shifts": 9,
+          "n": 95,
+          "reason": null
+        },
+        {
+          "id": "Ab8",
+          "G": 48,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 56,
+          "hits": [],
+          "shifts": 9,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Ab8",
+          "G": 49,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 58,
+          "hits": [],
+          "shifts": 9,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 10,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 10,
+          "hits": [],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 35,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 36,
+          "hits": [],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 43,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 44,
+          "hits": [
+            44
+          ],
+          "shifts": 9,
+          "n": 90,
+          "reason": "filter"
+        },
+        {
+          "id": "Aa2",
+          "G": 50,
+          "group": [
+            11,
+            670
+          ],
+          "signs": [
+            11
+          ],
+          "W": 52,
+          "hits": [],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 54,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 56,
+          "hits": [
+            56
+          ],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 60,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 62,
+          "hits": [
+            62
+          ],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 79,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 82,
+          "hits": [],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa3",
+          "G": 11,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 12,
+          "hits": [],
+          "shifts": 4,
+          "n": 83,
+          "reason": null
+        },
+        {
+          "id": "Aa3",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 41,
+          "hits": [],
+          "shifts": 4,
+          "n": 83,
+          "reason": null
+        },
+        {
+          "id": "Aa5",
+          "G": 13,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 14,
+          "hits": [],
+          "shifts": 11,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa5",
+          "G": 39,
+          "group": [
+            200,
+            200,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 43,
+          "hits": [],
+          "shifts": 11,
+          "n": 93,
+          "reason": "filter"
+        },
+        {
+          "id": "Aa5",
+          "G": 46,
+          "group": [
+            11,
+            10
+          ],
+          "signs": [
+            11
+          ],
+          "W": 50,
+          "hits": [],
+          "shifts": 11,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 17,
+          "group": [
+            74,
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 17,
+          "hits": [],
+          "shifts": 5,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 30,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 31,
+          "hits": [],
+          "shifts": 5,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 61,
+          "group": [
+            410,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 62,
+          "hits": [],
+          "shifts": 5,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 82,
+          "group": [
+            11,
+            77
+          ],
+          "signs": [
+            11
+          ],
+          "W": 84,
+          "hits": [],
+          "shifts": 5,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Cb6",
+          "G": 32,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 29,
+          "hits": [
+            29
+          ],
+          "shifts": 1,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Cb10",
+          "G": 21,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 28,
+          "hits": [],
+          "shifts": 2,
+          "n": 30,
+          "reason": null
+        },
+        {
+          "id": "Cb12",
+          "G": 14,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 15,
+          "hits": [],
+          "shifts": 3,
+          "n": 27,
+          "reason": null
+        },
+        {
+          "id": "Cb13",
+          "G": 22,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 21,
+          "hits": [
+            21
+          ],
+          "shifts": 2,
+          "n": 31,
+          "reason": null
+        },
+        {
+          "id": "Ca12",
+          "G": 15,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [
+            16
+          ],
+          "shifts": 1,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Ca9",
+          "G": 16,
+          "group": [
+            6,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 15,
+          "hits": [
+            15
+          ],
+          "shifts": 1,
+          "n": 26,
+          "reason": null
+        },
+        {
+          "id": "Ca3",
+          "G": 20,
+          "group": [
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 22,
+          "hits": [
+            22
+          ],
+          "shifts": 9,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Ca1",
+          "G": 4,
+          "group": [
+            50,
+            10,
+            37
+          ],
+          "signs": [
+            50
+          ],
+          "W": 4,
+          "hits": [],
+          "shifts": 8,
+          "n": 27,
+          "reason": null
+        },
+        {
+          "id": "Ca1",
+          "G": 19,
+          "group": [
+            220,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 17,
+          "hits": [
+            17
+          ],
+          "shifts": 8,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Ca1",
+          "G": 20,
+          "group": [
+            380,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 18,
+          "hits": [],
+          "shifts": 8,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Ca1",
+          "G": 29,
+          "group": [
+            370,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 26,
+          "hits": [],
+          "shifts": 8,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Er7",
+          "G": 9,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 10,
+          "hits": [],
+          "shifts": 2,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er7",
+          "G": 12,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 13,
+          "hits": [],
+          "shifts": 2,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er7",
+          "G": 15,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [],
+          "shifts": 2,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er8",
+          "G": 33,
+          "group": [
+            11,
+            208
+          ],
+          "signs": [
+            11
+          ],
+          "W": 44,
+          "hits": [
+            44
+          ],
+          "shifts": 3,
+          "n": 47,
+          "reason": "filter"
+        },
+        {
+          "id": "Er9",
+          "G": 27,
+          "group": [
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 29,
+          "hits": [
+            29
+          ],
+          "shifts": 4,
+          "n": 39,
+          "reason": null
+        },
+        {
+          "id": "Ev1",
+          "G": 3,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 3,
+          "hits": [],
+          "shifts": 3,
+          "n": 41,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev3",
+          "G": 2,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 2,
+          "hits": [
+            2
+          ],
+          "shifts": 8,
+          "n": 49,
+          "reason": null
+        },
+        {
+          "id": "Ev3",
+          "G": 5,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [],
+          "shifts": 8,
+          "n": 49,
+          "reason": null
+        },
+        {
+          "id": "Ev5",
+          "G": 9,
+          "group": [
+            581,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 10,
+          "hits": [],
+          "shifts": 9,
+          "n": 43,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev8",
+          "G": 22,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 23,
+          "hits": [],
+          "shifts": 4,
+          "n": 42,
+          "reason": null
+        },
+        {
+          "id": "Ev8",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 39,
+          "hits": [],
+          "shifts": 4,
+          "n": 42,
+          "reason": "filter"
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "r": 1,
+      "byScope": {
+        "BC": [
+          {
+            "code": 11,
+            "total": 7,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 5,
+            "h": 5,
+            "expected": 0.81518,
+            "rate": 1,
+            "delta": 0.83696
+          },
+          {
+            "code": 50,
+            "total": 20,
+            "filter": 4,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 16,
+            "h": 12,
+            "expected": 5.2588,
+            "rate": 0.75,
+            "delta": 0.42133
+          }
+        ],
+        "AE": [
+          {
+            "code": 11,
+            "total": 18,
+            "filter": 5,
+            "mixed": 0,
+            "overlap": 1,
+            "n": 12,
+            "h": 8,
+            "expected": 2.53307,
+            "rate": 0.66667,
+            "delta": 0.45558
+          },
+          {
+            "code": 50,
+            "total": 22,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 3,
+            "n": 17,
+            "h": 4,
+            "expected": 3.26948,
+            "rate": 0.23529,
+            "delta": 0.04297
+          }
+        ],
+        "A": [
+          {
+            "code": 11,
+            "total": 15,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 1,
+            "n": 12,
+            "h": 8,
+            "expected": 2.53307,
+            "rate": 0.66667,
+            "delta": 0.45558
+          },
+          {
+            "code": 50,
+            "total": 14,
+            "filter": 0,
+            "mixed": 0,
+            "overlap": 3,
+            "n": 11,
+            "h": 0,
+            "expected": 1.59508,
+            "rate": 0,
+            "delta": -0.14501
+          }
+        ],
+        "B": [
+          {
+            "code": 11,
+            "total": 3,
+            "filter": 0,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 3,
+            "h": 3,
+            "expected": 0.63083,
+            "rate": 1,
+            "delta": 0.78972
+          },
+          {
+            "code": 50,
+            "total": 13,
+            "filter": 3,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 10,
+            "h": 6,
+            "expected": 2.82311,
+            "rate": 0.6,
+            "delta": 0.31769
+          }
+        ],
+        "C": [
+          {
+            "code": 11,
+            "total": 4,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 2,
+            "h": 2,
+            "expected": 0.18435,
+            "rate": 1,
+            "delta": 0.90782
+          },
+          {
+            "code": 50,
+            "total": 7,
+            "filter": 1,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 6,
+            "h": 6,
+            "expected": 2.43569,
+            "rate": 1,
+            "delta": 0.59405
+          }
+        ],
+        "E": [
+          {
+            "code": 11,
+            "total": 3,
+            "filter": 3,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 0,
+            "h": 0,
+            "expected": 0,
+            "rate": null,
+            "delta": null
+          },
+          {
+            "code": 50,
+            "total": 8,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 6,
+            "h": 4,
+            "expected": 1.6744,
+            "rate": 0.66667,
+            "delta": 0.3876
+          }
+        ],
+        "ABCE": [
+          {
+            "code": 11,
+            "total": 25,
+            "filter": 7,
+            "mixed": 0,
+            "overlap": 1,
+            "n": 17,
+            "h": 13,
+            "expected": 3.34826,
+            "rate": 0.76471,
+            "delta": 0.56775
+          },
+          {
+            "code": 50,
+            "total": 42,
+            "filter": 6,
+            "mixed": 0,
+            "overlap": 3,
+            "n": 33,
+            "h": 16,
+            "expected": 8.52828,
+            "rate": 0.48485,
+            "delta": 0.22642
+          }
+        ]
+      },
+      "paired": [
+        {
+          "id": "Ab3",
+          "s": [
+            {
+              "code": 11,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.05769,
+              "rate": 0,
+              "delta": -0.05769
+            },
+            {
+              "code": 50,
+              "total": 4,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 4,
+              "h": 0,
+              "expected": 0.23077,
+              "rate": 0,
+              "delta": -0.05769
+            }
+          ]
+        },
+        {
+          "id": "Aa2",
+          "s": [
+            {
+              "code": 11,
+              "total": 6,
+              "filter": 1,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 5,
+              "h": 5,
+              "expected": 1.38889,
+              "rate": 1,
+              "delta": 0.72222
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.27778,
+              "rate": 0,
+              "delta": -0.27778
+            }
+          ]
+        },
+        {
+          "id": "Aa5",
+          "s": [
+            {
+              "code": 11,
+              "total": 2,
+              "filter": 1,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 1,
+              "expected": 0.31183,
+              "rate": 1,
+              "delta": 0.68817
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.31183,
+              "rate": 0,
+              "delta": -0.31183
+            }
+          ]
+        },
+        {
+          "id": "Aa6",
+          "s": [
+            {
+              "code": 11,
+              "total": 2,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 2,
+              "h": 1,
+              "expected": 0.33333,
+              "rate": 0.5,
+              "delta": 0.33333
+            },
+            {
+              "code": 50,
+              "total": 2,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 2,
+              "h": 0,
+              "expected": 0.33333,
+              "rate": 0,
+              "delta": -0.16667
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "Br1",
+          "G": 3,
+          "group": [
+            50,
+            394
+          ],
+          "signs": [
+            50
+          ],
+          "W": 3,
+          "hits": [
+            2
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": "filter"
+        },
+        {
+          "id": "Br1",
+          "G": 7,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 7,
+          "hits": [
+            6,
+            8
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": "filter"
+        },
+        {
+          "id": "Br1",
+          "G": 16,
+          "group": [
+            50,
+            394
+          ],
+          "signs": [
+            50
+          ],
+          "W": 15,
+          "hits": [
+            15
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br1",
+          "G": 20,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 19,
+          "hits": [
+            19
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br1",
+          "G": 28,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 27,
+          "hits": [
+            27
+          ],
+          "shifts": 24,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br3",
+          "G": 6,
+          "group": [
+            330,
+            50,
+            43
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [],
+          "shifts": 11,
+          "n": 41,
+          "reason": null
+        },
+        {
+          "id": "Br3",
+          "G": 26,
+          "group": [
+            50,
+            43
+          ],
+          "signs": [
+            50
+          ],
+          "W": 27,
+          "hits": [],
+          "shifts": 11,
+          "n": 41,
+          "reason": null
+        },
+        {
+          "id": "Br6",
+          "G": 16,
+          "group": [
+            50,
+            43
+          ],
+          "signs": [
+            50
+          ],
+          "W": 20,
+          "hits": [],
+          "shifts": 8,
+          "n": 60,
+          "reason": null
+        },
+        {
+          "id": "Br10",
+          "G": 15,
+          "group": [
+            380,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 17,
+          "hits": [],
+          "shifts": 10,
+          "n": 36,
+          "reason": "filter"
+        },
+        {
+          "id": "Bv2",
+          "G": 15,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 18,
+          "hits": [
+            19
+          ],
+          "shifts": 6,
+          "n": 59,
+          "reason": null
+        },
+        {
+          "id": "Bv3",
+          "G": 5,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [
+            6
+          ],
+          "shifts": 9,
+          "n": 51,
+          "reason": null
+        },
+        {
+          "id": "Bv3",
+          "G": 38,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 46,
+          "hits": [
+            45
+          ],
+          "shifts": 9,
+          "n": 51,
+          "reason": null
+        },
+        {
+          "id": "Bv5",
+          "G": 10,
+          "group": [
+            11,
+            6
+          ],
+          "signs": [
+            11
+          ],
+          "W": 12,
+          "hits": [
+            12
+          ],
+          "shifts": 9,
+          "n": 50,
+          "reason": null
+        },
+        {
+          "id": "Bv5",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 47,
+          "hits": [
+            48
+          ],
+          "shifts": 9,
+          "n": 50,
+          "reason": null
+        },
+        {
+          "id": "Bv6",
+          "G": 23,
+          "group": [
+            11,
+            209
+          ],
+          "signs": [
+            11
+          ],
+          "W": 27,
+          "hits": [
+            26
+          ],
+          "shifts": 13,
+          "n": 48,
+          "reason": null
+        },
+        {
+          "id": "Bv10",
+          "G": 36,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 39,
+          "hits": [],
+          "shifts": 6,
+          "n": 45,
+          "reason": null
+        },
+        {
+          "id": "Ab2",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 40,
+          "hits": [],
+          "shifts": 14,
+          "n": 92,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 6,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 8,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 22,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 28,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 39,
+          "group": [
+            11,
+            3
+          ],
+          "signs": [
+            11
+          ],
+          "W": 51,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 46,
+          "group": [
+            448,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 60,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 50,
+          "group": [
+            447,
+            50,
+            44,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 65,
+          "hits": [],
+          "shifts": 6,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab5",
+          "G": 15,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 19,
+          "hits": [],
+          "shifts": 9,
+          "n": 101,
+          "reason": null
+        },
+        {
+          "id": "Ab5",
+          "G": 28,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 35,
+          "hits": [],
+          "shifts": 9,
+          "n": 101,
+          "reason": null
+        },
+        {
+          "id": "Ab6",
+          "G": 92,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 115,
+          "hits": [
+            115
+          ],
+          "shifts": 24,
+          "n": 116,
+          "reason": "overlap"
+        },
+        {
+          "id": "Ab6",
+          "G": 93,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 116,
+          "hits": [
+            115
+          ],
+          "shifts": 16,
+          "n": 116,
+          "reason": "overlap"
+        },
+        {
+          "id": "Ab7",
+          "G": 33,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 37,
+          "hits": [],
+          "shifts": 25,
+          "n": 95,
+          "reason": null
+        },
+        {
+          "id": "Ab8",
+          "G": 50,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 56,
+          "hits": [],
+          "shifts": 27,
+          "n": 93,
+          "reason": "overlap"
+        },
+        {
+          "id": "Ab8",
+          "G": 51,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 57,
+          "hits": [],
+          "shifts": 27,
+          "n": 93,
+          "reason": "overlap"
+        },
+        {
+          "id": "Aa2",
+          "G": 10,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 10,
+          "hits": [],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 35,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 36,
+          "hits": [
+            37
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 43,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 44,
+          "hits": [
+            44,
+            45
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": "filter"
+        },
+        {
+          "id": "Aa2",
+          "G": 50,
+          "group": [
+            11,
+            670
+          ],
+          "signs": [
+            11
+          ],
+          "W": 52,
+          "hits": [
+            51
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 54,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 56,
+          "hits": [
+            56
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 60,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 62,
+          "hits": [
+            62
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 79,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 82,
+          "hits": [
+            83
+          ],
+          "shifts": 25,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa3",
+          "G": 11,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 12,
+          "hits": [
+            13
+          ],
+          "shifts": 12,
+          "n": 83,
+          "reason": null
+        },
+        {
+          "id": "Aa3",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 41,
+          "hits": [],
+          "shifts": 12,
+          "n": 83,
+          "reason": null
+        },
+        {
+          "id": "Aa5",
+          "G": 13,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 15,
+          "hits": [],
+          "shifts": 29,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa5",
+          "G": 36,
+          "group": [
+            200,
+            200,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 41,
+          "hits": [],
+          "shifts": 29,
+          "n": 93,
+          "reason": "filter"
+        },
+        {
+          "id": "Aa5",
+          "G": 43,
+          "group": [
+            11,
+            10
+          ],
+          "signs": [
+            11
+          ],
+          "W": 49,
+          "hits": [
+            49
+          ],
+          "shifts": 29,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 16,
+          "group": [
+            17,
+            17,
+            74,
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 17,
+          "hits": [],
+          "shifts": 15,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 29,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 30,
+          "hits": [],
+          "shifts": 15,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 61,
+          "group": [
+            11,
+            4
+          ],
+          "signs": [
+            11
+          ],
+          "W": 63,
+          "hits": [
+            64
+          ],
+          "shifts": 15,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 81,
+          "group": [
+            11,
+            77
+          ],
+          "signs": [
+            11
+          ],
+          "W": 84,
+          "hits": [],
+          "shifts": 15,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Cb6",
+          "G": 31,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 29,
+          "hits": [
+            29
+          ],
+          "shifts": 2,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Cb10",
+          "G": 21,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 28,
+          "hits": [
+            29
+          ],
+          "shifts": 6,
+          "n": 30,
+          "reason": null
+        },
+        {
+          "id": "Cb12",
+          "G": 14,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 15,
+          "hits": [
+            16
+          ],
+          "shifts": 9,
+          "n": 27,
+          "reason": null
+        },
+        {
+          "id": "Cb13",
+          "G": 22,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 21,
+          "hits": [
+            21
+          ],
+          "shifts": 6,
+          "n": 31,
+          "reason": null
+        },
+        {
+          "id": "Ca12",
+          "G": 15,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [
+            16
+          ],
+          "shifts": 3,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Ca9",
+          "G": 16,
+          "group": [
+            6,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 15,
+          "hits": [
+            15
+          ],
+          "shifts": 3,
+          "n": 26,
+          "reason": null
+        },
+        {
+          "id": "Ca3",
+          "G": 22,
+          "group": [
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 22,
+          "hits": [
+            22
+          ],
+          "shifts": 24,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Ca1",
+          "G": 3,
+          "group": [
+            50,
+            10,
+            37
+          ],
+          "signs": [
+            50
+          ],
+          "W": 3,
+          "hits": [
+            3
+          ],
+          "shifts": 21,
+          "n": 27,
+          "reason": null
+        },
+        {
+          "id": "Ca1",
+          "G": 18,
+          "group": [
+            220,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 18,
+          "hits": [
+            17,
+            19
+          ],
+          "shifts": 21,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Ca1",
+          "G": 19,
+          "group": [
+            380,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 19,
+          "hits": [
+            19
+          ],
+          "shifts": 21,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Ca1",
+          "G": 26,
+          "group": [
+            370,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 26,
+          "hits": [],
+          "shifts": 21,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Er7",
+          "G": 8,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 9,
+          "hits": [
+            8
+          ],
+          "shifts": 6,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er7",
+          "G": 11,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 12,
+          "hits": [
+            12
+          ],
+          "shifts": 6,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er7",
+          "G": 14,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [],
+          "shifts": 6,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er8",
+          "G": 32,
+          "group": [
+            11,
+            208
+          ],
+          "signs": [
+            11
+          ],
+          "W": 44,
+          "hits": [
+            44
+          ],
+          "shifts": 9,
+          "n": 47,
+          "reason": "filter"
+        },
+        {
+          "id": "Er9",
+          "G": 27,
+          "group": [
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 30,
+          "hits": [
+            29
+          ],
+          "shifts": 12,
+          "n": 39,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev1",
+          "G": 2,
+          "group": [
+            50,
+            0
+          ],
+          "signs": [
+            50
+          ],
+          "W": 2,
+          "hits": [],
+          "shifts": 9,
+          "n": 41,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev3",
+          "G": 2,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 2,
+          "hits": [
+            2
+          ],
+          "shifts": 24,
+          "n": 49,
+          "reason": null
+        },
+        {
+          "id": "Ev3",
+          "G": 5,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [
+            5
+          ],
+          "shifts": 24,
+          "n": 49,
+          "reason": null
+        },
+        {
+          "id": "Ev5",
+          "G": 9,
+          "group": [
+            581,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 11,
+          "hits": [],
+          "shifts": 25,
+          "n": 43,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev8",
+          "G": 21,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 22,
+          "hits": [],
+          "shifts": 12,
+          "n": 42,
+          "reason": null
+        },
+        {
+          "id": "Ev8",
+          "G": 37,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 39,
+          "hits": [
+            40
+          ],
+          "shifts": 12,
+          "n": 42,
+          "reason": "filter"
+        }
+      ]
+    },
+    {
+      "r": 0,
+      "byScope": {
+        "BC": [
+          {
+            "code": 11,
+            "total": 7,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 5,
+            "h": 3,
+            "expected": 0.29711,
+            "rate": 0.6,
+            "delta": 0.54058
+          },
+          {
+            "code": 50,
+            "total": 20,
+            "filter": 4,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 16,
+            "h": 8,
+            "expected": 1.9767,
+            "rate": 0.5,
+            "delta": 0.37646
+          }
+        ],
+        "AE": [
+          {
+            "code": 11,
+            "total": 18,
+            "filter": 5,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 13,
+            "h": 3,
+            "expected": 0.99613,
+            "rate": 0.23077,
+            "delta": 0.15414
+          },
+          {
+            "code": 50,
+            "total": 22,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 20,
+            "h": 3,
+            "expected": 1.35329,
+            "rate": 0.15,
+            "delta": 0.08234
+          }
+        ],
+        "A": [
+          {
+            "code": 11,
+            "total": 15,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 13,
+            "h": 3,
+            "expected": 0.99613,
+            "rate": 0.23077,
+            "delta": 0.15414
+          },
+          {
+            "code": 50,
+            "total": 14,
+            "filter": 0,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 14,
+            "h": 1,
+            "expected": 0.79516,
+            "rate": 0.07143,
+            "delta": 0.01463
+          }
+        ],
+        "B": [
+          {
+            "code": 11,
+            "total": 3,
+            "filter": 0,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 3,
+            "h": 1,
+            "expected": 0.22417,
+            "rate": 0.33333,
+            "delta": 0.25861
+          },
+          {
+            "code": 50,
+            "total": 13,
+            "filter": 3,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 10,
+            "h": 4,
+            "expected": 1.09329,
+            "rate": 0.4,
+            "delta": 0.29067
+          }
+        ],
+        "C": [
+          {
+            "code": 11,
+            "total": 4,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 2,
+            "h": 2,
+            "expected": 0.07294,
+            "rate": 1,
+            "delta": 0.96353
+          },
+          {
+            "code": 50,
+            "total": 7,
+            "filter": 1,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 6,
+            "h": 4,
+            "expected": 0.88342,
+            "rate": 0.66667,
+            "delta": 0.51943
+          }
+        ],
+        "E": [
+          {
+            "code": 11,
+            "total": 3,
+            "filter": 3,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 0,
+            "h": 0,
+            "expected": 0,
+            "rate": null,
+            "delta": null
+          },
+          {
+            "code": 50,
+            "total": 8,
+            "filter": 2,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 6,
+            "h": 2,
+            "expected": 0.55813,
+            "rate": 0.33333,
+            "delta": 0.24031
+          }
+        ],
+        "ABCE": [
+          {
+            "code": 11,
+            "total": 25,
+            "filter": 7,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 18,
+            "h": 6,
+            "expected": 1.29324,
+            "rate": 0.33333,
+            "delta": 0.26149
+          },
+          {
+            "code": 50,
+            "total": 42,
+            "filter": 6,
+            "mixed": 0,
+            "overlap": 0,
+            "n": 36,
+            "h": 11,
+            "expected": 3.33,
+            "rate": 0.30556,
+            "delta": 0.21306
+          }
+        ]
+      },
+      "paired": [
+        {
+          "id": "Ab3",
+          "s": [
+            {
+              "code": 11,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.01923,
+              "rate": 0,
+              "delta": -0.01923
+            },
+            {
+              "code": 50,
+              "total": 4,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 4,
+              "h": 0,
+              "expected": 0.07692,
+              "rate": 0,
+              "delta": -0.01923
+            }
+          ]
+        },
+        {
+          "id": "Ab8",
+          "s": [
+            {
+              "code": 11,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.09677,
+              "rate": 0,
+              "delta": -0.09677
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.09677,
+              "rate": 0,
+              "delta": -0.09677
+            }
+          ]
+        },
+        {
+          "id": "Aa2",
+          "s": [
+            {
+              "code": 11,
+              "total": 6,
+              "filter": 1,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 5,
+              "h": 2,
+              "expected": 0.5,
+              "rate": 0.4,
+              "delta": 0.3
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.1,
+              "rate": 0,
+              "delta": -0.1
+            }
+          ]
+        },
+        {
+          "id": "Aa5",
+          "s": [
+            {
+              "code": 11,
+              "total": 2,
+              "filter": 1,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 1,
+              "expected": 0.11828,
+              "rate": 1,
+              "delta": 0.88172
+            },
+            {
+              "code": 50,
+              "total": 1,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 1,
+              "h": 0,
+              "expected": 0.11828,
+              "rate": 0,
+              "delta": -0.11828
+            }
+          ]
+        },
+        {
+          "id": "Aa6",
+          "s": [
+            {
+              "code": 11,
+              "total": 2,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 2,
+              "h": 0,
+              "expected": 0.11111,
+              "rate": 0,
+              "delta": -0.05556
+            },
+            {
+              "code": 50,
+              "total": 2,
+              "filter": 0,
+              "mixed": 0,
+              "overlap": 0,
+              "n": 2,
+              "h": 0,
+              "expected": 0.11111,
+              "rate": 0,
+              "delta": -0.05556
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "id": "Br1",
+          "G": 3,
+          "group": [
+            50,
+            394
+          ],
+          "signs": [
+            50
+          ],
+          "W": 3,
+          "hits": [],
+          "shifts": 10,
+          "n": 46,
+          "reason": "filter"
+        },
+        {
+          "id": "Br1",
+          "G": 7,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 7,
+          "hits": [],
+          "shifts": 10,
+          "n": 46,
+          "reason": "filter"
+        },
+        {
+          "id": "Br1",
+          "G": 16,
+          "group": [
+            50,
+            394
+          ],
+          "signs": [
+            50
+          ],
+          "W": 15,
+          "hits": [
+            15
+          ],
+          "shifts": 10,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br1",
+          "G": 20,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 19,
+          "hits": [
+            19
+          ],
+          "shifts": 10,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br1",
+          "G": 28,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 27,
+          "hits": [
+            27
+          ],
+          "shifts": 10,
+          "n": 46,
+          "reason": null
+        },
+        {
+          "id": "Br3",
+          "G": 6,
+          "group": [
+            330,
+            50,
+            43
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [],
+          "shifts": 4,
+          "n": 41,
+          "reason": null
+        },
+        {
+          "id": "Br3",
+          "G": 26,
+          "group": [
+            50,
+            43
+          ],
+          "signs": [
+            50
+          ],
+          "W": 27,
+          "hits": [],
+          "shifts": 4,
+          "n": 41,
+          "reason": null
+        },
+        {
+          "id": "Br6",
+          "G": 16,
+          "group": [
+            50,
+            43
+          ],
+          "signs": [
+            50
+          ],
+          "W": 20,
+          "hits": [],
+          "shifts": 3,
+          "n": 60,
+          "reason": null
+        },
+        {
+          "id": "Br10",
+          "G": 15,
+          "group": [
+            380,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 17,
+          "hits": [],
+          "shifts": 4,
+          "n": 36,
+          "reason": "filter"
+        },
+        {
+          "id": "Bv2",
+          "G": 15,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 18,
+          "hits": [],
+          "shifts": 2,
+          "n": 59,
+          "reason": null
+        },
+        {
+          "id": "Bv3",
+          "G": 5,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [
+            6
+          ],
+          "shifts": 3,
+          "n": 51,
+          "reason": null
+        },
+        {
+          "id": "Bv3",
+          "G": 38,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 46,
+          "hits": [],
+          "shifts": 3,
+          "n": 51,
+          "reason": null
+        },
+        {
+          "id": "Bv5",
+          "G": 10,
+          "group": [
+            11,
+            6
+          ],
+          "signs": [
+            11
+          ],
+          "W": 12,
+          "hits": [
+            12
+          ],
+          "shifts": 3,
+          "n": 50,
+          "reason": null
+        },
+        {
+          "id": "Bv5",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 47,
+          "hits": [],
+          "shifts": 3,
+          "n": 50,
+          "reason": null
+        },
+        {
+          "id": "Bv6",
+          "G": 23,
+          "group": [
+            11,
+            209
+          ],
+          "signs": [
+            11
+          ],
+          "W": 27,
+          "hits": [],
+          "shifts": 5,
+          "n": 48,
+          "reason": null
+        },
+        {
+          "id": "Bv10",
+          "G": 36,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 39,
+          "hits": [],
+          "shifts": 2,
+          "n": 45,
+          "reason": null
+        },
+        {
+          "id": "Ab2",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 40,
+          "hits": [],
+          "shifts": 5,
+          "n": 92,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 6,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 8,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 22,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 28,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 39,
+          "group": [
+            11,
+            3
+          ],
+          "signs": [
+            11
+          ],
+          "W": 51,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 46,
+          "group": [
+            448,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 60,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab3",
+          "G": 50,
+          "group": [
+            447,
+            50,
+            44,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 65,
+          "hits": [],
+          "shifts": 2,
+          "n": 104,
+          "reason": null
+        },
+        {
+          "id": "Ab5",
+          "G": 15,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 19,
+          "hits": [],
+          "shifts": 3,
+          "n": 101,
+          "reason": null
+        },
+        {
+          "id": "Ab5",
+          "G": 28,
+          "group": [
+            50,
+            3
+          ],
+          "signs": [
+            50
+          ],
+          "W": 35,
+          "hits": [],
+          "shifts": 3,
+          "n": 101,
+          "reason": null
+        },
+        {
+          "id": "Ab6",
+          "G": 92,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 115,
+          "hits": [
+            115
+          ],
+          "shifts": 8,
+          "n": 116,
+          "reason": null
+        },
+        {
+          "id": "Ab6",
+          "G": 93,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 116,
+          "hits": [],
+          "shifts": 8,
+          "n": 116,
+          "reason": null
+        },
+        {
+          "id": "Ab7",
+          "G": 33,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 37,
+          "hits": [],
+          "shifts": 9,
+          "n": 95,
+          "reason": null
+        },
+        {
+          "id": "Ab8",
+          "G": 50,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 56,
+          "hits": [],
+          "shifts": 9,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Ab8",
+          "G": 51,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 57,
+          "hits": [],
+          "shifts": 9,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 10,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 10,
+          "hits": [],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 35,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 36,
+          "hits": [],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 43,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 44,
+          "hits": [
+            44
+          ],
+          "shifts": 9,
+          "n": 90,
+          "reason": "filter"
+        },
+        {
+          "id": "Aa2",
+          "G": 50,
+          "group": [
+            11,
+            670
+          ],
+          "signs": [
+            11
+          ],
+          "W": 52,
+          "hits": [],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 54,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 56,
+          "hits": [
+            56
+          ],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 60,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 62,
+          "hits": [
+            62
+          ],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa2",
+          "G": 79,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 82,
+          "hits": [],
+          "shifts": 9,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa3",
+          "G": 11,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 12,
+          "hits": [],
+          "shifts": 4,
+          "n": 83,
+          "reason": null
+        },
+        {
+          "id": "Aa3",
+          "G": 38,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 41,
+          "hits": [],
+          "shifts": 4,
+          "n": 83,
+          "reason": null
+        },
+        {
+          "id": "Aa5",
+          "G": 13,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 15,
+          "hits": [],
+          "shifts": 11,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa5",
+          "G": 36,
+          "group": [
+            200,
+            200,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 41,
+          "hits": [],
+          "shifts": 11,
+          "n": 93,
+          "reason": "filter"
+        },
+        {
+          "id": "Aa5",
+          "G": 43,
+          "group": [
+            11,
+            10
+          ],
+          "signs": [
+            11
+          ],
+          "W": 49,
+          "hits": [
+            49
+          ],
+          "shifts": 11,
+          "n": 93,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 16,
+          "group": [
+            17,
+            17,
+            74,
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 17,
+          "hits": [],
+          "shifts": 5,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 29,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 30,
+          "hits": [],
+          "shifts": 5,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 61,
+          "group": [
+            11,
+            4
+          ],
+          "signs": [
+            11
+          ],
+          "W": 63,
+          "hits": [],
+          "shifts": 5,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Aa6",
+          "G": 81,
+          "group": [
+            11,
+            77
+          ],
+          "signs": [
+            11
+          ],
+          "W": 84,
+          "hits": [],
+          "shifts": 5,
+          "n": 90,
+          "reason": null
+        },
+        {
+          "id": "Cb6",
+          "G": 31,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 29,
+          "hits": [
+            29
+          ],
+          "shifts": 1,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Cb10",
+          "G": 21,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 28,
+          "hits": [],
+          "shifts": 2,
+          "n": 30,
+          "reason": null
+        },
+        {
+          "id": "Cb12",
+          "G": 14,
+          "group": [
+            3,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 15,
+          "hits": [],
+          "shifts": 3,
+          "n": 27,
+          "reason": null
+        },
+        {
+          "id": "Cb13",
+          "G": 22,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 21,
+          "hits": [
+            21
+          ],
+          "shifts": 2,
+          "n": 31,
+          "reason": null
+        },
+        {
+          "id": "Ca12",
+          "G": 15,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [
+            16
+          ],
+          "shifts": 1,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Ca9",
+          "G": 16,
+          "group": [
+            6,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 15,
+          "hits": [
+            15
+          ],
+          "shifts": 1,
+          "n": 26,
+          "reason": null
+        },
+        {
+          "id": "Ca3",
+          "G": 22,
+          "group": [
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 22,
+          "hits": [
+            22
+          ],
+          "shifts": 9,
+          "n": 29,
+          "reason": null
+        },
+        {
+          "id": "Ca1",
+          "G": 3,
+          "group": [
+            50,
+            10,
+            37
+          ],
+          "signs": [
+            50
+          ],
+          "W": 3,
+          "hits": [
+            3
+          ],
+          "shifts": 8,
+          "n": 27,
+          "reason": null
+        },
+        {
+          "id": "Ca1",
+          "G": 18,
+          "group": [
+            220,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 18,
+          "hits": [],
+          "shifts": 8,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Ca1",
+          "G": 19,
+          "group": [
+            380,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 19,
+          "hits": [
+            19
+          ],
+          "shifts": 8,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Ca1",
+          "G": 26,
+          "group": [
+            370,
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 26,
+          "hits": [],
+          "shifts": 8,
+          "n": 27,
+          "reason": "filter"
+        },
+        {
+          "id": "Er7",
+          "G": 8,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 9,
+          "hits": [],
+          "shifts": 2,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er7",
+          "G": 11,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 12,
+          "hits": [
+            12
+          ],
+          "shifts": 2,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er7",
+          "G": 14,
+          "group": [
+            50,
+            6
+          ],
+          "signs": [
+            50
+          ],
+          "W": 16,
+          "hits": [],
+          "shifts": 2,
+          "n": 44,
+          "reason": null
+        },
+        {
+          "id": "Er8",
+          "G": 32,
+          "group": [
+            11,
+            208
+          ],
+          "signs": [
+            11
+          ],
+          "W": 44,
+          "hits": [
+            44
+          ],
+          "shifts": 3,
+          "n": 47,
+          "reason": "filter"
+        },
+        {
+          "id": "Er9",
+          "G": 27,
+          "group": [
+            50,
+            10
+          ],
+          "signs": [
+            50
+          ],
+          "W": 30,
+          "hits": [],
+          "shifts": 4,
+          "n": 39,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev1",
+          "G": 2,
+          "group": [
+            50,
+            0
+          ],
+          "signs": [
+            50
+          ],
+          "W": 2,
+          "hits": [],
+          "shifts": 3,
+          "n": 41,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev3",
+          "G": 2,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 2,
+          "hits": [
+            2
+          ],
+          "shifts": 8,
+          "n": 49,
+          "reason": null
+        },
+        {
+          "id": "Ev3",
+          "G": 5,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 6,
+          "hits": [],
+          "shifts": 8,
+          "n": 49,
+          "reason": null
+        },
+        {
+          "id": "Ev5",
+          "G": 9,
+          "group": [
+            581,
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 11,
+          "hits": [],
+          "shifts": 9,
+          "n": 43,
+          "reason": "filter"
+        },
+        {
+          "id": "Ev8",
+          "G": 21,
+          "group": [
+            50
+          ],
+          "signs": [
+            50
+          ],
+          "W": 22,
+          "hits": [],
+          "shifts": 4,
+          "n": 42,
+          "reason": null
+        },
+        {
+          "id": "Ev8",
+          "G": 37,
+          "group": [
+            11
+          ],
+          "signs": [
+            11
+          ],
+          "W": 39,
+          "hits": [],
+          "shifts": 4,
+          "n": 42,
+          "reason": "filter"
+        }
+      ]
+    }
+  ]
+]
