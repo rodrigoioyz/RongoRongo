@@ -1,0 +1,888 @@
+[
+  {
+    "edition": 1,
+    "lines": 244,
+    "anchors": 3,
+    "trio": [
+      {
+        "id": "Hr2",
+        "position": 47,
+        "row": [
+          721,
+          22,
+          1,
+          62,
+          309,
+          592,
+          79,
+          6,
+          74,
+          300,
+          77
+        ],
+        "center": [
+          592,
+          79
+        ]
+      },
+      {
+        "id": "Pr2",
+        "position": 38,
+        "row": [
+          721,
+          22,
+          1,
+          62,
+          349,
+          592,
+          0,
+          6,
+          74,
+          304,
+          78
+        ],
+        "center": [
+          592,
+          0
+        ]
+      },
+      {
+        "id": "Qr2",
+        "position": 11,
+        "row": [
+          0,
+          22,
+          1,
+          62,
+          209,
+          592,
+          78,
+          65,
+          74,
+          300,
+          77
+        ],
+        "center": [
+          592,
+          78
+        ]
+      }
+    ],
+    "outside": [],
+    "counts": {
+      "hit": 15,
+      "error": 3,
+      "abstain": 13,
+      "unknown": 2
+    },
+    "hitsWithoutAnchor": 6,
+    "tests": [
+      {
+        "id": "Hr2",
+        "column": 1,
+        "pair": [
+          721,
+          0
+        ],
+        "target": 721,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Hr2",
+        "column": 2,
+        "pair": [
+          22,
+          22
+        ],
+        "target": 22,
+        "guess": 22,
+        "status": "hit"
+      },
+      {
+        "id": "Hr2",
+        "column": 3,
+        "pair": [
+          1,
+          1
+        ],
+        "target": 1,
+        "guess": 1,
+        "status": "hit"
+      },
+      {
+        "id": "Hr2",
+        "column": 4,
+        "pair": [
+          62,
+          62
+        ],
+        "target": 62,
+        "guess": 62,
+        "status": "hit"
+      },
+      {
+        "id": "Hr2",
+        "column": 5,
+        "pair": [
+          349,
+          209
+        ],
+        "target": 309,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Hr2",
+        "column": 6,
+        "pair": [
+          592,
+          592
+        ],
+        "target": 592,
+        "guess": 592,
+        "status": "hit"
+      },
+      {
+        "id": "Hr2",
+        "column": 7,
+        "pair": [
+          0,
+          78
+        ],
+        "target": 79,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Hr2",
+        "column": 8,
+        "pair": [
+          6,
+          65
+        ],
+        "target": 6,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Hr2",
+        "column": 9,
+        "pair": [
+          74,
+          74
+        ],
+        "target": 74,
+        "guess": 74,
+        "status": "hit"
+      },
+      {
+        "id": "Hr2",
+        "column": 10,
+        "pair": [
+          304,
+          300
+        ],
+        "target": 300,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Hr2",
+        "column": 11,
+        "pair": [
+          78,
+          77
+        ],
+        "target": 77,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Pr2",
+        "column": 1,
+        "pair": [
+          721,
+          0
+        ],
+        "target": 721,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Pr2",
+        "column": 2,
+        "pair": [
+          22,
+          22
+        ],
+        "target": 22,
+        "guess": 22,
+        "status": "hit"
+      },
+      {
+        "id": "Pr2",
+        "column": 3,
+        "pair": [
+          1,
+          1
+        ],
+        "target": 1,
+        "guess": 1,
+        "status": "hit"
+      },
+      {
+        "id": "Pr2",
+        "column": 4,
+        "pair": [
+          62,
+          62
+        ],
+        "target": 62,
+        "guess": 62,
+        "status": "hit"
+      },
+      {
+        "id": "Pr2",
+        "column": 5,
+        "pair": [
+          309,
+          209
+        ],
+        "target": 349,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Pr2",
+        "column": 6,
+        "pair": [
+          592,
+          592
+        ],
+        "target": 592,
+        "guess": 592,
+        "status": "hit"
+      },
+      {
+        "id": "Pr2",
+        "column": 7,
+        "pair": [
+          79,
+          78
+        ],
+        "target": 0,
+        "guess": null,
+        "status": "unknown"
+      },
+      {
+        "id": "Pr2",
+        "column": 8,
+        "pair": [
+          6,
+          65
+        ],
+        "target": 6,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Pr2",
+        "column": 9,
+        "pair": [
+          74,
+          74
+        ],
+        "target": 74,
+        "guess": 74,
+        "status": "hit"
+      },
+      {
+        "id": "Pr2",
+        "column": 10,
+        "pair": [
+          300,
+          300
+        ],
+        "target": 304,
+        "guess": 300,
+        "status": "error"
+      },
+      {
+        "id": "Pr2",
+        "column": 11,
+        "pair": [
+          77,
+          77
+        ],
+        "target": 78,
+        "guess": 77,
+        "status": "error"
+      },
+      {
+        "id": "Qr2",
+        "column": 1,
+        "pair": [
+          721,
+          721
+        ],
+        "target": 0,
+        "guess": 721,
+        "status": "unknown"
+      },
+      {
+        "id": "Qr2",
+        "column": 2,
+        "pair": [
+          22,
+          22
+        ],
+        "target": 22,
+        "guess": 22,
+        "status": "hit"
+      },
+      {
+        "id": "Qr2",
+        "column": 3,
+        "pair": [
+          1,
+          1
+        ],
+        "target": 1,
+        "guess": 1,
+        "status": "hit"
+      },
+      {
+        "id": "Qr2",
+        "column": 4,
+        "pair": [
+          62,
+          62
+        ],
+        "target": 62,
+        "guess": 62,
+        "status": "hit"
+      },
+      {
+        "id": "Qr2",
+        "column": 5,
+        "pair": [
+          309,
+          349
+        ],
+        "target": 209,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Qr2",
+        "column": 6,
+        "pair": [
+          592,
+          592
+        ],
+        "target": 592,
+        "guess": 592,
+        "status": "hit"
+      },
+      {
+        "id": "Qr2",
+        "column": 7,
+        "pair": [
+          79,
+          0
+        ],
+        "target": 78,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Qr2",
+        "column": 8,
+        "pair": [
+          6,
+          6
+        ],
+        "target": 65,
+        "guess": 6,
+        "status": "error"
+      },
+      {
+        "id": "Qr2",
+        "column": 9,
+        "pair": [
+          74,
+          74
+        ],
+        "target": 74,
+        "guess": 74,
+        "status": "hit"
+      },
+      {
+        "id": "Qr2",
+        "column": 10,
+        "pair": [
+          300,
+          304
+        ],
+        "target": 300,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Qr2",
+        "column": 11,
+        "pair": [
+          77,
+          78
+        ],
+        "target": 77,
+        "guess": null,
+        "status": "abstain"
+      }
+    ]
+  },
+  {
+    "edition": 2,
+    "lines": 338,
+    "anchors": 3,
+    "trio": [
+      {
+        "id": "Ha2",
+        "position": 47,
+        "row": [
+          721,
+          22,
+          1,
+          62,
+          309,
+          592,
+          79,
+          6,
+          74,
+          300,
+          77
+        ],
+        "center": [
+          592,
+          79
+        ]
+      },
+      {
+        "id": "Pa2",
+        "position": 38,
+        "row": [
+          721,
+          22,
+          1,
+          62,
+          349,
+          592,
+          78,
+          6,
+          74,
+          304,
+          78
+        ],
+        "center": [
+          592,
+          78
+        ]
+      },
+      {
+        "id": "Qa2",
+        "position": 11,
+        "row": [
+          721,
+          22,
+          1,
+          62,
+          209,
+          592,
+          78,
+          65,
+          74,
+          300,
+          77
+        ],
+        "center": [
+          592,
+          78
+        ]
+      }
+    ],
+    "outside": [],
+    "counts": {
+      "hit": 18,
+      "error": 4,
+      "abstain": 11,
+      "unknown": 0
+    },
+    "hitsWithoutAnchor": 9,
+    "tests": [
+      {
+        "id": "Ha2",
+        "column": 1,
+        "pair": [
+          721,
+          721
+        ],
+        "target": 721,
+        "guess": 721,
+        "status": "hit"
+      },
+      {
+        "id": "Ha2",
+        "column": 2,
+        "pair": [
+          22,
+          22
+        ],
+        "target": 22,
+        "guess": 22,
+        "status": "hit"
+      },
+      {
+        "id": "Ha2",
+        "column": 3,
+        "pair": [
+          1,
+          1
+        ],
+        "target": 1,
+        "guess": 1,
+        "status": "hit"
+      },
+      {
+        "id": "Ha2",
+        "column": 4,
+        "pair": [
+          62,
+          62
+        ],
+        "target": 62,
+        "guess": 62,
+        "status": "hit"
+      },
+      {
+        "id": "Ha2",
+        "column": 5,
+        "pair": [
+          349,
+          209
+        ],
+        "target": 309,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Ha2",
+        "column": 6,
+        "pair": [
+          592,
+          592
+        ],
+        "target": 592,
+        "guess": 592,
+        "status": "hit"
+      },
+      {
+        "id": "Ha2",
+        "column": 7,
+        "pair": [
+          78,
+          78
+        ],
+        "target": 79,
+        "guess": 78,
+        "status": "error"
+      },
+      {
+        "id": "Ha2",
+        "column": 8,
+        "pair": [
+          6,
+          65
+        ],
+        "target": 6,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Ha2",
+        "column": 9,
+        "pair": [
+          74,
+          74
+        ],
+        "target": 74,
+        "guess": 74,
+        "status": "hit"
+      },
+      {
+        "id": "Ha2",
+        "column": 10,
+        "pair": [
+          304,
+          300
+        ],
+        "target": 300,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Ha2",
+        "column": 11,
+        "pair": [
+          78,
+          77
+        ],
+        "target": 77,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Pa2",
+        "column": 1,
+        "pair": [
+          721,
+          721
+        ],
+        "target": 721,
+        "guess": 721,
+        "status": "hit"
+      },
+      {
+        "id": "Pa2",
+        "column": 2,
+        "pair": [
+          22,
+          22
+        ],
+        "target": 22,
+        "guess": 22,
+        "status": "hit"
+      },
+      {
+        "id": "Pa2",
+        "column": 3,
+        "pair": [
+          1,
+          1
+        ],
+        "target": 1,
+        "guess": 1,
+        "status": "hit"
+      },
+      {
+        "id": "Pa2",
+        "column": 4,
+        "pair": [
+          62,
+          62
+        ],
+        "target": 62,
+        "guess": 62,
+        "status": "hit"
+      },
+      {
+        "id": "Pa2",
+        "column": 5,
+        "pair": [
+          309,
+          209
+        ],
+        "target": 349,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Pa2",
+        "column": 6,
+        "pair": [
+          592,
+          592
+        ],
+        "target": 592,
+        "guess": 592,
+        "status": "hit"
+      },
+      {
+        "id": "Pa2",
+        "column": 7,
+        "pair": [
+          79,
+          78
+        ],
+        "target": 78,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Pa2",
+        "column": 8,
+        "pair": [
+          6,
+          65
+        ],
+        "target": 6,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Pa2",
+        "column": 9,
+        "pair": [
+          74,
+          74
+        ],
+        "target": 74,
+        "guess": 74,
+        "status": "hit"
+      },
+      {
+        "id": "Pa2",
+        "column": 10,
+        "pair": [
+          300,
+          300
+        ],
+        "target": 304,
+        "guess": 300,
+        "status": "error"
+      },
+      {
+        "id": "Pa2",
+        "column": 11,
+        "pair": [
+          77,
+          77
+        ],
+        "target": 78,
+        "guess": 77,
+        "status": "error"
+      },
+      {
+        "id": "Qa2",
+        "column": 1,
+        "pair": [
+          721,
+          721
+        ],
+        "target": 721,
+        "guess": 721,
+        "status": "hit"
+      },
+      {
+        "id": "Qa2",
+        "column": 2,
+        "pair": [
+          22,
+          22
+        ],
+        "target": 22,
+        "guess": 22,
+        "status": "hit"
+      },
+      {
+        "id": "Qa2",
+        "column": 3,
+        "pair": [
+          1,
+          1
+        ],
+        "target": 1,
+        "guess": 1,
+        "status": "hit"
+      },
+      {
+        "id": "Qa2",
+        "column": 4,
+        "pair": [
+          62,
+          62
+        ],
+        "target": 62,
+        "guess": 62,
+        "status": "hit"
+      },
+      {
+        "id": "Qa2",
+        "column": 5,
+        "pair": [
+          309,
+          349
+        ],
+        "target": 209,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Qa2",
+        "column": 6,
+        "pair": [
+          592,
+          592
+        ],
+        "target": 592,
+        "guess": 592,
+        "status": "hit"
+      },
+      {
+        "id": "Qa2",
+        "column": 7,
+        "pair": [
+          79,
+          78
+        ],
+        "target": 78,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Qa2",
+        "column": 8,
+        "pair": [
+          6,
+          6
+        ],
+        "target": 65,
+        "guess": 6,
+        "status": "error"
+      },
+      {
+        "id": "Qa2",
+        "column": 9,
+        "pair": [
+          74,
+          74
+        ],
+        "target": 74,
+        "guess": 74,
+        "status": "hit"
+      },
+      {
+        "id": "Qa2",
+        "column": 10,
+        "pair": [
+          300,
+          304
+        ],
+        "target": 300,
+        "guess": null,
+        "status": "abstain"
+      },
+      {
+        "id": "Qa2",
+        "column": 11,
+        "pair": [
+          77,
+          78
+        ],
+        "target": 77,
+        "guess": null,
+        "status": "abstain"
+      }
+    ]
+  }
+]
