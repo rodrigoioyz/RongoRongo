@@ -1,0 +1,922 @@
+[
+  {
+    "comparison": [
+      {
+        "tablet": "G",
+        "n": 568,
+        "tests": [
+          {
+            "id": "Bv12",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Gr2",
+                  28
+                ]
+              ],
+              "score": 57.967413963
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "73.6.700.600.4",
+              "at": [
+                [
+                  "Gr2",
+                  22
+                ]
+              ],
+              "score": 38.870167893
+            }
+          },
+          {
+            "id": "Ev6",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Gr2",
+                  28
+                ]
+              ],
+              "score": 51.787371447
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "73.6.700.600.4",
+              "at": [
+                [
+                  "Gr2",
+                  22
+                ]
+              ],
+              "score": 30.188625716
+            }
+          }
+        ]
+      },
+      {
+        "tablet": "K",
+        "n": 176,
+        "tests": [
+          {
+            "id": "Bv12",
+            "target": {
+              "key": "4.522.700.400.59",
+              "at": [
+                [
+                  "Kr3",
+                  10
+                ]
+              ],
+              "score": 44.124864757
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "380.1.3.400.380",
+              "at": [
+                [
+                  "Kv3",
+                  12
+                ]
+              ],
+              "score": 27.409527769
+            }
+          },
+          {
+            "id": "Ev6",
+            "target": {
+              "key": "4.522.700.400.59",
+              "at": [
+                [
+                  "Kr3",
+                  10
+                ]
+              ],
+              "score": 37.944822241
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "4.405.4.522.700",
+              "at": [
+                [
+                  "Kr3",
+                  8
+                ]
+              ],
+              "score": 18.371596613
+            }
+          }
+        ]
+      },
+      {
+        "tablet": "H",
+        "n": 1298,
+        "tests": [
+          {
+            "id": "Bv12",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Hv12",
+                  46
+                ]
+              ],
+              "score": 57.967413963
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "700.42.3.600.205",
+              "at": [
+                [
+                  "Hr11",
+                  9
+                ]
+              ],
+              "score": 41.944053458
+            }
+          },
+          {
+            "id": "Ev6",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Hv12",
+                  46
+                ]
+              ],
+              "score": 51.787371447
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "4.79.1.600.379",
+              "at": [
+                [
+                  "Hv8",
+                  15
+                ]
+              ],
+              "score": 37.252003535
+            }
+          }
+        ]
+      },
+      {
+        "tablet": "R",
+        "n": 317,
+        "tests": [
+          {
+            "id": "Bv12",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Ra5",
+                  13
+                ]
+              ],
+              "score": 57.967413963
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "87.200.522.600.605",
+              "at": [
+                [
+                  "Rb5",
+                  10
+                ]
+              ],
+              "score": 34.223256152
+            }
+          },
+          {
+            "id": "Ev6",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Ra5",
+                  13
+                ]
+              ],
+              "score": 51.787371447
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "48.40.5.600.20",
+              "at": [
+                [
+                  "Ra7",
+                  4
+                ]
+              ],
+              "score": 30.078252035
+            }
+          }
+        ]
+      }
+    ],
+    "simple": [
+      {
+        "omit": "-",
+        "kind": "simple",
+        "n": 77,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 14.978662212
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 8.117644854
+          },
+          {
+            "word": 83,
+            "label": "ma",
+            "score": 4.489582056
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "-",
+        "kind": "compound",
+        "n": 105,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 15.052951305
+          },
+          {
+            "word": 1,
+            "label": "W1",
+            "score": 9.590307842
+          },
+          {
+            "word": 93,
+            "label": "toga",
+            "score": 9.238157608
+          }
+        ],
+        "iheRank": 4
+      },
+      {
+        "omit": "A",
+        "kind": "simple",
+        "n": 35,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 9.884521775
+          },
+          {
+            "word": 220,
+            "label": "moko",
+            "score": 3.529106415
+          },
+          {
+            "word": 48,
+            "label": "ariki",
+            "score": 2.494513878
+          }
+        ],
+        "iheRank": 269
+      },
+      {
+        "omit": "A",
+        "kind": "compound",
+        "n": 65,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 12.100394106
+          },
+          {
+            "word": 635,
+            "label": "kiore",
+            "score": 7.657869729
+          },
+          {
+            "word": 93,
+            "label": "toga",
+            "score": 7.395535659
+          }
+        ],
+        "iheRank": 93
+      },
+      {
+        "omit": "B",
+        "kind": "simple",
+        "n": 62,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 15.607630466
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 7.957240286
+          },
+          {
+            "word": 83,
+            "label": "ma",
+            "score": 5.825980301
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "B",
+        "kind": "compound",
+        "n": 79,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 16.29944388
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 9.408745895
+          },
+          {
+            "word": 40,
+            "label": "manu",
+            "score": 8.879439641
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "C",
+        "kind": "simple",
+        "n": 59,
+        "top": [
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 8.82843462
+          },
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 6.095606965
+          },
+          {
+            "word": 83,
+            "label": "ma",
+            "score": 5.04119496
+          }
+        ],
+        "iheRank": 1
+      },
+      {
+        "omit": "C",
+        "kind": "compound",
+        "n": 92,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 9.872295844
+          },
+          {
+            "word": 1,
+            "label": "W1",
+            "score": 9.790530312
+          },
+          {
+            "word": 93,
+            "label": "toga",
+            "score": 9.363157608
+          }
+        ],
+        "iheRank": 4
+      },
+      {
+        "omit": "E",
+        "kind": "simple",
+        "n": 75,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 13.348227429
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 8.248079637
+          },
+          {
+            "word": 83,
+            "label": "ma",
+            "score": 4.554799448
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "E",
+        "kind": "compound",
+        "n": 79,
+        "top": [
+          {
+            "word": 40,
+            "label": "manu",
+            "score": 9.52251039
+          },
+          {
+            "word": 93,
+            "label": "toga",
+            "score": 9.31132834
+          },
+          {
+            "word": 7,
+            "label": "e",
+            "score": 9.112865759
+          }
+        ],
+        "iheRank": 6
+      }
+    ]
+  },
+  {
+    "comparison": [
+      {
+        "tablet": "G",
+        "n": 559,
+        "tests": [
+          {
+            "id": "Bv12",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Ga2",
+                  28
+                ]
+              ],
+              "score": 59.947046827
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "73.6.700.600.4",
+              "at": [
+                [
+                  "Ga2",
+                  22
+                ]
+              ],
+              "score": 38.845302667
+            }
+          },
+          {
+            "id": "Ev6",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Ga2",
+                  28
+                ]
+              ],
+              "score": 50.795636336
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "73.6.700.600.4",
+              "at": [
+                [
+                  "Ga2",
+                  22
+                ]
+              ],
+              "score": 26.228977881
+            }
+          }
+        ]
+      },
+      {
+        "tablet": "K",
+        "n": 166,
+        "tests": [
+          {
+            "id": "Bv12",
+            "target": {
+              "key": "4.522.700.400.59",
+              "at": [
+                [
+                  "Ka3",
+                  10
+                ]
+              ],
+              "score": 45.622914459
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "380.1.3.5.6",
+              "at": [
+                [
+                  "Ka5",
+                  1
+                ]
+              ],
+              "score": 28.015395449
+            }
+          },
+          {
+            "id": "Ev6",
+            "target": {
+              "key": "4.522.700.400.59",
+              "at": [
+                [
+                  "Ka3",
+                  10
+                ]
+              ],
+              "score": 36.471503969
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "4.405.4.522.700",
+              "at": [
+                [
+                  "Ka3",
+                  8
+                ]
+              ],
+              "score": 19.085258807
+            }
+          }
+        ]
+      },
+      {
+        "tablet": "H",
+        "n": 1376,
+        "tests": [
+          {
+            "id": "Bv12",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Hb12",
+                  46
+                ]
+              ],
+              "score": 59.947046827
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "4.79.1.600.379",
+              "at": [
+                [
+                  "Hb8",
+                  15
+                ]
+              ],
+              "score": 37.788083574
+            }
+          },
+          {
+            "id": "Ev6",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Hb12",
+                  46
+                ]
+              ],
+              "score": 50.795636336
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "4.79.1.600.379",
+              "at": [
+                [
+                  "Hb8",
+                  15
+                ]
+              ],
+              "score": 37.462743725
+            }
+          }
+        ]
+      },
+      {
+        "tablet": "R",
+        "n": 321,
+        "tests": [
+          {
+            "id": "Bv12",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Rb6",
+                  11
+                ]
+              ],
+              "score": 59.947046827
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "4.1.630.4.631",
+              "at": [
+                [
+                  "Rb3",
+                  7
+                ]
+              ],
+              "score": 36.116542762
+            }
+          },
+          {
+            "id": "Ev6",
+            "target": {
+              "key": "4.522.700.600.59",
+              "at": [
+                [
+                  "Rb6",
+                  11
+                ]
+              ],
+              "score": 50.795636336
+            },
+            "rank": 1,
+            "ties": 1,
+            "strongestOther": {
+              "key": "48.40.5.600.20",
+              "at": [
+                [
+                  "Rb8",
+                  2
+                ]
+              ],
+              "score": 30.257973934
+            }
+          }
+        ]
+      }
+    ],
+    "simple": [
+      {
+        "omit": "-",
+        "kind": "simple",
+        "n": 84,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 14.119378858
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 9.515915144
+          },
+          {
+            "word": 0,
+            "label": "ka",
+            "score": 8.318740583
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "-",
+        "kind": "compound",
+        "n": 93,
+        "top": [
+          {
+            "word": 36,
+            "label": "W36",
+            "score": 10.688917187
+          },
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 10.218942218
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 9.014525298
+          }
+        ],
+        "iheRank": 3
+      },
+      {
+        "omit": "A",
+        "kind": "simple",
+        "n": 39,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 11.024939233
+          },
+          {
+            "word": 53,
+            "label": "W53",
+            "score": 3.700448604
+          },
+          {
+            "word": 220,
+            "label": "moko",
+            "score": 3.045235447
+          }
+        ],
+        "iheRank": 9
+      },
+      {
+        "omit": "A",
+        "kind": "compound",
+        "n": 58,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 8.184466445
+          },
+          {
+            "word": 635,
+            "label": "kiore",
+            "score": 7.04242355
+          },
+          {
+            "word": 36,
+            "label": "W36",
+            "score": 6.033010949
+          }
+        ],
+        "iheRank": 75
+      },
+      {
+        "omit": "B",
+        "kind": "simple",
+        "n": 67,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 13.780605176
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 7.466621687
+          },
+          {
+            "word": 0,
+            "label": "ka",
+            "score": 7.065772499
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "B",
+        "kind": "compound",
+        "n": 71,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 12.433176729
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 9.916248101
+          },
+          {
+            "word": 40,
+            "label": "manu",
+            "score": 7.464765833
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "C",
+        "kind": "simple",
+        "n": 65,
+        "top": [
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 10.22670491
+          },
+          {
+            "word": 0,
+            "label": "ka",
+            "score": 9.194009401
+          },
+          {
+            "word": 83,
+            "label": "ma",
+            "score": 7.199892918
+          }
+        ],
+        "iheRank": 1
+      },
+      {
+        "omit": "C",
+        "kind": "compound",
+        "n": 81,
+        "top": [
+          {
+            "word": 36,
+            "label": "W36",
+            "score": 11.00692485
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 9.650092595
+          },
+          {
+            "word": 5,
+            "label": "ki",
+            "score": 9.050924332
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "E",
+        "kind": "simple",
+        "n": 81,
+        "top": [
+          {
+            "word": 176,
+            "label": "hokohuki",
+            "score": 12.606591134
+          },
+          {
+            "word": 95,
+            "label": "ihe",
+            "score": 9.646349926
+          },
+          {
+            "word": 0,
+            "label": "ka",
+            "score": 8.449175366
+          }
+        ],
+        "iheRank": 2
+      },
+      {
+        "omit": "E",
+        "kind": "compound",
+        "n": 69,
+        "top": [
+          {
+            "word": 36,
+            "label": "W36",
+            "score": 9.626395858
+          },
+          {
+            "word": 5,
+            "label": "ki",
+            "score": 8.37182468
+          },
+          {
+            "word": 93,
+            "label": "toga",
+            "score": 7.488654152
+          }
+        ],
+        "iheRank": 4
+      }
+    ]
+  }
+]
