@@ -1,0 +1,604 @@
+[
+  {
+    "counts": {
+      "plano_otros": {
+        "acierto": 14,
+        "otro": 189,
+        "incierto": 21,
+        "borde": 3
+      },
+      "grupo_otros": {
+        "acierto": 2,
+        "otro": 85,
+        "incierto": 12,
+        "borde": 1
+      },
+      "plano_62": {
+        "acierto": 1,
+        "otro": 0,
+        "incierto": 0,
+        "borde": 0
+      },
+      "grupo_62": {
+        "acierto": 1,
+        "otro": 0,
+        "incierto": 0,
+        "borde": 0
+      }
+    },
+    "occurrences": [
+      {
+        "type": "plano_62",
+        "id": "Ev3",
+        "i": 17,
+        "g": 12,
+        "prev": 9,
+        "next": [
+          1
+        ],
+        "result": "acierto"
+      },
+      {
+        "type": "grupo_62",
+        "id": "Ev3",
+        "i": 17,
+        "g": 12,
+        "prev": 9,
+        "next": [
+          1
+        ],
+        "result": "acierto"
+      }
+    ],
+    "other407": [
+      {
+        "id": "Bv9",
+        "g": 34,
+        "context": [
+          [
+            493
+          ],
+          [
+            304
+          ],
+          [
+            407,
+            63
+          ],
+          [
+            1
+          ],
+          [
+            607
+          ]
+        ]
+      },
+      {
+        "id": "Er6",
+        "g": 25,
+        "context": [
+          [
+            730
+          ],
+          [
+            450
+          ],
+          [
+            407
+          ],
+          [
+            450
+          ],
+          [
+            608
+          ]
+        ]
+      },
+      {
+        "id": "Er7",
+        "g": 31,
+        "context": [
+          [
+            205
+          ],
+          [
+            697
+          ],
+          [
+            407
+          ],
+          [
+            522
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "Ev4",
+        "g": 40,
+        "context": [
+          [
+            430
+          ],
+          [
+            430
+          ],
+          [
+            407
+          ],
+          [
+            405
+          ],
+          [
+            407
+          ]
+        ]
+      },
+      {
+        "id": "Ev4",
+        "g": 42,
+        "context": [
+          [
+            407
+          ],
+          [
+            405
+          ],
+          [
+            407
+          ]
+        ]
+      }
+    ],
+    "testB": {
+      "izquierda": [
+        {
+          "id": "Qv7",
+          "i": 33,
+          "g": 27,
+          "value": 205,
+          "known": true
+        },
+        {
+          "id": "Pr1",
+          "i": 44,
+          "g": 30,
+          "value": 0,
+          "known": false
+        },
+        {
+          "id": "Pr2",
+          "i": 46,
+          "g": 38,
+          "value": 304,
+          "known": true
+        },
+        {
+          "id": "Pr3",
+          "i": 81,
+          "g": 49,
+          "value": 752,
+          "known": true
+        },
+        {
+          "id": "Hr1",
+          "i": 44,
+          "g": 33,
+          "value": 256,
+          "known": true
+        },
+        {
+          "id": "Hr1",
+          "i": 51,
+          "g": 38,
+          "value": 0,
+          "known": false
+        },
+        {
+          "id": "Hr2",
+          "i": 55,
+          "g": 45,
+          "value": 300,
+          "known": true
+        },
+        {
+          "id": "Cb5",
+          "i": 33,
+          "g": 21,
+          "value": 523,
+          "known": true
+        },
+        {
+          "id": "Cb8",
+          "i": 35,
+          "g": 29,
+          "value": 755,
+          "known": true
+        },
+        {
+          "id": "Gv3",
+          "i": 33,
+          "g": 24,
+          "value": 430,
+          "known": true
+        },
+        {
+          "id": "Db3",
+          "i": 6,
+          "g": 4,
+          "value": 1,
+          "known": true
+        },
+        {
+          "id": "Sa6",
+          "i": 18,
+          "g": 9,
+          "value": 3,
+          "known": true
+        },
+        {
+          "id": "Na4",
+          "i": 37,
+          "g": 23,
+          "value": 0,
+          "known": false
+        },
+        {
+          "id": "Ia10",
+          "i": 15,
+          "g": 9,
+          "value": 70,
+          "known": true
+        },
+        {
+          "id": "Ia14",
+          "i": 124,
+          "g": 86,
+          "value": 596,
+          "known": true
+        },
+        {
+          "id": "Ia13",
+          "i": 192,
+          "g": 132,
+          "value": 76,
+          "known": true
+        }
+      ],
+      "derecha": [],
+      "ambos": []
+    }
+  },
+  {
+    "counts": {
+      "plano_otros": {
+        "acierto": 13,
+        "otro": 204,
+        "incierto": 18,
+        "borde": 3
+      },
+      "grupo_otros": {
+        "acierto": 2,
+        "otro": 92,
+        "incierto": 7,
+        "borde": 0
+      },
+      "plano_62": {
+        "acierto": 1,
+        "otro": 1,
+        "incierto": 0,
+        "borde": 0
+      },
+      "grupo_62": {
+        "acierto": 1,
+        "otro": 1,
+        "incierto": 0,
+        "borde": 0
+      }
+    },
+    "occurrences": [
+      {
+        "type": "plano_62",
+        "id": "Eb3",
+        "i": 17,
+        "g": 13,
+        "prev": 0,
+        "next": [
+          1
+        ],
+        "result": "acierto"
+      },
+      {
+        "type": "grupo_62",
+        "id": "Eb3",
+        "i": 17,
+        "g": 13,
+        "prev": 0,
+        "next": [
+          1
+        ],
+        "result": "acierto"
+      },
+      {
+        "type": "plano_62",
+        "id": "Sb3",
+        "i": 41,
+        "g": 29,
+        "prev": 1,
+        "next": [
+          302
+        ],
+        "result": "otro"
+      },
+      {
+        "type": "grupo_62",
+        "id": "Sb3",
+        "i": 41,
+        "g": 29,
+        "prev": 1,
+        "next": [
+          302,
+          3
+        ],
+        "result": "otro"
+      }
+    ],
+    "other407": [
+      {
+        "id": "Bb9",
+        "g": 33,
+        "context": [
+          [
+            493
+          ],
+          [
+            304
+          ],
+          [
+            407,
+            63
+          ],
+          [
+            1
+          ],
+          [
+            607
+          ]
+        ]
+      },
+      {
+        "id": "Ea6",
+        "g": 26,
+        "context": [
+          [
+            730
+          ],
+          [
+            450
+          ],
+          [
+            407
+          ],
+          [
+            450
+          ],
+          [
+            608
+          ]
+        ]
+      },
+      {
+        "id": "Ea7",
+        "g": 30,
+        "context": [
+          [
+            205
+          ],
+          [
+            697
+          ],
+          [
+            407
+          ],
+          [
+            522
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "Eb4",
+        "g": 41,
+        "context": [
+          [
+            430
+          ],
+          [
+            430
+          ],
+          [
+            407
+          ],
+          [
+            405
+          ],
+          [
+            407
+          ]
+        ]
+      },
+      {
+        "id": "Eb4",
+        "g": 43,
+        "context": [
+          [
+            407
+          ],
+          [
+            405
+          ],
+          [
+            407
+          ]
+        ]
+      },
+      {
+        "id": "Oa6",
+        "g": 11,
+        "context": [
+          [
+            739
+          ],
+          [
+            430
+          ],
+          [
+            407
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ],
+    "testB": {
+      "izquierda": [
+        {
+          "id": "Cb5",
+          "i": 33,
+          "g": 21,
+          "value": 523,
+          "known": true
+        },
+        {
+          "id": "Cb8",
+          "i": 35,
+          "g": 29,
+          "value": 755,
+          "known": true
+        },
+        {
+          "id": "Ia2",
+          "i": 15,
+          "g": 9,
+          "value": 70,
+          "known": true
+        },
+        {
+          "id": "Ia12",
+          "i": 123,
+          "g": 86,
+          "value": 596,
+          "known": true
+        },
+        {
+          "id": "Ia13",
+          "i": 189,
+          "g": 131,
+          "value": 76,
+          "known": true
+        },
+        {
+          "id": "Tb10",
+          "i": 11,
+          "g": 8,
+          "value": 48,
+          "known": true
+        },
+        {
+          "id": "Db4",
+          "i": 6,
+          "g": 4,
+          "value": 1,
+          "known": true
+        },
+        {
+          "id": "Gb3",
+          "i": 33,
+          "g": 24,
+          "value": 430,
+          "known": true
+        },
+        {
+          "id": "Ha1",
+          "i": 44,
+          "g": 31,
+          "value": 256,
+          "known": true
+        },
+        {
+          "id": "Ha1",
+          "i": 51,
+          "g": 36,
+          "value": 44,
+          "known": true
+        },
+        {
+          "id": "Ha2",
+          "i": 55,
+          "g": 42,
+          "value": 300,
+          "known": true
+        },
+        {
+          "id": "Oa8",
+          "i": 11,
+          "g": 9,
+          "value": 0,
+          "known": false
+        },
+        {
+          "id": "Oa9",
+          "i": 4,
+          "g": 3,
+          "value": 6,
+          "known": true
+        },
+        {
+          "id": "Pa1",
+          "i": 44,
+          "g": 30,
+          "value": 254,
+          "known": true
+        },
+        {
+          "id": "Pa2",
+          "i": 46,
+          "g": 37,
+          "value": 304,
+          "known": true
+        },
+        {
+          "id": "Pa3",
+          "i": 81,
+          "g": 47,
+          "value": 752,
+          "known": true
+        },
+        {
+          "id": "Qb7",
+          "i": 33,
+          "g": 28,
+          "value": 205,
+          "known": true
+        },
+        {
+          "id": "Sb7",
+          "i": 19,
+          "g": 10,
+          "value": 3,
+          "known": true
+        }
+      ],
+      "derecha": [],
+      "ambos": []
+    }
+  }
+]
