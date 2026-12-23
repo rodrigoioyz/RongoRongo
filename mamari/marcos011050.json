@@ -1,0 +1,378 @@
+[
+  {
+    "oral": false,
+    "r": 2,
+    "editions": [
+      {
+        "oral": false,
+        "r": 2,
+        "lines": 161,
+        "counts": {
+          "11": 78,
+          "50": 93
+        },
+        "eligible": {
+          "11": 60,
+          "50": 73
+        },
+        "repeated": {
+          "11": {
+            "distinct": 55,
+            "again": 4,
+            "across": 0
+          },
+          "50": {
+            "distinct": 66,
+            "again": 7,
+            "across": 0
+          }
+        },
+        "shared": [],
+        "qualified": []
+      },
+      {
+        "oral": false,
+        "r": 2,
+        "lines": 255,
+        "counts": {
+          "11": 89,
+          "50": 102
+        },
+        "eligible": {
+          "11": 74,
+          "50": 75
+        },
+        "repeated": {
+          "11": {
+            "distinct": 69,
+            "again": 3,
+            "across": 0
+          },
+          "50": {
+            "distinct": 65,
+            "again": 10,
+            "across": 0
+          }
+        },
+        "shared": [],
+        "qualified": []
+      }
+    ],
+    "common": []
+  },
+  {
+    "oral": false,
+    "r": 1,
+    "editions": [
+      {
+        "oral": false,
+        "r": 1,
+        "lines": 161,
+        "counts": {
+          "11": 78,
+          "50": 93
+        },
+        "eligible": {
+          "11": 69,
+          "50": 78
+        },
+        "repeated": {
+          "11": {
+            "distinct": 55,
+            "again": 9,
+            "across": 0
+          },
+          "50": {
+            "distinct": 63,
+            "again": 10,
+            "across": 0
+          }
+        },
+        "shared": [
+          {
+            "key": "001 _ 001",
+            "same": false,
+            "bothFree": false,
+            "across": false,
+            "locations": [
+              {
+                "id": "Pr9",
+                "G": 30,
+                "i": 39,
+                "v": 50,
+                "cuts": "11",
+                "free": true,
+                "family": "HPQ"
+              },
+              {
+                "id": "Hr10",
+                "G": 16,
+                "i": 21,
+                "v": 50,
+                "cuts": "11",
+                "free": true,
+                "family": "HPQ"
+              },
+              {
+                "id": "Sb4",
+                "G": 51,
+                "i": 72,
+                "v": 11,
+                "cuts": "01",
+                "free": false,
+                "family": "S"
+              }
+            ]
+          }
+        ],
+        "qualified": []
+      },
+      {
+        "oral": false,
+        "r": 1,
+        "lines": 255,
+        "counts": {
+          "11": 89,
+          "50": 102
+        },
+        "eligible": {
+          "11": 80,
+          "50": 85
+        },
+        "repeated": {
+          "11": {
+            "distinct": 64,
+            "again": 10,
+            "across": 1
+          },
+          "50": {
+            "distinct": 66,
+            "again": 13,
+            "across": 0
+          }
+        },
+        "shared": [
+          {
+            "key": "001 _ 001",
+            "same": false,
+            "bothFree": false,
+            "across": false,
+            "locations": [
+              {
+                "id": "Ha10",
+                "G": 16,
+                "i": 21,
+                "v": 50,
+                "cuts": "11",
+                "free": true,
+                "family": "HPQ"
+              },
+              {
+                "id": "Pa9",
+                "G": 28,
+                "i": 39,
+                "v": 50,
+                "cuts": "11",
+                "free": true,
+                "family": "HPQ"
+              },
+              {
+                "id": "Sa4",
+                "G": 49,
+                "i": 72,
+                "v": 11,
+                "cuts": "01",
+                "free": false,
+                "family": "S"
+              }
+            ]
+          }
+        ],
+        "qualified": []
+      }
+    ],
+    "common": []
+  },
+  {
+    "oral": true,
+    "r": 2,
+    "editions": [
+      {
+        "oral": true,
+        "r": 2,
+        "lines": 83,
+        "counts": {
+          "11": 29,
+          "50": 47
+        },
+        "eligible": {
+          "11": 27,
+          "50": 39
+        },
+        "repeated": {
+          "11": {
+            "distinct": 27,
+            "again": 0,
+            "across": 0
+          },
+          "50": {
+            "distinct": 38,
+            "again": 1,
+            "across": 0
+          }
+        },
+        "shared": [],
+        "qualified": []
+      },
+      {
+        "oral": true,
+        "r": 2,
+        "lines": 83,
+        "counts": {
+          "11": 28,
+          "50": 47
+        },
+        "eligible": {
+          "11": 26,
+          "50": 38
+        },
+        "repeated": {
+          "11": {
+            "distinct": 26,
+            "again": 0,
+            "across": 0
+          },
+          "50": {
+            "distinct": 37,
+            "again": 1,
+            "across": 0
+          }
+        },
+        "shared": [],
+        "qualified": []
+      }
+    ],
+    "common": []
+  },
+  {
+    "oral": true,
+    "r": 1,
+    "editions": [
+      {
+        "oral": true,
+        "r": 1,
+        "lines": 83,
+        "counts": {
+          "11": 29,
+          "50": 47
+        },
+        "eligible": {
+          "11": 28,
+          "50": 44
+        },
+        "repeated": {
+          "11": {
+            "distinct": 28,
+            "again": 0,
+            "across": 0
+          },
+          "50": {
+            "distinct": 37,
+            "again": 5,
+            "across": 2
+          }
+        },
+        "shared": [
+          {
+            "key": "380 _ 002",
+            "same": true,
+            "bothFree": false,
+            "across": true,
+            "locations": [
+              {
+                "id": "Aa8",
+                "G": 55,
+                "i": 78,
+                "v": 50,
+                "cuts": "01",
+                "free": false,
+                "family": "A"
+              },
+              {
+                "id": "Ca1",
+                "G": 20,
+                "i": 28,
+                "v": 11,
+                "cuts": "01",
+                "free": false,
+                "family": "C"
+              }
+            ]
+          }
+        ],
+        "qualified": [
+          "380 _ 002|01"
+        ]
+      },
+      {
+        "oral": true,
+        "r": 1,
+        "lines": 83,
+        "counts": {
+          "11": 28,
+          "50": 47
+        },
+        "eligible": {
+          "11": 27,
+          "50": 43
+        },
+        "repeated": {
+          "11": {
+            "distinct": 27,
+            "again": 0,
+            "across": 0
+          },
+          "50": {
+            "distinct": 36,
+            "again": 5,
+            "across": 2
+          }
+        },
+        "shared": [
+          {
+            "key": "380 _ 002",
+            "same": true,
+            "bothFree": false,
+            "across": true,
+            "locations": [
+              {
+                "id": "Aa8",
+                "G": 52,
+                "i": 78,
+                "v": 50,
+                "cuts": "01",
+                "free": false,
+                "family": "A"
+              },
+              {
+                "id": "Ca1",
+                "G": 19,
+                "i": 28,
+                "v": 11,
+                "cuts": "01",
+                "free": false,
+                "family": "C"
+              }
+            ]
+          }
+        ],
+        "qualified": [
+          "380 _ 002|01"
+        ]
+      }
+    ],
+    "common": [
+      "380 _ 002|01"
+    ]
+  }
+]
