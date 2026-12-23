@@ -82,4 +82,5 @@ function sensitivity(lines){
  }
  return rows
 }
-console.log(JSON.stringify([D1,D2].map((d,i)=>({comparison:compare(d,editions[i]),simple:sensitivity(editions[i])})),null,2))
+module.exports={D1,D2,editions,weights,readable,flatten}
+if(require.main===module)console.log(JSON.stringify([D1,D2].map((d,i)=>({comparison:compare(d,editions[i]),simple:sensitivity(editions[i])})),null,2))
