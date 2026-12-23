@@ -1,0 +1,456 @@
+[
+  {
+    "graphic": [
+      {
+        "id": "Pv8",
+        "G": 32,
+        "context": [
+          [
+            4,
+            64
+          ],
+          [
+            737,
+            52
+          ],
+          [
+            464
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Hv5",
+        "G": 9,
+        "context": [
+          [
+            0
+          ],
+          [
+            737,
+            1
+          ],
+          [
+            90
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Hv6",
+        "G": 52,
+        "context": [
+          [
+            4,
+            64
+          ],
+          [
+            737,
+            0
+          ],
+          [
+            464
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Aa4",
+        "G": 29,
+        "context": [
+          [
+            507
+          ],
+          [
+            737
+          ],
+          [
+            599
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Aa5",
+        "G": 75,
+        "context": [
+          [
+            60
+          ],
+          [
+            527
+          ],
+          [
+            8
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Aa8",
+        "G": 36,
+        "context": [
+          [
+            25,
+            9,
+            5
+          ],
+          [
+            10,
+            7,
+            734
+          ],
+          [
+            11
+          ]
+        ],
+        "variant": true
+      },
+      {
+        "id": "Ab7",
+        "G": 83,
+        "context": [
+          [
+            60
+          ],
+          [
+            527
+          ],
+          [
+            0
+          ]
+        ],
+        "variant": false
+      }
+    ],
+    "voice": [
+      {
+        "id": "Ab7",
+        "G": 83,
+        "context": [
+          [
+            60
+          ],
+          [
+            527
+          ],
+          [
+            0
+          ]
+        ],
+        "variant": false,
+        "W": 93,
+        "rereOffset": -63,
+        "subject": [
+          79,
+          95
+        ],
+        "joint": []
+      },
+      {
+        "id": "Aa4",
+        "G": 29,
+        "context": [
+          [
+            507
+          ],
+          [
+            737
+          ],
+          [
+            599
+          ]
+        ],
+        "variant": false,
+        "W": 33,
+        "rereOffset": -1,
+        "subject": [],
+        "joint": []
+      },
+      {
+        "id": "Aa5",
+        "G": 75,
+        "context": [
+          [
+            60
+          ],
+          [
+            527
+          ],
+          [
+            8
+          ]
+        ],
+        "variant": false,
+        "W": 82,
+        "rereOffset": -1,
+        "subject": [
+          79
+        ],
+        "joint": []
+      },
+      {
+        "id": "Aa8",
+        "G": 36,
+        "context": [
+          [
+            25,
+            9,
+            5
+          ],
+          [
+            10,
+            7,
+            734
+          ],
+          [
+            11
+          ]
+        ],
+        "variant": true,
+        "W": 44,
+        "rereOffset": 1,
+        "subject": [],
+        "joint": []
+      }
+    ],
+    "totals": [
+      {
+        "expand": false,
+        "n": 3,
+        "near": 2,
+        "joint": 0
+      },
+      {
+        "expand": true,
+        "n": 4,
+        "near": 3,
+        "joint": 0
+      }
+    ]
+  },
+  {
+    "graphic": [
+      {
+        "id": "Aa4",
+        "G": 29,
+        "context": [
+          [
+            507
+          ],
+          [
+            737
+          ],
+          [
+            599
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Aa5",
+        "G": 72,
+        "context": [
+          [
+            60
+          ],
+          [
+            527
+          ],
+          [
+            8
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Aa8",
+        "G": 35,
+        "context": [
+          [
+            25,
+            9,
+            5
+          ],
+          [
+            10,
+            7,
+            734
+          ],
+          [
+            11
+          ]
+        ],
+        "variant": true
+      },
+      {
+        "id": "Ab7",
+        "G": 84,
+        "context": [
+          [
+            60
+          ],
+          [
+            527
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Hb5",
+        "G": 9,
+        "context": [
+          [
+            0
+          ],
+          [
+            737,
+            1
+          ],
+          [
+            90
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Hb6",
+        "G": 53,
+        "context": [
+          [
+            4,
+            64
+          ],
+          [
+            737,
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "variant": false
+      },
+      {
+        "id": "Pb8",
+        "G": 32,
+        "context": [
+          [
+            4,
+            64
+          ],
+          [
+            737,
+            52
+          ],
+          [
+            464
+          ]
+        ],
+        "variant": false
+      }
+    ],
+    "voice": [
+      {
+        "id": "Ab7",
+        "G": 84,
+        "context": [
+          [
+            60
+          ],
+          [
+            527
+          ]
+        ],
+        "variant": false,
+        "W": 95,
+        "rereOffset": -65,
+        "subject": [
+          79,
+          95
+        ],
+        "joint": []
+      },
+      {
+        "id": "Aa4",
+        "G": 29,
+        "context": [
+          [
+            507
+          ],
+          [
+            737
+          ],
+          [
+            599
+          ]
+        ],
+        "variant": false,
+        "W": 33,
+        "rereOffset": -1,
+        "subject": [],
+        "joint": []
+      },
+      {
+        "id": "Aa5",
+        "G": 72,
+        "context": [
+          [
+            60
+          ],
+          [
+            527
+          ],
+          [
+            8
+          ]
+        ],
+        "variant": false,
+        "W": 82,
+        "rereOffset": -1,
+        "subject": [
+          79
+        ],
+        "joint": []
+      },
+      {
+        "id": "Aa8",
+        "G": 35,
+        "context": [
+          [
+            25,
+            9,
+            5
+          ],
+          [
+            10,
+            7,
+            734
+          ],
+          [
+            11
+          ]
+        ],
+        "variant": true,
+        "W": 43,
+        "rereOffset": 2,
+        "subject": [],
+        "joint": []
+      }
+    ],
+    "totals": [
+      {
+        "expand": false,
+        "n": 3,
+        "near": 2,
+        "joint": 0
+      },
+      {
+        "expand": true,
+        "n": 4,
+        "near": 2,
+        "joint": 0
+      }
+    ]
+  }
+]
