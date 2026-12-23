@@ -1,0 +1,1638 @@
+[
+ {
+  "lines": 244,
+  "frames": [
+   {
+    "id": "Pr3",
+    "source": "HP",
+    "position": 14,
+    "group": 11,
+    "v": 307,
+    "hit": true
+   },
+   {
+    "id": "Hr3",
+    "source": "HP",
+    "position": 27,
+    "group": 18,
+    "v": 607,
+    "hit": true
+   }
+  ],
+  "continuations": [
+   {
+    "id": "Pr3",
+    "source": "HP",
+    "position": 9,
+    "group": 8,
+    "v": 65,
+    "middle": 307,
+    "w": [
+     62,
+     6,
+     1,
+     62,
+     6,
+     1,
+     62,
+     6,
+     1
+    ],
+    "result": "=========",
+    "pass": true
+   },
+   {
+    "id": "Hr3",
+    "source": "HP",
+    "position": 22,
+    "group": 15,
+    "v": 65,
+    "middle": 607,
+    "w": [
+     62,
+     6,
+     1,
+     62,
+     6,
+     1,
+     62,
+     6,
+     0
+    ],
+    "result": "========?",
+    "pass": null
+   }
+  ],
+  "triples": [
+   {
+    "id": "Qr3",
+    "source": "Q",
+    "position": 8,
+    "group": 6,
+    "v": 62,
+    "previous": 407,
+    "hit": false,
+    "cuts": "1011011011"
+   },
+   {
+    "id": "Pr3",
+    "source": "HP",
+    "position": 15,
+    "group": 12,
+    "v": 62,
+    "previous": 307,
+    "hit": true,
+    "cuts": "1011011011"
+   }
+  ],
+  "other": [
+   [
+    "Hr3",
+    27,
+    "Pr3",
+    14,
+    "4 22 62 6"
+   ]
+  ],
+  "figures": [
+   {
+    "id": "Qr8",
+    "source": "Q",
+    "position": 52,
+    "group": 41,
+    "v": 607,
+    "frame": "57 1 74 34",
+    "compound": [
+     607,
+     74
+    ]
+   },
+   {
+    "id": "Qv1",
+    "source": "Q",
+    "position": 44,
+    "group": 39,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Qv3",
+    "source": "Q",
+    "position": 39,
+    "group": 34,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     74
+    ]
+   },
+   {
+    "id": "Pr3",
+    "source": "HP",
+    "position": 14,
+    "group": 11,
+    "v": 307,
+    "frame": "4 22 62 6",
+    "compound": [
+     307
+    ]
+   },
+   {
+    "id": "Pv4",
+    "source": "HP",
+    "position": 14,
+    "group": 10,
+    "v": 607,
+    "frame": "308 34 6 78",
+    "compound": [
+     607,
+     6,
+     78
+    ]
+   },
+   {
+    "id": "Hr3",
+    "source": "HP",
+    "position": 27,
+    "group": 18,
+    "v": 607,
+    "frame": "4 22 62 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Hr8",
+    "source": "HP",
+    "position": 24,
+    "group": 18,
+    "v": 607,
+    "frame": "16 70 62 607",
+    "compound": [
+     607,
+     62
+    ]
+   },
+   {
+    "id": "Hr8",
+    "source": "HP",
+    "position": 26,
+    "group": 19,
+    "v": 607,
+    "frame": "607 62 522 2",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Hr9",
+    "source": "HP",
+    "position": 2,
+    "group": 2,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     7
+    ]
+   },
+   {
+    "id": "Hv5",
+    "source": "HP",
+    "position": 10,
+    "group": 6,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     1,
+     607
+    ]
+   },
+   {
+    "id": "Hv11",
+    "source": "HP",
+    "position": 42,
+    "group": 33,
+    "v": 607,
+    "frame": "22 22 607 1",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Hv11",
+    "source": "HP",
+    "position": 43,
+    "group": 34,
+    "v": 607,
+    "frame": "22 607 1 605",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Aa2",
+    "source": "other",
+    "position": 109,
+    "group": 87,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Aa3",
+    "source": "other",
+    "position": 73,
+    "group": 55,
+    "v": 607,
+    "frame": "144 755 201 605",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 39,
+    "group": 27,
+    "v": 607,
+    "frame": "1 9 1 6",
+    "compound": [
+     9,
+     607
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 57,
+    "group": 39,
+    "v": 607,
+    "frame": "1 9 71 607",
+    "compound": [
+     607,
+     71
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 59,
+    "group": 40,
+    "v": 607,
+    "frame": "607 71 306 711",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 71,
+    "group": 49,
+    "v": 607,
+    "frame": "9 5 5 305",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 103,
+    "group": 76,
+    "v": 607,
+    "frame": "1 9 306 711",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab8",
+    "source": "other",
+    "position": 18,
+    "group": 14,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     71,
+     544
+    ]
+   },
+   {
+    "id": "Ca13",
+    "source": "other",
+    "position": 11,
+    "group": 7,
+    "v": 607,
+    "frame": "3 206 486 108",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb3",
+    "source": "other",
+    "position": 22,
+    "group": 14,
+    "v": 607,
+    "frame": "380 1 255 380",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb3",
+    "source": "other",
+    "position": 36,
+    "group": 22,
+    "v": 607,
+    "frame": "380 1 1 607",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb3",
+    "source": "other",
+    "position": 38,
+    "group": 23,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     1,
+     607
+    ]
+   },
+   {
+    "id": "Cb4",
+    "source": "other",
+    "position": 1,
+    "group": 1,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb7",
+    "source": "other",
+    "position": 5,
+    "group": 4,
+    "v": 607,
+    "frame": "66 4 66 760",
+    "compound": [
+     4,
+     607
+    ]
+   },
+   {
+    "id": "Br5",
+    "source": "other",
+    "position": 35,
+    "group": 28,
+    "v": 607,
+    "frame": "6 2 63 730",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Br8",
+    "source": "other",
+    "position": 58,
+    "group": 44,
+    "v": 607,
+    "frame": "462 760 164 300",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Br9",
+    "source": "other",
+    "position": 23,
+    "group": 19,
+    "v": 307,
+    "frame": "6 74 66 22",
+    "compound": [
+     307
+    ]
+   },
+   {
+    "id": "Bv1",
+    "source": "other",
+    "position": 2,
+    "group": 2,
+    "v": 307,
+    "frame": null,
+    "compound": [
+     307,
+     3
+    ]
+   },
+   {
+    "id": "Bv1",
+    "source": "other",
+    "position": 9,
+    "group": 7,
+    "v": 607,
+    "frame": "700 8 306 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Bv3",
+    "source": "other",
+    "position": 20,
+    "group": 17,
+    "v": 307,
+    "frame": "6 74 66 22",
+    "compound": [
+     307
+    ]
+   },
+   {
+    "id": "Bv7",
+    "source": "other",
+    "position": 48,
+    "group": 35,
+    "v": 607,
+    "frame": "45 610 385 65",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Bv9",
+    "source": "other",
+    "position": 46,
+    "group": 36,
+    "v": 607,
+    "frame": "63 1 65 22",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Gr6",
+    "source": "other",
+    "position": 23,
+    "group": 14,
+    "v": 607,
+    "frame": "90 1 371 380",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Gv1",
+    "source": "other",
+    "position": 5,
+    "group": 4,
+    "v": 607,
+    "frame": "187 186 700 76",
+    "compound": [
+     607,
+     -700,
+     76
+    ]
+   },
+   {
+    "id": "Gv1",
+    "source": "other",
+    "position": 26,
+    "group": 13,
+    "v": 607,
+    "frame": "6 33 6 76",
+    "compound": [
+     607,
+     6,
+     76
+    ]
+   },
+   {
+    "id": "Ra4",
+    "source": "other",
+    "position": 5,
+    "group": 3,
+    "v": 607,
+    "frame": "5 1 1 8",
+    "compound": [
+     1,
+     607
+    ]
+   },
+   {
+    "id": "Ra5",
+    "source": "other",
+    "position": 26,
+    "group": 22,
+    "v": 607,
+    "frame": "3 44 55 22",
+    "compound": [
+     44,
+     607
+    ]
+   },
+   {
+    "id": "Ev4",
+    "source": "other",
+    "position": 28,
+    "group": 22,
+    "v": 607,
+    "frame": "380 1 607 650",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ev4",
+    "source": "other",
+    "position": 29,
+    "group": 23,
+    "v": 607,
+    "frame": "1 607 650 380",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Da7",
+    "source": "other",
+    "position": 13,
+    "group": 10,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     0
+    ]
+   },
+   {
+    "id": "Sa1",
+    "source": "other",
+    "position": 35,
+    "group": 26,
+    "v": 607,
+    "frame": "1 631 89 96",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa5",
+    "source": "other",
+    "position": 12,
+    "group": 11,
+    "v": 607,
+    "frame": "739 68 68 607",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa5",
+    "source": "other",
+    "position": 14,
+    "group": 13,
+    "v": 607,
+    "frame": "607 68 68 354",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa6",
+    "source": "other",
+    "position": 3,
+    "group": 2,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb3",
+    "source": "other",
+    "position": 8,
+    "group": 8,
+    "v": 607,
+    "frame": "600 22 30 607",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb3",
+    "source": "other",
+    "position": 10,
+    "group": 10,
+    "v": 607,
+    "frame": "607 30 1 60",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb3",
+    "source": "other",
+    "position": 16,
+    "group": 15,
+    "v": 607,
+    "frame": "606 66 117 1",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb7",
+    "source": "other",
+    "position": 11,
+    "group": 8,
+    "v": 607,
+    "frame": "69 5 1 49",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb7",
+    "source": "other",
+    "position": 25,
+    "group": 20,
+    "v": 607,
+    "frame": "400 400 1 49",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb8",
+    "source": "other",
+    "position": 9,
+    "group": 6,
+    "v": 607,
+    "frame": "36 5 739 607",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb8",
+    "source": "other",
+    "position": 11,
+    "group": 8,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Kv3",
+    "source": "other",
+    "position": 3,
+    "group": 3,
+    "v": 607,
+    "frame": "90 1 376 53",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Na4",
+    "source": "other",
+    "position": 24,
+    "group": 16,
+    "v": 607,
+    "frame": "1 52 9 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Na4",
+    "source": "other",
+    "position": 27,
+    "group": 18,
+    "v": 607,
+    "frame": "9 6 9 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ia08",
+    "source": "other",
+    "position": 109,
+    "group": 77,
+    "v": 607,
+    "frame": "90 76 755 76",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ia08",
+    "source": "other",
+    "position": 113,
+    "group": 79,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ia07",
+    "source": "other",
+    "position": 141,
+    "group": 100,
+    "v": 607,
+    "frame": "90 76 73 490",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ia06",
+    "source": "other",
+    "position": 143,
+    "group": 98,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     0
+    ]
+   },
+   {
+    "id": "Ia12",
+    "source": "other",
+    "position": 67,
+    "group": 47,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   }
+  ]
+ },
+ {
+  "lines": 338,
+  "frames": [
+   {
+    "id": "Ha3",
+    "source": "HP",
+    "position": 27,
+    "group": 18,
+    "v": 607,
+    "hit": true
+   },
+   {
+    "id": "Pa3",
+    "source": "HP",
+    "position": 14,
+    "group": 11,
+    "v": 307,
+    "hit": true
+   }
+  ],
+  "continuations": [
+   {
+    "id": "Ha3",
+    "source": "HP",
+    "position": 22,
+    "group": 15,
+    "v": 65,
+    "middle": 607,
+    "w": [
+     62,
+     6,
+     1,
+     62,
+     6,
+     1,
+     62,
+     6,
+     1
+    ],
+    "result": "=========",
+    "pass": true
+   },
+   {
+    "id": "Pa3",
+    "source": "HP",
+    "position": 9,
+    "group": 8,
+    "v": 65,
+    "middle": 307,
+    "w": [
+     62,
+     6,
+     1,
+     62,
+     6,
+     1,
+     62,
+     6,
+     1
+    ],
+    "result": "=========",
+    "pass": true
+   }
+  ],
+  "triples": [
+   {
+    "id": "Ha3",
+    "source": "HP",
+    "position": 28,
+    "group": 19,
+    "v": 62,
+    "previous": 607,
+    "hit": true,
+    "cuts": "1011011011"
+   },
+   {
+    "id": "Pa3",
+    "source": "HP",
+    "position": 15,
+    "group": 12,
+    "v": 62,
+    "previous": 307,
+    "hit": true,
+    "cuts": "1011011011"
+   },
+   {
+    "id": "Qa3",
+    "source": "Q",
+    "position": 8,
+    "group": 6,
+    "v": 62,
+    "previous": 407,
+    "hit": false,
+    "cuts": "1011011011"
+   }
+  ],
+  "other": [
+   [
+    "Ha3",
+    27,
+    "Pa3",
+    14,
+    "4 22 62 6"
+   ]
+  ],
+  "figures": [
+   {
+    "id": "Aa2",
+    "source": "other",
+    "position": 108,
+    "group": 87,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Aa3",
+    "source": "other",
+    "position": 73,
+    "group": 55,
+    "v": 607,
+    "frame": "144 755 201 605",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 39,
+    "group": 29,
+    "v": 607,
+    "frame": "1 9 1 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 57,
+    "group": 42,
+    "v": 607,
+    "frame": "1 9 71 607",
+    "compound": [
+     607,
+     71
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 59,
+    "group": 43,
+    "v": 607,
+    "frame": "607 71 306 711",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 71,
+    "group": 52,
+    "v": 607,
+    "frame": "9 5 5 305",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab1",
+    "source": "other",
+    "position": 103,
+    "group": 79,
+    "v": 607,
+    "frame": "1 9 306 711",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ab8",
+    "source": "other",
+    "position": 19,
+    "group": 14,
+    "v": 607,
+    "frame": "8 400 71 544",
+    "compound": [
+     607,
+     71,
+     544
+    ]
+   },
+   {
+    "id": "Ca13",
+    "source": "other",
+    "position": 11,
+    "group": 7,
+    "v": 607,
+    "frame": "3 206 486 108",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb3",
+    "source": "other",
+    "position": 22,
+    "group": 14,
+    "v": 607,
+    "frame": "380 1 255 380",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb3",
+    "source": "other",
+    "position": 36,
+    "group": 22,
+    "v": 607,
+    "frame": "380 1 1 607",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb3",
+    "source": "other",
+    "position": 38,
+    "group": 24,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb4",
+    "source": "other",
+    "position": 1,
+    "group": 1,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Cb7",
+    "source": "other",
+    "position": 5,
+    "group": 4,
+    "v": 607,
+    "frame": "66 4 66 760",
+    "compound": [
+     4,
+     607
+    ]
+   },
+   {
+    "id": "Ia4",
+    "source": "other",
+    "position": 109,
+    "group": 76,
+    "v": 607,
+    "frame": "21 76 755 76",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ia4",
+    "source": "other",
+    "position": 113,
+    "group": 78,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ia5",
+    "source": "other",
+    "position": 140,
+    "group": 100,
+    "v": 607,
+    "frame": "90 76 490 73",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ia6",
+    "source": "other",
+    "position": 143,
+    "group": 91,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     0
+    ]
+   },
+   {
+    "id": "Ia14",
+    "source": "other",
+    "position": 66,
+    "group": 48,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ba5",
+    "source": "other",
+    "position": 35,
+    "group": 28,
+    "v": 607,
+    "frame": "6 2 63 730",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ba8",
+    "source": "other",
+    "position": 58,
+    "group": 44,
+    "v": 607,
+    "frame": "462 760 164 300",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ba9",
+    "source": "other",
+    "position": 23,
+    "group": 19,
+    "v": 307,
+    "frame": "6 74 66 22",
+    "compound": [
+     307
+    ]
+   },
+   {
+    "id": "Bb1",
+    "source": "other",
+    "position": 2,
+    "group": 2,
+    "v": 307,
+    "frame": null,
+    "compound": [
+     307,
+     3
+    ]
+   },
+   {
+    "id": "Bb1",
+    "source": "other",
+    "position": 9,
+    "group": 7,
+    "v": 607,
+    "frame": "700 8 306 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Bb3",
+    "source": "other",
+    "position": 20,
+    "group": 15,
+    "v": 307,
+    "frame": "6 74 66 22",
+    "compound": [
+     307
+    ]
+   },
+   {
+    "id": "Bb7",
+    "source": "other",
+    "position": 48,
+    "group": 35,
+    "v": 607,
+    "frame": "45 610 385 65",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Bb9",
+    "source": "other",
+    "position": 46,
+    "group": 35,
+    "v": 607,
+    "frame": "63 1 65 22",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Da7",
+    "source": "other",
+    "position": 13,
+    "group": 11,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     0
+    ]
+   },
+   {
+    "id": "Eb4",
+    "source": "other",
+    "position": 28,
+    "group": 22,
+    "v": 607,
+    "frame": "380 1 607 650",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Eb4",
+    "source": "other",
+    "position": 29,
+    "group": 23,
+    "v": 607,
+    "frame": "1 607 650 380",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ga6",
+    "source": "other",
+    "position": 23,
+    "group": 14,
+    "v": 607,
+    "frame": "90 1 371 380",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Gb1",
+    "source": "other",
+    "position": 5,
+    "group": 4,
+    "v": 607,
+    "frame": "187 186 700 76",
+    "compound": [
+     607,
+     700,
+     76
+    ]
+   },
+   {
+    "id": "Gb1",
+    "source": "other",
+    "position": 27,
+    "group": 12,
+    "v": 607,
+    "frame": "6 33 6 76",
+    "compound": [
+     607,
+     6,
+     76
+    ]
+   },
+   {
+    "id": "Ha3",
+    "source": "HP",
+    "position": 27,
+    "group": 18,
+    "v": 607,
+    "frame": "4 22 62 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ha8",
+    "source": "HP",
+    "position": 24,
+    "group": 18,
+    "v": 607,
+    "frame": "16 70 62 607",
+    "compound": [
+     607,
+     62
+    ]
+   },
+   {
+    "id": "Ha8",
+    "source": "HP",
+    "position": 26,
+    "group": 19,
+    "v": 607,
+    "frame": "607 62 522 2",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Ha9",
+    "source": "HP",
+    "position": 2,
+    "group": 2,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Hb5",
+    "source": "HP",
+    "position": 10,
+    "group": 6,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     1,
+     607
+    ]
+   },
+   {
+    "id": "Hb11",
+    "source": "HP",
+    "position": 42,
+    "group": 34,
+    "v": 607,
+    "frame": "22 22 607 1",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Hb11",
+    "source": "HP",
+    "position": 43,
+    "group": 35,
+    "v": 607,
+    "frame": "22 607 1 605",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Kb3",
+    "source": "other",
+    "position": 3,
+    "group": 3,
+    "v": 607,
+    "frame": "90 1 376 53",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Lb1",
+    "source": "other",
+    "position": 1,
+    "group": 1,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Lb1",
+    "source": "other",
+    "position": 2,
+    "group": 2,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Lb1",
+    "source": "other",
+    "position": 29,
+    "group": 25,
+    "v": 607,
+    "frame": "400 193 700 115",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Na4",
+    "source": "other",
+    "position": 23,
+    "group": 15,
+    "v": 607,
+    "frame": "1 52 9 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Na4",
+    "source": "other",
+    "position": 26,
+    "group": 17,
+    "v": 607,
+    "frame": "9 6 9 6",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Oa8",
+    "source": "other",
+    "position": 12,
+    "group": 10,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Pa3",
+    "source": "HP",
+    "position": 14,
+    "group": 11,
+    "v": 307,
+    "frame": "4 22 62 6",
+    "compound": [
+     307
+    ]
+   },
+   {
+    "id": "Pb4",
+    "source": "HP",
+    "position": 14,
+    "group": 10,
+    "v": 607,
+    "frame": "308 34 6 78",
+    "compound": [
+     607,
+     6,
+     78
+    ]
+   },
+   {
+    "id": "Qa8",
+    "source": "Q",
+    "position": 52,
+    "group": 41,
+    "v": 607,
+    "frame": "57 1 74 34",
+    "compound": [
+     607,
+     74
+    ]
+   },
+   {
+    "id": "Qb1",
+    "source": "Q",
+    "position": 44,
+    "group": 39,
+    "v": 607,
+    "frame": "50 280 67 11",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Qb3",
+    "source": "Q",
+    "position": 38,
+    "group": 33,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     74
+    ]
+   },
+   {
+    "id": "Rb5",
+    "source": "other",
+    "position": 5,
+    "group": 3,
+    "v": 607,
+    "frame": "5 1 1 8",
+    "compound": [
+     1,
+     607
+    ]
+   },
+   {
+    "id": "Rb6",
+    "source": "other",
+    "position": 24,
+    "group": 20,
+    "v": 607,
+    "frame": "3 44 55 22",
+    "compound": [
+     44,
+     607
+    ]
+   },
+   {
+    "id": "Sa3",
+    "source": "other",
+    "position": 8,
+    "group": 8,
+    "v": 607,
+    "frame": "600 22 30 607",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa3",
+    "source": "other",
+    "position": 10,
+    "group": 10,
+    "v": 607,
+    "frame": "607 30 1 60",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa3",
+    "source": "other",
+    "position": 16,
+    "group": 15,
+    "v": 607,
+    "frame": "606 66 117 1",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa7",
+    "source": "other",
+    "position": 12,
+    "group": 8,
+    "v": 607,
+    "frame": "69 5 1 49",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa7",
+    "source": "other",
+    "position": 28,
+    "group": 20,
+    "v": 607,
+    "frame": "400 400 11 49",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa8",
+    "source": "other",
+    "position": 8,
+    "group": 6,
+    "v": 607,
+    "frame": "36 5 739 607",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sa8",
+    "source": "other",
+    "position": 10,
+    "group": 8,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     0
+    ]
+   },
+   {
+    "id": "Sb2",
+    "source": "other",
+    "position": 35,
+    "group": 25,
+    "v": 607,
+    "frame": "1 631 89 96",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb6",
+    "source": "other",
+    "position": 12,
+    "group": 11,
+    "v": 607,
+    "frame": "739 68 5 68",
+    "compound": [
+     607,
+     5
+    ]
+   },
+   {
+    "id": "Sb6",
+    "source": "other",
+    "position": 15,
+    "group": 13,
+    "v": 607,
+    "frame": "5 68 22 68",
+    "compound": [
+     607
+    ]
+   },
+   {
+    "id": "Sb7",
+    "source": "other",
+    "position": 3,
+    "group": 3,
+    "v": 607,
+    "frame": null,
+    "compound": [
+     607,
+     22
+    ]
+   }
+  ]
+ }
+]
