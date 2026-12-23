@@ -2170,3 +2170,69 @@ Veintiocho franjas orientativas de dos fotos históricas acompañan 140 glosas d
 **Decisión.** Mantener las fotos completas sin retoque y permitir la consulta del calco y del registro oral. No suplir incisiones perdidas a partir de palabras.
 
 [lecturaMamari.html](../mamari/lecturaMamari.html) · [visorMamari.js](../mamari/visorMamari.js) · [probarVisor.js](../mamari/probarVisor.js) · [Rongorongo_C-a_Mamari.jpg](../mamari/Rongorongo_C-a_Mamari.jpg) · [Rongorongo_C-b_Mamari.jpg](../mamari/Rongorongo_C-b_Mamari.jpg)
+
+## R198
+
+**Serie de 022 · ¿Qué se debe contar antes de buscar ocho nombres?**
+2026-12-23 · Protocolo exploratorio
+
+Se fijaron cortes gráficos, criterios de presencia e inicio y un contraste con 95 páginas del corpus rapanui. Se preservaron las 3047 filas importadas y la procedencia de cada una.
+
+**Decisión.** Conservar la edición privada, separar los textos escolares y revisar los pasajes antes de interpretar coincidencias.
+
+[plan.md](../serie022/plan.md)
+
+## R199
+
+**Nueve intervalos en A y P · ¿Cuánto se repite sin identificar signos distintos?**
+2026-12-23 · Cotejo estructural
+
+Los intervalos 5 a 9 de A y P comparten componentes en ambas ediciones. En los ocho primeros de P aparece 008 en seis y 008 u 081 en ocho. Las 20 y 22 secuencias 015 022 se restringen al paralelo P–H–Q.
+
+**Decisión.** Distinguir el 553 final del conjunto precedente y la presencia de un elemento de su posición inicial.
+
+[intervalos.md](../serie022/intervalos.md) · [graficos.js](../serie022/graficos.js)
+
+## R200
+
+**La forma de 551 · ¿Alternan 551 y 008 con 061 fuera de la serie?**
+2026-12-23 · Sustitución local
+
+Ante 200 se corresponden 008 con 061 en P y 551 en H y Q. Ante 013 se observa 081 con 061 en P y 551 en Q. Los seis 551 externos de cada matriz van seguidos de 003.
+
+**Decisión.** Conservar códigos distintos. No se observa otra alternancia completa que permita generalizar la equivalencia.
+
+[formas.md](../serie022/formas.md) · [graficos.js](../serie022/graficos.js)
+
+## R201
+
+**Auditoría del corpus rapanui · ¿Cuánto depende la búsqueda de los duplicados y del límite de fila?**
+2026-12-23 · Control de datos
+
+Las páginas 02 y 03 de Ethnology repiten 72 filas. Al retirarlas una vez quedan 94 tablas distintas y 2960 filas con texto. De 89 documentos ajenos al manual, 24 tienen ocho continuaciones de un mismo prefijo breve con distancia máxima seis y solo siete las mantienen en una misma fila.
+
+**Decisión.** Comparar las 24 condiciones y conservar la página duplicada en la copia documental.
+
+[corpus.md](../serie022/corpus.md) · [listas.js](../serie022/listas.js) · [listas.json](../serie022/listas.json)
+
+## R202
+
+**Ocho territorios · ¿Ocho referentes exigen ocho comienzos iguales?**
+2026-12-23 · Contraste lingüístico
+
+En Costumbres 07 se anuncian ocho grupos. Cinco descripciones comienzan con la misma fórmula. A distancia 20 la búsqueda de o te incluye el contexto y alcanza trece continuaciones distintas.
+
+**Decisión.** Revisar los referentes y sus límites. Ni la talla, ni los tatuajes, ni los territorios ni las plantas identifican el tema por la cuenta sola.
+
+[ejemplos.md](../serie022/ejemplos.md) · [listas.json](../serie022/listas.json)
+
+## R203
+
+**La voz en Aa1 · ¿Completan las menciones de hokohuki la cuenta de tapamea?**
+2026-12-23 · Prueba de transferencia
+
+En Aa1 hay siete segmentos con tapamea. Con dos hokohuki en W20–41 se llega a nueve y con el de W54 a diez. La regla ampliada pasa de tres a dos aciertos de recuento en nueve líneas. Al retirar Ca3 se empata en dos de ocho.
+
+**Decisión.** Descartar la equivalencia automática. Mantener separadas la recitación y las diez marcas 022f del pasaje.
+
+[voz022.md](../serie022/voz022.md) · [voz022.js](../serie022/voz022.js) · [listas.json](../serie022/listas.json)

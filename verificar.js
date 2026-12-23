@@ -36,7 +36,7 @@ for (const m of inv.filter(m=>m.ruta)){
     matrices++
   }
 }
-for(const f of ['README.md',...['docs','iteraciones','experimentos','mamari'].flatMap(d=>fs.readdirSync(d).filter(n=>n.endsWith('.md')).map(n=>d+'/'+n))]){
+for(const f of ['README.md',...['docs','iteraciones','experimentos','mamari','serie022'].flatMap(d=>fs.readdirSync(d).filter(n=>n.endsWith('.md')).map(n=>d+'/'+n))]){
   for(const [,url] of read(f).matchAll(/\]\(([^)\s]+)\)/g)){
     if(/^https?:/.test(url)) continue
     const [file,id]=url.split('#')
@@ -70,6 +70,25 @@ for(const m of informes){
   }
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
+
+// R198–R203. El texto del corpus permanece en la copia privada de R198.
+{
+  const g=require('./serie022/graficos.js')
+  g.comprobar()
+  assert.deepEqual(g.datos.map(r=>[r.lineas,r.total022,r.casos['015 022'].length]),[[244,286,20],[338,301,22]])
+  const l=require('./serie022/listas.js'),r=require('./serie022/listas.json')
+  l.controles()
+  assert.equal(l.huella,r.huella)
+  assert.deepEqual([r.paginas,r.filasConTexto,r.pruebas.length],[94,2960,24])
+  assert.deepEqual(r.repetidos,[{primero:'ethnology02',otro:'ethnology03',filas:72}])
+  assert.deepEqual(r.pruebas.filter(p=>!p.escolar).map(p=>p.sinDuplicados[2]),[24,58,69,1,2,4,7,10,10,1,2,2])
+  assert.deepEqual(['inicioTerritorial','inicioTe','contieneOte','contieneTe'].map(k=>r.tribus.filter(x=>x[k]).length),[5,7,7,8])
+  assert.deepEqual(r.maika.map(x=>x[0].at(-1)),[5,5,6])
+  assert.equal(r.talla[0].at(-1),16)
+  assert.deepEqual(['tapamea','tapa mea','hokohuki','hoko huki'].map(k=>r.concordancia[k]),[0,0,0,0])
+  require('./serie022/voz022.js').comprobar()
+  console.log('R198–R203 · Intervalos, nueve líneas de control y resumen de listas comprobados')
+}
 
 // R192–R197. Cobertura total de las dos caras y límites de la inferencia.
 {

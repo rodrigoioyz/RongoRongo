@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 197 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 203 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -203,3 +203,9 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R195](hitos.md#r195) | Mamari de Ca1 a Ca14 | ¿Qué se puede reconstruir de la cara a completa? | Edición por línea |
 | [R196](hitos.md#r196) | Mamari de Cb1 a Cb14 | ¿Qué permite seguir el recitado en la segunda cara? | Edición por línea |
 | [R197](hitos.md#r197) | Visor fotográfico de Mamari | ¿Cómo comprobar la reconstrucción de una línea sin perder su contexto? | Edición integrada |
+| [R198](hitos.md#r198) | Serie de 022 | ¿Qué se debe contar antes de buscar ocho nombres? | Protocolo exploratorio |
+| [R199](hitos.md#r199) | Nueve intervalos en A y P | ¿Cuánto se repite sin identificar signos distintos? | Cotejo estructural |
+| [R200](hitos.md#r200) | La forma de 551 | ¿Alternan 551 y 008 con 061 fuera de la serie? | Sustitución local |
+| [R201](hitos.md#r201) | Auditoría del corpus rapanui | ¿Cuánto depende la búsqueda de los duplicados y del límite de fila? | Control de datos |
+| [R202](hitos.md#r202) | Ocho territorios | ¿Ocho referentes exigen ocho comienzos iguales? | Contraste lingüístico |
+| [R203](hitos.md#r203) | La voz en Aa1 | ¿Completan las menciones de hokohuki la cuenta de tapamea? | Prueba de transferencia |

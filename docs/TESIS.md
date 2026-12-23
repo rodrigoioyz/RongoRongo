@@ -62,6 +62,8 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R192–R193 | ¿Qué puede recuperarse de la voz de Metoro? | [802 segmentos](../mamari/vozMamari.md), incluida una tachadura. La segmentación y el recorrido de la tablilla requieren [dos órdenes](../mamari/baseMamari.md). |
 | R194 | ¿Qué se repite en Ca10–Ca12? | [Seis vueltas](../mamari/serieMoko.md) de una serie con ave. La relación de 400 con el vuelo depende del contexto. |
 | R195–R197 | ¿Qué se puede leer de Mamari? | [Las 28 fichas](../mamari/README.md#mamari-línea-por-línea) muestran una sección lunar, listas y correspondencias locales. La sintaxis y el sentido global siguen abiertos. |
+| R198–R200 | ¿Se repite una palabra ocho veces? | [Nueve intervalos](../serie022/intervalos.md) en A y P, con 553 en el último. El [intercambio con 551](../serie022/formas.md) solo se observa localmente. |
+| R201–R203 | ¿La cantidad de referentes se deduce de una fórmula? | [El ejemplo de los ocho territorios](../serie022/ejemplos.md) y [la voz de Metoro](../serie022/voz022.md) muestran que el resultado depende de dónde se delimite la serie. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

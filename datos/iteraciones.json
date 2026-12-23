@@ -3723,6 +3723,85 @@
         "Rongorongo_C-a_Mamari.jpg",
         "Rongorongo_C-b_Mamari.jpg"
       ]
+    },
+    {
+      "id": "R198",
+      "fecha": "2026-12-23",
+      "tema": "Serie de 022",
+      "pregunta": "¿Qué se debe contar antes de buscar ocho nombres?",
+      "estado": "Protocolo exploratorio",
+      "hallazgo": "Se fijaron cortes gráficos, criterios de presencia e inicio y un contraste con 95 páginas del corpus rapanui. Se preservaron las 3047 filas importadas y la procedencia de cada una.",
+      "decision": "Conservar la edición privada, separar los textos escolares y revisar los pasajes antes de interpretar coincidencias.",
+      "fuentes": [
+        "plan.md"
+      ]
+    },
+    {
+      "id": "R199",
+      "fecha": "2026-12-23",
+      "tema": "Nueve intervalos en A y P",
+      "pregunta": "¿Cuánto se repite sin identificar signos distintos?",
+      "estado": "Cotejo estructural",
+      "hallazgo": "Los intervalos 5 a 9 de A y P comparten componentes en ambas ediciones. En los ocho primeros de P aparece 008 en seis y 008 u 081 en ocho. Las 20 y 22 secuencias 015 022 se restringen al paralelo P–H–Q.",
+      "decision": "Distinguir el 553 final del conjunto precedente y la presencia de un elemento de su posición inicial.",
+      "fuentes": [
+        "intervalos.md",
+        "graficos.js"
+      ]
+    },
+    {
+      "id": "R200",
+      "fecha": "2026-12-23",
+      "tema": "La forma de 551",
+      "pregunta": "¿Alternan 551 y 008 con 061 fuera de la serie?",
+      "estado": "Sustitución local",
+      "hallazgo": "Ante 200 se corresponden 008 con 061 en P y 551 en H y Q. Ante 013 se observa 081 con 061 en P y 551 en Q. Los seis 551 externos de cada matriz van seguidos de 003.",
+      "decision": "Conservar códigos distintos. No se observa otra alternancia completa que permita generalizar la equivalencia.",
+      "fuentes": [
+        "formas.md",
+        "graficos.js"
+      ]
+    },
+    {
+      "id": "R201",
+      "fecha": "2026-12-23",
+      "tema": "Auditoría del corpus rapanui",
+      "pregunta": "¿Cuánto depende la búsqueda de los duplicados y del límite de fila?",
+      "estado": "Control de datos",
+      "hallazgo": "Las páginas 02 y 03 de Ethnology repiten 72 filas. Al retirarlas una vez quedan 94 tablas distintas y 2960 filas con texto. De 89 documentos ajenos al manual, 24 tienen ocho continuaciones de un mismo prefijo breve con distancia máxima seis y solo siete las mantienen en una misma fila.",
+      "decision": "Comparar las 24 condiciones y conservar la página duplicada en la copia documental.",
+      "fuentes": [
+        "corpus.md",
+        "listas.js",
+        "listas.json"
+      ]
+    },
+    {
+      "id": "R202",
+      "fecha": "2026-12-23",
+      "tema": "Ocho territorios",
+      "pregunta": "¿Ocho referentes exigen ocho comienzos iguales?",
+      "estado": "Contraste lingüístico",
+      "hallazgo": "En Costumbres 07 se anuncian ocho grupos. Cinco descripciones comienzan con la misma fórmula. A distancia 20 la búsqueda de o te incluye el contexto y alcanza trece continuaciones distintas.",
+      "decision": "Revisar los referentes y sus límites. Ni la talla, ni los tatuajes, ni los territorios ni las plantas identifican el tema por la cuenta sola.",
+      "fuentes": [
+        "ejemplos.md",
+        "listas.json"
+      ]
+    },
+    {
+      "id": "R203",
+      "fecha": "2026-12-23",
+      "tema": "La voz en Aa1",
+      "pregunta": "¿Completan las menciones de hokohuki la cuenta de tapamea?",
+      "estado": "Prueba de transferencia",
+      "hallazgo": "En Aa1 hay siete segmentos con tapamea. Con dos hokohuki en W20–41 se llega a nueve y con el de W54 a diez. La regla ampliada pasa de tres a dos aciertos de recuento en nueve líneas. Al retirar Ca3 se empata en dos de ocho.",
+      "decision": "Descartar la equivalencia automática. Mantener separadas la recitación y las diez marcas 022f del pasaje.",
+      "fuentes": [
+        "voz022.md",
+        "voz022.js",
+        "listas.json"
+      ]
     }
   ]
 }

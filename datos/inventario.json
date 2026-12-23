@@ -3939,5 +3939,75 @@
     "version": null,
     "revision": "Mamari · R197",
     "ruta": "mamari/probarVisor.js"
+  },
+  {
+    "name": "plan.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R198",
+    "ruta": "serie022/plan.md"
+  },
+  {
+    "name": "intervalos.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R199",
+    "ruta": "serie022/intervalos.md"
+  },
+  {
+    "name": "graficos.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R199",
+    "ruta": "serie022/graficos.js"
+  },
+  {
+    "name": "formas.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R200",
+    "ruta": "serie022/formas.md"
+  },
+  {
+    "name": "corpus.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R201",
+    "ruta": "serie022/corpus.md"
+  },
+  {
+    "name": "listas.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R201",
+    "ruta": "serie022/listas.js"
+  },
+  {
+    "name": "listas.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R201",
+    "ruta": "serie022/listas.json"
+  },
+  {
+    "name": "ejemplos.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R202",
+    "ruta": "serie022/ejemplos.md"
+  },
+  {
+    "name": "voz022.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R203",
+    "ruta": "serie022/voz022.md"
+  },
+  {
+    "name": "voz022.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R203",
+    "ruta": "serie022/voz022.js"
   }
 ]

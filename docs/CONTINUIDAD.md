@@ -115,6 +115,10 @@ Fijar los criterios antes de examinar otra familia textual. H y P ya participaro
 
 Los [28 renglones](../mamari/README.md#mamari-línea-por-línea) conservan la segmentación de trabajo. Contrastar las variantes orales con el manuscrito de Jaussen, en especial Cb4 W14 y Cb10 W1–5. Buscar fuera de C una secuencia de cantidades crecientes seguida de una marca estable y otra modificada, como en [Ca11](../mamari/lecturaCa.md#ca11). Reservar el recitado hasta fijar los límites gráficos. R194 ya comprobó el prefijo 760 040 006 y el contraste 400 y 430 en las matrices actuales.
 
+### Serie de 022
+
+La [comparación de 551](../serie022/formas.md) ya agotó los pares contiguos en D1 y D2. Revisar los rectos originales en P3, H3, Q3, P5, H5–6 y Q5 sin mostrar al clasificador los signos siguientes. En Aa1, verificar en el manuscrito el tránsito de W41 a W42 antes de vincular [W54](../serie022/voz022.md) con la serie. Para el corpus, contrastar la edición de Métraux con [las dos páginas idénticas](../serie022/corpus.md) antes de incorporar el relato ausente.
+
 ### Actualizar este registro
 
 Buscar primero por glifo, pieza y tipo de prueba. Para añadir un resultado, anotar fecha, pregunta, dato nuevo, edición, pasaje excluido, control, aciertos, fallos, decisión y archivo. Evitar repetir la gramática visual, las búsquedas fonéticas generales o los conteos existentes sin evidencia nueva.

@@ -35,6 +35,8 @@ Davletshin, A. (2012b). Numerals and phonetic complements in the Kohau Rongorong
 
 Davletshin, A. (2017). Allographs, graphic variants and iconic formulae in the Kohau Rongorongo script of Rapa Nui (Easter Island). *The Journal of the Polynesian Society, 126*(1), 61–92. https://doi.org/10.15286/jps.126.1.61-92
 
+Davletshin, A., Kozmin, A., & Korovina, E. (s. f.). *Rapa Nui Corpus* [Corpus paralelo]. Recuperado el 23 de diciembre de 2026, de https://rapanui.polycorpora.org/
+
 de Laat, M. (2014). Ascension: Proposal for a reconstruction of Ure Vaeiko’s Apai recitation. *Rapa Nui Journal, 28*(1), 23–37.
 
 Englert, S. (1993). *La tierra de Hotu Matu’a: Historia y etnología de la Isla de Pascua, gramática y diccionario del antiguo idioma de la isla* (6.ª ed.). Editorial Universitaria.
@@ -220,6 +222,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R192](../mamari/baseMamari.md) · [R193](../mamari/vozMamari.md) · [R194](../mamari/serieMoko.md) | Barthel, 1958, pp. 190–195 · *Metoro’s readings*, s. f. · Guy, 1999 · Spaelti, s. f. · matrices del proyecto |
 | [R195 · Ca1–Ca14](../mamari/lecturaCa.md) y [R196 · Cb1–Cb14](../mamari/lecturaCb.md) | Barthel, 1958 · *Metoro’s readings*, s. f. · Guy, 1990 y 1999 · Horley, 2009 y 2011 · Valério, 2024 · Ministerio de Desarrollo Social y Familia, s. f. · R051–R060, R084–R088, R151–R153 y R163–R182 |
 | [R197 · Visor de las 28 líneas](../mamari/lecturaMamari.html) | R192–R196 · *Rongorongo C-a Mamari* y *Rongorongo C-b Mamari*, 1935, Wikimedia Commons, CC BY-SA 3.0. Franjas orientativas y giros del proyecto. |
+| [R198](../serie022/plan.md) · [R199](../serie022/intervalos.md) · [R200](../serie022/formas.md) | Barthel, 1958, pp. 44, 61–62 · Spaelti, s. f., biblioteca gráfica Barthel/CEIPP y paralelos P–H–Q 4 y 5 · matrices del proyecto |
+| [R201](../serie022/corpus.md) · [R202](../serie022/ejemplos.md) · [R203](../serie022/voz022.md) | Davletshin, Kozmin y Korovina, s. f., ediciones digitales de Vives Solar, Métraux y Englert · *Metoro’s readings*, s. f. · Barthel, 1958 · R039 |
 
 ## Ediciones digitales y pasajes
 
