@@ -1,0 +1,152 @@
+[
+  {
+    "outside": [
+      {
+        "bird": "4.600",
+        "order": "3.40",
+        "cases": []
+      },
+      {
+        "bird": "4.600",
+        "order": "40.3",
+        "cases": [
+          {
+            "id": "Nb5",
+            "G": 9,
+            "next": [
+              0
+            ],
+            "ending": false
+          }
+        ]
+      },
+      {
+        "bird": "4.400",
+        "order": "3.40",
+        "cases": []
+      },
+      {
+        "bird": "4.400",
+        "order": "40.3",
+        "cases": []
+      }
+    ],
+    "withVoice": [
+      {
+        "bird": "4.600",
+        "order": "3.40",
+        "cases": [
+          {
+            "id": "Cb10",
+            "G": 19,
+            "next": [
+              3,
+              50
+            ],
+            "ending": true
+          }
+        ]
+      },
+      {
+        "bird": "4.600",
+        "order": "40.3",
+        "cases": []
+      },
+      {
+        "bird": "4.400",
+        "order": "3.40",
+        "cases": []
+      },
+      {
+        "bird": "4.400",
+        "order": "40.3",
+        "cases": [
+          {
+            "id": "Cb12",
+            "G": 12,
+            "next": [
+              3,
+              50
+            ],
+            "ending": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "outside": [
+      {
+        "bird": "4.600",
+        "order": "3.40",
+        "cases": []
+      },
+      {
+        "bird": "4.600",
+        "order": "40.3",
+        "cases": [
+          {
+            "id": "Nb5",
+            "G": 9,
+            "next": [
+              0
+            ],
+            "ending": false
+          }
+        ]
+      },
+      {
+        "bird": "4.400",
+        "order": "3.40",
+        "cases": []
+      },
+      {
+        "bird": "4.400",
+        "order": "40.3",
+        "cases": []
+      }
+    ],
+    "withVoice": [
+      {
+        "bird": "4.600",
+        "order": "3.40",
+        "cases": [
+          {
+            "id": "Cb10",
+            "G": 19,
+            "next": [
+              3,
+              50
+            ],
+            "ending": true
+          }
+        ]
+      },
+      {
+        "bird": "4.600",
+        "order": "40.3",
+        "cases": []
+      },
+      {
+        "bird": "4.400",
+        "order": "3.40",
+        "cases": []
+      },
+      {
+        "bird": "4.400",
+        "order": "40.3",
+        "cases": [
+          {
+            "id": "Cb12",
+            "G": 12,
+            "next": [
+              3,
+              50
+            ],
+            "ending": true
+          }
+        ]
+      }
+    ]
+  }
+]
