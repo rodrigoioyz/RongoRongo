@@ -20,15 +20,15 @@ function match(G,W,a,b){
 assert.equal(match(50,50,[3,4,5],[4]).length,1)
 assert.equal(match(50,50,[3,7],[7,11]).length,2)
 assert.equal(match(50,50,[3],[8]).length,0)
-function line([id,w,g]){
-  const a=g.flatMap((t,i)=>t.includes(670)?[i]:[])
-  const b=w.flatMap((t,i)=>t.includes(109)?[i]:[])
+function line([id,w,g],code,word){
+  const a=g.flatMap((t,i)=>t.includes(code)?[i]:[])
+  const b=w.flatMap((t,i)=>t.includes(word)?[i]:[])
   const shifts=w.map((_,s)=>match(g.length,w.length,a,b.map(i=>(i+s)%w.length).sort((x,y)=>x-y)))
   const pairs=shifts[0]
   return {id,groups:a.length,segments:b.length,pairs,expected:shifts.reduce((s,x)=>s+x.length,0)/w.length}
 }
-function run(o,i){
-  const lines=o.filter(([id])=>/^[ABE]/.test(id)).map(line)
+function run(o,i,code=670,word=109){
+  const lines=o.filter(([id])=>/^[ABE]/.test(id)).map(t=>line(t,code,word))
   assert.equal(lines.length,55)
   const summaries=['A','B','E','E sin Er7','ABE'].map(part=>{
     const subset=lines.filter(x=>part==='ABE'||(x.id[0]===part[0]&&(part!=='E sin Er7'||x.id!=='Er7')))
@@ -39,4 +39,5 @@ function run(o,i){
   })
   return {edition:i+1,summaries,pass:summaries.every(x=>x.above),lines}
 }
-console.log(JSON.stringify(O.map(run),null,2))
+module.exports={O,run}
+if(require.main===module) console.log(JSON.stringify(O.map((o,i)=>run(o,i)),null,2))
