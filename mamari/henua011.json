@@ -1,0 +1,3412 @@
+[
+  [
+    {
+      "radius": 0,
+      "sets": [
+        {
+          "all": {
+            "n": 26,
+            "hits": 8,
+            "expected": 2.535,
+            "excess": 5.465,
+            "lines": 16
+          },
+          "simple": {
+            "n": 13,
+            "hits": 4,
+            "expected": 0.9997,
+            "excess": 3.0003,
+            "lines": 8
+          },
+          "joined": {
+            "n": 13,
+            "hits": 4,
+            "expected": 1.5353,
+            "excess": 2.4647,
+            "lines": 10
+          },
+          "byPiece": {
+            "A": {
+              "n": 15,
+              "hits": 3,
+              "expected": 1.2144,
+              "excess": 1.7856,
+              "lines": 7
+            },
+            "B": {
+              "n": 4,
+              "hits": 1,
+              "expected": 0.2867,
+              "excess": 0.7133,
+              "lines": 3
+            },
+            "C": {
+              "n": 4,
+              "hits": 3,
+              "expected": 0.6655,
+              "excess": 2.3345,
+              "lines": 3
+            },
+            "E": {
+              "n": 3,
+              "hits": 1,
+              "expected": 0.3684,
+              "excess": 0.6316,
+              "lines": 3
+            }
+          },
+          "without": {
+            "A": {
+              "n": 11,
+              "hits": 5,
+              "expected": 1.3206,
+              "excess": 3.6794,
+              "lines": 9
+            },
+            "B": {
+              "n": 22,
+              "hits": 7,
+              "expected": 2.2483,
+              "excess": 4.7517,
+              "lines": 13
+            },
+            "C": {
+              "n": 22,
+              "hits": 5,
+              "expected": 1.8694,
+              "excess": 3.1306,
+              "lines": 13
+            },
+            "E": {
+              "n": 23,
+              "hits": 7,
+              "expected": 2.1666,
+              "excess": 4.8334,
+              "lines": 13
+            }
+          },
+          "byLine": {
+            "Br7": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0625,
+              "excess": -0.0625,
+              "lines": 1
+            },
+            "Bv5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.12,
+              "excess": 0.88,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1042,
+              "excess": -0.1042,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0543,
+              "excess": -0.0543,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0192,
+              "excess": -0.0192,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0968,
+              "excess": -0.0968,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 6,
+              "hits": 3,
+              "expected": 0.6,
+              "excess": 2.4,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.0964,
+              "excess": -0.0964,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.2366,
+              "excess": -0.2366,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.1111,
+              "excess": -0.1111,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0345,
+              "excess": 0.9655,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0385,
+              "excess": 0.9615,
+              "lines": 1
+            },
+            "Ca1": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.5926,
+              "excess": 0.4074,
+              "lines": 1
+            },
+            "Er8": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0638,
+              "excess": 0.9362,
+              "lines": 1
+            },
+            "Ev5": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.2093,
+              "excess": -0.2093,
+              "lines": 1
+            },
+            "Ev8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0952,
+              "excess": -0.0952,
+              "lines": 1
+            }
+          }
+        },
+        {
+          "all": {
+            "n": 20,
+            "hits": 6,
+            "expected": 1.4557,
+            "excess": 4.5443,
+            "lines": 12
+          },
+          "simple": {
+            "n": 12,
+            "hits": 4,
+            "expected": 0.9045,
+            "excess": 3.0955,
+            "lines": 7
+          },
+          "joined": {
+            "n": 8,
+            "hits": 2,
+            "expected": 0.5512,
+            "excess": 1.4488,
+            "lines": 7
+          },
+          "byPiece": {
+            "A": {
+              "n": 14,
+              "hits": 3,
+              "expected": 1.0961,
+              "excess": 1.9039,
+              "lines": 7
+            },
+            "B": {
+              "n": 4,
+              "hits": 1,
+              "expected": 0.2867,
+              "excess": 0.7133,
+              "lines": 3
+            },
+            "C": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.0729,
+              "excess": 1.9271,
+              "lines": 2
+            },
+            "E": {
+              "n": 0,
+              "hits": 0,
+              "expected": 0,
+              "excess": 0,
+              "lines": 0
+            }
+          },
+          "without": {
+            "A": {
+              "n": 6,
+              "hits": 3,
+              "expected": 0.3596,
+              "excess": 2.6404,
+              "lines": 5
+            },
+            "B": {
+              "n": 16,
+              "hits": 5,
+              "expected": 1.1691,
+              "excess": 3.8309,
+              "lines": 9
+            },
+            "C": {
+              "n": 18,
+              "hits": 4,
+              "expected": 1.3828,
+              "excess": 2.6172,
+              "lines": 10
+            },
+            "E": {
+              "n": 20,
+              "hits": 6,
+              "expected": 1.4557,
+              "excess": 4.5443,
+              "lines": 12
+            }
+          },
+          "byLine": {
+            "Br7": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0625,
+              "excess": -0.0625,
+              "lines": 1
+            },
+            "Bv5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.12,
+              "excess": 0.88,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1042,
+              "excess": -0.1042,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0543,
+              "excess": -0.0543,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0192,
+              "excess": -0.0192,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0968,
+              "excess": -0.0968,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 6,
+              "hits": 3,
+              "expected": 0.6,
+              "excess": 2.4,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.0964,
+              "excess": -0.0964,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1183,
+              "excess": -0.1183,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.1111,
+              "excess": -0.1111,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0345,
+              "excess": 0.9655,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0385,
+              "excess": 0.9615,
+              "lines": 1
+            }
+          }
+        },
+        {
+          "all": {
+            "n": 19,
+            "hits": 5,
+            "expected": 1.3557,
+            "excess": 3.6443,
+            "lines": 12
+          },
+          "simple": {
+            "n": 11,
+            "hits": 3,
+            "expected": 0.8045,
+            "excess": 2.1955,
+            "lines": 7
+          },
+          "joined": {
+            "n": 8,
+            "hits": 2,
+            "expected": 0.5512,
+            "excess": 1.4488,
+            "lines": 7
+          },
+          "byPiece": {
+            "A": {
+              "n": 13,
+              "hits": 2,
+              "expected": 0.9961,
+              "excess": 1.0039,
+              "lines": 7
+            },
+            "B": {
+              "n": 4,
+              "hits": 1,
+              "expected": 0.2867,
+              "excess": 0.7133,
+              "lines": 3
+            },
+            "C": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.0729,
+              "excess": 1.9271,
+              "lines": 2
+            },
+            "E": {
+              "n": 0,
+              "hits": 0,
+              "expected": 0,
+              "excess": 0,
+              "lines": 0
+            }
+          },
+          "without": {
+            "A": {
+              "n": 6,
+              "hits": 3,
+              "expected": 0.3596,
+              "excess": 2.6404,
+              "lines": 5
+            },
+            "B": {
+              "n": 15,
+              "hits": 4,
+              "expected": 1.0691,
+              "excess": 2.9309,
+              "lines": 9
+            },
+            "C": {
+              "n": 17,
+              "hits": 3,
+              "expected": 1.2828,
+              "excess": 1.7172,
+              "lines": 10
+            },
+            "E": {
+              "n": 19,
+              "hits": 5,
+              "expected": 1.3557,
+              "excess": 3.6443,
+              "lines": 12
+            }
+          },
+          "byLine": {
+            "Br7": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0625,
+              "excess": -0.0625,
+              "lines": 1
+            },
+            "Bv5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.12,
+              "excess": 0.88,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1042,
+              "excess": -0.1042,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0543,
+              "excess": -0.0543,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0192,
+              "excess": -0.0192,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0968,
+              "excess": -0.0968,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 5,
+              "hits": 2,
+              "expected": 0.5,
+              "excess": 1.5,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.0964,
+              "excess": -0.0964,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1183,
+              "excess": -0.1183,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.1111,
+              "excess": -0.1111,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0345,
+              "excess": 0.9655,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0385,
+              "excess": 0.9615,
+              "lines": 1
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "id": "Br7",
+          "G": 21,
+          "W": 24,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.0625,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv5",
+          "G": 10,
+          "W": 12,
+          "row": [
+            11,
+            6
+          ],
+          "hit": true,
+          "mean": 0.06,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv5",
+          "G": 38,
+          "W": 47,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.06,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv6",
+          "G": 23,
+          "W": 27,
+          "row": [
+            11,
+            209
+          ],
+          "hit": false,
+          "mean": 0.10416666666666667,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab2",
+          "G": 39,
+          "W": 41,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.05434782608695652,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab3",
+          "G": 37,
+          "W": 49,
+          "row": [
+            11,
+            3
+          ],
+          "hit": false,
+          "mean": 0.019230769230769232,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab8",
+          "G": 48,
+          "W": 56,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.0967741935483871,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 35,
+          "W": 36,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 43,
+          "W": 44,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": true
+        },
+        {
+          "id": "Aa2",
+          "G": 50,
+          "W": 52,
+          "row": [
+            11,
+            670
+          ],
+          "hit": false,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 54,
+          "W": 56,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 60,
+          "W": 62,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 79,
+          "W": 82,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa3",
+          "G": 11,
+          "W": 12,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.04819277108433735,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa3",
+          "G": 38,
+          "W": 41,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.04819277108433735,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa5",
+          "G": 39,
+          "W": 43,
+          "row": [
+            200,
+            200,
+            11
+          ],
+          "hit": false,
+          "mean": 0.11827956989247312,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Aa5",
+          "G": 46,
+          "W": 50,
+          "row": [
+            11,
+            10
+          ],
+          "hit": false,
+          "mean": 0.11827956989247312,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa6",
+          "G": 61,
+          "W": 62,
+          "row": [
+            410,
+            11
+          ],
+          "hit": false,
+          "mean": 0.05555555555555555,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa6",
+          "G": 82,
+          "W": 84,
+          "row": [
+            11,
+            77
+          ],
+          "hit": false,
+          "mean": 0.05555555555555555,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Cb6",
+          "G": 32,
+          "W": 29,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.034482758620689655,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ca9",
+          "G": 16,
+          "W": 15,
+          "row": [
+            6,
+            11
+          ],
+          "hit": true,
+          "mean": 0.038461538461538464,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ca1",
+          "G": 19,
+          "W": 17,
+          "row": [
+            220,
+            11
+          ],
+          "hit": true,
+          "mean": 0.2962962962962963,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ca1",
+          "G": 20,
+          "W": 18,
+          "row": [
+            380,
+            11
+          ],
+          "hit": false,
+          "mean": 0.2962962962962963,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Er8",
+          "G": 33,
+          "W": 44,
+          "row": [
+            11,
+            208
+          ],
+          "hit": true,
+          "mean": 0.06382978723404255,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ev5",
+          "G": 9,
+          "W": 10,
+          "row": [
+            581,
+            11
+          ],
+          "hit": false,
+          "mean": 0.20930232558139536,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ev8",
+          "G": 38,
+          "W": 39,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.09523809523809523,
+          "blocked": true,
+          "gap": false
+        }
+      ]
+    },
+    {
+      "radius": 1,
+      "sets": [
+        {
+          "all": {
+            "n": 26,
+            "hits": 18,
+            "expected": 7.0298,
+            "excess": 10.9702,
+            "lines": 16
+          },
+          "simple": {
+            "n": 13,
+            "hits": 9,
+            "expected": 2.8427,
+            "excess": 6.1573,
+            "lines": 8
+          },
+          "joined": {
+            "n": 13,
+            "hits": 9,
+            "expected": 4.1871,
+            "excess": 4.8129,
+            "lines": 10
+          },
+          "byPiece": {
+            "A": {
+              "n": 15,
+              "hits": 8,
+              "expected": 3.413,
+              "excess": 4.587,
+              "lines": 7
+            },
+            "B": {
+              "n": 4,
+              "hits": 3,
+              "expected": 0.8183,
+              "excess": 2.1817,
+              "lines": 3
+            },
+            "C": {
+              "n": 4,
+              "hits": 4,
+              "expected": 1.7399,
+              "excess": 2.2601,
+              "lines": 3
+            },
+            "E": {
+              "n": 3,
+              "hits": 3,
+              "expected": 1.0586,
+              "excess": 1.9414,
+              "lines": 3
+            }
+          },
+          "without": {
+            "A": {
+              "n": 11,
+              "hits": 10,
+              "expected": 3.6168,
+              "excess": 6.3832,
+              "lines": 9
+            },
+            "B": {
+              "n": 22,
+              "hits": 15,
+              "expected": 6.2115,
+              "excess": 8.7885,
+              "lines": 13
+            },
+            "C": {
+              "n": 22,
+              "hits": 14,
+              "expected": 5.2899,
+              "excess": 8.7101,
+              "lines": 13
+            },
+            "E": {
+              "n": 23,
+              "hits": 15,
+              "expected": 5.9712,
+              "excess": 9.0288,
+              "lines": 13
+            }
+          },
+          "byLine": {
+            "Br7": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1875,
+              "excess": -0.1875,
+              "lines": 1
+            },
+            "Bv5": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.36,
+              "excess": 1.64,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.2708,
+              "excess": 0.7292,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1522,
+              "excess": -0.1522,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0577,
+              "excess": -0.0577,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.2903,
+              "excess": -0.2903,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 6,
+              "hits": 6,
+              "expected": 1.6667,
+              "excess": 4.3333,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.2892,
+              "excess": 0.7108,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.6237,
+              "excess": 0.3763,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.3333,
+              "excess": -0.3333,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.069,
+              "excess": 0.931,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1154,
+              "excess": 0.8846,
+              "lines": 1
+            },
+            "Ca1": {
+              "n": 2,
+              "hits": 2,
+              "expected": 1.5556,
+              "excess": 0.4444,
+              "lines": 1
+            },
+            "Er8": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1915,
+              "excess": 0.8085,
+              "lines": 1
+            },
+            "Ev5": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.5814,
+              "excess": 0.4186,
+              "lines": 1
+            },
+            "Ev8": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.2857,
+              "excess": 0.7143,
+              "lines": 1
+            }
+          }
+        },
+        {
+          "all": {
+            "n": 20,
+            "hits": 13,
+            "expected": 4.1039,
+            "excess": 8.8961,
+            "lines": 12
+          },
+          "simple": {
+            "n": 12,
+            "hits": 8,
+            "expected": 2.557,
+            "excess": 5.443,
+            "lines": 7
+          },
+          "joined": {
+            "n": 8,
+            "hits": 5,
+            "expected": 1.5468,
+            "excess": 3.4532,
+            "lines": 7
+          },
+          "byPiece": {
+            "A": {
+              "n": 14,
+              "hits": 8,
+              "expected": 3.1012,
+              "excess": 4.8988,
+              "lines": 7
+            },
+            "B": {
+              "n": 4,
+              "hits": 3,
+              "expected": 0.8183,
+              "excess": 2.1817,
+              "lines": 3
+            },
+            "C": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.1844,
+              "excess": 1.8156,
+              "lines": 2
+            },
+            "E": {
+              "n": 0,
+              "hits": 0,
+              "expected": 0,
+              "excess": 0,
+              "lines": 0
+            }
+          },
+          "without": {
+            "A": {
+              "n": 6,
+              "hits": 5,
+              "expected": 1.0027,
+              "excess": 3.9973,
+              "lines": 5
+            },
+            "B": {
+              "n": 16,
+              "hits": 10,
+              "expected": 3.2855,
+              "excess": 6.7145,
+              "lines": 9
+            },
+            "C": {
+              "n": 18,
+              "hits": 11,
+              "expected": 3.9195,
+              "excess": 7.0805,
+              "lines": 10
+            },
+            "E": {
+              "n": 20,
+              "hits": 13,
+              "expected": 4.1039,
+              "excess": 8.8961,
+              "lines": 12
+            }
+          },
+          "byLine": {
+            "Br7": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1875,
+              "excess": -0.1875,
+              "lines": 1
+            },
+            "Bv5": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.36,
+              "excess": 1.64,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.2708,
+              "excess": 0.7292,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1522,
+              "excess": -0.1522,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0577,
+              "excess": -0.0577,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.2903,
+              "excess": -0.2903,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 6,
+              "hits": 6,
+              "expected": 1.6667,
+              "excess": 4.3333,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.2892,
+              "excess": 0.7108,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.3118,
+              "excess": 0.6882,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.3333,
+              "excess": -0.3333,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.069,
+              "excess": 0.931,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1154,
+              "excess": 0.8846,
+              "lines": 1
+            }
+          }
+        },
+        {
+          "all": {
+            "n": 19,
+            "hits": 12,
+            "expected": 3.8261,
+            "excess": 8.1739,
+            "lines": 12
+          },
+          "simple": {
+            "n": 11,
+            "hits": 7,
+            "expected": 2.2792,
+            "excess": 4.7208,
+            "lines": 7
+          },
+          "joined": {
+            "n": 8,
+            "hits": 5,
+            "expected": 1.5468,
+            "excess": 3.4532,
+            "lines": 7
+          },
+          "byPiece": {
+            "A": {
+              "n": 13,
+              "hits": 7,
+              "expected": 2.8234,
+              "excess": 4.1766,
+              "lines": 7
+            },
+            "B": {
+              "n": 4,
+              "hits": 3,
+              "expected": 0.8183,
+              "excess": 2.1817,
+              "lines": 3
+            },
+            "C": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.1844,
+              "excess": 1.8156,
+              "lines": 2
+            },
+            "E": {
+              "n": 0,
+              "hits": 0,
+              "expected": 0,
+              "excess": 0,
+              "lines": 0
+            }
+          },
+          "without": {
+            "A": {
+              "n": 6,
+              "hits": 5,
+              "expected": 1.0027,
+              "excess": 3.9973,
+              "lines": 5
+            },
+            "B": {
+              "n": 15,
+              "hits": 9,
+              "expected": 3.0077,
+              "excess": 5.9923,
+              "lines": 9
+            },
+            "C": {
+              "n": 17,
+              "hits": 10,
+              "expected": 3.6417,
+              "excess": 6.3583,
+              "lines": 10
+            },
+            "E": {
+              "n": 19,
+              "hits": 12,
+              "expected": 3.8261,
+              "excess": 8.1739,
+              "lines": 12
+            }
+          },
+          "byLine": {
+            "Br7": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1875,
+              "excess": -0.1875,
+              "lines": 1
+            },
+            "Bv5": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.36,
+              "excess": 1.64,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.2708,
+              "excess": 0.7292,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1522,
+              "excess": -0.1522,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0577,
+              "excess": -0.0577,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.2903,
+              "excess": -0.2903,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 5,
+              "hits": 5,
+              "expected": 1.3889,
+              "excess": 3.6111,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.2892,
+              "excess": 0.7108,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.3118,
+              "excess": 0.6882,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.3333,
+              "excess": -0.3333,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.069,
+              "excess": 0.931,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1154,
+              "excess": 0.8846,
+              "lines": 1
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "id": "Br7",
+          "G": 21,
+          "W": 24,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.1875,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv5",
+          "G": 10,
+          "W": 12,
+          "row": [
+            11,
+            6
+          ],
+          "hit": true,
+          "mean": 0.18,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv5",
+          "G": 38,
+          "W": 47,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.18,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv6",
+          "G": 23,
+          "W": 27,
+          "row": [
+            11,
+            209
+          ],
+          "hit": true,
+          "mean": 0.2708333333333333,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab2",
+          "G": 39,
+          "W": 41,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.15217391304347827,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab3",
+          "G": 37,
+          "W": 49,
+          "row": [
+            11,
+            3
+          ],
+          "hit": false,
+          "mean": 0.057692307692307696,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab8",
+          "G": 48,
+          "W": 56,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.2903225806451613,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 35,
+          "W": 36,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 43,
+          "W": 44,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": true
+        },
+        {
+          "id": "Aa2",
+          "G": 50,
+          "W": 52,
+          "row": [
+            11,
+            670
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 54,
+          "W": 56,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 60,
+          "W": 62,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 79,
+          "W": 82,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa3",
+          "G": 11,
+          "W": 12,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.14457831325301204,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa3",
+          "G": 38,
+          "W": 41,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.14457831325301204,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa5",
+          "G": 39,
+          "W": 43,
+          "row": [
+            200,
+            200,
+            11
+          ],
+          "hit": false,
+          "mean": 0.3118279569892473,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Aa5",
+          "G": 46,
+          "W": 50,
+          "row": [
+            11,
+            10
+          ],
+          "hit": true,
+          "mean": 0.3118279569892473,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa6",
+          "G": 61,
+          "W": 62,
+          "row": [
+            410,
+            11
+          ],
+          "hit": false,
+          "mean": 0.16666666666666666,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa6",
+          "G": 82,
+          "W": 84,
+          "row": [
+            11,
+            77
+          ],
+          "hit": false,
+          "mean": 0.16666666666666666,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Cb6",
+          "G": 32,
+          "W": 29,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.06896551724137931,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ca9",
+          "G": 16,
+          "W": 15,
+          "row": [
+            6,
+            11
+          ],
+          "hit": true,
+          "mean": 0.11538461538461539,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ca1",
+          "G": 19,
+          "W": 17,
+          "row": [
+            220,
+            11
+          ],
+          "hit": true,
+          "mean": 0.7777777777777778,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ca1",
+          "G": 20,
+          "W": 18,
+          "row": [
+            380,
+            11
+          ],
+          "hit": true,
+          "mean": 0.7777777777777778,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Er8",
+          "G": 33,
+          "W": 44,
+          "row": [
+            11,
+            208
+          ],
+          "hit": true,
+          "mean": 0.19148936170212766,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ev5",
+          "G": 9,
+          "W": 10,
+          "row": [
+            581,
+            11
+          ],
+          "hit": true,
+          "mean": 0.5813953488372093,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ev8",
+          "G": 38,
+          "W": 39,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2857142857142857,
+          "blocked": true,
+          "gap": false
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "radius": 0,
+      "sets": [
+        {
+          "all": {
+            "n": 25,
+            "hits": 9,
+            "expected": 2.4725,
+            "excess": 6.5275,
+            "lines": 15
+          },
+          "simple": {
+            "n": 12,
+            "hits": 4,
+            "expected": 0.9372,
+            "excess": 3.0628,
+            "lines": 7
+          },
+          "joined": {
+            "n": 13,
+            "hits": 5,
+            "expected": 1.5353,
+            "excess": 3.4647,
+            "lines": 10
+          },
+          "byPiece": {
+            "A": {
+              "n": 15,
+              "hits": 4,
+              "expected": 1.2144,
+              "excess": 2.7856,
+              "lines": 7
+            },
+            "B": {
+              "n": 3,
+              "hits": 1,
+              "expected": 0.2242,
+              "excess": 0.7758,
+              "lines": 2
+            },
+            "C": {
+              "n": 4,
+              "hits": 3,
+              "expected": 0.6655,
+              "excess": 2.3345,
+              "lines": 3
+            },
+            "E": {
+              "n": 3,
+              "hits": 1,
+              "expected": 0.3684,
+              "excess": 0.6316,
+              "lines": 3
+            }
+          },
+          "without": {
+            "A": {
+              "n": 10,
+              "hits": 5,
+              "expected": 1.2581,
+              "excess": 3.7419,
+              "lines": 8
+            },
+            "B": {
+              "n": 22,
+              "hits": 8,
+              "expected": 2.2483,
+              "excess": 5.7517,
+              "lines": 13
+            },
+            "C": {
+              "n": 21,
+              "hits": 6,
+              "expected": 1.8069,
+              "excess": 4.1931,
+              "lines": 12
+            },
+            "E": {
+              "n": 22,
+              "hits": 8,
+              "expected": 2.1041,
+              "excess": 5.8959,
+              "lines": 12
+            }
+          },
+          "byLine": {
+            "Bv5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.12,
+              "excess": 0.88,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1042,
+              "excess": -0.1042,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0543,
+              "excess": -0.0543,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0192,
+              "excess": -0.0192,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0968,
+              "excess": -0.0968,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 6,
+              "hits": 3,
+              "expected": 0.6,
+              "excess": 2.4,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.0964,
+              "excess": -0.0964,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.2366,
+              "excess": 0.7634,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.1111,
+              "excess": -0.1111,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0345,
+              "excess": 0.9655,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0385,
+              "excess": 0.9615,
+              "lines": 1
+            },
+            "Ca1": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.5926,
+              "excess": 0.4074,
+              "lines": 1
+            },
+            "Er8": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0638,
+              "excess": 0.9362,
+              "lines": 1
+            },
+            "Ev5": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.2093,
+              "excess": -0.2093,
+              "lines": 1
+            },
+            "Ev8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0952,
+              "excess": -0.0952,
+              "lines": 1
+            }
+          }
+        },
+        {
+          "all": {
+            "n": 19,
+            "hits": 7,
+            "expected": 1.3932,
+            "excess": 5.6068,
+            "lines": 11
+          },
+          "simple": {
+            "n": 11,
+            "hits": 4,
+            "expected": 0.842,
+            "excess": 3.158,
+            "lines": 6
+          },
+          "joined": {
+            "n": 8,
+            "hits": 3,
+            "expected": 0.5512,
+            "excess": 2.4488,
+            "lines": 7
+          },
+          "byPiece": {
+            "A": {
+              "n": 14,
+              "hits": 4,
+              "expected": 1.0961,
+              "excess": 2.9039,
+              "lines": 7
+            },
+            "B": {
+              "n": 3,
+              "hits": 1,
+              "expected": 0.2242,
+              "excess": 0.7758,
+              "lines": 2
+            },
+            "C": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.0729,
+              "excess": 1.9271,
+              "lines": 2
+            },
+            "E": {
+              "n": 0,
+              "hits": 0,
+              "expected": 0,
+              "excess": 0,
+              "lines": 0
+            }
+          },
+          "without": {
+            "A": {
+              "n": 5,
+              "hits": 3,
+              "expected": 0.2971,
+              "excess": 2.7029,
+              "lines": 4
+            },
+            "B": {
+              "n": 16,
+              "hits": 6,
+              "expected": 1.1691,
+              "excess": 4.8309,
+              "lines": 9
+            },
+            "C": {
+              "n": 17,
+              "hits": 5,
+              "expected": 1.3203,
+              "excess": 3.6797,
+              "lines": 9
+            },
+            "E": {
+              "n": 19,
+              "hits": 7,
+              "expected": 1.3932,
+              "excess": 5.6068,
+              "lines": 11
+            }
+          },
+          "byLine": {
+            "Bv5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.12,
+              "excess": 0.88,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1042,
+              "excess": -0.1042,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0543,
+              "excess": -0.0543,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0192,
+              "excess": -0.0192,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0968,
+              "excess": -0.0968,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 6,
+              "hits": 3,
+              "expected": 0.6,
+              "excess": 2.4,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.0964,
+              "excess": -0.0964,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1183,
+              "excess": 0.8817,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.1111,
+              "excess": -0.1111,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0345,
+              "excess": 0.9655,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0385,
+              "excess": 0.9615,
+              "lines": 1
+            }
+          }
+        },
+        {
+          "all": {
+            "n": 18,
+            "hits": 6,
+            "expected": 1.2932,
+            "excess": 4.7068,
+            "lines": 11
+          },
+          "simple": {
+            "n": 10,
+            "hits": 3,
+            "expected": 0.742,
+            "excess": 2.258,
+            "lines": 6
+          },
+          "joined": {
+            "n": 8,
+            "hits": 3,
+            "expected": 0.5512,
+            "excess": 2.4488,
+            "lines": 7
+          },
+          "byPiece": {
+            "A": {
+              "n": 13,
+              "hits": 3,
+              "expected": 0.9961,
+              "excess": 2.0039,
+              "lines": 7
+            },
+            "B": {
+              "n": 3,
+              "hits": 1,
+              "expected": 0.2242,
+              "excess": 0.7758,
+              "lines": 2
+            },
+            "C": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.0729,
+              "excess": 1.9271,
+              "lines": 2
+            },
+            "E": {
+              "n": 0,
+              "hits": 0,
+              "expected": 0,
+              "excess": 0,
+              "lines": 0
+            }
+          },
+          "without": {
+            "A": {
+              "n": 5,
+              "hits": 3,
+              "expected": 0.2971,
+              "excess": 2.7029,
+              "lines": 4
+            },
+            "B": {
+              "n": 15,
+              "hits": 5,
+              "expected": 1.0691,
+              "excess": 3.9309,
+              "lines": 9
+            },
+            "C": {
+              "n": 16,
+              "hits": 4,
+              "expected": 1.2203,
+              "excess": 2.7797,
+              "lines": 9
+            },
+            "E": {
+              "n": 18,
+              "hits": 6,
+              "expected": 1.2932,
+              "excess": 4.7068,
+              "lines": 11
+            }
+          },
+          "byLine": {
+            "Bv5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.12,
+              "excess": 0.88,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1042,
+              "excess": -0.1042,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0543,
+              "excess": -0.0543,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0192,
+              "excess": -0.0192,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0968,
+              "excess": -0.0968,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 5,
+              "hits": 2,
+              "expected": 0.5,
+              "excess": 1.5,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.0964,
+              "excess": -0.0964,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1183,
+              "excess": 0.8817,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 0,
+              "expected": 0.1111,
+              "excess": -0.1111,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0345,
+              "excess": 0.9655,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.0385,
+              "excess": 0.9615,
+              "lines": 1
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "id": "Bv5",
+          "G": 10,
+          "W": 12,
+          "row": [
+            11,
+            6
+          ],
+          "hit": true,
+          "mean": 0.06,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv5",
+          "G": 38,
+          "W": 47,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.06,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv6",
+          "G": 23,
+          "W": 27,
+          "row": [
+            11,
+            209
+          ],
+          "hit": false,
+          "mean": 0.10416666666666667,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab2",
+          "G": 38,
+          "W": 40,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.05434782608695652,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab3",
+          "G": 39,
+          "W": 51,
+          "row": [
+            11,
+            3
+          ],
+          "hit": false,
+          "mean": 0.019230769230769232,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab8",
+          "G": 50,
+          "W": 56,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.0967741935483871,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 35,
+          "W": 36,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 43,
+          "W": 44,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": true
+        },
+        {
+          "id": "Aa2",
+          "G": 50,
+          "W": 52,
+          "row": [
+            11,
+            670
+          ],
+          "hit": false,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 54,
+          "W": 56,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 60,
+          "W": 62,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 79,
+          "W": 82,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.1,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa3",
+          "G": 11,
+          "W": 12,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.04819277108433735,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa3",
+          "G": 38,
+          "W": 41,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.04819277108433735,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa5",
+          "G": 36,
+          "W": 41,
+          "row": [
+            200,
+            200,
+            11
+          ],
+          "hit": false,
+          "mean": 0.11827956989247312,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Aa5",
+          "G": 43,
+          "W": 49,
+          "row": [
+            11,
+            10
+          ],
+          "hit": true,
+          "mean": 0.11827956989247312,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa6",
+          "G": 61,
+          "W": 63,
+          "row": [
+            11,
+            4
+          ],
+          "hit": false,
+          "mean": 0.05555555555555555,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa6",
+          "G": 81,
+          "W": 84,
+          "row": [
+            11,
+            77
+          ],
+          "hit": false,
+          "mean": 0.05555555555555555,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Cb6",
+          "G": 31,
+          "W": 29,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.034482758620689655,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ca9",
+          "G": 16,
+          "W": 15,
+          "row": [
+            6,
+            11
+          ],
+          "hit": true,
+          "mean": 0.038461538461538464,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ca1",
+          "G": 18,
+          "W": 18,
+          "row": [
+            220,
+            11
+          ],
+          "hit": false,
+          "mean": 0.2962962962962963,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ca1",
+          "G": 19,
+          "W": 19,
+          "row": [
+            380,
+            11
+          ],
+          "hit": true,
+          "mean": 0.2962962962962963,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Er8",
+          "G": 32,
+          "W": 44,
+          "row": [
+            11,
+            208
+          ],
+          "hit": true,
+          "mean": 0.06382978723404255,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ev5",
+          "G": 9,
+          "W": 11,
+          "row": [
+            581,
+            11
+          ],
+          "hit": false,
+          "mean": 0.20930232558139536,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ev8",
+          "G": 37,
+          "W": 39,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.09523809523809523,
+          "blocked": true,
+          "gap": false
+        }
+      ]
+    },
+    {
+      "radius": 1,
+      "sets": [
+        {
+          "all": {
+            "n": 25,
+            "hits": 18,
+            "expected": 6.8423,
+            "excess": 11.1577,
+            "lines": 15
+          },
+          "simple": {
+            "n": 12,
+            "hits": 9,
+            "expected": 2.6552,
+            "excess": 6.3448,
+            "lines": 7
+          },
+          "joined": {
+            "n": 13,
+            "hits": 9,
+            "expected": 4.1871,
+            "excess": 4.8129,
+            "lines": 10
+          },
+          "byPiece": {
+            "A": {
+              "n": 15,
+              "hits": 9,
+              "expected": 3.413,
+              "excess": 5.587,
+              "lines": 7
+            },
+            "B": {
+              "n": 3,
+              "hits": 3,
+              "expected": 0.6308,
+              "excess": 2.3692,
+              "lines": 2
+            },
+            "C": {
+              "n": 4,
+              "hits": 4,
+              "expected": 1.7399,
+              "excess": 2.2601,
+              "lines": 3
+            },
+            "E": {
+              "n": 3,
+              "hits": 2,
+              "expected": 1.0586,
+              "excess": 0.9414,
+              "lines": 3
+            }
+          },
+          "without": {
+            "A": {
+              "n": 10,
+              "hits": 9,
+              "expected": 3.4293,
+              "excess": 5.5707,
+              "lines": 8
+            },
+            "B": {
+              "n": 22,
+              "hits": 15,
+              "expected": 6.2115,
+              "excess": 8.7885,
+              "lines": 13
+            },
+            "C": {
+              "n": 21,
+              "hits": 14,
+              "expected": 5.1024,
+              "excess": 8.8976,
+              "lines": 12
+            },
+            "E": {
+              "n": 22,
+              "hits": 16,
+              "expected": 5.7837,
+              "excess": 10.2163,
+              "lines": 12
+            }
+          },
+          "byLine": {
+            "Bv5": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.36,
+              "excess": 1.64,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.2708,
+              "excess": 0.7292,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1522,
+              "excess": -0.1522,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0577,
+              "excess": -0.0577,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.2903,
+              "excess": -0.2903,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 6,
+              "hits": 6,
+              "expected": 1.6667,
+              "excess": 4.3333,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.2892,
+              "excess": 0.7108,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.6237,
+              "excess": 0.3763,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.3333,
+              "excess": 0.6667,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.069,
+              "excess": 0.931,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1154,
+              "excess": 0.8846,
+              "lines": 1
+            },
+            "Ca1": {
+              "n": 2,
+              "hits": 2,
+              "expected": 1.5556,
+              "excess": 0.4444,
+              "lines": 1
+            },
+            "Er8": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1915,
+              "excess": 0.8085,
+              "lines": 1
+            },
+            "Ev5": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.5814,
+              "excess": -0.5814,
+              "lines": 1
+            },
+            "Ev8": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.2857,
+              "excess": 0.7143,
+              "lines": 1
+            }
+          }
+        },
+        {
+          "all": {
+            "n": 19,
+            "hits": 14,
+            "expected": 3.9164,
+            "excess": 10.0836,
+            "lines": 11
+          },
+          "simple": {
+            "n": 11,
+            "hits": 8,
+            "expected": 2.3695,
+            "excess": 5.6305,
+            "lines": 6
+          },
+          "joined": {
+            "n": 8,
+            "hits": 6,
+            "expected": 1.5468,
+            "excess": 4.4532,
+            "lines": 7
+          },
+          "byPiece": {
+            "A": {
+              "n": 14,
+              "hits": 9,
+              "expected": 3.1012,
+              "excess": 5.8988,
+              "lines": 7
+            },
+            "B": {
+              "n": 3,
+              "hits": 3,
+              "expected": 0.6308,
+              "excess": 2.3692,
+              "lines": 2
+            },
+            "C": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.1844,
+              "excess": 1.8156,
+              "lines": 2
+            },
+            "E": {
+              "n": 0,
+              "hits": 0,
+              "expected": 0,
+              "excess": 0,
+              "lines": 0
+            }
+          },
+          "without": {
+            "A": {
+              "n": 5,
+              "hits": 5,
+              "expected": 0.8152,
+              "excess": 4.1848,
+              "lines": 4
+            },
+            "B": {
+              "n": 16,
+              "hits": 11,
+              "expected": 3.2855,
+              "excess": 7.7145,
+              "lines": 9
+            },
+            "C": {
+              "n": 17,
+              "hits": 12,
+              "expected": 3.732,
+              "excess": 8.268,
+              "lines": 9
+            },
+            "E": {
+              "n": 19,
+              "hits": 14,
+              "expected": 3.9164,
+              "excess": 10.0836,
+              "lines": 11
+            }
+          },
+          "byLine": {
+            "Bv5": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.36,
+              "excess": 1.64,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.2708,
+              "excess": 0.7292,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1522,
+              "excess": -0.1522,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0577,
+              "excess": -0.0577,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.2903,
+              "excess": -0.2903,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 6,
+              "hits": 6,
+              "expected": 1.6667,
+              "excess": 4.3333,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.2892,
+              "excess": 0.7108,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.3118,
+              "excess": 0.6882,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.3333,
+              "excess": 0.6667,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.069,
+              "excess": 0.931,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1154,
+              "excess": 0.8846,
+              "lines": 1
+            }
+          }
+        },
+        {
+          "all": {
+            "n": 18,
+            "hits": 13,
+            "expected": 3.6386,
+            "excess": 9.3614,
+            "lines": 11
+          },
+          "simple": {
+            "n": 10,
+            "hits": 7,
+            "expected": 2.0917,
+            "excess": 4.9083,
+            "lines": 6
+          },
+          "joined": {
+            "n": 8,
+            "hits": 6,
+            "expected": 1.5468,
+            "excess": 4.4532,
+            "lines": 7
+          },
+          "byPiece": {
+            "A": {
+              "n": 13,
+              "hits": 8,
+              "expected": 2.8234,
+              "excess": 5.1766,
+              "lines": 7
+            },
+            "B": {
+              "n": 3,
+              "hits": 3,
+              "expected": 0.6308,
+              "excess": 2.3692,
+              "lines": 2
+            },
+            "C": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.1844,
+              "excess": 1.8156,
+              "lines": 2
+            },
+            "E": {
+              "n": 0,
+              "hits": 0,
+              "expected": 0,
+              "excess": 0,
+              "lines": 0
+            }
+          },
+          "without": {
+            "A": {
+              "n": 5,
+              "hits": 5,
+              "expected": 0.8152,
+              "excess": 4.1848,
+              "lines": 4
+            },
+            "B": {
+              "n": 15,
+              "hits": 10,
+              "expected": 3.0077,
+              "excess": 6.9923,
+              "lines": 9
+            },
+            "C": {
+              "n": 16,
+              "hits": 11,
+              "expected": 3.4542,
+              "excess": 7.5458,
+              "lines": 9
+            },
+            "E": {
+              "n": 18,
+              "hits": 13,
+              "expected": 3.6386,
+              "excess": 9.3614,
+              "lines": 11
+            }
+          },
+          "byLine": {
+            "Bv5": {
+              "n": 2,
+              "hits": 2,
+              "expected": 0.36,
+              "excess": 1.64,
+              "lines": 1
+            },
+            "Bv6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.2708,
+              "excess": 0.7292,
+              "lines": 1
+            },
+            "Ab2": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.1522,
+              "excess": -0.1522,
+              "lines": 1
+            },
+            "Ab3": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.0577,
+              "excess": -0.0577,
+              "lines": 1
+            },
+            "Ab8": {
+              "n": 1,
+              "hits": 0,
+              "expected": 0.2903,
+              "excess": -0.2903,
+              "lines": 1
+            },
+            "Aa2": {
+              "n": 5,
+              "hits": 5,
+              "expected": 1.3889,
+              "excess": 3.6111,
+              "lines": 1
+            },
+            "Aa3": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.2892,
+              "excess": 0.7108,
+              "lines": 1
+            },
+            "Aa5": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.3118,
+              "excess": 0.6882,
+              "lines": 1
+            },
+            "Aa6": {
+              "n": 2,
+              "hits": 1,
+              "expected": 0.3333,
+              "excess": 0.6667,
+              "lines": 1
+            },
+            "Cb6": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.069,
+              "excess": 0.931,
+              "lines": 1
+            },
+            "Ca9": {
+              "n": 1,
+              "hits": 1,
+              "expected": 0.1154,
+              "excess": 0.8846,
+              "lines": 1
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "id": "Bv5",
+          "G": 10,
+          "W": 12,
+          "row": [
+            11,
+            6
+          ],
+          "hit": true,
+          "mean": 0.18,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv5",
+          "G": 38,
+          "W": 47,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.18,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Bv6",
+          "G": 23,
+          "W": 27,
+          "row": [
+            11,
+            209
+          ],
+          "hit": true,
+          "mean": 0.2708333333333333,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab2",
+          "G": 38,
+          "W": 40,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.15217391304347827,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab3",
+          "G": 39,
+          "W": 51,
+          "row": [
+            11,
+            3
+          ],
+          "hit": false,
+          "mean": 0.057692307692307696,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ab8",
+          "G": 50,
+          "W": 56,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.2903225806451613,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 35,
+          "W": 36,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 43,
+          "W": 44,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": true
+        },
+        {
+          "id": "Aa2",
+          "G": 50,
+          "W": 52,
+          "row": [
+            11,
+            670
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 54,
+          "W": 56,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 60,
+          "W": 62,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa2",
+          "G": 79,
+          "W": 82,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2777777777777778,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa3",
+          "G": 11,
+          "W": 12,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.14457831325301204,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa3",
+          "G": 38,
+          "W": 41,
+          "row": [
+            11
+          ],
+          "hit": false,
+          "mean": 0.14457831325301204,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa5",
+          "G": 36,
+          "W": 41,
+          "row": [
+            200,
+            200,
+            11
+          ],
+          "hit": false,
+          "mean": 0.3118279569892473,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Aa5",
+          "G": 43,
+          "W": 49,
+          "row": [
+            11,
+            10
+          ],
+          "hit": true,
+          "mean": 0.3118279569892473,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa6",
+          "G": 61,
+          "W": 63,
+          "row": [
+            11,
+            4
+          ],
+          "hit": true,
+          "mean": 0.16666666666666666,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Aa6",
+          "G": 81,
+          "W": 84,
+          "row": [
+            11,
+            77
+          ],
+          "hit": false,
+          "mean": 0.16666666666666666,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Cb6",
+          "G": 31,
+          "W": 29,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.06896551724137931,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ca9",
+          "G": 16,
+          "W": 15,
+          "row": [
+            6,
+            11
+          ],
+          "hit": true,
+          "mean": 0.11538461538461539,
+          "blocked": false,
+          "gap": false
+        },
+        {
+          "id": "Ca1",
+          "G": 18,
+          "W": 18,
+          "row": [
+            220,
+            11
+          ],
+          "hit": true,
+          "mean": 0.7777777777777778,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ca1",
+          "G": 19,
+          "W": 19,
+          "row": [
+            380,
+            11
+          ],
+          "hit": true,
+          "mean": 0.7777777777777778,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Er8",
+          "G": 32,
+          "W": 44,
+          "row": [
+            11,
+            208
+          ],
+          "hit": true,
+          "mean": 0.19148936170212766,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ev5",
+          "G": 9,
+          "W": 11,
+          "row": [
+            581,
+            11
+          ],
+          "hit": false,
+          "mean": 0.5813953488372093,
+          "blocked": true,
+          "gap": false
+        },
+        {
+          "id": "Ev8",
+          "G": 37,
+          "W": 39,
+          "row": [
+            11
+          ],
+          "hit": true,
+          "mean": 0.2857142857142857,
+          "blocked": true,
+          "gap": false
+        }
+      ]
+    }
+  ]
+]
