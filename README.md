@@ -10,6 +10,8 @@
 
 | Para consultar | Contenido |
 |---|---|
+| [Las dos menciones de *nuku ragi* en Tahua](mamari/nukuRagi.md) | R188–R191 · Al ordenar solo las menciones de *ragi*, los dos 599 de Ab7 quedan frente a las dos expresiones completas. La relación pierde fuerza fuera de esa línea. |
+| [El 683 de Santiago y el giro de San Petersburgo](mamari/paraleloHv8.md) | R183–R187 · Dos límites ubican el pasaje en H y P. El número de componentes al final de Pv9 cambia las alternativas para el centro. |
 | [Los cuatro 290 y el quinto dudoso](mamari/figuras290.md) | R174–R180 · El interior de Ca14 conserva la correspondencia. En Ca1 el pez y el ave enmarcan el 290. En Ab6 el orden favorece a 280. |
 | [El ave de dos cabezas de Ca14](mamari/ave683.md) | R181–R182 · La expresión de Metoro tiene paralelos en Tahua y Échancrée. La posición de 095f continúa abierta. |
 | [Once grupos al final de Mamari, Ca14](mamari/huri002.md) | R170–R173 · Al ocultar cinco signos 290, los otros cuatro puntos de referencia sitúan las cinco menciones de *honu*. La correspondencia pierde fuerza fuera de Ca14. |
@@ -18,12 +20,12 @@
 | [Qué falta para descifrar el rongorongo](docs/METAANALISIS.md) | R157 · Qué puede predecirse fuera de Mamari y [R158 · qué habría que comprobar en Santiago](docs/contrasteHua.md) |
 | [Mamari glifo por glifo](mamari/README.md) | Línea Ca7 completa, 43 componentes y [contraste en otras tres tablillas](mamari/especificidad.md) |
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
-| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 71 referencias, fuentes por informe y procedencia de los datos |
+| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 72 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 182 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 191 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 537 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 549 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
 ## Contexto

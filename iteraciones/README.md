@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 182 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 191 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -188,3 +188,12 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R180](hitos.md#r180) | Desambiguación de Ab6 | ¿Cuál de los dos grupos precede a la mención de ragi? | Orden y variante editorial |
 | [R181](hitos.md#r181) | El doble arco de Ca14 | ¿Qué respaldo tiene la denominación manu kake rua? | Comparación de familia gráfica |
 | [R182](hitos.md#r182) | La variante 095f | ¿Sirve nuku para leer W23? | Contraejemplo |
+| [R183](hitos.md#r183) | El paralelo impreso de Hv8 | ¿Qué puso Barthel sobre 683? | Cotejo documental |
+| [R184](hitos.md#r184) | Delimitación de Hv8 y Pv9–10 | ¿Se localiza el pasaje sin la figura central? | Dos testigos |
+| [R185](hitos.md#r185) | Todos los destinos de 683 | ¿Obliga la secuencia a emparejar 683 y 599? | Alineación ambigua |
+| [R186](hitos.md#r186) | La última figura de Pv9 | ¿Qué cambio de edición desplaza el centro? | Sensibilidad |
+| [R187](hitos.md#r187) | El otro 599g de San Petersburgo | ¿Qué signo aparece en su lugar en Hv7? | Paralelo delimitado |
+| [R188](hitos.md#r188) | Rei a ambos lados de 208 | ¿Qué precede a la repetición en Aa5 y Ab7? | Correspondencia local |
+| [R189](hitos.md#r189) | Qué añade 599 a 009 | ¿Se mantiene la asociación con ragi sin Ab7? | Evidencia débil fuera de la línea |
+| [R190](hitos.md#r190) | Los dos nuku ragi de Ab7 | ¿Se recuperan sin usar nuku en el ajuste? | Reconstrucción retrospectiva |
+| [R191](hitos.md#r191) | La mención de ragi que queda fuera | ¿Se diferencia W77 por la presencia de manu? | Control de cobertura |

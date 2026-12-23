@@ -2005,3 +2005,102 @@ Fuera de Ca14 hay 27 coincidencias de 095 con nuku frente a 5,39 y 5,25 por desp
 **Decisión.** Mantener 095f frente a kua heheu como posición sin lectura confirmada. No reemplazar el recitado por la pauta general.
 
 [ave683.md](../mamari/ave683.md) · [figuras290.js](../mamari/figuras290.js) · [figuras290.json](../mamari/figuras290.json) · [huri002.md](../mamari/huri002.md)
+
+## R183
+
+**El paralelo impreso de Hv8 · ¿Qué puso Barthel sobre 683?**
+2026-12-23 · Cotejo documental
+
+En la página 69 el facsímil coloca V93 sobre 683. En la 68 se lee V9 sobre 9. El comparador digital rotula ambas figuras de P como 599g. La de Pv10 carece de las dos curvas largas de H en los calcos.
+
+**Decisión.** Distinguir remates laterales de cabezas anatómicas. Las fotografías permiten ubicar las líneas y dejan sin resolver los empalmes.
+
+[paraleloHv8.md](../mamari/paraleloHv8.md) · [planHv8.md](../mamari/planHv8.md) · [extraerHv8.ps1](../mamari/extraerHv8.ps1) · [Rongorongo_H-v_Great_Santiago_unretouched.jpg](../mamari/Rongorongo_H-v_Great_Santiago_unretouched.jpg) · [Rongorongo_P-v_Great_St_Petersburg.jpg](../mamari/Rongorongo_P-v_Great_St_Petersburg.jpg) · [Hv8-franja.png](../mamari/Hv8-franja.png) · [Pv9-10-franja.png](../mamari/Pv9-10-franja.png)
+
+## R184
+
+**Delimitación de Hv8 y Pv9–10 · ¿Se localiza el pasaje sin la figura central?**
+2026-12-23 · Dos testigos
+
+Entre 084 001 084 y cada uno de los dos límites derechos aparecen solo H y P en D1 y D2. Al impedir cambios de línea se pierde P.
+
+**Decisión.** Permitir el giro de Pv9 a Pv10. Mantener fuera de la comparación otras caras y discontinuidades de numeración.
+
+[paraleloHv8.md](../mamari/paraleloHv8.md) · [planHv8.md](../mamari/planHv8.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json)
+
+## R185
+
+**Todos los destinos de 683 · ¿Obliga la secuencia a emparejar 683 y 599?**
+2026-12-23 · Alineación ambigua
+
+En 14 de 16 configuraciones un camino óptimo admite 599. Ninguna lo exige y ninguna conserva simultáneamente los dos 006 de H como iguales.
+
+**Decisión.** Retener la comparación de Barthel como posibilidad. No transferir una lectura de P al 683 de Mamari.
+
+[paraleloHv8.md](../mamari/paraleloHv8.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json)
+
+## R186
+
+**La última figura de Pv9 · ¿Qué cambio de edición desplaza el centro?**
+2026-12-23 · Sensibilidad
+
+Por componentes y con coste unitario el algoritmo elige 064 e incluso el 061 de control tras 048. Si se elimina ese componente hay cuatro destinos. Cambiar 330 por 300 altera el número de caminos.
+
+**Decisión.** Revisar en relieve si existe un segundo componente. El algoritmo por sí solo no determina su identidad.
+
+[paraleloHv8.md](../mamari/paraleloHv8.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json)
+
+## R187
+
+**El otro 599g de San Petersburgo · ¿Qué signo aparece en su lugar en Hv7?**
+2026-12-23 · Paralelo delimitado
+
+Tras 002 y antes de 077 570 055 045 280 se encuentra 009 en Hv7 y 599g en Pv8. Solo esos dos pasajes contienen los cinco componentes derechos en ambas matrices. Los extremos de Pv10 difieren de los de Pv8.
+
+**Decisión.** Separar los sufijos y revisar 009 frente a 599 en los recitados de Tahua. No hacer transitivas las sustituciones.
+
+[paraleloHv8.md](../mamari/paraleloHv8.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json)
+
+## R188
+
+**Rei a ambos lados de 208 · ¿Qué precede a la repetición en Aa5 y Ab7?**
+2026-12-23 · Correspondencia local
+
+Entre 83 líneas se recuperan solo Aa5 y Ab7 al buscar 007 208 007 o la secuencia oral de dos rei con un segmento intermedio y moa al final. Antes figuran 009 y 599. Los dos segmentos precedentes comparten únicamente ragi.
+
+**Decisión.** Conservar los cambios en 208 y en la continuación. La selección de los puntos de referencia es retrospectiva.
+
+[nukuRagi.md](../mamari/nukuRagi.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json) · [calcos078.md](../mamari/calcos078.md) · [Ab7-Rei.png](../mamari/Ab7-Rei.png) · [Rongorongo_A-b_Tahua_center.jpg](../mamari/Rongorongo_A-b_Tahua_center.jpg) · [extraerHv8.ps1](../mamari/extraerHv8.ps1)
+
+## R189
+
+**Qué añade 599 a 009 · ¿Se mantiene la asociación con ragi sin Ab7?**
+2026-12-23 · Evidencia débil fuera de la línea
+
+A cuatro puntos hay cinco parejas en siete grupos con 599. Cuatro se suman a las de 009. Sin Ab7 quedan dos adicionales en cinco grupos frente a 0,79 por desplazamiento. El 17,75 % de los desplazamientos alcanza esa ganancia.
+
+**Decisión.** Conservar los fallos de Aa3 y Ab3. Falta una réplica en otra pieza con recitado.
+
+[nukuRagi.md](../mamari/nukuRagi.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json)
+
+## R190
+
+**Los dos nuku ragi de Ab7 · ¿Se recuperan sin usar nuku en el ajuste?**
+2026-12-23 · Reconstrucción retrospectiva
+
+De siete asignaciones en orden, la de menor error máximo omite W77. Los dos 599 reciben W45 y W83, las dos menciones de nuku ragi. En 54 de 95 giros algún código repetido permite cubrir la pareja a cuatro puntos.
+
+**Decisión.** Registrar la correspondencia local. No asignar nuku a un apéndice sin contrastar las demás figuras y el manuscrito.
+
+[nukuRagi.md](../mamari/nukuRagi.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json) · [Ab7-Rei.png](../mamari/Ab7-Rei.png) · [Ab7-hetuu.png](../mamari/Ab7-hetuu.png) · [Rongorongo_A-b_Tahua_right.jpg](../mamari/Rongorongo_A-b_Tahua_right.jpg) · [extraerHv8.ps1](../mamari/extraerHv8.ps1)
+
+## R191
+
+**La mención de ragi que queda fuera · ¿Se diferencia W77 por la presencia de manu?**
+2026-12-23 · Control de cobertura
+
+En 118 segmentos con ragi hay cuatro con manu. A cuatro puntos ninguno tiene cerca 009 o 599 y dos tienen 591. A ocho puntos todos tienen al menos uno de los tres códigos.
+
+**Decisión.** Contrastar Br5 W14 y Ab7 W77 con la fórmula corta de Ev2. Revisar el alcance oral de la acción antes de suplir signos.
+
+[nukuRagi.md](../mamari/nukuRagi.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json)

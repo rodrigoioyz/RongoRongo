@@ -1,0 +1,7616 @@
+{
+  "sensibilidad": [
+    {
+      "final": 64,
+      "par": 330,
+      "coste": 13,
+      "caminos": "1",
+      "delta599": 1,
+      "destinos": [
+        [
+          "64",
+          "1"
+        ]
+      ]
+    },
+    {
+      "final": 64,
+      "par": 300,
+      "coste": 15,
+      "caminos": "5",
+      "delta599": 1,
+      "destinos": [
+        [
+          "64",
+          "5"
+        ]
+      ]
+    },
+    {
+      "final": 61,
+      "par": 330,
+      "coste": 13,
+      "caminos": "1",
+      "delta599": 1,
+      "destinos": [
+        [
+          "61",
+          "1"
+        ]
+      ]
+    },
+    {
+      "final": 61,
+      "par": 300,
+      "coste": 15,
+      "caminos": "5",
+      "delta599": 1,
+      "destinos": [
+        [
+          "61",
+          "5"
+        ]
+      ]
+    },
+    {
+      "final": null,
+      "par": 330,
+      "coste": 13,
+      "caminos": "12",
+      "delta599": 0,
+      "destinos": [
+        [
+          "48",
+          "4"
+        ],
+        [
+          null,
+          "1"
+        ],
+        [
+          "599",
+          "2"
+        ],
+        [
+          "27",
+          "5"
+        ]
+      ]
+    },
+    {
+      "final": null,
+      "par": 300,
+      "coste": 15,
+      "caminos": "60",
+      "delta599": 0,
+      "destinos": [
+        [
+          "48",
+          "20"
+        ],
+        [
+          null,
+          "5"
+        ],
+        [
+          "599",
+          "10"
+        ],
+        [
+          "27",
+          "25"
+        ]
+      ]
+    }
+  ],
+  "ediciones": [
+    {
+      "edicion": "D1",
+      "lineas": 244,
+      "ensayos": [
+        {
+          "der": [
+            381,
+            30
+          ],
+          "caras": [
+            [
+              "Pv9.G43.C62",
+              "Pv10.G10.C14",
+              20,
+              "326 734 74 254 604 290 48 64 599 27 6 84 27 6 330 330 20 332 450 233"
+            ],
+            [
+              "Hv8.G26.C33",
+              "Hv8.G44.C55",
+              18,
+              "306 294 74 256 600 280 6 683 6 27 6 27 330 330 2 230 450 230"
+            ]
+          ],
+          "lineas": [
+            [
+              "Hv8.G26.C33",
+              "Hv8.G44.C55"
+            ]
+          ],
+          "ajustes": [
+            {
+              "modo": "C",
+              "s": 1,
+              "unidades": [
+                18,
+                20
+              ],
+              "coste": 13,
+              "caminos": "1",
+              "destinos": [
+                {
+                  "destino": "Pv9.G51.C72",
+                  "codigo": "64",
+                  "caminos": "1"
+                }
+              ],
+              "delta599": 1,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": 4
+            },
+            {
+              "modo": "C",
+              "s": 2,
+              "unidades": [
+                18,
+                20
+              ],
+              "coste": 24,
+              "caminos": "9656829",
+              "destinos": [
+                {
+                  "destino": "hueco tras Pv9.G47.C67",
+                  "codigo": null,
+                  "caminos": "7098"
+                },
+                {
+                  "destino": "Pv9.G48.C68",
+                  "codigo": "254",
+                  "caminos": "6084"
+                },
+                {
+                  "destino": "hueco tras Pv9.G48.C68",
+                  "codigo": null,
+                  "caminos": "54756"
+                },
+                {
+                  "destino": "Pv9.G49.C69",
+                  "codigo": "604",
+                  "caminos": "45630"
+                },
+                {
+                  "destino": "hueco tras Pv9.G49.C69",
+                  "codigo": null,
+                  "caminos": "207870"
+                },
+                {
+                  "destino": "Pv9.G50.C70",
+                  "codigo": "290",
+                  "caminos": "166296"
+                },
+                {
+                  "destino": "hueco tras Pv9.G50.C70",
+                  "codigo": null,
+                  "caminos": "523224"
+                },
+                {
+                  "destino": "Pv9.G51.C71",
+                  "codigo": "48",
+                  "caminos": "392418"
+                },
+                {
+                  "destino": "hueco tras Pv9.G51.C71",
+                  "codigo": null,
+                  "caminos": "976482"
+                },
+                {
+                  "destino": "Pv9.G51.C72",
+                  "codigo": "64",
+                  "caminos": "650988"
+                },
+                {
+                  "destino": "hueco tras Pv9.G51.C72",
+                  "codigo": null,
+                  "caminos": "1381068"
+                },
+                {
+                  "destino": "Pv10.G1.C1",
+                  "codigo": "599",
+                  "caminos": "690534"
+                },
+                {
+                  "destino": "hueco tras Pv10.G1.C1",
+                  "codigo": null,
+                  "caminos": "1307046"
+                },
+                {
+                  "destino": "Pv10.G2.C2",
+                  "codigo": "27",
+                  "caminos": "653523"
+                },
+                {
+                  "destino": "hueco tras Pv10.G2.C2",
+                  "codigo": null,
+                  "caminos": "1136187"
+                },
+                {
+                  "destino": "hueco tras Pv10.G3.C3",
+                  "codigo": null,
+                  "caminos": "874575"
+                },
+                {
+                  "destino": "Pv10.G4.C4",
+                  "codigo": "84",
+                  "caminos": "291525"
+                },
+                {
+                  "destino": "hueco tras Pv10.G4.C4",
+                  "codigo": null,
+                  "caminos": "291525"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": 2
+            },
+            {
+              "modo": "G",
+              "s": 1,
+              "unidades": [
+                14,
+                14
+              ],
+              "coste": 13,
+              "caminos": "40",
+              "destinos": [
+                {
+                  "destino": "Pv9.G51",
+                  "codigo": "48.64",
+                  "caminos": "30"
+                },
+                {
+                  "destino": "hueco tras Pv9.G51",
+                  "codigo": null,
+                  "caminos": "5"
+                },
+                {
+                  "destino": "Pv10.G1",
+                  "codigo": "599",
+                  "caminos": "5"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": null
+            },
+            {
+              "modo": "G",
+              "s": 2,
+              "unidades": [
+                14,
+                14
+              ],
+              "coste": 24,
+              "caminos": "73919145",
+              "destinos": [
+                {
+                  "destino": "hueco tras inicio",
+                  "codigo": null,
+                  "caminos": "10215"
+                },
+                {
+                  "destino": "Pv9.G46",
+                  "codigo": "326",
+                  "caminos": "8853"
+                },
+                {
+                  "destino": "hueco tras Pv9.G46",
+                  "codigo": null,
+                  "caminos": "115089"
+                },
+                {
+                  "destino": "Pv9.G47",
+                  "codigo": "734.74",
+                  "caminos": "97383"
+                },
+                {
+                  "destino": "hueco tras Pv9.G47",
+                  "codigo": null,
+                  "caminos": "636735"
+                },
+                {
+                  "destino": "Pv9.G48",
+                  "codigo": "254",
+                  "caminos": "520965"
+                },
+                {
+                  "destino": "hueco tras Pv9.G48",
+                  "codigo": null,
+                  "caminos": "2310633"
+                },
+                {
+                  "destino": "Pv9.G49",
+                  "codigo": "604",
+                  "caminos": "1797159"
+                },
+                {
+                  "destino": "hueco tras Pv9.G49",
+                  "codigo": null,
+                  "caminos": "6144663"
+                },
+                {
+                  "destino": "Pv9.G50",
+                  "codigo": "290",
+                  "caminos": "4389045"
+                },
+                {
+                  "destino": "hueco tras Pv9.G50",
+                  "codigo": null,
+                  "caminos": "12438465"
+                },
+                {
+                  "destino": "Pv9.G51",
+                  "codigo": "48.64",
+                  "caminos": "7463079"
+                },
+                {
+                  "destino": "hueco tras Pv9.G51",
+                  "codigo": null,
+                  "caminos": "18364527"
+                },
+                {
+                  "destino": "Pv10.G1",
+                  "codigo": "599",
+                  "caminos": "6121509"
+                },
+                {
+                  "destino": "hueco tras Pv10.G1",
+                  "codigo": null,
+                  "caminos": "13500825"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": null
+            }
+          ]
+        },
+        {
+          "der": [
+            62,
+            1,
+            34,
+            335
+          ],
+          "caras": [
+            [
+              "Pv9.G43.C62",
+              "Pv10.G18.C27",
+              31,
+              "326 734 74 254 604 290 48 64 599 27 6 84 27 6 330 330 20 332 450 233 381 30 473 10 65 61 6 50 6 1 387"
+            ],
+            [
+              "Hv8.G26.C33",
+              "Hv8.G51.C68",
+              29,
+              "306 294 74 256 600 280 6 683 6 27 6 27 330 330 2 230 450 230 381 30 235 10 700 61 61 50 61 380 61"
+            ]
+          ],
+          "lineas": [
+            [
+              "Hv8.G26.C33",
+              "Hv8.G51.C68"
+            ]
+          ],
+          "ajustes": [
+            {
+              "modo": "C",
+              "s": 1,
+              "unidades": [
+                29,
+                31
+              ],
+              "coste": 19,
+              "caminos": "1",
+              "destinos": [
+                {
+                  "destino": "Pv9.G51.C72",
+                  "codigo": "64",
+                  "caminos": "1"
+                }
+              ],
+              "delta599": 1,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": 4
+            },
+            {
+              "modo": "C",
+              "s": 2,
+              "unidades": [
+                29,
+                31
+              ],
+              "coste": 36,
+              "caminos": "25551969534",
+              "destinos": [
+                {
+                  "destino": "hueco tras Pv9.G47.C67",
+                  "codigo": null,
+                  "caminos": "18781308"
+                },
+                {
+                  "destino": "Pv9.G48.C68",
+                  "codigo": "254",
+                  "caminos": "16098264"
+                },
+                {
+                  "destino": "hueco tras Pv9.G48.C68",
+                  "codigo": null,
+                  "caminos": "144884376"
+                },
+                {
+                  "destino": "Pv9.G49.C69",
+                  "codigo": "604",
+                  "caminos": "120736980"
+                },
+                {
+                  "destino": "hueco tras Pv9.G49.C69",
+                  "codigo": null,
+                  "caminos": "550024020"
+                },
+                {
+                  "destino": "Pv9.G50.C70",
+                  "codigo": "290",
+                  "caminos": "440019216"
+                },
+                {
+                  "destino": "hueco tras Pv9.G50.C70",
+                  "codigo": null,
+                  "caminos": "1384450704"
+                },
+                {
+                  "destino": "Pv9.G51.C71",
+                  "codigo": "48",
+                  "caminos": "1038338028"
+                },
+                {
+                  "destino": "hueco tras Pv9.G51.C71",
+                  "codigo": null,
+                  "caminos": "2583771372"
+                },
+                {
+                  "destino": "Pv9.G51.C72",
+                  "codigo": "64",
+                  "caminos": "1722514248"
+                },
+                {
+                  "destino": "hueco tras Pv9.G51.C72",
+                  "codigo": null,
+                  "caminos": "3654305928"
+                },
+                {
+                  "destino": "Pv10.G1.C1",
+                  "codigo": "599",
+                  "caminos": "1827152964"
+                },
+                {
+                  "destino": "hueco tras Pv10.G1.C1",
+                  "codigo": null,
+                  "caminos": "3458443716"
+                },
+                {
+                  "destino": "Pv10.G2.C2",
+                  "codigo": "27",
+                  "caminos": "1729221858"
+                },
+                {
+                  "destino": "hueco tras Pv10.G2.C2",
+                  "codigo": null,
+                  "caminos": "3006350802"
+                },
+                {
+                  "destino": "hueco tras Pv10.G3.C3",
+                  "codigo": null,
+                  "caminos": "2314125450"
+                },
+                {
+                  "destino": "Pv10.G4.C4",
+                  "codigo": "84",
+                  "caminos": "771375150"
+                },
+                {
+                  "destino": "hueco tras Pv10.G4.C4",
+                  "codigo": null,
+                  "caminos": "771375150"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": 2
+            },
+            {
+              "modo": "G",
+              "s": 1,
+              "unidades": [
+                20,
+                21
+              ],
+              "coste": 18,
+              "caminos": "200",
+              "destinos": [
+                {
+                  "destino": "Pv9.G51",
+                  "codigo": "48.64",
+                  "caminos": "150"
+                },
+                {
+                  "destino": "hueco tras Pv9.G51",
+                  "codigo": null,
+                  "caminos": "25"
+                },
+                {
+                  "destino": "Pv10.G1",
+                  "codigo": "599",
+                  "caminos": "25"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": null
+            },
+            {
+              "modo": "G",
+              "s": 2,
+              "unidades": [
+                20,
+                21
+              ],
+              "coste": 33,
+              "caminos": "50338937745",
+              "destinos": [
+                {
+                  "destino": "hueco tras inicio",
+                  "codigo": null,
+                  "caminos": "6956415"
+                },
+                {
+                  "destino": "Pv9.G46",
+                  "codigo": "326",
+                  "caminos": "6028893"
+                },
+                {
+                  "destino": "hueco tras Pv9.G46",
+                  "codigo": null,
+                  "caminos": "78375609"
+                },
+                {
+                  "destino": "Pv9.G47",
+                  "codigo": "734.74",
+                  "caminos": "66317823"
+                },
+                {
+                  "destino": "hueco tras Pv9.G47",
+                  "codigo": null,
+                  "caminos": "433616535"
+                },
+                {
+                  "destino": "Pv9.G48",
+                  "codigo": "254",
+                  "caminos": "354777165"
+                },
+                {
+                  "destino": "hueco tras Pv9.G48",
+                  "codigo": null,
+                  "caminos": "1573541073"
+                },
+                {
+                  "destino": "Pv9.G49",
+                  "codigo": "604",
+                  "caminos": "1223865279"
+                },
+                {
+                  "destino": "hueco tras Pv9.G49",
+                  "codigo": null,
+                  "caminos": "4184515503"
+                },
+                {
+                  "destino": "Pv9.G50",
+                  "codigo": "290",
+                  "caminos": "2988939645"
+                },
+                {
+                  "destino": "hueco tras Pv9.G50",
+                  "codigo": null,
+                  "caminos": "8470594665"
+                },
+                {
+                  "destino": "Pv9.G51",
+                  "codigo": "48.64",
+                  "caminos": "5082356799"
+                },
+                {
+                  "destino": "hueco tras Pv9.G51",
+                  "codigo": null,
+                  "caminos": "12506242887"
+                },
+                {
+                  "destino": "Pv10.G1",
+                  "codigo": "599",
+                  "caminos": "4168747629"
+                },
+                {
+                  "destino": "hueco tras Pv10.G1",
+                  "codigo": null,
+                  "caminos": "9194061825"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": null
+            }
+          ]
+        }
+      ],
+      "alternancias": {
+        "inventarioP": [
+          [
+            "Pv5.G44.C65",
+            "21 10 144 599 44 -702 81"
+          ],
+          [
+            "Pv6.G15.C25",
+            "21 10 144 599 117 -702 81"
+          ],
+          [
+            "Pv7.G36.C58",
+            "21 10 144 599 45 -700 81"
+          ],
+          [
+            "Pv8.G37.C48",
+            "381 252 2 599 77 570 55"
+          ],
+          [
+            "Pv10.G1.C1",
+            "290 48 64 599 27 6 84"
+          ]
+        ],
+        "compartidos": {
+          "5_4": [
+            {
+              "sitio": "Qr8.G15.C20",
+              "valor": 591,
+              "grupos": [
+                "Qr8.G14",
+                "Qr8.G15",
+                "Qr8.G16"
+              ],
+              "tramo": "711 300 5 591 4 21 600"
+            },
+            {
+              "sitio": "Pr8.G9.C14",
+              "valor": 9,
+              "grupos": [
+                "Pr8.G8",
+                "Pr8.G9",
+                "Pr8.G10"
+              ],
+              "tramo": "711 300 5 9 4 2 400"
+            },
+            {
+              "sitio": "Hr8.G43.C55",
+              "valor": 591,
+              "grupos": [
+                "Hr8.G42",
+                "Hr8.G43",
+                "Hr8.G44"
+              ],
+              "tramo": "711 300 5 591 4 2 600"
+            }
+          ],
+          "144_117": [
+            {
+              "sitio": "Qv7.G6.C8",
+              "valor": 591,
+              "grupos": [
+                "Qv7.G5",
+                "Qv7.G6",
+                "Qv7.G7"
+              ],
+              "tramo": "2 10 144 591 117 -700 81"
+            },
+            {
+              "sitio": "Pv6.G15.C25",
+              "valor": 599,
+              "grupos": [
+                "Pv6.G14",
+                "Pv6.G15",
+                "Pv6.G16"
+              ],
+              "tramo": "21 10 144 599 117 -702 81"
+            }
+          ],
+          "260_5": [
+            {
+              "sitio": "Pr3.G51.C85",
+              "valor": 9,
+              "grupos": [
+                "Pr3.G50",
+                "Pr3.G51",
+                "Pr3.G52"
+              ],
+              "tramo": "360 1 260 9 5 1 752"
+            },
+            {
+              "sitio": "Hr4.G7.C9",
+              "valor": 591,
+              "grupos": [
+                "Hr4.G6",
+                "Hr4.G7",
+                "Hr4.G8"
+              ],
+              "tramo": "260 1 260 591 5 1 755"
+            }
+          ],
+          "2_77": [
+            {
+              "sitio": "Pv8.G37.C48",
+              "valor": 599,
+              "grupos": [
+                "Pv8.G36",
+                "Pv8.G37",
+                "Pv8.G38"
+              ],
+              "tramo": "381 252 2 599 77 570 55"
+            },
+            {
+              "sitio": "Hv7.G2.C2",
+              "valor": 9,
+              "grupos": [
+                "Hv7.G1",
+                "Hv7.G2",
+                "Hv7.G3"
+              ],
+              "tramo": "385 242 2 9 77 570 55"
+            }
+          ],
+          "6_6": [
+            {
+              "sitio": "Hv8.G35.C43",
+              "valor": 683,
+              "grupos": [
+                "Hv8.G34",
+                "Hv8.G35",
+                "Hv8.G36"
+              ],
+              "tramo": "600 280 6 683 6 27 6"
+            },
+            {
+              "sitio": "Bv4.G25.C39",
+              "valor": 9,
+              "grupos": [
+                "Bv4.G24",
+                "Bv4.G25",
+                "Bv4.G25"
+              ],
+              "tramo": "3 1 6 9 6 5 6"
+            }
+          ],
+          "305_7": [
+            {
+              "sitio": "Aa5.G21.C24",
+              "valor": 9,
+              "grupos": [
+                "Aa5.G20",
+                "Aa5.G21",
+                "Aa5.G22"
+              ],
+              "tramo": "4 77 305 9 7 208 7"
+            },
+            {
+              "sitio": "Ab7.G42.C54",
+              "valor": 599,
+              "grupos": [
+                "Ab7.G41",
+                "Ab7.G42",
+                "Ab7.G43"
+              ],
+              "tramo": "4 78 305 599 7 208 7"
+            }
+          ],
+          "1_60": [
+            {
+              "sitio": "Ab2.G19.C25",
+              "valor": 9,
+              "grupos": [
+                "Ab2.G18",
+                "Ab2.G19",
+                "Ab2.G20"
+              ],
+              "tramo": "57 8 1 9 60 3 40"
+            },
+            {
+              "sitio": "Ab3.G34.C57",
+              "valor": 599,
+              "grupos": [
+                "Ab3.G33",
+                "Ab3.G34",
+                "Ab3.G35"
+              ],
+              "tramo": "752 360 1 599 60 739 11"
+            }
+          ]
+        },
+        "tras482": [
+          [
+            "Pv7.G31.C51",
+            "81 482 21 10 21 10 144 599 45 -700"
+          ],
+          [
+            "Hv5.G49.C70",
+            "81 482 2 10 2 10 144 9 90 -702"
+          ]
+        ]
+      },
+      "marcos": {
+        "grafia": [
+          {
+            "l": "Ab7",
+            "G": 43,
+            "antes": [
+              599
+            ],
+            "bloque": [
+              [
+                7
+              ],
+              [
+                208
+              ],
+              [
+                7
+              ],
+              [
+                631
+              ]
+            ]
+          },
+          {
+            "l": "Aa5",
+            "G": 22,
+            "antes": [
+              9
+            ],
+            "bloque": [
+              [
+                7
+              ],
+              [
+                208
+              ],
+              [
+                7
+              ],
+              [
+                630
+              ]
+            ]
+          }
+        ],
+        "reducidos": [
+          [
+            "Bv11",
+            36
+          ],
+          [
+            "Ab7",
+            43
+          ],
+          [
+            "Aa3",
+            29
+          ],
+          [
+            "Aa3",
+            31
+          ],
+          [
+            "Aa5",
+            22
+          ]
+        ],
+        "repetidos": [
+          [
+            "Ab7",
+            46
+          ],
+          [
+            "Aa3",
+            33
+          ],
+          [
+            "Aa3",
+            35
+          ],
+          [
+            "Aa3",
+            37
+          ],
+          [
+            "Aa3",
+            39
+          ],
+          [
+            "Aa5",
+            21
+          ]
+        ],
+        "voz": [
+          {
+            "l": "Ab7",
+            "W": 46,
+            "antes": [
+              83,
+              3,
+              78,
+              4
+            ],
+            "bloque": [
+              [
+                33,
+                3,
+                194
+              ],
+              [
+                16,
+                27,
+                5,
+                3,
+                28,
+                85,
+                49
+              ],
+              [
+                33,
+                3,
+                194
+              ],
+              [
+                16,
+                27,
+                5,
+                15,
+                44
+              ]
+            ]
+          },
+          {
+            "l": "Aa5",
+            "W": 21,
+            "antes": [
+              5,
+              36,
+              4
+            ],
+            "bloque": [
+              [
+                7,
+                508,
+                194
+              ],
+              [
+                7,
+                16,
+                595,
+                49
+              ],
+              [
+                5,
+                36,
+                194
+              ],
+              [
+                271,
+                36,
+                44
+              ]
+            ]
+          }
+        ],
+        "comunes": [
+          4
+        ]
+      },
+      "ab7": {
+        "G": 85,
+        "W": 95,
+        "todos": [
+          [
+            "Ab7",
+            45
+          ],
+          [
+            "Ab7",
+            83
+          ]
+        ],
+        "centros": [
+          5,
+          10,
+          42,
+          59,
+          73,
+          77
+        ],
+        "palabras": [
+          6,
+          11,
+          45,
+          67,
+          77,
+          83,
+          88
+        ],
+        "orden": [
+          {
+            "omitida": 77,
+            "destino": [
+              6,
+              11,
+              45,
+              67,
+              83,
+              88
+            ],
+            "max": 2.105263,
+            "errores": [
+              0.495356,
+              0.123839,
+              1.981424,
+              1.176471,
+              1.547988,
+              2.105263
+            ],
+            "para599": [
+              45,
+              83
+            ]
+          },
+          {
+            "omitida": 83,
+            "destino": [
+              6,
+              11,
+              45,
+              67,
+              77,
+              88
+            ],
+            "max": 4.767802,
+            "errores": [
+              0.495356,
+              0.123839,
+              1.981424,
+              1.176471,
+              4.767802,
+              2.105263
+            ],
+            "para599": [
+              45,
+              77
+            ]
+          },
+          {
+            "omitida": 88,
+            "destino": [
+              6,
+              11,
+              45,
+              67,
+              77,
+              83
+            ],
+            "max": 4.767802,
+            "errores": [
+              0.495356,
+              0.123839,
+              1.981424,
+              1.176471,
+              4.767802,
+              3.157895
+            ],
+            "para599": [
+              45,
+              77
+            ]
+          },
+          {
+            "omitida": 67,
+            "destino": [
+              6,
+              11,
+              45,
+              77,
+              83,
+              88
+            ],
+            "max": 11.702786,
+            "errores": [
+              0.495356,
+              0.123839,
+              1.981424,
+              11.702786,
+              1.547988,
+              2.105263
+            ],
+            "para599": [
+              45,
+              83
+            ]
+          },
+          {
+            "omitida": 45,
+            "destino": [
+              6,
+              11,
+              67,
+              77,
+              83,
+              88
+            ],
+            "max": 21.176471,
+            "errores": [
+              0.495356,
+              0.123839,
+              21.176471,
+              11.702786,
+              1.547988,
+              2.105263
+            ],
+            "para599": [
+              67,
+              83
+            ]
+          },
+          {
+            "omitida": 6,
+            "destino": [
+              11,
+              45,
+              67,
+              77,
+              83,
+              88
+            ],
+            "max": 35.665635,
+            "errores": [
+              5.758514,
+              35.665635,
+              21.176471,
+              11.702786,
+              1.547988,
+              2.105263
+            ],
+            "para599": [
+              67,
+              83
+            ]
+          },
+          {
+            "omitida": 11,
+            "destino": [
+              6,
+              45,
+              67,
+              77,
+              83,
+              88
+            ],
+            "max": 35.665635,
+            "errores": [
+              0.495356,
+              35.665635,
+              21.176471,
+              11.702786,
+              1.547988,
+              2.105263
+            ],
+            "para599": [
+              67,
+              83
+            ]
+          }
+        ],
+        "codigos": [
+          52,
+          1,
+          9,
+          5,
+          25,
+          606,
+          74,
+          4,
+          600,
+          40,
+          79,
+          2,
+          360,
+          599,
+          7,
+          631,
+          742,
+          58,
+          60,
+          20
+        ],
+        "giros": [
+          {
+            "m": 2,
+            "actual": [
+              599
+            ],
+            "fijos": 1,
+            "cualquiera": 27
+          },
+          {
+            "m": 3,
+            "actual": [
+              599
+            ],
+            "fijos": 2,
+            "cualquiera": 40
+          },
+          {
+            "m": 4,
+            "actual": [
+              599
+            ],
+            "fijos": 4,
+            "cualquiera": 54
+          },
+          {
+            "m": 5,
+            "actual": [
+              599
+            ],
+            "fijos": 6,
+            "cualquiera": 63
+          },
+          {
+            "m": 6,
+            "actual": [
+              599
+            ],
+            "fijos": 8,
+            "cualquiera": 70
+          },
+          {
+            "m": 8,
+            "actual": [
+              599
+            ],
+            "fijos": 12,
+            "cualquiera": 85
+          }
+        ],
+        "signos": [
+          [
+            1,
+            9,
+            5
+          ],
+          [
+            9
+          ],
+          [
+            599
+          ],
+          [
+            1,
+            9,
+            5
+          ],
+          [
+            599
+          ],
+          [
+            9
+          ]
+        ],
+        "tramos599": [
+          [
+            [
+              305
+            ],
+            [
+              599
+            ],
+            [
+              7
+            ],
+            [
+              208
+            ],
+            [
+              7
+            ]
+          ],
+          [
+            [
+              745,
+              8
+            ],
+            [
+              599
+            ],
+            [
+              300,
+              20
+            ],
+            [
+              20
+            ],
+            [
+              1
+            ]
+          ]
+        ]
+      },
+      "menciones": [
+        {
+          "m": 2,
+          "tipos": [
+            {
+              "clase": "manu",
+              "n": 4,
+              "con9": 0,
+              "con9y599": 0,
+              "conTres": 2
+            },
+            {
+              "clase": "nuku",
+              "n": 2,
+              "con9": 0,
+              "con9y599": 2,
+              "conTres": 2
+            },
+            {
+              "clase": "resto",
+              "n": 112,
+              "con9": 56,
+              "con9y599": 57,
+              "conTres": 57
+            }
+          ],
+          "detalle": [
+            {
+              "l": "Br5",
+              "W": 14,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  18,
+                  [
+                    730
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    63
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 45,
+              "clase": "nuku",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  39,
+                  [
+                    360,
+                    5
+                  ]
+                ],
+                [
+                  40,
+                  [
+                    4,
+                    78
+                  ]
+                ],
+                [
+                  41,
+                  [
+                    305
+                  ]
+                ],
+                [
+                  42,
+                  [
+                    599
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 77,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  68,
+                  [
+                    405
+                  ]
+                ],
+                [
+                  69,
+                  [
+                    53
+                  ]
+                ],
+                [
+                  70,
+                  [
+                    99
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 83,
+              "clase": "nuku",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  73,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    300,
+                    20
+                  ]
+                ],
+                [
+                  75,
+                  [
+                    20
+                  ]
+                ],
+                [
+                  76,
+                  [
+                    1
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 2,
+              "clase": "manu",
+              "familia": [
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380,
+                    1
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 3,
+              "clase": "manu",
+              "familia": [
+                591
+              ],
+              "ventana": [
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "m": 4,
+          "tipos": [
+            {
+              "clase": "manu",
+              "n": 4,
+              "con9": 0,
+              "con9y599": 0,
+              "conTres": 2
+            },
+            {
+              "clase": "nuku",
+              "n": 2,
+              "con9": 1,
+              "con9y599": 2,
+              "conTres": 2
+            },
+            {
+              "clase": "resto",
+              "n": 112,
+              "con9": 84,
+              "con9y599": 85,
+              "conTres": 85
+            }
+          ],
+          "detalle": [
+            {
+              "l": "Br5",
+              "W": 14,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  17,
+                  [
+                    66,
+                    203
+                  ]
+                ],
+                [
+                  18,
+                  [
+                    730
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    63
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    630,
+                    63
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 45,
+              "clase": "nuku",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  37,
+                  [
+                    23
+                  ]
+                ],
+                [
+                  38,
+                  [
+                    451
+                  ]
+                ],
+                [
+                  39,
+                  [
+                    360,
+                    5
+                  ]
+                ],
+                [
+                  40,
+                  [
+                    4,
+                    78
+                  ]
+                ],
+                [
+                  41,
+                  [
+                    305
+                  ]
+                ],
+                [
+                  42,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  43,
+                  [
+                    7
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 77,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  66,
+                  [
+                    606,
+                    58
+                  ]
+                ],
+                [
+                  67,
+                  [
+                    631
+                  ]
+                ],
+                [
+                  68,
+                  [
+                    405
+                  ]
+                ],
+                [
+                  69,
+                  [
+                    53
+                  ]
+                ],
+                [
+                  70,
+                  [
+                    99
+                  ]
+                ],
+                [
+                  71,
+                  [
+                    606
+                  ]
+                ],
+                [
+                  72,
+                  [
+                    745,
+                    8
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 83,
+              "clase": "nuku",
+              "familia": [
+                599,
+                9
+              ],
+              "ventana": [
+                [
+                  71,
+                  [
+                    606
+                  ]
+                ],
+                [
+                  72,
+                  [
+                    745,
+                    8
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    300,
+                    20
+                  ]
+                ],
+                [
+                  75,
+                  [
+                    20
+                  ]
+                ],
+                [
+                  76,
+                  [
+                    1
+                  ]
+                ],
+                [
+                  77,
+                  [
+                    9
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 2,
+              "clase": "manu",
+              "familia": [
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380,
+                    1
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 3,
+              "clase": "manu",
+              "familia": [
+                591,
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380,
+                    1
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ],
+                [
+                  3,
+                  [
+                    600,
+                    591,
+                    6
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "m": 8,
+          "tipos": [
+            {
+              "clase": "manu",
+              "n": 4,
+              "con9": 1,
+              "con9y599": 2,
+              "conTres": 4
+            },
+            {
+              "clase": "nuku",
+              "n": 2,
+              "con9": 1,
+              "con9y599": 2,
+              "conTres": 2
+            },
+            {
+              "clase": "resto",
+              "n": 112,
+              "con9": 93,
+              "con9y599": 95,
+              "conTres": 95
+            }
+          ],
+          "detalle": [
+            {
+              "l": "Br5",
+              "W": 14,
+              "clase": "manu",
+              "familia": [
+                9
+              ],
+              "ventana": [
+                [
+                  15,
+                  [
+                    610
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    9
+                  ]
+                ],
+                [
+                  17,
+                  [
+                    66,
+                    203
+                  ]
+                ],
+                [
+                  18,
+                  [
+                    730
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    63
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    630,
+                    63
+                  ]
+                ],
+                [
+                  21,
+                  [
+                    62,
+                    64
+                  ]
+                ],
+                [
+                  22,
+                  [
+                    65
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 45,
+              "clase": "nuku",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  34,
+                  [
+                    600
+                  ]
+                ],
+                [
+                  35,
+                  [
+                    2
+                  ]
+                ],
+                [
+                  36,
+                  [
+                    755
+                  ]
+                ],
+                [
+                  37,
+                  [
+                    23
+                  ]
+                ],
+                [
+                  38,
+                  [
+                    451
+                  ]
+                ],
+                [
+                  39,
+                  [
+                    360,
+                    5
+                  ]
+                ],
+                [
+                  40,
+                  [
+                    4,
+                    78
+                  ]
+                ],
+                [
+                  41,
+                  [
+                    305
+                  ]
+                ],
+                [
+                  42,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  43,
+                  [
+                    7
+                  ]
+                ],
+                [
+                  44,
+                  [
+                    208
+                  ]
+                ],
+                [
+                  45,
+                  [
+                    7
+                  ]
+                ],
+                [
+                  46,
+                  [
+                    631
+                  ]
+                ],
+                [
+                  47,
+                  [
+                    742
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 77,
+              "clase": "manu",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  63,
+                  [
+                    5
+                  ]
+                ],
+                [
+                  64,
+                  [
+                    60
+                  ]
+                ],
+                [
+                  65,
+                  [
+                    87
+                  ]
+                ],
+                [
+                  66,
+                  [
+                    606,
+                    58
+                  ]
+                ],
+                [
+                  67,
+                  [
+                    631
+                  ]
+                ],
+                [
+                  68,
+                  [
+                    405
+                  ]
+                ],
+                [
+                  69,
+                  [
+                    53
+                  ]
+                ],
+                [
+                  70,
+                  [
+                    99
+                  ]
+                ],
+                [
+                  71,
+                  [
+                    606
+                  ]
+                ],
+                [
+                  72,
+                  [
+                    745,
+                    8
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    300,
+                    20
+                  ]
+                ],
+                [
+                  75,
+                  [
+                    20
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 83,
+              "clase": "nuku",
+              "familia": [
+                599,
+                9
+              ],
+              "ventana": [
+                [
+                  68,
+                  [
+                    405
+                  ]
+                ],
+                [
+                  69,
+                  [
+                    53
+                  ]
+                ],
+                [
+                  70,
+                  [
+                    99
+                  ]
+                ],
+                [
+                  71,
+                  [
+                    606
+                  ]
+                ],
+                [
+                  72,
+                  [
+                    745,
+                    8
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    300,
+                    20
+                  ]
+                ],
+                [
+                  75,
+                  [
+                    20
+                  ]
+                ],
+                [
+                  76,
+                  [
+                    1
+                  ]
+                ],
+                [
+                  77,
+                  [
+                    9
+                  ]
+                ],
+                [
+                  78,
+                  [
+                    469
+                  ]
+                ],
+                [
+                  79,
+                  [
+                    200,
+                    25
+                  ]
+                ],
+                [
+                  80,
+                  [
+                    324
+                  ]
+                ],
+                [
+                  81,
+                  [
+                    453
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 2,
+              "clase": "manu",
+              "familia": [
+                591,
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380,
+                    1
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ],
+                [
+                  3,
+                  [
+                    600,
+                    591,
+                    6
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 3,
+              "clase": "manu",
+              "familia": [
+                591,
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380,
+                    1
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ],
+                [
+                  3,
+                  [
+                    600,
+                    591,
+                    6
+                  ]
+                ],
+                [
+                  4,
+                  [
+                    380,
+                    1
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "ragi": [
+        {
+          "m": 2,
+          "lineas": [
+            {
+              "l": "Ab3",
+              "G": 79,
+              "W": 104,
+              "nueve": [
+                75
+              ],
+              "extra": [
+                34
+              ],
+              "r": [
+                55,
+                97,
+                101
+              ],
+              "cercanos": [
+                [
+                  34,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  92
+                ],
+                [
+                  1,
+                  12
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                12,
+                12
+              ]
+            },
+            {
+              "l": "Ab4",
+              "G": 81,
+              "W": 99,
+              "nueve": [],
+              "extra": [
+                25
+              ],
+              "r": [
+                26,
+                29,
+                65
+              ],
+              "cercanos": [
+                [
+                  25,
+                  [
+                    29
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  88
+                ],
+                [
+                  1,
+                  11
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                11,
+                11
+              ]
+            },
+            {
+              "l": "Ab7",
+              "G": 85,
+              "W": 95,
+              "nueve": [
+                5,
+                10,
+                59,
+                77
+              ],
+              "extra": [
+                42,
+                73
+              ],
+              "r": [
+                6,
+                11,
+                45,
+                67,
+                77,
+                83,
+                88
+              ],
+              "cercanos": [
+                [
+                  42,
+                  [
+                    45
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    83
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  47
+                ],
+                [
+                  1,
+                  40
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "observado": [
+                2,
+                2
+              ],
+              "suma": [
+                56,
+                56
+              ]
+            },
+            {
+              "l": "Aa3",
+              "G": 76,
+              "W": 83,
+              "nueve": [
+                44
+              ],
+              "extra": [
+                37
+              ],
+              "r": [
+                44,
+                51
+              ],
+              "cercanos": [
+                [
+                  37,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  75
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                8,
+                8
+              ]
+            },
+            {
+              "l": "Aa4",
+              "G": 83,
+              "W": 94,
+              "nueve": [
+                27,
+                64
+              ],
+              "extra": [
+                30
+              ],
+              "r": [
+                29,
+                32,
+                66,
+                69,
+                75
+              ],
+              "cercanos": [
+                [
+                  30,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  79
+                ],
+                [
+                  1,
+                  15
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                15,
+                15
+              ]
+            },
+            {
+              "l": "Aa8",
+              "G": 88,
+              "W": 107,
+              "nueve": [
+                2,
+                7,
+                10,
+                15,
+                35,
+                40,
+                58,
+                71
+              ],
+              "extra": [
+                1
+              ],
+              "r": [
+                3,
+                9,
+                12,
+                18,
+                42,
+                49,
+                71,
+                88,
+                101
+              ],
+              "cercanos": [
+                [
+                  1,
+                  [
+                    3
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  106
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "observado": [
+                1,
+                0
+              ],
+              "suma": [
+                27,
+                1
+              ]
+            }
+          ],
+          "todas": {
+            "colaGanancia": 0.069892,
+            "grupos": 7,
+            "solo": 4,
+            "ganancia": 3,
+            "mediaSolo": 1.324266,
+            "mediaGanancia": 1.081275
+          },
+          "sinAb7": {
+            "colaGanancia": 0.40843,
+            "grupos": 5,
+            "solo": 2,
+            "ganancia": 1,
+            "mediaSolo": 0.734792,
+            "mediaGanancia": 0.491802
+          }
+        },
+        {
+          "m": 4,
+          "lineas": [
+            {
+              "l": "Ab3",
+              "G": 79,
+              "W": 104,
+              "nueve": [
+                75
+              ],
+              "extra": [
+                34
+              ],
+              "r": [
+                55,
+                97,
+                101
+              ],
+              "cercanos": [
+                [
+                  34,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  84
+                ],
+                [
+                  1,
+                  20
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                20,
+                20
+              ]
+            },
+            {
+              "l": "Ab4",
+              "G": 81,
+              "W": 99,
+              "nueve": [],
+              "extra": [
+                25
+              ],
+              "r": [
+                26,
+                29,
+                65
+              ],
+              "cercanos": [
+                [
+                  25,
+                  [
+                    29
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  80
+                ],
+                [
+                  1,
+                  19
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                19,
+                19
+              ]
+            },
+            {
+              "l": "Ab7",
+              "G": 85,
+              "W": 95,
+              "nueve": [
+                5,
+                10,
+                59,
+                77
+              ],
+              "extra": [
+                42,
+                73
+              ],
+              "r": [
+                6,
+                11,
+                45,
+                67,
+                77,
+                83,
+                88
+              ],
+              "cercanos": [
+                [
+                  42,
+                  [
+                    45
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    83
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  33
+                ],
+                [
+                  1,
+                  41
+                ],
+                [
+                  2,
+                  21
+                ]
+              ],
+              "observado": [
+                2,
+                2
+              ],
+              "suma": [
+                92,
+                83
+              ]
+            },
+            {
+              "l": "Aa3",
+              "G": 76,
+              "W": 83,
+              "nueve": [
+                44
+              ],
+              "extra": [
+                37
+              ],
+              "r": [
+                44,
+                51
+              ],
+              "cercanos": [
+                [
+                  37,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  71
+                ],
+                [
+                  1,
+                  12
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                12,
+                12
+              ]
+            },
+            {
+              "l": "Aa4",
+              "G": 83,
+              "W": 94,
+              "nueve": [
+                27,
+                64
+              ],
+              "extra": [
+                30
+              ],
+              "r": [
+                29,
+                32,
+                66,
+                69,
+                75
+              ],
+              "cercanos": [
+                [
+                  30,
+                  [
+                    32
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  70
+                ],
+                [
+                  1,
+                  24
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                26,
+                24
+              ]
+            },
+            {
+              "l": "Aa8",
+              "G": 88,
+              "W": 107,
+              "nueve": [
+                2,
+                7,
+                10,
+                15,
+                35,
+                40,
+                58,
+                71
+              ],
+              "extra": [
+                1
+              ],
+              "r": [
+                3,
+                9,
+                12,
+                18,
+                42,
+                49,
+                71,
+                88,
+                101
+              ],
+              "cercanos": [
+                [
+                  1,
+                  [
+                    3
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  106
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "observado": [
+                1,
+                0
+              ],
+              "suma": [
+                43,
+                1
+              ]
+            }
+          ],
+          "todas": {
+            "colaGanancia": 0.051116,
+            "grupos": 7,
+            "solo": 5,
+            "ganancia": 4,
+            "mediaSolo": 2.175691,
+            "mediaGanancia": 1.667154
+          },
+          "sinAb7": {
+            "colaGanancia": 0.177512,
+            "grupos": 5,
+            "solo": 3,
+            "ganancia": 2,
+            "mediaSolo": 1.20727,
+            "mediaGanancia": 0.79347
+          }
+        },
+        {
+          "m": 8,
+          "lineas": [
+            {
+              "l": "Ab3",
+              "G": 79,
+              "W": 104,
+              "nueve": [
+                75
+              ],
+              "extra": [
+                34
+              ],
+              "r": [
+                55,
+                97,
+                101
+              ],
+              "cercanos": [
+                [
+                  34,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  68
+                ],
+                [
+                  1,
+                  36
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                36,
+                36
+              ]
+            },
+            {
+              "l": "Ab4",
+              "G": 81,
+              "W": 99,
+              "nueve": [],
+              "extra": [
+                25
+              ],
+              "r": [
+                26,
+                29,
+                65
+              ],
+              "cercanos": [
+                [
+                  25,
+                  [
+                    26,
+                    29
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  64
+                ],
+                [
+                  1,
+                  35
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                35,
+                35
+              ]
+            },
+            {
+              "l": "Ab7",
+              "G": 85,
+              "W": 95,
+              "nueve": [
+                5,
+                10,
+                59,
+                77
+              ],
+              "extra": [
+                42,
+                73
+              ],
+              "r": [
+                6,
+                11,
+                45,
+                67,
+                77,
+                83,
+                88
+              ],
+              "cercanos": [
+                [
+                  42,
+                  [
+                    45
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    77,
+                    83,
+                    88
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  12
+                ],
+                [
+                  1,
+                  43
+                ],
+                [
+                  2,
+                  40
+                ]
+              ],
+              "observado": [
+                2,
+                2
+              ],
+              "suma": [
+                140,
+                123
+              ]
+            },
+            {
+              "l": "Aa3",
+              "G": 76,
+              "W": 83,
+              "nueve": [
+                44
+              ],
+              "extra": [
+                37
+              ],
+              "r": [
+                44,
+                51
+              ],
+              "cercanos": [
+                [
+                  37,
+                  [
+                    44
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  62
+                ],
+                [
+                  1,
+                  21
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                21,
+                21
+              ]
+            },
+            {
+              "l": "Aa4",
+              "G": 83,
+              "W": 94,
+              "nueve": [
+                27,
+                64
+              ],
+              "extra": [
+                30
+              ],
+              "r": [
+                29,
+                32,
+                66,
+                69,
+                75
+              ],
+              "cercanos": [
+                [
+                  30,
+                  [
+                    29,
+                    32
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  54
+                ],
+                [
+                  1,
+                  40
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                42,
+                40
+              ]
+            },
+            {
+              "l": "Aa8",
+              "G": 88,
+              "W": 107,
+              "nueve": [
+                2,
+                7,
+                10,
+                15,
+                35,
+                40,
+                58,
+                71
+              ],
+              "extra": [
+                1
+              ],
+              "r": [
+                3,
+                9,
+                12,
+                18,
+                42,
+                49,
+                71,
+                88,
+                101
+              ],
+              "cercanos": [
+                [
+                  1,
+                  [
+                    3,
+                    9
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  106
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "observado": [
+                1,
+                0
+              ],
+              "suma": [
+                67,
+                1
+              ]
+            }
+          ],
+          "todas": {
+            "colaGanancia": 0.057681,
+            "grupos": 7,
+            "solo": 6,
+            "ganancia": 5,
+            "mediaSolo": 3.499362,
+            "mediaGanancia": 2.682316
+          },
+          "sinAb7": {
+            "colaGanancia": 0.121729,
+            "grupos": 5,
+            "solo": 4,
+            "ganancia": 3,
+            "mediaSolo": 2.025678,
+            "mediaGanancia": 1.387579
+          }
+        }
+      ],
+      "exterior": {
+        "totales": [
+          [
+            683,
+            1,
+            1
+          ],
+          [
+            599,
+            15,
+            14
+          ],
+          [
+            93,
+            50,
+            48
+          ]
+        ],
+        "compartidos": [],
+        "obs": [
+          [
+            "Qr3.G19.C29",
+            93,
+            "3_3"
+          ],
+          [
+            "Qr3.G23.C37",
+            93,
+            "3_3"
+          ],
+          [
+            "Qr3.G25.C41",
+            93,
+            "3_3"
+          ],
+          [
+            "Qr8.G4.C5",
+            93,
+            "7_50"
+          ],
+          [
+            "Qr8.G34.C43",
+            93,
+            "7_306"
+          ],
+          [
+            "Qv3.G41.C49",
+            93,
+            "21_381"
+          ],
+          [
+            "Qv6.G17.C20",
+            93,
+            "734_254"
+          ],
+          [
+            "Pr5.G75.C104",
+            93,
+            "60_70"
+          ],
+          [
+            "Pr11.G26.C33",
+            599,
+            null
+          ],
+          [
+            "Pv5.G44.C65",
+            599,
+            "144_44"
+          ],
+          [
+            "Pv6.G15.C25",
+            599,
+            "144_117"
+          ],
+          [
+            "Pv7.G36.C58",
+            599,
+            "144_45"
+          ],
+          [
+            "Pv8.G37.C48",
+            599,
+            "2_77"
+          ],
+          [
+            "Pv9.G15.C21",
+            93,
+            "370_2"
+          ],
+          [
+            "Pv10.G20.C31",
+            93,
+            "200_401"
+          ],
+          [
+            "Pv10.G22.C35",
+            93,
+            "200_608"
+          ],
+          [
+            "Hr3.G31.C49",
+            93,
+            "3_3"
+          ],
+          [
+            "Hr3.G35.C57",
+            93,
+            "3_3"
+          ],
+          [
+            "Hr3.G37.C61",
+            93,
+            "3_3"
+          ],
+          [
+            "Hr6.G30.C32",
+            93,
+            "60_70"
+          ],
+          [
+            "Hr9.G7.C10",
+            93,
+            null
+          ],
+          [
+            "Hv2.G10.C11",
+            93,
+            "216_446"
+          ],
+          [
+            "Hv2.G20.C23",
+            93,
+            "421_87"
+          ],
+          [
+            "Hv3.G24.C33",
+            93,
+            "736_254"
+          ],
+          [
+            "Hv7.G46.C67",
+            93,
+            "370_2"
+          ],
+          [
+            "Hv8.G7.C10",
+            93,
+            "600_2"
+          ],
+          [
+            "Hv8.G54.C72",
+            93,
+            "200_600"
+          ],
+          [
+            "Hv9.G3.C3",
+            93,
+            "280_608"
+          ],
+          [
+            "Hv11.G17.C20",
+            93,
+            "700_22"
+          ],
+          [
+            "Hv11.G19.C22",
+            93,
+            "22_81"
+          ],
+          [
+            "Aa1.G53.C72",
+            93,
+            "60_70"
+          ],
+          [
+            "Aa1.G80.C105",
+            93,
+            "200_670"
+          ],
+          [
+            "Aa2.G30.C40",
+            93,
+            "66_61"
+          ],
+          [
+            "Aa2.G72.C89",
+            93,
+            "6_302"
+          ],
+          [
+            "Aa3.G37.C53",
+            599,
+            "325_11"
+          ],
+          [
+            "Aa3.G52.C70",
+            93,
+            "4_144"
+          ],
+          [
+            "Aa4.G30.C40",
+            599,
+            "737_430"
+          ],
+          [
+            "Aa8.G1.C1",
+            599,
+            "139_25"
+          ],
+          [
+            "Aa8.G61.C89",
+            93,
+            "774_774"
+          ],
+          [
+            "Aa8.G67.C95",
+            93,
+            "280_50"
+          ],
+          [
+            "Aa8.G78.C109",
+            93,
+            "95_240"
+          ],
+          [
+            "Ab3.G7.C13",
+            93,
+            "3_3"
+          ],
+          [
+            "Ab3.G10.C18",
+            93,
+            "3_3"
+          ],
+          [
+            "Ab3.G12.C22",
+            93,
+            "3_3"
+          ],
+          [
+            "Ab3.G34.C57",
+            599,
+            "1_60"
+          ],
+          [
+            "Ab4.G25.C37",
+            599,
+            "10_5"
+          ],
+          [
+            "Ab5.G17.C23",
+            93,
+            "50_3"
+          ],
+          [
+            "Ab6.G67.C96",
+            93,
+            "69_10"
+          ],
+          [
+            "Ab7.G42.C54",
+            599,
+            "305_7"
+          ],
+          [
+            "Ab7.G73.C95",
+            599,
+            "8_300"
+          ],
+          [
+            "Ab8.G39.C53",
+            93,
+            "95_755"
+          ],
+          [
+            "Ca14.G25.C33",
+            683,
+            "290_1"
+          ],
+          [
+            "Br9.G48.C54",
+            93,
+            null
+          ],
+          [
+            "Gr4.G16.C29",
+            93,
+            "7_75"
+          ],
+          [
+            "Gr8.G35.C37",
+            599,
+            "2_59"
+          ],
+          [
+            "Ra5.G5.C5",
+            599,
+            "600_7"
+          ],
+          [
+            "Rb2.G8.C10",
+            93,
+            "3_40"
+          ],
+          [
+            "Er8.G9.C11",
+            93,
+            "380_69"
+          ],
+          [
+            "Da5.G14.C16",
+            93,
+            "730_20"
+          ],
+          [
+            "Db3.G13.C21",
+            93,
+            "12_200"
+          ],
+          [
+            "Db6.G12.C12",
+            93,
+            "200_9"
+          ],
+          [
+            "Sa3.G23.C32",
+            93,
+            "141_1"
+          ],
+          [
+            "Ia04.G71.C103",
+            599,
+            "71_606"
+          ],
+          [
+            "Ia03.G89.C123",
+            93,
+            "11_205"
+          ],
+          [
+            "Ia01.G55.C75",
+            93,
+            "76_726"
+          ],
+          [
+            "Ia01.G96.C131",
+            93,
+            "76_90"
+          ]
+        ]
+      },
+      "exteriorPorLinea": [],
+      "exploracion": [
+        {
+          "iz": [
+            2
+          ],
+          "de": [
+            77,
+            570,
+            55,
+            45,
+            280
+          ],
+          "casos": [
+            [
+              "Pv8.G37.C48",
+              599,
+              "599"
+            ],
+            [
+              "Hv7.G2.C2",
+              9,
+              "9"
+            ]
+          ],
+          "derecha": [
+            "Pv8.G38.C49",
+            "Hv7.G3.C3"
+          ]
+        },
+        {
+          "iz": [
+            370
+          ],
+          "de": [
+            2,
+            1
+          ],
+          "casos": [
+            [
+              "Pv9.G15.C21",
+              93,
+              "93"
+            ],
+            [
+              "Hv7.G46.C67",
+              93,
+              "370.93"
+            ]
+          ],
+          "derecha": [
+            "Pr9.G34.C44",
+            "Pv9.G16.C22",
+            "Hr2.G13.C16",
+            "Hv7.G47.C68",
+            "Aa8.G73.C104",
+            "Ab8.G36.C49",
+            "Ab8.G56.C76",
+            "Ca3.G23.C36",
+            "Ca5.G13.C14",
+            "Cb5.G14.C21",
+            "Cb11.G6.C7",
+            "Bv7.G19.C24",
+            "Ra8.G10.C10",
+            "Ev1.G4.C4",
+            "Ev3.G2.C2",
+            "Ev4.G10.C13",
+            "Ev5.G5.C6",
+            "Ev6.G24.C34",
+            "Da5.G17.C19",
+            "Sb4.G32.C47",
+            "Sb4.G37.C52",
+            "Sb4.G41.C57",
+            "Sb4.G47.C64",
+            "Na5.G15.C16",
+            "Ia11.G115.C169"
+          ]
+        },
+        {
+          "iz": [
+            6
+          ],
+          "de": [
+            6
+          ],
+          "casos": [
+            [
+              "Pr3.G25.C39",
+              95,
+              "95.6.3"
+            ],
+            [
+              "Pr4.G22.C28",
+              1,
+              "1.6.109"
+            ],
+            [
+              "Pr4.G27.C37",
+              65,
+              "65.6"
+            ],
+            [
+              "Pv10.G13.C20",
+              50,
+              "6.50"
+            ],
+            [
+              "Hr4.G35.C49",
+              1,
+              "1.6.109"
+            ],
+            [
+              "Hv8.G35.C43",
+              683,
+              "683"
+            ],
+            [
+              "Hv8.G37.C45",
+              27,
+              "27"
+            ],
+            [
+              "Aa7.G80.C116",
+              1,
+              "6.1.6"
+            ],
+            [
+              "Aa7.G81.C118",
+              1,
+              "1.6"
+            ],
+            [
+              "Ab8.G29.C40",
+              773,
+              "6.773.6"
+            ],
+            [
+              "Ca13.G2.C3",
+              49,
+              "49.6"
+            ],
+            [
+              "Bv4.G2.C4",
+              1,
+              "6.1"
+            ],
+            [
+              "Bv4.G25.C39",
+              9,
+              "9.6"
+            ],
+            [
+              "Bv4.G26.C41",
+              5,
+              "5.6"
+            ],
+            [
+              "Bv5.G10.C12",
+              11,
+              "11.6"
+            ],
+            [
+              "Bv8.G21.C39",
+              1,
+              "6.1.6"
+            ],
+            [
+              "Gr7.G17.C25",
+              1,
+              "6.1.6"
+            ],
+            [
+              "Gr8.G3.C3",
+              124,
+              "124"
+            ],
+            [
+              "Gr8.G23.C23",
+              124,
+              "124"
+            ],
+            [
+              "Gv7.G30.C41",
+              500,
+              "6.500.6.500.44"
+            ],
+            [
+              "Rb8.G17.C21",
+              73,
+              "73.6"
+            ],
+            [
+              "Ev3.G13.C19",
+              1,
+              "1"
+            ],
+            [
+              "Ev3.G15.C21",
+              0,
+              "0"
+            ],
+            [
+              "Ev6.G38.C56",
+              1,
+              "6.1"
+            ],
+            [
+              "Ev8.G3.C5",
+              1,
+              "1.6"
+            ],
+            [
+              "Sa8.G6.C7",
+              0,
+              "0"
+            ],
+            [
+              "Sb2.G40.C43",
+              2,
+              "2.6"
+            ],
+            [
+              "Sb2.G41.C45",
+              2,
+              "2.6"
+            ],
+            [
+              "Ia09.G116.C163",
+              48,
+              "6.48.6"
+            ],
+            [
+              "Ia03.G44.C60",
+              72,
+              "6.72.6"
+            ],
+            [
+              "Ia13.G52.C78",
+              700,
+              "6.700.6"
+            ]
+          ],
+          "derecha": 311
+        },
+        {
+          "iz": [
+            290
+          ],
+          "de": [
+            1
+          ],
+          "casos": [
+            [
+              "Hv8.G1.C1",
+              79,
+              "79"
+            ],
+            [
+              "Hv11.G8.C9",
+              260,
+              "260.1"
+            ],
+            [
+              "Ab6.G81.C118",
+              96,
+              "290.96"
+            ],
+            [
+              "Ca1.G10.C15",
+              600,
+              "600"
+            ],
+            [
+              "Ca14.G22.C30",
+              95,
+              "95"
+            ],
+            [
+              "Ca14.G25.C33",
+              683,
+              "683"
+            ],
+            [
+              "Gv6.G27.C34",
+              200,
+              "200.1.8"
+            ],
+            [
+              "Kv1.G7.C7",
+              20,
+              "20"
+            ]
+          ],
+          "derecha": 730
+        },
+        {
+          "iz": [
+            27,
+            6
+          ],
+          "de": [
+            27
+          ],
+          "casos": [
+            [
+              "Pv10.G4.C4",
+              84,
+              "84"
+            ]
+          ],
+          "derecha": 82
+        }
+      ]
+    },
+    {
+      "edicion": "D2",
+      "lineas": 338,
+      "ensayos": [
+        {
+          "der": [
+            381,
+            30
+          ],
+          "caras": [
+            [
+              "Hb8.G26.C33",
+              "Hb8.G44.C55",
+              18,
+              "306 294 74 256 600 280 6 683 6 27 6 27 330 330 2 230 450 230"
+            ],
+            [
+              "Pb9.G44.C62",
+              "Pb10.G10.C14",
+              19,
+              "326 734 74 254 604 290 48 599 27 6 84 27 6 300 300 20 332 450 233"
+            ]
+          ],
+          "lineas": [
+            [
+              "Hb8.G26.C33",
+              "Hb8.G44.C55"
+            ]
+          ],
+          "ajustes": [
+            {
+              "modo": "C",
+              "s": 1,
+              "unidades": [
+                18,
+                19
+              ],
+              "coste": 15,
+              "caminos": "60",
+              "destinos": [
+                {
+                  "destino": "Pb9.G52.C71",
+                  "codigo": "48",
+                  "caminos": "20"
+                },
+                {
+                  "destino": "hueco tras Pb9.G52.C71",
+                  "codigo": null,
+                  "caminos": "5"
+                },
+                {
+                  "destino": "Pb10.G1.C1",
+                  "codigo": "599",
+                  "caminos": "10"
+                },
+                {
+                  "destino": "Pb10.G2.C2",
+                  "codigo": "27",
+                  "caminos": "25"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": 3
+            },
+            {
+              "modo": "C",
+              "s": 2,
+              "unidades": [
+                18,
+                19
+              ],
+              "coste": 27,
+              "caminos": "244103769",
+              "destinos": [
+                {
+                  "destino": "hueco tras Pb9.G48.C67",
+                  "codigo": null,
+                  "caminos": "318708"
+                },
+                {
+                  "destino": "Pb9.G49.C68",
+                  "codigo": "254",
+                  "caminos": "265590"
+                },
+                {
+                  "destino": "hueco tras Pb9.G49.C68",
+                  "codigo": null,
+                  "caminos": "2390310"
+                },
+                {
+                  "destino": "Pb9.G50.C69",
+                  "codigo": "604",
+                  "caminos": "1912248"
+                },
+                {
+                  "destino": "hueco tras Pb9.G50.C69",
+                  "codigo": null,
+                  "caminos": "8711352"
+                },
+                {
+                  "destino": "Pb9.G51.C70",
+                  "codigo": "290",
+                  "caminos": "6533514"
+                },
+                {
+                  "destino": "hueco tras Pb9.G51.C70",
+                  "codigo": null,
+                  "caminos": "20556666"
+                },
+                {
+                  "destino": "Pb9.G52.C71",
+                  "codigo": "48",
+                  "caminos": "13704444"
+                },
+                {
+                  "destino": "hueco tras Pb9.G52.C71",
+                  "codigo": null,
+                  "caminos": "34101756"
+                },
+                {
+                  "destino": "Pb10.G1.C1",
+                  "codigo": "599",
+                  "caminos": "17050878"
+                },
+                {
+                  "destino": "hueco tras Pb10.G1.C1",
+                  "codigo": null,
+                  "caminos": "36173358"
+                },
+                {
+                  "destino": "Pb10.G2.C2",
+                  "codigo": "27",
+                  "caminos": "18086679"
+                },
+                {
+                  "destino": "hueco tras Pb10.G2.C2",
+                  "codigo": null,
+                  "caminos": "34234551"
+                },
+                {
+                  "destino": "hueco tras Pb10.G3.C3",
+                  "codigo": null,
+                  "caminos": "30038229"
+                },
+                {
+                  "destino": "Pb10.G4.C4",
+                  "codigo": "84",
+                  "caminos": "10012743"
+                },
+                {
+                  "destino": "hueco tras Pb10.G4.C4",
+                  "codigo": null,
+                  "caminos": "10012743"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": 2
+            },
+            {
+              "modo": "G",
+              "s": 1,
+              "unidades": [
+                14,
+                14
+              ],
+              "coste": 13,
+              "caminos": "40",
+              "destinos": [
+                {
+                  "destino": "Pb9.G52",
+                  "codigo": "48",
+                  "caminos": "30"
+                },
+                {
+                  "destino": "hueco tras Pb9.G52",
+                  "codigo": null,
+                  "caminos": "5"
+                },
+                {
+                  "destino": "Pb10.G1",
+                  "codigo": "599",
+                  "caminos": "5"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": null
+            },
+            {
+              "modo": "G",
+              "s": 2,
+              "unidades": [
+                14,
+                14
+              ],
+              "coste": 24,
+              "caminos": "73919145",
+              "destinos": [
+                {
+                  "destino": "hueco tras inicio",
+                  "codigo": null,
+                  "caminos": "10215"
+                },
+                {
+                  "destino": "Pb9.G47",
+                  "codigo": "326",
+                  "caminos": "8853"
+                },
+                {
+                  "destino": "hueco tras Pb9.G47",
+                  "codigo": null,
+                  "caminos": "115089"
+                },
+                {
+                  "destino": "Pb9.G48",
+                  "codigo": "734.74",
+                  "caminos": "97383"
+                },
+                {
+                  "destino": "hueco tras Pb9.G48",
+                  "codigo": null,
+                  "caminos": "636735"
+                },
+                {
+                  "destino": "Pb9.G49",
+                  "codigo": "254",
+                  "caminos": "520965"
+                },
+                {
+                  "destino": "hueco tras Pb9.G49",
+                  "codigo": null,
+                  "caminos": "2310633"
+                },
+                {
+                  "destino": "Pb9.G50",
+                  "codigo": "604",
+                  "caminos": "1797159"
+                },
+                {
+                  "destino": "hueco tras Pb9.G50",
+                  "codigo": null,
+                  "caminos": "6144663"
+                },
+                {
+                  "destino": "Pb9.G51",
+                  "codigo": "290",
+                  "caminos": "4389045"
+                },
+                {
+                  "destino": "hueco tras Pb9.G51",
+                  "codigo": null,
+                  "caminos": "12438465"
+                },
+                {
+                  "destino": "Pb9.G52",
+                  "codigo": "48",
+                  "caminos": "7463079"
+                },
+                {
+                  "destino": "hueco tras Pb9.G52",
+                  "codigo": null,
+                  "caminos": "18364527"
+                },
+                {
+                  "destino": "Pb10.G1",
+                  "codigo": "599",
+                  "caminos": "6121509"
+                },
+                {
+                  "destino": "hueco tras Pb10.G1",
+                  "codigo": null,
+                  "caminos": "13500825"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": null
+            }
+          ]
+        },
+        {
+          "der": [
+            62,
+            1,
+            34,
+            335
+          ],
+          "caras": [
+            [
+              "Hb8.G26.C33",
+              "Hb8.G51.C68",
+              29,
+              "306 294 74 256 600 280 6 683 6 27 6 27 330 330 2 230 450 230 381 30 235 10 700 61 61 50 61 380 61"
+            ],
+            [
+              "Pb9.G44.C62",
+              "Pb10.G18.C27",
+              30,
+              "326 734 74 254 604 290 48 599 27 6 84 27 6 300 300 20 332 450 233 381 30 473 10 65 61 6 50 6 1 387"
+            ]
+          ],
+          "lineas": [
+            [
+              "Hb8.G26.C33",
+              "Hb8.G51.C68"
+            ]
+          ],
+          "ajustes": [
+            {
+              "modo": "C",
+              "s": 1,
+              "unidades": [
+                29,
+                30
+              ],
+              "coste": 21,
+              "caminos": "60",
+              "destinos": [
+                {
+                  "destino": "Pb9.G52.C71",
+                  "codigo": "48",
+                  "caminos": "20"
+                },
+                {
+                  "destino": "hueco tras Pb9.G52.C71",
+                  "codigo": null,
+                  "caminos": "5"
+                },
+                {
+                  "destino": "Pb10.G1.C1",
+                  "codigo": "599",
+                  "caminos": "10"
+                },
+                {
+                  "destino": "Pb10.G2.C2",
+                  "codigo": "27",
+                  "caminos": "25"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": 3
+            },
+            {
+              "modo": "C",
+              "s": 2,
+              "unidades": [
+                29,
+                30
+              ],
+              "coste": 39,
+              "caminos": "645898572774",
+              "destinos": [
+                {
+                  "destino": "hueco tras Pb9.G48.C67",
+                  "codigo": null,
+                  "caminos": "843301368"
+                },
+                {
+                  "destino": "Pb9.G49.C68",
+                  "codigo": "254",
+                  "caminos": "702751140"
+                },
+                {
+                  "destino": "hueco tras Pb9.G49.C68",
+                  "codigo": null,
+                  "caminos": "6324760260"
+                },
+                {
+                  "destino": "Pb9.G50.C69",
+                  "codigo": "604",
+                  "caminos": "5059808208"
+                },
+                {
+                  "destino": "hueco tras Pb9.G50.C69",
+                  "codigo": null,
+                  "caminos": "23050237392"
+                },
+                {
+                  "destino": "Pb9.G51.C70",
+                  "codigo": "290",
+                  "caminos": "17287678044"
+                },
+                {
+                  "destino": "hueco tras Pb9.G51.C70",
+                  "codigo": null,
+                  "caminos": "54392938236"
+                },
+                {
+                  "destino": "Pb9.G52.C71",
+                  "codigo": "48",
+                  "caminos": "36261958824"
+                },
+                {
+                  "destino": "hueco tras Pb9.G52.C71",
+                  "codigo": null,
+                  "caminos": "90233246376"
+                },
+                {
+                  "destino": "Pb10.G1.C1",
+                  "codigo": "599",
+                  "caminos": "45116623188"
+                },
+                {
+                  "destino": "hueco tras Pb10.G1.C1",
+                  "codigo": null,
+                  "caminos": "95714705268"
+                },
+                {
+                  "destino": "Pb10.G2.C2",
+                  "codigo": "27",
+                  "caminos": "47857352634"
+                },
+                {
+                  "destino": "hueco tras Pb10.G2.C2",
+                  "codigo": null,
+                  "caminos": "90584621946"
+                },
+                {
+                  "destino": "hueco tras Pb10.G3.C3",
+                  "codigo": null,
+                  "caminos": "79481153934"
+                },
+                {
+                  "destino": "Pb10.G4.C4",
+                  "codigo": "84",
+                  "caminos": "26493717978"
+                },
+                {
+                  "destino": "hueco tras Pb10.G4.C4",
+                  "codigo": null,
+                  "caminos": "26493717978"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": 2
+            },
+            {
+              "modo": "G",
+              "s": 1,
+              "unidades": [
+                20,
+                21
+              ],
+              "coste": 18,
+              "caminos": "200",
+              "destinos": [
+                {
+                  "destino": "Pb9.G52",
+                  "codigo": "48",
+                  "caminos": "150"
+                },
+                {
+                  "destino": "hueco tras Pb9.G52",
+                  "codigo": null,
+                  "caminos": "25"
+                },
+                {
+                  "destino": "Pb10.G1",
+                  "codigo": "599",
+                  "caminos": "25"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": null
+            },
+            {
+              "modo": "G",
+              "s": 2,
+              "unidades": [
+                20,
+                21
+              ],
+              "coste": 33,
+              "caminos": "50338937745",
+              "destinos": [
+                {
+                  "destino": "hueco tras inicio",
+                  "codigo": null,
+                  "caminos": "6956415"
+                },
+                {
+                  "destino": "Pb9.G47",
+                  "codigo": "326",
+                  "caminos": "6028893"
+                },
+                {
+                  "destino": "hueco tras Pb9.G47",
+                  "codigo": null,
+                  "caminos": "78375609"
+                },
+                {
+                  "destino": "Pb9.G48",
+                  "codigo": "734.74",
+                  "caminos": "66317823"
+                },
+                {
+                  "destino": "hueco tras Pb9.G48",
+                  "codigo": null,
+                  "caminos": "433616535"
+                },
+                {
+                  "destino": "Pb9.G49",
+                  "codigo": "254",
+                  "caminos": "354777165"
+                },
+                {
+                  "destino": "hueco tras Pb9.G49",
+                  "codigo": null,
+                  "caminos": "1573541073"
+                },
+                {
+                  "destino": "Pb9.G50",
+                  "codigo": "604",
+                  "caminos": "1223865279"
+                },
+                {
+                  "destino": "hueco tras Pb9.G50",
+                  "codigo": null,
+                  "caminos": "4184515503"
+                },
+                {
+                  "destino": "Pb9.G51",
+                  "codigo": "290",
+                  "caminos": "2988939645"
+                },
+                {
+                  "destino": "hueco tras Pb9.G51",
+                  "codigo": null,
+                  "caminos": "8470594665"
+                },
+                {
+                  "destino": "Pb9.G52",
+                  "codigo": "48",
+                  "caminos": "5082356799"
+                },
+                {
+                  "destino": "hueco tras Pb9.G52",
+                  "codigo": null,
+                  "caminos": "12506242887"
+                },
+                {
+                  "destino": "Pb10.G1",
+                  "codigo": "599",
+                  "caminos": "4168747629"
+                },
+                {
+                  "destino": "hueco tras Pb10.G1",
+                  "codigo": null,
+                  "caminos": "9194061825"
+                }
+              ],
+              "delta599": 0,
+              "caminosConAmbos006": "0",
+              "deltaAmbos006": null
+            }
+          ]
+        }
+      ],
+      "alternancias": {
+        "inventarioP": [
+          [
+            "Pb5.G43.C65",
+            "21 10 144 599 44 702 81"
+          ],
+          [
+            "Pb6.G14.C25",
+            "21 10 144 599 117 702 81"
+          ],
+          [
+            "Pb7.G34.C60",
+            "21 10 144 599 45 700 81"
+          ],
+          [
+            "Pb8.G37.C48",
+            "381 252 2 599 77 570 55"
+          ],
+          [
+            "Pb10.G1.C1",
+            "604 290 48 599 27 6 84"
+          ]
+        ],
+        "compartidos": {
+          "305_7": [
+            {
+              "sitio": "Aa5.G21.C24",
+              "valor": 9,
+              "grupos": [
+                "Aa5.G20",
+                "Aa5.G21",
+                "Aa5.G22"
+              ],
+              "tramo": "4 77 305 9 7 208 7"
+            },
+            {
+              "sitio": "Ab7.G43.C54",
+              "valor": 599,
+              "grupos": [
+                "Ab7.G42",
+                "Ab7.G43",
+                "Ab7.G44"
+              ],
+              "tramo": "4 78 305 599 7 208 7"
+            }
+          ],
+          "1_60": [
+            {
+              "sitio": "Ab2.G19.C25",
+              "valor": 9,
+              "grupos": [
+                "Ab2.G18",
+                "Ab2.G19",
+                "Ab2.G20"
+              ],
+              "tramo": "57 8 1 9 60 3 40"
+            },
+            {
+              "sitio": "Ab3.G36.C58",
+              "valor": 599,
+              "grupos": [
+                "Ab3.G35",
+                "Ab3.G36",
+                "Ab3.G37"
+              ],
+              "tramo": "360 76 1 599 60 739 11"
+            }
+          ],
+          "6_6": [
+            {
+              "sitio": "Bb4.G24.C39",
+              "valor": 9,
+              "grupos": [
+                "Bb4.G23",
+                "Bb4.G24",
+                "Bb4.G24"
+              ],
+              "tramo": "3 1 6 9 6 5 6"
+            },
+            {
+              "sitio": "Hb8.G35.C43",
+              "valor": 683,
+              "grupos": [
+                "Hb8.G34",
+                "Hb8.G35",
+                "Hb8.G36"
+              ],
+              "tramo": "600 280 6 683 6 27 6"
+            }
+          ],
+          "260_5": [
+            {
+              "sitio": "Ha4.G7.C9",
+              "valor": 591,
+              "grupos": [
+                "Ha4.G6",
+                "Ha4.G7",
+                "Ha4.G8"
+              ],
+              "tramo": "260 1 260 591 5 1 755"
+            },
+            {
+              "sitio": "Pa3.G49.C85",
+              "valor": 9,
+              "grupos": [
+                "Pa3.G48",
+                "Pa3.G49",
+                "Pa3.G50"
+              ],
+              "tramo": "360 1 260 9 5 1 752"
+            }
+          ],
+          "5_4": [
+            {
+              "sitio": "Ha8.G41.C55",
+              "valor": 591,
+              "grupos": [
+                "Ha8.G40",
+                "Ha8.G41",
+                "Ha8.G42"
+              ],
+              "tramo": "711 300 5 591 4 2 600"
+            },
+            {
+              "sitio": "Pa8.G8.C14",
+              "valor": 9,
+              "grupos": [
+                "Pa8.G7",
+                "Pa8.G8",
+                "Pa8.G9"
+              ],
+              "tramo": "711 300 5 9 4 2 400"
+            },
+            {
+              "sitio": "Qa8.G15.C20",
+              "valor": 591,
+              "grupos": [
+                "Qa8.G14",
+                "Qa8.G15",
+                "Qa8.G16"
+              ],
+              "tramo": "711 300 5 591 4 21 600"
+            }
+          ],
+          "2_77": [
+            {
+              "sitio": "Hb7.G2.C2",
+              "valor": 9,
+              "grupos": [
+                "Hb7.G1",
+                "Hb7.G2",
+                "Hb7.G3"
+              ],
+              "tramo": "385 242 2 9 77 570 55"
+            },
+            {
+              "sitio": "Pb8.G37.C48",
+              "valor": 599,
+              "grupos": [
+                "Pb8.G36",
+                "Pb8.G37",
+                "Pb8.G38"
+              ],
+              "tramo": "381 252 2 599 77 570 55"
+            }
+          ],
+          "144_117": [
+            {
+              "sitio": "Pb6.G14.C25",
+              "valor": 599,
+              "grupos": [
+                "Pb6.G13",
+                "Pb6.G14",
+                "Pb6.G15"
+              ],
+              "tramo": "21 10 144 599 117 702 81"
+            },
+            {
+              "sitio": "Qb7.G7.C8",
+              "valor": 591,
+              "grupos": [
+                "Qb7.G6",
+                "Qb7.G7",
+                "Qb7.G8"
+              ],
+              "tramo": "2 10 144 591 117 700 81"
+            }
+          ]
+        },
+        "tras482": [
+          [
+            "Hb5.G48.C70",
+            "81 482 2 10 2 10 144 9 90 702"
+          ],
+          [
+            "Pb7.G29.C53",
+            "81 482 21 10 21 10 144 599 45 700"
+          ]
+        ]
+      },
+      "marcos": {
+        "grafia": [
+          {
+            "l": "Ab7",
+            "G": 44,
+            "antes": [
+              599
+            ],
+            "bloque": [
+              [
+                7
+              ],
+              [
+                208
+              ],
+              [
+                7
+              ],
+              [
+                631
+              ]
+            ]
+          },
+          {
+            "l": "Aa5",
+            "G": 22,
+            "antes": [
+              9
+            ],
+            "bloque": [
+              [
+                7
+              ],
+              [
+                208
+              ],
+              [
+                7
+              ],
+              [
+                630
+              ]
+            ]
+          }
+        ],
+        "reducidos": [
+          [
+            "Bv11",
+            36
+          ],
+          [
+            "Ab7",
+            44
+          ],
+          [
+            "Aa3",
+            29
+          ],
+          [
+            "Aa3",
+            31
+          ],
+          [
+            "Aa5",
+            22
+          ]
+        ],
+        "repetidos": [
+          [
+            "Ab7",
+            46
+          ],
+          [
+            "Aa3",
+            33
+          ],
+          [
+            "Aa3",
+            35
+          ],
+          [
+            "Aa3",
+            37
+          ],
+          [
+            "Aa3",
+            39
+          ],
+          [
+            "Aa5",
+            21
+          ]
+        ],
+        "voz": [
+          {
+            "l": "Ab7",
+            "W": 46,
+            "antes": [
+              83,
+              3,
+              78,
+              4
+            ],
+            "bloque": [
+              [
+                33,
+                3,
+                194
+              ],
+              [
+                16,
+                27,
+                5,
+                3,
+                28,
+                85,
+                49
+              ],
+              [
+                33,
+                3,
+                194
+              ],
+              [
+                16,
+                27,
+                5,
+                15,
+                44
+              ]
+            ]
+          },
+          {
+            "l": "Aa5",
+            "W": 21,
+            "antes": [
+              5,
+              36,
+              4
+            ],
+            "bloque": [
+              [
+                7,
+                508,
+                194
+              ],
+              [
+                7,
+                16,
+                595,
+                49
+              ],
+              [
+                5,
+                36,
+                194
+              ],
+              [
+                271,
+                36,
+                44
+              ]
+            ]
+          }
+        ],
+        "comunes": [
+          4
+        ]
+      },
+      "ab7": {
+        "G": 84,
+        "W": 95,
+        "todos": [
+          [
+            "Ab7",
+            45
+          ],
+          [
+            "Ab7",
+            83
+          ]
+        ],
+        "centros": [
+          6,
+          11,
+          43,
+          60,
+          74,
+          78
+        ],
+        "palabras": [
+          6,
+          11,
+          45,
+          67,
+          77,
+          83,
+          88
+        ],
+        "orden": [
+          {
+            "omitida": 77,
+            "destino": [
+              6,
+              11,
+              45,
+              67,
+              83,
+              88
+            ],
+            "max": 3.753133,
+            "errores": [
+              0.758145,
+              1.447368,
+              3.753133,
+              0.833333,
+              0.657895,
+              0.156642
+            ],
+            "para599": [
+              45,
+              83
+            ]
+          },
+          {
+            "omitida": 83,
+            "destino": [
+              6,
+              11,
+              45,
+              67,
+              77,
+              88
+            ],
+            "max": 6.973684,
+            "errores": [
+              0.758145,
+              1.447368,
+              3.753133,
+              0.833333,
+              6.973684,
+              0.156642
+            ],
+            "para599": [
+              45,
+              77
+            ]
+          },
+          {
+            "omitida": 88,
+            "destino": [
+              6,
+              11,
+              45,
+              67,
+              77,
+              83
+            ],
+            "max": 6.973684,
+            "errores": [
+              0.758145,
+              1.447368,
+              3.753133,
+              0.833333,
+              6.973684,
+              5.419799
+            ],
+            "para599": [
+              45,
+              77
+            ]
+          },
+          {
+            "omitida": 67,
+            "destino": [
+              6,
+              11,
+              45,
+              77,
+              83,
+              88
+            ],
+            "max": 9.692982,
+            "errores": [
+              0.758145,
+              1.447368,
+              3.753133,
+              9.692982,
+              0.657895,
+              0.156642
+            ],
+            "para599": [
+              45,
+              83
+            ]
+          },
+          {
+            "omitida": 45,
+            "destino": [
+              6,
+              11,
+              67,
+              77,
+              83,
+              88
+            ],
+            "max": 19.404762,
+            "errores": [
+              0.758145,
+              1.447368,
+              19.404762,
+              9.692982,
+              0.657895,
+              0.156642
+            ],
+            "para599": [
+              67,
+              83
+            ]
+          },
+          {
+            "omitida": 6,
+            "destino": [
+              11,
+              45,
+              67,
+              77,
+              83,
+              88
+            ],
+            "max": 34.342105,
+            "errores": [
+              4.505013,
+              34.342105,
+              19.404762,
+              9.692982,
+              0.657895,
+              0.156642
+            ],
+            "para599": [
+              67,
+              83
+            ]
+          },
+          {
+            "omitida": 11,
+            "destino": [
+              6,
+              45,
+              67,
+              77,
+              83,
+              88
+            ],
+            "max": 34.342105,
+            "errores": [
+              0.758145,
+              34.342105,
+              19.404762,
+              9.692982,
+              0.657895,
+              0.156642
+            ],
+            "para599": [
+              67,
+              83
+            ]
+          }
+        ],
+        "codigos": [
+          22,
+          52,
+          1,
+          9,
+          5,
+          25,
+          606,
+          74,
+          4,
+          600,
+          40,
+          79,
+          2,
+          360,
+          599,
+          7,
+          631,
+          742,
+          58,
+          60,
+          20
+        ],
+        "giros": [
+          {
+            "m": 2,
+            "actual": [],
+            "fijos": 1,
+            "cualquiera": 24
+          },
+          {
+            "m": 3,
+            "actual": [],
+            "fijos": 3,
+            "cualquiera": 39
+          },
+          {
+            "m": 4,
+            "actual": [
+              599
+            ],
+            "fijos": 5,
+            "cualquiera": 54
+          },
+          {
+            "m": 5,
+            "actual": [
+              599
+            ],
+            "fijos": 7,
+            "cualquiera": 64
+          },
+          {
+            "m": 6,
+            "actual": [
+              599
+            ],
+            "fijos": 9,
+            "cualquiera": 72
+          },
+          {
+            "m": 8,
+            "actual": [
+              599
+            ],
+            "fijos": 13,
+            "cualquiera": 88
+          }
+        ],
+        "signos": [
+          [
+            1,
+            9,
+            5
+          ],
+          [
+            9
+          ],
+          [
+            599
+          ],
+          [
+            1,
+            9,
+            5
+          ],
+          [
+            599
+          ],
+          [
+            9
+          ]
+        ],
+        "tramos599": [
+          [
+            [
+              305
+            ],
+            [
+              599
+            ],
+            [
+              7
+            ],
+            [
+              208
+            ],
+            [
+              7
+            ]
+          ],
+          [
+            [
+              745,
+              8
+            ],
+            [
+              599
+            ],
+            [
+              300,
+              20
+            ],
+            [
+              20
+            ],
+            [
+              1
+            ]
+          ]
+        ]
+      },
+      "menciones": [
+        {
+          "m": 2,
+          "tipos": [
+            {
+              "clase": "manu",
+              "n": 4,
+              "con9": 0,
+              "con9y599": 0,
+              "conTres": 1
+            },
+            {
+              "clase": "nuku",
+              "n": 2,
+              "con9": 0,
+              "con9y599": 1,
+              "conTres": 1
+            },
+            {
+              "clase": "resto",
+              "n": 112,
+              "con9": 63,
+              "con9y599": 64,
+              "conTres": 64
+            }
+          ],
+          "detalle": [
+            {
+              "l": "Br5",
+              "W": 14,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  18,
+                  [
+                    730
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    63
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 45,
+              "clase": "nuku",
+              "familia": [],
+              "ventana": [
+                [
+                  39,
+                  [
+                    451
+                  ]
+                ],
+                [
+                  40,
+                  [
+                    360,
+                    5
+                  ]
+                ],
+                [
+                  41,
+                  [
+                    4,
+                    78
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 77,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  67,
+                  [
+                    606,
+                    58
+                  ]
+                ],
+                [
+                  68,
+                  [
+                    631
+                  ]
+                ],
+                [
+                  69,
+                  [
+                    405
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 83,
+              "clase": "nuku",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  72,
+                  [
+                    606
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    745,
+                    8
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  75,
+                  [
+                    300,
+                    20
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 2,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 3,
+              "clase": "manu",
+              "familia": [
+                591
+              ],
+              "ventana": [
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "m": 4,
+          "tipos": [
+            {
+              "clase": "manu",
+              "n": 4,
+              "con9": 0,
+              "con9y599": 0,
+              "conTres": 2
+            },
+            {
+              "clase": "nuku",
+              "n": 2,
+              "con9": 0,
+              "con9y599": 2,
+              "conTres": 2
+            },
+            {
+              "clase": "resto",
+              "n": 112,
+              "con9": 83,
+              "con9y599": 84,
+              "conTres": 84
+            }
+          ],
+          "detalle": [
+            {
+              "l": "Br5",
+              "W": 14,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  17,
+                  [
+                    66,
+                    203
+                  ]
+                ],
+                [
+                  18,
+                  [
+                    730
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    63
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    630,
+                    63
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 45,
+              "clase": "nuku",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  37,
+                  [
+                    755
+                  ]
+                ],
+                [
+                  38,
+                  [
+                    23
+                  ]
+                ],
+                [
+                  39,
+                  [
+                    451
+                  ]
+                ],
+                [
+                  40,
+                  [
+                    360,
+                    5
+                  ]
+                ],
+                [
+                  41,
+                  [
+                    4,
+                    78
+                  ]
+                ],
+                [
+                  42,
+                  [
+                    305
+                  ]
+                ],
+                [
+                  43,
+                  [
+                    599
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 77,
+              "clase": "manu",
+              "familia": [],
+              "ventana": [
+                [
+                  65,
+                  [
+                    60
+                  ]
+                ],
+                [
+                  66,
+                  [
+                    87
+                  ]
+                ],
+                [
+                  67,
+                  [
+                    606,
+                    58
+                  ]
+                ],
+                [
+                  68,
+                  [
+                    631
+                  ]
+                ],
+                [
+                  69,
+                  [
+                    405
+                  ]
+                ],
+                [
+                  70,
+                  [
+                    53
+                  ]
+                ],
+                [
+                  71,
+                  [
+                    99
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 83,
+              "clase": "nuku",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  71,
+                  [
+                    99
+                  ]
+                ],
+                [
+                  72,
+                  [
+                    606
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    745,
+                    8
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  75,
+                  [
+                    300,
+                    20
+                  ]
+                ],
+                [
+                  76,
+                  [
+                    20
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 2,
+              "clase": "manu",
+              "familia": [
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 3,
+              "clase": "manu",
+              "familia": [
+                591,
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ],
+                [
+                  3,
+                  [
+                    600,
+                    591,
+                    6
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "m": 8,
+          "tipos": [
+            {
+              "clase": "manu",
+              "n": 4,
+              "con9": 1,
+              "con9y599": 2,
+              "conTres": 4
+            },
+            {
+              "clase": "nuku",
+              "n": 2,
+              "con9": 1,
+              "con9y599": 2,
+              "conTres": 2
+            },
+            {
+              "clase": "resto",
+              "n": 112,
+              "con9": 90,
+              "con9y599": 92,
+              "conTres": 92
+            }
+          ],
+          "detalle": [
+            {
+              "l": "Br5",
+              "W": 14,
+              "clase": "manu",
+              "familia": [
+                9
+              ],
+              "ventana": [
+                [
+                  15,
+                  [
+                    610
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    9
+                  ]
+                ],
+                [
+                  17,
+                  [
+                    66,
+                    203
+                  ]
+                ],
+                [
+                  18,
+                  [
+                    730
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    63
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    630,
+                    63
+                  ]
+                ],
+                [
+                  21,
+                  [
+                    62,
+                    64
+                  ]
+                ],
+                [
+                  22,
+                  [
+                    65
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 45,
+              "clase": "nuku",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  34,
+                  [
+                    379,
+                    55
+                  ]
+                ],
+                [
+                  35,
+                  [
+                    600
+                  ]
+                ],
+                [
+                  36,
+                  [
+                    2
+                  ]
+                ],
+                [
+                  37,
+                  [
+                    755
+                  ]
+                ],
+                [
+                  38,
+                  [
+                    23
+                  ]
+                ],
+                [
+                  39,
+                  [
+                    451
+                  ]
+                ],
+                [
+                  40,
+                  [
+                    360,
+                    5
+                  ]
+                ],
+                [
+                  41,
+                  [
+                    4,
+                    78
+                  ]
+                ],
+                [
+                  42,
+                  [
+                    305
+                  ]
+                ],
+                [
+                  43,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  44,
+                  [
+                    7
+                  ]
+                ],
+                [
+                  45,
+                  [
+                    208
+                  ]
+                ],
+                [
+                  46,
+                  [
+                    7
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 77,
+              "clase": "manu",
+              "familia": [
+                599
+              ],
+              "ventana": [
+                [
+                  62,
+                  [
+                    2
+                  ]
+                ],
+                [
+                  63,
+                  [
+                    134
+                  ]
+                ],
+                [
+                  64,
+                  [
+                    5
+                  ]
+                ],
+                [
+                  65,
+                  [
+                    60
+                  ]
+                ],
+                [
+                  66,
+                  [
+                    87
+                  ]
+                ],
+                [
+                  67,
+                  [
+                    606,
+                    58
+                  ]
+                ],
+                [
+                  68,
+                  [
+                    631
+                  ]
+                ],
+                [
+                  69,
+                  [
+                    405
+                  ]
+                ],
+                [
+                  70,
+                  [
+                    53
+                  ]
+                ],
+                [
+                  71,
+                  [
+                    99
+                  ]
+                ],
+                [
+                  72,
+                  [
+                    606
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    745,
+                    8
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    599
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ab7",
+              "W": 83,
+              "clase": "nuku",
+              "familia": [
+                599,
+                9
+              ],
+              "ventana": [
+                [
+                  67,
+                  [
+                    606,
+                    58
+                  ]
+                ],
+                [
+                  68,
+                  [
+                    631
+                  ]
+                ],
+                [
+                  69,
+                  [
+                    405
+                  ]
+                ],
+                [
+                  70,
+                  [
+                    53
+                  ]
+                ],
+                [
+                  71,
+                  [
+                    99
+                  ]
+                ],
+                [
+                  72,
+                  [
+                    606
+                  ]
+                ],
+                [
+                  73,
+                  [
+                    745,
+                    8
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    599
+                  ]
+                ],
+                [
+                  75,
+                  [
+                    300,
+                    20
+                  ]
+                ],
+                [
+                  76,
+                  [
+                    20
+                  ]
+                ],
+                [
+                  77,
+                  [
+                    1
+                  ]
+                ],
+                [
+                  78,
+                  [
+                    9
+                  ]
+                ],
+                [
+                  79,
+                  [
+                    469
+                  ]
+                ],
+                [
+                  80,
+                  [
+                    200,
+                    25
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 2,
+              "clase": "manu",
+              "familia": [
+                591,
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ],
+                [
+                  3,
+                  [
+                    600,
+                    591,
+                    6
+                  ]
+                ]
+              ]
+            },
+            {
+              "l": "Ev2",
+              "W": 3,
+              "clase": "manu",
+              "familia": [
+                591,
+                591
+              ],
+              "ventana": [
+                [
+                  1,
+                  [
+                    380
+                  ]
+                ],
+                [
+                  2,
+                  [
+                    400,
+                    591
+                  ]
+                ],
+                [
+                  3,
+                  [
+                    600,
+                    591,
+                    6
+                  ]
+                ],
+                [
+                  4,
+                  [
+                    380,
+                    1
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "ragi": [
+        {
+          "m": 2,
+          "lineas": [
+            {
+              "l": "Ab3",
+              "G": 80,
+              "W": 104,
+              "nueve": [
+                76
+              ],
+              "extra": [
+                36
+              ],
+              "r": [
+                55,
+                97,
+                101
+              ],
+              "cercanos": [
+                [
+                  36,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  92
+                ],
+                [
+                  1,
+                  12
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                12,
+                12
+              ]
+            },
+            {
+              "l": "Ab4",
+              "G": 82,
+              "W": 99,
+              "nueve": [],
+              "extra": [
+                25
+              ],
+              "r": [
+                26,
+                29,
+                65
+              ],
+              "cercanos": [
+                [
+                  25,
+                  [
+                    29
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  88
+                ],
+                [
+                  1,
+                  11
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                11,
+                11
+              ]
+            },
+            {
+              "l": "Ab7",
+              "G": 84,
+              "W": 95,
+              "nueve": [
+                6,
+                11,
+                60,
+                78
+              ],
+              "extra": [
+                43,
+                74
+              ],
+              "r": [
+                6,
+                11,
+                45,
+                67,
+                77,
+                83,
+                88
+              ],
+              "cercanos": [
+                [
+                  43,
+                  []
+                ],
+                [
+                  74,
+                  [
+                    83
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  47
+                ],
+                [
+                  1,
+                  40
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                56,
+                56
+              ]
+            },
+            {
+              "l": "Aa3",
+              "G": 76,
+              "W": 83,
+              "nueve": [
+                44
+              ],
+              "extra": [
+                37
+              ],
+              "r": [
+                44,
+                51
+              ],
+              "cercanos": [
+                [
+                  37,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  75
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                8,
+                8
+              ]
+            },
+            {
+              "l": "Aa4",
+              "G": 83,
+              "W": 94,
+              "nueve": [
+                27,
+                64
+              ],
+              "extra": [
+                30
+              ],
+              "r": [
+                29,
+                32,
+                66,
+                69,
+                75
+              ],
+              "cercanos": [
+                [
+                  30,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  79
+                ],
+                [
+                  1,
+                  15
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                15,
+                15
+              ]
+            },
+            {
+              "l": "Aa8",
+              "G": 86,
+              "W": 107,
+              "nueve": [
+                2,
+                7,
+                10,
+                15,
+                34,
+                39,
+                55,
+                68
+              ],
+              "extra": [
+                1
+              ],
+              "r": [
+                3,
+                9,
+                12,
+                18,
+                42,
+                49,
+                71,
+                88,
+                101
+              ],
+              "cercanos": [
+                [
+                  1,
+                  [
+                    3
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  106
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "observado": [
+                1,
+                0
+              ],
+              "suma": [
+                27,
+                1
+              ]
+            }
+          ],
+          "todas": {
+            "colaGanancia": 0.293938,
+            "grupos": 7,
+            "solo": 3,
+            "ganancia": 2,
+            "mediaSolo": 1.324266,
+            "mediaGanancia": 1.081275
+          },
+          "sinAb7": {
+            "colaGanancia": 0.40843,
+            "grupos": 5,
+            "solo": 2,
+            "ganancia": 1,
+            "mediaSolo": 0.734792,
+            "mediaGanancia": 0.491802
+          }
+        },
+        {
+          "m": 4,
+          "lineas": [
+            {
+              "l": "Ab3",
+              "G": 80,
+              "W": 104,
+              "nueve": [
+                76
+              ],
+              "extra": [
+                36
+              ],
+              "r": [
+                55,
+                97,
+                101
+              ],
+              "cercanos": [
+                [
+                  36,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  84
+                ],
+                [
+                  1,
+                  20
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                20,
+                20
+              ]
+            },
+            {
+              "l": "Ab4",
+              "G": 82,
+              "W": 99,
+              "nueve": [],
+              "extra": [
+                25
+              ],
+              "r": [
+                26,
+                29,
+                65
+              ],
+              "cercanos": [
+                [
+                  25,
+                  [
+                    29
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  80
+                ],
+                [
+                  1,
+                  19
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                19,
+                19
+              ]
+            },
+            {
+              "l": "Ab7",
+              "G": 84,
+              "W": 95,
+              "nueve": [
+                6,
+                11,
+                60,
+                78
+              ],
+              "extra": [
+                43,
+                74
+              ],
+              "r": [
+                6,
+                11,
+                45,
+                67,
+                77,
+                83,
+                88
+              ],
+              "cercanos": [
+                [
+                  43,
+                  [
+                    45
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    83
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  31
+                ],
+                [
+                  1,
+                  41
+                ],
+                [
+                  2,
+                  23
+                ]
+              ],
+              "observado": [
+                2,
+                2
+              ],
+              "suma": [
+                96,
+                87
+              ]
+            },
+            {
+              "l": "Aa3",
+              "G": 76,
+              "W": 83,
+              "nueve": [
+                44
+              ],
+              "extra": [
+                37
+              ],
+              "r": [
+                44,
+                51
+              ],
+              "cercanos": [
+                [
+                  37,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  71
+                ],
+                [
+                  1,
+                  12
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                12,
+                12
+              ]
+            },
+            {
+              "l": "Aa4",
+              "G": 83,
+              "W": 94,
+              "nueve": [
+                27,
+                64
+              ],
+              "extra": [
+                30
+              ],
+              "r": [
+                29,
+                32,
+                66,
+                69,
+                75
+              ],
+              "cercanos": [
+                [
+                  30,
+                  [
+                    32
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  70
+                ],
+                [
+                  1,
+                  24
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                26,
+                24
+              ]
+            },
+            {
+              "l": "Aa8",
+              "G": 86,
+              "W": 107,
+              "nueve": [
+                2,
+                7,
+                10,
+                15,
+                34,
+                39,
+                55,
+                68
+              ],
+              "extra": [
+                1
+              ],
+              "r": [
+                3,
+                9,
+                12,
+                18,
+                42,
+                49,
+                71,
+                88,
+                101
+              ],
+              "cercanos": [
+                [
+                  1,
+                  [
+                    3
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  106
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "observado": [
+                1,
+                0
+              ],
+              "suma": [
+                43,
+                1
+              ]
+            }
+          ],
+          "todas": {
+            "colaGanancia": 0.05482,
+            "grupos": 7,
+            "solo": 5,
+            "ganancia": 4,
+            "mediaSolo": 2.217796,
+            "mediaGanancia": 1.70926
+          },
+          "sinAb7": {
+            "colaGanancia": 0.177512,
+            "grupos": 5,
+            "solo": 3,
+            "ganancia": 2,
+            "mediaSolo": 1.20727,
+            "mediaGanancia": 0.79347
+          }
+        },
+        {
+          "m": 8,
+          "lineas": [
+            {
+              "l": "Ab3",
+              "G": 80,
+              "W": 104,
+              "nueve": [
+                76
+              ],
+              "extra": [
+                36
+              ],
+              "r": [
+                55,
+                97,
+                101
+              ],
+              "cercanos": [
+                [
+                  36,
+                  []
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  68
+                ],
+                [
+                  1,
+                  36
+                ]
+              ],
+              "observado": [
+                0,
+                0
+              ],
+              "suma": [
+                36,
+                36
+              ]
+            },
+            {
+              "l": "Ab4",
+              "G": 82,
+              "W": 99,
+              "nueve": [],
+              "extra": [
+                25
+              ],
+              "r": [
+                26,
+                29,
+                65
+              ],
+              "cercanos": [
+                [
+                  25,
+                  [
+                    26,
+                    29
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  66
+                ],
+                [
+                  1,
+                  33
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                33,
+                33
+              ]
+            },
+            {
+              "l": "Ab7",
+              "G": 84,
+              "W": 95,
+              "nueve": [
+                6,
+                11,
+                60,
+                78
+              ],
+              "extra": [
+                43,
+                74
+              ],
+              "r": [
+                6,
+                11,
+                45,
+                67,
+                77,
+                83,
+                88
+              ],
+              "cercanos": [
+                [
+                  43,
+                  [
+                    45
+                  ]
+                ],
+                [
+                  74,
+                  [
+                    77,
+                    83,
+                    88
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  11
+                ],
+                [
+                  1,
+                  46
+                ],
+                [
+                  2,
+                  38
+                ]
+              ],
+              "observado": [
+                2,
+                2
+              ],
+              "suma": [
+                140,
+                122
+              ]
+            },
+            {
+              "l": "Aa3",
+              "G": 76,
+              "W": 83,
+              "nueve": [
+                44
+              ],
+              "extra": [
+                37
+              ],
+              "r": [
+                44,
+                51
+              ],
+              "cercanos": [
+                [
+                  37,
+                  [
+                    44
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  62
+                ],
+                [
+                  1,
+                  21
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                21,
+                21
+              ]
+            },
+            {
+              "l": "Aa4",
+              "G": 83,
+              "W": 94,
+              "nueve": [
+                27,
+                64
+              ],
+              "extra": [
+                30
+              ],
+              "r": [
+                29,
+                32,
+                66,
+                69,
+                75
+              ],
+              "cercanos": [
+                [
+                  30,
+                  [
+                    29,
+                    32
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  54
+                ],
+                [
+                  1,
+                  40
+                ]
+              ],
+              "observado": [
+                1,
+                1
+              ],
+              "suma": [
+                42,
+                40
+              ]
+            },
+            {
+              "l": "Aa8",
+              "G": 86,
+              "W": 107,
+              "nueve": [
+                2,
+                7,
+                10,
+                15,
+                34,
+                39,
+                55,
+                68
+              ],
+              "extra": [
+                1
+              ],
+              "r": [
+                3,
+                9,
+                12,
+                18,
+                42,
+                49,
+                71,
+                88,
+                101
+              ],
+              "cercanos": [
+                [
+                  1,
+                  [
+                    3,
+                    9
+                  ]
+                ]
+              ],
+              "hist": [
+                [
+                  0,
+                  106
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "observado": [
+                1,
+                0
+              ],
+              "suma": [
+                67,
+                1
+              ]
+            }
+          ],
+          "todas": {
+            "colaGanancia": 0.053299,
+            "grupos": 7,
+            "solo": 6,
+            "ganancia": 5,
+            "mediaSolo": 3.47916,
+            "mediaGanancia": 2.651587
+          },
+          "sinAb7": {
+            "colaGanancia": 0.117026,
+            "grupos": 5,
+            "solo": 4,
+            "ganancia": 3,
+            "mediaSolo": 2.005476,
+            "mediaGanancia": 1.367377
+          }
+        }
+      ],
+      "exterior": {
+        "totales": [
+          [
+            683,
+            1,
+            1
+          ],
+          [
+            599,
+            16,
+            16
+          ],
+          [
+            93,
+            52,
+            49
+          ]
+        ],
+        "compartidos": [],
+        "obs": [
+          [
+            "Aa1.G55.C72",
+            93,
+            "60_70"
+          ],
+          [
+            "Aa1.G82.C105",
+            93,
+            "200_670"
+          ],
+          [
+            "Aa2.G30.C40",
+            93,
+            "66_61"
+          ],
+          [
+            "Aa2.G72.C89",
+            93,
+            "6_302"
+          ],
+          [
+            "Aa3.G37.C53",
+            599,
+            "325_11"
+          ],
+          [
+            "Aa3.G52.C70",
+            93,
+            "4_144"
+          ],
+          [
+            "Aa4.G30.C40",
+            599,
+            "737_430"
+          ],
+          [
+            "Aa8.G1.C1",
+            599,
+            "139_25"
+          ],
+          [
+            "Aa8.G57.C89",
+            93,
+            "774_774"
+          ],
+          [
+            "Aa8.G62.C95",
+            93,
+            "280_50"
+          ],
+          [
+            "Aa8.G75.C111",
+            93,
+            "95_240"
+          ],
+          [
+            "Ab3.G7.C13",
+            93,
+            "3_3"
+          ],
+          [
+            "Ab3.G10.C18",
+            93,
+            "3_3"
+          ],
+          [
+            "Ab3.G12.C22",
+            93,
+            "3_3"
+          ],
+          [
+            "Ab3.G36.C58",
+            599,
+            "1_60"
+          ],
+          [
+            "Ab4.G25.C38",
+            599,
+            "10_5"
+          ],
+          [
+            "Ab5.G16.C23",
+            93,
+            "50_3"
+          ],
+          [
+            "Ab6.G69.C96",
+            93,
+            "69_10"
+          ],
+          [
+            "Ab7.G43.C54",
+            599,
+            "305_7"
+          ],
+          [
+            "Ab7.G74.C95",
+            599,
+            "8_300"
+          ],
+          [
+            "Ab8.G40.C54",
+            93,
+            "95_755"
+          ],
+          [
+            "Ca14.G27.C33",
+            683,
+            "290_1"
+          ],
+          [
+            "Ia8.G68.C103",
+            599,
+            "71_606"
+          ],
+          [
+            "Ia9.G88.C122",
+            93,
+            "11_205"
+          ],
+          [
+            "Ia11.G55.C74",
+            93,
+            "76_726"
+          ],
+          [
+            "Ia11.G96.C129",
+            93,
+            "76_90"
+          ],
+          [
+            "Ua2.G8.C12",
+            93,
+            null
+          ],
+          [
+            "Ba9.G48.C54",
+            93,
+            null
+          ],
+          [
+            "Da5.G14.C16",
+            93,
+            "730_20"
+          ],
+          [
+            "Db1.G11.C12",
+            93,
+            "200_42"
+          ],
+          [
+            "Db4.G13.C21",
+            93,
+            "12_200"
+          ],
+          [
+            "Ea8.G9.C11",
+            93,
+            "380_69"
+          ],
+          [
+            "Ga4.G17.C29",
+            93,
+            "7_75"
+          ],
+          [
+            "Ga8.G24.C37",
+            599,
+            "2_59"
+          ],
+          [
+            "Ha3.G31.C49",
+            93,
+            "3_3"
+          ],
+          [
+            "Ha3.G35.C57",
+            93,
+            "3_3"
+          ],
+          [
+            "Ha3.G37.C61",
+            93,
+            "3_3"
+          ],
+          [
+            "Ha6.G29.C32",
+            93,
+            "60_70"
+          ],
+          [
+            "Ha9.G8.C10",
+            93,
+            null
+          ],
+          [
+            "Hb2.G9.C11",
+            93,
+            "216_446"
+          ],
+          [
+            "Hb2.G19.C23",
+            93,
+            "421_87"
+          ],
+          [
+            "Hb3.G24.C33",
+            93,
+            "736_254"
+          ],
+          [
+            "Hb7.G47.C67",
+            93,
+            "370_2"
+          ],
+          [
+            "Hb8.G7.C10",
+            93,
+            "600_2"
+          ],
+          [
+            "Hb8.G54.C72",
+            93,
+            "200_600"
+          ],
+          [
+            "Hb9.G3.C3",
+            93,
+            "280_608"
+          ],
+          [
+            "Hb11.G17.C20",
+            93,
+            "700_22"
+          ],
+          [
+            "Hb11.G19.C22",
+            93,
+            "22_81"
+          ],
+          [
+            "Oa7.G2.C2",
+            93,
+            "739_739"
+          ],
+          [
+            "Pa5.G77.C105",
+            93,
+            "60_70"
+          ],
+          [
+            "Pa11.G26.C35",
+            599,
+            "9_67"
+          ],
+          [
+            "Pb5.G43.C65",
+            599,
+            "144_44"
+          ],
+          [
+            "Pb6.G14.C25",
+            599,
+            "144_117"
+          ],
+          [
+            "Pb7.G34.C60",
+            599,
+            "144_45"
+          ],
+          [
+            "Pb8.G37.C48",
+            599,
+            "2_77"
+          ],
+          [
+            "Pb9.G16.C21",
+            93,
+            "370_2"
+          ],
+          [
+            "Pb10.G20.C31",
+            93,
+            "200_401"
+          ],
+          [
+            "Pb10.G22.C35",
+            93,
+            "200_608"
+          ],
+          [
+            "Qa3.G19.C29",
+            93,
+            "3_3"
+          ],
+          [
+            "Qa3.G23.C37",
+            93,
+            "3_3"
+          ],
+          [
+            "Qa3.G25.C41",
+            93,
+            "3_3"
+          ],
+          [
+            "Qa8.G4.C5",
+            93,
+            "7_50"
+          ],
+          [
+            "Qa8.G34.C43",
+            93,
+            "7_306"
+          ],
+          [
+            "Qb2.G17.C22",
+            599,
+            "90_591"
+          ],
+          [
+            "Qb3.G39.C48",
+            93,
+            "21_381"
+          ],
+          [
+            "Qb6.G14.C19",
+            93,
+            "734_254"
+          ],
+          [
+            "Ra2.G7.C9",
+            93,
+            "3_40"
+          ],
+          [
+            "Rb6.G5.C5",
+            599,
+            "600_7"
+          ],
+          [
+            "Sb4.G23.C32",
+            93,
+            "141_1"
+          ]
+        ]
+      },
+      "exteriorPorLinea": [],
+      "exploracion": [
+        {
+          "iz": [
+            2
+          ],
+          "de": [
+            77,
+            570,
+            55,
+            45,
+            280
+          ],
+          "casos": [
+            [
+              "Hb7.G2.C2",
+              9,
+              "9"
+            ],
+            [
+              "Pb8.G37.C48",
+              599,
+              "599"
+            ]
+          ],
+          "derecha": [
+            "Hb7.G3.C3",
+            "Pb8.G38.C49"
+          ]
+        },
+        {
+          "iz": [
+            370
+          ],
+          "de": [
+            2,
+            1
+          ],
+          "casos": [
+            [
+              "Hb7.G47.C67",
+              93,
+              "93"
+            ],
+            [
+              "Pb9.G16.C21",
+              93,
+              "93"
+            ]
+          ],
+          "derecha": [
+            "Aa8.G70.C106",
+            "Ab8.G37.C50",
+            "Ab8.G58.C77",
+            "Ca3.G26.C36",
+            "Ca5.G13.C14",
+            "Cb5.G14.C21",
+            "Cb11.G6.C7",
+            "Ia1.G112.C169",
+            "Bb7.G19.C24",
+            "Da5.G17.C19",
+            "Eb1.G4.C4",
+            "Eb3.G2.C2",
+            "Eb4.G10.C13",
+            "Eb5.G5.C6",
+            "Eb6.G23.C32",
+            "Ha2.G13.C16",
+            "Hb7.G48.C68",
+            "Na5.G16.C16",
+            "Pa9.G32.C44",
+            "Pa9.G38.C50",
+            "Pb9.G17.C22",
+            "Rb9.G1.C1",
+            "Sa4.G31.C47",
+            "Sa4.G35.C52",
+            "Sa4.G39.C57",
+            "Sa4.G45.C64"
+          ]
+        },
+        {
+          "iz": [
+            6
+          ],
+          "de": [
+            6
+          ],
+          "casos": [
+            [
+              "Aa7.G78.C115",
+              1,
+              "6.1.6"
+            ],
+            [
+              "Aa7.G79.C117",
+              1,
+              "1.6"
+            ],
+            [
+              "Ab8.G29.C41",
+              773,
+              "6.773.6"
+            ],
+            [
+              "Ca13.G2.C3",
+              49,
+              "49.6"
+            ],
+            [
+              "Ia3.G112.C161",
+              48,
+              "6.48.6"
+            ],
+            [
+              "Ia9.G43.C60",
+              72,
+              "6.72.6"
+            ],
+            [
+              "Ia13.G51.C78",
+              700,
+              "6.700.6"
+            ],
+            [
+              "Bb4.G2.C4",
+              1,
+              "6.1"
+            ],
+            [
+              "Bb4.G24.C39",
+              9,
+              "9.6"
+            ],
+            [
+              "Bb4.G25.C41",
+              5,
+              "5.6"
+            ],
+            [
+              "Bb5.G10.C12",
+              11,
+              "11.6"
+            ],
+            [
+              "Bb8.G21.C39",
+              1,
+              "6.1.6"
+            ],
+            [
+              "Db2.G5.C9",
+              700,
+              "700.6"
+            ],
+            [
+              "Eb3.G14.C19",
+              1,
+              "1"
+            ],
+            [
+              "Eb3.G16.C21",
+              0,
+              "0"
+            ],
+            [
+              "Eb6.G37.C54",
+              1,
+              "6.1"
+            ],
+            [
+              "Eb8.G3.C5",
+              1,
+              "1.6"
+            ],
+            [
+              "Fa4.G5.C6",
+              685,
+              "685"
+            ],
+            [
+              "Ga7.G17.C25",
+              1,
+              "6.1.6"
+            ],
+            [
+              "Ga8.G2.C3",
+              124,
+              "6.124"
+            ],
+            [
+              "Ga8.G14.C23",
+              124,
+              "6.124"
+            ],
+            [
+              "Gb7.G30.C41",
+              500,
+              "6.500.6.500.44"
+            ],
+            [
+              "Ha4.G35.C49",
+              1,
+              "1.6.109"
+            ],
+            [
+              "Hb8.G35.C43",
+              683,
+              "683"
+            ],
+            [
+              "Hb8.G37.C45",
+              27,
+              "27"
+            ],
+            [
+              "Ma2.G4.C5",
+              691,
+              "6.691"
+            ],
+            [
+              "Ma2.G6.C7",
+              0,
+              "0"
+            ],
+            [
+              "Ma2.G8.C9",
+              0,
+              "0"
+            ],
+            [
+              "Ma5.G3.C3",
+              6,
+              "6"
+            ],
+            [
+              "Ma5.G4.C4",
+              6,
+              "6"
+            ],
+            [
+              "Oa9.G2.C3",
+              74,
+              "6.74"
+            ],
+            [
+              "Oa9.G3.C5",
+              90,
+              "6.90.6"
+            ],
+            [
+              "Oa9.G12.C17",
+              8,
+              "8"
+            ],
+            [
+              "Pa3.G25.C39",
+              95,
+              "95.6.3"
+            ],
+            [
+              "Pa4.G16.C28",
+              1,
+              "1.6.109"
+            ],
+            [
+              "Pa4.G21.C37",
+              65,
+              "65.6"
+            ],
+            [
+              "Pb10.G13.C20",
+              50,
+              "6.50"
+            ],
+            [
+              "Ra8.G17.C21",
+              73,
+              "73"
+            ]
+          ],
+          "derecha": 334
+        },
+        {
+          "iz": [
+            290
+          ],
+          "de": [
+            1
+          ],
+          "casos": [
+            [
+              "Ab6.G83.C118",
+              96,
+              "290.96"
+            ],
+            [
+              "Ca1.G9.C15",
+              600,
+              "600"
+            ],
+            [
+              "Ca14.G24.C30",
+              95,
+              "95"
+            ],
+            [
+              "Ca14.G27.C33",
+              683,
+              "683"
+            ],
+            [
+              "Gb6.G27.C34",
+              200,
+              "200.1.8"
+            ],
+            [
+              "Hb11.G8.C9",
+              260,
+              "260.1"
+            ],
+            [
+              "Kb1.G6.C7",
+              20,
+              "20"
+            ]
+          ],
+          "derecha": 735
+        },
+        {
+          "iz": [
+            27,
+            6
+          ],
+          "de": [
+            27
+          ],
+          "casos": [
+            [
+              "Pb10.G4.C4",
+              84,
+              "84"
+            ]
+          ],
+          "derecha": 85
+        }
+      ]
+    }
+  ]
+}

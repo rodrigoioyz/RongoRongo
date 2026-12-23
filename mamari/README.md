@@ -2,6 +2,10 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R191 · El paralelo de Santiago y la voz de Tahua
+
+[R183–R187 · Del 683 a las formas de 599](paraleloHv8.md) · [R188–R191 · Las dos menciones de *nuku ragi*](nukuRagi.md) · [Protocolo de Hv8](planHv8.md) · [Datos](paraleloHv8.json)
+
 ## R182 · Las figuras del canto
 
 [R174–R180 · Fotografías, relieve y voz en Ca14, Ca1 y Ab6](figuras290.md) · [R181–R182 · El doble arco y 095f](ave683.md) · [Protocolo](plan290.md) · [Datos](figuras290.json)

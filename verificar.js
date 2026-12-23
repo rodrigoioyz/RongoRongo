@@ -71,6 +71,61 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R183–R191. Separar la elección del intervalo, la alineación y el recitado.
+{
+  const {calcular,matriz,maximo} = require('./mamari/paraleloHv8.js')
+  const hp = calcular()
+  assert.deepEqual(hp, JSON.parse(read('mamari/paraleloHv8.json')))
+  const u=[{valido:true,codigo:'1'}], oculto=[{valido:false,codigo:'1'}]
+  assert.deepEqual(matriz(u,u,2)[1][1],{c:0,n:1n})
+  assert.deepEqual(matriz(oculto,u,2)[1][1],{c:2,n:3n})
+  assert.equal(maximo([2,3],[2],4,4,50),1)
+  const pruebas=hp.ediciones.flatMap(d=>d.ensayos.flatMap(x=>x.ajustes))
+  assert.equal(pruebas.length,16)
+  assert.equal(pruebas.filter(x=>x.delta599===0).length,14)
+  assert.ok(pruebas.every(x=>x.destinos.some(y=>y.codigo!=='599')&&x.caminosConAmbos006==='0'))
+  assert.deepEqual(hp.sensibilidad.map(x=>x.destinos.length),[1,1,1,1,4,4])
+  for(const [i,d] of hp.ediciones.entries()){
+    for(const s of d.ensayos){
+      assert.deepEqual(s.caras.map(x=>x[0][0]).sort(),['H','P'])
+      assert.deepEqual(s.lineas.map(x=>x[0][0]),['H'])
+    }
+    assert.deepEqual(d.exterior.compartidos,[])
+    assert.deepEqual(d.exteriorPorLinea,[])
+    assert.deepEqual(d.exploracion[0].casos.map(x=>x[1]).sort((a,b)=>a-b),[9,599])
+    assert.equal(d.exploracion[0].derecha.length,2)
+    assert.deepEqual(d.marcos.grafia.map(x=>x.l).sort(),['Aa5','Ab7'])
+    assert.deepEqual(d.marcos.voz.map(x=>x.l).sort(),['Aa5','Ab7'])
+    assert.deepEqual(d.marcos.comunes,[4])
+    const control=d.ragi.find(x=>x.m===4)
+    assert.equal(control.todas.ganancia,4)
+    assert.equal(control.sinAb7.ganancia,2)
+    assert.equal(control.sinAb7.colaGanancia,0.177512)
+    assert.deepEqual(d.ab7.todos,[['Ab7',45],['Ab7',83]])
+    assert.equal(d.ab7.orden.length,7)
+    assert.equal(d.ab7.orden.filter(x=>x.max<=4).length,1)
+    assert.equal(d.ab7.orden[0].omitida,77)
+    assert.deepEqual(d.ab7.orden[0].para599,[45,83])
+    const rot=d.ab7.giros.find(x=>x.m===4)
+    assert.deepEqual(rot.actual,[599])
+    assert.equal(rot.fijos,[4,5][i])
+    assert.equal(rot.cualquiera,54)
+    const inv=d.menciones.find(x=>x.m===4)
+    assert.deepEqual(inv.tipos.map(x=>x.n),[4,2,112])
+    assert.equal(inv.tipos[0].con9y599,0)
+    assert.equal(inv.tipos[0].conTres,2)
+  }
+  for(const [file,digest] of Object.entries({
+    'Rongorongo_P-v_Great_St_Petersburg.jpg':'A25F4C8AD1EB6B1BD68572B49AA87424A7EFF485DA983FC6AF103C4AD530C0F8',
+    'Rongorongo_A-b_Tahua_center.jpg':'E2D351650D6C41FEF4E305F658DDD99C64C495543CD886EB846B937A54FC7910',
+    'Ab7-hetuu.png':'419FB393E553CF322F04DCEE3BE9D76BA7D3932E92D5129BCE0FE03459716BB6',
+    'Ab7-Rei.png':'B7628BF02B61DF72935B608E05C8A2B6711A3174EE5038E60B4F7228DE5B44D3',
+    'Hv8-franja.png':'2472CE0DED27AD3F75691880EBD9101D228CEBE5CFF89A9AC2CD1F6F159FDC77',
+    'Pv9-10-franja.png':'406BC04B4357F59D9CBE5B0392464CF130CCEA959AE64EFB0737B4570028F667'
+  })) assert.equal(require('node:crypto').createHash('sha256').update(fs.readFileSync('mamari/'+file)).digest('hex'),digest.toLowerCase(),file)
+  console.log('R183–R191 · Verificados Hv8, Pv9–10, los paralelos de 599 y las dos menciones de nuku ragi')
+}
+
 // R174–R182. Mantener separadas las grafías dudosas y las ediciones del recitado.
 const ver290 = require('./mamari/figuras290.js')
 assert.deepEqual(ver290, JSON.parse(read('mamari/figuras290.json')))

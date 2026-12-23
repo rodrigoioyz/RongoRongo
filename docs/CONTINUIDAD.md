@@ -89,7 +89,8 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 - [R170–R173](../mamari/huri002.md) ya probaron los centros en 40 líneas sin 280 ni 290 y la correspondencia en ambos sentidos al final de Ca14. Evitar reajustar los mismos once grupos.
 - [R174–R180](../mamari/figuras290.md) revisaron el borde en imagen y relieve. No reponer una figura para W29 sin un trazo delimitado. El orden de 009 favorece al 280 de Ab6 incluso con la variante *naku*. Cotejar en el manuscrito de Jaussen el número 105 de la ficha de Ab6 y la posición 13 de Ca1.
-- [R181–R182](../mamari/ave683.md) compararon las cuatro expresiones literales de *manu kake rua* fuera de Ca14. Falta cotejar la figura de Hv8 G35 con las fotografías y la transición Pv9–Pv10. Separar el cuerpo de las dos cabezas y registrar daños antes de asignar equivalencias.
+- [R181–R182](../mamari/ave683.md) compararon las cuatro expresiones literales de *manu kake rua* fuera de Ca14. [R183–R187](../mamari/paraleloHv8.md) revisaron el 683 de Hv8. Para resolver la longitud del final de Pv9 se necesita una toma que permita seguir el brazo de 048. El facsímil de la p. 69 marca dudas en 48?.61?.
+- [R188–R191](../mamari/nukuRagi.md) recuperaron en Ab7 W45 y W83 sin incorporar *nuku* al ajuste. Buscar en el manuscrito las separaciones de W77 y Br5 W14, los dos segmentos con *manu* y *ragi* sin 009, 599 ni 591 a cuatro puntos. Comparar los verbos y la fórmula corta de Ev2. No repetir la búsqueda de vecinos ni las rotaciones de Ab7. Examinar los remates inferiores de Aa4 y Ab4, donde falta *nuku* en las menciones próximas.
 - En G y S queda pendiente comprobar la forma exacta de 002 entre dos 280. No contar como dos testimonios de voz los dos paralelos que siguen con 030.
 
 ### Distinguir la noche de su escritura

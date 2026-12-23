@@ -139,6 +139,8 @@ Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 197
 
 *Rongorongo P-r Great St Petersburg* [Fotografía]. (s. f.). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_P-r_Great_St_Petersburg.jpg (La ficha remite a I. K. Fedorova y Yu. V. Knorozov, 1988, *Мифы, предания и легенды острова Пасхи*).
 
+*Rongorongo P-v Great St Petersburg* [Fotografía]. (s. f.). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_P-v_Great_St_Petersburg.jpg (La ficha remite a I. K. Fedorova y Yu. V. Knorozov, 1988, *Мифы, предания и легенды острова Пасхи*).
+
 Rongorongo Research Platform. (s. f.). *About*. Recuperado el 22 de diciembre de 2026, de https://rongorongo.top/about
 
 Scheuermann, W. (2023). *Untersuchung zu Metoros Beschreibung der Rongorongo-Glyphen* (Versión 4-3.3). Forschungskontor. https://forschungskontor.hier-im-netz.de/4-Metoros%20Beschreibung%20der%20Rongorongo-Zeichen%20V4-3.3.pdf
@@ -213,6 +215,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R170–R173 · Entre dos tortugas](../mamari/huri002.md) | *Metoro’s readings*, s. f., [Br8](https://kohaumotu.org/rongorongo_org/metoro/br08.html), [Ev4](https://kohaumotu.org/rongorongo_org/metoro/ev04.html) y [Ca14](https://kohaumotu.org/rongorongo_org/metoro/ca14.html) · Scheuermann, 2023, pp. 31–32 y 2024 · Spaelti, s. f. · Matrices R035 |
 | [R174–R180 · El extremo de Mamari y la voz en Tahua](../mamari/figuras290.md) | Barthel, 1958, caps. 3–5, recitados VI de A, XV y XXVIII de C e índices de 96 y 290 · [CEIPP, Ca14](https://www.kohaumotu.org/rongorongo_org/mamari/ca1314.html) y [Ab6](https://www.kohaumotu.org/rongorongo_org/a/ab06.html) · *Metoro’s readings*, s. f. · ERC INSCRIBE Project, s. f. · Fotos C-a y A-b izquierda, 1935 · Scheuermann, 2023 y 2024 · Valério, 2024, tabla 10.2 · R035 |
 | [R181–R182 · Doble arco y 095f](../mamari/ave683.md) | Barthel, 1958, índices 95 y 680–684, notas 2 y 3 sobre las descripciones de Metoro y Jaussen n.º 244 citado allí · Scheuermann, 2023, entrada 95 y p. 39 del PDF · Spaelti, s. f. · [CEIPP, B](https://kohaumotu.org/rongorongo_org/translit/b.html) · R035 |
+| [R183–R187 · El 683 de Hv8 y el giro de Pv9](../mamari/paraleloHv8.md) | Barthel, 1958, [pp. 67–69 del facsímil](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf#page=25) e índices de 9, 93 y 599 · Fischer, 1997 y Spaelti, s. f., comparación de H y P · *Rongorongo H-v Great Santiago (unretouched)*, 1935 · *Rongorongo P-v Great St Petersburg*, s. f. · R035 y R074–R075 |
+| [R188–R191 · Los dos nuku ragi de Ab7](../mamari/nukuRagi.md) | Barthel, 1958, recitados de Tahua VII y XIII · CEIPP, s. f., [Aa5](https://kohaumotu.org/rongorongo_org/a/aa05.html) y [Ab7](https://www.kohaumotu.org/rongorongo_org/a/ab07.html) · Spaelti, s. f. · Museo del Trocadero, s. f.-a · *Rongorongo A-b Tahua right*, 1935 · R035, R058 y R180 |
 
 ## Ediciones digitales y pasajes
 
