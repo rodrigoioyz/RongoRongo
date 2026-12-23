@@ -1,0 +1,544 @@
+[
+  [
+    {
+      "r": 1,
+      "rows": [
+        {
+          "id": "Ab3",
+          "scores": [
+            {
+              "code": 11,
+              "h": 0,
+              "n": 1,
+              "G": [
+                37
+              ],
+              "matched": []
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 4,
+              "G": [
+                6,
+                21,
+                44,
+                48
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0
+        },
+        {
+          "id": "Aa2",
+          "scores": [
+            {
+              "code": 11,
+              "h": 5,
+              "n": 5,
+              "G": [
+                35,
+                50,
+                54,
+                60,
+                79
+              ],
+              "matched": [
+                35,
+                50,
+                54,
+                60,
+                79
+              ]
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 1,
+              "G": [
+                10
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 1
+        },
+        {
+          "id": "Aa5",
+          "scores": [
+            {
+              "code": 11,
+              "h": 1,
+              "n": 1,
+              "G": [
+                46
+              ],
+              "matched": [
+                46
+              ]
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 1,
+              "G": [
+                13
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 1
+        },
+        {
+          "id": "Aa6",
+          "scores": [
+            {
+              "code": 11,
+              "h": 0,
+              "n": 2,
+              "G": [
+                61,
+                82
+              ],
+              "matched": []
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 2,
+              "G": [
+                17,
+                30
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0
+        }
+      ],
+      "all": {
+        "n": 4,
+        "mean": 0.5,
+        "positive": 2,
+        "negative": 0,
+        "tied": 2,
+        "atLeast": 4,
+        "flips": 16
+      },
+      "withoutAa2": {
+        "n": 3,
+        "mean": 0.333333,
+        "positive": 1,
+        "negative": 0,
+        "tied": 2,
+        "atLeast": 4,
+        "flips": 8
+      }
+    },
+    {
+      "r": 0,
+      "rows": [
+        {
+          "id": "Ab3",
+          "scores": [
+            {
+              "code": 11,
+              "h": 0,
+              "n": 1,
+              "G": [
+                37
+              ],
+              "matched": []
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 4,
+              "G": [
+                6,
+                21,
+                44,
+                48
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0
+        },
+        {
+          "id": "Aa2",
+          "scores": [
+            {
+              "code": 11,
+              "h": 2,
+              "n": 5,
+              "G": [
+                35,
+                50,
+                54,
+                60,
+                79
+              ],
+              "matched": [
+                54,
+                60
+              ]
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 1,
+              "G": [
+                10
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0.4
+        },
+        {
+          "id": "Aa5",
+          "scores": [
+            {
+              "code": 11,
+              "h": 0,
+              "n": 1,
+              "G": [
+                46
+              ],
+              "matched": []
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 1,
+              "G": [
+                13
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0
+        },
+        {
+          "id": "Aa6",
+          "scores": [
+            {
+              "code": 11,
+              "h": 0,
+              "n": 2,
+              "G": [
+                61,
+                82
+              ],
+              "matched": []
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 2,
+              "G": [
+                17,
+                30
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0
+        }
+      ],
+      "all": {
+        "n": 4,
+        "mean": 0.1,
+        "positive": 1,
+        "negative": 0,
+        "tied": 3,
+        "atLeast": 8,
+        "flips": 16
+      },
+      "withoutAa2": {
+        "n": 3,
+        "mean": 0,
+        "positive": 0,
+        "negative": 0,
+        "tied": 3,
+        "atLeast": 8,
+        "flips": 8
+      }
+    }
+  ],
+  [
+    {
+      "r": 1,
+      "rows": [
+        {
+          "id": "Ab3",
+          "scores": [
+            {
+              "code": 11,
+              "h": 0,
+              "n": 1,
+              "G": [
+                39
+              ],
+              "matched": []
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 4,
+              "G": [
+                6,
+                22,
+                46,
+                50
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0
+        },
+        {
+          "id": "Aa2",
+          "scores": [
+            {
+              "code": 11,
+              "h": 5,
+              "n": 5,
+              "G": [
+                35,
+                50,
+                54,
+                60,
+                79
+              ],
+              "matched": [
+                35,
+                50,
+                54,
+                60,
+                79
+              ]
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 1,
+              "G": [
+                10
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 1
+        },
+        {
+          "id": "Aa5",
+          "scores": [
+            {
+              "code": 11,
+              "h": 1,
+              "n": 1,
+              "G": [
+                43
+              ],
+              "matched": [
+                43
+              ]
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 1,
+              "G": [
+                13
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 1
+        },
+        {
+          "id": "Aa6",
+          "scores": [
+            {
+              "code": 11,
+              "h": 1,
+              "n": 2,
+              "G": [
+                61,
+                81
+              ],
+              "matched": [
+                61
+              ]
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 2,
+              "G": [
+                16,
+                29
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0.5
+        }
+      ],
+      "all": {
+        "n": 4,
+        "mean": 0.625,
+        "positive": 3,
+        "negative": 0,
+        "tied": 1,
+        "atLeast": 2,
+        "flips": 16
+      },
+      "withoutAa2": {
+        "n": 3,
+        "mean": 0.5,
+        "positive": 2,
+        "negative": 0,
+        "tied": 1,
+        "atLeast": 2,
+        "flips": 8
+      }
+    },
+    {
+      "r": 0,
+      "rows": [
+        {
+          "id": "Ab3",
+          "scores": [
+            {
+              "code": 11,
+              "h": 0,
+              "n": 1,
+              "G": [
+                39
+              ],
+              "matched": []
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 4,
+              "G": [
+                6,
+                22,
+                46,
+                50
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0
+        },
+        {
+          "id": "Aa2",
+          "scores": [
+            {
+              "code": 11,
+              "h": 2,
+              "n": 5,
+              "G": [
+                35,
+                50,
+                54,
+                60,
+                79
+              ],
+              "matched": [
+                54,
+                60
+              ]
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 1,
+              "G": [
+                10
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0.4
+        },
+        {
+          "id": "Aa5",
+          "scores": [
+            {
+              "code": 11,
+              "h": 1,
+              "n": 1,
+              "G": [
+                43
+              ],
+              "matched": [
+                43
+              ]
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 1,
+              "G": [
+                13
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 1
+        },
+        {
+          "id": "Aa6",
+          "scores": [
+            {
+              "code": 11,
+              "h": 0,
+              "n": 2,
+              "G": [
+                61,
+                81
+              ],
+              "matched": []
+            },
+            {
+              "code": 50,
+              "h": 0,
+              "n": 2,
+              "G": [
+                16,
+                29
+              ],
+              "matched": []
+            }
+          ],
+          "delta": 0
+        }
+      ],
+      "all": {
+        "n": 4,
+        "mean": 0.35,
+        "positive": 2,
+        "negative": 0,
+        "tied": 2,
+        "atLeast": 4,
+        "flips": 16
+      },
+      "withoutAa2": {
+        "n": 3,
+        "mean": 0.333333,
+        "positive": 1,
+        "negative": 0,
+        "tied": 2,
+        "atLeast": 4,
+        "flips": 8
+      }
+    }
+  ]
+]
