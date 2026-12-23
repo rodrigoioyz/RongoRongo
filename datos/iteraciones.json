@@ -2978,6 +2978,144 @@
         "formasAC.js",
         "formasAC.json"
       ]
+    },
+    {
+      "id": "R147",
+      "fecha": "2026-12-23",
+      "tema": "Criterio fotográfico",
+      "pregunta": "¿Cómo distinguir trazos e interpretación?",
+      "estado": "Protocolo",
+      "hallazgo": "Se separaron perfil, contacto, curva y posición de las muescas.",
+      "decision": "Comparar el relieve y buscar casos con un único cambio.",
+      "fuentes": [
+        "planCb.md"
+      ]
+    },
+    {
+      "id": "R148",
+      "fecha": "2026-12-23",
+      "tema": "Fuente de Mamari",
+      "pregunta": "¿Qué archivo se conserva?",
+      "estado": "Facsímil digital",
+      "hallazgo": "JPEG de 2504 por 1720 píxeles sin recompresión, publicado con su atribución.",
+      "decision": "Distinguir esta reproducción del negativo de cámara.",
+      "fuentes": [
+        "fuenteCb.md",
+        "Rongorongo_C-b_Mamari.jpg"
+      ]
+    },
+    {
+      "id": "R149",
+      "fecha": "2026-12-23",
+      "tema": "Cb10 y Cb12 en fotografía",
+      "pregunta": "¿Se distinguen las uniones?",
+      "estado": "Dos franjas y dos detalles",
+      "hallazgo": "Los renglones se localizan, pero la fotografía no separa todos los surcos de Cb12.",
+      "decision": "Conservar las coordenadas y contrastar con otra toma material.",
+      "fuentes": [
+        "fotoCb.md",
+        "extraerCb.ps1",
+        "Cb10.png",
+        "Cb10-detalle.png",
+        "Cb12.png",
+        "Cb12-detalle.png"
+      ]
+    },
+    {
+      "id": "R150",
+      "fecha": "2026-12-23",
+      "tema": "Relieve de Mamari",
+      "pregunta": "¿Cambia realmente la posición de las marcas?",
+      "estado": "Inspección del modelo de INSCRIBE",
+      "hallazgo": "Entre creciente y elemento largo queda una serie dentada en Cb10 y dos en Cb12. Inui etiqueta ambas aves como 600.",
+      "decision": "Distinguir el perfil físico de la clasificación de la Comisión.",
+      "fuentes": [
+        "relieveCb.md"
+      ]
+    },
+    {
+      "id": "R151",
+      "fecha": "2026-12-23",
+      "tema": "Reconstrucción de las dos líneas",
+      "pregunta": "¿Qué cambia en la voz?",
+      "estado": "47 posiciones editoriales",
+      "hallazgo": "Se conserva manu rere y se invierten kihikihi y marama. En Cb12 se repite kihikihi.",
+      "decision": "No suponer que cada grupo representa un solo segmento.",
+      "fuentes": [
+        "lineasCb.md",
+        "lineasCb.js",
+        "lineasCb.json"
+      ]
+    },
+    {
+      "id": "R152",
+      "fecha": "2026-12-23",
+      "tema": "Cruce de forma y orden",
+      "pregunta": "¿Existe una tercera combinación?",
+      "estado": "Nb5",
+      "hallazgo": "Nb5 combina 004.600 y 040.003. La matriz se interrumpe inmediatamente después.",
+      "decision": "Someter a prueba la continuación 003.050 sin incorporar la conjetura al texto.",
+      "fuentes": [
+        "cruceCb.md",
+        "cruceCb.js",
+        "cruceCb.json"
+      ]
+    },
+    {
+      "id": "R153",
+      "fecha": "2026-12-23",
+      "tema": "Orden oral fuera del par",
+      "pregunta": "¿Se predicen ambas palabras?",
+      "estado": "Seis controles externos al par",
+      "hallazgo": "Cinco carecen de pareja local y Ca8 cambia con la edición.",
+      "decision": "Probar el bloque completo en Ca8.",
+      "fuentes": [
+        "ordenCb.md",
+        "ordenCb.js",
+        "ordenCb.json"
+      ]
+    },
+    {
+      "id": "R154",
+      "fecha": "2026-12-23",
+      "tema": "Imágenes de Viena",
+      "pregunta": "¿Se puede recuperar el final de Nb5?",
+      "estado": "Indeterminado",
+      "hallazgo": "No se identifica un grupo siguiente de forma segura en las reproducciones.",
+      "decision": "Mantener el cero final sin contarlo como acierto.",
+      "fuentes": [
+        "vienaNb5.md",
+        "Rongorongo_N-b_Small_Vienna.png",
+        "Rongorongo_N-b_Small_Vienna.jpg"
+      ]
+    },
+    {
+      "id": "R155",
+      "fecha": "2026-12-23",
+      "tema": "Bloque local de Ca8",
+      "pregunta": "¿Se conserva el orden de cuatro componentes?",
+      "estado": "Predicción fallida",
+      "hallazgo": "Se esperaba kihikihi en tercera posición del bloque y aparece en segunda.",
+      "decision": "Descartar la correspondencia contigua estricta para ese bloque.",
+      "fuentes": [
+        "bloqueCa8.md",
+        "bloqueCa8.js",
+        "bloqueCa8.json"
+      ]
+    },
+    {
+      "id": "R156",
+      "fecha": "2026-12-23",
+      "tema": "Inicio de la fórmula del ave",
+      "pregunta": "¿Qué precede a manu rere?",
+      "estado": "Delimitación retrospectiva",
+      "hallazgo": "Solo Cb10 y Cb12 coinciden en las dos búsquedas de 83 líneas. No queda otro acierto al retirarlas.",
+      "decision": "Conservar el paralelo local y los controles de N, H y P sin asignarles una voz.",
+      "fuentes": [
+        "inicioAve.md",
+        "inicioAve.js",
+        "inicioAve.json"
+      ]
     }
   ]
 }

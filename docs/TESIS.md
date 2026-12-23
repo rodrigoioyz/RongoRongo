@@ -48,6 +48,8 @@ El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada 
 | R136–R139 | ¿Se intercambian 011 y 050? | Sin marcos largos compartidos. Solo cuatro líneas con ambos signos bajo el filtro oral y margen de uno. |
 | R140–R143 | ¿Hay una lectura estable de 050 en cada grupo? | La proximidad con henua y maro varía por pieza y composición. |
 | R144–R146 | ¿Qué conserva el paralelo de Mamari? | Se mantiene manu rere con dos aves distintas. Persiste la diferencia entre A y C para 050 sin sufijo. |
+| R147–R151 | ¿Qué se ve al comparar la madera y la recitación? | Cambian el perfil superior y la posición del creciente. La expresión de vuelo persiste y dos términos invierten su orden. |
+| R152–R156 | ¿Se puede separar la forma del ave del orden y trasladar la lectura? | Nb5 aporta un tercer cruce gráfico. Ca8 falla en la prueba contigua. El inicio común no produce casos nuevos con voz. |
 
 ## 3. Material y método
 
@@ -150,6 +152,12 @@ El [contraste gráfico](../mamari/marcos011050.md) no produjo un intercambio ent
 Al [distinguir los sufijos editoriales](../mamari/formasAC.md), el componente 050 sin sufijo se asocia con *henua* a distancia máxima de un segmento en cinco de cinco grupos de Mamari y dos de once de Tahua, sin reutilizar la misma mención. En el centro exacto quedan dos o tres de cinco frente a uno de once. Solo uno de los cinco de Mamari es un signo aislado. La diferencia ayuda a localizar pasajes dentro de un repertorio conocido. No justifica asignar a 011 y 050 dos acepciones de una palabra.
 
 En [Cb10 y Cb12](../mamari/ave040050.md) el recitado conserva *manu rere* al pasar de 004.600 a 004.400. Los dos grupos siguientes llevan 003 con 040 y 003 con 050. Cambia el orden interno del primero. Ninguna otra pieza sin voz de las matrices conserva la terna completa. El contexto es compatible con una fórmula, aunque los dos ejemplos proceden de la misma tablilla y se identificaron conociendo el recitado.
+
+### La inversión de 003 y 040 en Cb10 y Cb12
+
+La [fotografía de 1935](../mamari/fotoCb.md) permite situar ambos tramos. En el [relieve consultado](../mamari/relieveCb.md) se observa una serie dentada entre el creciente y el elemento largo en Cb10 y dos en Cb12. La Comisión distingue 004.600 y 004.400. Inui (2014, p. 36, fig. 5) dibuja perfiles diferentes y etiqueta ambos como 4.600. La codificación no resuelve si se trata de dos signos.
+
+En las [dos líneas reconstruidas](../mamari/lineasCb.md), *manu rere* se conserva, mientras que *kihikihi* y *marama* aparecen en orden inverso y con distinta segmentación. La [tercera combinación de Nb5](../mamari/cruceCb.md) muestra que el orden 040.003 admite 004.600 en las dos matrices. No hay recitación de N en la muestra. No se ha confirmado el signo siguiente. El control de [seis posiciones](../mamari/ordenCb.md) no aporta una réplica estable y el [bloque de Ca8](../mamari/bloqueCa8.md) falla en ambas ediciones. El [inicio compartido](../mamari/inicioAve.md) delimita el paralelo. Siguen sin poder atribuirse el verbo o el orden sintáctico a un componente aislado.
 
 ## 5. Tres modelos de escritura
 

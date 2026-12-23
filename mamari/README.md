@@ -2,6 +2,12 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R156 · Mamari y Viena en imágenes
+
+- R147–R150 · [Protocolo](planCb.md) · [Fotografía completa](fuenteCb.md) · [Renglones y recortes](fotoCb.md) · [Relieve y discrepancia editorial](relieveCb.md)
+- R151–R153 · [Cb10 y Cb12 completas](lineasCb.md) · [Las cuatro combinaciones](cruceCb.md) · [Orden de las palabras](ordenCb.md)
+- R154–R156 · [Dos fotografías de Viena](vienaNb5.md) · [Predicción fallida en Ca8](bloqueCa8.md) · [Comparación de los pasajes](inicioAve.md)
+
 ## R146 · 011, 050 y el vuelo en Mamari
 
 - R136–R139 · [Plan](plan011050.md) · [Marcos](marcos011050.md) · [Tasa por grupo](tasas011050.md) · [Líneas de Tahua](paresTahua.md)

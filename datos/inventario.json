@@ -3309,5 +3309,201 @@
     "version": null,
     "revision": "Mamari · R146",
     "ruta": "mamari/formasAC.json"
+  },
+  {
+    "name": "planCb.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R147",
+    "ruta": "mamari/planCb.md"
+  },
+  {
+    "name": "fuenteCb.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R148",
+    "ruta": "mamari/fuenteCb.md"
+  },
+  {
+    "name": "Rongorongo_C-b_Mamari.jpg",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R148",
+    "ruta": "mamari/Rongorongo_C-b_Mamari.jpg"
+  },
+  {
+    "name": "fotoCb.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R149",
+    "ruta": "mamari/fotoCb.md"
+  },
+  {
+    "name": "extraerCb.ps1",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R149",
+    "ruta": "mamari/extraerCb.ps1"
+  },
+  {
+    "name": "Cb10.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R149",
+    "ruta": "mamari/Cb10.png"
+  },
+  {
+    "name": "Cb10-detalle.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R149",
+    "ruta": "mamari/Cb10-detalle.png"
+  },
+  {
+    "name": "Cb12.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R149",
+    "ruta": "mamari/Cb12.png"
+  },
+  {
+    "name": "Cb12-detalle.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R149",
+    "ruta": "mamari/Cb12-detalle.png"
+  },
+  {
+    "name": "relieveCb.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R150",
+    "ruta": "mamari/relieveCb.md"
+  },
+  {
+    "name": "lineasCb.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R151",
+    "ruta": "mamari/lineasCb.md"
+  },
+  {
+    "name": "lineasCb.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R151",
+    "ruta": "mamari/lineasCb.js"
+  },
+  {
+    "name": "lineasCb.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R151",
+    "ruta": "mamari/lineasCb.json"
+  },
+  {
+    "name": "cruceCb.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R152",
+    "ruta": "mamari/cruceCb.md"
+  },
+  {
+    "name": "cruceCb.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R152",
+    "ruta": "mamari/cruceCb.js"
+  },
+  {
+    "name": "cruceCb.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R152",
+    "ruta": "mamari/cruceCb.json"
+  },
+  {
+    "name": "ordenCb.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R153",
+    "ruta": "mamari/ordenCb.md"
+  },
+  {
+    "name": "ordenCb.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R153",
+    "ruta": "mamari/ordenCb.js"
+  },
+  {
+    "name": "ordenCb.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R153",
+    "ruta": "mamari/ordenCb.json"
+  },
+  {
+    "name": "vienaNb5.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R154",
+    "ruta": "mamari/vienaNb5.md"
+  },
+  {
+    "name": "Rongorongo_N-b_Small_Vienna.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R154",
+    "ruta": "mamari/Rongorongo_N-b_Small_Vienna.png"
+  },
+  {
+    "name": "Rongorongo_N-b_Small_Vienna.jpg",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R154",
+    "ruta": "mamari/Rongorongo_N-b_Small_Vienna.jpg"
+  },
+  {
+    "name": "bloqueCa8.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R155",
+    "ruta": "mamari/bloqueCa8.md"
+  },
+  {
+    "name": "bloqueCa8.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R155",
+    "ruta": "mamari/bloqueCa8.js"
+  },
+  {
+    "name": "bloqueCa8.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R155",
+    "ruta": "mamari/bloqueCa8.json"
+  },
+  {
+    "name": "inicioAve.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R156",
+    "ruta": "mamari/inicioAve.md"
+  },
+  {
+    "name": "inicioAve.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R156",
+    "ruta": "mamari/inicioAve.js"
+  },
+  {
+    "name": "inicioAve.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R156",
+    "ruta": "mamari/inicioAve.json"
   }
 ]

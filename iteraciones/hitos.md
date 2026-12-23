@@ -1609,3 +1609,113 @@ Se emparejan cinco de cinco en Mamari y dos de once en Tahua. Exigir el centro e
 **Decisión.** Mantener la asociación como hipótesis dependiente del pasaje.
 
 [formasAC.md](../mamari/formasAC.md) · [formasAC.js](../mamari/formasAC.js) · [formasAC.json](../mamari/formasAC.json)
+
+## R147
+
+**Criterio fotográfico · ¿Cómo distinguir trazos e interpretación?**
+2026-12-23 · Protocolo
+
+Se separaron perfil, contacto, curva y posición de las muescas.
+
+**Decisión.** Comparar el relieve y buscar casos con un único cambio.
+
+[planCb.md](../mamari/planCb.md)
+
+## R148
+
+**Fuente de Mamari · ¿Qué archivo se conserva?**
+2026-12-23 · Facsímil digital
+
+JPEG de 2504 por 1720 píxeles sin recompresión, publicado con su atribución.
+
+**Decisión.** Distinguir esta reproducción del negativo de cámara.
+
+[fuenteCb.md](../mamari/fuenteCb.md) · [Rongorongo_C-b_Mamari.jpg](../mamari/Rongorongo_C-b_Mamari.jpg)
+
+## R149
+
+**Cb10 y Cb12 en fotografía · ¿Se distinguen las uniones?**
+2026-12-23 · Dos franjas y dos detalles
+
+Los renglones se localizan, pero la fotografía no separa todos los surcos de Cb12.
+
+**Decisión.** Conservar las coordenadas y contrastar con otra toma material.
+
+[fotoCb.md](../mamari/fotoCb.md) · [extraerCb.ps1](../mamari/extraerCb.ps1) · [Cb10.png](../mamari/Cb10.png) · [Cb10-detalle.png](../mamari/Cb10-detalle.png) · [Cb12.png](../mamari/Cb12.png) · [Cb12-detalle.png](../mamari/Cb12-detalle.png)
+
+## R150
+
+**Relieve de Mamari · ¿Cambia realmente la posición de las marcas?**
+2026-12-23 · Inspección del modelo de INSCRIBE
+
+Entre creciente y elemento largo queda una serie dentada en Cb10 y dos en Cb12. Inui etiqueta ambas aves como 600.
+
+**Decisión.** Distinguir el perfil físico de la clasificación de la Comisión.
+
+[relieveCb.md](../mamari/relieveCb.md)
+
+## R151
+
+**Reconstrucción de las dos líneas · ¿Qué cambia en la voz?**
+2026-12-23 · 47 posiciones editoriales
+
+Se conserva manu rere y se invierten kihikihi y marama. En Cb12 se repite kihikihi.
+
+**Decisión.** No suponer que cada grupo representa un solo segmento.
+
+[lineasCb.md](../mamari/lineasCb.md) · [lineasCb.js](../mamari/lineasCb.js) · [lineasCb.json](../mamari/lineasCb.json)
+
+## R152
+
+**Cruce de forma y orden · ¿Existe una tercera combinación?**
+2026-12-23 · Nb5
+
+Nb5 combina 004.600 y 040.003. La matriz se interrumpe inmediatamente después.
+
+**Decisión.** Someter a prueba la continuación 003.050 sin incorporar la conjetura al texto.
+
+[cruceCb.md](../mamari/cruceCb.md) · [cruceCb.js](../mamari/cruceCb.js) · [cruceCb.json](../mamari/cruceCb.json)
+
+## R153
+
+**Orden oral fuera del par · ¿Se predicen ambas palabras?**
+2026-12-23 · Seis controles externos al par
+
+Cinco carecen de pareja local y Ca8 cambia con la edición.
+
+**Decisión.** Probar el bloque completo en Ca8.
+
+[ordenCb.md](../mamari/ordenCb.md) · [ordenCb.js](../mamari/ordenCb.js) · [ordenCb.json](../mamari/ordenCb.json)
+
+## R154
+
+**Imágenes de Viena · ¿Se puede recuperar el final de Nb5?**
+2026-12-23 · Indeterminado
+
+No se identifica un grupo siguiente de forma segura en las reproducciones.
+
+**Decisión.** Mantener el cero final sin contarlo como acierto.
+
+[vienaNb5.md](../mamari/vienaNb5.md) · [Rongorongo_N-b_Small_Vienna.png](../mamari/Rongorongo_N-b_Small_Vienna.png) · [Rongorongo_N-b_Small_Vienna.jpg](../mamari/Rongorongo_N-b_Small_Vienna.jpg)
+
+## R155
+
+**Bloque local de Ca8 · ¿Se conserva el orden de cuatro componentes?**
+2026-12-23 · Predicción fallida
+
+Se esperaba kihikihi en tercera posición del bloque y aparece en segunda.
+
+**Decisión.** Descartar la correspondencia contigua estricta para ese bloque.
+
+[bloqueCa8.md](../mamari/bloqueCa8.md) · [bloqueCa8.js](../mamari/bloqueCa8.js) · [bloqueCa8.json](../mamari/bloqueCa8.json)
+
+## R156
+
+**Inicio de la fórmula del ave · ¿Qué precede a manu rere?**
+2026-12-23 · Delimitación retrospectiva
+
+Solo Cb10 y Cb12 coinciden en las dos búsquedas de 83 líneas. No queda otro acierto al retirarlas.
+
+**Decisión.** Conservar el paralelo local y los controles de N, H y P sin asignarles una voz.
+
+[inicioAve.md](../mamari/inicioAve.md) · [inicioAve.js](../mamari/inicioAve.js) · [inicioAve.json](../mamari/inicioAve.json)

@@ -10,16 +10,17 @@
 |---|---|
 | [Mamari glifo por glifo](mamari/README.md) | Línea Ca7 completa, 43 componentes y [contraste en otras tres tablillas](mamari/especificidad.md) |
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
-| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 43 referencias, fuentes por informe y procedencia de los datos |
+| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 48 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 146 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 156 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 473 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 501 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
-## Trece puntos de entrada
+## Catorce puntos de entrada
 
+- [R147–R156 · Mamari en fotografía y relieve](mamari/inicioAve.md) · [JPEG completo](mamari/fuenteCb.md) · [Dos líneas reconstruidas](mamari/lineasCb.md) · [Viena](mamari/vienaNb5.md) · [Prueba en Ca8](mamari/bloqueCa8.md).
 - [R136–R146 · Qué cambia entre 011 y 050](mamari/marcos011050.md) · [Tasas por aparición](mamari/tasas011050.md) · [Las aves de Cb10 y Cb12](mamari/ave040050.md) · [050 sin sufijos](mamari/formasAC.md).
 - [R124–R135 · Las cuatro aves de Br2](mamari/fotoBr2.md). [Fotografía de Tahua](mamari/fotoTahua.md) · [El pasaje de Aa8](mamari/partesAa8.md) · [011 y henua sin Tahua](mamari/fueraTahua.md) · [Control de la frase](mamari/kiTeHenua.md).
 - [R112–R123 · ¿Está escrito el vuelo?](mamari/vuelo600.md) [Br2](mamari/marcoBr2.md) alterna cuatro menciones de ave. [Bv10](mamari/anclasBv10.md) permite ubicar una frase. En [cinco líneas](mamari/lineasVuelo.md) hay 600 y *manu* sin *rere*.

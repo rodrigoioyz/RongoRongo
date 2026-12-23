@@ -139,3 +139,52 @@ for (const nombre of ["marcos011050","tasas011050","paresTahua","tres380","contr
   assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
 }
 console.log('R136–R146 · diez resultados numéricos reproducidos')
+
+// R147–R156. Comprobar las fuentes conservadas y los cinco cálculos.
+for (const [name,size,digest] of [
+  [
+    "Cb10-detalle.png",
+    118787,
+    "59016180eb5ea80f35c62e6baf0e7dd35be170e25c316236eadd8c0f83fe706b"
+  ],
+  [
+    "Cb10.png",
+    521632,
+    "62f9ebc6a1ed258b080d9752ad26ebfd64ce29d05ddd49b1877c88a0a20d2adf"
+  ],
+  [
+    "Cb12-detalle.png",
+    115178,
+    "2bff0a99994b7dee70f251f668b108488b8763ea8deb21a7f801a89dc1d7377d"
+  ],
+  [
+    "Cb12.png",
+    493339,
+    "37f827d92253234686e3f70f23ad453160205a9d439c629aa7a3a9fa7b5eb823"
+  ],
+  [
+    "Rongorongo_C-b_Mamari.jpg",
+    829379,
+    "25fce8ac16169bcd2a4713bc28ea12fcdd48ea0558375e56ee3af93ecea5725e"
+  ],
+  [
+    "Rongorongo_N-b_Small_Vienna.jpg",
+    25101,
+    "ecfbac32c7282e2aa57319b0c280ebad240d314cdf4d2c768e84d6647007b68f"
+  ],
+  [
+    "Rongorongo_N-b_Small_Vienna.png",
+    325401,
+    "13affbc9c3d141cc05eb02a8abd997951dbf5cb624f4e6fd93510485a6396de8"
+  ]
+]) {
+  const bytes = fs.readFileSync('mamari/'+name)
+  assert.equal(bytes.length,size,name)
+  assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),digest,name)
+}
+for (const nombre of ["lineasCb","cruceCb","ordenCb","bloqueCa8","inicioAve"]) {
+  const archivo = 'mamari/' + nombre
+  const salida = require('node:child_process').execFileSync(process.execPath, [require.resolve('./' + archivo + '.js')])
+  assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
+}
+console.log('R147–R156 · siete archivos gráficos verificados y cinco cálculos reproducidos')

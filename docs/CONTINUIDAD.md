@@ -30,6 +30,12 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Después de R156
+
+- R147–R151 ya cubren fotografía, relieve de INSCRIBE, figura 5 de Inui y las dos líneas completas. La etiqueta de Cb12 difiere entre fuentes. Mantener este desacuerdo visible. Los recortes provienen del mismo JPEG.
+- R152–R156 ya cubren las cuatro combinaciones, el extremo de Viena, la prueba de orden en seis lugares, el bloque de Ca8 y el contexto izquierdo. La conjetura de 003.050 al final de Nb5 sigue sin evaluación. No convertir 000 en un signo recuperado.
+- Una fuente que sí podría cambiar el resultado sería una reproducción temprana, molde o levantamiento de N donde se distinga la superficie inmediatamente posterior a 040.003. Antes de intentar otra restitución, comprobar qué parte de la pieza se conserva y la orientación de la cara. No trasladar la voz de Metoro a N.
+
 ### Después de R146
 
 - El contraste de dos vecinos por lado de R136–R137 ya se hizo, incluidos la falta de cobertura y los controles cortos. R138–R139 comparan por grupo y por línea. Conservar los ceros y las discrepancias de Aa5.

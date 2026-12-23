@@ -57,9 +57,13 @@ Horley, P. (2013). The large rongorongo tablet from the collections of the Smith
 
 Horley, P. (2021). *Rongorongo: Inscribed objects from Rapa Nui*. Rapanui Press. https://books.google.com/books/about/Rongorongo.html?id=YOmKzwEACAAJ
 
+Inui, Y. (2014). ロンゴロンゴ記号とインダス文字に関連はあるか [Statistical analyses of the relationship between the Indus script and Rongorongo sign]. *Kotonoha, 142*, 17–38. https://kodaimoji.chowder.jp/pdf/pdf11/inui142.pdf
+
 Kieviet, P. (2017). *A grammar of Rapa Nui*. Language Science Press. https://doi.org/10.5281/zenodo.235525
 
 Korovina, E. (2026). A computational evaluation of syllabic hypotheses for Rongorongo: Evidence from N-gram analysis. En R. Sprugnoli & M. Passarotti (Eds.), *Proceedings of the Fourth Workshop on Language Technologies for Historical and Ancient Languages (LT4HALA 2026) @ LREC 2026* (pp. 177–183). European Language Resources Association. https://doi.org/10.63317/2os436inpm37
+
+Lastilla, L., Ravanelli, R., Valério, M., & Ferrara, S. (2019). 3D modelling of the Mamari tablet from the Rongorongo corpus: Acquisition, processing issues, and outcomes. *The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, XLII-2/W18*, 85–89. https://doi.org/10.5194/isprs-archives-XLII-2-W18-85-2019
 
 Melka, T. S., & Altmann, G. (2014). Script complexity: A case study. *Glottometrics, 28*, 56–74. https://glottometrics.iqla.org/wp-content/uploads/2021/06/g28zeit.pdf#page=59
 
@@ -84,6 +88,12 @@ Pozdniakov, I., & Pozdniakov, K. (2006). Rapanui writing and the Rapanui languag
 Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui script. *Journal de la Société des Océanistes, 132*, 39–59. https://doi.org/10.4000/jso.6371
 
 Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 1979.206.1527]. The Metropolitan Museum of Art. https://www.metmuseum.org/art/collection/search/313716
+
+*Rongorongo C-b Mamari* [Fotografía de autor desconocido reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_C-b_Mamari.jpg
+
+*Rongorongo N-b Small Vienna* [Fotografía en formato JPEG, autor desconocido]. (s. f.). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_N-b_Small_Vienna.jpg
+
+*Rongorongo N-b Small Vienna* [Reproducción en formato PNG, autor desconocido, procedente de Fischer, 1997]. (1997). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_N-b_Small_Vienna.png
 
 *Rongorongo P-r Great St Petersburg* [Fotografía]. (s. f.). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_P-r_Great_St_Petersburg.jpg (La ficha remite a I. K. Fedorova y Yu. V. Knorozov, 1988, *Мифы, предания и легенды острова Пасхи*).
 
@@ -149,6 +159,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R127–R135 · Aa8, 011 y henua](../mamari/kiTeHenua.md) | Barthel, 1958, pp. 40–42 e índices de 527 y 737 · Spaelti, s. f. · *Metoro’s readings*, s. f. · Matrices de R025 y R035 |
 | [R136–R139 · Contraste de 011 y 050](../mamari/plan011050.md) | Matrices gráficas de Prueba_anatomia y matrices orales de Diccionario_HPQ · *Metoro’s readings*, s. f. |
 | [R140–R146 · Tahua y Mamari](../mamari/formasAC.md) | Barthel, 1958, índice de 380 y transcripción del recitado de Cb10 · *Metoro’s readings*, s. f. · Ediciones digitales A, B y C |
+| [R147–R151 · Fotografía y reconstrucción](../mamari/lineasCb.md) | *Rongorongo C-b Mamari*, 1935 · Barthel, 1958 · Inui, 2014, fig. 5 · ERC INSCRIBE Project, s. f. · Lastilla et al., 2019 |
+| [R152–R156 · Contrastes y Viena](../mamari/cruceCb.md) | Barthel, 1958, índices 4.600 y 40.3 · Fischer, 1997 · *Rongorongo N-b Small Vienna*, 1997 y s. f. · *Metoro’s readings*, s. f. |
 
 ## Ediciones digitales y pasajes
 
@@ -159,6 +171,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [Rongopy, tablets.json](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json) | Transcripciones usadas para construir D1 | Se verificó el identificador del archivo en GitHub. |
 | [santiago-staff, revisión ac2f977](https://github.com/jgregoriods/santiago-staff/tree/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc) | Material comparativo para I | Mantener explícita la segmentación empleada. |
 | [Kohau Motu, diccionario](https://kohaumotu.org/Rongorongo/Dictionary/dictionary_complete.html) | Búsqueda de alternativas léxicas | Una posibilidad de diccionario requiere prueba contextual independiente. |
+- **R147–R156.** [Foto de C y licencia](../mamari/fuenteCb.md), [calco de Barthel](https://commons.wikimedia.org/wiki/File:Barthel_Cb.png), [relieve digital de INSCRIBE](https://www.inscribercproject.com/Mamari_-_Tablet_C.php), [numeración de la Comisión](https://kohaumotu.org/rongorongo_org/translit/mamari.html) y [figura 5 de Inui](https://kodaimoji.chowder.jp/pdf/pdf11/inui142.pdf#page=20). Comparar la voz de las líneas X y XII en [Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=24) y el desglose de [Cb12](https://www.kohaumotu.org/rongorongo_org/metoro/cb12.html). Las [imágenes de N](../mamari/vienaNb5.md) tienen fichas de procedencia separadas.
 
 ## Fuentes internas y trazabilidad
 

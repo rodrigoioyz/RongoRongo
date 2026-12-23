@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 146 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 236 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 156 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 246 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -152,3 +152,13 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R144](hitos.md#r144) | Aves de Cb10 y Cb12 | ¿Se conserva manu rere al alternar 004.600 y 004.400? | Paralelo de Mamari |
 | [R145](hitos.md#r145) | Etiquetas de Mamari | ¿Son idénticos los dos 050 aislados? | Corrección de alcance |
 | [R146](hitos.md#r146) | 050 sin sufijo | ¿Se conserva la diferencia sin usar dos veces una mención? | Contraste de proximidad |
+| [R147](hitos.md#r147) | Criterio fotográfico | ¿Cómo distinguir trazos e interpretación? | Protocolo |
+| [R148](hitos.md#r148) | Fuente de Mamari | ¿Qué archivo se conserva? | Facsímil digital |
+| [R149](hitos.md#r149) | Cb10 y Cb12 en fotografía | ¿Se distinguen las uniones? | Dos franjas y dos detalles |
+| [R150](hitos.md#r150) | Relieve de Mamari | ¿Cambia realmente la posición de las marcas? | Inspección del modelo de INSCRIBE |
+| [R151](hitos.md#r151) | Reconstrucción de las dos líneas | ¿Qué cambia en la voz? | 47 posiciones editoriales |
+| [R152](hitos.md#r152) | Cruce de forma y orden | ¿Existe una tercera combinación? | Nb5 |
+| [R153](hitos.md#r153) | Orden oral fuera del par | ¿Se predicen ambas palabras? | Seis controles externos al par |
+| [R154](hitos.md#r154) | Imágenes de Viena | ¿Se puede recuperar el final de Nb5? | Indeterminado |
+| [R155](hitos.md#r155) | Bloque local de Ca8 | ¿Se conserva el orden de cuatro componentes? | Predicción fallida |
+| [R156](hitos.md#r156) | Inicio de la fórmula del ave | ¿Qué precede a manu rere? | Delimitación retrospectiva |
