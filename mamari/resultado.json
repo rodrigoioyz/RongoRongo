@@ -1,0 +1,292 @@
+[
+  {
+    "edicion": "D1",
+    "grupos": 32,
+    "componentes": 43,
+    "segmentos": 29,
+    "tramos": [
+      {
+        "desde": 10,
+        "hasta": 11,
+        "unido": true
+      },
+      {
+        "desde": 19,
+        "hasta": 20,
+        "unido": true
+      },
+      {
+        "desde": 28,
+        "hasta": 30,
+        "unido": false
+      }
+    ],
+    "estribillos": [
+      [
+        27,
+        28
+      ]
+    ],
+    "porComponentes": 3,
+    "porUnion": 2,
+    "errorComponentes": 2,
+    "errorUnion": 1,
+    "intervalos": null,
+    "control": {
+      "lineasConVoz": 80,
+      "positivos": [],
+      "otrasLineas": 161,
+      "otrosTramos": []
+    },
+    "exploracionSinRima": {
+      "estribillos": [
+        [
+          6,
+          7
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          27,
+          28
+        ]
+      ],
+      "intervalos": [
+        {
+          "grupos": [
+            12,
+            18
+          ],
+          "hay600": false,
+          "segmentos": [
+            8,
+            16
+          ],
+          "hayManu": false
+        },
+        {
+          "grupos": [
+            21,
+            27
+          ],
+          "hay600": true,
+          "segmentos": [
+            19,
+            26
+          ],
+          "hayManu": false
+        }
+      ],
+      "otrasLineasConVoz": [
+        [
+          "Aa3",
+          [
+            [
+              55,
+              56
+            ]
+          ]
+        ],
+        [
+          "Aa4",
+          [
+            [
+              57,
+              58
+            ]
+          ]
+        ],
+        [
+          "Aa5",
+          [
+            [
+              70,
+              71
+            ]
+          ]
+        ]
+      ]
+    },
+    "posicionesOrales": [
+      [
+        6,
+        "ahi"
+      ],
+      [
+        7,
+        "rima"
+      ],
+      [
+        7,
+        "ika"
+      ],
+      [
+        17,
+        "ahi"
+      ],
+      [
+        18,
+        "ika"
+      ],
+      [
+        27,
+        "ahi"
+      ],
+      [
+        27,
+        "rima"
+      ],
+      [
+        28,
+        "ika"
+      ]
+    ]
+  },
+  {
+    "edicion": "D2",
+    "grupos": 33,
+    "componentes": 43,
+    "segmentos": 29,
+    "tramos": [
+      {
+        "desde": 10,
+        "hasta": 11,
+        "unido": true
+      },
+      {
+        "desde": 19,
+        "hasta": 21,
+        "unido": false
+      },
+      {
+        "desde": 29,
+        "hasta": 31,
+        "unido": false
+      }
+    ],
+    "estribillos": [
+      [
+        27,
+        28
+      ]
+    ],
+    "porComponentes": 3,
+    "porUnion": 1,
+    "errorComponentes": 2,
+    "errorUnion": 0,
+    "intervalos": null,
+    "control": {
+      "lineasConVoz": 80,
+      "positivos": [],
+      "otrasLineas": 294,
+      "otrosTramos": []
+    },
+    "exploracionSinRima": {
+      "estribillos": [
+        [
+          6,
+          7
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          27,
+          28
+        ]
+      ],
+      "intervalos": [
+        {
+          "grupos": [
+            12,
+            18
+          ],
+          "hay600": false,
+          "segmentos": [
+            8,
+            16
+          ],
+          "hayManu": false
+        },
+        {
+          "grupos": [
+            22,
+            28
+          ],
+          "hay600": true,
+          "segmentos": [
+            19,
+            26
+          ],
+          "hayManu": false
+        }
+      ],
+      "otrasLineasConVoz": [
+        [
+          "Aa3",
+          [
+            [
+              55,
+              56
+            ]
+          ]
+        ],
+        [
+          "Aa4",
+          [
+            [
+              57,
+              58
+            ]
+          ]
+        ],
+        [
+          "Aa5",
+          [
+            [
+              70,
+              71
+            ]
+          ]
+        ]
+      ]
+    },
+    "posicionesOrales": [
+      [
+        6,
+        "ahi"
+      ],
+      [
+        7,
+        "rima"
+      ],
+      [
+        7,
+        "ika"
+      ],
+      [
+        17,
+        "ahi"
+      ],
+      [
+        18,
+        "ika"
+      ],
+      [
+        27,
+        "ahi"
+      ],
+      [
+        27,
+        "rima"
+      ],
+      [
+        28,
+        "ika"
+      ]
+    ]
+  }
+]
