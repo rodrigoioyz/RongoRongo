@@ -1,0 +1,2142 @@
+[
+  [
+    {
+      "bird": 600,
+      "n": 3428,
+      "tests": [
+        {
+          "mask": "11111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 57.967413963,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                "manu",
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 51.787371447,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv9:45:-1",
+              "score": 47.490228254,
+              "labels": [
+                "hokohuki",
+                "W39",
+                "ki",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 46.342514634,
+              "labels": [
+                "hokohuki",
+                "i",
+                "W98",
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Er8:21:1",
+              "score": 45.407696828,
+              "labels": [
+                "hokohuki",
+                null,
+                "W30",
+                "manu",
+                "W66"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "01111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 42.152891846,
+              "labels": [
+                null,
+                "ariki",
+                "ika",
+                "manu",
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 35.97284933,
+              "labels": [
+                null,
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 3,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Br10:27:-1",
+              "score": 36.326142258,
+              "labels": [
+                null,
+                "e",
+                "ika",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Er4:47:1",
+              "score": 34.582830632,
+              "labels": [
+                null,
+                "i",
+                "ika",
+                "manu",
+                "e"
+              ]
+            },
+            {
+              "key": "Er9:38:-1",
+              "score": 34.01398178,
+              "labels": [
+                null,
+                "W31",
+                "ika",
+                "manu",
+                "te"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "10111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 48.890772055,
+              "labels": [
+                "ihe",
+                null,
+                "ika",
+                "manu",
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 42.710729539,
+              "labels": [
+                "ihe",
+                null,
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 9,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv9:45:-1",
+              "score": 47.438172174,
+              "labels": [
+                "hokohuki",
+                null,
+                "ki",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Er8:21:1",
+              "score": 45.407696828,
+              "labels": [
+                "hokohuki",
+                null,
+                "W30",
+                "manu",
+                "W66"
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 45.38310182,
+              "labels": [
+                "hokohuki",
+                null,
+                "W98",
+                "manu",
+                "te"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11011",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 47.095931451,
+              "labels": [
+                "ihe",
+                "ariki",
+                null,
+                "manu",
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 46.132516817,
+              "labels": [
+                "ihe",
+                "ariki",
+                null,
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Er7:33:-1",
+              "score": 45.197487881,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                null,
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 44.957764069,
+              "labels": [
+                "hokohuki",
+                "i",
+                null,
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Er8:21:1",
+              "score": 44.909396341,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                "manu",
+                "W66"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11101",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 36.726061171,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                null,
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 30.546018655,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                null,
+                null
+              ],
+              "rank": 4,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 34.827617601,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                "ika",
+                null,
+                "te"
+              ]
+            },
+            {
+              "key": "Er4:9:1",
+              "score": 31.434876337,
+              "labels": [
+                "hokohuki",
+                "ariki",
+                null,
+                null,
+                "henua"
+              ]
+            },
+            {
+              "key": "Br6:48:-1",
+              "score": 29.450397484,
+              "labels": [
+                "hokohuki",
+                "kua",
+                "ki",
+                null,
+                "W27"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11110",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 57.003999329,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                "manu",
+                null
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 51.787371447,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv9:45:-1",
+              "score": 46.52681362,
+              "labels": [
+                "hokohuki",
+                "W39",
+                "ki",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 45.695924515,
+              "labels": [
+                "hokohuki",
+                "i",
+                "W98",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Bv7:19:-1",
+              "score": 44.70858132,
+              "labels": [
+                "hokohuki",
+                "ka",
+                "ko",
+                "manu",
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "01110",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 41.189477212,
+              "labels": [
+                null,
+                "ariki",
+                "ika",
+                "manu",
+                null
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 35.97284933,
+              "labels": [
+                null,
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Br10:27:-1",
+              "score": 35.362727624,
+              "labels": [
+                null,
+                "e",
+                "ika",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Er9:38:-1",
+              "score": 33.36739166,
+              "labels": [
+                null,
+                "W31",
+                "ika",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Er4:47:1",
+              "score": 33.072248118,
+              "labels": [
+                null,
+                "i",
+                "ika",
+                "manu",
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "10001",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 16.777936751,
+              "labels": [
+                "ihe",
+                null,
+                null,
+                null,
+                "W20"
+              ],
+              "rank": 158,
+              "ties": 4
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 15.814522117,
+              "labels": [
+                "ihe",
+                null,
+                null,
+                null,
+                null
+              ],
+              "rank": 180,
+              "ties": 14
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Br6:48:-1",
+              "score": 24.404628915,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W27"
+              ]
+            },
+            {
+              "key": "Br6:48:1",
+              "score": 24.404628915,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W27"
+              ]
+            },
+            {
+              "key": "Br6:50:-1",
+              "score": 24.404628915,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W27"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bird": 400,
+      "n": 3428,
+      "tests": [
+        {
+          "mask": "11111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 44.124864757,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                "manu",
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 37.944822241,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 36.051753539,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                "ika",
+                "W1",
+                "te"
+              ]
+            },
+            {
+              "key": "Bv9:45:-1",
+              "score": 33.647679048,
+              "labels": [
+                "hokohuki",
+                "W39",
+                "ki",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Bv9:45:1",
+              "score": 33.329186433,
+              "labels": [
+                "hokohuki",
+                "kua",
+                "ki",
+                "W39",
+                "e"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "01111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 28.31034264,
+              "labels": [
+                null,
+                "ariki",
+                "ika",
+                "manu",
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 22.130300124,
+              "labels": [
+                null,
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 3,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Br10:27:-1",
+              "score": 22.483593052,
+              "labels": [
+                null,
+                "e",
+                "ika",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Er4:47:1",
+              "score": 20.740281426,
+              "labels": [
+                null,
+                "i",
+                "ika",
+                "manu",
+                "e"
+              ]
+            },
+            {
+              "key": "Er9:38:-1",
+              "score": 20.171432574,
+              "labels": [
+                null,
+                "W31",
+                "ika",
+                "manu",
+                "te"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "10111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 35.048222849,
+              "labels": [
+                "ihe",
+                null,
+                "ika",
+                "manu",
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 28.868180333,
+              "labels": [
+                "ihe",
+                null,
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 15,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 34.852616912,
+              "labels": [
+                "hokohuki",
+                null,
+                "ika",
+                "W1",
+                "te"
+              ]
+            },
+            {
+              "key": "Bv9:45:-1",
+              "score": 33.595622968,
+              "labels": [
+                "hokohuki",
+                null,
+                "ki",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Er8:21:1",
+              "score": 31.565147623,
+              "labels": [
+                "hokohuki",
+                null,
+                "W30",
+                "manu",
+                "W66"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11011",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 33.253382245,
+              "labels": [
+                "ihe",
+                "ariki",
+                null,
+                "manu",
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 32.289967611,
+              "labels": [
+                "ihe",
+                "ariki",
+                null,
+                "manu",
+                null
+              ],
+              "rank": 3,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Er4:9:1",
+              "score": 32.346512146,
+              "labels": [
+                "hokohuki",
+                "ariki",
+                null,
+                "te",
+                "henua"
+              ]
+            },
+            {
+              "key": "Er7:33:-1",
+              "score": 31.354938675,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                null,
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 31.115214863,
+              "labels": [
+                "hokohuki",
+                "i",
+                null,
+                "manu",
+                "te"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11101",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 36.726061171,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                null,
+                "W20"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 30.546018655,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                null,
+                null
+              ],
+              "rank": 4,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 34.827617601,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                "ika",
+                null,
+                "te"
+              ]
+            },
+            {
+              "key": "Er4:9:1",
+              "score": 31.434876337,
+              "labels": [
+                "hokohuki",
+                "ariki",
+                null,
+                null,
+                "henua"
+              ]
+            },
+            {
+              "key": "Br6:48:-1",
+              "score": 29.450397484,
+              "labels": [
+                "hokohuki",
+                "kua",
+                "ki",
+                null,
+                "W27"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11110",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 43.161450123,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                "manu",
+                null
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 37.944822241,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 35.405163419,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                "ika",
+                "W1",
+                null
+              ]
+            },
+            {
+              "key": "Bv9:45:-1",
+              "score": 32.684264414,
+              "labels": [
+                "hokohuki",
+                "W39",
+                "ki",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Er4:9:1",
+              "score": 32.098686059,
+              "labels": [
+                "hokohuki",
+                "ariki",
+                null,
+                "te",
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "01110",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 27.346928006,
+              "labels": [
+                null,
+                "ariki",
+                "ika",
+                "manu",
+                null
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 22.130300124,
+              "labels": [
+                null,
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Br10:27:-1",
+              "score": 21.520178418,
+              "labels": [
+                null,
+                "e",
+                "ika",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Er9:38:-1",
+              "score": 19.524842455,
+              "labels": [
+                null,
+                "W31",
+                "ika",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Er4:47:1",
+              "score": 19.229698913,
+              "labels": [
+                null,
+                "i",
+                "ika",
+                "manu",
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "10001",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 16.777936751,
+              "labels": [
+                "ihe",
+                null,
+                null,
+                null,
+                "W20"
+              ],
+              "rank": 158,
+              "ties": 4
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 15.814522117,
+              "labels": [
+                "ihe",
+                null,
+                null,
+                null,
+                null
+              ],
+              "rank": 180,
+              "ties": 14
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Br6:48:-1",
+              "score": 24.404628915,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W27"
+              ]
+            },
+            {
+              "key": "Br6:48:1",
+              "score": 24.404628915,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W27"
+              ]
+            },
+            {
+              "key": "Br6:50:-1",
+              "score": 24.404628915,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W27"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "bird": 600,
+      "n": 3428,
+      "tests": [
+        {
+          "mask": "11111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 59.947046827,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 50.795636336,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                "manu",
+                "haú"
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv9:45:-1",
+              "score": 44.784838863,
+              "labels": [
+                "hokohuki",
+                "te",
+                "henua",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 43.302236833,
+              "labels": [
+                "hokohuki",
+                "i",
+                "W36",
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Bv12:10:-1",
+              "score": 42.011305594,
+              "labels": [
+                "ihe",
+                "ka",
+                "ki",
+                "manu",
+                "i"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "01111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 44.115641103,
+              "labels": [
+                null,
+                "ariki",
+                "ika",
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 34.964230612,
+              "labels": [
+                null,
+                "ariki",
+                "kai",
+                "manu",
+                "haú"
+              ],
+              "rank": 10,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Er9:38:-1",
+              "score": 37.139224238,
+              "labels": [
+                null,
+                "W31",
+                "ika",
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Br10:27:-1",
+              "score": 36.089134304,
+              "labels": [
+                null,
+                "e",
+                "ika",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Er4:47:1",
+              "score": 35.654037479,
+              "labels": [
+                null,
+                "i",
+                "ika",
+                "manu",
+                "e"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "10111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 50.0598747,
+              "labels": [
+                "ihe",
+                null,
+                "ika",
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 40.90846421,
+              "labels": [
+                "ihe",
+                null,
+                "kai",
+                "manu",
+                "haú"
+              ],
+              "rank": 8,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv9:45:-1",
+              "score": 44.392032164,
+              "labels": [
+                "hokohuki",
+                null,
+                "henua",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 42.036187014,
+              "labels": [
+                "hokohuki",
+                null,
+                "W36",
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Er8:21:1",
+              "score": 41.543106081,
+              "labels": [
+                "hokohuki",
+                null,
+                "W30",
+                "manu",
+                "W66"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11011",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 47.140781706,
+              "labels": [
+                "ihe",
+                "ariki",
+                null,
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 2
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 47.140781706,
+              "labels": [
+                "ihe",
+                "ariki",
+                null,
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 2
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv10:20:-1",
+              "score": 41.633852879,
+              "labels": [
+                "hokohuki",
+                "i",
+                null,
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Er8:21:1",
+              "score": 41.424115939,
+              "labels": [
+                "hokohuki",
+                "kiore",
+                null,
+                "manu",
+                "W66"
+              ]
+            },
+            {
+              "key": "Er7:33:-1",
+              "score": 41.366717217,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                null,
+                "manu",
+                "te"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11101",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 39.492928077,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                null,
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 30.341517587,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                null,
+                "haú"
+              ],
+              "rank": 4,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 33.718863589,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                "ika",
+                null,
+                "te"
+              ]
+            },
+            {
+              "key": "Br10:13:-1",
+              "score": 31.337954472,
+              "labels": [
+                "ihe",
+                "kua",
+                "ika",
+                null,
+                "kua"
+              ]
+            },
+            {
+              "key": "Er4:9:1",
+              "score": 29.398738892,
+              "labels": [
+                "hokohuki",
+                "ariki",
+                null,
+                null,
+                "hia"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11110",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 58.97896172,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                "manu",
+                null
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 49.82755123,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv9:45:-1",
+              "score": 43.885254016,
+              "labels": [
+                "hokohuki",
+                "te",
+                "henua",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 42.581178628,
+              "labels": [
+                "hokohuki",
+                "i",
+                "W36",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Bv7:19:-1",
+              "score": 41.330943244,
+              "labels": [
+                "hokohuki",
+                "ka",
+                "W49",
+                "manu",
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "01110",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 43.147555997,
+              "labels": [
+                null,
+                "ariki",
+                "ika",
+                "manu",
+                null
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 33.996145506,
+              "labels": [
+                null,
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 6,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Er9:38:-1",
+              "score": 36.418166033,
+              "labels": [
+                null,
+                "W31",
+                "ika",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Br10:27:-1",
+              "score": 35.189549457,
+              "labels": [
+                null,
+                "e",
+                "ika",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Er4:47:1",
+              "score": 34.526433689,
+              "labels": [
+                null,
+                "i",
+                "ika",
+                "manu",
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "10001",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 16.79949083,
+              "labels": [
+                "ihe",
+                null,
+                null,
+                null,
+                "haú"
+              ],
+              "rank": 160,
+              "ties": 3
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 16.79949083,
+              "labels": [
+                "ihe",
+                null,
+                null,
+                null,
+                "haú"
+              ],
+              "rank": 160,
+              "ties": 3
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv7:5:-1",
+              "score": 21.420677571,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W74"
+              ]
+            },
+            {
+              "key": "Bv7:5:1",
+              "score": 21.420677571,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W74"
+              ]
+            },
+            {
+              "key": "Er4:29:1",
+              "score": 21.420677571,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W74"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bird": 400,
+      "n": 3428,
+      "tests": [
+        {
+          "mask": "11111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 45.622914459,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 36.471503969,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                "manu",
+                "haú"
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 34.910741462,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                "ika",
+                "W1",
+                "te"
+              ]
+            },
+            {
+              "key": "Br10:13:-1",
+              "score": 33.489218392,
+              "labels": [
+                "ihe",
+                "kua",
+                "ika",
+                "o",
+                "kua"
+              ]
+            },
+            {
+              "key": "Bv9:45:-1",
+              "score": 30.460706496,
+              "labels": [
+                "hokohuki",
+                "te",
+                "henua",
+                "manu",
+                "W20"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "01111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 29.791508736,
+              "labels": [
+                null,
+                "ariki",
+                "ika",
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 20.640098245,
+              "labels": [
+                null,
+                "ariki",
+                "kai",
+                "manu",
+                "haú"
+              ],
+              "rank": 10,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Er9:38:-1",
+              "score": 22.81509187,
+              "labels": [
+                null,
+                "W31",
+                "ika",
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Br10:27:-1",
+              "score": 21.765001936,
+              "labels": [
+                null,
+                "e",
+                "ika",
+                "manu",
+                "W20"
+              ]
+            },
+            {
+              "key": "Er4:47:1",
+              "score": 21.329905111,
+              "labels": [
+                null,
+                "i",
+                "ika",
+                "manu",
+                "e"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "10111",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 35.735742333,
+              "labels": [
+                "ihe",
+                null,
+                "ika",
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 26.584331842,
+              "labels": [
+                "ihe",
+                null,
+                "kai",
+                "manu",
+                "haú"
+              ],
+              "rank": 14,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 33.911827304,
+              "labels": [
+                "hokohuki",
+                null,
+                "ika",
+                "W1",
+                "te"
+              ]
+            },
+            {
+              "key": "Br10:13:-1",
+              "score": 30.98617185,
+              "labels": [
+                "ihe",
+                null,
+                "ika",
+                "o",
+                "kua"
+              ]
+            },
+            {
+              "key": "Bv9:45:-1",
+              "score": 30.067899797,
+              "labels": [
+                "hokohuki",
+                null,
+                "henua",
+                "manu",
+                "W20"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11011",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 32.816649339,
+              "labels": [
+                "ihe",
+                "ariki",
+                null,
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 2
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 32.816649339,
+              "labels": [
+                "ihe",
+                "ariki",
+                null,
+                "manu",
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 2
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Er4:9:1",
+              "score": 29.42865427,
+              "labels": [
+                "hokohuki",
+                "ariki",
+                null,
+                "te",
+                "hia"
+              ]
+            },
+            {
+              "key": "Bv10:20:-1",
+              "score": 27.309720511,
+              "labels": [
+                "hokohuki",
+                "i",
+                null,
+                "manu",
+                "te"
+              ]
+            },
+            {
+              "key": "Er8:21:1",
+              "score": 27.099983571,
+              "labels": [
+                "hokohuki",
+                "kiore",
+                null,
+                "manu",
+                "W66"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11101",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 39.492928077,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                null,
+                "haú"
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 30.341517587,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                null,
+                "haú"
+              ],
+              "rank": 4,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 33.718863589,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                "ika",
+                null,
+                "te"
+              ]
+            },
+            {
+              "key": "Br10:13:-1",
+              "score": 31.337954472,
+              "labels": [
+                "ihe",
+                "kua",
+                "ika",
+                null,
+                "kua"
+              ]
+            },
+            {
+              "key": "Er4:9:1",
+              "score": 29.398738892,
+              "labels": [
+                "hokohuki",
+                "ariki",
+                null,
+                null,
+                "hia"
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "11110",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 44.654829353,
+              "labels": [
+                "ihe",
+                "ariki",
+                "ika",
+                "manu",
+                null
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 35.503418862,
+              "labels": [
+                "ihe",
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 2,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv2:15:-1",
+              "score": 34.189683257,
+              "labels": [
+                "hokohuki",
+                "maitaki",
+                "ika",
+                "W1",
+                null
+              ]
+            },
+            {
+              "key": "Br10:13:-1",
+              "score": 33.291981308,
+              "labels": [
+                "ihe",
+                "kua",
+                "ika",
+                "o",
+                null
+              ]
+            },
+            {
+              "key": "Bv9:45:-1",
+              "score": 29.561121649,
+              "labels": [
+                "hokohuki",
+                "te",
+                "henua",
+                "manu",
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "01110",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 28.823423629,
+              "labels": [
+                null,
+                "ariki",
+                "ika",
+                "manu",
+                null
+              ],
+              "rank": 1,
+              "ties": 1
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 19.672013139,
+              "labels": [
+                null,
+                "ariki",
+                "kai",
+                "manu",
+                null
+              ],
+              "rank": 6,
+              "ties": 1
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Er9:38:-1",
+              "score": 22.094033665,
+              "labels": [
+                null,
+                "W31",
+                "ika",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Br10:27:-1",
+              "score": 20.865417089,
+              "labels": [
+                null,
+                "e",
+                "ika",
+                "manu",
+                null
+              ]
+            },
+            {
+              "key": "Er4:47:1",
+              "score": 20.202301321,
+              "labels": [
+                null,
+                "i",
+                "ika",
+                "manu",
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "mask": "10001",
+          "targets": [
+            {
+              "key": "Bv12:18:1",
+              "score": 16.79949083,
+              "labels": [
+                "ihe",
+                null,
+                null,
+                null,
+                "haú"
+              ],
+              "rank": 160,
+              "ties": 3
+            },
+            {
+              "key": "Ev6:35:-1",
+              "score": 16.79949083,
+              "labels": [
+                "ihe",
+                null,
+                null,
+                null,
+                "haú"
+              ],
+              "rank": 160,
+              "ties": 3
+            }
+          ],
+          "alternatives": [
+            {
+              "key": "Bv7:5:-1",
+              "score": 21.420677571,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W74"
+              ]
+            },
+            {
+              "key": "Bv7:5:1",
+              "score": 21.420677571,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W74"
+              ]
+            },
+            {
+              "key": "Er4:29:1",
+              "score": 21.420677571,
+              "labels": [
+                "hokohuki",
+                null,
+                null,
+                null,
+                "W74"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+]
