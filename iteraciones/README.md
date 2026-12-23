@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 164 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 173 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -170,3 +170,12 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R162](hitos.md#r162) | Alternancia entre piezas | ¿Puede cambiar 040 por 041 si coinciden los vecinos? | Paralelo documentado |
 | [R163](hitos.md#r163) | Hua fuera de Rapa Nui | ¿Se recupera Hua ocultando una entrada entre Maharu y Atua? | Validación calendárica parcial |
 | [R164](hitos.md#r164) | Qué sigue a Hua | ¿Permiten los calendarios resolver la longitud y el orden de G14–15? | Dos lecturas abiertas |
+| [R165](hitos.md#r165) | Relieve de Ca7 | ¿Se une 059f al creciente siguiente? | Cotejo visual |
+| [R166](hitos.md#r166) | El paralelo de Ab2 | ¿En qué otra pieza aparece el mismo orden? | Comparación gráfica |
+| [R167](hitos.md#r167) | El eco en Metoro | ¿Se repite una forma de hau seguida de marama? | Resultado sensible a la fuente |
+| [R168](hitos.md#r168) | Atua y la propuesta de Hotu | ¿Acompañan atua o hatu a 059 fuera de Ca6–Ca9? | Evidencia insuficiente |
+| [R169](hitos.md#r169) | Prueba del compuesto de Aa1 | ¿Aparecen dos señales orales junto a 008.451? | Predicción fallida |
+| [R170](hitos.md#r170) | 002 junto a 059 | ¿Qué figura queda más cerca de huri y hatu? | Pista exploratoria |
+| [R171](hitos.md#r171) | Entre dos 280 | ¿Se repite el centro de Br8? | Paralelo gráfico |
+| [R172](hitos.md#r172) | Tres centros fuera de las tortugas | ¿Se mantiene la asociación de 002, 001 y 020 con huri, henua y mata? | Generalización interna |
+| [R173](hitos.md#r173) | Once grupos finales de Ca14 | ¿Puede una parte del pasaje localizar la otra? | Correspondencia local |

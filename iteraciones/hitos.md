@@ -1807,3 +1807,102 @@ De 25 listas externas con maharu y fua consecutivos, 14 continúan con atua simp
 **Decisión.** Preferir provisionalmente Atua como siguiente nombre sin decidir si 059f ocupa un puesto propio. No trasladar esta lectura a Gv4 ni a Hv11.
 
 [nocheHua.md](../mamari/nocheHua.md) · [journal.pone.0353287.s002.csv](../mamari/journal.pone.0353287.s002.csv) · [controlesHua.js](../mamari/controlesHua.js) · [controlesHua.json](../mamari/controlesHua.json)
+
+## R165
+
+**Relieve de Ca7 · ¿Se une 059f al creciente siguiente?**
+2026-12-23 · Cotejo visual
+
+El relieve permite distinguir el contorno de 059f y un arco en la concavidad del 040 siguiente. A la escala revisada no se ve un puente entre G14 y G15. Valério ya describió la variante de 040.
+
+**Decisión.** Conservar dos grupos gráficos y las dos posibilidades de cómputo de noches.
+
+[relieve059.md](../mamari/relieve059.md) · [extraer059.ps1](../mamari/extraer059.ps1) · [Rongorongo_C-a_Mamari.jpg](../mamari/Rongorongo_C-a_Mamari.jpg) · [Ca7-059.png](../mamari/Ca7-059.png)
+
+## R166
+
+**El paralelo de Ab2 · ¿En qué otra pieza aparece el mismo orden?**
+2026-12-23 · Comparación gráfica
+
+Solo Ca7 presenta 059 y 040 como dos grupos simples consecutivos. Al admitir 144 aparece Ab2, donde la ficha registra 144f y 040a. Los tres contactos con 042 están dentro de grupos.
+
+**Decisión.** Separar la analogía formal de la identidad entre 144 y 059. Conservar la fotografía original de Tahua y el recorte.
+
+[relieve059.md](../mamari/relieve059.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json) · [Rongorongo_A-b_Tahua_right.jpg](../mamari/Rongorongo_A-b_Tahua_right.jpg) · [Ab2-144.png](../mamari/Ab2-144.png)
+
+## R167
+
+**El eco en Metoro · ¿Se repite una forma de hau seguida de marama?**
+2026-12-23 · Resultado sensible a la fuente
+
+Ab2 satisface el criterio a cuatro puntos. Ca7 requiere ocho y depende de la lectura de una vocal. Ab8 tiene las voces sin la pareja gráfica.
+
+**Decisión.** Conservar las dos transcripciones y el contraejemplo. El recitador es el mismo en ambas piezas.
+
+[relieve059.md](../mamari/relieve059.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json)
+
+## R168
+
+**Atua y la propuesta de Hotu · ¿Acompañan atua o hatu a 059 fuera de Ca6–Ca9?**
+2026-12-23 · Evidencia insuficiente
+
+En 79 líneas, 25 grupos con 059 dan cero aciertos con atua y dos con hatu a ocho puntos, frente a 1,32 o 1,343 para hatu por desplazamiento. Los dos contienen huri.
+
+**Decisión.** No asignar un nombre a 059. El contraste de hatu examina una palabra intermediaria de la propuesta de Valério.
+
+[relieve059.md](../mamari/relieve059.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json)
+
+## R169
+
+**Prueba del compuesto de Aa1 · ¿Aparecen dos señales orales junto a 008.451?**
+2026-12-23 · Predicción fallida
+
+Fuera de los tres lugares comparados en la figura 10.7 de Valério, solo Aa1 satisface el filtro ampliado. La serie hau falta y ahi queda cerca de los seis grupos con 008.
+
+**Decisión.** Retirar la predicción oral doble para este control. Conservar las discrepancias entre 008 y 081.
+
+[relieve059.md](../mamari/relieve059.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json) · [planAa1_059.md](../mamari/planAa1_059.md)
+
+## R170
+
+**002 junto a 059 · ¿Qué figura queda más cerca de huri y hatu?**
+2026-12-23 · Pista exploratoria
+
+En Bv4 y Bv10 queda más cerca 002. Sin las líneas con la pareja oral, 002 coincide con 4 de 6 menciones de huri a cuatro puntos. Al buscar en signos, palabras y márgenes, el máximo alcanza esa ventaja en 4536 y 3756 de 50 000 rondas.
+
+**Decisión.** Mantener la asociación como candidata con baja precisión al predecir la voz a partir del signo.
+
+[huri002.md](../mamari/huri002.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json)
+
+## R171
+
+**Entre dos 280 · ¿Se repite el centro de Br8?**
+2026-12-23 · Paralelo gráfico
+
+Br8, Gr5 y Sa5 de D1 presentan 280 / 002 / 280 en tres grupos simples. D2 conserva las tres secuencias. Solo B tiene voz disponible. G y S comparten también el 030 siguiente.
+
+**Decisión.** Reservar la hipótesis oral para G y S. Conservar las variantes de centro y distinguir 290 de 280.
+
+[huri002.md](../mamari/huri002.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json)
+
+## R172
+
+**Tres centros fuera de las tortugas · ¿Se mantiene la asociación de 002, 001 y 020 con huri, henua y mata?**
+2026-12-23 · Generalización interna
+
+Al retirar líneas con 280 o 290 quedan 40. Cada palabra favorece al candidato previsto sobre los otros dos en D1 y D2 a cuatro y ocho puntos. Henua concentra la mayor ventaja y huri aporta dos aciertos.
+
+**Decisión.** Retener el contraste entre los tres centros. La misma voz y el uso previo de algunas líneas limitan la independencia.
+
+[huri002.md](../mamari/huri002.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json) · [planCentros.md](../mamari/planCentros.md)
+
+## R173
+
+**Once grupos finales de Ca14 · ¿Puede una parte del pasaje localizar la otra?**
+2026-12-23 · Correspondencia local
+
+De 19 inicios solo W18 recupera los cuatro centros 001 y 020. Las cinco posiciones de 290 coinciden con honu. La prueba inversa también localiza W18. Fuera de Ca14, a cuatro puntos, 280 da 20 aciertos y 290 da dos.
+
+**Decisión.** Dejar 095 y 683 abiertos y W29 sin asignar. Cotejar la variante de Ca14 con Ca1 y Ab6 antes de generalizar.
+
+[huri002.md](../mamari/huri002.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json)

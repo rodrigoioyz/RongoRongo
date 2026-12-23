@@ -85,9 +85,16 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 [R062](../mamari/cotejoBE.md) completó el cotejo de B y E. [R063](../mamari/moldes.md) y [R064](../mamari/contexto592.md) localizaron un único paralelo con base 592. [R065](../mamari/restitucion.md) ya midió las restituciones por acuerdo y [R066](../mamari/final300.md) contrastó 300 y 304 fuera del trío. No repetir esos recuentos. [R067](../mamari/fotoB.md) ubicó Bv3 y Bv11 en la reproducción de Chauvet. La fotografía tramada de P fue insuficiente. Buscar un detalle nuevo de Pr2 con luz rasante y procedencia documentada, junto con imágenes comparables de Hr2 y Qr2. Clasificar por separado la unión al brazo, el número de retornos y el contorno sin mostrar los números. Conservar las discrepancias entre originales y dibujos. La reutilización de una matriz o de un mismo dibujo no agrega testimonios.
 
+### Comparar las figuras que evocan honu
+
+- [R170–R173](../mamari/huri002.md) ya probaron los centros en 40 líneas sin 280 ni 290 y la correspondencia en ambos sentidos al final de Ca14. Evitar reajustar los mismos once grupos.
+- Cotejar fotografías de Ca14 G17, 19, 21, 24 y 27 de D1 con Ca1 G9 y G16 y con Ab6 G78 y G81. Documentar primero el contorno de cada figura sin usar la voz como criterio y después contrastar con las asignaciones de W9 y W14 en Ca1. Ab6 comparte un solo W101 entre dos candidatos. Conservar W29 de Ca14 sin asignar hasta revisar el borde.
+- En G y S queda pendiente comprobar la forma exacta de 002 entre dos 280. No contar como dos testimonios de voz los dos paralelos que siguen con 030.
+
 ### Distinguir la noche de su escritura
 
 - [R159–R162](../mamari/tresHua.md) documentaron las tres reproducciones y la variante 074bf en la ficha de Hv11. Para mejorar el cotejo se necesitan fotografías sin retoque o relieves de Gv4 y Hv11 que permitan ver la unión superior, la orientación y el contorno inferior.
+- [R165–R169](../mamari/relieve059.md) ya compararon el modelo de C con el dibujo y el par de Ab2. Se necesita el manuscrito de Jaussen para resolver la vocal de Ca7 y un testimonio exterior para identificar una noche. La búsqueda de una doble señal oral en Aa1 falló.
 - [R163–R164](../mamari/nocheHua.md) controlaron los calendarios externos. Para avanzar se necesita un anclaje de significado ajeno al orden de las noches. Un nuevo ajuste con las mismas listas no constituye otra validación.
 
 ### Distinguir 016 y 017

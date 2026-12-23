@@ -119,6 +119,8 @@ Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui scri
 
 Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 1979.206.1527]. The Metropolitan Museum of Art. https://www.metmuseum.org/art/collection/search/313716
 
+*Rongorongo A-b Tahua right* [Fotografía del Musée du Trocadéro reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_A-b_Tahua_right.jpg
+
 *Rongorongo C-a Mamari* [Fotografía reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_C-a_Mamari.jpg
 
 *Rongorongo C-b Mamari* [Fotografía de autor desconocido reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_C-b_Mamari.jpg
@@ -205,6 +207,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R152–R156 · Contrastes y Viena](../mamari/cruceCb.md) | Barthel, 1958, índices 4.600 y 40.3 · Fischer, 1997 · *Rongorongo N-b Small Vienna*, 1997 y s. f. · *Metoro’s readings*, s. f. |
 | [R159–R162 · Colgante y crecientes](../mamari/tresHua.md) | Barthel, 1958 · CEIPP, s. f. · Guy, 1990 · Horley, 2011 · Reproducciones C-a, G-v y H-v de Chauvet, 1935 · Valério, 2024 |
 | [R163–R164 · Calendarios de comparación](../mamari/nocheHua.md) | Malo, 1903 · Ministerio de Educación de Chile, 2012 · Polynesian Lexicon Project Online, s. f. · Valério et al., 2026a, 2026b |
+| [R165–R169 · Ca7 y Ab2](../mamari/relieve059.md) | Barthel, 1958 · [CEIPP, Ca7](https://kohaumotu.org/rongorongo_org/mamari/ca0708.html) y [Ab2](https://kohaumotu.org/rongorongo_org/a/ab02.html) · ERC INSCRIBE Project, s. f. · Guy, 1990 · *Metoro’s readings*, s. f. · Fotografías A-b y C-a, 1935 · Scheuermann, 2024 · Valério, 2024, notas 4 y 25 y fig. 10.7 |
+| [R170–R173 · Entre dos tortugas](../mamari/huri002.md) | *Metoro’s readings*, s. f., [Br8](https://kohaumotu.org/rongorongo_org/metoro/br08.html), [Ev4](https://kohaumotu.org/rongorongo_org/metoro/ev04.html) y [Ca14](https://kohaumotu.org/rongorongo_org/metoro/ca14.html) · Scheuermann, 2023, pp. 31–32 y 2024 · Spaelti, s. f. · Matrices R035 |
 
 ## Ediciones digitales y pasajes
 

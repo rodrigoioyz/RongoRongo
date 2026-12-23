@@ -51,6 +51,9 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R157–R158 | ¿Qué falta para recuperar expresiones? | [Coincidencia de las asociaciones de R054](METAANALISIS.md) y [lectura pendiente en Santiago](contrasteHua.md). |
 | R159–R162 | ¿Qué conserva el cambio de orientación? | [En Mamari los dos crecientes ocupan posiciones diferentes](../mamari/tresHua.md). El paralelo de P y Q alterna la orientación. |
 | R163–R164 | ¿Qué valida el calendario externo? | [Hua se recupera en 14 de 15 huecos definidos](../mamari/nocheHua.md). La forma 074f aún carece de verificación léxica independiente. |
+| R165–R169 | ¿Qué sigue a Hua? | [En Ca7 se distinguen dos figuras](../mamari/relieve059.md). Ab2 comparte su orden. Sigue abierta la correspondencia con una o dos noches. |
+| R170–R172 | ¿Qué cambia entre dos figuras de tortuga? | [Tres candidatos](../mamari/huri002.md) conservan su orden de preferencia en 40 líneas sin 280 ni 290. El de 002 con *huri* solo aporta dos aciertos. |
+| R173 | ¿Qué se puede recuperar de Ca14? | [Nueve posiciones de once](../mamari/huri002.md) encajan con el recitado de Metoro. Dos centros siguen sin explicación y queda un segmento oral al final. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

@@ -71,6 +71,45 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R165–R173. Reproducir los controles nuevos sin volver a ajustar los pasajes.
+const ver059 = require('./mamari/contrastes059.js')
+assert.deepEqual(ver059,JSON.parse(read('mamari/contrastes059.json')))
+for (const [i,d] of ver059.entries()) {
+  assert.deepEqual(d.grafica.pares.map(x=>x.linea),['Ab2','Ca7'])
+  assert.equal(d.grafica.girados.filter(x=>x.unidos).length,3)
+  assert.deepEqual(d.con384.entradas.filter(x=>x.W.length).map(x=>x.linea),['Ab2','Ab8','Ca7'])
+  assert.deepEqual(d.sin384.entradas.filter(x=>x.W.length).map(x=>x.linea),['Ab2','Ab8'])
+  assert.deepEqual(d.control.pruebas.map(x=>x.aciertos),[0,0,1,2,0,0,1,2])
+  assert.deepEqual(d.paralelos.externos,[{linea:'Aa1',G:24+2*i,grupo:[8,451]}])
+  assert.equal(d.aa1.hau.length,0)
+  for(const e of d.aa1.evaluacion)assert.equal(e.grupos.filter(t=>t.ahi.length&&!t.doble).length,6)
+  assert.equal(d.huri.candidatos.length,2)
+  for(const x of d.huri.candidatos)assert(x.voces[0].distancia[0]>x.voces[0].distancia[1])
+  assert.deepEqual(d.huri.pruebas.map(x=>x.aciertos),[0,0,3,5])
+  assert.equal(d.maximo.signos,d.huri.sinPareja[0].signos)
+  assert.equal(d.maximo.ambosTerminos,[4536,3756][i])
+  assert.equal(d.marcos.todos.length,10)
+  assert.equal(d.marcos.simples.length,6)
+  assert.deepEqual(d.marcos.centrados.map(x=>x.linea),i?['Ba8','Ga5','Sb6']:['Br8','Gr5','Sa5'])
+  assert.equal(d.marcos.honu.length,7)
+  assert.equal(d.centros.lineas,40)
+  for(const m of d.centros.matriz) {
+    assert.deepEqual(m.ranking[0].orden,[2,1,20])
+    assert(m.ranking[0].puntos>m.ranking[1].puntos)
+    m.filas.forEach((fila,k)=>assert(fila.every((x,j)=>j===k||x.ventaja<fila[k].ventaja)))
+  }
+  assert.equal(d.ca14.puntuaciones.length,19)
+  assert.deepEqual(d.ca14.puntuaciones.slice(0,2),[[18,9],[8,3]])
+  for(const {ranking} of d.ca14.enmascarados){
+    assert.equal(ranking[0].inicio,18)
+    assert(ranking[0].visibles>ranking[1].visibles)
+    assert.equal(ranking[0].visibles+ranking[0].ocultos,9)
+  }
+  assert.deepEqual(d.ca14.sobrantes,[[3,70]])
+  assert.deepEqual(d.ca14.controles.filter(x=>x.margen===4).map(x=>x.aciertos),[20,2,0,0])
+}
+console.log('R165–R173 · Ca7, Ab2, controles orales y cola de Ca14 verificados')
+
 // R159–R164. Solo la nueva comparación de signos y calendarios.
 const hua = require('./mamari/controlesHua.js')
 assert.deepEqual(hua,JSON.parse(read('mamari/controlesHua.json')))

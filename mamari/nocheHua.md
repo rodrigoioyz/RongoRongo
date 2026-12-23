@@ -79,3 +79,7 @@ La tercera lista ilustra por qué la distancia no identifica por sí sola el nom
 El [CSV original](journal.pone.0353287.s002.csv) procede de [S1 Dataset](https://doi.org/10.1371/journal.pone.0353287.s002), © 2026 M. Valério, F. Tamburini y M. Corazza, PLOS ONE, [Creative Commons Attribution](https://creativecommons.org/licenses/by/4.0/). Se conserva la notación original. Se verificaron el artículo y el CSV. El apéndice filológico S1 no pudo consultarse íntegramente. Los recuentos se basan en los rótulos publicados y no adjudican por cuenta propia la etimología de cada variante.
 
 Ejecutar `node mamari/controlesHua.js` desde la raíz. El programa comprueba la huella SHA-256 tras normalizar saltos de línea, separa los cuatro registros locales, no une el final y el inicio de un mes y conserva cada excepción junto a su identificador. La tabla `calendarios.listas` del [JSON](controlesHua.json) permite auditar cada columna. Las comprobaciones gráficas y calendáricas están separadas.
+
+## Continuación
+
+[R165–R169](relieve059.md) comparan las figuras posteriores al grupo de Hua con Ab2 y prueban fuera del calendario las propuestas para 059. [R170–R173](huri002.md) siguen el rastro del vecino 002 hasta el tramo de Ca14.

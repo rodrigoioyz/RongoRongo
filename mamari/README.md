@@ -2,6 +2,14 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R173 · Los once grupos finales de Ca14
+
+[R170–R173 · Dos tortugas y el signo que las separa](huri002.md) · [Prueba fuera de las líneas con 280 y 290](planCentros.md) · [Datos](contrastes059.json)
+
+## R169 · Qué sigue a Hua
+
+[R165–R169 · Fotos de Mamari y Tahua y control oral](relieve059.md) · [Prueba de Aa1](planAa1_059.md)
+
 ## R164 · Qué indica Hua en Ca7
 
 [R159–R162 · Tres imágenes y controles de orientación](tresHua.md) · [R163–R164 · Prueba con calendarios externos y continuación de la serie](nocheHua.md)
