@@ -1,0 +1,1052 @@
+[
+  [
+    {
+      "length": 8,
+      "total": {
+        "correct": 5,
+        "n": 9,
+        "uncertain": 0,
+        "edge": 0,
+        "families": [
+          "A",
+          "C",
+          "S"
+        ],
+        "bar": 0
+      },
+      "separated": {
+        "correct": 2,
+        "n": 4,
+        "uncertain": 0,
+        "edge": 0,
+        "families": [
+          "A",
+          "C",
+          "S"
+        ],
+        "bar": 0
+      },
+      "cases": [
+        {
+          "id": "Ab2",
+          "first": 29,
+          "g": 21,
+          "abc": [
+            3,
+            600,
+            60
+          ],
+          "expected": 60,
+          "actual": 666,
+          "result": "fallo",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Cb4",
+          "first": 19,
+          "g": 13,
+          "abc": [
+            660,
+            5,
+            64
+          ],
+          "expected": 64,
+          "actual": 380,
+          "result": "fallo",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sb2",
+          "first": 17,
+          "g": 16,
+          "abc": [
+            4,
+            660,
+            81
+          ],
+          "expected": 81,
+          "actual": 81,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sb2",
+          "first": 18,
+          "g": 17,
+          "abc": [
+            660,
+            81,
+            4
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 19,
+          "g": 18,
+          "abc": [
+            81,
+            4,
+            660
+          ],
+          "expected": 660,
+          "actual": 7,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 25,
+          "g": 24,
+          "abc": [
+            81,
+            4,
+            7
+          ],
+          "expected": 7,
+          "actual": 7,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 26,
+          "g": 25,
+          "abc": [
+            4,
+            7,
+            81
+          ],
+          "expected": 81,
+          "actual": 81,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sb2",
+          "first": 27,
+          "g": 26,
+          "abc": [
+            7,
+            81,
+            4
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 28,
+          "g": 27,
+          "abc": [
+            81,
+            4,
+            7
+          ],
+          "expected": 7,
+          "actual": 280,
+          "result": "fallo",
+          "firstNonoverlap": false
+        }
+      ],
+      "targetH": [
+        {
+          "id": "Hr3",
+          "first": 28,
+          "g": 19,
+          "abc": [
+            62,
+            6,
+            1
+          ],
+          "expected": 1,
+          "actual": 0,
+          "result": "incierto",
+          "firstNonoverlap": true
+        }
+      ]
+    },
+    {
+      "length": 6,
+      "total": {
+        "correct": 15,
+        "n": 22,
+        "uncertain": 0,
+        "edge": 2,
+        "families": [
+          "A",
+          "C",
+          "GK",
+          "E",
+          "S",
+          "N"
+        ],
+        "bar": 1
+      },
+      "separated": {
+        "correct": 6,
+        "n": 8,
+        "uncertain": 0,
+        "edge": 1,
+        "families": [
+          "A",
+          "C",
+          "GK",
+          "E",
+          "S",
+          "N"
+        ],
+        "bar": 1
+      },
+      "cases": [
+        {
+          "id": "Aa4",
+          "first": 109,
+          "g": 80,
+          "abc": [
+            40,
+            4,
+            600
+          ],
+          "expected": 40,
+          "actual": null,
+          "result": "borde",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ab2",
+          "first": 29,
+          "g": 21,
+          "abc": [
+            3,
+            600,
+            60
+          ],
+          "expected": 3,
+          "actual": 3,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ab2",
+          "first": 30,
+          "g": 22,
+          "abc": [
+            600,
+            60,
+            3
+          ],
+          "expected": 600,
+          "actual": 600,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Ab2",
+          "first": 31,
+          "g": 23,
+          "abc": [
+            60,
+            3,
+            600
+          ],
+          "expected": 60,
+          "actual": 666,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Ab5",
+          "first": 29,
+          "g": 19,
+          "abc": [
+            3,
+            95,
+            60
+          ],
+          "expected": 3,
+          "actual": 3,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ab5",
+          "first": 30,
+          "g": 20,
+          "abc": [
+            95,
+            60,
+            3
+          ],
+          "expected": 95,
+          "actual": 741,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Cb4",
+          "first": 19,
+          "g": 13,
+          "abc": [
+            660,
+            5,
+            64
+          ],
+          "expected": 660,
+          "actual": 660,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Cb4",
+          "first": 20,
+          "g": 13,
+          "abc": [
+            5,
+            64,
+            660
+          ],
+          "expected": 5,
+          "actual": 5,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Cb4",
+          "first": 21,
+          "g": 14,
+          "abc": [
+            64,
+            660,
+            5
+          ],
+          "expected": 64,
+          "actual": 380,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Gr5",
+          "first": 33,
+          "g": 22,
+          "abc": [
+            280,
+            1,
+            521
+          ],
+          "expected": 280,
+          "actual": 1,
+          "result": "fallo",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ev3",
+          "first": 53,
+          "g": 33,
+          "abc": [
+            2,
+            760,
+            50
+          ],
+          "expected": 2,
+          "actual": 2,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ev3",
+          "first": 54,
+          "g": 34,
+          "abc": [
+            760,
+            50,
+            2
+          ],
+          "expected": 760,
+          "actual": null,
+          "result": "borde",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 17,
+          "g": 16,
+          "abc": [
+            4,
+            660,
+            81
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sb2",
+          "first": 18,
+          "g": 17,
+          "abc": [
+            660,
+            81,
+            4
+          ],
+          "expected": 660,
+          "actual": 660,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 19,
+          "g": 18,
+          "abc": [
+            81,
+            4,
+            660
+          ],
+          "expected": 81,
+          "actual": 81,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 20,
+          "g": 19,
+          "abc": [
+            4,
+            660,
+            81
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 21,
+          "g": 20,
+          "abc": [
+            660,
+            81,
+            4
+          ],
+          "expected": 660,
+          "actual": 7,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 25,
+          "g": 24,
+          "abc": [
+            81,
+            4,
+            7
+          ],
+          "expected": 81,
+          "actual": 81,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sb2",
+          "first": 26,
+          "g": 25,
+          "abc": [
+            4,
+            7,
+            81
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 27,
+          "g": 26,
+          "abc": [
+            7,
+            81,
+            4
+          ],
+          "expected": 7,
+          "actual": 7,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 28,
+          "g": 27,
+          "abc": [
+            81,
+            4,
+            7
+          ],
+          "expected": 81,
+          "actual": 81,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 29,
+          "g": 28,
+          "abc": [
+            4,
+            7,
+            81
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sb2",
+          "first": 30,
+          "g": 29,
+          "abc": [
+            7,
+            81,
+            4
+          ],
+          "expected": 7,
+          "actual": 280,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Na4",
+          "first": 24,
+          "g": 16,
+          "abc": [
+            607,
+            9,
+            6
+          ],
+          "expected": 607,
+          "actual": 380,
+          "result": "fallo",
+          "firstNonoverlap": true
+        }
+      ],
+      "targetH": [
+        {
+          "id": "Hr3",
+          "first": 28,
+          "g": 19,
+          "abc": [
+            62,
+            6,
+            1
+          ],
+          "expected": 62,
+          "actual": 62,
+          "result": "acierto",
+          "firstNonoverlap": true
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "length": 8,
+      "total": {
+        "correct": 2,
+        "n": 6,
+        "uncertain": 0,
+        "edge": 0,
+        "families": [
+          "A",
+          "C",
+          "S"
+        ],
+        "bar": 0
+      },
+      "separated": {
+        "correct": 1,
+        "n": 3,
+        "uncertain": 0,
+        "edge": 0,
+        "families": [
+          "A",
+          "C",
+          "S"
+        ],
+        "bar": 0
+      },
+      "cases": [
+        {
+          "id": "Ab2",
+          "first": 29,
+          "g": 21,
+          "abc": [
+            3,
+            600,
+            60
+          ],
+          "expected": 60,
+          "actual": 666,
+          "result": "fallo",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Cb4",
+          "first": 19,
+          "g": 13,
+          "abc": [
+            660,
+            5,
+            64
+          ],
+          "expected": 64,
+          "actual": 380,
+          "result": "fallo",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sa2",
+          "first": 17,
+          "g": 16,
+          "abc": [
+            4,
+            660,
+            81
+          ],
+          "expected": 81,
+          "actual": 81,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sa2",
+          "first": 18,
+          "g": 17,
+          "abc": [
+            660,
+            81,
+            4
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sa2",
+          "first": 19,
+          "g": 18,
+          "abc": [
+            81,
+            4,
+            660
+          ],
+          "expected": 660,
+          "actual": 7,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sa2",
+          "first": 25,
+          "g": 24,
+          "abc": [
+            81,
+            4,
+            7
+          ],
+          "expected": 7,
+          "actual": 280,
+          "result": "fallo",
+          "firstNonoverlap": false
+        }
+      ],
+      "targetH": [
+        {
+          "id": "Ha3",
+          "first": 28,
+          "g": 19,
+          "abc": [
+            62,
+            6,
+            1
+          ],
+          "expected": 1,
+          "actual": 1,
+          "result": "acierto",
+          "firstNonoverlap": true
+        }
+      ]
+    },
+    {
+      "length": 6,
+      "total": {
+        "correct": 12,
+        "n": 20,
+        "uncertain": 0,
+        "edge": 1,
+        "families": [
+          "A",
+          "C",
+          "E",
+          "GK",
+          "N",
+          "S"
+        ],
+        "bar": 1
+      },
+      "separated": {
+        "correct": 6,
+        "n": 9,
+        "uncertain": 0,
+        "edge": 0,
+        "families": [
+          "A",
+          "C",
+          "E",
+          "GK",
+          "N",
+          "S"
+        ],
+        "bar": 1
+      },
+      "cases": [
+        {
+          "id": "Aa3",
+          "first": 7,
+          "g": 5,
+          "abc": [
+            600,
+            4,
+            64
+          ],
+          "expected": 600,
+          "actual": 1,
+          "result": "fallo",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ab2",
+          "first": 29,
+          "g": 21,
+          "abc": [
+            3,
+            600,
+            60
+          ],
+          "expected": 3,
+          "actual": 3,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ab2",
+          "first": 30,
+          "g": 22,
+          "abc": [
+            600,
+            60,
+            3
+          ],
+          "expected": 600,
+          "actual": 600,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Ab2",
+          "first": 31,
+          "g": 23,
+          "abc": [
+            60,
+            3,
+            600
+          ],
+          "expected": 60,
+          "actual": 666,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Ab5",
+          "first": 29,
+          "g": 18,
+          "abc": [
+            3,
+            60,
+            95
+          ],
+          "expected": 3,
+          "actual": 3,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ab5",
+          "first": 30,
+          "g": 19,
+          "abc": [
+            60,
+            95,
+            3
+          ],
+          "expected": 60,
+          "actual": 741,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Cb4",
+          "first": 19,
+          "g": 13,
+          "abc": [
+            660,
+            5,
+            64
+          ],
+          "expected": 660,
+          "actual": 660,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Cb4",
+          "first": 20,
+          "g": 14,
+          "abc": [
+            5,
+            64,
+            660
+          ],
+          "expected": 5,
+          "actual": 5,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Cb4",
+          "first": 21,
+          "g": 15,
+          "abc": [
+            64,
+            660,
+            5
+          ],
+          "expected": 64,
+          "actual": 380,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Eb3",
+          "first": 53,
+          "g": 34,
+          "abc": [
+            2,
+            255,
+            50
+          ],
+          "expected": 2,
+          "actual": 2,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Eb3",
+          "first": 54,
+          "g": 35,
+          "abc": [
+            255,
+            50,
+            2
+          ],
+          "expected": 255,
+          "actual": null,
+          "result": "borde",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Ka5",
+          "first": 7,
+          "g": 3,
+          "abc": [
+            380,
+            1,
+            3
+          ],
+          "expected": 380,
+          "actual": 315,
+          "result": "fallo",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Na4",
+          "first": 23,
+          "g": 15,
+          "abc": [
+            607,
+            9,
+            6
+          ],
+          "expected": 607,
+          "actual": 380,
+          "result": "fallo",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sa2",
+          "first": 17,
+          "g": 16,
+          "abc": [
+            4,
+            660,
+            81
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sa2",
+          "first": 18,
+          "g": 17,
+          "abc": [
+            660,
+            81,
+            4
+          ],
+          "expected": 660,
+          "actual": 660,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sa2",
+          "first": 19,
+          "g": 18,
+          "abc": [
+            81,
+            4,
+            660
+          ],
+          "expected": 81,
+          "actual": 81,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sa2",
+          "first": 20,
+          "g": 19,
+          "abc": [
+            4,
+            660,
+            81
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sa2",
+          "first": 21,
+          "g": 20,
+          "abc": [
+            660,
+            81,
+            4
+          ],
+          "expected": 660,
+          "actual": 7,
+          "result": "fallo",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sa2",
+          "first": 25,
+          "g": 24,
+          "abc": [
+            81,
+            4,
+            7
+          ],
+          "expected": 81,
+          "actual": 81,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Sa2",
+          "first": 26,
+          "g": 25,
+          "abc": [
+            4,
+            7,
+            81
+          ],
+          "expected": 4,
+          "actual": 4,
+          "result": "acierto",
+          "firstNonoverlap": false
+        },
+        {
+          "id": "Sa2",
+          "first": 27,
+          "g": 26,
+          "abc": [
+            7,
+            81,
+            4
+          ],
+          "expected": 7,
+          "actual": 280,
+          "result": "fallo",
+          "firstNonoverlap": false
+        }
+      ],
+      "targetH": [
+        {
+          "id": "Ha3",
+          "first": 28,
+          "g": 19,
+          "abc": [
+            62,
+            6,
+            1
+          ],
+          "expected": 62,
+          "actual": 62,
+          "result": "acierto",
+          "firstNonoverlap": true
+        },
+        {
+          "id": "Ha3",
+          "first": 31,
+          "g": 21,
+          "abc": [
+            62,
+            6,
+            1
+          ],
+          "expected": 62,
+          "actual": 20,
+          "result": "fallo",
+          "firstNonoverlap": false
+        }
+      ]
+    }
+  ]
+]
