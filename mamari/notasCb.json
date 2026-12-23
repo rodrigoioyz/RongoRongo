@@ -1,0 +1,428 @@
+{
+  "Cb1": {
+    "titulo": "El comienzo del recitado histórico",
+    "grado": "Registro abreviado",
+    "ref": "vozMamari.md",
+    "lee": "Se repite 001 junto a 003 en la primera mitad. Cerca de G16 se ve 605.009 y luego dos 095, que D2 reúne. Los dos grupos finales de ambas lecturas son inciertos.",
+    "tramos": [
+      [
+        5,
+        "La voz comienza con tupu, una referencia al interior, hau tea, la tierra y maro."
+      ],
+      [
+        12,
+        "Rutua, pahu y maeva preceden a varias menciones de atua, junto a hiko, ao y henua."
+      ],
+      [
+        16,
+        "Se habla de un ave en vuelo, de aves que vuelan hacia el cielo y de dos nuku."
+      ],
+      [
+        22,
+        "Huki y niu, un jefe, dos menciones de la mano y una referencia a la boca."
+      ],
+      [
+        29,
+        "Un ave en reposo, mata y nuku. Siguen hoea, la mano, agua y lluvia."
+      ]
+    ],
+    "infi": "W13–15 permite relacionar las aves y el cielo con la zona que incluye 605 y 009. La expresión erua en W16 ofrece un motivo para revisar los dos 095 como una pareja.",
+    "falta": "El anotador reconoce que resumió el canto. No sabemos qué palabras dejó fuera ni si Cb1 es el inicio de la composición. Tampoco puede identificarse a las entidades llamadas atua."
+  },
+  "Cb2": {
+    "titulo": "Las aves y la palabra toga",
+    "grado": "Correspondencia variable",
+    "ref": "contrasteCb2.md",
+    "lee": "La línea abre con 280. Se distinguen tres 380.001 en G8, G17 y G24. Entre los dos últimos hay una secuencia con 600.064, 400 y dos pares 064 660.",
+    "tramos": [
+      [
+        8,
+        "Una pregunta sobre la tortuga, hau tea, hono huki, maro, lluvia y una referencia a mata."
+      ],
+      [
+        15,
+        "Rata y tierra, rei, niu, dos expresiones de reposo y de nuevo tierra."
+      ],
+      [
+        20,
+        "Ave, hau, kahi y otra pareja de rata y tierra."
+      ],
+      [
+        27,
+        "Ave en vuelo, toga, ave y toga. La voz reúne toga y manu en una misma expresión y acaba con kue tapu y otra mención de ave."
+      ],
+      [
+        34,
+        "Kikiu y tierra. La expresión tagata tua ivi se repite dos veces, seguida en ambos casos por tierra."
+      ]
+    ],
+    "infi": "El primer grupo y la primera mención favorecen 280 con honu. W21–27 forma una alternancia de siete segmentos si se separan los componentes de 600.064. La comparación con Cb4 muestra que el recitador varía sus palabras.",
+    "falta": "No se puede asignar toga a cada 064 ni resolver aquí su significado. W28 dice kikiu. El tercer límite exige admitir esa variante en lugar de la palabra kiore."
+  },
+  "Cb3": {
+    "titulo": "La tierra, el fuego y el vuelo",
+    "grado": "Serie repetida",
+    "lee": "Hay cinco 380.001 en G3, 7, 13, 16 y 21. El tramo de G17–20 intercala 001.008 entre tres grupos 001.062. G22 y G23 contienen 607.",
+    "tramos": [
+      [
+        6,
+        "Un pie, movimiento hacia la tierra, huki y la pareja kikiu y tierra."
+      ],
+      [
+        12,
+        "Tierra, mano, kava y una referencia a tomar un pez. Se repiten kikiu y tierra."
+      ],
+      [
+        18,
+        "Maro y tres menciones de persona. Después, taketake y tierra."
+      ],
+      [
+        24,
+        "Rata y tierra, un ave en vuelo, una persona nacida y otra vez rata y tierra."
+      ],
+      [
+        28,
+        "La voz alterna tierra y retorno con dos expresiones en las que menciona fuego."
+      ],
+      [
+        33,
+        "Rata y tierra. La expresión del ave que vuela con referencia a taketake se repite a ambos lados de henua."
+      ]
+    ],
+    "infi": "Los dos primeros 380.001 tienen como candidatos kikiu y tierra, los otros tres kiore y tierra. La reiteración de 607 al final ofrece continuidad con el primer grupo de Cb4.",
+    "falta": "El reparto del fuego entre los grupos de tierra no es unívoco. Tampoco sabemos si el nacimiento y el vuelo están relacionados o si el canto va describiendo figuras sucesivas."
+  },
+  "Cb4": {
+    "titulo": "Tres aves con dos intermedios",
+    "grado": "Serie delimitada",
+    "ref": "alternanciaCb4.md",
+    "lee": "Cuatro 380.001 delimitan tres tramos. En el segundo hay tres figuras 605 con variante de 700. En el tercero D1 alterna 660.005 y 064, mientras D2 separa 660 de 005.",
+    "tramos": [
+      [
+        9,
+        "Ave en vuelo, rata y tierra. Siguen hakaua, tierra, rei y lluvia. Se repite la pareja de rata y tierra."
+      ],
+      [
+        13,
+        "Un ave con alimento, vuelo hacia el alimento y un ascenso. La frase siguiente menciona el cuello del ave."
+      ],
+      [
+        14,
+        "La fuente tacha esta frase sobre un ave que vuela hacia hau tea. Se deja fuera del cotejo."
+      ],
+      [
+        22,
+        "Rata y tierra. La primera ave se describe con pao y las otras dos con rere. Se intercalan dos kua tu. Vuelven rata y tierra."
+      ],
+      [
+        29,
+        "Dos lunas, una persona sentada, una boca, moa, otra persona, maro y persona."
+      ]
+    ],
+    "infi": "Las dos últimas marcas de rata y tierra encierran W16–20. Dentro caben «ave, kua tu, ave, kua tu, ave». Se recuperan las cinco posiciones incluso dejando aparte W14.",
+    "falta": "No se conoce el valor estable de 064. La primera ave recibe un verbo distinto aunque las tres posiciones tengan el mismo código normalizado. El último tramo está incompleto."
+  },
+  "Cb5": {
+    "titulo": "El ave de dos cabezas y los dos jefes",
+    "grado": "Asociación local",
+    "ref": "ave683.md",
+    "lee": "El 009 aparece solo y luego con 431. En G9 se distingue 680. Los dos últimos grupos son 523 y 522. El primer componente de G11 se clasifica como 003 en D1 y 033 en D2.",
+    "tramos": [
+      [
+        6,
+        "Cielo, persona y cielo. Después hakagana, maro y una persona con el viento."
+      ],
+      [
+        11,
+        "Toga, ura, una persona con dos kihikihi, hokohuki y un ave de dos cabezas que asciende."
+      ],
+      [
+        18,
+        "Nuku mata y kihikihi de un jefe, luego hokohuki, hau tea, moa, maitaki y tierra."
+      ],
+      [
+        24,
+        "Se menciona a personas, un allegado, dos manos en la casa de oración, una mano junto a hua y dos jefes."
+      ]
+    ],
+    "infi": "G9 se puede comparar con la mención explícita de dos cabezas en W11 y con Cb14. Al final, dos figuras emparentadas son compatibles con erua aplicado a ariki.",
+    "falta": "No se demuestra que 680 y el 683 de Ca14 se pronunciaran igual. No están identificados los jefes ni la relación entre el ave y la casa de oración."
+  },
+  "Cb6": {
+    "titulo": "Rata, rau hei y lagarto",
+    "grado": "Serie repetida",
+    "lee": "Los grupos 381 004 066 se repiten en G10–12 y G17–19. Cerca de ambos está 760.004. El tramo G21–23 presenta tres posiciones inciertas.",
+    "tramos": [
+      [
+        6,
+        "Se habla de movimiento, aves, un pico, una persona, la luna y un niño."
+      ],
+      [
+        12,
+        "Kotia, hokohuki, kava y una rata. Siguen hokohuki y rau hei."
+      ],
+      [
+        16,
+        "Lagarto, hokohuki y otra vez rau hei. La expresión siguiente se refiere a dos."
+      ],
+      [
+        20,
+        "Se repite la cadena de rata, hokohuki, rau hei y lagarto con hokohuki."
+      ],
+      [
+        26,
+        "Crecimiento, kotia, kava, una rata, un pez y el lagarto con hokohuki."
+      ],
+      [
+        29,
+        "Kihikihi, kikiu y tierra."
+      ]
+    ],
+    "infi": "La repetición de W10–12 y W17–19 se parece al triple gráfico. G13 reúne dos componentes que ocupan W13 y W14. G20 los vuelve a reunir y W20 contiene las dos palabras.",
+    "falta": "La nota histórica permite más de una interpretación de rau hei, entre ellas una rama y un pez suspendido. El grupo 066 siguiente a la tercera rata coincide en la voz con una mención de pez. No es posible elegir un referente único."
+  },
+  "Cb7": {
+    "titulo": "Cambios en la secuencia de rau hei",
+    "grado": "Serie repetida",
+    "lee": "Los tres grupos 066 760 004 aparecen en G5–7, G13–15 y G20–22. Al principio hay un 004.607 y después un 608. La agrupación cambia al final de la línea.",
+    "tramos": [
+      [
+        5,
+        "Hokohuki, lagarto, rau hei, hokohuki y el ave que vuela."
+      ],
+      [
+        12,
+        "Se repite rau hei, lagarto y hokohuki. Vuelve el ave en vuelo y se alternan hokohuki y moko."
+      ],
+      [
+        17,
+        "Maitaki y hau tea preceden a rau hei, moko tanu y hokohuki."
+      ],
+      [
+        25,
+        "La voz vuelve a rau hei y hokohuki, menciona huaga y vero, y recita de nuevo rau hei, lagarto y hokohuki."
+      ],
+      [
+        31,
+        "Dos alusiones a una persona, la mano, kihikihi, el cielo, fuego y tagata rogo."
+      ]
+    ],
+    "infi": "El triple de G5–7, G13–15 y G20–22 encuentra en W6–8, W15–17 y W23–25 los mismos tres términos en orden. En la segunda vuelta se añade tanu.",
+    "falta": "No sabemos si la palabra añadida expresa una modificación gráfica, una acción sobre el lagarto o una ampliación del recitador. Los términos finales no permiten identificar al personaje."
+  },
+  "Cb8": {
+    "titulo": "Dos maneras de agrupar las palabras",
+    "grado": "Contraste interno",
+    "lee": "Hay 30 grupos y 30 segmentos en las dos versiones. G9 y G10 son 004.003. G13–16 alterna 004 y 002. Aparecen dos 700 en G26 y G30.",
+    "tramos": [
+      [
+        7,
+        "Dos hetu, una persona que vuela hacia el cielo, hokohuki, lagarto, vero y una mención de cuatro mata."
+      ],
+      [
+        12,
+        "Hokohuki y maro, primero separados y después juntos. Se menciona un ave con maro y un jefe."
+      ],
+      [
+        16,
+        "Se repiten dos veces hokohuki e inoino."
+      ],
+      [
+        23,
+        "Agua, nuku, tierra y nuku, seguidos de varias expresiones con koia, haga y huki."
+      ],
+      [
+        30,
+        "Maitaki, un kahi, una mujer, un allegado, tara huki y otro kahi."
+      ]
+    ],
+    "infi": "El doble 004.003 tiene como candidato W8–10. La primera pareja oral ocupa dos segmentos y la segunda uno. Más adelante coinciden las cuatro posiciones de la alternancia y los dos lugares de kahi.",
+    "falta": "La igualdad total de grupos y segmentos oculta cambios internos de división. No sabemos si el escriba marcó la diferencia que el anotador introdujo entre las dos expresiones."
+  },
+  "Cb9": {
+    "titulo": "Tres pasos antes del tiburón",
+    "grado": "Serie delimitada",
+    "lee": "Después de varios grupos inciertos, en G15–20 se distingue 060 002 060 002 060 730. En el extremo aparecen 095 y 095.095.",
+    "tramos": [
+      [
+        6,
+        "Agua, viaje hacia la luna, movimiento hacia rei y la expresión mata kuku."
+      ],
+      [
+        12,
+        "Kava aparece tres veces. Entre las menciones se intercalan el ascenso del ave y una referencia a maro."
+      ],
+      [
+        15,
+        "Dos maitaki rodean la expresión ka hua roa."
+      ],
+      [
+        21,
+        "El pie avanza, inoino, el pie avanza, inoino, el pie avanza. Sigue una mención del tiburón y su boca."
+      ],
+      [
+        27,
+        "Vuelve inoino con huki y una persona. Entre las dos últimas menciones se intercala hau tea."
+      ],
+      [
+        33,
+        "Una persona asciende, se nombran aves y nuku, luego dos nuku y una persona en movimiento."
+      ]
+    ],
+    "infi": "G15–20 y W16–21 dan la misma alternancia y el mismo cambio en la sexta posición. Los tres 060 coinciden por orden con oho te vae. El último lugar permite contrastar 730 con mago.",
+    "falta": "La alternancia no nos dice quién camina ni si hubo un encuentro con un tiburón. La presencia de tierra o de un destino concreto tampoco se desprende de esos seis grupos."
+  },
+  "Cb10": {
+    "titulo": "El ave y la primera pareja lunar",
+    "grado": "Paralelo entre líneas",
+    "ref": "lineasCb.md",
+    "lee": "El inicio alterna variantes de 480 y 002. G9–11 contiene tres 059 con componentes distintos. El tramo G19–21 es 004.600 003.040 003.050 y le sigue un 095.",
+    "tramos": [
+      [
+        5,
+        "La voz alterna expresiones parecidas a hakaraoa con inoino."
+      ],
+      [
+        12,
+        "Algo se levanta y asciende. Se menciona moa, se repite hahau y aparece una mano en movimiento."
+      ],
+      [
+        20,
+        "Fuego, hau, kihikihi de la tierra, un moa grande y una boca. Siguen hokohuki, mata, viento y rau hei."
+      ],
+      [
+        25,
+        "Se repite hokohuki con lagarto, kava y kihikihi en la mano de una persona."
+      ],
+      [
+        30,
+        "Hokohuki, ave en vuelo, kihikihi de la luna, maro de la tierra y vero."
+      ]
+    ],
+    "infi": "La sucesión de W26–29 ofrece una comparación directa con Cb12. En W28 kihikihi va antes de marama y ambas palabras forman una expresión. El grupo 003.040 conserva ese orden si se aceptan las dos propuestas locales.",
+    "falta": "No sabemos si el nexo oral o está representado gráficamente. Los 059 anteriores no autorizan a introducir aquí el nombre lunar Hua. Se desconoce el sentido de la frase final."
+  },
+  "Cb11": {
+    "titulo": "Dos lagartos y el reposo",
+    "grado": "Asociación local",
+    "lee": "Al comienzo se repite 004 002. G15–16 presenta dos figuras próximas, 762 y 761. Hacia el final aparece un 700, se pierde un componente entre dos 003 y se llega a 007.",
+    "tramos": [
+      [
+        9,
+        "Kihikihi, una persona en reposo, el jefe, hokohuki y una alternancia de inoino y tierra."
+      ],
+      [
+        15,
+        "Una persona, agua, un ave, la luna en movimiento y el jefe."
+      ],
+      [
+        17,
+        "Primero un lagarto con referencia al rostro y al reposo, después el lagarto y el reposo."
+      ],
+      [
+        24,
+        "Una persona entra y luego sube. Aparecen rona, un pez y otra mención de persona."
+      ],
+      [
+        30,
+        "Tierra, kihikihi e inoino. Se mencionan regreso y giro, una persona que sube y la fórmula vage rei."
+      ]
+    ],
+    "infi": "La pareja 762 y 761 tiene como candidato W16–17. La palabra adicional ariga en la primera expresión permite preguntar qué diferencia a las dos figuras. W30 enlaza con W19 de Cb12.",
+    "falta": "No puede adjudicarse ariga a un trazo específico basándose en este único par. Se desconoce el referente de rona y si todas las acciones corresponden al mismo personaje."
+  },
+  "Cb12": {
+    "titulo": "El ave y la pareja en orden inverso",
+    "grado": "Paralelo entre líneas",
+    "ref": "ordenCb.md",
+    "lee": "Las matrices invierten los dos componentes de G1. G12–14 es 004.400 040.003 003.050. En G19–22 se ven dos 022, un 700 y un 020. La última posición queda sin identificar.",
+    "tramos": [
+      [
+        6,
+        "Nuku, lluvia, pez, tierra con hua, agua y un pie que avanza."
+      ],
+      [
+        11,
+        "Reposo, una persona que camina, hau tea y una referencia a ravarava. La persona lleva maro."
+      ],
+      [
+        16,
+        "Hokohuki y ave en vuelo. Después luna, kihikihi y otro kihikihi ligado a la tierra."
+      ],
+      [
+        20,
+        "Una persona ata el maro a la cabeza. El jefe asciende. Siguen vage rei y niu."
+      ],
+      [
+        27,
+        "Hokohuki con tapamea, pez, mata y vero. Al final, un jefe en la tierra y una persona sentada con una referencia a una mano."
+      ]
+    ],
+    "infi": "W13 conserva manu rere aunque en esta edición el ave pasa de 600 a 400. W14–15 invierte el orden de las dos palabras de Cb10 W28. Aquí cada una ocupa un segmento separado.",
+    "falta": "Otras clasificaciones del ave reducen el contraste gráfico. Las pruebas en otras líneas no confirman una regla general de orden. La laguna final impide identificar un signo para cada detalle del cierre."
+  },
+  "Cb13": {
+    "titulo": "El jefe y el retorno de la tortuga",
+    "grado": "Correspondencias parciales",
+    "ref": "variantes050C.md",
+    "lee": "Se repite 522 en G1, G7 y G12. Hay tres 086 en G6, G9 y G11. G16–18 contiene tres 040. G24–27 presenta 700 663 280 060.",
+    "tramos": [
+      [
+        6,
+        "Jefe, huki, pez, mata, tierra y vero."
+      ],
+      [
+        13,
+        "El jefe vuelve, seguido de moa, vero, mamahia, vero, el jefe y vage rei."
+      ],
+      [
+        18,
+        "Hokohuki e inoino, reposo junto a la luna y dos lunas más. Después kava y moa."
+      ],
+      [
+        23,
+        "Ihe tara tu, tierra y varias expresiones con hokohuki."
+      ],
+      [
+        27,
+        "Pez, reposo, tortuga que nada y un pie en movimiento."
+      ],
+      [
+        31,
+        "Inoino, hau tea, hokohuki junto a niu y un niño."
+      ]
+    ],
+    "infi": "Los tres lugares de ariki y los tres de vero coinciden por número con 522 y 086 en el primer tramo. W24–27 proporciona otro punto de apoyo, con la tortuga de W26 entre reposo y movimiento del pie.",
+    "falta": "No sabemos si ariki se refiere a la misma persona cada vez. Las tres lunas pueden ser una descripción de las figuras. No justifican extender el calendario a esta cara ni asignar 663 al reposo de manera general."
+  },
+  "Cb14": {
+    "titulo": "Dos rostros, dos cabezas y el borde",
+    "grado": "Cierre incierto",
+    "ref": "ave683.md",
+    "lee": "G3–4 presenta 040 700. G14 reúne 206 con dos 711. Siguen 680 y 400. Ambas matrices terminan con dos componentes inciertos, separados de manera distinta.",
+    "tramos": [
+      [
+        6,
+        "Una persona con dos rostros, la luna y un pez. Después puo, pouo y agua."
+      ],
+      [
+        12,
+        "Un ave, hakarava y kotia, una mano, la luna y kikiu."
+      ],
+      [
+        15,
+        "Una persona, heke y una persona que ensarta su pez."
+      ],
+      [
+        18,
+        "Ave de dos cabezas, ave y una apelación en que se vuelve a mencionar al ave."
+      ],
+      [
+        21,
+        "Una expresión de corte vinculada a la tierra, una persona y de nuevo la tierra."
+      ]
+    ],
+    "infi": "En W15–17 el pez y las dos menciones de ave guardan el orden de G14–16. La expresión manu puoko erua permite comparar 680 con Cb5. La primera persona tiene dos rostros en la voz, el ave tiene dos cabezas.",
+    "falta": "No se sabe qué se corta ni si termina aquí una unidad de sentido. La última palabra del registro de esta línea es henua. La última figura sigue siendo incierta. En el registro histórico sigue Ca14."
+  }
+}
