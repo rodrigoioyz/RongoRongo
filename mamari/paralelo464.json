@@ -1,0 +1,1826 @@
+[
+ {
+  "rows": [
+   {
+    "id": "Pv7",
+    "group": 57,
+    "pos": 83,
+    "v": 464,
+    "context": [
+     [
+      206
+     ],
+     [
+      1
+     ],
+     [
+      77
+     ],
+     [
+      464
+     ],
+     [
+      78
+     ],
+     [
+      78
+     ],
+     [
+      386,
+      78
+     ]
+    ]
+   },
+   {
+    "id": "Pv8",
+    "group": 33,
+    "pos": 44,
+    "v": 464,
+    "context": [
+     [
+      5
+     ],
+     [
+      4,
+      64
+     ],
+     [
+      737,
+      52
+     ],
+     [
+      464
+     ],
+     [
+      381
+     ],
+     [
+      252
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   {
+    "id": "Pv8",
+    "group": 62,
+    "pos": 80,
+    "v": 464,
+    "context": [
+     [
+      200
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      180
+     ],
+     [
+      464
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      360,
+      50
+     ],
+     [
+      360,
+      244,
+      711
+     ]
+    ]
+   },
+   {
+    "id": "Pv10",
+    "group": 47,
+    "pos": 68,
+    "v": 309,
+    "context": [
+     [
+      17
+     ],
+     [
+      19
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      309
+     ],
+     [
+      0
+     ],
+     [
+      0
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   {
+    "id": "Hr2",
+    "group": 42,
+    "pos": 50,
+    "v": 309,
+    "context": [
+     [
+      721
+     ],
+     [
+      22
+     ],
+     [
+      1,
+      62
+     ],
+     [
+      309
+     ],
+     [
+      592,
+      79
+     ],
+     [
+      6,
+      74
+     ],
+     [
+      300,
+      77
+     ]
+    ]
+   },
+   {
+    "id": "Hv6",
+    "group": 53,
+    "pos": 77,
+    "v": 464,
+    "context": [
+     [
+      5
+     ],
+     [
+      4,
+      64
+     ],
+     [
+      737,
+      0
+     ],
+     [
+      464
+     ],
+     [
+      385
+     ],
+     [
+      242
+     ]
+    ]
+   },
+   {
+    "id": "Hv7",
+    "group": 26,
+    "pos": 37,
+    "v": 309,
+    "context": [
+     [
+      200
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      180
+     ],
+     [
+      309
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      360,
+      50
+     ],
+     [
+      360,
+      244,
+      711
+     ]
+    ]
+   },
+   {
+    "id": "Hv9",
+    "group": 42,
+    "pos": 48,
+    "v": 309,
+    "context": [
+     [
+      11,
+      10
+     ],
+     [
+      0
+     ],
+     [
+      381
+     ],
+     [
+      309
+     ],
+     [
+      54
+     ],
+     [
+      381
+     ],
+     [
+      68
+     ]
+    ]
+   },
+   {
+    "id": "Rb2",
+    "group": 12,
+    "pos": 15,
+    "v": 309,
+    "context": [
+     [
+      40
+     ],
+     [
+      40
+     ],
+     [
+      62,
+      522
+     ],
+     [
+      309,
+      55
+     ],
+     [
+      7
+     ],
+     [
+      206
+     ],
+     [
+      522
+     ]
+    ]
+   },
+   {
+    "id": "Sb3",
+    "group": 43,
+    "pos": 54,
+    "v": 309,
+    "context": [
+     [
+      776
+     ],
+     [
+      55
+     ],
+     [
+      326
+     ],
+     [
+      309,
+      55
+     ],
+     [
+      730,
+      55
+     ],
+     [
+      401
+     ],
+     [
+      0
+     ]
+    ]
+   }
+  ],
+  "matches": [
+   {
+    "a": "Pv8 G62",
+    "b": "Hv7 G26",
+    "centers": [
+     464,
+     309
+    ],
+    "signs": [
+     {
+      "length": 8,
+      "stop": "unknown",
+      "x": [
+       0
+      ],
+      "y": [
+       504
+      ],
+      "shared": [
+       [
+        3
+       ],
+       [
+        144
+       ],
+       [
+        20
+       ],
+       [
+        3
+       ],
+       [
+        200
+       ],
+       [
+        6
+       ],
+       [
+        3
+       ],
+       [
+        180
+       ]
+      ]
+     },
+     {
+      "length": 7,
+      "stop": "edge",
+      "x": null,
+      "y": [
+       226
+      ],
+      "shared": [
+       [
+        6
+       ],
+       [
+        3
+       ],
+       [
+        360
+       ],
+       [
+        50
+       ],
+       [
+        360
+       ],
+       [
+        244
+       ],
+       [
+        711
+       ]
+      ]
+     }
+    ],
+    "groups": [
+     {
+      "length": 5,
+      "stop": "unknown",
+      "x": [
+       0,
+       3
+      ],
+      "y": [
+       504,
+       3
+      ],
+      "shared": [
+       [
+        144
+       ],
+       [
+        20,
+        3
+       ],
+       [
+        200
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        180
+       ]
+      ]
+     },
+     {
+      "length": 3,
+      "stop": "edge",
+      "x": null,
+      "y": [
+       226,
+       41
+      ],
+      "shared": [
+       [
+        6,
+        3
+       ],
+       [
+        360,
+        50
+       ],
+       [
+        360,
+        244,
+        711
+       ]
+      ]
+     }
+    ],
+    "eligible": true
+   }
+  ],
+  "controls": [
+   {
+    "a": "Pv7 G57",
+    "b": "Pv8 G33",
+    "centers": [
+     464,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv7 G57",
+    "b": "Pv8 G62",
+    "centers": [
+     464,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv7 G57",
+    "b": "Pv10 G47",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "unknown"
+    ]
+   },
+   {
+    "a": "Pv7 G57",
+    "b": "Hr2 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv7 G57",
+    "b": "Hv6 G53",
+    "centers": [
+     464,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv7 G57",
+    "b": "Hv7 G26",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv7 G57",
+    "b": "Hv9 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv7 G57",
+    "b": "Rb2 G12",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv7 G57",
+    "b": "Sb3 G43",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G33",
+    "b": "Pv10 G47",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "unknown"
+    ]
+   },
+   {
+    "a": "Pv8 G33",
+    "b": "Hr2 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G33",
+    "b": "Hv6 G53",
+    "centers": [
+     464,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G33",
+    "b": "Hv7 G26",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G33",
+    "b": "Hv9 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G33",
+    "b": "Rb2 G12",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G33",
+    "b": "Sb3 G43",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G62",
+    "b": "Pv10 G47",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "unknown"
+    ]
+   },
+   {
+    "a": "Pv8 G62",
+    "b": "Hr2 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G62",
+    "b": "Hv6 G53",
+    "centers": [
+     464,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G62",
+    "b": "Hv9 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G62",
+    "b": "Rb2 G12",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv8 G62",
+    "b": "Sb3 G43",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pv10 G47",
+    "b": "Hv6 G53",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "unknown"
+    ]
+   },
+   {
+    "a": "Hr2 G42",
+    "b": "Hv6 G53",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "different"
+    ]
+   },
+   {
+    "a": "Hv6 G53",
+    "b": "Hv7 G26",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "different"
+    ]
+   },
+   {
+    "a": "Hv6 G53",
+    "b": "Hv9 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "different"
+    ]
+   },
+   {
+    "a": "Hv6 G53",
+    "b": "Rb2 G12",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "different"
+    ]
+   },
+   {
+    "a": "Hv6 G53",
+    "b": "Sb3 G43",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "unknown",
+     "different"
+    ]
+   }
+  ]
+ },
+ {
+  "rows": [
+   {
+    "id": "Ha2",
+    "group": 39,
+    "pos": 50,
+    "v": 309,
+    "context": [
+     [
+      721
+     ],
+     [
+      22
+     ],
+     [
+      1,
+      62
+     ],
+     [
+      309
+     ],
+     [
+      592,
+      79
+     ],
+     [
+      6,
+      74
+     ],
+     [
+      300,
+      77
+     ]
+    ]
+   },
+   {
+    "id": "Hb7",
+    "group": 26,
+    "pos": 37,
+    "v": 309,
+    "context": [
+     [
+      200
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      180
+     ],
+     [
+      309
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      360,
+      50
+     ],
+     [
+      360,
+      244,
+      711
+     ]
+    ]
+   },
+   {
+    "id": "Hb9",
+    "group": 42,
+    "pos": 48,
+    "v": 309,
+    "context": [
+     [
+      11,
+      10
+     ],
+     [
+      381
+     ],
+     [
+      381
+     ],
+     [
+      309
+     ],
+     [
+      54
+     ],
+     [
+      381
+     ],
+     [
+      68
+     ]
+    ]
+   },
+   {
+    "id": "Pb7",
+    "group": 56,
+    "pos": 85,
+    "v": 464,
+    "context": [
+     [
+      206
+     ],
+     [
+      1
+     ],
+     [
+      77
+     ],
+     [
+      464
+     ],
+     [
+      78
+     ],
+     [
+      78
+     ],
+     [
+      386,
+      78
+     ]
+    ]
+   },
+   {
+    "id": "Pb8",
+    "group": 33,
+    "pos": 44,
+    "v": 464,
+    "context": [
+     [
+      5
+     ],
+     [
+      4,
+      64
+     ],
+     [
+      737,
+      52
+     ],
+     [
+      464
+     ],
+     [
+      381
+     ],
+     [
+      252
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   {
+    "id": "Pb8",
+    "group": 62,
+    "pos": 80,
+    "v": 464,
+    "context": [
+     [
+      200
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      180
+     ],
+     [
+      464
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      360,
+      50
+     ],
+     [
+      360
+     ]
+    ]
+   },
+   {
+    "id": "Pb10",
+    "group": 47,
+    "pos": 68,
+    "v": 309,
+    "context": [
+     [
+      17
+     ],
+     [
+      19
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      309
+     ],
+     [
+      54
+     ],
+     [
+      380
+     ],
+     [
+      54
+     ]
+    ]
+   },
+   {
+    "id": "Ra2",
+    "group": 11,
+    "pos": 14,
+    "v": 309,
+    "context": [
+     [
+      40
+     ],
+     [
+      40
+     ],
+     [
+      62,
+      522
+     ],
+     [
+      309,
+      55
+     ],
+     [
+      7
+     ],
+     [
+      206
+     ],
+     [
+      522
+     ]
+    ]
+   },
+   {
+    "id": "Sa3",
+    "group": 42,
+    "pos": 54,
+    "v": 309,
+    "context": [
+     [
+      22
+     ],
+     [
+      776
+     ],
+     [
+      55,
+      326
+     ],
+     [
+      309,
+      55
+     ],
+     [
+      730,
+      55
+     ],
+     [
+      401
+     ],
+     [
+      0
+     ]
+    ]
+   }
+  ],
+  "matches": [
+   {
+    "a": "Hb7 G26",
+    "b": "Pb8 G62",
+    "centers": [
+     309,
+     464
+    ],
+    "signs": [
+     {
+      "length": 10,
+      "stop": "different",
+      "x": [
+       48
+      ],
+      "y": [
+       45
+      ],
+      "shared": [
+       [
+        50
+       ],
+       [
+        504
+       ],
+       [
+        3
+       ],
+       [
+        144
+       ],
+       [
+        20
+       ],
+       [
+        3
+       ],
+       [
+        200
+       ],
+       [
+        6
+       ],
+       [
+        3
+       ],
+       [
+        180
+       ]
+      ]
+     },
+     {
+      "length": 5,
+      "stop": "edge",
+      "x": [
+       244
+      ],
+      "y": null,
+      "shared": [
+       [
+        6
+       ],
+       [
+        3
+       ],
+       [
+        360
+       ],
+       [
+        50
+       ],
+       [
+        360
+       ]
+      ]
+     }
+    ],
+    "groups": [
+     {
+      "length": 7,
+      "stop": "different",
+      "x": [
+       48
+      ],
+      "y": [
+       45
+      ],
+      "shared": [
+       [
+        50
+       ],
+       [
+        504,
+        3
+       ],
+       [
+        144
+       ],
+       [
+        20,
+        3
+       ],
+       [
+        200
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        180
+       ]
+      ]
+     },
+     {
+      "length": 2,
+      "stop": "different",
+      "x": [
+       360,
+       244,
+       711
+      ],
+      "y": [
+       360
+      ],
+      "shared": [
+       [
+        6,
+        3
+       ],
+       [
+        360,
+        50
+       ]
+      ]
+     }
+    ],
+    "eligible": true
+   }
+  ],
+  "controls": [
+   {
+    "a": "Ha2 G39",
+    "b": "Pb7 G56",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Ha2 G39",
+    "b": "Pb8 G33",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Ha2 G39",
+    "b": "Pb8 G62",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Hb7 G26",
+    "b": "Pb7 G56",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Hb7 G26",
+    "b": "Pb8 G33",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Hb9 G42",
+    "b": "Pb7 G56",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Hb9 G42",
+    "b": "Pb8 G33",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Hb9 G42",
+    "b": "Pb8 G62",
+    "centers": [
+     309,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb7 G56",
+    "b": "Pb8 G33",
+    "centers": [
+     464,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb7 G56",
+    "b": "Pb8 G62",
+    "centers": [
+     464,
+     464
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb7 G56",
+    "b": "Pb10 G47",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb7 G56",
+    "b": "Ra2 G11",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb7 G56",
+    "b": "Sa3 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb8 G33",
+    "b": "Pb10 G47",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb8 G33",
+    "b": "Ra2 G11",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb8 G33",
+    "b": "Sa3 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb8 G62",
+    "b": "Pb10 G47",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb8 G62",
+    "b": "Ra2 G11",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   },
+   {
+    "a": "Pb8 G62",
+    "b": "Sa3 G42",
+    "centers": [
+     464,
+     309
+    ],
+    "lengths": [
+     0,
+     0
+    ],
+    "groupLengths": [
+     0,
+     0
+    ],
+    "stops": [
+     "different",
+     "different"
+    ]
+   }
+  ]
+ }
+]
