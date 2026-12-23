@@ -1,0 +1,2934 @@
+[
+  [
+    {
+      "r": 1,
+      "scope": "rest",
+      "lines": 81,
+      "vocab": 727,
+      "models": {
+        "4": {
+          "sign": 4,
+          "n": 182,
+          "rows": 49,
+          "top": [
+            {
+              "word": 176,
+              "label": "hokohuki",
+              "hits": 55,
+              "expected": 24.96838648362337,
+              "score": 30.0316135164,
+              "rank": 1
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 32,
+              "expected": 15.54199872040928,
+              "score": 16.4580012796,
+              "rank": 2
+            },
+            {
+              "word": 93,
+              "label": "toga",
+              "hits": 16,
+              "expected": 5.263796225571109,
+              "score": 10.7362037744,
+              "rank": 3
+            },
+            {
+              "word": 36,
+              "label": "W36",
+              "hits": 38,
+              "expected": 28.59107192072484,
+              "score": 9.4089280793,
+              "rank": 4
+            },
+            {
+              "word": 635,
+              "label": "kiore",
+              "hits": 16,
+              "expected": 7.620990840988307,
+              "score": 8.379009159,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 32,
+              "expected": 15.54199872040928,
+              "score": 16.4580012796,
+              "rank": 2
+            }
+          ]
+        },
+        "59": {
+          "sign": 59,
+          "n": 21,
+          "rows": 10,
+          "top": [
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 8,
+              "expected": 4.182630444720422,
+              "score": 3.8173695553,
+              "rank": 1
+            },
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 11,
+              "expected": 7.65925919711719,
+              "score": 3.3407408029,
+              "rank": 2
+            },
+            {
+              "word": 66,
+              "label": "W66",
+              "hits": 5,
+              "expected": 2.2905186924540057,
+              "score": 2.7094813075,
+              "rank": 3
+            },
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 5,
+              "expected": 2.4347826086956523,
+              "score": 2.5652173913,
+              "rank": 4
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 7,
+              "expected": 4.740048198946257,
+              "score": 2.2599518011,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 5,
+              "expected": 2.4347826086956523,
+              "score": 2.5652173913,
+              "rank": 4
+            },
+            {
+              "word": 72,
+              "label": "hia",
+              "hits": 1,
+              "expected": 2.5575713885217675,
+              "score": -1.5575713885,
+              "rank": 724
+            }
+          ]
+        },
+        "400": {
+          "sign": 400,
+          "n": 27,
+          "rows": 22,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 20,
+              "expected": 6.499101169996734,
+              "score": 13.50089883,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 9,
+              "expected": 3.9918612153702435,
+              "score": 5.0081387846,
+              "rank": 2
+            },
+            {
+              "word": 5,
+              "label": "ki",
+              "hits": 11,
+              "expected": 8.26334215259286,
+              "score": 2.7366578474,
+              "rank": 3
+            },
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 5,
+              "expected": 2.870490816904561,
+              "score": 2.1295091831,
+              "rank": 4
+            },
+            {
+              "word": 27,
+              "label": "W27",
+              "hits": 5,
+              "expected": 2.899164259077988,
+              "score": 2.1008357409,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 20,
+              "expected": 6.499101169996734,
+              "score": 13.50089883,
+              "rank": 1
+            }
+          ]
+        },
+        "522": {
+          "sign": 522,
+          "n": 23,
+          "rows": 20,
+          "top": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 17,
+              "expected": 2.8375858837466894,
+              "score": 14.1624141163,
+              "rank": 1
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 9,
+              "expected": 5.488560571656414,
+              "score": 3.5114394283,
+              "rank": 2
+            },
+            {
+              "word": 85,
+              "label": "W85",
+              "hits": 3,
+              "expected": 0.3685738909191731,
+              "score": 2.6314261091,
+              "rank": 3
+            },
+            {
+              "word": 70,
+              "label": "rima",
+              "hits": 4,
+              "expected": 1.9532806680525299,
+              "score": 2.0467193319,
+              "rank": 4
+            },
+            {
+              "word": 31,
+              "label": "W31",
+              "hits": 3,
+              "expected": 0.9738440499885415,
+              "score": 2.02615595,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 17,
+              "expected": 2.8375858837466894,
+              "score": 14.1624141163,
+              "rank": 1
+            }
+          ]
+        },
+        "600": {
+          "sign": 600,
+          "n": 91,
+          "rows": 36,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 59,
+              "expected": 22.851469906427603,
+              "score": 36.1485300936,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 26,
+              "expected": 11.123209481780703,
+              "score": 14.8767905182,
+              "rank": 2
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 25,
+              "expected": 16.365560005215695,
+              "score": 8.6344399948,
+              "rank": 3
+            },
+            {
+              "word": 35,
+              "label": "W35",
+              "hits": 9,
+              "expected": 3.4378239627012985,
+              "score": 5.5621760373,
+              "rank": 4
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 13,
+              "expected": 7.450743678246221,
+              "score": 5.5492563218,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 59,
+              "expected": 22.851469906427603,
+              "score": 36.1485300936,
+              "rank": 1
+            }
+          ]
+        },
+        "700": {
+          "sign": 700,
+          "n": 63,
+          "rows": 37,
+          "top": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 26,
+              "expected": 5.5303054429350595,
+              "score": 20.4696945571,
+              "rank": 1
+            },
+            {
+              "word": 136,
+              "label": "W136",
+              "hits": 10,
+              "expected": 1.6660081405020604,
+              "score": 8.3339918595,
+              "rank": 2
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 7,
+              "expected": 1.882875784623827,
+              "score": 5.1171242154,
+              "rank": 3
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 19,
+              "expected": 14.898290176011324,
+              "score": 4.101709824,
+              "rank": 4
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 13,
+              "expected": 8.915241907316554,
+              "score": 4.0847580927,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 26,
+              "expected": 5.5303054429350595,
+              "score": 20.4696945571,
+              "rank": 1
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 7,
+              "expected": 1.882875784623827,
+              "score": 5.1171242154,
+              "rank": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "r": 0,
+      "scope": "rest",
+      "lines": 81,
+      "vocab": 727,
+      "models": {
+        "4": {
+          "sign": 4,
+          "n": 182,
+          "rows": 49,
+          "top": [
+            {
+              "word": 176,
+              "label": "hokohuki",
+              "hits": 19,
+              "expected": 9.230289080994835,
+              "score": 9.769710919,
+              "rank": 1
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 21,
+              "expected": 11.726652593747323,
+              "score": 9.2733474063,
+              "rank": 2
+            },
+            {
+              "word": 36,
+              "label": "W36",
+              "hits": 20,
+              "expected": 11.076289442851444,
+              "score": 8.9237105571,
+              "rank": 3
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 13,
+              "expected": 5.460727971230702,
+              "score": 7.5392720288,
+              "rank": 4
+            },
+            {
+              "word": 635,
+              "label": "kiore",
+              "hits": 10,
+              "expected": 2.889710721542447,
+              "score": 7.1102892785,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 13,
+              "expected": 5.460727971230702,
+              "score": 7.5392720288,
+              "rank": 4
+            }
+          ]
+        },
+        "59": {
+          "sign": 59,
+          "n": 21,
+          "rows": 10,
+          "top": [
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 6,
+              "expected": 2.0985748424828907,
+              "score": 3.9014251575,
+              "rank": 1
+            },
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 5,
+              "expected": 1.6898339748214835,
+              "score": 3.3101660252,
+              "rank": 2
+            },
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 4,
+              "expected": 0.8695652173913044,
+              "score": 3.1304347826,
+              "rank": 3
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 5,
+              "expected": 2.6861741877704493,
+              "score": 2.3138258122,
+              "rank": 4
+            },
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 5,
+              "expected": 3.03360549403376,
+              "score": 1.966394506,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 4,
+              "expected": 0.8695652173913044,
+              "score": 3.1304347826,
+              "rank": 3
+            },
+            {
+              "word": 72,
+              "label": "hia",
+              "hits": 1,
+              "expected": 0.9473708171078997,
+              "score": 0.0526291829,
+              "rank": 34
+            }
+          ]
+        },
+        "400": {
+          "sign": 400,
+          "n": 27,
+          "rows": 22,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 12,
+              "expected": 2.6158400933855437,
+              "score": 9.3841599066,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 5,
+              "expected": 1.56689528925437,
+              "score": 3.4331047107,
+              "rank": 2
+            },
+            {
+              "word": 5,
+              "label": "ki",
+              "hits": 6,
+              "expected": 3.5204224868495704,
+              "score": 2.4795775132,
+              "rank": 3
+            },
+            {
+              "word": 47,
+              "label": "maitaki",
+              "hits": 3,
+              "expected": 0.5258326182777864,
+              "score": 2.4741673817,
+              "rank": 4
+            },
+            {
+              "word": 4,
+              "label": "ragi",
+              "hits": 3,
+              "expected": 0.7760456133417669,
+              "score": 2.2239543867,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 12,
+              "expected": 2.6158400933855437,
+              "score": 9.3841599066,
+              "rank": 1
+            }
+          ]
+        },
+        "522": {
+          "sign": 522,
+          "n": 23,
+          "rows": 20,
+          "top": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 10,
+              "expected": 1.0576551386537598,
+              "score": 8.9423448613,
+              "rank": 1
+            },
+            {
+              "word": 6,
+              "label": "henua",
+              "hits": 5,
+              "expected": 2.314139206359164,
+              "score": 2.6858607936,
+              "rank": 2
+            },
+            {
+              "word": 3,
+              "label": "te",
+              "hits": 16,
+              "expected": 13.32137251622581,
+              "score": 2.6786274838,
+              "rank": 3
+            },
+            {
+              "word": 31,
+              "label": "W31",
+              "hits": 3,
+              "expected": 0.3668986339467978,
+              "score": 2.6331013661,
+              "rank": 4
+            },
+            {
+              "word": 85,
+              "label": "W85",
+              "hits": 2,
+              "expected": 0.12285796363972436,
+              "score": 1.8771420364,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 10,
+              "expected": 1.0576551386537598,
+              "score": 8.9423448613,
+              "rank": 1
+            }
+          ]
+        },
+        "600": {
+          "sign": 600,
+          "n": 91,
+          "rows": 36,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 30,
+              "expected": 8.89107462642661,
+              "score": 21.1089253736,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 11,
+              "expected": 4.227637599407522,
+              "score": 6.7723624006,
+              "rank": 2
+            },
+            {
+              "word": 3,
+              "label": "te",
+              "hits": 58,
+              "expected": 53.098811101894135,
+              "score": 4.9011888981,
+              "rank": 3
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 15,
+              "expected": 11.121729730463127,
+              "score": 3.8782702695,
+              "rank": 4
+            },
+            {
+              "word": 35,
+              "label": "W35",
+              "hits": 5,
+              "expected": 1.196918048311497,
+              "score": 3.8030819517,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 30,
+              "expected": 8.89107462642661,
+              "score": 21.1089253736,
+              "rank": 1
+            }
+          ]
+        },
+        "700": {
+          "sign": 700,
+          "n": 63,
+          "rows": 37,
+          "top": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 13,
+              "expected": 2.0262985052596023,
+              "score": 10.9737014947,
+              "rank": 1
+            },
+            {
+              "word": 136,
+              "label": "W136",
+              "hits": 6,
+              "expected": 0.65545681978088,
+              "score": 5.3445431802,
+              "rank": 2
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 4,
+              "expected": 0.7963438274016522,
+              "score": 3.2036561726,
+              "rank": 3
+            },
+            {
+              "word": 28,
+              "label": "tagata",
+              "hits": 9,
+              "expected": 6.663458195360404,
+              "score": 2.3365418046,
+              "rank": 4
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 5,
+              "expected": 2.865093960656081,
+              "score": 2.1349060393,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 13,
+              "expected": 2.0262985052596023,
+              "score": 10.9737014947,
+              "rank": 1
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 4,
+              "expected": 0.7963438274016522,
+              "score": 3.2036561726,
+              "rank": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "r": 1,
+      "scope": "AC",
+      "lines": 44,
+      "vocab": 509,
+      "models": {
+        "4": {
+          "sign": 4,
+          "n": 113,
+          "rows": 26,
+          "top": [
+            {
+              "word": 176,
+              "label": "hokohuki",
+              "hits": 38,
+              "expected": 15.889591657469595,
+              "score": 22.1104083425,
+              "rank": 1
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 28,
+              "expected": 12.185477883018121,
+              "score": 15.814522117,
+              "rank": 2
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 37,
+              "expected": 24.64869104855662,
+              "score": 12.3513089514,
+              "rank": 3
+            },
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 31,
+              "expected": 21.42523418988544,
+              "score": 9.5747658101,
+              "rank": 4
+            },
+            {
+              "word": 219,
+              "label": "W219",
+              "hits": 13,
+              "expected": 5.962451911100867,
+              "score": 7.0375480889,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 28,
+              "expected": 12.185477883018121,
+              "score": 15.814522117,
+              "rank": 2
+            }
+          ]
+        },
+        "59": {
+          "sign": 59,
+          "n": 6,
+          "rows": 4,
+          "top": [
+            {
+              "word": 27,
+              "label": "W27",
+              "hits": 3,
+              "expected": 0.7057794273594911,
+              "score": 2.2942205726,
+              "rank": 1
+            },
+            {
+              "word": 649,
+              "label": "W649",
+              "hits": 2,
+              "expected": 0.30000000000000004,
+              "score": 1.7,
+              "rank": 2
+            },
+            {
+              "word": 66,
+              "label": "W66",
+              "hits": 2,
+              "expected": 0.4423647932131495,
+              "score": 1.5576352068,
+              "rank": 3
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 3,
+              "expected": 1.4894174863787621,
+              "score": 1.5105825136,
+              "rank": 4
+            },
+            {
+              "word": 81,
+              "label": "W81",
+              "hits": 2,
+              "expected": 0.5,
+              "score": 1.5,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 0,
+              "expected": 0,
+              "score": 0,
+              "rank": 41
+            },
+            {
+              "word": 72,
+              "label": "hia",
+              "hits": 0,
+              "expected": 0.585314659743299,
+              "score": -0.5853146597,
+              "rank": 503
+            }
+          ]
+        },
+        "400": {
+          "sign": 400,
+          "n": 14,
+          "rows": 13,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 11,
+              "expected": 3.6011964138040025,
+              "score": 7.3988035862,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 6,
+              "expected": 1.3375729915168022,
+              "score": 4.6624270085,
+              "rank": 2
+            },
+            {
+              "word": 47,
+              "label": "maitaki",
+              "hits": 3,
+              "expected": 0.6837043386612106,
+              "score": 2.3162956613,
+              "rank": 3
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 5,
+              "expected": 2.68632359178943,
+              "score": 2.3136764082,
+              "rank": 4
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 4,
+              "expected": 1.698198444918754,
+              "score": 2.3018015551,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 11,
+              "expected": 3.6011964138040025,
+              "score": 7.3988035862,
+              "rank": 1
+            }
+          ]
+        },
+        "522": {
+          "sign": 522,
+          "n": 13,
+          "rows": 11,
+          "top": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 11,
+              "expected": 1.9233580920668423,
+              "score": 9.0766419079,
+              "rank": 1
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 6,
+              "expected": 2.7501076799217326,
+              "score": 3.2498923201,
+              "rank": 2
+            },
+            {
+              "word": 70,
+              "label": "rima",
+              "hits": 3,
+              "expected": 0.806720732044693,
+              "score": 2.193279268,
+              "rank": 3
+            },
+            {
+              "word": 46,
+              "label": "W46",
+              "hits": 3,
+              "expected": 0.9662713965095635,
+              "score": 2.0337286035,
+              "rank": 4
+            },
+            {
+              "word": 134,
+              "label": "tino",
+              "hits": 2,
+              "expected": 0.06524822695035461,
+              "score": 1.934751773,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 11,
+              "expected": 1.9233580920668423,
+              "score": 9.0766419079,
+              "rank": 1
+            }
+          ]
+        },
+        "600": {
+          "sign": 600,
+          "n": 64,
+          "rows": 22,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 38,
+              "expected": 16.758647208178335,
+              "score": 21.2413527918,
+              "rank": 1
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 12,
+              "expected": 6.018383429799016,
+              "score": 5.9816165702,
+              "rank": 2
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 16,
+              "expected": 10.313213965350474,
+              "score": 5.6867860346,
+              "rank": 3
+            },
+            {
+              "word": 1,
+              "label": "W1",
+              "hits": 9,
+              "expected": 4.038036783239498,
+              "score": 4.9619632168,
+              "rank": 4
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 22,
+              "expected": 17.54119989888902,
+              "score": 4.4588001011,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 38,
+              "expected": 16.758647208178335,
+              "score": 21.2413527918,
+              "rank": 1
+            }
+          ]
+        },
+        "700": {
+          "sign": 700,
+          "n": 36,
+          "rows": 18,
+          "top": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 14,
+              "expected": 3.1285174881238014,
+              "score": 10.8714825119,
+              "rank": 1
+            },
+            {
+              "word": 136,
+              "label": "W136",
+              "hits": 7,
+              "expected": 1.177003410059676,
+              "score": 5.8229965899,
+              "rank": 2
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 7,
+              "expected": 1.3451453698772835,
+              "score": 5.6548546301,
+              "rank": 3
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 11,
+              "expected": 6.23266364424568,
+              "score": 4.7673363558,
+              "rank": 4
+            },
+            {
+              "word": 5,
+              "label": "ki",
+              "hits": 15,
+              "expected": 11.877003594690537,
+              "score": 3.1229964053,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 14,
+              "expected": 3.1285174881238014,
+              "score": 10.8714825119,
+              "rank": 1
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 7,
+              "expected": 1.3451453698772835,
+              "score": 5.6548546301,
+              "rank": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "r": 0,
+      "scope": "AC",
+      "lines": 44,
+      "vocab": 509,
+      "models": {
+        "4": {
+          "sign": 4,
+          "n": 113,
+          "rows": 26,
+          "top": [
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 21,
+              "expected": 9.485552414237219,
+              "score": 11.5144475858,
+              "rank": 1
+            },
+            {
+              "word": 176,
+              "label": "hokohuki",
+              "hits": 15,
+              "expected": 5.8019718015565855,
+              "score": 9.1980281984,
+              "rank": 2
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 9,
+              "expected": 4.300221025433649,
+              "score": 4.6997789746,
+              "rank": 3
+            },
+            {
+              "word": 370,
+              "label": "W370",
+              "hits": 4,
+              "expected": 0.9960576247708649,
+              "score": 3.0039423752,
+              "rank": 4
+            },
+            {
+              "word": 220,
+              "label": "moko",
+              "hits": 6,
+              "expected": 3.205666905769304,
+              "score": 2.7943330942,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 9,
+              "expected": 4.300221025433649,
+              "score": 4.6997789746,
+              "rank": 3
+            }
+          ]
+        },
+        "59": {
+          "sign": 59,
+          "n": 6,
+          "rows": 4,
+          "top": [
+            {
+              "word": 28,
+              "label": "tagata",
+              "hits": 2,
+              "expected": 0.4680659670164918,
+              "score": 1.531934033,
+              "rank": 1
+            },
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 2,
+              "expected": 0.6004772004241781,
+              "score": 1.3995227996,
+              "rank": 2
+            },
+            {
+              "word": 458,
+              "label": "W458",
+              "hits": 1,
+              "expected": 0.010869565217391304,
+              "score": 0.9891304348,
+              "rank": 3
+            },
+            {
+              "word": 200,
+              "label": "honu",
+              "hits": 1,
+              "expected": 0.012195121951219513,
+              "score": 0.987804878,
+              "rank": 4
+            },
+            {
+              "word": 430,
+              "label": "W430",
+              "hits": 1,
+              "expected": 0.012195121951219513,
+              "score": 0.987804878,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 0,
+              "expected": 0,
+              "score": 0,
+              "rank": 27
+            },
+            {
+              "word": 72,
+              "label": "hia",
+              "hits": 0,
+              "expected": 0.20235126339269388,
+              "score": -0.2023512634,
+              "rank": 500
+            }
+          ]
+        },
+        "400": {
+          "sign": 400,
+          "n": 14,
+          "rows": 13,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 5,
+              "expected": 1.422386870762517,
+              "score": 3.5776131292,
+              "rank": 1
+            },
+            {
+              "word": 47,
+              "label": "maitaki",
+              "hits": 3,
+              "expected": 0.24910418998211853,
+              "score": 2.75089581,
+              "rank": 2
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 3,
+              "expected": 0.49371002041692746,
+              "score": 2.5062899796,
+              "rank": 3
+            },
+            {
+              "word": 5,
+              "label": "ki",
+              "hits": 3,
+              "expected": 1.487561702884081,
+              "score": 1.5124382971,
+              "rank": 4
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 2,
+              "expected": 0.5804030658689753,
+              "score": 1.4195969341,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 5,
+              "expected": 1.422386870762517,
+              "score": 3.5776131292,
+              "rank": 1
+            }
+          ]
+        },
+        "522": {
+          "sign": 522,
+          "n": 13,
+          "rows": 11,
+          "top": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 8,
+              "expected": 0.7158505468179797,
+              "score": 7.2841494532,
+              "rank": 1
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 3,
+              "expected": 1.0609273847447058,
+              "score": 1.9390726153,
+              "rank": 2
+            },
+            {
+              "word": 85,
+              "label": "W85",
+              "hits": 2,
+              "expected": 0.08632076811635372,
+              "score": 1.9136792319,
+              "rank": 3
+            },
+            {
+              "word": 31,
+              "label": "W31",
+              "hits": 2,
+              "expected": 0.29076516513150164,
+              "score": 1.7092348349,
+              "rank": 4
+            },
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 2,
+              "expected": 0.5423087673703209,
+              "score": 1.4576912326,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 8,
+              "expected": 0.7158505468179797,
+              "score": 7.2841494532,
+              "rank": 1
+            }
+          ]
+        },
+        "600": {
+          "sign": 600,
+          "n": 64,
+          "rows": 22,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 20,
+              "expected": 6.6168119081640775,
+              "score": 13.3831880918,
+              "rank": 1
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 12,
+              "expected": 7.107015893676765,
+              "score": 4.8929841063,
+              "rank": 2
+            },
+            {
+              "word": 1,
+              "label": "W1",
+              "hits": 5,
+              "expected": 1.3859478206507576,
+              "score": 3.6140521793,
+              "rank": 3
+            },
+            {
+              "word": 33,
+              "label": "ko",
+              "hits": 11,
+              "expected": 7.556305811958268,
+              "score": 3.443694188,
+              "rank": 4
+            },
+            {
+              "word": 64,
+              "label": "W64",
+              "hits": 4,
+              "expected": 1.2373344151573804,
+              "score": 2.7626655848,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 20,
+              "expected": 6.6168119081640775,
+              "score": 13.3831880918,
+              "rank": 1
+            }
+          ]
+        },
+        "700": {
+          "sign": 700,
+          "n": 36,
+          "rows": 18,
+          "top": [
+            {
+              "word": 136,
+              "label": "W136",
+              "hits": 5,
+              "expected": 0.4779624893435635,
+              "score": 4.5220375107,
+              "rank": 1
+            },
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 5,
+              "expected": 1.0714833279374647,
+              "score": 3.9285166721,
+              "rank": 2
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 4,
+              "expected": 0.594442905742666,
+              "score": 3.4055570943,
+              "rank": 3
+            },
+            {
+              "word": 70,
+              "label": "rima",
+              "hits": 3,
+              "expected": 0.7894419529877141,
+              "score": 2.210558047,
+              "rank": 4
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 4,
+              "expected": 2.4331177791082594,
+              "score": 1.5668822209,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 5,
+              "expected": 1.0714833279374647,
+              "score": 3.9285166721,
+              "rank": 2
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 4,
+              "expected": 0.594442905742666,
+              "score": 3.4055570943,
+              "rank": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  [
+    {
+      "r": 1,
+      "scope": "rest",
+      "lines": 81,
+      "vocab": 727,
+      "models": {
+        "4": {
+          "sign": 4,
+          "n": 177,
+          "rows": 49,
+          "top": [
+            {
+              "word": 176,
+              "label": "hokohuki",
+              "hits": 49,
+              "expected": 24.661678924332744,
+              "score": 24.3383210757,
+              "rank": 1
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 34,
+              "expected": 15.469559557987095,
+              "score": 18.530440442,
+              "rank": 2
+            },
+            {
+              "word": 36,
+              "label": "W36",
+              "hits": 43,
+              "expected": 28.2884395634341,
+              "score": 14.7115604366,
+              "rank": 3
+            },
+            {
+              "word": 93,
+              "label": "toga",
+              "hits": 17,
+              "expected": 5.24146062466408,
+              "score": 11.7585393753,
+              "rank": 4
+            },
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 36,
+              "expected": 24.632788194958973,
+              "score": 11.367211805,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 34,
+              "expected": 15.469559557987095,
+              "score": 18.530440442,
+              "rank": 2
+            }
+          ]
+        },
+        "59": {
+          "sign": 59,
+          "n": 21,
+          "rows": 11,
+          "top": [
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 12,
+              "expected": 7.683311001002482,
+              "score": 4.316688999,
+              "rank": 1
+            },
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 7,
+              "expected": 4.018430629734298,
+              "score": 2.9815693703,
+              "rank": 2
+            },
+            {
+              "word": 49,
+              "label": "W49",
+              "hits": 7,
+              "expected": 4.03767912218398,
+              "score": 2.9623208778,
+              "rank": 3
+            },
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 5,
+              "expected": 2.162349676225717,
+              "score": 2.8376503238,
+              "rank": 4
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 9,
+              "expected": 6.919156102637235,
+              "score": 2.0808438974,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 5,
+              "expected": 2.162349676225717,
+              "score": 2.8376503238,
+              "rank": 4
+            },
+            {
+              "word": 72,
+              "label": "hia",
+              "hits": 3,
+              "expected": 2.4794030258945705,
+              "score": 0.5205969741,
+              "rank": 52
+            }
+          ]
+        },
+        "400": {
+          "sign": 400,
+          "n": 28,
+          "rows": 23,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 19,
+              "expected": 6.7679183742978095,
+              "score": 12.2320816257,
+              "rank": 1
+            },
+            {
+              "word": 27,
+              "label": "W27",
+              "hits": 6,
+              "expected": 2.931422323594117,
+              "score": 3.0685776764,
+              "rank": 2
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 7,
+              "expected": 4.08863540891863,
+              "score": 2.9113645911,
+              "rank": 3
+            },
+            {
+              "word": 389,
+              "label": "W389",
+              "hits": 2,
+              "expected": 0.12749615975422426,
+              "score": 1.8725038402,
+              "rank": 4
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 8,
+              "expected": 6.131848015973273,
+              "score": 1.868151984,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 19,
+              "expected": 6.7679183742978095,
+              "score": 12.2320816257,
+              "rank": 1
+            }
+          ]
+        },
+        "522": {
+          "sign": 522,
+          "n": 25,
+          "rows": 21,
+          "top": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 17,
+              "expected": 3.027055664985103,
+              "score": 13.972944335,
+              "rank": 1
+            },
+            {
+              "word": 31,
+              "label": "W31",
+              "hits": 5,
+              "expected": 1.0706182435369287,
+              "score": 3.9293817565,
+              "rank": 2
+            },
+            {
+              "word": 36,
+              "label": "W36",
+              "hits": 7,
+              "expected": 3.5666535643382717,
+              "score": 3.4333464357,
+              "rank": 3
+            },
+            {
+              "word": 70,
+              "label": "rima",
+              "hits": 5,
+              "expected": 2.224693348808926,
+              "score": 2.7753066512,
+              "rank": 4
+            },
+            {
+              "word": 85,
+              "label": "W85",
+              "hits": 3,
+              "expected": 0.3685738909191731,
+              "score": 2.6314261091,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 17,
+              "expected": 3.027055664985103,
+              "score": 13.972944335,
+              "rank": 1
+            }
+          ]
+        },
+        "600": {
+          "sign": 600,
+          "n": 90,
+          "rows": 36,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 58,
+              "expected": 22.638703948980794,
+              "score": 35.361296051,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 25,
+              "expected": 10.995549907312618,
+              "score": 14.0044500927,
+              "rank": 2
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 25,
+              "expected": 16.25917702649229,
+              "score": 8.7408229735,
+              "rank": 3
+            },
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 38,
+              "expected": 32.00747185768335,
+              "score": 5.9925281423,
+              "rank": 4
+            },
+            {
+              "word": 35,
+              "label": "W35",
+              "hits": 9,
+              "expected": 3.4165473669566175,
+              "score": 5.583452633,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 58,
+              "expected": 22.638703948980794,
+              "score": 35.361296051,
+              "rank": 1
+            }
+          ]
+        },
+        "700": {
+          "sign": 700,
+          "n": 64,
+          "rows": 37,
+          "top": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 27,
+              "expected": 5.595522834239407,
+              "score": 21.4044771658,
+              "rank": 1
+            },
+            {
+              "word": 136,
+              "label": "W136",
+              "hits": 10,
+              "expected": 1.7094864013716256,
+              "score": 8.2905135986,
+              "rank": 2
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 21,
+              "expected": 15.224377132533064,
+              "score": 5.7756228675,
+              "rank": 3
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 13,
+              "expected": 9.143502776881773,
+              "score": 3.8564972231,
+              "rank": 4
+            },
+            {
+              "word": 287,
+              "label": "W287",
+              "hits": 4,
+              "expected": 0.6938644688644688,
+              "score": 3.3061355311,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 27,
+              "expected": 5.595522834239407,
+              "score": 21.4044771658,
+              "rank": 1
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 5,
+              "expected": 1.882875784623827,
+              "score": 3.1171242154,
+              "rank": 9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "r": 0,
+      "scope": "rest",
+      "lines": 81,
+      "vocab": 727,
+      "models": {
+        "4": {
+          "sign": 4,
+          "n": 177,
+          "rows": 49,
+          "top": [
+            {
+              "word": 176,
+              "label": "hokohuki",
+              "hits": 25,
+              "expected": 9.117861209192721,
+              "score": 15.8821387908,
+              "rank": 1
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 19,
+              "expected": 11.50682100108042,
+              "score": 7.4931789989,
+              "rank": 2
+            },
+            {
+              "word": 36,
+              "label": "W36",
+              "hits": 18,
+              "expected": 11.001233071541819,
+              "score": 6.9987669285,
+              "rank": 3
+            },
+            {
+              "word": 93,
+              "label": "toga",
+              "hits": 8,
+              "expected": 1.8132384202622955,
+              "score": 6.1867615797,
+              "rank": 4
+            },
+            {
+              "word": 5,
+              "label": "ki",
+              "hits": 36,
+              "expected": 31.10417072806074,
+              "score": 4.8958292719,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 10,
+              "expected": 5.463104881247681,
+              "score": 4.5368951188,
+              "rank": 7
+            }
+          ]
+        },
+        "59": {
+          "sign": 59,
+          "n": 21,
+          "rows": 11,
+          "top": [
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 5,
+              "expected": 2.021331549235897,
+              "score": 2.9786684508,
+              "rank": 1
+            },
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 4,
+              "expected": 1.6241540488270338,
+              "score": 2.3758459512,
+              "rank": 2
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 5,
+              "expected": 2.7264147058093022,
+              "score": 2.2735852942,
+              "rank": 3
+            },
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 3,
+              "expected": 0.7715078630897317,
+              "score": 2.2284921369,
+              "rank": 4
+            },
+            {
+              "word": 286,
+              "label": "W286",
+              "hits": 2,
+              "expected": 0.10714285714285714,
+              "score": 1.8928571429,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 3,
+              "expected": 0.7715078630897317,
+              "score": 2.2284921369,
+              "rank": 4
+            },
+            {
+              "word": 72,
+              "label": "hia",
+              "hits": 1,
+              "expected": 0.9140683194205732,
+              "score": 0.0859316806,
+              "rank": 40
+            }
+          ]
+        },
+        "400": {
+          "sign": 400,
+          "n": 28,
+          "rows": 23,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 11,
+              "expected": 2.7126142869339307,
+              "score": 8.2873857131,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 5,
+              "expected": 1.599153353770499,
+              "score": 3.4008466462,
+              "rank": 2
+            },
+            {
+              "word": 64,
+              "label": "W64",
+              "hits": 3,
+              "expected": 0.5285655457444792,
+              "score": 2.4714344543,
+              "rank": 3
+            },
+            {
+              "word": 47,
+              "label": "maitaki",
+              "hits": 3,
+              "expected": 0.5580906827939154,
+              "score": 2.4419093172,
+              "rank": 4
+            },
+            {
+              "word": 8,
+              "label": "W8",
+              "hits": 2,
+              "expected": 0.30257236065570725,
+              "score": 1.6974276393,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 11,
+              "expected": 2.7126142869339307,
+              "score": 8.2873857131,
+              "rank": 1
+            }
+          ]
+        },
+        "522": {
+          "sign": 522,
+          "n": 25,
+          "rows": 21,
+          "top": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 10,
+              "expected": 1.1243959617905785,
+              "score": 8.8756040382,
+              "rank": 1
+            },
+            {
+              "word": 3,
+              "label": "te",
+              "hits": 18,
+              "expected": 14.475247191791254,
+              "score": 3.5247528082,
+              "rank": 2
+            },
+            {
+              "word": 85,
+              "label": "W85",
+              "hits": 2,
+              "expected": 0.12285796363972436,
+              "score": 1.8771420364,
+              "rank": 3
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 4,
+              "expected": 2.272191304886607,
+              "score": 1.7278086951,
+              "rank": 4
+            },
+            {
+              "word": 31,
+              "label": "W31",
+              "hits": 2,
+              "expected": 0.3991566984629268,
+              "score": 1.6008433015,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 10,
+              "expected": 1.1243959617905785,
+              "score": 8.8756040382,
+              "rank": 1
+            }
+          ]
+        },
+        "600": {
+          "sign": 600,
+          "n": 90,
+          "rows": 36,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 28,
+              "expected": 8.784691647703205,
+              "score": 19.2153083523,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 14,
+              "expected": 4.16380781217348,
+              "score": 9.8361921878,
+              "rank": 2
+            },
+            {
+              "word": 3,
+              "label": "te",
+              "hits": 56,
+              "expected": 52.48178982529839,
+              "score": 3.5182101747,
+              "rank": 3
+            },
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 16,
+              "expected": 12.675065423872208,
+              "score": 3.3249345761,
+              "rank": 4
+            },
+            {
+              "word": 155,
+              "label": "W155",
+              "hits": 4,
+              "expected": 0.8906183279999706,
+              "score": 3.109381672,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 28,
+              "expected": 8.784691647703205,
+              "score": 19.2153083523,
+              "rank": 1
+            }
+          ]
+        },
+        "700": {
+          "sign": 700,
+          "n": 64,
+          "rows": 37,
+          "top": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 13,
+              "expected": 2.048037635694385,
+              "score": 10.9519623643,
+              "rank": 1
+            },
+            {
+              "word": 136,
+              "label": "W136",
+              "hits": 6,
+              "expected": 0.6771959502156625,
+              "score": 5.3228040498,
+              "rank": 2
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 4,
+              "expected": 0.7963438274016522,
+              "score": 3.2036561726,
+              "rank": 3
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 6,
+              "expected": 2.930311351960429,
+              "score": 3.069688648,
+              "rank": 4
+            },
+            {
+              "word": 239,
+              "label": "hagai",
+              "hits": 3,
+              "expected": 0.15880758807588077,
+              "score": 2.8411924119,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 13,
+              "expected": 2.048037635694385,
+              "score": 10.9519623643,
+              "rank": 1
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 4,
+              "expected": 0.7963438274016522,
+              "score": 3.2036561726,
+              "rank": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "r": 1,
+      "scope": "AC",
+      "lines": 44,
+      "vocab": 509,
+      "models": {
+        "4": {
+          "sign": 4,
+          "n": 111,
+          "rows": 26,
+          "top": [
+            {
+              "word": 176,
+              "label": "hokohuki",
+              "hits": 35,
+              "expected": 15.807373894097331,
+              "score": 19.1926261059,
+              "rank": 1
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 28,
+              "expected": 12.168594276151492,
+              "score": 15.8314057238,
+              "rank": 2
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 37,
+              "expected": 24.093929511282358,
+              "score": 12.9060704887,
+              "rank": 3
+            },
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 24,
+              "expected": 15.134489837616211,
+              "score": 8.8655101624,
+              "rank": 4
+            },
+            {
+              "word": 36,
+              "label": "W36",
+              "hits": 24,
+              "expected": 16.47935124266513,
+              "score": 7.5206487573,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 28,
+              "expected": 12.168594276151492,
+              "score": 15.8314057238,
+              "rank": 2
+            }
+          ]
+        },
+        "59": {
+          "sign": 59,
+          "n": 7,
+          "rows": 5,
+          "top": [
+            {
+              "word": 74,
+              "label": "W74",
+              "hits": 3,
+              "expected": 0.7719485353327488,
+              "score": 2.2280514647,
+              "rank": 1
+            },
+            {
+              "word": 27,
+              "label": "W27",
+              "hits": 3,
+              "expected": 0.7908858103382144,
+              "score": 2.2091141897,
+              "rank": 2
+            },
+            {
+              "word": 649,
+              "label": "W649",
+              "hits": 2,
+              "expected": 0.30000000000000004,
+              "score": 1.7,
+              "rank": 3
+            },
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 4,
+              "expected": 2.3714463992705253,
+              "score": 1.6285536007,
+              "rank": 4
+            },
+            {
+              "word": 81,
+              "label": "W81",
+              "hits": 2,
+              "expected": 0.5,
+              "score": 1.5,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 1,
+              "expected": 0.031914893617021274,
+              "score": 0.9680851064,
+              "rank": 12
+            },
+            {
+              "word": 72,
+              "label": "hia",
+              "hits": 1,
+              "expected": 0.6810593405943628,
+              "score": 0.3189406594,
+              "rank": 33
+            }
+          ]
+        },
+        "400": {
+          "sign": 400,
+          "n": 15,
+          "rows": 14,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 10,
+              "expected": 3.8700136181050775,
+              "score": 6.1299863819,
+              "rank": 1
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 4,
+              "expected": 1.4343471850651892,
+              "score": 2.5656528149,
+              "rank": 2
+            },
+            {
+              "word": 47,
+              "label": "maitaki",
+              "hits": 3,
+              "expected": 0.7804785322095977,
+              "score": 2.2195214678,
+              "rank": 3
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 4,
+              "expected": 1.848736079327356,
+              "score": 2.1512639207,
+              "rank": 4
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 5,
+              "expected": 2.869119290714161,
+              "score": 2.1308807093,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 10,
+              "expected": 3.8700136181050775,
+              "score": 6.1299863819,
+              "rank": 1
+            }
+          ]
+        },
+        "522": {
+          "sign": 522,
+          "n": 15,
+          "rows": 12,
+          "top": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 12,
+              "expected": 2.1128278733052555,
+              "score": 9.8871721267,
+              "rank": 1
+            },
+            {
+              "word": 31,
+              "label": "W31",
+              "hits": 4,
+              "expected": 0.8422178370910403,
+              "score": 3.1577821629,
+              "rank": 2
+            },
+            {
+              "word": 36,
+              "label": "W36",
+              "hits": 5,
+              "expected": 2.1288441595484717,
+              "score": 2.8711558405,
+              "rank": 3
+            },
+            {
+              "word": 16,
+              "label": "kua",
+              "hits": 8,
+              "expected": 5.496953457520464,
+              "score": 2.5030465425,
+              "rank": 4
+            },
+            {
+              "word": 46,
+              "label": "W46",
+              "hits": 3,
+              "expected": 0.9662713965095635,
+              "score": 2.0337286035,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 12,
+              "expected": 2.1128278733052555,
+              "score": 9.8871721267,
+              "rank": 1
+            }
+          ]
+        },
+        "600": {
+          "sign": 600,
+          "n": 63,
+          "rows": 22,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 37,
+              "expected": 16.545881250731522,
+              "score": 20.4541187493,
+              "rank": 1
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 17,
+              "expected": 10.20683098662707,
+              "score": 6.7931690134,
+              "rank": 2
+            },
+            {
+              "word": 1,
+              "label": "W1",
+              "hits": 9,
+              "expected": 4.016760187494817,
+              "score": 4.9832398125,
+              "rank": 3
+            },
+            {
+              "word": 194,
+              "label": "rei",
+              "hits": 11,
+              "expected": 6.060695689126884,
+              "score": 4.9393043109,
+              "rank": 4
+            },
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 27,
+              "expected": 22.82082669500692,
+              "score": 4.179173305,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 37,
+              "expected": 16.545881250731522,
+              "score": 20.4541187493,
+              "rank": 1
+            }
+          ]
+        },
+        "700": {
+          "sign": 700,
+          "n": 37,
+          "rows": 18,
+          "top": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 16,
+              "expected": 3.193734879428149,
+              "score": 12.8062651206,
+              "rank": 1
+            },
+            {
+              "word": 136,
+              "label": "W136",
+              "hits": 7,
+              "expected": 1.2204816709292414,
+              "score": 5.7795183291,
+              "rank": 2
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 11,
+              "expected": 6.460924513810897,
+              "score": 4.5390754862,
+              "rank": 3
+            },
+            {
+              "word": 6,
+              "label": "henua",
+              "hits": 14,
+              "expected": 10.15429753764572,
+              "score": 3.8457024624,
+              "rank": 4
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 5,
+              "expected": 1.3451453698772835,
+              "score": 3.6548546301,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 16,
+              "expected": 3.193734879428149,
+              "score": 12.8062651206,
+              "rank": 1
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 5,
+              "expected": 1.3451453698772835,
+              "score": 3.6548546301,
+              "rank": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "r": 0,
+      "scope": "AC",
+      "lines": 44,
+      "vocab": 509,
+      "models": {
+        "4": {
+          "sign": 4,
+          "n": 111,
+          "rows": 26,
+          "top": [
+            {
+              "word": 176,
+              "label": "hokohuki",
+              "hits": 18,
+              "expected": 5.771176582815695,
+              "score": 12.2288234172,
+              "rank": 1
+            },
+            {
+              "word": 83,
+              "label": "ma",
+              "hits": 19,
+              "expected": 9.265720821570312,
+              "score": 9.7342791784,
+              "rank": 2
+            },
+            {
+              "word": 36,
+              "label": "W36",
+              "hits": 11,
+              "expected": 6.257149809701721,
+              "score": 4.7428501903,
+              "rank": 3
+            },
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 8,
+              "expected": 4.302597935450627,
+              "score": 3.6974020645,
+              "rank": 4
+            },
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 11,
+              "expected": 7.8809816874010945,
+              "score": 3.1190183126,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 95,
+              "label": "ihe",
+              "hits": 8,
+              "expected": 4.302597935450627,
+              "score": 3.6974020645,
+              "rank": 4
+            }
+          ]
+        },
+        "59": {
+          "sign": 59,
+          "n": 7,
+          "rows": 5,
+          "top": [
+            {
+              "word": 0,
+              "label": "ka",
+              "hits": 2,
+              "expected": 0.621753796168859,
+              "score": 1.3782462038,
+              "rank": 1
+            },
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 2,
+              "expected": 0.8450692012582187,
+              "score": 1.1549307987,
+              "rank": 2
+            },
+            {
+              "word": 585,
+              "label": "W585",
+              "hits": 1,
+              "expected": 0.010638297872340425,
+              "score": 0.9893617021,
+              "rank": 3
+            },
+            {
+              "word": 458,
+              "label": "W458",
+              "hits": 1,
+              "expected": 0.010869565217391304,
+              "score": 0.9891304348,
+              "rank": 4
+            },
+            {
+              "word": 430,
+              "label": "W430",
+              "hits": 1,
+              "expected": 0.012195121951219513,
+              "score": 0.987804878,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 55,
+              "label": "haú",
+              "hits": 0,
+              "expected": 0.010638297872340425,
+              "score": -0.0106382979,
+              "rank": 318
+            },
+            {
+              "word": 72,
+              "label": "hia",
+              "hits": 0,
+              "expected": 0.23426615700971515,
+              "score": -0.234266157,
+              "rank": 503
+            }
+          ]
+        },
+        "400": {
+          "sign": 400,
+          "n": 15,
+          "rows": 14,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 6,
+              "expected": 1.519161064310904,
+              "score": 4.4808389357,
+              "rank": 1
+            },
+            {
+              "word": 47,
+              "label": "maitaki",
+              "hits": 3,
+              "expected": 0.28136225449824753,
+              "score": 2.7186377455,
+              "rank": 2
+            },
+            {
+              "word": 39,
+              "label": "W39",
+              "hits": 3,
+              "expected": 0.5259680849330566,
+              "score": 2.4740319151,
+              "rank": 3
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 3,
+              "expected": 1.0607494182449733,
+              "score": 1.9392505818,
+              "rank": 4
+            },
+            {
+              "word": 33,
+              "label": "ko",
+              "hits": 3,
+              "expected": 1.1540532252791043,
+              "score": 1.8459467747,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 6,
+              "expected": 1.519161064310904,
+              "score": 4.4808389357,
+              "rank": 1
+            }
+          ]
+        },
+        "522": {
+          "sign": 522,
+          "n": 15,
+          "rows": 12,
+          "top": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 8,
+              "expected": 0.7825913699547983,
+              "score": 7.21740863,
+              "rank": 1
+            },
+            {
+              "word": 85,
+              "label": "W85",
+              "hits": 2,
+              "expected": 0.08632076811635372,
+              "score": 1.9136792319,
+              "rank": 2
+            },
+            {
+              "word": 7,
+              "label": "e",
+              "hits": 3,
+              "expected": 1.194409031018343,
+              "score": 1.805590969,
+              "rank": 3
+            },
+            {
+              "word": 3,
+              "label": "te",
+              "hits": 11,
+              "expected": 9.283018312867124,
+              "score": 1.7169816871,
+              "rank": 4
+            },
+            {
+              "word": 47,
+              "label": "maitaki",
+              "hits": 2,
+              "expected": 0.361495336819212,
+              "score": 1.6385046632,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 48,
+              "label": "ariki",
+              "hits": 8,
+              "expected": 0.7825913699547983,
+              "score": 7.21740863,
+              "rank": 1
+            }
+          ]
+        },
+        "600": {
+          "sign": 600,
+          "n": 63,
+          "rows": 22,
+          "top": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 15,
+              "expected": 6.510428929440673,
+              "score": 8.4895710706,
+              "rank": 1
+            },
+            {
+              "word": 33,
+              "label": "ko",
+              "hits": 10,
+              "expected": 7.396731343873161,
+              "score": 2.6032686561,
+              "rank": 2
+            },
+            {
+              "word": 155,
+              "label": "W155",
+              "hits": 3,
+              "expected": 0.6355425704242131,
+              "score": 2.3644574296,
+              "rank": 3
+            },
+            {
+              "word": 2,
+              "label": "i",
+              "hits": 11,
+              "expected": 8.81562702664244,
+              "score": 2.1843729734,
+              "rank": 4
+            },
+            {
+              "word": 286,
+              "label": "W286",
+              "hits": 2,
+              "expected": 0.10054446460980038,
+              "score": 1.8994555354,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 40,
+              "label": "manu",
+              "hits": 15,
+              "expected": 6.510428929440673,
+              "score": 8.4895710706,
+              "rank": 1
+            }
+          ]
+        },
+        "700": {
+          "sign": 700,
+          "n": 37,
+          "rows": 18,
+          "top": [
+            {
+              "word": 136,
+              "label": "W136",
+              "hits": 5,
+              "expected": 0.4997016197783461,
+              "score": 4.5002983802,
+              "rank": 1
+            },
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 5,
+              "expected": 1.0932224583722474,
+              "score": 3.9067775416,
+              "rank": 2
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 4,
+              "expected": 0.594442905742666,
+              "score": 3.4055570943,
+              "rank": 3
+            },
+            {
+              "word": 13,
+              "label": "o",
+              "hits": 4,
+              "expected": 1.5024935928856478,
+              "score": 2.4975064071,
+              "rank": 4
+            },
+            {
+              "word": 70,
+              "label": "rima",
+              "hits": 3,
+              "expected": 0.822050648639888,
+              "score": 2.1779493514,
+              "rank": 5
+            }
+          ],
+          "wanted": [
+            {
+              "word": 169,
+              "label": "ika",
+              "hits": 5,
+              "expected": 1.0932224583722474,
+              "score": 3.9067775416,
+              "rank": 2
+            },
+            {
+              "word": 42,
+              "label": "kai",
+              "hits": 4,
+              "expected": 0.594442905742666,
+              "score": 3.4055570943,
+              "rank": 3
+            }
+          ]
+        }
+      }
+    }
+  ]
+]
