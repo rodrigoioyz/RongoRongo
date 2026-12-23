@@ -1,0 +1,1471 @@
+[
+  {
+    "graphic": [
+      {
+        "id": "Qv1",
+        "G": 5,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Qv2",
+        "G": 27,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pr3",
+        "G": 20,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            600,
+            4
+          ],
+          [
+            61,
+            42,
+            3
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pr3",
+        "G": 21,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            61,
+            42,
+            3
+          ],
+          [
+            50,
+            3
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pr8",
+        "G": 38,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            40,
+            220,
+            48
+          ],
+          [
+            430
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pr10",
+        "G": 4,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            290,
+            7
+          ],
+          [
+            400,
+            32
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pr10",
+        "G": 10,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            430
+          ],
+          [
+            300,
+            700
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Hr3",
+        "G": 27,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            4
+          ],
+          [
+            6,
+            42,
+            3
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Hr10",
+        "G": 34,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            290,
+            7
+          ],
+          [
+            605,
+            32
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Gr2",
+        "G": 18,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            605
+          ],
+          [
+            4
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Gv8",
+        "G": 30,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Rb6",
+        "G": 20,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            600,
+            4
+          ],
+          [
+            700
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Rb6",
+        "G": 21,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            700
+          ],
+          [
+            200,
+            69,
+            109
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Kr3",
+        "G": 6,
+        "groups": [
+          [
+            400,
+            4
+          ],
+          [
+            405
+          ],
+          [
+            4
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Na2",
+        "G": 17,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            606
+          ],
+          [
+            380,
+            1,
+            52
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Nb5",
+        "G": 9,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            40,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      }
+    ],
+    "voice": [
+      {
+        "id": "Bv9",
+        "G": 9,
+        "groups": [
+          [
+            400,
+            4
+          ],
+          [
+            140
+          ],
+          [
+            200,
+            22
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 11,
+        "near": []
+      },
+      {
+        "id": "Ab3",
+        "G": 4,
+        "groups": [
+          [
+            600,
+            4,
+            3
+          ],
+          [
+            40,
+            3
+          ],
+          [
+            50,
+            3
+          ]
+        ],
+        "cont": true,
+        "exact": false,
+        "center": 5,
+        "near": [
+          {
+            "W": 6,
+            "offset": 1,
+            "flight": false,
+            "segment": [
+              5,
+              3,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab5",
+        "G": 14,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            3,
+            40
+          ],
+          [
+            3,
+            50
+          ]
+        ],
+        "cont": true,
+        "exact": true,
+        "center": 17,
+        "near": []
+      },
+      {
+        "id": "Ab8",
+        "G": 66,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            461
+          ],
+          [
+            700
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 78,
+        "near": [
+          {
+            "W": 77,
+            "offset": -1,
+            "flight": true,
+            "segment": [
+              2,
+              3,
+              40,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa2",
+        "G": 81,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            741
+          ],
+          [
+            626,
+            74
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 84,
+        "near": [
+          {
+            "W": 85,
+            "offset": 1,
+            "flight": false,
+            "segment": [
+              7,
+              95,
+              219,
+              83,
+              36,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa3",
+        "G": 7,
+        "groups": [
+          [
+            600,
+            4,
+            64
+          ],
+          [
+            1,
+            63
+          ],
+          [
+            14
+          ]
+        ],
+        "cont": false,
+        "exact": false,
+        "center": 8,
+        "near": [
+          {
+            "W": 7,
+            "offset": -1,
+            "flight": false,
+            "segment": [
+              7,
+              40,
+              1,
+              582
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa3",
+        "G": 51,
+        "groups": [
+          [
+            400,
+            4
+          ],
+          [
+            93
+          ],
+          [
+            144
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 56,
+        "near": []
+      },
+      {
+        "id": "Aa4",
+        "G": 59,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            73
+          ],
+          [
+            254
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 67,
+        "near": [
+          {
+            "W": 67,
+            "offset": 0,
+            "flight": false,
+            "segment": [
+              33,
+              3,
+              40,
+              16,
+              536
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa4",
+        "G": 62,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            7,
+            10,
+            74
+          ],
+          [
+            109,
+            9
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 70,
+        "near": []
+      },
+      {
+        "id": "Aa4",
+        "G": 81,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            40
+          ],
+          [
+            4,
+            600
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 92,
+        "near": [
+          {
+            "W": 91,
+            "offset": -1,
+            "flight": false,
+            "segment": [
+              36,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa4",
+        "G": 83,
+        "groups": [
+          [
+            4,
+            600
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 94,
+        "near": [
+          {
+            "W": 94,
+            "offset": 0,
+            "flight": false,
+            "segment": [
+              16,
+              536,
+              7,
+              3,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cb10",
+        "G": 19,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            3,
+            40
+          ],
+          [
+            3,
+            50
+          ]
+        ],
+        "cont": true,
+        "exact": true,
+        "center": 26,
+        "near": [
+          {
+            "W": 27,
+            "offset": 1,
+            "flight": true,
+            "segment": [
+              40,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cb12",
+        "G": 12,
+        "groups": [
+          [
+            4,
+            400
+          ],
+          [
+            40,
+            3
+          ],
+          [
+            3,
+            50
+          ]
+        ],
+        "cont": true,
+        "exact": true,
+        "center": 13,
+        "near": [
+          {
+            "W": 13,
+            "offset": 0,
+            "flight": true,
+            "segment": [
+              40,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ev2",
+        "G": 13,
+        "groups": [
+          [
+            400,
+            4
+          ],
+          [
+            739,
+            400
+          ],
+          [
+            380,
+            1
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 20,
+        "near": []
+      }
+    ],
+    "summaries": [
+      {
+        "cont": true,
+        "r": 0,
+        "n": 3,
+        "unique": 1,
+        "ambiguous": 0,
+        "flight": 1
+      },
+      {
+        "cont": true,
+        "r": 1,
+        "n": 3,
+        "unique": 2,
+        "ambiguous": 0,
+        "flight": 2
+      },
+      {
+        "cont": false,
+        "r": 0,
+        "n": 9,
+        "unique": 2,
+        "ambiguous": 0,
+        "flight": 0
+      },
+      {
+        "cont": false,
+        "r": 1,
+        "n": 9,
+        "unique": 5,
+        "ambiguous": 0,
+        "flight": 1
+      }
+    ]
+  },
+  {
+    "graphic": [
+      {
+        "id": "Ga2",
+        "G": 18,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            605
+          ],
+          [
+            4
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Gb8",
+        "G": 28,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Ha3",
+        "G": 27,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            4
+          ],
+          [
+            42,
+            6,
+            3
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Ha10",
+        "G": 34,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            290,
+            7
+          ],
+          [
+            605,
+            32
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Ka3",
+        "G": 6,
+        "groups": [
+          [
+            400,
+            4
+          ],
+          [
+            405
+          ],
+          [
+            4
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Na2",
+        "G": 17,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            606
+          ],
+          [
+            380,
+            1,
+            52
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Nb5",
+        "G": 9,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            40,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pa3",
+        "G": 20,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            600,
+            4
+          ],
+          [
+            42,
+            61,
+            3
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pa3",
+        "G": 21,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            42,
+            61,
+            3
+          ],
+          [
+            50,
+            3
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pa8",
+        "G": 37,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            40,
+            220,
+            48
+          ],
+          [
+            430
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pa10",
+        "G": 4,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            290,
+            7
+          ],
+          [
+            400,
+            32
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Pa10",
+        "G": 10,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            430
+          ],
+          [
+            300,
+            700
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Qb1",
+        "G": 5,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            260
+          ],
+          [
+            1
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Qb2",
+        "G": 26,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            34
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Ra6",
+        "G": 20,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            600,
+            4
+          ],
+          [
+            700
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      },
+      {
+        "id": "Ra6",
+        "G": 21,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            700
+          ],
+          [
+            200,
+            69,
+            109
+          ]
+        ],
+        "cont": false,
+        "exact": true
+      }
+    ],
+    "voice": [
+      {
+        "id": "Bv9",
+        "G": 8,
+        "groups": [
+          [
+            400,
+            4
+          ],
+          [
+            140
+          ],
+          [
+            200,
+            22
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 10,
+        "near": []
+      },
+      {
+        "id": "Ab3",
+        "G": 4,
+        "groups": [
+          [
+            600,
+            4,
+            3
+          ],
+          [
+            40,
+            3
+          ],
+          [
+            50,
+            3
+          ]
+        ],
+        "cont": true,
+        "exact": false,
+        "center": 5,
+        "near": [
+          {
+            "W": 6,
+            "offset": 1,
+            "flight": false,
+            "segment": [
+              5,
+              3,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab5",
+        "G": 13,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            3,
+            40
+          ],
+          [
+            3,
+            50
+          ]
+        ],
+        "cont": true,
+        "exact": true,
+        "center": 16,
+        "near": []
+      },
+      {
+        "id": "Ab8",
+        "G": 69,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            461
+          ],
+          [
+            700
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 77,
+        "near": [
+          {
+            "W": 77,
+            "offset": 0,
+            "flight": true,
+            "segment": [
+              2,
+              3,
+              40,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa2",
+        "G": 81,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            741
+          ],
+          [
+            626
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 84,
+        "near": [
+          {
+            "W": 85,
+            "offset": 1,
+            "flight": false,
+            "segment": [
+              7,
+              95,
+              219,
+              83,
+              36,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa3",
+        "G": 7,
+        "groups": [
+          [
+            600,
+            4,
+            64
+          ],
+          [
+            1,
+            63
+          ],
+          [
+            14
+          ]
+        ],
+        "cont": false,
+        "exact": false,
+        "center": 8,
+        "near": [
+          {
+            "W": 7,
+            "offset": -1,
+            "flight": false,
+            "segment": [
+              7,
+              40,
+              1,
+              582
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa3",
+        "G": 51,
+        "groups": [
+          [
+            400,
+            4
+          ],
+          [
+            93
+          ],
+          [
+            144
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 56,
+        "near": []
+      },
+      {
+        "id": "Aa4",
+        "G": 59,
+        "groups": [
+          [
+            600,
+            4
+          ],
+          [
+            73
+          ],
+          [
+            254
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 67,
+        "near": [
+          {
+            "W": 67,
+            "offset": 0,
+            "flight": false,
+            "segment": [
+              33,
+              3,
+              40,
+              16,
+              536
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa4",
+        "G": 62,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            7,
+            10,
+            74
+          ],
+          [
+            109,
+            9
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 70,
+        "near": []
+      },
+      {
+        "id": "Aa4",
+        "G": 81,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            40
+          ],
+          [
+            4
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 92,
+        "near": [
+          {
+            "W": 91,
+            "offset": -1,
+            "flight": false,
+            "segment": [
+              36,
+              40
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cb10",
+        "G": 19,
+        "groups": [
+          [
+            4,
+            600
+          ],
+          [
+            3,
+            40
+          ],
+          [
+            3,
+            50
+          ]
+        ],
+        "cont": true,
+        "exact": true,
+        "center": 26,
+        "near": [
+          {
+            "W": 27,
+            "offset": 1,
+            "flight": true,
+            "segment": [
+              40,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cb12",
+        "G": 12,
+        "groups": [
+          [
+            4,
+            400
+          ],
+          [
+            40,
+            3
+          ],
+          [
+            3,
+            50
+          ]
+        ],
+        "cont": true,
+        "exact": true,
+        "center": 13,
+        "near": [
+          {
+            "W": 13,
+            "offset": 0,
+            "flight": true,
+            "segment": [
+              40,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ev2",
+        "G": 13,
+        "groups": [
+          [
+            400,
+            4
+          ],
+          [
+            739,
+            400
+          ],
+          [
+            380,
+            1
+          ]
+        ],
+        "cont": false,
+        "exact": true,
+        "center": 21,
+        "near": []
+      }
+    ],
+    "summaries": [
+      {
+        "cont": true,
+        "r": 0,
+        "n": 3,
+        "unique": 1,
+        "ambiguous": 0,
+        "flight": 1
+      },
+      {
+        "cont": true,
+        "r": 1,
+        "n": 3,
+        "unique": 2,
+        "ambiguous": 0,
+        "flight": 2
+      },
+      {
+        "cont": false,
+        "r": 0,
+        "n": 8,
+        "unique": 2,
+        "ambiguous": 0,
+        "flight": 1
+      },
+      {
+        "cont": false,
+        "r": 1,
+        "n": 8,
+        "unique": 4,
+        "ambiguous": 0,
+        "flight": 1
+      }
+    ]
+  }
+]
