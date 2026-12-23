@@ -1,0 +1,1040 @@
+{
+  "huella": "8a2965ccb925a40499c3bda2400b0d00095cc3b0a1bb9b5578bfa12342e9b0ac",
+  "repetidos": [
+    {
+      "primero": "ethnology02",
+      "otro": "ethnology03",
+      "filas": 72
+    }
+  ],
+  "paginas": 94,
+  "filasConTexto": 2960,
+  "pruebas": [
+    {
+      "porFila": false,
+      "k": 1,
+      "d": 6,
+      "escolar": false,
+      "maximo": 19,
+      "conDuplicados": [
+        85,
+        70,
+        25
+      ],
+      "sinDuplicados": [
+        84,
+        69,
+        24
+      ],
+      "prefijosOcho": [
+        "a",
+        "he",
+        "ki",
+        "te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "122",
+          121,
+          14,
+          19
+        ],
+        [
+          "ethnology01",
+          "94",
+          "94",
+          94,
+          6,
+          16
+        ],
+        [
+          "costumbres52",
+          "8",
+          "8",
+          8,
+          20,
+          13
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 1,
+      "d": 6,
+      "escolar": true,
+      "maximo": 18,
+      "conDuplicados": [
+        5,
+        3,
+        1
+      ],
+      "sinDuplicados": [
+        5,
+        3,
+        1
+      ],
+      "prefijosOcho": [
+        "virerahi"
+      ],
+      "ubicaciones": [
+        [
+          "solar01",
+          "64",
+          "81",
+          68,
+          2,
+          18
+        ],
+        [
+          "solar01",
+          "25",
+          "39",
+          27,
+          2,
+          13
+        ],
+        [
+          "solar01",
+          "58",
+          "66",
+          62,
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 1,
+      "d": 12,
+      "escolar": false,
+      "maximo": 23,
+      "conDuplicados": [
+        88,
+        86,
+        59
+      ],
+      "sinDuplicados": [
+        87,
+        85,
+        58
+      ],
+      "prefijosOcho": [
+        "a",
+        "he",
+        "ki",
+        "te"
+      ],
+      "ubicaciones": [
+        [
+          "ethnology04",
+          "3",
+          "16",
+          3,
+          1,
+          23
+        ],
+        [
+          "tradiciones17",
+          "121",
+          "123",
+          121,
+          14,
+          20
+        ],
+        [
+          "ethnology01",
+          "94",
+          "94",
+          94,
+          6,
+          16
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 1,
+      "d": 12,
+      "escolar": true,
+      "maximo": 18,
+      "conDuplicados": [
+        5,
+        5,
+        1
+      ],
+      "sinDuplicados": [
+        5,
+        5,
+        1
+      ],
+      "prefijosOcho": [
+        "virerahi"
+      ],
+      "ubicaciones": [
+        [
+          "solar01",
+          "64",
+          "81",
+          68,
+          2,
+          18
+        ],
+        [
+          "solar01",
+          "25",
+          "39",
+          27,
+          2,
+          14
+        ],
+        [
+          "solar01",
+          "58",
+          "66",
+          62,
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 1,
+      "d": 20,
+      "escolar": false,
+      "maximo": 23,
+      "conDuplicados": [
+        88,
+        87,
+        70
+      ],
+      "sinDuplicados": [
+        87,
+        86,
+        69
+      ],
+      "prefijosOcho": [
+        "a",
+        "era",
+        "he",
+        "ka",
+        "ki",
+        "mai",
+        "te",
+        "toa"
+      ],
+      "ubicaciones": [
+        [
+          "ethnology04",
+          "3",
+          "16",
+          3,
+          1,
+          23
+        ],
+        [
+          "tradiciones17",
+          "121",
+          "123",
+          121,
+          14,
+          20
+        ],
+        [
+          "ethnology01",
+          "94",
+          "95",
+          94,
+          10,
+          18
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 1,
+      "d": 20,
+      "escolar": true,
+      "maximo": 18,
+      "conDuplicados": [
+        5,
+        5,
+        3
+      ],
+      "sinDuplicados": [
+        5,
+        5,
+        3
+      ],
+      "prefijosOcho": [
+        "ite",
+        "te",
+        "virerahi"
+      ],
+      "ubicaciones": [
+        [
+          "solar01",
+          "64",
+          "81",
+          68,
+          2,
+          18
+        ],
+        [
+          "solar01",
+          "25",
+          "39",
+          27,
+          2,
+          14
+        ],
+        [
+          "solar02",
+          "21",
+          "25",
+          21,
+          14,
+          11
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 2,
+      "d": 6,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        14,
+        6,
+        1
+      ],
+      "sinDuplicados": [
+        14,
+        6,
+        1
+      ],
+      "prefijosOcho": [
+        "i te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          13,
+          17
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 2,
+      "d": 6,
+      "escolar": true,
+      "maximo": null,
+      "conDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "sinDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "prefijosOcho": [],
+      "ubicaciones": []
+    },
+    {
+      "porFila": false,
+      "k": 2,
+      "d": 12,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        34,
+        16,
+        2
+      ],
+      "sinDuplicados": [
+        33,
+        16,
+        2
+      ],
+      "prefijosOcho": [
+        "i te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          13,
+          17
+        ],
+        [
+          "costumbres12",
+          "12",
+          "12",
+          12,
+          14,
+          8
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 2,
+      "d": 12,
+      "escolar": true,
+      "maximo": null,
+      "conDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "sinDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "prefijosOcho": [],
+      "ubicaciones": []
+    },
+    {
+      "porFila": false,
+      "k": 2,
+      "d": 20,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        55,
+        34,
+        4
+      ],
+      "sinDuplicados": [
+        54,
+        33,
+        4
+      ],
+      "prefijosOcho": [
+        "i te",
+        "o te",
+        "te toa"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          13,
+          17
+        ],
+        [
+          "costumbres07",
+          "1",
+          "11",
+          1,
+          9,
+          13
+        ],
+        [
+          "costumbres12",
+          "10",
+          "14",
+          10,
+          8,
+          11
+        ],
+        [
+          "costumbres48",
+          "2",
+          "8",
+          2,
+          13,
+          9
+        ]
+      ]
+    },
+    {
+      "porFila": false,
+      "k": 2,
+      "d": 20,
+      "escolar": true,
+      "maximo": 5,
+      "conDuplicados": [
+        2,
+        1,
+        0
+      ],
+      "sinDuplicados": [
+        2,
+        1,
+        0
+      ],
+      "prefijosOcho": [],
+      "ubicaciones": []
+    },
+    {
+      "porFila": true,
+      "k": 1,
+      "d": 6,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        68,
+        37,
+        7
+      ],
+      "sinDuplicados": [
+        68,
+        37,
+        7
+      ],
+      "prefijosOcho": [
+        "a",
+        "he",
+        "ki",
+        "te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          14,
+          17
+        ],
+        [
+          "ethnology01",
+          "94",
+          "94",
+          94,
+          6,
+          16
+        ],
+        [
+          "costumbres52",
+          "8",
+          "8",
+          8,
+          20,
+          13
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 1,
+      "d": 6,
+      "escolar": true,
+      "maximo": 4,
+      "conDuplicados": [
+        4,
+        0,
+        0
+      ],
+      "sinDuplicados": [
+        4,
+        0,
+        0
+      ],
+      "prefijosOcho": [],
+      "ubicaciones": [
+        [
+          "solar02",
+          "34",
+          "34",
+          34,
+          7,
+          4
+        ],
+        [
+          "solar03",
+          "28",
+          "28",
+          29,
+          6,
+          4
+        ],
+        [
+          "solar04",
+          "6",
+          "6",
+          6,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 1,
+      "d": 12,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        81,
+        51,
+        10
+      ],
+      "sinDuplicados": [
+        80,
+        50,
+        10
+      ],
+      "prefijosOcho": [
+        "a",
+        "he",
+        "ki",
+        "te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          14,
+          17
+        ],
+        [
+          "ethnology01",
+          "94",
+          "94",
+          94,
+          6,
+          16
+        ],
+        [
+          "costumbres52",
+          "8",
+          "8",
+          8,
+          20,
+          13
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 1,
+      "d": 12,
+      "escolar": true,
+      "maximo": 7,
+      "conDuplicados": [
+        4,
+        2,
+        0
+      ],
+      "sinDuplicados": [
+        4,
+        2,
+        0
+      ],
+      "prefijosOcho": [],
+      "ubicaciones": [
+        [
+          "solar05",
+          "20",
+          "20",
+          22,
+          23,
+          7
+        ],
+        [
+          "solar03",
+          "28",
+          "28",
+          29,
+          6,
+          6
+        ],
+        [
+          "solar05",
+          "40",
+          "40",
+          44,
+          8,
+          5
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 1,
+      "d": 20,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        81,
+        52,
+        10
+      ],
+      "sinDuplicados": [
+        80,
+        51,
+        10
+      ],
+      "prefijosOcho": [
+        "a",
+        "he",
+        "ki",
+        "te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          14,
+          17
+        ],
+        [
+          "ethnology01",
+          "94",
+          "94",
+          94,
+          6,
+          16
+        ],
+        [
+          "costumbres52",
+          "8",
+          "8",
+          8,
+          20,
+          13
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 1,
+      "d": 20,
+      "escolar": true,
+      "maximo": 8,
+      "conDuplicados": [
+        4,
+        2,
+        1
+      ],
+      "sinDuplicados": [
+        4,
+        2,
+        1
+      ],
+      "prefijosOcho": [
+        "ite"
+      ],
+      "ubicaciones": [
+        [
+          "solar05",
+          "20",
+          "20",
+          22,
+          5,
+          8
+        ],
+        [
+          "solar03",
+          "28",
+          "28",
+          29,
+          6,
+          6
+        ],
+        [
+          "solar05",
+          "40",
+          "40",
+          44,
+          8,
+          5
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 2,
+      "d": 6,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        10,
+        4,
+        1
+      ],
+      "sinDuplicados": [
+        10,
+        4,
+        1
+      ],
+      "prefijosOcho": [
+        "i te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          13,
+          17
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 2,
+      "d": 6,
+      "escolar": true,
+      "maximo": null,
+      "conDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "sinDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "prefijosOcho": [],
+      "ubicaciones": []
+    },
+    {
+      "porFila": true,
+      "k": 2,
+      "d": 12,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        15,
+        5,
+        2
+      ],
+      "sinDuplicados": [
+        14,
+        5,
+        2
+      ],
+      "prefijosOcho": [
+        "i te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          13,
+          17
+        ],
+        [
+          "costumbres12",
+          "12",
+          "12",
+          12,
+          14,
+          8
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 2,
+      "d": 12,
+      "escolar": true,
+      "maximo": null,
+      "conDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "sinDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "prefijosOcho": [],
+      "ubicaciones": []
+    },
+    {
+      "porFila": true,
+      "k": 2,
+      "d": 20,
+      "escolar": false,
+      "maximo": 17,
+      "conDuplicados": [
+        15,
+        6,
+        2
+      ],
+      "sinDuplicados": [
+        14,
+        6,
+        2
+      ],
+      "prefijosOcho": [
+        "i te"
+      ],
+      "ubicaciones": [
+        [
+          "tradiciones17",
+          "121",
+          "121",
+          121,
+          13,
+          17
+        ],
+        [
+          "costumbres12",
+          "12",
+          "12",
+          12,
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "porFila": true,
+      "k": 2,
+      "d": 20,
+      "escolar": true,
+      "maximo": null,
+      "conDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "sinDuplicados": [
+        0,
+        0,
+        0
+      ],
+      "prefijosOcho": [],
+      "ubicaciones": []
+    }
+  ],
+  "tribus": [
+    {
+      "linea": 2,
+      "inicioTe": true,
+      "inicioTerritorial": false,
+      "contieneOte": true,
+      "contieneTe": true
+    },
+    {
+      "linea": 4,
+      "inicioTe": true,
+      "inicioTerritorial": true,
+      "contieneOte": true,
+      "contieneTe": true
+    },
+    {
+      "linea": 5,
+      "inicioTe": false,
+      "inicioTerritorial": false,
+      "contieneOte": true,
+      "contieneTe": true
+    },
+    {
+      "linea": 6,
+      "inicioTe": true,
+      "inicioTerritorial": true,
+      "contieneOte": true,
+      "contieneTe": true
+    },
+    {
+      "linea": 7,
+      "inicioTe": true,
+      "inicioTerritorial": true,
+      "contieneOte": true,
+      "contieneTe": true
+    },
+    {
+      "linea": 8,
+      "inicioTe": true,
+      "inicioTerritorial": true,
+      "contieneOte": true,
+      "contieneTe": true
+    },
+    {
+      "linea": 9,
+      "inicioTe": true,
+      "inicioTerritorial": false,
+      "contieneOte": false,
+      "contieneTe": true
+    },
+    {
+      "linea": 10,
+      "inicioTe": true,
+      "inicioTerritorial": true,
+      "contieneOte": true,
+      "contieneTe": true
+    }
+  ],
+  "talla": [
+    [
+      "tradiciones17",
+      "121",
+      "121",
+      121,
+      16,
+      16
+    ]
+  ],
+  "maika": [
+    [
+      [
+        "ethnology01",
+        "94",
+        "94",
+        94,
+        40,
+        5
+      ]
+    ],
+    [
+      [
+        "ethnology01",
+        "94",
+        "94",
+        94,
+        40,
+        5
+      ]
+    ],
+    [
+      [
+        "ethnology01",
+        "94",
+        "94",
+        94,
+        20,
+        6
+      ]
+    ]
+  ],
+  "concordancia": {
+    "tapamea": 0,
+    "tapa mea": 0,
+    "hokohuki": 0,
+    "hoko huki": 0,
+    "hetu": 5,
+    "hetuu": 0,
+    "ahi": 37,
+    "maika": 13
+  }
+}
