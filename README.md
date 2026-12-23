@@ -2,6 +2,8 @@
 
 **Investigación en curso · Corte documental del 23 de diciembre de 2026**
 
+[Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
+
 ¿Hasta dónde se puede anticipar lo que contiene una inscripción sin conocer de antemano su recitado? Este proyecto compara inscripciones de Rapa Nui, transcripciones numéricas, paralelos entre tablillas y las recitaciones atribuidas a Metoro.
 
 **Resultado central.** En 81 de 83 líneas se identificó el recitado correspondiente entre alternativas. Al intentar producir siete segmentos completos sin recibir las alternativas, se obtuvieron 0 coincidencias exactas en 172 ventanas. Los resultados documentan una relación entre el texto y la recitación. Sigue pendiente demostrar una traducción independiente.
@@ -10,13 +12,140 @@
 |---|---|
 | [Mamari glifo por glifo](mamari/README.md) | Línea Ca7 completa, 43 componentes y [contraste en otras tres tablillas](mamari/especificidad.md) |
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
-| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 48 referencias, fuentes por informe y procedencia de los datos |
+| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 60 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
 | [Bitácora posterior](iteraciones/README.md) | 156 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
 | [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 501 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
+
+## Contexto
+
+¿Podría una tablilla conservar los nombres de quienes ganaron la competencia del *tangata manu*, el hombre pájaro? Empezamos con esa pregunta frente a una imagen. Teníamos una manera de ponerla a prueba. Katherine Routledge había recogido listas de nombres y Paul Horley (2012) había publicado seis de ellas. Si alguna correspondía a la inscripción, el orden y las repeticiones de los nombres podían ayudarnos a reconocerla.
+
+La comparación dejó los nombres sin identificar. De ahí surgió la pregunta que guía el proyecto. **Si ocultamos una parte del texto o de la recitación, ¿qué podemos recuperar a partir de lo que queda?**
+
+1. [Rapa Nui y su historia](#rapa-nui-y-su-historia)
+2. [El rongorongo y la voz de Metoro](#el-rongorongo-y-la-voz-de-metoro)
+3. [Las preguntas abiertas](#las-preguntas-abiertas)
+4. [Las piezas y sus colecciones](#las-piezas-y-sus-colecciones)
+5. [Las propuestas publicadas](#las-propuestas-publicadas)
+6. [Nuestros resultados](#nuestros-resultados)
+7. [Dos aves en Mamari](#dos-aves-en-mamari)
+
+[Referencias en APA 7](docs/BIBLIOGRAFIA.md#referencias) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Uso del repositorio](#uso-del-repositorio)
+
+### Rapa Nui y su historia
+
+Rapa Nui es una isla de la Polinesia oriental y el territorio ancestral del pueblo rapanui. La tradición oral vincula el poblamiento con Hotu Matu’a (Ministerio de Desarrollo Social y Familia, s. f., p. 54). A partir de los estratos más antiguos de Anakena, Hunt y Lipo (2006) propusieron un poblamiento hacia el año 1200 de nuestra era. La cronología es objeto de debate.
+
+Las comunidades de la isla levantaron plataformas ceremoniales llamadas *ahu* y tallaron *moai* que representan a sus ancestros (Centro del Patrimonio Mundial de la UNESCO, s. f.).
+
+Cada año, los clanes competían por obtener el primer huevo de *manutara* en el islote Motu Nui. La competencia decidía quién ostentaría el título de *tangata manu* durante un año, según el [Diccionario de la lengua Rapa Nui](https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/17168/Diccionario_Rapa_Nui.pdf?sequence=1#page=54). Una sucesión anual de titulares podía dejar una lista ordenada de nombres. En la aldea ceremonial de ‘Orongo, en el volcán Rano Kau, también dejaron imágenes del *tangata manu*. El [Museo de Rapa Nui](https://www.museorapanui.gob.cl/multimedia/coleccion-de-lajas-pintadas-de-la-aldea-ceremonial-de-orongo-2) conserva una laja pintada con dos figuras enfrentadas. El parecido con una figura grabada deja abierta la identidad del personaje.
+
+| Momento | Qué ocurrió y por qué importa para las inscripciones |
+|---|---|
+| 1722 | La expedición neerlandesa de Jacob Roggeveen dejó constancia del primer encuentro europeo documentado. La fecha sirve de referencia para preguntar si ya se grababan signos en la isla (Memoria Chilena, s. f.-b). |
+| Década de 1860 | Las expediciones esclavistas hacia Perú, las epidemias y los desplazamientos quebraron la transmisión de conocimientos entre generaciones. En 1877 quedaban 111 habitantes en la isla (Memoria Chilena, s. f.-a). |
+| 1864–1870 | Eugène Eyraud describió tablillas en las casas rapanui en 1864. Entre 1869 y 1870 cuatro piezas pasaron a la colección del obispo de Tahití, Étienne Jaussen. Hoy forman parte de la colección de Roma (Fischer, 1997, cap. 5, y Musée du quai Branly – Jacques Chirac, s. f.). |
+| 1888 | El 9 de septiembre, el ariki Atamu Tekena y Policarpo Toro suscribieron el Acuerdo de Voluntades. La tradición oral recogida en el informe parlamentario recuerda que el ariki entregó el pasto y conservó la tierra, una distinción central para entender la relación con el Estado chileno (Comisión de Constitución, Legislación, Justicia y Reglamento, 2018, apartado I.A). |
+| Desde 2017 | La [Comunidad Indígena Ma’u Henua](https://www.rapanuinationalpark.com/) administra el Parque Nacional Rapa Nui. El patrimonio de la isla forma parte de una cultura viva. El proyecto queda abierto a la revisión de hablantes e investigadores rapanui. |
+
+### El rongorongo y la voz de Metoro
+
+El **rongorongo** es un sistema de signos de Rapa Nui que se conserva principalmente en objetos de madera. Aún carece de un desciframiento aceptado. Sobreviven menos de treinta objetos según el inventario considerado por Ferrara et al. (2024). Hay figuras humanas, aves, peces, plantas, utensilios y formas combinadas. En muchas tablillas, las figuras de un renglón aparecen cabeza abajo respecto del siguiente. Para seguir la lectura propuesta se gira la pieza media vuelta al cambiar de línea. Esta disposición se llama *bustrófedon inverso* (Lastilla et al., 2022).
+
+En Tahití, a comienzos de la década de 1870, el rapanui **Metoro Tau’a Ure** recitó ante Jaussen siguiendo cuatro tablillas, A, B, C y E. Trabajamos con [transcripciones de lo que Jaussen anotó](https://kohaumotu.org/rongorongo_org/metoro/index.html). Entre el objeto y el análisis actual median la interpretación de Metoro, las decisiones de quien tomó notas y la segmentación de los editores (Barthel, 1958, pp. 169–225, y Guy, 1999). Esto importa para medir la independencia de las pruebas. Tenemos cuatro textos y **un mismo recitador**.
+
+**Cómo leer una referencia.** En `Cb10`, la C identifica a Mamari, la b indica la cara y 10 el renglón. En `004.600`, los números identifican formas según un catálogo y el punto indica una unión gráfica. En `W27`, el 27 sitúa un segmento del recitado en nuestra edición. Una forma, un grupo gráfico y una palabra pueden tener límites diferentes. [Ver un renglón con sus grupos](mamari/lineasCb.md).
+
+### Las preguntas abiertas
+
+- **¿Cuándo se empezó a escribir?** Ferrara et al. (2024) fecharon la madera de cuatro tablillas de Roma. La muestra de D, Échancrée, es anterior a 1722. Una madera antigua pudo grabarse mucho después. Falta fechar la incisión para resolver cómo se relaciona el origen del sistema con el contacto europeo.
+- **¿Qué constituye un signo?** Dos perfiles de ave podrían distinguir palabras, variantes de un signo o hábitos del tallador. Si la transcripción los reúne desde el comienzo, se pierde la posibilidad de comprobarlo.
+- **¿Qué se esperaba del lector?** Una figura podría representar una palabra, aportar un sonido o ayudar a recordar una expresión. Estas funciones podrían coexistir. Falta determinar qué relaciones gramaticales se recuperan de las marcas y cuáles dependen de conocer el recitado.
+- **¿Qué contaría como desciframiento?** Buscamos una lectura que anticipe contenido concreto en un pasaje independiente, que permita elegir entre interpretaciones rivales y que pueda contrastarse con evidencia ajena a la usada para proponerla. Dos copias de una fórmula o dos ediciones de una misma voz comparten parte de la evidencia.
+
+### Las piezas y sus colecciones
+
+Las ubicaciones proceden del [catálogo de inscripciones](https://kohaumotu.org/rongorongo_org/corpus/1.html), de Spaelti (s. f.) y de los registros institucionales enlazados. La exhibición pública y los préstamos pueden cambiar. Las letras siguen la convención de Barthel y sus ampliaciones. El proyecto trabaja con fotografías, calcos, modelos y transcripciones de las piezas.
+
+| Piezas | Colección o destino documentado | Para qué las usamos |
+|---|---|---|
+| **A** Tahua, **B** Aruku-Kurenga, **C** Mamari y **D** Échancrée | Archivo de la Congregación de los Sagrados Corazones, Roma, Italia. [Modelos de INSCRIBE](https://www.inscribercproject.com/Rongorongo.php) | A, B y C tienen recitados de Metoro. C contiene el pasaje lunar. D aporta el caso de datación. |
+| **E** Keiti | Destruida en el incendio de la Universidad de Lovaina, Bélgica, en 1914. Quedaron fotografías y una reproducción en yeso (Barthel, 1958). | Cuarto recitado. [Comparación entre B y E](mamari/orden059.md). |
+| **G** Pequeña de Santiago, **H** Grande de Santiago, **I** Bastón de Santiago | Museo Nacional de Historia Natural, Santiago, Chile | G comparte texto con K. H permite comparar las versiones de P y Q. En I investigamos los separadores y el signo 076. |
+| **K** Pequeña de Londres | British Museum, Londres, Reino Unido. [Ficha y paralelos](https://www.kohaumotu.org/Rongorongo/K/index.html) | [Alternancia entre las aves de G y K](iteraciones/hitos.md#r042). |
+| **M** Grande de Viena y **N** Pequeña de Viena | Weltmuseum Wien, Viena, Austria. [Modelos de INSCRIBE](https://www.inscribercproject.com/Rongorongo.php) | En [Nb5](mamari/vienaNb5.md) se conserva parte de la fórmula que comparamos con Mamari. |
+| **P** Grande y **Q** Pequeña de San Petersburgo | Museo de Antropología y Etnografía Pedro el Grande, Kunstkamera, San Petersburgo, Rusia | [Restitución de pasajes dañados junto con H](mamari/restitucion.md). |
+| **R** Atua-Mata-Riri y **S** Grande de Washington | National Museum of Natural History, Smithsonian Institution, Washington D. C., EE. UU. | R es uno de los cuatro testimonios de la [fórmula del ariki y el ave](mamari/cuatroTablillas.md). |
+| **T, U, V y W** Honolulu | Bernice Pauahi Bishop Museum, Honolulu, Hawái, EE. UU. | T interviene en el debate sobre las listas y los cantos de creación. |
+
+<details>
+<summary>Otras siete siglas del catálogo comparativo y precauciones de procedencia</summary>
+
+El [catálogo histórico de piezas](https://kohaumotu.org/rongorongo_org/corpus/1.html) registra **F**, fragmento Chauvet, en la colección Arman de Nueva York, **J y L**, pectorales *rei miro*, en Londres, **O** en Berlín, **X** en el American Museum of Natural History de Nueva York, **Y**, una tabaquera, en París y **Z**, fragmento de Poike, en Santiago. Son atribuciones de catálogo. La custodia actual de F queda por verificar. La inclusión de una pieza en una matriz tampoco resuelve su autenticidad.
+
+Para A–D y M–N seguimos las instituciones que identifica el [proyecto INSCRIBE](https://www.inscribercproject.com/Rongorongo.php) de la Universidad de Bolonia. Esto aclara dos posibles confusiones. Una ficha antigua sitúa D en Tahití y el [anuncio de París de 2024](https://www.quaibranly.fr/es/multimedias/medias-type/Press/medias-action/show/press/le-pret-exceptionnel-de-quatre-tablettes-de-rapa-nui) describe un préstamo de las cuatro piezas de Roma hasta junio de 2025.
+
+</details>
+
+### Las propuestas publicadas
+
+Las investigaciones previas responden a preguntas distintas. Identificar de qué trata un pasaje, segmentarlo y asignarle palabras son logros que requieren evidencias propias.
+
+| Autores | Propuesta o aporte | Qué comprobamos a partir de él |
+|---|---|---|
+| [Barthel (1958)](https://doi.org/10.1515/9783111641256) y [Guy (1999)](https://doi.org/10.3406/jso.1999.2083) | Barthel reunió calcos, un catálogo de formas y las lecturas de Metoro. Guy examinó los límites de usar ese testimonio para descifrar. | Medimos por separado el reconocimiento de una recitación y la recuperación de sus palabras. |
+| [Guy (1990)](https://doi.org/10.3406/jso.1990.2882), [Horley (2011)](https://doi.org/10.4000/jso.6314) y [K. Pozdniakov (2011)](https://doi.org/10.4000/jso.6371) | Guy y Horley estudiaron el calendario lunar de Mamari. Pozdniakov investigó estructuras semejantes en Keiti. | Contamos qué cierres de Mamari respetan un cambio de orientación, incluido uno grabado en el canto de la madera. |
+| [Horley (2012)](https://hdl.handle.net/10524/64987) y [Davletshin (2012a)](https://doi.org/10.4000/jso.6658) | Horley publicó las listas de Routledge. Davletshin exploró la identificación de nombres en las inscripciones. | Pusimos a prueba una posible correspondencia entre esas listas y secuencias de signos. |
+| [Fischer (1997)](https://doi.org/10.1093/oso/9780198237105.001.0001) y [Gregorio de Souza (2025)](https://doi.org/10.1093/llc/fqaf101) | Fischer propuso fórmulas de procreación. Gregorio de Souza reexaminó I, Gv y T y planteó que nombres, genealogías y cosmogonías pueden coexistir. | Estudiamos dónde se puede anticipar 076 antes de asignarle una función o decidir el género del texto. |
+| [Pozdniakov y Pozdniakov (2006)](https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf), [Davletshin (2017)](https://doi.org/10.15286/jps.126.1.61-92) y [Valério (2024)](https://doi.org/10.1093/oso/9780198908746.003.0011) | Los primeros compararon distribuciones de signos y lengua. Davletshin estudió variantes gráficas. Valério propone que se combinaban palabras y sonidos y se omitían muchas palabras gramaticales. | Comparamos cuánto cambia la predicción al conservar variantes y al exigir que se recupere también la gramática. |
+
+### Nuestros resultados
+
+La primera etapa reunió y comparó listas, ensayó claves fonéticas y buscó regularidades en los signos. La [auditoría](iteraciones/hitos.md#r001) de las [primeras 90 versiones](iteraciones/historico.md) llevó a separar las predicciones gráficas de las propuestas de significado. Después contrastamos esas propuestas con variantes, pasajes reservados y fotografías. Los códigos R identifican [hitos de esa investigación](iteraciones/README.md), incluidas sus correcciones.
+
+**Reconocer un recitado y reconstruirlo son tareas distintas.** En cada ronda de la prueba de reconocimiento se reservó una tablilla y se trabajó con las otras tres. Las opciones pertenecían a la tablilla reservada.
+
+| Qué pedimos recuperar | Resultado registrado | Alcance |
+|---|---|---|
+| [Elegir el recitado correspondiente a cada línea](iteraciones/hitos.md#r004) | **81 de 83**. Tahua 16/16, Aruku-Kurenga 22/22, Mamari 27/28 y Keiti 16/17. | El vocabulario permite distinguir líneas entre opciones. Con solo palabras funcionales se acertaron 14 de 83. |
+| [Predecir una palabra en cada uno de siete segmentos consecutivos](iteraciones/hitos.md#r005) | **3 de 172** ventanas recuperaron las siete palabras en orden. | Una palabra acertada puede ser solo una parte de lo que Metoro dijo en ese segmento. |
+| [Producir los siete segmentos completos sin opciones](iteraciones/hitos.md#r005) | **0 de 172** coincidencias exactas. | Todavía carecemos de una lectura que reproduzca la expresión completa de forma fiable. |
+
+La longitud de siete segmentos se eligió después de explorar varias posibilidades. Los resultados son retrospectivos. Un acierto indica coincidencia con lo que se registró de Metoro, cuya fidelidad al texto original sigue abierta.
+
+**Qué más aprendimos y qué tuvimos que corregir**
+
+- **Nombres y listas.** Ordenamos 176 referencias de manuscritos en 97 filas. La comparación de las seis listas con G, K y E dejó sin identificar a los posibles ganadores. Tampoco se sostuvo la lectura fonética inicial de 205 como *ka* ([V1–V5](iteraciones/historico.md)).
+- **Posiciones predecibles.** En la concordancia del Bastón, cuando un separador va seguido de un grupo de dos componentes unidos, el segundo es 076 en los 67 casos legibles. Sigue abierta su función. La lectura propuesta como partícula *ko* falló en otros pasajes ([R010](iteraciones/hitos.md#r010) y [R033](iteraciones/hitos.md#r033)).
+- **Cuatro entradas entre dos fórmulas.** En H y P, la posición y la distancia entre repeticiones permiten emparejar cuatro entradas interiores. La forma corta aparece en ambos extremos. Todavía desconocemos qué enumeran. En dos pasajes el 144 de la matriz corresponde al 59f de Barthel, un detalle decisivo al buscar la lectura *haú* ([R019–R021](iteraciones/hitos.md#r019)).
+- **Figuras compuestas.** Al retirar las series que motivaron la hipótesis, ninguno de los 24 contextos simétricos restantes tenía 209 en el centro. Abandonamos la regla que lo trataba como conector general entre animales. En otro caso, conservar la variante 009a permitió advertir un trazo interno que se había dado por ausente ([R024](iteraciones/hitos.md#r024) y [R031](iteraciones/hitos.md#r031)).
+- **Gramática y recitación.** Al elegir entre dos órdenes, las palabras dieron entre 60,6 y 60,9 % de aciertos. Para distinguir inicios gramaticales con la misma palabra, el resultado quedó entre 50,8 y 51,4 %, cerca del 50 % esperable por azar. La prueba mide capacidad de predicción. Sigue sin conocerse qué proporción de la gramática estaba escrita ([R034](iteraciones/hitos.md#r034)).
+- **El calendario de Mamari.** Al incorporar la excepción del canto documentada por Horley, siete de ocho cierres concuerdan con el cambio de orientación de los peces. El mejor de nueve cortes cae después del cuarto cierre. Eso acota la transición en Ca7 y permite ver por qué contar solo la superficie principal daba un patrón perfecto ([R060](mamari/canto.md)).
+- **Una fórmula en cuatro piezas sin recitado.** Los pasajes de B y E permiten localizar variantes de `004 522 700 600 059` en G, K, H y R. En K aparece 400 en lugar de 600. Proponemos tres referencias posibles, *ariki* (jefe), pescado o alimento y ave. La idea de alimentar al jefe tiene un antecedente en Barthel. El verbo y el vuelo quedan sin restituir en las cuatro piezas ([R110](mamari/cuatroTablillas.md) y [R111](mamari/verboFormula.md)).
+
+### Dos aves en Mamari
+
+En la cara b de una misma tablilla cambia el perfil del ave. También se invierte el orden de dos componentes vecinos. Podemos comparar lo que cambia en la madera con lo que cambia en las palabras que Jaussen anotó.
+
+| [Cb10 · grupos 19–21](mamari/Cb10.png) | [Cb12 · grupos 12–14](mamari/Cb12.png) |
+|---|---|
+| [![Detalle del extremo de Cb10 en sentido de lectura](mamari/Cb10-detalle.png)](mamari/Cb10-detalle.png) | [![Detalle del centro de Cb12 en sentido de lectura](mamari/Cb12-detalle.png)](mamari/Cb12-detalle.png) |
+| `004.600` **`003.040`** `003.050` | `004.400` **`040.003`** `003.050` |
+| *manu rere* → **kihikihi → marama** | *manu rere* → **marama → kihikihi** |
+
+*Selección de palabras en orden, con una repetición adicional de kihikihi en Cb12. [Fotografía publicada en 1935, autor desconocido](mamari/fuenteCb.md) · [Recortes girados 180°](mamari/fotoCb.md) · [Licencia CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [Reconstrucción de ambos renglones](mamari/lineasCb.md).*
+
+**El antecedente.** [Inui (2014, fig. 5, p. 36)](https://kodaimoji.chowder.jp/pdf/pdf11/inui142.pdf#page=20) ya mostró los dos perfiles y rotuló ambos como 600. Usamos la distinción 600/400 de la [edición de la Comisión Rongorongo](https://kohaumotu.org/rongorongo_org/translit/mamari.html). Sigue abierta la posibilidad de que sean variantes de un mismo signo.
+
+**Nuestro contraste.** Cotejamos la fotografía, el [relieve en 3D](mamari/relieveCb.md) y las dos líneas. La expresión *manu rere* («ave en vuelo») se conserva con ambos perfiles. En cambio, cuando se invierten 003 y 040 también se invierte el orden de *kihikihi* y *marama*. Es una correspondencia local. En [Br2](mamari/marcoBr2.md) solo dos de cuatro repeticiones incluyen *rere*. La sola presencia de 600 resulta insuficiente para predecir «volar».
+
+**Una predicción pendiente y otra fallida.** [Viena Nb5](mamari/vienaNb5.md) combina `004.600` con `040.003`. El deterioro impide confirmar si seguía `003.050`. En [Mamari Ca8](mamari/bloqueCa8.md) sí se pudo comprobar la predicción de orden. Esperábamos *kihikihi* en tercer lugar y apareció en segundo. Por eso conservamos el paralelo entre Cb10 y Cb12 y dejamos abierta la lectura de otros pasajes.
+
+[Volver al índice de contexto](#contexto) · [Tesis y criterios de validación](docs/TESIS.md) · [Correcciones y preguntas pendientes](docs/CONTINUIDAD.md)
 
 ## Catorce puntos de entrada
 
@@ -39,4 +168,4 @@
 
 Para consultar los resultados basta con seguir los enlaces de Markdown. Para abrir los HTML interactivos, descargar el repositorio y abrir los archivos de `informes/` en un navegador. Ejecutar `node verificar.js` desde la raíz para revisar las referencias y los archivos incluidos.
 
-Este repositorio es una reconstrucción documental asistida por IA. Los commits de importación agrupan trabajo anterior. Las fechas de la bitácora corresponden al registro de investigación. El inventario distingue los archivos incluidos de los citados. No se incluyen conversaciones privadas, facsímiles completos ni paquetes históricos sin revisar. El contenido permanece sujeto a revisión académica y al cotejo con las fuentes y el conocimiento de la comunidad rapanui.
+Este repositorio es una reconstrucción documental asistida por IA. Los commits de importación agrupan trabajo anterior. Las fechas de la bitácora corresponden al registro de investigación. El inventario distingue los archivos incluidos de los citados. Se incluyen reproducciones fotográficas con sus fuentes y condiciones de uso. Se mantienen fuera del repositorio las conversaciones privadas y los paquetes históricos sin revisar. El contenido permanece sujeto a revisión académica y al cotejo con las fuentes y el conocimiento de la comunidad rapanui.

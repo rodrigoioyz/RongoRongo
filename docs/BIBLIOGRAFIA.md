@@ -19,7 +19,13 @@ Barthel, T. S. (1958). *Grundlagen zur Entzifferung der Osterinselschrift*. Cram
 
 Biblioteca Nacional de Chile. (s. f.). *Contar en Rapa Nui*. Chile para Niños. https://www.chileparaninos.gob.cl/639/w3-article-321162.html
 
+Centro del Patrimonio Mundial de la UNESCO. (s. f.). *Parque Nacional Rapa Nui*. https://whc.unesco.org/es/list/715/
+
 Churchill, W. (1912). *Easter Island: The Rapanui speech and the peopling of southeast Polynesia*. Carnegie Institution of Washington. https://archive.org/details/easterislandrapa00churrich
+
+Comisión de Constitución, Legislación, Justicia y Reglamento. (2018). *Informe de la Comisión de Constitución, Legislación, Justicia y Reglamento recaído en los proyectos de reforma constitucional que modifican la Carta Fundamental para sustituir la denominación del territorio especial de Isla de Pascua por la de Rapa Nui* (Boletines 10.685-07 y 10.692-07, apartado I.A). Cámara de Diputados de Chile. https://www.bcn.cl/laborparlamentaria/documento?id=685435
+
+Comunidad Indígena Ma’u Henua. (s. f.). *Parque Nacional Rapa Nui*. Recuperado el 23 de diciembre de 2026, de https://www.rapanuinationalpark.com/
 
 Davletshin, A. (2012a). Name in the Kohau Rongorongo script (Easter Island). *Journal de la Société des Océanistes, 134*, 95–110. https://doi.org/10.4000/jso.6658
 
@@ -34,6 +40,8 @@ Englert, S. (1993). *La tierra de Hotu Matu’a: Historia y etnología de la Isl
 ERC INSCRIBE Project. (s. f.). *Rongorongo, Easter Island, Pacific* [Visor interactivo de modelos tridimensionales]. Universidad de Bolonia. https://www.inscribercproject.com/Rongorongo.php
 
 Fedorova, I. K. (1966). Areoi na ostrove Paskhi (po materialam rapanuiskogo fol’klora) [Los areoi en la isla de Pascua según materiales del folclore rapanui]. *Sovetskaia etnografiia*, (4), 66–82. https://eo.iea.ras.ru/wp-content/uploads/1966/04/eoarchive_1966_4_066_fedorova.pdf
+
+Ferrara, S., Tassoni, L., Kromer, B., Wacker, L., Friedrich, M., Tonini, F., Lastilla, L., Ravanelli, R., & Talamo, S. (2024). The invention of writing on Rapa Nui (Easter Island). New radiocarbon dates on the Rongorongo script. *Scientific Reports, 14*, artículo 2794. https://doi.org/10.1038/s41598-024-53063-7
 
 Fischer, S. R. (1997). *Rongorongo: The Easter Island script. History, traditions, texts*. Oxford University Press. https://doi.org/10.1093/oso/9780198237105.001.0001
 
@@ -57,6 +65,8 @@ Horley, P. (2013). The large rongorongo tablet from the collections of the Smith
 
 Horley, P. (2021). *Rongorongo: Inscribed objects from Rapa Nui*. Rapanui Press. https://books.google.com/books/about/Rongorongo.html?id=YOmKzwEACAAJ
 
+Hunt, T. L., & Lipo, C. P. (2006). Late colonization of Easter Island. *Science, 311*(5767), 1603–1606. https://doi.org/10.1126/science.1121879
+
 Inui, Y. (2014). ロンゴロンゴ記号とインダス文字に関連はあるか [Statistical analyses of the relationship between the Indus script and Rongorongo sign]. *Kotonoha, 142*, 17–38. https://kodaimoji.chowder.jp/pdf/pdf11/inui142.pdf
 
 Kieviet, P. (2017). *A grammar of Rapa Nui*. Language Science Press. https://doi.org/10.5281/zenodo.235525
@@ -65,9 +75,15 @@ Korovina, E. (2026). A computational evaluation of syllabic hypotheses for Rongo
 
 Lastilla, L., Ravanelli, R., Valério, M., & Ferrara, S. (2019). 3D modelling of the Mamari tablet from the Rongorongo corpus: Acquisition, processing issues, and outcomes. *The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, XLII-2/W18*, 85–89. https://doi.org/10.5194/isprs-archives-XLII-2-W18-85-2019
 
+Lastilla, L., Ravanelli, R., Valério, M., & Ferrara, S. (2022). Modelling the Rongorongo tablets: A new transcription of the Échancrée tablet and the foundation for decipherment attempts. *Digital Scholarship in the Humanities, 37*(2), 497–516. https://doi.org/10.1093/llc/fqab045
+
 Melka, T. S., & Altmann, G. (2014). Script complexity: A case study. *Glottometrics, 28*, 56–74. https://glottometrics.iqla.org/wp-content/uploads/2021/06/g28zeit.pdf#page=59
 
 Melka, T. S., & Schoch, R. M. (2021). The quest for information retrieval: An inscribed relic from ancient Rapa Nui (Easter Island) – Part II. *Asian and African Studies, 30*(2), 405–450. https://www.sav.sk/journals/uploads/1129125106_Melka_KOR3.pdf
+
+Memoria Chilena. (s. f.-a). *Expediciones esclavistas*. Biblioteca Nacional de Chile. https://www.memoriachilena.gob.cl/602/w3-article-96631.html
+
+Memoria Chilena. (s. f.-b). *Navegantes holandeses en Chile*. Biblioteca Nacional de Chile. https://www.memoriachilena.gob.cl/602/w3-article-729.html
 
 *Metoro’s readings* [Transcripción digital del registro de Jaussen]. (s. f.). The Rongorongo of Easter Island. Recuperado el 23 de diciembre de 2026, de https://kohaumotu.org/rongorongo_org/metoro/index.html
 
@@ -76,6 +92,12 @@ Ministerio de Desarrollo Social y Familia. (s. f.). *Diccionario de la lengua Ra
 Ministerio de Educación de Chile. (s. f.). *Programa de estudio de cuarto año básico: Sector lengua indígena Rapa Nui*. https://peib.mineduc.cl/wp-content/uploads/2016/04/prog-4to-Rapa-Nui.pdf
 
 *MoeVarua Rapa Nui* (N.º 99). (2016, mayo). https://moevarua.com/wp-content/uploads/2022/09/Revista-moeVarua-Mayo-2016.pdf
+
+Musée du quai Branly – Jacques Chirac. (s. f.). *Trésors de Rapa Nui (l’île de Pâques)* [Historia de las colecciones]. https://www.quaibranly.fr/fr/collections/vie-des-collections/actualites/nouvelles-vitrines/tresors-de-rapa-nui-lile-de-paques-a-decouvrir-au-musee
+
+Musée du quai Branly – Jacques Chirac. (2024, diciembre). *Le prêt exceptionnel de quatre tablettes de Rapa Nui* [Comunicado de prensa]. https://www.quaibranly.fr/es/multimedias/medias-type/Press/medias-action/show/press/le-pret-exceptionnel-de-quatre-tablettes-de-rapa-nui
+
+Museo de Rapa Nui. (s. f.). *Colección de lajas pintadas de la aldea ceremonial de Orongo* [Fotografía y ficha de colección]. https://www.museorapanui.gob.cl/multimedia/coleccion-de-lajas-pintadas-de-la-aldea-ceremonial-de-orongo-2
 
 Museo del Trocadero. (1935). *Rongorongo B-r Aruku-Kurenga* [Fotografía reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_B-r_Aruku-Kurenga.jpg
 
@@ -90,6 +112,8 @@ Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui scri
 Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 1979.206.1527]. The Metropolitan Museum of Art. https://www.metmuseum.org/art/collection/search/313716
 
 *Rongorongo C-b Mamari* [Fotografía de autor desconocido reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_C-b_Mamari.jpg
+
+*Rongorongo corpus* [Catálogo de piezas y colecciones]. (s. f.). The Rongorongo of Easter Island. Recuperado el 23 de diciembre de 2026, de https://kohaumotu.org/rongorongo_org/corpus/1.html
 
 *Rongorongo N-b Small Vienna* [Fotografía en formato JPEG, autor desconocido]. (s. f.). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_N-b_Small_Vienna.jpg
 

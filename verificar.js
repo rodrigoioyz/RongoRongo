@@ -40,9 +40,14 @@ for(const f of ['README.md',...['docs','iteraciones','experimentos','mamari'].fl
   for(const [,url] of read(f).matchAll(/\]\(([^)\s]+)\)/g)){
     if(/^https?:/.test(url)) continue
     const [file,id]=url.split('#')
-    const target=path.join(path.dirname(f),file)
+    const target=file ? path.join(path.dirname(f),file) : f
     assert.ok(fs.existsSync(target),url)
-    if(id) assert.ok(read(target).includes('## '+id.toUpperCase()+'\n'),url)
+    if(id) {
+      // Los enlaces internos usan encabezados sencillos y únicos, sin puntuación.
+      const anchors=[...read(target).matchAll(/^#{1,6} +([\p{L}\d ]+) *$/gmu)]
+        .map(m=>m[1].trim().toLowerCase().replace(/ +/g,'-'))
+      assert.equal(anchors.filter(a=>a===id).length,1,f+' → '+url)
+    }
     links++
   }
 }
