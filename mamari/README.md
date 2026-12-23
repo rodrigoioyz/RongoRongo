@@ -2,6 +2,12 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R066
+
+**Qué se puede reconstruir.** Al comparar H, P y Q se conserva 592 después de tres figuras diferentes. En P los dibujos muestran una curva que la matriz D1 deja sin identificar. La comparación con H y Q no permite decidir entre 078 y 079. En Bv3 falla una predicción sobre la curva que sigue a 300. En Mamari sigue abierta la interpretación de 008.078.
+
+[R061 · Protocolo](protocoloBE.md) · [R062 · B y E](cotejoBE.md) · [R063 · Compuestos](moldes.md) · [R064 · H, P y Q](contexto592.md) · [R065 · Once posiciones](restitucion.md) · [R066 · Contraejemplo](final300.md)
+
 ## R060
 
 **Actualización sobre 078 y 711.** El orden 008 · 078 · 711 de los siete cierres de las matrices tiene una excepción física en el canto descrito por Horley (2009, 2011). Allí la curva sigue al pez. Al incorporar el octavo cierre, la orientación del pez concuerda en siete de ocho casos con una transición en G21–24 de Ca7. La curva puede aparecer también sin estrella ni pez. Su lectura sigue abierta.

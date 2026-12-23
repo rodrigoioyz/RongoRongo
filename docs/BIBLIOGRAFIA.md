@@ -55,6 +55,8 @@ Horley, P. (2012). Name lists connected with the birdman cult of Easter Island i
 
 Horley, P. (2013). The large rongorongo tablet from the collections of the Smithsonian Institution, Washington, D.C. *Rapa Nui Journal, 27*(1), 37–61.
 
+Horley, P. (2021). *Rongorongo: Inscribed objects from Rapa Nui*. Rapanui Press. https://books.google.com/books/about/Rongorongo.html?id=YOmKzwEACAAJ
+
 Kieviet, P. (2017). *A grammar of Rapa Nui*. Language Science Press. https://doi.org/10.5281/zenodo.235525
 
 Korovina, E. (2026). A computational evaluation of syllabic hypotheses for Rongorongo: Evidence from N-gram analysis. En R. Sprugnoli & M. Passarotti (Eds.), *Proceedings of the Fourth Workshop on Language Technologies for Historical and Ancient Languages (LT4HALA 2026) @ LREC 2026* (pp. 177–183). European Language Resources Association. https://doi.org/10.63317/2os436inpm37
@@ -122,6 +124,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R045 · Viento](../informes/Viento_lluvia_y_oleaje.html) | Barthel, 1958; Englert, 1993; Rongorongo Research Platform, s. f.; Spaelti, s. f. |
 | [R047–R055 · Mamari](../mamari/README.md) | Barthel, 1958, pp. 61, 206–207; Gregorio de Souza, 2023; Guy, 1990; Horley, 2009, fig. 3; Horley, 2011; Scheuermann, 2024, XXII; Valério, 2024, tablas 10.1 y 10.2. |
 | [R056–R060 · Curva y orientación](../mamari/canto.md) | Barthel, 1958; Fischer, 1997; Guy, 1990; Horley, 2009, fig. 3; Horley, 2011; Museo del Trocadero, s. f.; Spaelti, s. f.; Valério, 2024, fig. 10.8. |
+| [R061–R066 · Curvas y restituciones](../mamari/restitucion.md) | Barthel, 1958, y Fischer, 1997, según Spaelti, s. f. · Horley, 2021, como se citó en Valério, 2024, fig. 10.8 · Gregorio de Souza, 2023 · Rongorongo Research Platform, s. f. |
 
 ## Ediciones digitales y pasajes
 
@@ -141,5 +144,6 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 - **R021–R046.** Los [programas y los informes](../experimentos/README.md) se incluyen en el repositorio. R046 combina el material de R045 con antecedentes del informe de transferencia.
 - **R047–R055.** Los [análisis de Mamari](../mamari/README.md) reutilizan las matrices de R045 y los resultados históricos de R006. Las listas de Thomson, Métraux y Englert se comparan en Valério (2024, tabla 10.1). El recitado se coteja con Scheuermann (2024, XXII).
 - **R056–R060.** Se cotejaron los dibujos de [A](https://kohaumotu.org/Rongorongo_new/views/comp.php?item=A) y [C](https://kohaumotu.org/Rongorongo_new/views/comp.php?item=C) en el archivo de Spaelti (s. f.) y la fotografía histórica del centro de Tahua b. El dato del canto y la hipótesis de corrección se atribuyen a Horley (2009, 2011). El cotejo de códigos, el barrido de cortes y la prueba de exclusión corresponden al proyecto.
+- **R061–R066.** Los dibujos de Horley (2021) se examinaron a través de Valério (2024, fig. 10.8). La referencia del libro se verificó en su ficha bibliográfica. La identificación de 008.078 con *huero* es una conjetura de Valério. Las pruebas de sustitución, las ventanas de once posiciones y el contraste con Bv3 son análisis del proyecto. Los enlaces a los dibujos de B, E, H, P y Q se incluyen en [R062](../mamari/cotejoBE.md), [R064](../mamari/contexto592.md) y [R066](../mamari/final300.md).
 
 El [inventario](../datos/inventario.json) indica el alcance de revisión del registro original y la ruta de las copias incluidas. Una ruta nula significa que solo se cita el archivo. Los enlaces externos identifican fuentes y ediciones y pueden cambiar de disponibilidad. Las conclusiones de esta investigación son responsabilidad del proyecto.

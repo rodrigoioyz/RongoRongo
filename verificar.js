@@ -71,3 +71,11 @@ const canto = require('./mamari/canto.json')
 assert.equal(canto.rows.length,8)
 assert.deepEqual(canto.all.filter(t=>t.hits===7),[{cutAfter:'IV',hits:7,errors:['II']}])
 assert.equal(canto.omitOne.filter(t=>t.cutAfter.length===1).length,6)
+
+// R063–R066. Comprobar que los resultados publicados se pueden regenerar.
+for (const nombre of ['moldes','contexto592','restitucion','final300']) {
+  const archivo = 'mamari/' + nombre
+  const salida = require('node:child_process').execFileSync(process.execPath, [require.resolve('./' + archivo + '.js')])
+  assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
+}
+console.log('R063–R066 reproducidos')

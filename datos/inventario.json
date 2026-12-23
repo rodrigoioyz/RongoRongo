@@ -1671,5 +1671,103 @@
     "version": null,
     "revision": "Mamari · R060",
     "ruta": "mamari/canto.json"
+  },
+  {
+    "name": "protocoloBE.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R061",
+    "ruta": "mamari/protocoloBE.md"
+  },
+  {
+    "name": "cotejoBE.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R062",
+    "ruta": "mamari/cotejoBE.md"
+  },
+  {
+    "name": "moldes.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R063",
+    "ruta": "mamari/moldes.md"
+  },
+  {
+    "name": "moldes.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R063",
+    "ruta": "mamari/moldes.js"
+  },
+  {
+    "name": "moldes.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R063",
+    "ruta": "mamari/moldes.json"
+  },
+  {
+    "name": "contexto592.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R064",
+    "ruta": "mamari/contexto592.md"
+  },
+  {
+    "name": "contexto592.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R064",
+    "ruta": "mamari/contexto592.js"
+  },
+  {
+    "name": "contexto592.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R064",
+    "ruta": "mamari/contexto592.json"
+  },
+  {
+    "name": "restitucion.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R065",
+    "ruta": "mamari/restitucion.md"
+  },
+  {
+    "name": "restitucion.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R065",
+    "ruta": "mamari/restitucion.js"
+  },
+  {
+    "name": "restitucion.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R065",
+    "ruta": "mamari/restitucion.json"
+  },
+  {
+    "name": "final300.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R066",
+    "ruta": "mamari/final300.md"
+  },
+  {
+    "name": "final300.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R066",
+    "ruta": "mamari/final300.js"
+  },
+  {
+    "name": "final300.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R066",
+    "ruta": "mamari/final300.json"
   }
 ]

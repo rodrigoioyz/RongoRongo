@@ -30,9 +30,9 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
-### Contrastar las segmentaciones de B y E
+### Distinguir el dibujo de la clasificación editorial
 
-[R058](../mamari/calcos078.md) comparó los dibujos de Aa8, Ab1, Ab7, Ca6–8 y Cb11, y una foto histórica para Ab1 y Ab7. [R059](../mamari/alternancia.md) descartó la predicción exacta de 077 con 275 o 376 en ambos pasajes. Falta cotejar las líneas de la figura 10.8 de Valério (2024) con las imágenes de Bv11 y Ev8 sin asumir que las etiquetas son equivalentes. No repetir la proximidad de rima ni fusionar en bloque 077, 078 y 079. El canto se cuenta por separado en [R060](../mamari/canto.md).
+[R062](../mamari/cotejoBE.md) completó el cotejo de B y E. [R063](../mamari/moldes.md) y [R064](../mamari/contexto592.md) localizaron un único paralelo con base 592. [R065](../mamari/restitucion.md) ya midió las restituciones por acuerdo y [R066](../mamari/final300.md) contrastó 300 y 304 fuera del trío. No repetir esos recuentos. El siguiente dato útil es una fotografía de detalle con procedencia documentada de Pr2, Hr2, Qr2 o Bv3. Clasificar por separado la unión al brazo, el número de retornos y el contorno sin mostrar los números. Conservar las discrepancias entre originales y dibujos. La reutilización de una matriz o de un mismo dibujo no agrega testimonios.
 
 ### Distinguir 016 y 017
 

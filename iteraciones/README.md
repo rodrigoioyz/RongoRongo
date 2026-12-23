@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 60 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 150 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 66 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 156 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -66,3 +66,9 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R058](hitos.md#r058) | Tahua y Mamari | ¿Qué cambia al comparar los dibujos? | Cotejo |
 | [R059](hitos.md#r059) | 077 y 078 | ¿Se conserva la alternancia fuera de A? | Predicción fallida |
 | [R060](hitos.md#r060) | Canto de Mamari | ¿Dónde cambia la orientación al incluir el cierre del canto? | Análisis de sensibilidad |
+| [R061](hitos.md#r061) | Curvas en B y E | ¿Qué equivalencias se pueden ensayar fuera del calendario? | Protocolo |
+| [R062](hitos.md#r062) | Dibujos de B y E | ¿Basta renumerar el apéndice de las figuras sentadas? | Cotejo |
+| [R063](hitos.md#r063) | Alternancia en compuestos | ¿Se repite una misma sustitución con bases diferentes? | Evidencia insuficiente |
+| [R064](hitos.md#r064) | Entorno de 592 | ¿Se mantienen los cuatro vecinos de Q en H? | Predicción fallida |
+| [R065](hitos.md#r065) | Restitución en H, P y Q | ¿Dos testimonios iguales permiten completar el tercero? | Control retrospectivo |
+| [R066](hitos.md#r066) | Finales con 300 y 304 | ¿Permite la figura anticipar el tipo de curva? | Contraejemplo |

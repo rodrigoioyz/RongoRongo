@@ -663,3 +663,69 @@ Con la excepción documentada por Horley, el mejor de nueve cortes queda tras IV
 **Decisión.** Acotar la transición a Ca7 G21–24 en D1. La observación no resuelve si el nombre Motohi corresponde a 143 o a 152.
 
 [canto.md](../mamari/canto.md) · [canto.js](../mamari/canto.js) · [canto.json](../mamari/canto.json)
+
+## R061
+
+**Curvas en B y E · ¿Qué equivalencias se pueden ensayar fuera del calendario?**
+2026-12-22 · Protocolo
+
+Se fijaron los criterios de dibujo, posición y transferencia antes del cotejo.
+
+**Decisión.** Exigir dos bases distintas y controlar las sustituciones por terceros signos.
+
+[protocoloBE.md](../mamari/protocoloBE.md)
+
+## R062
+
+**Dibujos de B y E · ¿Basta renumerar el apéndice de las figuras sentadas?**
+2026-12-22 · Cotejo
+
+En B aparece dos veces junto a la espalda. En E queda junto a la mano y difiere la segmentación.
+
+**Decisión.** Conservar las formas y atribuir la hipótesis de lectura a Valério (2024).
+
+[cotejoBE.md](../mamari/cotejoBE.md)
+
+## R063
+
+**Alternancia en compuestos · ¿Se repite una misma sustitución con bases diferentes?**
+2026-12-22 · Evidencia insuficiente
+
+Al retirar A, B, C y E solo queda la base 592 con 079 en H y 078 en Q.
+
+**Decisión.** Mantener separados los tres códigos y contrastar el entorno de la base.
+
+[moldes.md](../mamari/moldes.md) · [moldes.js](../mamari/moldes.js) · [moldes.json](../mamari/moldes.json)
+
+## R064
+
+**Entorno de 592 · ¿Se mantienen los cuatro vecinos de Q en H?**
+2026-12-22 · Predicción fallida
+
+Solo se conservan 062 y 074. Las figuras anteriores a 592 son 309 en H, 349 en P y 209 en Q.
+
+**Decisión.** Tratar las tres versiones como un pasaje. Conservar el cero de P en D1 pese al dibujo de la curva.
+
+[contexto592.md](../mamari/contexto592.md) · [contexto592.js](../mamari/contexto592.js) · [contexto592.json](../mamari/contexto592.json)
+
+## R065
+
+**Restitución en H, P y Q · ¿Dos testimonios iguales permiten completar el tercero?**
+2026-12-22 · Control retrospectivo
+
+022 001 062 localiza solo las tres versiones. Fuera de esas columnas la regla acierta 6/9 veces en D1 y 9/13 en D2 cuando emite una predicción.
+
+**Decisión.** Proponer 721 para el cero de Q como conjetura y abstenerse ante el de P.
+
+[restitucion.md](../mamari/restitucion.md) · [restitucion.js](../mamari/restitucion.js) · [restitucion.json](../mamari/restitucion.json)
+
+## R066
+
+**Finales con 300 y 304 · ¿Permite la figura anticipar el tipo de curva?**
+2026-12-22 · Contraejemplo
+
+En Bv3 figura 300.079 donde la regla exige 300.077. Fuera de H, P y Q faltan pares con 304.
+
+**Decisión.** Descartar la regla estricta para 300. La propuesta para 304 sigue sin validación externa.
+
+[final300.md](../mamari/final300.md) · [final300.js](../mamari/final300.js) · [final300.json](../mamari/final300.json)

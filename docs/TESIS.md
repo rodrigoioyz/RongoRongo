@@ -29,6 +29,7 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 | R047–R055 | ¿Qué comunica una línea completa de Mamari? | El orden lunar es reconstruible de manera condicional. Tres asociaciones con el recitado se sostienen fuera de la pieza. |
 | R056–R060 | ¿Qué identifica la transición en Mamari? | La orientación del pez cambia entre los cierres IV y V. Una incisión en el canto contradice la regla estricta. |
+| R061–R066 | ¿Puede anticiparse una curva a partir de la figura? | Las versiones de H, P y Q permiten ubicar la curva junto a 592. El final 300.077 no se generaliza a Bv3. |
 
 ## 3. Material y método
 
@@ -73,6 +74,14 @@ El [contraste R054](../mamari/especificidad.md) retira toda Mamari. En 55 línea
 El [cotejo de 078](../mamari/calcos078.md) separa tres rasgos que se confunden al normalizar el texto. La curva se mantiene en los tres cierres de Ca7, la unión a la estrella varía y el pez cambia de orientación. Los contraejemplos de Tahua y Cb11 impiden definir el código 078 como enlace exclusivo de 008 y 711. La identificación de los compuestos de Bv11 y Ev8 en Valério (2024, fig. 10.8) no coincide literalmente con las matrices. No se fusionan 077, 078 y 079.
 
 Horley (2009, 2011) documenta un cierre con posición de la curva y dirección del pez excepcionales. Al incorporarlo, [R060](../mamari/canto.md) obtiene un máximo único de siete concordancias sobre ocho tras el cierre IV. La localización coincide con el intervalo G21–24 de Ca7 en D1. Este resultado acota una transición de la serie. No selecciona el nombre de una noche dentro del intervalo, ni demuestra que el texto contenga una instrucción de pesca.
+
+### Qué se recupera al comparar tres versiones
+
+El [cotejo de B y E](../mamari/cotejoBE.md) permite reconocer un motivo compuesto. Su segmentación cambia entre ediciones. Fuera de A, B, C y E, solo [una base](../mamari/moldes.md) presenta dos números de curva en igual posición. En [H, P y Q](../mamari/contexto592.md), 309, 349 y 209 preceden respectivamente a 592. El resto del pasaje también varía. Estos datos no permiten atribuir el cambio de significado a una parte de la figura.
+
+El [ensayo de restitución](../mamari/restitucion.md) permite distinguir dos casos que D1 registra como cero. En Q se puede conjeturar 721 por acuerdo de H y P. En P se puede situar un apéndice gráfico por comparación, pero H y Q difieren en el número. Aun cuando hay acuerdo, dos testigos pueden inducir a corregir erróneamente el tercero. Fuera del trío, [Bv3](../mamari/final300.md) da 300.079 donde la regla propuesta a partir de H y Q exigía 300.077.
+
+Para Mamari se mantiene abierta la propuesta de Valério (2024) de leer 008.078 como *huero*, asociada a la luz. La comparación no la valida de forma independiente. Por otra parte, el propio Valério (2024, nota 5) considera incierta la identificación del cierre del canto. Deben conservarse los dos escenarios de R060.
 
 ## 5. Tres modelos de escritura
 
