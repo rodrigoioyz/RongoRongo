@@ -1,0 +1,318 @@
+[
+  [
+    {
+      "held": "A",
+      "nTrain": 17,
+      "nTest": 7,
+      "testLines": 6,
+      "vocabulary": 505,
+      "top": [
+        {
+          "word": 93,
+          "hit": 10,
+          "expected": 1.7154870064994265,
+          "lines": 11
+        },
+        {
+          "word": 1,
+          "hit": 5,
+          "expected": 1.4956047026730965,
+          "lines": 7
+        },
+        {
+          "word": 20,
+          "hit": 7,
+          "expected": 4.5682903190124735,
+          "lines": 11
+        },
+        {
+          "word": 7,
+          "hit": 9,
+          "expected": 6.763234775945521,
+          "lines": 11
+        },
+        {
+          "word": 21,
+          "hit": 5,
+          "expected": 2.7884330102353037,
+          "lines": 9
+        }
+      ],
+      "winner": {
+        "word": 93,
+        "hit": 2,
+        "expected": 0.4105735726950146,
+        "lines": 6
+      },
+      "togaRank": 1,
+      "toga": {
+        "word": 93,
+        "hit": 2,
+        "expected": 0.4105735726950146,
+        "lines": 6
+      }
+    },
+    {
+      "held": "B",
+      "nTrain": 8,
+      "nTest": 16,
+      "testLines": 10,
+      "vocabulary": 534,
+      "top": [
+        {
+          "word": 49,
+          "hit": 4,
+          "expected": 0.7594718933107126,
+          "lines": 6
+        },
+        {
+          "word": 7,
+          "hit": 5,
+          "expected": 2.322689793554872,
+          "lines": 7
+        },
+        {
+          "word": 1,
+          "hit": 3,
+          "expected": 0.4295028663070503,
+          "lines": 6
+        },
+        {
+          "word": 40,
+          "hit": 4,
+          "expected": 1.701519265218335,
+          "lines": 7
+        },
+        {
+          "word": 416,
+          "hit": 2,
+          "expected": 0.0928496595075956,
+          "lines": 2
+        }
+      ],
+      "winner": {
+        "word": 49,
+        "hit": 4,
+        "expected": 3.607022461051909,
+        "lines": 10
+      },
+      "togaRank": 10,
+      "toga": {
+        "word": 93,
+        "hit": 10,
+        "expected": 1.6423162747921094,
+        "lines": 10
+      }
+    },
+    {
+      "held": "E",
+      "nTrain": 23,
+      "nTest": 1,
+      "testLines": 1,
+      "vocabulary": 630,
+      "top": [
+        {
+          "word": 93,
+          "hit": 12,
+          "expected": 2.052889847487124,
+          "lines": 16
+        },
+        {
+          "word": 1,
+          "hit": 8,
+          "expected": 1.9251075689801471,
+          "lines": 13
+        },
+        {
+          "word": 7,
+          "hit": 14,
+          "expected": 8.793241642671125,
+          "lines": 16
+        },
+        {
+          "word": 49,
+          "hit": 8,
+          "expected": 4.3664943543626205,
+          "lines": 16
+        },
+        {
+          "word": 16,
+          "hit": 15,
+          "expected": 12.114277800327164,
+          "lines": 15
+        }
+      ],
+      "winner": {
+        "word": 93,
+        "hit": 0,
+        "expected": 0.07317073170731707,
+        "lines": 1
+      },
+      "togaRank": 1,
+      "toga": {
+        "word": 93,
+        "hit": 0,
+        "expected": 0.07317073170731707,
+        "lines": 1
+      }
+    }
+  ],
+  [
+    {
+      "held": "A",
+      "nTrain": 15,
+      "nTest": 7,
+      "testLines": 6,
+      "vocabulary": 505,
+      "top": [
+        {
+          "word": 93,
+          "hit": 8,
+          "expected": 1.5998956086499643,
+          "lines": 10
+        },
+        {
+          "word": 20,
+          "hit": 8,
+          "expected": 4.27259139428129,
+          "lines": 10
+        },
+        {
+          "word": 21,
+          "hit": 6,
+          "expected": 2.576067418837454,
+          "lines": 8
+        },
+        {
+          "word": 5,
+          "hit": 11,
+          "expected": 7.928629039691756,
+          "lines": 9
+        },
+        {
+          "word": 1,
+          "hit": 4,
+          "expected": 1.4310885736408385,
+          "lines": 6
+        }
+      ],
+      "winner": {
+        "word": 93,
+        "hit": 2,
+        "expected": 0.3467181510082676,
+        "lines": 6
+      },
+      "togaRank": 1,
+      "toga": {
+        "word": 93,
+        "hit": 2,
+        "expected": 0.3467181510082676,
+        "lines": 6
+      }
+    },
+    {
+      "held": "B",
+      "nTrain": 8,
+      "nTest": 14,
+      "testLines": 9,
+      "vocabulary": 534,
+      "top": [
+        {
+          "word": 7,
+          "hit": 5,
+          "expected": 2.3248316944919534,
+          "lines": 7
+        },
+        {
+          "word": 1,
+          "hit": 3,
+          "expected": 0.540747846226729,
+          "lines": 6
+        },
+        {
+          "word": 40,
+          "hit": 4,
+          "expected": 1.8426169894485893,
+          "lines": 7
+        },
+        {
+          "word": 49,
+          "hit": 3,
+          "expected": 0.8976245037524797,
+          "lines": 6
+        },
+        {
+          "word": 582,
+          "hit": 2,
+          "expected": 0.07228915662650602,
+          "lines": 1
+        }
+      ],
+      "winner": {
+        "word": 7,
+        "hit": 8,
+        "expected": 6.069402273104362,
+        "lines": 9
+      },
+      "togaRank": 8,
+      "toga": {
+        "word": 93,
+        "hit": 8,
+        "expected": 1.5267248769426471,
+        "lines": 9
+      }
+    },
+    {
+      "held": "E",
+      "nTrain": 21,
+      "nTest": 1,
+      "testLines": 1,
+      "vocabulary": 630,
+      "top": [
+        {
+          "word": 93,
+          "hit": 10,
+          "expected": 1.8734430279509149,
+          "lines": 15
+        },
+        {
+          "word": 1,
+          "hit": 7,
+          "expected": 1.9718364198675677,
+          "lines": 12
+        },
+        {
+          "word": 7,
+          "hit": 13,
+          "expected": 8.247892504181683,
+          "lines": 15
+        },
+        {
+          "word": 20,
+          "hit": 8,
+          "expected": 4.610945813976765,
+          "lines": 12
+        },
+        {
+          "word": 21,
+          "hit": 6,
+          "expected": 2.808676114489628,
+          "lines": 10
+        }
+      ],
+      "winner": {
+        "word": 93,
+        "hit": 0,
+        "expected": 0.07317073170731707,
+        "lines": 1
+      },
+      "togaRank": 1,
+      "toga": {
+        "word": 93,
+        "hit": 0,
+        "expected": 0.07317073170731707,
+        "lines": 1
+      }
+    }
+  ]
+]
