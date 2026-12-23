@@ -1,0 +1,290 @@
+{
+  "graphs": [
+    {
+      "counts": {
+        "ext_others": {
+          "n": 410,
+          "unclear": 137,
+          "final": 0,
+          "intervalos": 0
+        },
+        "C_380": {
+          "n": 11,
+          "unclear": 2,
+          "final": 0,
+          "intervalos": 0
+        },
+        "C_others": {
+          "n": 17,
+          "unclear": 3,
+          "final": 0,
+          "intervalos": 0
+        },
+        "Cb4_380": {
+          "n": 3,
+          "unclear": 0,
+          "final": 1,
+          "intervalos": 1
+        },
+        "Cb4_others": {
+          "n": 4,
+          "unclear": 0,
+          "final": 0,
+          "intervalos": 0
+        },
+        "ext_380": {
+          "n": 21,
+          "unclear": 3,
+          "final": 0,
+          "intervalos": 0
+        }
+      },
+      "details": [
+        {
+          "id": "Cb4",
+          "key": "380.1",
+          "left": 2,
+          "right": 7,
+          "z": [
+            90,
+            1,
+            7,
+            53
+          ],
+          "type": null
+        },
+        {
+          "id": "Cb4",
+          "key": "380.1",
+          "left": 7,
+          "right": 12,
+          "z": [
+            605,
+            700,
+            605,
+            700,
+            605,
+            700,
+            670
+          ],
+          "type": "final"
+        },
+        {
+          "id": "Cb4",
+          "key": "380.1",
+          "left": 12,
+          "right": 18,
+          "z": [
+            660,
+            5,
+            64,
+            660,
+            5,
+            64,
+            660,
+            5
+          ],
+          "type": "intervalos"
+        }
+      ],
+      "other64": []
+    },
+    {
+      "counts": {
+        "ext_others": {
+          "n": 404,
+          "unclear": 115,
+          "final": 0,
+          "intervalos": 0
+        },
+        "C_380": {
+          "n": 11,
+          "unclear": 2,
+          "final": 0,
+          "intervalos": 0
+        },
+        "C_others": {
+          "n": 15,
+          "unclear": 2,
+          "final": 0,
+          "intervalos": 0
+        },
+        "Cb4_380": {
+          "n": 3,
+          "unclear": 0,
+          "final": 1,
+          "intervalos": 1
+        },
+        "Cb4_others": {
+          "n": 2,
+          "unclear": 0,
+          "final": 0,
+          "intervalos": 0
+        },
+        "ext_380": {
+          "n": 20,
+          "unclear": 2,
+          "final": 0,
+          "intervalos": 0
+        }
+      },
+      "details": [
+        {
+          "id": "Cb4",
+          "key": "380.1",
+          "left": 2,
+          "right": 7,
+          "z": [
+            90,
+            1,
+            7,
+            53
+          ],
+          "type": null
+        },
+        {
+          "id": "Cb4",
+          "key": "380.1",
+          "left": 7,
+          "right": 12,
+          "z": [
+            605,
+            700,
+            605,
+            700,
+            605,
+            700,
+            670
+          ],
+          "type": "final"
+        },
+        {
+          "id": "Cb4",
+          "key": "380.1",
+          "left": 12,
+          "right": 21,
+          "z": [
+            660,
+            5,
+            64,
+            660,
+            5,
+            64,
+            660,
+            5
+          ],
+          "type": "intervalos"
+        }
+      ],
+      "other64": []
+    }
+  ],
+  "voices": [
+    {
+      "marks": [
+        2,
+        7,
+        12,
+        18
+      ],
+      "kiore": [
+        2,
+        8,
+        15,
+        21
+      ],
+      "candidate": [
+        [
+          40,
+          606,
+          2,
+          3,
+          66,
+          189
+        ],
+        [
+          16,
+          53
+        ],
+        [
+          40,
+          39,
+          5,
+          3,
+          66,
+          189
+        ],
+        [
+          16,
+          53
+        ],
+        [
+          40,
+          39,
+          5,
+          3,
+          66,
+          189
+        ]
+      ],
+      "xyx": [
+        16
+      ],
+      "triples": [],
+      "withoutDeleted": []
+    },
+    {
+      "marks": [
+        2,
+        7,
+        12,
+        21
+      ],
+      "kiore": [
+        2,
+        8,
+        15,
+        21
+      ],
+      "candidate": [
+        [
+          40,
+          606,
+          2,
+          3,
+          66,
+          189
+        ],
+        [
+          16,
+          53
+        ],
+        [
+          40,
+          39,
+          5,
+          3,
+          66,
+          189
+        ],
+        [
+          16,
+          53
+        ],
+        [
+          40,
+          39,
+          5,
+          3,
+          66,
+          189
+        ]
+      ],
+      "xyx": [
+        16
+      ],
+      "triples": [],
+      "withoutDeleted": []
+    }
+  ]
+}
