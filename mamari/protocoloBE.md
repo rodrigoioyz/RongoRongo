@@ -1,0 +1,14 @@
+# R061 · Cómo comparar la curva de Bv11 y Ev8
+
+[Antecedente R059](alternancia.md) · [Valério (2024), figura 10.8](https://academic.oup.com/book/58672/chapter/485388496)
+
+La discrepancia ya es conocida. En D1 y D2, Bv11 contiene 079.275 dos veces y Ev8 contiene 379, 006 y 077, con distinta agrupación. Valério propone para este paralelo 078.275 y 376.078. El contraste aquí es gráfico y distribucional. No se repetirá la búsqueda de cinco vecinos de R059 ni se seleccionarán pasajes por la recitación.
+
+## Preguntas y criterios antes del cotejo
+
+1. **Qué representa cada edición.** Localizar la secuencia mediante 755 y 459, en orden gráfico, y examinar qué hay hasta la figura siguiente. Cotejar la figura 10.8, los dibujos que el archivo de Spaelti atribuye a Barthel y Fischer y los números del proyecto. Anotar por separado el lado en que cae la curva respecto del cuerpo, su contorno, la unión visible y cuántas veces se repite. Si una línea no permite decidir un rasgo, marcarlo como incierto. Las copias digitales no cuentan como otra tablilla.
+2. **Qué puede explicar el paralelo.** Una variante local es compatible con que se conserve una figura acompañada de un elemento curvo, a distinto lado, entre anclas equivalentes. Una diferencia en dedos, bucles o número de trazos limita la identificación. Ni la inversión espacial ni la duplicación garantizan que los valores sean iguales. Comprobar si otra explicación es que cambie el análisis del compuesto completo.
+3. **Qué se transfiere fuera de las piezas usadas para proponerlo.** Retirar A, B, C y E completas. Dentro de cada grupo que contenga 077, 078 o 079, ocultar una sola ocurrencia y comparar el resto exacto del grupo en ambas orientaciones respecto del hueco. Excluir grupos simples, los que contienen 0 y los que llevan más de un miembro de la familia, incluidas repeticiones. Conservar los otros componentes en su orden. Registrar por separado (a) sustituciones con la misma posición del hueco y (b) permutas de extremo izquierdo a derecho. Exigir dos líneas distintas para cada par. Informar también si un mismo código cambia de extremo.
+4. **Control de especificidad.** Para los moldes con alternancia, contar qué otros códigos caben en el mismo hueco o en los dos extremos según el contraste, con igual tamaño de grupo y sin 0. Un molde que acepta muchos signos no identifica por sí solo una variante.
+
+Para considerar la alternancia específica y transferible exigiremos el mismo par de códigos en al menos dos moldes distintos, en las dos ediciones, sin terceros códigos en los huecos de esos moldes. Por prudencia, dos moldes que solo difieren en el lado del hueco con la misma base se cuentan como una sola base. Una falta de ejemplos no refuta una equivalencia local. Se conservarán las matrices intactas y se informará de cualquier dependencia entre textos paralelos.
