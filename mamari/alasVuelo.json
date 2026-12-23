@@ -1,0 +1,200 @@
+[
+  [
+    {
+      "sign": 527,
+      "noun": 48,
+      "cases": [
+        {
+          "id": "Ab7",
+          "G": 83,
+          "row": [
+            527
+          ],
+          "W": 93,
+          "rere": [
+            30
+          ],
+          "subject": [
+            79,
+            95
+          ],
+          "both": [],
+          "near": false,
+          "joint": false
+        },
+        {
+          "id": "Aa5",
+          "G": 75,
+          "row": [
+            527
+          ],
+          "W": 82,
+          "rere": [
+            27,
+            81
+          ],
+          "subject": [
+            79
+          ],
+          "both": [],
+          "near": true,
+          "joint": false
+        }
+      ],
+      "outside": [],
+      "words": []
+    },
+    {
+      "sign": 737,
+      "noun": 148,
+      "cases": [
+        {
+          "id": "Aa4",
+          "G": 29,
+          "row": [
+            737
+          ],
+          "W": 33,
+          "rere": [
+            4,
+            11,
+            32,
+            63,
+            65,
+            72
+          ],
+          "subject": [],
+          "both": [],
+          "near": true,
+          "joint": false
+        }
+      ],
+      "outside": [
+        [
+          "Pv8",
+          32,
+          [
+            737,
+            52
+          ]
+        ],
+        [
+          "Hv5",
+          9,
+          [
+            737,
+            1
+          ]
+        ],
+        [
+          "Hv6",
+          52,
+          [
+            737,
+            0
+          ]
+        ]
+      ],
+      "words": []
+    }
+  ],
+  [
+    {
+      "sign": 527,
+      "noun": 48,
+      "cases": [
+        {
+          "id": "Ab7",
+          "G": 84,
+          "row": [
+            527
+          ],
+          "W": 95,
+          "rere": [
+            30
+          ],
+          "subject": [
+            79,
+            95
+          ],
+          "both": [],
+          "near": false,
+          "joint": false
+        },
+        {
+          "id": "Aa5",
+          "G": 72,
+          "row": [
+            527
+          ],
+          "W": 82,
+          "rere": [
+            27,
+            81
+          ],
+          "subject": [
+            79
+          ],
+          "both": [],
+          "near": true,
+          "joint": false
+        }
+      ],
+      "outside": [],
+      "words": []
+    },
+    {
+      "sign": 737,
+      "noun": 148,
+      "cases": [
+        {
+          "id": "Aa4",
+          "G": 29,
+          "row": [
+            737
+          ],
+          "W": 33,
+          "rere": [
+            4,
+            11,
+            32,
+            63,
+            65,
+            72
+          ],
+          "subject": [],
+          "both": [],
+          "near": true,
+          "joint": false
+        }
+      ],
+      "outside": [
+        [
+          "Hb5",
+          9,
+          [
+            737,
+            1
+          ]
+        ],
+        [
+          "Hb6",
+          53,
+          [
+            737,
+            0
+          ]
+        ],
+        [
+          "Pb8",
+          32,
+          [
+            737,
+            52
+          ]
+        ]
+      ],
+      "words": []
+    }
+  ]
+]
