@@ -131,3 +131,11 @@ for (const [file,w,h] of [['Br2-G8',208,170],['Br2-G12',208,170],['Br2-G17',208,
   assert.equal(png.readUInt32BE(16),w); assert.equal(png.readUInt32BE(20),h)
 }
 console.log('R124–R135 · nueve resultados numéricos reproducidos y seis recortes verificados')
+
+// R136 fija los criterios de los contrastes posteriores.
+for (const nombre of ["marcos011050","tasas011050","paresTahua","tres380","contraste050","maro050","pareja040050","ave040050","variantes050C","formasAC"]) {
+  const archivo = 'mamari/' + nombre
+  const salida = require('node:child_process').execFileSync(process.execPath, [require.resolve('./' + archivo + '.js')], {maxBuffer: 16000000})
+  assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
+}
+console.log('R136–R146 · diez resultados numéricos reproducidos')

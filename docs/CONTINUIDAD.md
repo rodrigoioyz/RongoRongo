@@ -30,6 +30,12 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Después de R146
+
+- El contraste de dos vecinos por lado de R136–R137 ya se hizo, incluidos la falta de cobertura y los controles cortos. R138–R139 comparan por grupo y por línea. Conservar los ceros y las discrepancias de Aa5.
+- R140–R146 distinguen los efectos de 380, 003, las etiquetas de 050, la reutilización de Ab6 y la posición del ave en Cb10 y Cb12. No tratar las ediciones como réplicas. Los once casos de A de R138 y R146 provienen de filtros distintos.
+- Queda por comprobar en imágenes originales si en Cb10 y Cb12 cambian realmente el orden de 003 y 040 y la forma de la cabeza. Registrar previamente trazos visibles y contactos. Evitar tomar el calco y su propia numeración como dos testimonios. No volver a usar esas dos recitaciones como predicciones ciegas.
+
 ### Después de R135
 
 - Ya se cotejaron los cuatro perfiles de Br2, Ab1 y Ab4. Las etiquetas orales eran conocidas. Reservar otros casos para una clasificación a ciegas y marcar como dudosos los contactos con el signo vecino.

@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 135 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 225 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 146 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 236 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -141,3 +141,14 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R133](hitos.md#r133) | 011 fuera de Tahua | ¿Qué término queda primero en B y C? | Primer puesto con poca cobertura |
 | [R134](hitos.md#r134) | Controles de borde y paralelos | ¿Qué expresiones sostienen el indicio? | Cuatro coincidencias interiores |
 | [R135](hitos.md#r135) | La terminación ki te henua | ¿Puede atribuirse toda la frase a 011? | Sin ventaja en el control local |
+| [R136](hitos.md#r136) | Contraste 011 y 050 | ¿Qué contaría como sustitución? | Protocolo |
+| [R137](hitos.md#r137) | Marcos gráficos | ¿Comparten cuatro vecinos? | Cobertura insuficiente |
+| [R138](hitos.md#r138) | Tasas de henua | ¿Qué signo acierta más por aparición? | Ventaja descriptiva de 011 |
+| [R139](hitos.md#r139) | Comparación en Tahua | ¿Domina la serie de Aa2? | Sensible al margen |
+| [R140](hitos.md#r140) | 380.011 y 380.050 | ¿Dónde se oye henua al tomar el vecino derecho como referencia? | Tres lugares |
+| [R141](hitos.md#r141) | 050 en A y C | ¿Persiste la diferencia sin los filtros? | Contraste por pieza |
+| [R142](hitos.md#r142) | 050 con 003 | ¿El compuesto anticipa maro? | Efecto local |
+| [R143](hitos.md#r143) | Pareja 040 y 050 | ¿Qué sigue a manu? | Desfase documentado |
+| [R144](hitos.md#r144) | Aves de Cb10 y Cb12 | ¿Se conserva manu rere al alternar 004.600 y 004.400? | Paralelo de Mamari |
+| [R145](hitos.md#r145) | Etiquetas de Mamari | ¿Son idénticos los dos 050 aislados? | Corrección de alcance |
+| [R146](hitos.md#r146) | 050 sin sufijo | ¿Se conserva la diferencia sin usar dos veces una mención? | Contraste de proximidad |

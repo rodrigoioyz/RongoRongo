@@ -2,6 +2,12 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R146 · 011, 050 y el vuelo en Mamari
+
+- R136–R139 · [Plan](plan011050.md) · [Marcos](marcos011050.md) · [Tasa por grupo](tasas011050.md) · [Líneas de Tahua](paresTahua.md)
+- R140–R143 · [Uniones con 380](tres380.md) · [Tahua y Mamari](contraste050.md) · [Uniones con 003](maro050.md) · [Posición de maro](pareja040050.md)
+- R144–R146 · [Aves de Cb10 y Cb12](ave040050.md) · [050 y 050V en Mamari](variantes050C.md) · [Comparación sin sufijos](formasAC.md)
+
 ## R135 · Las cuatro aves, Aa8 y henua
 
 - R124–R126 · [Protocolo](planAlas.md) · [Br2](fotoBr2.md) · [Tahua](fotoTahua.md)

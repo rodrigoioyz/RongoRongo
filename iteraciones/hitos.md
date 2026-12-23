@@ -1488,3 +1488,124 @@ En las líneas de B y C con casos próximos, 4/5 menciones de henua acaban en ki
 **Decisión.** Mantener henua como asociación. No asignar las partículas ni el verbo a 011.
 
 [kiTeHenua.md](../mamari/kiTeHenua.md) · [kiTeHenua.js](../mamari/kiTeHenua.js) · [kiTeHenua.json](../mamari/kiTeHenua.json)
+
+## R136
+
+**Contraste 011 y 050 · ¿Qué contaría como sustitución?**
+2026-12-23 · Protocolo
+
+Se fijaron dos componentes por lado y una tasa oral por grupo.
+
+**Decisión.** Separar los marcos sin voz del análisis oral.
+
+[plan011050.md](../mamari/plan011050.md)
+
+## R137
+
+**Marcos gráficos · ¿Comparten cuatro vecinos?**
+2026-12-23 · Cobertura insuficiente
+
+Ningún marco largo admite ambos centros. En ABCE aparece el marco corto 380.X / 002 en Aa8 y Ca1.
+
+**Decisión.** No inferir diferencia semántica por ausencia de pares.
+
+[marcos011050.md](../mamari/marcos011050.md) · [marcos011050.js](../mamari/marcos011050.js) · [marcos011050.json](../mamari/marcos011050.json)
+
+## R138
+
+**Tasas de henua · ¿Qué signo acierta más por aparición?**
+2026-12-23 · Ventaja descriptiva de 011
+
+Con margen, 011 acierta 12/18 y 13/17 frente a 16/34 y 16/33 de 050.
+
+**Decisión.** Comparar las cuatro líneas con ambos signos.
+
+[tasas011050.md](../mamari/tasas011050.md) · [tasas011050.js](../mamari/tasas011050.js) · [tasas011050.json](../mamari/tasas011050.json)
+
+## R139
+
+**Comparación en Tahua · ¿Domina la serie de Aa2?**
+2026-12-23 · Sensible al margen
+
+Sin Aa2 la ventaja media exacta vale cero en D1 y depende de Aa5 en D2.
+
+**Decisión.** No atribuir sentidos territoriales distintos.
+
+[paresTahua.md](../mamari/paresTahua.md) · [paresTahua.js](../mamari/paresTahua.js) · [paresTahua.json](../mamari/paresTahua.json)
+
+## R140
+
+**380.011 y 380.050 · ¿Dónde se oye henua al tomar el vecino derecho como referencia?**
+2026-12-23 · Tres lugares
+
+Henua precede al punto de referencia en Ca1, pero falta en las dos posiciones anteriores de Aa8 y Br10.
+
+**Decisión.** Conservar el otro 011 de Ca1 como explicación alternativa.
+
+[tres380.md](../mamari/tres380.md) · [tres380.js](../mamari/tres380.js) · [tres380.json](../mamari/tres380.json)
+
+## R141
+
+**050 en A y C · ¿Persiste la diferencia sin los filtros?**
+2026-12-23 · Contraste por pieza
+
+Al incluir todos los grupos hay 3/17 en Tahua y 6/7 en Mamari con margen. Dos casos de Ab6 comparten una mención.
+
+**Decisión.** Auditar los sufijos y las uniones con 003.
+
+[contraste050.md](../mamari/contraste050.md) · [contraste050.js](../mamari/contraste050.js) · [contraste050.json](../mamari/contraste050.json)
+
+## R142
+
+**050 con 003 · ¿El compuesto anticipa maro?**
+2026-12-23 · Efecto local
+
+En A las uniones quedan cerca de maro. En C las dos tienen kihikihi en el centro y henua después. B y E carecen del compuesto.
+
+**Decisión.** No trasladar la lectura de A a las demás piezas.
+
+[maro050.md](../mamari/maro050.md) · [maro050.js](../mamari/maro050.js) · [maro050.json](../mamari/maro050.json)
+
+## R143
+
+**Pareja 040 y 050 · ¿Qué sigue a manu?**
+2026-12-23 · Desfase documentado
+
+Ab5 y Cb10 comparten 003.040 / 003.050. Maro cambia de posición y Ab5 pierde la referencia en D2.
+
+**Decisión.** Situar el pasaje desde el grupo anterior.
+
+[pareja040050.md](../mamari/pareja040050.md) · [pareja040050.js](../mamari/pareja040050.js) · [pareja040050.json](../mamari/pareja040050.json)
+
+## R144
+
+**Aves de Cb10 y Cb12 · ¿Se conserva manu rere al alternar 004.600 y 004.400?**
+2026-12-23 · Paralelo de Mamari
+
+La expresión se conserva en W27 y W13 con margen. También cambia el orden de 003 y 040.
+
+**Decisión.** No adjudicar el verbo a un solo componente.
+
+[ave040050.md](../mamari/ave040050.md) · [ave040050.js](../mamari/ave040050.js) · [ave040050.json](../mamari/ave040050.json)
+
+## R145
+
+**Etiquetas de Mamari · ¿Son idénticos los dos 050 aislados?**
+2026-12-23 · Corrección de alcance
+
+Ca12 lleva 050 y Cb13 lleva 050V en la transliteración digital.
+
+**Decisión.** Separar las etiquetas de Tahua antes de comparar.
+
+[variantes050C.md](../mamari/variantes050C.md) · [variantes050C.js](../mamari/variantes050C.js) · [variantes050C.json](../mamari/variantes050C.json)
+
+## R146
+
+**050 sin sufijo · ¿Se conserva la diferencia sin usar dos veces una mención?**
+2026-12-23 · Contraste de proximidad
+
+Se emparejan cinco de cinco en Mamari y dos de once en Tahua. Exigir el centro exacto reduce los aciertos.
+
+**Decisión.** Mantener la asociación como hipótesis dependiente del pasaje.
+
+[formasAC.md](../mamari/formasAC.md) · [formasAC.js](../mamari/formasAC.js) · [formasAC.json](../mamari/formasAC.json)

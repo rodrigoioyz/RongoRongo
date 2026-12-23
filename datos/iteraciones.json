@@ -2826,6 +2826,158 @@
         "kiTeHenua.js",
         "kiTeHenua.json"
       ]
+    },
+    {
+      "id": "R136",
+      "fecha": "2026-12-23",
+      "tema": "Contraste 011 y 050",
+      "pregunta": "¿Qué contaría como sustitución?",
+      "estado": "Protocolo",
+      "hallazgo": "Se fijaron dos componentes por lado y una tasa oral por grupo.",
+      "decision": "Separar los marcos sin voz del análisis oral.",
+      "fuentes": [
+        "plan011050.md"
+      ]
+    },
+    {
+      "id": "R137",
+      "fecha": "2026-12-23",
+      "tema": "Marcos gráficos",
+      "pregunta": "¿Comparten cuatro vecinos?",
+      "estado": "Cobertura insuficiente",
+      "hallazgo": "Ningún marco largo admite ambos centros. En ABCE aparece el marco corto 380.X / 002 en Aa8 y Ca1.",
+      "decision": "No inferir diferencia semántica por ausencia de pares.",
+      "fuentes": [
+        "marcos011050.md",
+        "marcos011050.js",
+        "marcos011050.json"
+      ]
+    },
+    {
+      "id": "R138",
+      "fecha": "2026-12-23",
+      "tema": "Tasas de henua",
+      "pregunta": "¿Qué signo acierta más por aparición?",
+      "estado": "Ventaja descriptiva de 011",
+      "hallazgo": "Con margen, 011 acierta 12/18 y 13/17 frente a 16/34 y 16/33 de 050.",
+      "decision": "Comparar las cuatro líneas con ambos signos.",
+      "fuentes": [
+        "tasas011050.md",
+        "tasas011050.js",
+        "tasas011050.json"
+      ]
+    },
+    {
+      "id": "R139",
+      "fecha": "2026-12-23",
+      "tema": "Comparación en Tahua",
+      "pregunta": "¿Domina la serie de Aa2?",
+      "estado": "Sensible al margen",
+      "hallazgo": "Sin Aa2 la ventaja media exacta vale cero en D1 y depende de Aa5 en D2.",
+      "decision": "No atribuir sentidos territoriales distintos.",
+      "fuentes": [
+        "paresTahua.md",
+        "paresTahua.js",
+        "paresTahua.json"
+      ]
+    },
+    {
+      "id": "R140",
+      "fecha": "2026-12-23",
+      "tema": "380.011 y 380.050",
+      "pregunta": "¿Dónde se oye henua al tomar el vecino derecho como referencia?",
+      "estado": "Tres lugares",
+      "hallazgo": "Henua precede al punto de referencia en Ca1, pero falta en las dos posiciones anteriores de Aa8 y Br10.",
+      "decision": "Conservar el otro 011 de Ca1 como explicación alternativa.",
+      "fuentes": [
+        "tres380.md",
+        "tres380.js",
+        "tres380.json"
+      ]
+    },
+    {
+      "id": "R141",
+      "fecha": "2026-12-23",
+      "tema": "050 en A y C",
+      "pregunta": "¿Persiste la diferencia sin los filtros?",
+      "estado": "Contraste por pieza",
+      "hallazgo": "Al incluir todos los grupos hay 3/17 en Tahua y 6/7 en Mamari con margen. Dos casos de Ab6 comparten una mención.",
+      "decision": "Auditar los sufijos y las uniones con 003.",
+      "fuentes": [
+        "contraste050.md",
+        "contraste050.js",
+        "contraste050.json"
+      ]
+    },
+    {
+      "id": "R142",
+      "fecha": "2026-12-23",
+      "tema": "050 con 003",
+      "pregunta": "¿El compuesto anticipa maro?",
+      "estado": "Efecto local",
+      "hallazgo": "En A las uniones quedan cerca de maro. En C las dos tienen kihikihi en el centro y henua después. B y E carecen del compuesto.",
+      "decision": "No trasladar la lectura de A a las demás piezas.",
+      "fuentes": [
+        "maro050.md",
+        "maro050.js",
+        "maro050.json"
+      ]
+    },
+    {
+      "id": "R143",
+      "fecha": "2026-12-23",
+      "tema": "Pareja 040 y 050",
+      "pregunta": "¿Qué sigue a manu?",
+      "estado": "Desfase documentado",
+      "hallazgo": "Ab5 y Cb10 comparten 003.040 / 003.050. Maro cambia de posición y Ab5 pierde la referencia en D2.",
+      "decision": "Situar el pasaje desde el grupo anterior.",
+      "fuentes": [
+        "pareja040050.md",
+        "pareja040050.js",
+        "pareja040050.json"
+      ]
+    },
+    {
+      "id": "R144",
+      "fecha": "2026-12-23",
+      "tema": "Aves de Cb10 y Cb12",
+      "pregunta": "¿Se conserva manu rere al alternar 004.600 y 004.400?",
+      "estado": "Paralelo de Mamari",
+      "hallazgo": "La expresión se conserva en W27 y W13 con margen. También cambia el orden de 003 y 040.",
+      "decision": "No adjudicar el verbo a un solo componente.",
+      "fuentes": [
+        "ave040050.md",
+        "ave040050.js",
+        "ave040050.json"
+      ]
+    },
+    {
+      "id": "R145",
+      "fecha": "2026-12-23",
+      "tema": "Etiquetas de Mamari",
+      "pregunta": "¿Son idénticos los dos 050 aislados?",
+      "estado": "Corrección de alcance",
+      "hallazgo": "Ca12 lleva 050 y Cb13 lleva 050V en la transliteración digital.",
+      "decision": "Separar las etiquetas de Tahua antes de comparar.",
+      "fuentes": [
+        "variantes050C.md",
+        "variantes050C.js",
+        "variantes050C.json"
+      ]
+    },
+    {
+      "id": "R146",
+      "fecha": "2026-12-23",
+      "tema": "050 sin sufijo",
+      "pregunta": "¿Se conserva la diferencia sin usar dos veces una mención?",
+      "estado": "Contraste de proximidad",
+      "hallazgo": "Se emparejan cinco de cinco en Mamari y dos de once en Tahua. Exigir el centro exacto reduce los aciertos.",
+      "decision": "Mantener la asociación como hipótesis dependiente del pasaje.",
+      "fuentes": [
+        "formasAC.md",
+        "formasAC.js",
+        "formasAC.json"
+      ]
     }
   ]
 }

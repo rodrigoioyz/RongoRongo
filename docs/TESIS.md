@@ -45,6 +45,9 @@ El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada 
 | R124–R126 | ¿Los extremos de las alas predicen el vuelo en Br2? | Las cuatro figuras tienen extremos bajos y solo dos llevan *rere* en la recitación. |
 | R127–R131 | ¿Dónde se ubica el componente discutido de Aa8? | Admite dos asignaciones. Se conservan los apoyos de 007 en *Rei* y 011 en *henua*. |
 | R132–R135 | ¿Persiste 011 con *henua* al retirar Tahua? | Sí, con pocos casos. La expresión completa carece de ventaja local. |
+| R136–R139 | ¿Se intercambian 011 y 050? | Sin marcos largos compartidos. Solo cuatro líneas con ambos signos bajo el filtro oral y margen de uno. |
+| R140–R143 | ¿Hay una lectura estable de 050 en cada grupo? | La proximidad con henua y maro varía por pieza y composición. |
+| R144–R146 | ¿Qué conserva el paralelo de Mamari? | Se mantiene manu rere con dos aves distintas. Persiste la diferencia entre A y C para 050 sin sufijo. |
 
 ## 3. Material y método
 
@@ -139,6 +142,14 @@ La [fotografía de Br2](../mamari/fotoBr2.md) permite comparar las posiciones pr
 En [Aa8](../mamari/marcoRei.md) falló la predicción de igual longitud entre *Rei* y *ariki*. Hay seis grupos gráficos frente a siete segmentos orales. Al [separar los componentes](../mamari/partesAa8.md) y ocultar *rere* y *toki*, 007 recibe apoyo de *Rei* y 011 de *henua*. El componente 734b o V737 puede quedar a ambos lados de ese límite. La posición de *rere* dentro del segmento oral no basta para adjudicarla a uno de los trazos.
 
 [Sin Tahua](../mamari/fueraTahua.md), *henua* ocupa el primer lugar entre 485 términos para 011. Hay tres coincidencias centrales por edición y cinco con margen de un segmento. A la inversa, 050 supera a 011. Los [paralelos y extremos](../mamari/limite011.md) reducen la independencia de los casos. En las líneas comparadas, [ki te henua](../mamari/kiTeHenua.md) aparece en cuatro de cinco menciones próximas y cuatro de cinco lejanas de *henua*. Esto permite localizar una palabra candidata, sin recuperar las partículas ni demostrar la traducción.
+
+### Qué diferencia a 011 de 050 en los pasajes observables
+
+El [contraste gráfico](../mamari/marcos011050.md) no produjo un intercambio entre los mismos cuatro vecinos. Los controles muestran que incluso las repeticiones del mismo centro tienen poca cobertura. El [par de Aa8 y Ca1](../mamari/tres380.md) comparte un vecino por lado y la unión con 380. Ca1 incluye otro 011 justo antes. El mayor número de aciertos de 050 en R133 tampoco implica una mayor [tasa por aparición](../mamari/tasas011050.md). Las cuatro líneas comparables bajo el filtro pertenecen a Tahua y [la magnitud cambia al retirar Aa2](../mamari/paresTahua.md).
+
+Al [distinguir los sufijos editoriales](../mamari/formasAC.md), el componente 050 sin sufijo se asocia con *henua* a distancia máxima de un segmento en cinco de cinco grupos de Mamari y dos de once de Tahua, sin reutilizar la misma mención. En el centro exacto quedan dos o tres de cinco frente a uno de once. Solo uno de los cinco de Mamari es un signo aislado. La diferencia ayuda a localizar pasajes dentro de un repertorio conocido. No justifica asignar a 011 y 050 dos acepciones de una palabra.
+
+En [Cb10 y Cb12](../mamari/ave040050.md) el recitado conserva *manu rere* al pasar de 004.600 a 004.400. Los dos grupos siguientes llevan 003 con 040 y 003 con 050. Cambia el orden interno del primero. Ninguna otra pieza sin voz de las matrices conserva la terna completa. El contexto es compatible con una fórmula, aunque los dos ejemplos proceden de la misma tablilla y se identificaron conociendo el recitado.
 
 ## 5. Tres modelos de escritura
 
