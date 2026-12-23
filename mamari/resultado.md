@@ -14,7 +14,9 @@
 
 - La predicción de tres falla. La alternativa de dos de D1 falla también. El error absoluto es dos y uno, respectivamente. Se mantiene sin resolución el contraste entre los dos modelos fijados.
 - En D2 solo hay una unión completa y el total acierta por coincidencia. La única unión corresponde al primer tramo y el único estribillo estricto al tercero. La agrupación editorial no explica qué tramo cumple la condición.
-- La prueba de *manu* no es evaluable bajo la condición inicial. No se encontraron tramos completos ni pares orales estrictos en las otras 80 líneas con voz. En las 161 y 294 líneas restantes de los inventarios D1 y D2 tampoco se encontró el tramo gráfico completo. Las dos ediciones comparten fuentes.
+- La prueba de *manu* no es evaluable bajo la condición inicial. No se encontraron tramos completos ni pares orales estrictos en las otras 80 líneas con voz. En las 161 y 255 líneas restantes de los inventarios D1 y D2 tampoco se encontró el tramo gráfico completo. Las dos ediciones comparten fuentes.
+
+**Corrección de R052.** Antes figuraban 294 líneas adicionales en D2. Las caras de B y E se rotulan con a/b en el inventario y r/v en los datos con voz. Eso duplicaba 39 líneas en el control de cobertura. Tras unificar las etiquetas y comprobar el sentido de Ev, quedan 338 − 83 = 255. No cambió ningún caso positivo.
 
 ## Exploración posterior al error
 

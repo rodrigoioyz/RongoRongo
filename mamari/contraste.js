@@ -43,7 +43,15 @@ function run(k){
  assert.deepEqual(line(o,'Ca8')[1].slice(13,16),[[3,ahi,0,2,3,rima,670],[3,ika],[manu,39]])
  const g=graphic(G), f=oral(W), alt=oral(W,false)
  const outside=o.filter(([id])=>!B.has(id))
- const extra=m.filter(([id])=>!B.has(id)&&!line(o,id))
+ // R052. D2 usa a/b para las caras B y E. La matriz con voz usa r/v.
+ const paired=new Set(o.map(([id,,g])=>{
+   const key=k?id.replace('r','a').replace('v','b'):id
+   const z=line(m,key)[1]
+   assert.deepEqual(g,id.startsWith('Ev')?[...z].reverse():z)
+   return key
+ }))
+ assert.equal(paired.size,83)
+ const extra=m.filter(([id])=>!paired.has(id))
  const covered=outside.map(([id,w,z])=>({id,g:graphic(z),f:oral(w),alt:oral(w,false)}))
  const fused=g.filter(x=>x.unido).length
  return {
