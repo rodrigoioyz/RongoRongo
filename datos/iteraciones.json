@@ -2342,6 +2342,156 @@
         "doble004.js",
         "doble004.json"
       ]
+    },
+    {
+      "id": "R101",
+      "fecha": "2026-12-23",
+      "tema": "Plan de reconstrucción",
+      "pregunta": "¿Qué falta comprobar tras R099?",
+      "estado": "Protocolo",
+      "hallazgo": "R041 y R099 ya conocían las palabras y los lugares. Se fija una búsqueda sobre todo el vocabulario y en ambos sentidos.",
+      "decision": "Separar los resultados gráficos de la interpretación oral.",
+      "fuentes": [
+        "planFormula059.md"
+      ]
+    },
+    {
+      "id": "R102",
+      "fecha": "2026-12-23",
+      "tema": "Variantes a una edición",
+      "pregunta": "¿Existe una séptima copia cercana?",
+      "estado": "Negativo acotado",
+      "hallazgo": "Fuera de las seis líneas no aparece una variante a un cambio, ni en las fronteras numéricamente consecutivas examinadas.",
+      "decision": "Conservar seis testimonios.",
+      "fuentes": [
+        "variantesFormula.md",
+        "variantesFormula.js",
+        "variantesFormula.json"
+      ]
+    },
+    {
+      "id": "R103",
+      "fecha": "2026-12-23",
+      "tema": "Extensión de la fórmula",
+      "pregunta": "¿Cuánto se prolonga el acuerdo?",
+      "estado": "Límite gráfico",
+      "hallazgo": "Ninguna de las quince parejas comparte más de dos componentes consecutivos adicionales por un lado.",
+      "decision": "No extender automáticamente la reconstrucción a toga.",
+      "fuentes": [
+        "limitesFormula.md",
+        "limitesFormula.js",
+        "limitesFormula.json"
+      ]
+    },
+    {
+      "id": "R104",
+      "fecha": "2026-12-23",
+      "tema": "Antes de 034",
+      "pregunta": "¿Se sostiene la restitución 077 en R?",
+      "estado": "Compatible con dudas",
+      "hallazgo": "El dibujo de R conserva 77? y H lleva 034 con advertencia. En A y S, 077 034 continúa con 522 011.",
+      "decision": "Mantener la duda editorial. No contar la matriz y el dibujo como fuentes independientes.",
+      "fuentes": [
+        "antes034.md",
+        "antes034.js",
+        "antes034.json"
+      ]
+    },
+    {
+      "id": "R105",
+      "fecha": "2026-12-23",
+      "tema": "Vocabulario abierto",
+      "pregunta": "¿Qué expresiones se recuperan al retirar las referencias?",
+      "estado": "Centro reproducible",
+      "hallazgo": "Con un segmento de margen encabezan ariki, ika y manu. Ihe y haú no encabezan sus puestos. E usa kai.",
+      "decision": "Distinguir la categoría de alimento de la predicción literal de pescado.",
+      "fuentes": [
+        "lexicoFormula.md",
+        "lexicoFormula.js",
+        "lexicoFormula.json"
+      ]
+    },
+    {
+      "id": "R106",
+      "fecha": "2026-12-23",
+      "tema": "Orden de segmentos",
+      "pregunta": "¿Qué posición y sentido se recuperan en cada línea?",
+      "estado": "Coincidencia retrospectiva",
+      "hallazgo": "Bv12 W18–22 y Ev6 W35–31 quedan primeros sin empate en sus líneas.",
+      "decision": "Buscar también fuera de esas líneas.",
+      "fuentes": [
+        "posicionFormula.md",
+        "posicionFormula.js",
+        "posicionFormula.json"
+      ]
+    },
+    {
+      "id": "R107",
+      "fecha": "2026-12-23",
+      "tema": "Todas las líneas de B y E",
+      "pregunta": "¿Se recuperan ambos lugares sin elegir renglón?",
+      "estado": "Transferencia retrospectiva",
+      "hallazgo": "Desde Tahua y Mamari, Bv12 y Ev6 quedan primero y segundo entre 3 428 ventanas. Anular 059 conserva ambos puestos.",
+      "decision": "Evaluar la búsqueda en sentido inverso.",
+      "fuentes": [
+        "busquedaFormula.md",
+        "busquedaFormula.js",
+        "busquedaFormula.json"
+      ]
+    },
+    {
+      "id": "R108",
+      "fecha": "2026-12-23",
+      "tema": "Búsqueda por pieza",
+      "pregunta": "¿Se localiza la inscripción desde cada recitado?",
+      "estado": "Cuatro localizaciones",
+      "hallazgo": "Las dos consultas sitúan la fórmula primera en cada pieza. El puesto de ihe para 004 simple cambia al retirar Tahua o Mamari.",
+      "decision": "Enfrentar las dos grafías en una misma búsqueda.",
+      "fuentes": [
+        "retornoFormula.md",
+        "retornoFormula.js",
+        "retornoFormula.json"
+      ]
+    },
+    {
+      "id": "R109",
+      "fecha": "2026-12-23",
+      "tema": "Piezas sin recitación",
+      "pregunta": "¿Qué posición ocupa la variante de K en conjunto?",
+      "estado": "Dependencia del contexto",
+      "hallazgo": "G, H y R comparten la primera cadena entre 6 023 o 6 563 distintas. K queda segunda a cuarta, y entre 26 y 172 solo con el centro.",
+      "decision": "Aceptar la asociación con ave sin decidir especie.",
+      "fuentes": [
+        "conjuntoFormula.md",
+        "conjuntoFormula.js",
+        "conjuntoFormula.json"
+      ]
+    },
+    {
+      "id": "R110",
+      "fecha": "2026-12-23",
+      "tema": "Cuatro reconstrucciones",
+      "pregunta": "¿Qué se puede proponer para G, K, H y R?",
+      "estado": "Lectura temática",
+      "hallazgo": "Se propone un ariki, pescado o alimento y un ave. La relación de alimentación y el vuelo tienen apoyo específico en B.",
+      "decision": "Conservar las diferencias de forma y dejar sin traducir los extremos.",
+      "fuentes": [
+        "cuatroTablillas.md"
+      ]
+    },
+    {
+      "id": "R111",
+      "fecha": "2026-12-23",
+      "tema": "El verbo alimentar",
+      "pregunta": "¿Predice hagai la proximidad de 522 y 700?",
+      "estado": "Insuficiente",
+      "hallazgo": "Sin Bv12 ni Ev6 hay cero aciertos en nueve ventanas legibles de cuatro líneas. Al tolerar un componente desconocido, el único caso favorable es Aa6.",
+      "decision": "No restituir el verbo en las cuatro piezas.",
+      "fuentes": [
+        "verboFormula.md",
+        "verboFormula.js",
+        "verboFormula.json"
+      ]
     }
   ]
 }

@@ -1103,3 +1103,124 @@ En las otras tres líneas con el grupo 004.004 no se recita toga.
 **Decisión.** Mantener códigos distintos. La contribución semántica exclusiva de 004 sigue abierta.
 
 [doble004.md](../mamari/doble004.md) · [doble004.js](../mamari/doble004.js) · [doble004.json](../mamari/doble004.json)
+
+## R101
+
+**Plan de reconstrucción · ¿Qué falta comprobar tras R099?**
+2026-12-23 · Protocolo
+
+R041 y R099 ya conocían las palabras y los lugares. Se fija una búsqueda sobre todo el vocabulario y en ambos sentidos.
+
+**Decisión.** Separar los resultados gráficos de la interpretación oral.
+
+[planFormula059.md](../mamari/planFormula059.md)
+
+## R102
+
+**Variantes a una edición · ¿Existe una séptima copia cercana?**
+2026-12-23 · Negativo acotado
+
+Fuera de las seis líneas no aparece una variante a un cambio, ni en las fronteras numéricamente consecutivas examinadas.
+
+**Decisión.** Conservar seis testimonios.
+
+[variantesFormula.md](../mamari/variantesFormula.md) · [variantesFormula.js](../mamari/variantesFormula.js) · [variantesFormula.json](../mamari/variantesFormula.json)
+
+## R103
+
+**Extensión de la fórmula · ¿Cuánto se prolonga el acuerdo?**
+2026-12-23 · Límite gráfico
+
+Ninguna de las quince parejas comparte más de dos componentes consecutivos adicionales por un lado.
+
+**Decisión.** No extender automáticamente la reconstrucción a toga.
+
+[limitesFormula.md](../mamari/limitesFormula.md) · [limitesFormula.js](../mamari/limitesFormula.js) · [limitesFormula.json](../mamari/limitesFormula.json)
+
+## R104
+
+**Antes de 034 · ¿Se sostiene la restitución 077 en R?**
+2026-12-23 · Compatible con dudas
+
+El dibujo de R conserva 77? y H lleva 034 con advertencia. En A y S, 077 034 continúa con 522 011.
+
+**Decisión.** Mantener la duda editorial. No contar la matriz y el dibujo como fuentes independientes.
+
+[antes034.md](../mamari/antes034.md) · [antes034.js](../mamari/antes034.js) · [antes034.json](../mamari/antes034.json)
+
+## R105
+
+**Vocabulario abierto · ¿Qué expresiones se recuperan al retirar las referencias?**
+2026-12-23 · Centro reproducible
+
+Con un segmento de margen encabezan ariki, ika y manu. Ihe y haú no encabezan sus puestos. E usa kai.
+
+**Decisión.** Distinguir la categoría de alimento de la predicción literal de pescado.
+
+[lexicoFormula.md](../mamari/lexicoFormula.md) · [lexicoFormula.js](../mamari/lexicoFormula.js) · [lexicoFormula.json](../mamari/lexicoFormula.json)
+
+## R106
+
+**Orden de segmentos · ¿Qué posición y sentido se recuperan en cada línea?**
+2026-12-23 · Coincidencia retrospectiva
+
+Bv12 W18–22 y Ev6 W35–31 quedan primeros sin empate en sus líneas.
+
+**Decisión.** Buscar también fuera de esas líneas.
+
+[posicionFormula.md](../mamari/posicionFormula.md) · [posicionFormula.js](../mamari/posicionFormula.js) · [posicionFormula.json](../mamari/posicionFormula.json)
+
+## R107
+
+**Todas las líneas de B y E · ¿Se recuperan ambos lugares sin elegir renglón?**
+2026-12-23 · Transferencia retrospectiva
+
+Desde Tahua y Mamari, Bv12 y Ev6 quedan primero y segundo entre 3 428 ventanas. Anular 059 conserva ambos puestos.
+
+**Decisión.** Evaluar la búsqueda en sentido inverso.
+
+[busquedaFormula.md](../mamari/busquedaFormula.md) · [busquedaFormula.js](../mamari/busquedaFormula.js) · [busquedaFormula.json](../mamari/busquedaFormula.json)
+
+## R108
+
+**Búsqueda por pieza · ¿Se localiza la inscripción desde cada recitado?**
+2026-12-23 · Cuatro localizaciones
+
+Las dos consultas sitúan la fórmula primera en cada pieza. El puesto de ihe para 004 simple cambia al retirar Tahua o Mamari.
+
+**Decisión.** Enfrentar las dos grafías en una misma búsqueda.
+
+[retornoFormula.md](../mamari/retornoFormula.md) · [retornoFormula.js](../mamari/retornoFormula.js) · [retornoFormula.json](../mamari/retornoFormula.json)
+
+## R109
+
+**Piezas sin recitación · ¿Qué posición ocupa la variante de K en conjunto?**
+2026-12-23 · Dependencia del contexto
+
+G, H y R comparten la primera cadena entre 6 023 o 6 563 distintas. K queda segunda a cuarta, y entre 26 y 172 solo con el centro.
+
+**Decisión.** Aceptar la asociación con ave sin decidir especie.
+
+[conjuntoFormula.md](../mamari/conjuntoFormula.md) · [conjuntoFormula.js](../mamari/conjuntoFormula.js) · [conjuntoFormula.json](../mamari/conjuntoFormula.json)
+
+## R110
+
+**Cuatro reconstrucciones · ¿Qué se puede proponer para G, K, H y R?**
+2026-12-23 · Lectura temática
+
+Se propone un ariki, pescado o alimento y un ave. La relación de alimentación y el vuelo tienen apoyo específico en B.
+
+**Decisión.** Conservar las diferencias de forma y dejar sin traducir los extremos.
+
+[cuatroTablillas.md](../mamari/cuatroTablillas.md)
+
+## R111
+
+**El verbo alimentar · ¿Predice hagai la proximidad de 522 y 700?**
+2026-12-23 · Insuficiente
+
+Sin Bv12 ni Ev6 hay cero aciertos en nueve ventanas legibles de cuatro líneas. Al tolerar un componente desconocido, el único caso favorable es Aa6.
+
+**Decisión.** No restituir el verbo en las cuatro piezas.
+
+[verboFormula.md](../mamari/verboFormula.md) · [verboFormula.js](../mamari/verboFormula.js) · [verboFormula.json](../mamari/verboFormula.json)

@@ -37,6 +37,9 @@ El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada 
 | R087–R088 | ¿Se recupera toga a partir de 004.064? | La asociación se concentra en B. Sin B, toga deja de ser la primera candidata. |
 | R089–R094 | ¿Qué cambia al incorporar 064 al 004 vertical? | En Br6 se pasa de una frase con ihe a una con toga. El cambio inverso, incorporar 004 a 064, carece de control directo. |
 | R095–R100 | ¿Qué se conserva en dos versiones de la serie de 059? | En Bv12 y Ev6 se repiten las palabras extremas bajo una alineación retrospectiva. El doble 004 falla fuera de la serie. |
+| R101–R104 | ¿Qué extensión tiene la serie de cinco puestos? | Hay seis lugares conocidos y continuaciones diferentes. No aparece una séptima versión a un cambio fuera de las seis líneas. |
+| R105–R109 | ¿Se puede recuperar el pasaje en ambas direcciones? | A y C permiten localizar B y E. Las expresiones de cada uno sitúan primero el pasaje en G, K, H y R por separado. |
+| R110–R111 | ¿Qué comunican las cuatro inscripciones sin voz? | La lectura temática vincula al ariki, el alimento y un ave. Falta evidencia para asignar un verbo a las cuatro piezas. |
 
 ## 3. Material y método
 
@@ -111,6 +114,12 @@ El [análisis de 004.064](../mamari/toga064.md) cuantifica una asociación con *
 ### El problema de separar los componentes de 004.064
 
 La [comparación de Br6](../mamari/anclasBr6.md) relaciona un 004 con *ihe* y un 004.064 con una fórmula que incluye *toga*, manteniendo los vecinos inmediatos. [Dos series de siete posiciones](../mamari/orden059.md) apoyan una correspondencia local de 004 con *ihe*, pero en el otro extremo la voz puede conservar *toga* cuando cambia la segunda parte de la figura. [Los controles](../mamari/doble004.md) descartan que 004.004 sea una sustitución general. No hay por ahora base para asignar a cada componente una palabra fija ni para elegir una acepción del vocabulario de Churchill (1912).
+
+### Reconocer una fórmula y determinar su contenido
+
+La relación con el alimento del jefe tiene un antecedente en Barthel (1958). [R105](../mamari/lexicoFormula.md) recupera *ariki*, *ika* y *manu* sin las líneas objetivo, con un segmento de tolerancia. La mención de *kai* en E limita la predicción de *ika*. En [R107](../mamari/busquedaFormula.md) los dos pasajes ocupan los dos primeros lugares entre 3 428 ventanas orales. La contribución de 059 se puede retirar sin alterar ese resultado.
+
+[La prueba inversa](../mamari/conjuntoFormula.md) sitúa la cadena de G, H y R primera entre más de seis mil cadenas distintas y la de K entre la segunda y la cuarta. El procedimiento es retrospectivo. Las tres apariciones de la misma cadena se cuentan una vez. [Las cuatro fichas](../mamari/cuatroTablillas.md) distinguen la mención de un ave de la acción de volar. [R111](../mamari/verboFormula.md) tampoco permite extender a las cuatro el verbo alimentar. Quedan abiertas la sintaxis y la aportación del recitador.
 
 ## 5. Tres modelos de escritura
 

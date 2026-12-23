@@ -2,6 +2,10 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R111 · El contenido de la serie 004 522 700 600 059
+
+[Las cuatro fichas](cuatroTablillas.md) separan la lectura temática de los verbos. [Plan](planFormula059.md) · [Variantes](variantesFormula.md) · [Límites](limitesFormula.md) · [Restitución](antes034.md) · [Vocabulario](lexicoFormula.md) · [Orden](posicionFormula.md) · [Búsqueda oral](busquedaFormula.md) · [Búsqueda por pieza](retornoFormula.md) · [Todas las piezas](conjuntoFormula.md) · [Alimentar](verboFormula.md)
+
 ## R100 · De Mamari a Aruku-Kurenga y Keiti
 
 [Qué aporta 004 a 064](doble004.md) · [Siete posiciones de Bv12 y Ev6](orden059.md) · [La comparación de Br6](anclasBr6.md)

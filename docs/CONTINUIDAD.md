@@ -30,6 +30,12 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Después de R111
+
+- [R101–R109](../mamari/planFormula059.md) cubren variantes a un cambio, límites gráficos, restauración de 077, clasificación abierta de palabras, ambos sentidos de búsqueda, eliminación de puestos y búsqueda conjunta de las dos grafías. No presentar la reubicación de estos pasajes como una predicción ciega.
+- [R110](../mamari/cuatroTablillas.md) reúne G, K, H y R. [R111](../mamari/verboFormula.md) cerró la prueba propuesta al final de R110. El único positivo con un hueco fue Aa6. No repetir ese recuento.
+- Queda por distinguir si la mención de vuelo en B se asocia al signo de ave o a una construcción mayor. Antes de proponer el verbo, fijar controles con y sin figura contigua, excluir las seis líneas de la serie y comprobar que haya material en más de una pieza. Conservar por separado las variantes, la orientación y los casos ilegibles.
+
 ### Después de R100
 
 - Se completó la búsqueda de contextos del par prevista en R088. [R090](../mamari/marcos004.md) distingue los vecinos estrictos de los grupos inmediatos. Ninguno da 064 simple en el mismo marco que el compuesto. En las líneas con recitado tampoco hay control suficiente para aislar el aporte de 004.

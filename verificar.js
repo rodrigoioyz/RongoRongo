@@ -103,3 +103,11 @@ for (const nombre of ['marcos004','solos004','anclasBr6','controles004','simetri
   assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
 }
 console.log('R089–R100 · once resultados numéricos reproducidos')
+
+// R101 es el plan y R110 contiene las fichas de reconstrucción.
+for (const nombre of ['variantesFormula','limitesFormula','antes034','lexicoFormula','posicionFormula','busquedaFormula','retornoFormula','conjuntoFormula','verboFormula']) {
+  const archivo = 'mamari/' + nombre
+  const salida = require('node:child_process').execFileSync(process.execPath, [require.resolve('./' + archivo + '.js')])
+  assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
+}
+console.log('R101–R111 · nueve resultados numéricos reproducidos')

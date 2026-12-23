@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 100 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 190 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 111 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 201 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -106,3 +106,14 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R098](hitos.md#r098) | Seis versiones de la serie de 059 | ¿Qué sigue a la secuencia de cinco componentes? | Comparación |
 | [R099](hitos.md#r099) | Siete posiciones en B y E | ¿Qué ocurre al ocultar ihe y toga? | Alineación retrospectiva |
 | [R100](hitos.md#r100) | El doble 004 | ¿Se generaliza la propuesta de Ev6? | Resultado negativo |
+| [R101](hitos.md#r101) | Plan de reconstrucción | ¿Qué falta comprobar tras R099? | Protocolo |
+| [R102](hitos.md#r102) | Variantes a una edición | ¿Existe una séptima copia cercana? | Negativo acotado |
+| [R103](hitos.md#r103) | Extensión de la fórmula | ¿Cuánto se prolonga el acuerdo? | Límite gráfico |
+| [R104](hitos.md#r104) | Antes de 034 | ¿Se sostiene la restitución 077 en R? | Compatible con dudas |
+| [R105](hitos.md#r105) | Vocabulario abierto | ¿Qué expresiones se recuperan al retirar las referencias? | Centro reproducible |
+| [R106](hitos.md#r106) | Orden de segmentos | ¿Qué posición y sentido se recuperan en cada línea? | Coincidencia retrospectiva |
+| [R107](hitos.md#r107) | Todas las líneas de B y E | ¿Se recuperan ambos lugares sin elegir renglón? | Transferencia retrospectiva |
+| [R108](hitos.md#r108) | Búsqueda por pieza | ¿Se localiza la inscripción desde cada recitado? | Cuatro localizaciones |
+| [R109](hitos.md#r109) | Piezas sin recitación | ¿Qué posición ocupa la variante de K en conjunto? | Dependencia del contexto |
+| [R110](hitos.md#r110) | Cuatro reconstrucciones | ¿Qué se puede proponer para G, K, H y R? | Lectura temática |
+| [R111](hitos.md#r111) | El verbo alimentar | ¿Predice hagai la proximidad de 522 y 700? | Insuficiente |
