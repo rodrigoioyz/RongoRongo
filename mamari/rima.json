@@ -1,0 +1,390 @@
+[
+  {
+    "edition": 1,
+    "filter": false,
+    "verdict": "insuficiente",
+    "cells": [
+      {
+        "target": "rima",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 1,
+        "expected": 0.48465562127337947,
+        "delta": 0.5153443787266205,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [
+              [
+                29,
+                31
+              ]
+            ],
+            "expected": 0.15853658536585366
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.15789473684210525
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.16822429906542055
+          }
+        ]
+      },
+      {
+        "target": "moe",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 0,
+        "expected": 0.33546483030004914,
+        "delta": -0.33546483030004914,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 0,
+            "pairs": [],
+            "expected": 0
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.15789473684210525
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 2,
+            "pairs": [],
+            "expected": 0.17757009345794392
+          }
+        ]
+      },
+      {
+        "target": "ahi",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 0,
+        "expected": 0.16822429906542055,
+        "delta": -0.16822429906542055,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 0,
+            "pairs": [],
+            "expected": 0
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 0,
+            "pairs": [],
+            "expected": 0
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.16822429906542055
+          }
+        ]
+      },
+      {
+        "target": "ika",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 1,
+        "expected": 1.0559607932527924,
+        "delta": -0.05596079325279235,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 7,
+            "pairs": [
+              [
+                29,
+                24
+              ]
+            ],
+            "expected": 0.7195121951219512
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 0,
+            "pairs": [],
+            "expected": 0
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 2,
+            "pairs": [],
+            "expected": 0.3364485981308411
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": 1,
+    "filter": true,
+    "verdict": "insuficiente",
+    "cells": [
+      {
+        "target": "rima",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 1,
+        "expected": 0.48465562127337947,
+        "delta": 0.5153443787266205,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [
+              [
+                29,
+                31
+              ]
+            ],
+            "expected": 0.15853658536585366
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.15789473684210525
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.16822429906542055
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": 2,
+    "filter": false,
+    "verdict": "insuficiente",
+    "cells": [
+      {
+        "target": "rima",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 1,
+        "expected": 0.4753098268808561,
+        "delta": 0.5246901731191439,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [
+              [
+                31,
+                31
+              ]
+            ],
+            "expected": 0.15853658536585366
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.15789473684210525
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.1588785046728972
+          }
+        ]
+      },
+      {
+        "target": "moe",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 0,
+        "expected": 0.3261190359075258,
+        "delta": -0.3261190359075258,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 0,
+            "pairs": [],
+            "expected": 0
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.15789473684210525
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 2,
+            "pairs": [],
+            "expected": 0.16822429906542055
+          }
+        ]
+      },
+      {
+        "target": "ahi",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 0,
+        "expected": 0.1588785046728972,
+        "delta": -0.1588785046728972,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 0,
+            "pairs": [],
+            "expected": 0
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 0,
+            "pairs": [],
+            "expected": 0
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.1588785046728972
+          }
+        ]
+      },
+      {
+        "target": "ika",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 1,
+        "expected": 1.0372692044677456,
+        "delta": -0.03726920446774562,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 7,
+            "pairs": [
+              [
+                31,
+                28
+              ]
+            ],
+            "expected": 0.7195121951219512
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 0,
+            "pairs": [],
+            "expected": 0
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 2,
+            "pairs": [],
+            "expected": 0.3177570093457944
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "edition": 2,
+    "filter": true,
+    "verdict": "insuficiente",
+    "cells": [
+      {
+        "target": "rima",
+        "groups": 3,
+        "tablets": [
+          "A"
+        ],
+        "observed": 1,
+        "expected": 0.4753098268808561,
+        "delta": 0.5246901731191439,
+        "details": [
+          {
+            "id": "Ab1",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [
+              [
+                31,
+                31
+              ]
+            ],
+            "expected": 0.15853658536585366
+          },
+          {
+            "id": "Ab7",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.15789473684210525
+          },
+          {
+            "id": "Aa8",
+            "groups": 1,
+            "segments": 1,
+            "pairs": [],
+            "expected": 0.1588785046728972
+          }
+        ]
+      }
+    ]
+  }
+]

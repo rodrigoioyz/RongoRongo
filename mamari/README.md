@@ -12,6 +12,19 @@
 
 Es una **paráfrasis hipotética**. Los verbos, la puntuación y los corchetes son editoriales. Las tres fórmulas separan series y podrían comunicar más información. No sabemos qué decían. Ca7 sirve como párrafo de análisis porque es una línea completa en la edición elegida. No se presupone que allí terminara una oración antigua.
 
+### Qué se pudo contrastar fuera de Mamari
+
+Los cierres de las fórmulas I, II y III tienen cuatro componentes. Las siguientes asociaciones resumen la voz de Metoro en A, B y E. Las palabras son pistas de recitación. No se pueden concatenar como una oración traducida.
+
+| Componente | Posible evocación | Pares en D1 y D2, sin Mamari |
+|---|---|---|
+| 670 | *moe*, reposo o sueño | 16 y 15 de 38 |
+| 008 | *ahi*, fuego | 16 y 16 de 57 |
+| 078 | Sin resolver | *Rima* queda cerca en 1 de 3, todos de Tahua |
+| 711 | *ika*, pez | 16 y 16 de 20 |
+
+[R052 · Candidatos para moe](moe.md) · [R053 · Un solo uso por mención](pares.md) · [R054 · Tres palabras rivales](especificidad.md) · [R055 · El límite de 078](rima.md)
+
 ### Cómo recorrer la línea
 
 | Grupos D1 | Qué se observa | Lectura propuesta |
