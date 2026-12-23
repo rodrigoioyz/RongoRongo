@@ -1,0 +1,117 @@
+# Mamari · Una línea completa alrededor de la luna llena
+
+[Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
+
+## R051
+
+**Qué parece comunicar Ca7.** La línea ordena noches de una lunación. Permite situar la transición de una serie de seis noches al plenilunio y el inicio de otra serie. La hipótesis calendárica y varias identificaciones tienen antecedentes en Barthel (1958), Guy (1990), Horley (2011) y Valério (2024). El aporte aquí es cotejar todos los componentes con los tres retornos del recitado, incluidos sus desacuerdos.
+
+### Reconstrucción en español
+
+> Pasan las seis noches de la primera serie Kokore. [Fórmula I.] Siguen Maharu, Hua y las noches que llevan al siguiente grupo. [Fórmula II.] La Luna se acerca a su plenitud y llega la noche de la luna llena, probablemente Motohi. [Fórmula III.] Comienza otra serie Kokore. Aquí se cuentan la primera y la segunda noche.
+
+Es una **paráfrasis hipotética**. Los verbos, la puntuación y los corchetes son editoriales. Las tres fórmulas separan series y podrían comunicar más información. No sabemos qué decían. Ca7 sirve como párrafo de análisis porque es una línea completa en la edición elegida. No se presupone que allí terminara una oración antigua.
+
+### Cómo recorrer la línea
+
+| Grupos D1 | Qué se observa | Lectura propuesta |
+|---|---|---|
+| 01–06 | Seis 040 iguales | Primera serie Kokore. Los ordinales se deducen de la posición. |
+| 07–11 | Fórmula I | Separa la serie de seis de las noches siguientes. |
+| 12–15 | Tres 040, uno modificado, y un 059f | Maharu y Hua son los dos primeros candidatos. |
+| 16–20 | Fórmula II | Abre paso al tramo del plenilunio. |
+| 21–24 | Dos 040, 143 y 152 | Aumento de plenitud y posible Motohi. |
+| 25–30 | Fórmula III con 600 adicional | Primer retorno tras 152. |
+| 31–32 | Dos 040 | En la edición de Barthel siguen tres 040 al comienzo de Ca8. |
+
+### Glifo por glifo
+
+G identifica un grupo en [D1, línea Ca7 de Rongopy](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). C identifica un componente. G repetido indica una unión editorial. Los números son códigos de catálogo. Las letras conservan variantes gráficas. Un componente no equivale necesariamente a una palabra. Las descripciones se apoyan en Guy (1990), Horley (2011) y Valério (2024, tablas 10.1 y 10.2).
+
+| Grupo | Componente | Código | Observación o interpretación condicional |
+|---|---|---|---|
+| G01 | C01 | 040 | Creciente 1 de seis. Posible Kokore *tahi*. |
+| G02 | C02 | 040 | Creciente 2 de seis. Posible Kokore *rua*. |
+| G03 | C03 | 040 | Creciente 3 de seis. Posible Kokore *toru*. |
+| G04 | C04 | 040 | Creciente 4 de seis. Posible Kokore *hā*. |
+| G05 | C05 | 040 | Creciente 5 de seis. Posible Kokore *rima*. |
+| G06 | C06 | 040 | Creciente 6 de seis. Posible Kokore *ono*. |
+| G07 | C07 | 390 | Inicio I. Figura con un creciente unido. |
+| G07 | C08 | 041 | Primer 041 de I, unido a 390. |
+| G08 | C09 | 378 | Figura intermedia. D1 omite aquí la variante y de Barthel. |
+| G09 | C10 | 041 | Segundo 041 de I, separado. |
+| G10 | C11 | 670 | Ave de pico largo. Abre el cierre de cuatro componentes. |
+| G11 | C12 | 008 | Forma estrellada. Posible evocación del fuego. |
+| G11 | C13 | 078 | Elemento intermedio. No se le puede asignar una palabra fija. |
+| G11 | C14 | 711 | Pez. Termina I antes de la serie siguiente. |
+| G12 | C15 | 040 | Creciente aislado. Candidato a Maharu por posición. |
+| G13 | C16 | 074f | Distingue este grupo del anterior. Candidato a *hua*. |
+| G13 | C17 | 040 | Creciente unido a 074f. El nombre propuesto abarca todo el grupo. |
+| G14 | C18 | 059f | Forma de gancho. Podría nombrar una noche o modificar G15. |
+| G15 | C19 | 040 | Creciente tras 059f. Su puesto depende de cómo se cuente G14. |
+| G16 | C20 | 390 | Inicio II. Misma figura de G07. |
+| G16 | C21 | 041 | Primer 041 de II. |
+| G17 | C22 | 378y | Variante y de la figura intermedia. |
+| G18 | C23 | 041h | Segundo 041 de II, variante h. |
+| G19 | C24 | 670 | Comienza el mismo cierre de cuatro componentes. |
+| G20 | C25 | 008 | Vuelve la forma estrellada. |
+| G20 | C26 | 078 | Se conserva aunque en la voz falte *rima*. |
+| G20 | C27 | 711 | Pez. Termina II antes del tramo central. |
+| G21 | C28 | 044 | Adjunto al creciente. Guy propone identificarlo como 078. |
+| G21 | C29 | 040 | Creciente modificado. El grupo abre la serie central. |
+| G22 | C30 | 040 | Último creciente simple antes de 143. |
+| G23 | C31 | 143 | Creciente grueso. Posible víspera de la plenitud o la propia noche plena. |
+| G24 | C32 | 152 | Figura sentada dentro de un contorno redondo. Candidato principal a la luna llena, Motohi. |
+| G25 | C33 | 600 | Ave añadida en III. El recitado no contiene aquí *manu*. |
+| G25 | C34 | 390 | La misma figura inicial. D2 invierte su orden respecto de 600. |
+| G25 | C35 | 041 | Primer 041 de III. |
+| G26 | C36 | 378y | Figura intermedia con variante y. |
+| G27 | C37 | 041 | Segundo 041 de III. |
+| G28 | C38 | 670y | Variante y del ave. Abre el último cierre de Ca7. |
+| G29 | C39 | 008 | Esta vez la forma estrellada ocupa un grupo independiente. |
+| G30 | C40 | 078 | Se une únicamente al pez en D1. |
+| G30 | C41 | 711 | Pez. Termina III tras el posible plenilunio. |
+| G31 | C42 | 040 | Primer creciente de la nueva serie. Posible Kokore *tahi*. |
+| G32 | C43 | 040 | Segundo creciente. Posible Kokore *rua*. La cuenta continuaría en Ca8. |
+
+### Qué cambia al cambiar de edición
+
+D1 da 32 grupos y D2 da 33. Ambas matrices reúnen 43 componentes. En D2 la primera unión se divide y 041 pasa a unirse a 378. En el segundo cierre se separa 008 de 078.711. En el tercer inicio se invierten 600 y 390. D2 normaliza variantes. Las ediciones tienen fuentes comunes.
+
+Las tres fórmulas comparten la secuencia **390 · 041 · 378 · 041 · 670 · 008 · 078 · 711** al omitir el 600 adicional, las variantes y los límites de grupo. En Ca7 los seis 041 están en fórmulas y los trece 040 fuera de ellas. Son recuentos descriptivos del pasaje. Los dieciséis grupos restantes fuera de las fórmulas incluyen también signos sin 040, por lo que contar crecientes y contar noches son operaciones distintas.
+
+El [libro de Barthel (1958, p. 61)](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=61) conserva detalles que se pierden al normalizar. Entre ellos están marcas en 670 y los tres crecientes iniciales de Ca8 ausentes de D1. La inversión de la orientación de los peces alrededor de la luna llena se discute en Guy (1990) y Horley (2011). El código numérico 711 por sí solo no la conserva. [Horley (2009, fig. 3)](https://kohaumotu.org/Rongorongo/Papers/Horley_2009.pdf#page=6) documenta signos en el canto entre Ca6 y Ca7 que completan la fórmula anterior. No los sumamos a la línea de D1. El inventario cubre la transcripción elegida, no todas las incisiones de la madera.
+
+### Cuánto se puede precisar en el centro
+
+- [R006](../iteraciones/hitos.md#r006) ya comparó las listas históricas. De 512 configuraciones, 12 respetaron los límites estrictos de las dos series. Todas sitúan Maharu y Hua en G12 y G13. Esas doce configuraciones comparten supuestos y datos.
+- En G14–15, si cada grupo ocupa una noche, el orden de Thomson y Métraux sugiere **Atua, Hotu**. Valério (2024) considera también **Hotu, Atua**. La lista de Englert omite Hotu. Si 059f modifica al creciente siguiente, ambos grupos pueden ocupar una sola noche. La incertidumbre se transmite a los nombres siguientes.
+- En G21–24, con cuatro puestos independientes y Motohi al final, las listas sugieren **Maure, Ina-ira, Rakau, Motohi**, en ese orden. Es una posibilidad condicionada por el recuento. En nueve de los doce ajustes de R006, Motohi cae en G24. En los otros tres cae en G23. Nueve de doce no es una probabilidad de acierto.
+
+### Qué recitó Metoro
+
+Resumen de los 29 segmentos de [Scheuermann (2024, XXII)](https://forschungskontor.hier-im-netz.de/8-Alt-Rapanui%20V8-1.4.pdf#page=53). W numera las unidades orales. La tabla sigue la voz en su propio orden, sin repartir palabras entre signos a la fuerza.
+
+| Segmentos | Contenido aproximado |
+|---|---|
+| W01–04 | Alusiones a un pie, la luna y una persona. No enumera seis nombres Kokore. |
+| W05–07 | Primer retorno de *moe*, *ahi*, *ika* (reposo o sueño, fuego, pez). *Rima* aparece en el último segmento. |
+| W08–15 | Luna, *hua*, una referencia a estar sentado y menciones de personas. |
+| W16–18 | Segundo retorno. Falta *rima*. |
+| W19–22 | *Kava*, dos lunas, una luna sentada y una persona dentro de una casa de oración. |
+| W23–25 | Persona y luna, antes del último retorno. |
+| W26–28 | Tercer retorno. *Rima* acompaña a *ahi*. |
+| W29 | Dos lunas, en correspondencia posible con los dos 040 finales. |
+
+**La diferencia más informativa** está en G24. La figura encerrada puede señalar el plenilunio en la serie y evocar en W22 a una persona dentro de una casa. Son dos maneras de interpretar la misma imagen. El recitado no da aquí el nombre Motohi. Tampoco demuestra una instrucción sobre cuándo pescar.
+
+### Cómo se comprobó la lectura
+
+1. [R047](protocolo.md) fijó la predicción. [R048](resultado.md) encontró una sola fórmula oral estricta de tres previstas.
+2. [R049](tahua.md) mostró que *ahi* seguido de *ika* en Tahua no predice allí la pareja gráfica 670 y 711.
+3. [R050](orden.md) localizó *moe* → *ahi* → *ika* en cinco de las siete parejas del calendario y en ninguna de las tres externas. Cada palabra pertenece a una unidad oral consecutiva y puede ir acompañada de otras. Las 83 líneas proceden de un mismo recitador.
+4. [Control de esta edición](cotejo.js). Ejecutar `node mamari/cotejo.js` desde la raíz para verificar la tabla, los tres retornos gráficos y las diferencias con D2.
+
+### Predicción para R052
+
+Si 008 y 711 sirven de apoyo a *ahi* e *ika*, las cinco posiciones anteriores del núcleo permiten cuatro candidatos distintos para *moe* (390, 041, 378, 670). Por proximidad al cierre se propone **670**. Se comprobará si supera a cada rival fuera de Ca6–8 en las 80 líneas restantes con voz. Se contará una vez cada grupo que contiene el signo. Un acierto exige *moe* a distancia proporcional máxima de 0,08 entre centros de grupo y segmento, dentro de la misma línea. Como control se desplazarán circularmente las posiciones orales por todos los desfases posibles de cada línea, incluido cero, y se restará la tasa media de aciertos del control. Se exigirá una ventaja positiva y estrictamente mayor que la de cada rival en ambas ediciones, con al menos cinco grupos en dos tablillas para cada candidato. Si falta cobertura, no será posible elegir. Es un contraste de asociación con la voz, sin asumir que 008 y 711 estén descifrados.
