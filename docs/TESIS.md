@@ -59,6 +59,9 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R181–R182 | ¿Qué hay en las otras dos posiciones? | [La descripción del ave de dos cabezas](../mamari/ave683.md) tiene paralelos en la familia 680–684. Para 095f sigue faltando una lectura. |
 | R183–R187 | ¿Qué conserva el paralelo del 683? | [Hv8 y Pv9–10](../mamari/paraleloHv8.md) se ubican por dos límites. Ningún ajuste obliga a igualar el centro. En otro pasaje 599g alterna con 009. |
 | R188–R191 | ¿Qué dice Metoro frente a los dos 599 de Ab7? | [Dos menciones de *nuku ragi*](../mamari/nukuRagi.md) recuperadas por orden y distancia. Fuera de Ab7 la asociación con *ragi* se debilita. |
+| R192–R193 | ¿Qué puede recuperarse de la voz de Metoro? | [802 segmentos](../mamari/vozMamari.md), incluida una tachadura. La segmentación y el recorrido de la tablilla requieren [dos órdenes](../mamari/baseMamari.md). |
+| R194 | ¿Qué se repite en Ca10–Ca12? | [Seis vueltas](../mamari/serieMoko.md) de una serie con ave. La relación de 400 con el vuelo depende del contexto. |
+| R195–R197 | ¿Qué se puede leer de Mamari? | [Las 28 fichas](../mamari/README.md#mamari-línea-por-línea) muestran una sección lunar, listas y correspondencias locales. La sintaxis y el sentido global siguen abiertos. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

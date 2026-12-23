@@ -1,6 +1,34 @@
-# Mamari · Una línea completa alrededor de la luna llena
+# Mamari · Lectura crítica de las dos caras
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
+
+## Mamari línea por línea
+
+R192–R197 · 23 de diciembre de 2026
+
+La lectura más segura del contenido es el **pasaje lunar de parte de Ca6 a parte de Ca8**. Fuera de él se pueden seguir enumeraciones y cambios de fórmula. El recitado de Metoro aporta otras asociaciones, aunque su relación con lo que quiso comunicar el escriba sigue abierta.
+
+**Cara a** · 391 segmentos, 67 glosas
+
+[Ca1](lecturaCa.md#ca1) · [Ca2](lecturaCa.md#ca2) · [Ca3](lecturaCa.md#ca3) · [Ca4](lecturaCa.md#ca4) · [Ca5](lecturaCa.md#ca5) · [Ca6](lecturaCa.md#ca6) · [Ca7](lecturaCa.md#ca7) · [Ca8](lecturaCa.md#ca8) · [Ca9](lecturaCa.md#ca9) · [Ca10](lecturaCa.md#ca10) · [Ca11](lecturaCa.md#ca11) · [Ca12](lecturaCa.md#ca12) · [Ca13](lecturaCa.md#ca13) · [Ca14](lecturaCa.md#ca14)
+
+**Cara b** · 411 segmentos, 73 glosas
+
+[Cb1](lecturaCb.md#cb1) · [Cb2](lecturaCb.md#cb2) · [Cb3](lecturaCb.md#cb3) · [Cb4](lecturaCb.md#cb4) · [Cb5](lecturaCb.md#cb5) · [Cb6](lecturaCb.md#cb6) · [Cb7](lecturaCb.md#cb7) · [Cb8](lecturaCb.md#cb8) · [Cb9](lecturaCb.md#cb9) · [Cb10](lecturaCb.md#cb10) · [Cb11](lecturaCb.md#cb11) · [Cb12](lecturaCb.md#cb12) · [Cb13](lecturaCb.md#cb13) · [Cb14](lecturaCb.md#cb14)
+
+### Tres pasajes para empezar
+
+- [Ca7](lecturaCa.md#ca7) permite seguir un recuento y situar el posible plenilunio. No todos los nombres de noche se pueden recuperar.
+- [Ca10 a Ca12](serieMoko.md) repiten seis veces el comienzo de una serie sobre lagarto, luna, kava y ave en la voz de Metoro. Una de las seis cambia el monte por otra expresión.
+- [Cb10](lecturaCb.md#cb10) y [Cb12](lecturaCb.md#cb12) conservan la expresión de vuelo mientras cambia el orden de las palabras siguientes.
+
+### Visor y comprobación
+
+[Descargar el visor HTML](https://github.com/rodrigoioyz/RongoRongo/raw/refs/heads/main/mamari/lecturaMamari.html) · [Archivo](lecturaMamari.html) · [Recuentos](baseMamari.md) · [Convenciones orales](vozMamari.md) · [Comprobación del visor](probarVisor.js)
+
+Abre el HTML en un navegador. Permite buscar una palabra completa o un número de tres cifras y elegir el orden de los renglones o el de Metoro. Para consultar sin conexión deja las fotos originales de [la cara a](Rongorongo_C-a_Mamari.jpg) y [la cara b](Rongorongo_C-b_Mamari.jpg) en la misma carpeta. Las vistas alternan el giro de 180° y muestran márgenes de los renglones vecinos. Las posiciones se tomaron de las ediciones. No se afirma haber identificado de nuevo cada trazo en estas fotos.
+
+Para reproducir las fichas desde la raíz, ejecutar `node mamari/lecturaMamari.js ab --escribir` y `node mamari/visorMamari.js --escribir`. Las glosas y las inferencias son trabajo editorial en [notasCa.json](notasCa.json) y [notasCb.json](notasCb.json). Los programas recuperan las dos series de grupos y el recitado y comprueban la cobertura. `node verificar.js` coteja la edición con los datos.
 
 ## R191 · El paralelo de Santiago y la voz de Tahua
 

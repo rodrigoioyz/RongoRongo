@@ -111,6 +111,10 @@ Priorizar I6, Ia14, el grupo 36 de Er5 y Qv9. Registrar foto o calco, procedenci
 
 Fijar los criterios antes de examinar otra familia textual. H y P ya participaron en la detección del patrón. Un ejemplo nuevo debe aportar una predicción comprobable.
 
+### Después de la edición de Mamari
+
+Los [28 renglones](../mamari/README.md#mamari-línea-por-línea) conservan la segmentación de trabajo. Contrastar las variantes orales con el manuscrito de Jaussen, en especial Cb4 W14 y Cb10 W1–5. Buscar fuera de C una secuencia de cantidades crecientes seguida de una marca estable y otra modificada, como en [Ca11](../mamari/lecturaCa.md#ca11). Reservar el recitado hasta fijar los límites gráficos. R194 ya comprobó el prefijo 760 040 006 y el contraste 400 y 430 en las matrices actuales.
+
 ### Actualizar este registro
 
 Buscar primero por glifo, pieza y tipo de prueba. Para añadir un resultado, anotar fecha, pregunta, dato nuevo, edición, pasaje excluido, control, aciertos, fallos, decisión y archivo. Evitar repetir la gramática visual, las búsquedas fonéticas generales o los conteos existentes sin evidencia nueva.

@@ -2104,3 +2104,69 @@ En 118 segmentos con ragi hay cuatro con manu. A cuatro puntos ninguno tiene cer
 **Decisión.** Contrastar Br5 W14 y Ab7 W77 con la fórmula corta de Ev2. Revisar el alcance oral de la acción antes de suplir signos.
 
 [nukuRagi.md](../mamari/nukuRagi.md) · [paraleloHv8.js](../mamari/paraleloHv8.js) · [paraleloHv8.json](../mamari/paraleloHv8.json)
+
+## R192
+
+**Las veintiocho líneas de Mamari · ¿Coinciden los grupos y el orden del recitado?**
+2026-12-23 · Cotejo documental
+
+En 15 líneas cambia el número de grupos y en cinco cambia el total de componentes. D1 y D2 suman 999 posiciones de componentes, con 53 y 69 sin identificar. Solo Cb8 iguala el número de grupos de ambas matrices y el de segmentos orales.
+
+**Decisión.** Numerar G y W de forma independiente. Conservar Ca1–Cb14 para consulta y mostrar el orden histórico de la voz.
+
+[baseMamari.md](../mamari/baseMamari.md) · [baseMamari.js](../mamari/baseMamari.js)
+
+## R193
+
+**De los índices de C al recitado de Metoro · ¿Qué puede pronunciarse sin adivinar la lectura de los signos?**
+2026-12-23 · Edición de trabajo
+
+La clave de los 234 índices distintos de C permite recorrer 802 segmentos. Se conserva la indicación de tachadura en Cb4 W14. El testimonio de Jaussen es selectivo.
+
+**Decisión.** Separar la voz histórica de la escritura. Explicitar las variantes locales y mantener la numeración incluso donde hay una tachadura.
+
+[vozMamari.md](../mamari/vozMamari.md) · [vozMamari.js](../mamari/vozMamari.js)
+
+## R194
+
+**Las seis vueltas de Ca10 a Ca12 · ¿Qué cambia tras 760 040 006 y tras moko, marama y kava?**
+2026-12-23 · Correspondencia local
+
+Los dos inicios elegidos retrospectivamente aparecen en las mismas tres líneas con 3, 2 y 1 vueltas. En las tres posiciones de 400 el segmento de ave incluye rere. En las tres de 430 falta rere. Cinco finales tienen 047 y mauga y el restante 002 e inoino erua.
+
+**Decisión.** Conservar la diferencia como local. Fuera de estas tres líneas cuatro parejas únicas de 400 con manu carecen de rere en cada edición.
+
+[serieMoko.md](../mamari/serieMoko.md) · [serieMoko.js](../mamari/serieMoko.js)
+
+## R195
+
+**Mamari de Ca1 a Ca14 · ¿Qué se puede reconstruir de la cara a completa?**
+2026-12-23 · Edición por línea
+
+Se cotejaron 396 y 405 grupos con 391 segmentos orales resumidos en 67 intervalos. Se distinguen el calendario parcial, las seis vueltas, la cuenta de Ca11 y la serie de honu con su extremo incierto.
+
+**Decisión.** Dejar visibles los límites del calendario, la laguna de Ca12 en D2 y la última mano de Ca14 sin asignación segura.
+
+[lecturaCa.md](../mamari/lecturaCa.md) · [notasCa.json](../mamari/notasCa.json) · [lecturaMamari.js](../mamari/lecturaMamari.js)
+
+## R196
+
+**Mamari de Cb1 a Cb14 · ¿Qué permite seguir el recitado en la segunda cara?**
+2026-12-23 · Edición por línea
+
+Se presentan 374 y 375 grupos con 411 segmentos orales en 73 intervalos. Cb4 conserva una alternancia delimitada. En Cb8 la división interna varía pese al mismo total de grupos y segmentos. Cb10 y Cb12 invierten dos términos.
+
+**Decisión.** Evitar una regla global de orden y mantener abiertos el final de Cb14 y el comienzo de la composición.
+
+[lecturaCb.md](../mamari/lecturaCb.md) · [notasCb.json](../mamari/notasCb.json) · [lecturaMamari.js](../mamari/lecturaMamari.js)
+
+## R197
+
+**Visor fotográfico de Mamari · ¿Cómo comprobar la reconstrucción de una línea sin perder su contexto?**
+2026-12-23 · Edición integrada
+
+Veintiocho franjas orientativas de dos fotos históricas acompañan 140 glosas de la voz, los grupos de las dos ediciones, la discusión y las incertidumbres. Se probaron las búsquedas y los dos órdenes de navegación.
+
+**Decisión.** Mantener las fotos completas sin retoque y permitir la consulta del calco y del registro oral. No suplir incisiones perdidas a partir de palabras.
+
+[lecturaMamari.html](../mamari/lecturaMamari.html) · [visorMamari.js](../mamari/visorMamari.js) · [probarVisor.js](../mamari/probarVisor.js) · [Rongorongo_C-a_Mamari.jpg](../mamari/Rongorongo_C-a_Mamari.jpg) · [Rongorongo_C-b_Mamari.jpg](../mamari/Rongorongo_C-b_Mamari.jpg)

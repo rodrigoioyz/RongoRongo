@@ -71,6 +71,50 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R192–R197. Cobertura total de las dos caras y límites de la inferencia.
+{
+  const {fichas,cuenta,resumen}=require('./mamari/baseMamari.js')
+  const {anotar,md}=require('./mamari/lecturaMamari.js')
+  const {pagina,fotos}=require('./mamari/visorMamari.js')
+  const {datos}=require('./mamari/serieMoko.js')
+  assert.equal(read('mamari/baseMamari.md'),resumen)
+  assert.deepEqual(fichas.filter(x=>x.D1.length===x.W.length&&x.D2.length===x.W.length).map(x=>x.l),['Cb8'])
+  assert.equal(fichas.filter(x=>x.D1.length!==x.D2.length).length,15)
+  for(const c of 'ab'){
+    const f=anotar(c)
+    assert.equal(md(c),read('mamari/lecturaC'+c+'.md'))
+    assert.equal(f.length,14)
+    assert.equal(cuenta(f)[0].segmentos,c==='a'?391:411)
+    assert.equal(f.flatMap(x=>x.bloques).length,c==='a'?67:73)
+    for(const x of f){
+      assert.deepEqual(x.bloques.flatMap(b=>b.segmentos),x.w)
+      assert.equal(x.g1.length,x.D1.length)
+      assert.equal(x.g2.length,x.D2.length)
+    }
+    const foto=fotos[c]
+    assert.equal(foto.centros.length,14)
+    assert(foto.centros.every((y,i)=>y>0&&y<foto.alto&&(!i||y<foto.centros[i-1])))
+  }
+  for(const [i,d] of datos.entries()){
+    assert.equal(d.graf.length,6)
+    assert.equal(d.hab.length,6)
+    assert.equal(d.sinVoz.length,0)
+    assert.equal(d.casos.filter(x=>x.grupo[3]===400).length,3)
+    assert(d.casos.every(x=>x.manu&&[400,430].includes(x.grupo[3])&&((x.grupo[3]===400)===x.rere)))
+    assert.equal(d.casos.filter(x=>x.grupo[4]===47&&x.mauga).length,5)
+    assert.equal(d.casos.filter(x=>x.grupo[4]===2&&x.inoino).length,1)
+    const control=d.resumen.map(x=>[x.total,x.rere,x.otra,x.ambigua,x.ausente])
+    assert.deepEqual(control,i===0?[[13,1,4,6,2],[28,1,3,2,22]]:[[14,2,4,6,2],[27,0,4,2,21]])
+  }
+  const html=pagina()
+  assert.equal(html,read('mamari/lecturaMamari.html'))
+  assert.equal(html.split('<article id=').length-1,28)
+  assert.equal(html.split('class="grupo"').length-1,1550)
+  assert.equal(html.split('class="voz"').length-1,802)
+  require('./mamari/probarVisor.js')
+  console.log('R192–R197 · Mamari completa, 28 líneas y 140 intervalos con glosa')
+}
+
 // R183–R191. Separar la elección del intervalo, la alineación y el recitado.
 {
   const {calcular,matriz,maximo} = require('./mamari/paraleloHv8.js')

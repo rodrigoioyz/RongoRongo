@@ -3841,5 +3841,103 @@
     "version": null,
     "revision": "Mamari · R190",
     "ruta": "mamari/Ab7-hetuu.png"
+  },
+  {
+    "name": "baseMamari.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R192",
+    "ruta": "mamari/baseMamari.md"
+  },
+  {
+    "name": "baseMamari.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R192",
+    "ruta": "mamari/baseMamari.js"
+  },
+  {
+    "name": "vozMamari.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R193",
+    "ruta": "mamari/vozMamari.md"
+  },
+  {
+    "name": "vozMamari.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R193",
+    "ruta": "mamari/vozMamari.js"
+  },
+  {
+    "name": "serieMoko.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R194",
+    "ruta": "mamari/serieMoko.md"
+  },
+  {
+    "name": "serieMoko.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R194",
+    "ruta": "mamari/serieMoko.js"
+  },
+  {
+    "name": "lecturaCa.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R195",
+    "ruta": "mamari/lecturaCa.md"
+  },
+  {
+    "name": "notasCa.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R195",
+    "ruta": "mamari/notasCa.json"
+  },
+  {
+    "name": "lecturaMamari.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R195",
+    "ruta": "mamari/lecturaMamari.js"
+  },
+  {
+    "name": "lecturaCb.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R196",
+    "ruta": "mamari/lecturaCb.md"
+  },
+  {
+    "name": "notasCb.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R196",
+    "ruta": "mamari/notasCb.json"
+  },
+  {
+    "name": "lecturaMamari.html",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R197",
+    "ruta": "mamari/lecturaMamari.html"
+  },
+  {
+    "name": "visorMamari.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R197",
+    "ruta": "mamari/visorMamari.js"
+  },
+  {
+    "name": "probarVisor.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R197",
+    "ruta": "mamari/probarVisor.js"
   }
 ]

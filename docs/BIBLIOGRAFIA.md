@@ -217,6 +217,9 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R181–R182 · Doble arco y 095f](../mamari/ave683.md) | Barthel, 1958, índices 95 y 680–684, notas 2 y 3 sobre las descripciones de Metoro y Jaussen n.º 244 citado allí · Scheuermann, 2023, entrada 95 y p. 39 del PDF · Spaelti, s. f. · [CEIPP, B](https://kohaumotu.org/rongorongo_org/translit/b.html) · R035 |
 | [R183–R187 · El 683 de Hv8 y el giro de Pv9](../mamari/paraleloHv8.md) | Barthel, 1958, [pp. 67–69 del facsímil](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf#page=25) e índices de 9, 93 y 599 · Fischer, 1997 y Spaelti, s. f., comparación de H y P · *Rongorongo H-v Great Santiago (unretouched)*, 1935 · *Rongorongo P-v Great St Petersburg*, s. f. · R035 y R074–R075 |
 | [R188–R191 · Los dos nuku ragi de Ab7](../mamari/nukuRagi.md) | Barthel, 1958, recitados de Tahua VII y XIII · CEIPP, s. f., [Aa5](https://kohaumotu.org/rongorongo_org/a/aa05.html) y [Ab7](https://www.kohaumotu.org/rongorongo_org/a/ab07.html) · Spaelti, s. f. · Museo del Trocadero, s. f.-a · *Rongorongo A-b Tahua right*, 1935 · R035, R058 y R180 |
+| [R192](../mamari/baseMamari.md) · [R193](../mamari/vozMamari.md) · [R194](../mamari/serieMoko.md) | Barthel, 1958, pp. 190–195 · *Metoro’s readings*, s. f. · Guy, 1999 · Spaelti, s. f. · matrices del proyecto |
+| [R195 · Ca1–Ca14](../mamari/lecturaCa.md) y [R196 · Cb1–Cb14](../mamari/lecturaCb.md) | Barthel, 1958 · *Metoro’s readings*, s. f. · Guy, 1990 y 1999 · Horley, 2009 y 2011 · Valério, 2024 · Ministerio de Desarrollo Social y Familia, s. f. · R051–R060, R084–R088, R151–R153 y R163–R182 |
+| [R197 · Visor de las 28 líneas](../mamari/lecturaMamari.html) | R192–R196 · *Rongorongo C-a Mamari* y *Rongorongo C-b Mamari*, 1935, Wikimedia Commons, CC BY-SA 3.0. Franjas orientativas y giros del proyecto. |
 
 ## Ediciones digitales y pasajes
 

@@ -3640,6 +3640,89 @@
         "paraleloHv8.js",
         "paraleloHv8.json"
       ]
+    },
+    {
+      "id": "R192",
+      "fecha": "2026-12-23",
+      "tema": "Las veintiocho líneas de Mamari",
+      "pregunta": "¿Coinciden los grupos y el orden del recitado?",
+      "estado": "Cotejo documental",
+      "hallazgo": "En 15 líneas cambia el número de grupos y en cinco cambia el total de componentes. D1 y D2 suman 999 posiciones de componentes, con 53 y 69 sin identificar. Solo Cb8 iguala el número de grupos de ambas matrices y el de segmentos orales.",
+      "decision": "Numerar G y W de forma independiente. Conservar Ca1–Cb14 para consulta y mostrar el orden histórico de la voz.",
+      "fuentes": [
+        "baseMamari.md",
+        "baseMamari.js"
+      ]
+    },
+    {
+      "id": "R193",
+      "fecha": "2026-12-23",
+      "tema": "De los índices de C al recitado de Metoro",
+      "pregunta": "¿Qué puede pronunciarse sin adivinar la lectura de los signos?",
+      "estado": "Edición de trabajo",
+      "hallazgo": "La clave de los 234 índices distintos de C permite recorrer 802 segmentos. Se conserva la indicación de tachadura en Cb4 W14. El testimonio de Jaussen es selectivo.",
+      "decision": "Separar la voz histórica de la escritura. Explicitar las variantes locales y mantener la numeración incluso donde hay una tachadura.",
+      "fuentes": [
+        "vozMamari.md",
+        "vozMamari.js"
+      ]
+    },
+    {
+      "id": "R194",
+      "fecha": "2026-12-23",
+      "tema": "Las seis vueltas de Ca10 a Ca12",
+      "pregunta": "¿Qué cambia tras 760 040 006 y tras moko, marama y kava?",
+      "estado": "Correspondencia local",
+      "hallazgo": "Los dos inicios elegidos retrospectivamente aparecen en las mismas tres líneas con 3, 2 y 1 vueltas. En las tres posiciones de 400 el segmento de ave incluye rere. En las tres de 430 falta rere. Cinco finales tienen 047 y mauga y el restante 002 e inoino erua.",
+      "decision": "Conservar la diferencia como local. Fuera de estas tres líneas cuatro parejas únicas de 400 con manu carecen de rere en cada edición.",
+      "fuentes": [
+        "serieMoko.md",
+        "serieMoko.js"
+      ]
+    },
+    {
+      "id": "R195",
+      "fecha": "2026-12-23",
+      "tema": "Mamari de Ca1 a Ca14",
+      "pregunta": "¿Qué se puede reconstruir de la cara a completa?",
+      "estado": "Edición por línea",
+      "hallazgo": "Se cotejaron 396 y 405 grupos con 391 segmentos orales resumidos en 67 intervalos. Se distinguen el calendario parcial, las seis vueltas, la cuenta de Ca11 y la serie de honu con su extremo incierto.",
+      "decision": "Dejar visibles los límites del calendario, la laguna de Ca12 en D2 y la última mano de Ca14 sin asignación segura.",
+      "fuentes": [
+        "lecturaCa.md",
+        "notasCa.json",
+        "lecturaMamari.js"
+      ]
+    },
+    {
+      "id": "R196",
+      "fecha": "2026-12-23",
+      "tema": "Mamari de Cb1 a Cb14",
+      "pregunta": "¿Qué permite seguir el recitado en la segunda cara?",
+      "estado": "Edición por línea",
+      "hallazgo": "Se presentan 374 y 375 grupos con 411 segmentos orales en 73 intervalos. Cb4 conserva una alternancia delimitada. En Cb8 la división interna varía pese al mismo total de grupos y segmentos. Cb10 y Cb12 invierten dos términos.",
+      "decision": "Evitar una regla global de orden y mantener abiertos el final de Cb14 y el comienzo de la composición.",
+      "fuentes": [
+        "lecturaCb.md",
+        "notasCb.json",
+        "lecturaMamari.js"
+      ]
+    },
+    {
+      "id": "R197",
+      "fecha": "2026-12-23",
+      "tema": "Visor fotográfico de Mamari",
+      "pregunta": "¿Cómo comprobar la reconstrucción de una línea sin perder su contexto?",
+      "estado": "Edición integrada",
+      "hallazgo": "Veintiocho franjas orientativas de dos fotos históricas acompañan 140 glosas de la voz, los grupos de las dos ediciones, la discusión y las incertidumbres. Se probaron las búsquedas y los dos órdenes de navegación.",
+      "decision": "Mantener las fotos completas sin retoque y permitir la consulta del calco y del registro oral. No suplir incisiones perdidas a partir de palabras.",
+      "fuentes": [
+        "lecturaMamari.html",
+        "visorMamari.js",
+        "probarVisor.js",
+        "Rongorongo_C-a_Mamari.jpg",
+        "Rongorongo_C-b_Mamari.jpg"
+      ]
     }
   ]
 }

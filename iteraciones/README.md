@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 191 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 197 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -197,3 +197,9 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R189](hitos.md#r189) | Qué añade 599 a 009 | ¿Se mantiene la asociación con ragi sin Ab7? | Evidencia débil fuera de la línea |
 | [R190](hitos.md#r190) | Los dos nuku ragi de Ab7 | ¿Se recuperan sin usar nuku en el ajuste? | Reconstrucción retrospectiva |
 | [R191](hitos.md#r191) | La mención de ragi que queda fuera | ¿Se diferencia W77 por la presencia de manu? | Control de cobertura |
+| [R192](hitos.md#r192) | Las veintiocho líneas de Mamari | ¿Coinciden los grupos y el orden del recitado? | Cotejo documental |
+| [R193](hitos.md#r193) | De los índices de C al recitado de Metoro | ¿Qué puede pronunciarse sin adivinar la lectura de los signos? | Edición de trabajo |
+| [R194](hitos.md#r194) | Las seis vueltas de Ca10 a Ca12 | ¿Qué cambia tras 760 040 006 y tras moko, marama y kava? | Correspondencia local |
+| [R195](hitos.md#r195) | Mamari de Ca1 a Ca14 | ¿Qué se puede reconstruir de la cara a completa? | Edición por línea |
+| [R196](hitos.md#r196) | Mamari de Cb1 a Cb14 | ¿Qué permite seguir el recitado en la segunda cara? | Edición por línea |
+| [R197](hitos.md#r197) | Visor fotográfico de Mamari | ¿Cómo comprobar la reconstrucción de una línea sin perder su contexto? | Edición integrada |

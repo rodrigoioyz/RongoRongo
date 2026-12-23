@@ -10,6 +10,8 @@
 
 | Para consultar | Contenido |
 |---|---|
+| [Mamari, las 28 líneas](mamari/README.md#mamari-línea-por-línea) · [Ca1–Ca14](mamari/lecturaCa.md) · [Cb1–Cb14](mamari/lecturaCb.md) | R192–R197 · Dos transcripciones, 802 segmentos de Metoro y 140 glosas en español. Cada línea distingue lo que se reconoce, lo que se infiere y lo que sigue abierto. |
+| [Las seis vueltas de Ca10 a Ca12](mamari/serieMoko.md) | R194 · En esta serie 400 y 430 coinciden con dos maneras de describir el ave. El contraste no se sostiene como regla general. |
 | [Las dos menciones de *nuku ragi* en Tahua](mamari/nukuRagi.md) | R188–R191 · Al ordenar solo las menciones de *ragi*, los dos 599 de Ab7 quedan frente a las dos expresiones completas. La relación pierde fuerza fuera de esa línea. |
 | [El 683 de Santiago y el giro de San Petersburgo](mamari/paraleloHv8.md) | R183–R187 · Dos límites ubican el pasaje en H y P. El número de componentes al final de Pv9 cambia las alternativas para el centro. |
 | [Los cuatro 290 y el quinto dudoso](mamari/figuras290.md) | R174–R180 · El interior de Ca14 conserva la correspondencia. En Ca1 el pez y el ave enmarcan el 290. En Ab6 el orden favorece a 280. |
@@ -22,10 +24,10 @@
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
 | [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 72 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 191 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 197 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 549 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 563 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
 ## Contexto
