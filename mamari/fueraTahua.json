@@ -1,0 +1,4092 @@
+[
+  [
+    {
+      "r": 0,
+      "lines": 49,
+      "target": {
+        "code": 11,
+        "word": 6,
+        "label": "henua",
+        "n": 6,
+        "hit": 3,
+        "expected": 0.359611,
+        "excess": 2.640389,
+        "details": [
+          {
+            "id": "Br7",
+            "n": 1,
+            "matches": [],
+            "freq": [
+              45,
+              3
+            ]
+          },
+          {
+            "id": "Bv5",
+            "n": 2,
+            "matches": [
+              [
+                10,
+                12
+              ]
+            ],
+            "freq": [
+              44,
+              6,
+              0
+            ]
+          },
+          {
+            "id": "Bv6",
+            "n": 1,
+            "matches": [],
+            "freq": [
+              43,
+              5
+            ]
+          },
+          {
+            "id": "Cb6",
+            "n": 1,
+            "matches": [
+              [
+                32,
+                29
+              ]
+            ],
+            "freq": [
+              28,
+              1
+            ]
+          },
+          {
+            "id": "Ca9",
+            "n": 1,
+            "matches": [
+              [
+                16,
+                15
+              ]
+            ],
+            "freq": [
+              25,
+              1
+            ]
+          }
+        ],
+        "distribution": [
+          "59598000",
+          "23542620",
+          "3474798",
+          "237738",
+          "7554",
+          "90",
+          "0"
+        ],
+        "tail": "245382",
+        "denominator": "86860800",
+        "fraction": 0.0028250027630415562
+      },
+      "signs": [
+        {
+          "code": 50,
+          "word": 6,
+          "label": "henua",
+          "n": 16,
+          "hit": 6,
+          "expected": 1.976703,
+          "excess": 4.023297
+        },
+        {
+          "code": 11,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 3,
+          "expected": 0.359611,
+          "excess": 2.640389
+        },
+        {
+          "code": 385,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 2,
+          "expected": 1.113328,
+          "excess": 0.886672
+        },
+        {
+          "code": 773,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 1,
+          "expected": 0.250909,
+          "excess": 0.749091
+        },
+        {
+          "code": 200,
+          "word": 6,
+          "label": "henua",
+          "n": 29,
+          "hit": 3,
+          "expected": 2.279675,
+          "excess": 0.720325
+        },
+        {
+          "code": 207,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.285561,
+          "excess": 0.714439
+        },
+        {
+          "code": 61,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.310595,
+          "excess": 0.689405
+        },
+        {
+          "code": 59,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 1,
+          "expected": 0.336808,
+          "excess": 0.663192
+        },
+        {
+          "code": 4,
+          "word": 6,
+          "label": "henua",
+          "n": 63,
+          "hit": 5,
+          "expected": 4.381255,
+          "excess": 0.618745
+        },
+        {
+          "code": 63,
+          "word": 6,
+          "label": "henua",
+          "n": 26,
+          "hit": 3,
+          "expected": 2.396035,
+          "excess": 0.603965
+        },
+        {
+          "code": 326,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 1,
+          "expected": 0.42105,
+          "excess": 0.57895
+        },
+        {
+          "code": 384,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.454845,
+          "excess": 0.545155
+        },
+        {
+          "code": 379,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 1,
+          "expected": 0.464052,
+          "excess": 0.535948
+        },
+        {
+          "code": 13,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.502674,
+          "excess": 0.497326
+        },
+        {
+          "code": 6,
+          "word": 6,
+          "label": "henua",
+          "n": 35,
+          "hit": 2,
+          "expected": 1.581404,
+          "excess": 0.418596
+        },
+        {
+          "code": 54,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 1,
+          "expected": 0.593788,
+          "excess": 0.406212
+        },
+        {
+          "code": 7,
+          "word": 6,
+          "label": "henua",
+          "n": 13,
+          "hit": 1,
+          "expected": 0.854937,
+          "excess": 0.145063
+        },
+        {
+          "code": 60,
+          "word": 6,
+          "label": "henua",
+          "n": 18,
+          "hit": 1,
+          "expected": 0.885208,
+          "excess": 0.114792
+        },
+        {
+          "code": 302,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0,
+          "excess": 0
+        },
+        {
+          "code": 755,
+          "word": 6,
+          "label": "henua",
+          "n": 12,
+          "hit": 1,
+          "expected": 1.044667,
+          "excess": -0.044667
+        },
+        {
+          "code": 49,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.061224,
+          "excess": -0.061224
+        },
+        {
+          "code": 381,
+          "word": 6,
+          "label": "henua",
+          "n": 16,
+          "hit": 1,
+          "expected": 1.069487,
+          "excess": -0.069487
+        },
+        {
+          "code": 520,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.075499,
+          "excess": -0.075499
+        },
+        {
+          "code": 19,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.082698,
+          "excess": -0.082698
+        },
+        {
+          "code": 465,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.093333,
+          "excess": -0.093333
+        },
+        {
+          "code": 440,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.112135,
+          "excess": -0.112135
+        },
+        {
+          "code": 73,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.121368,
+          "excess": -0.121368
+        },
+        {
+          "code": 608,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.122348,
+          "excess": -0.122348
+        },
+        {
+          "code": 663,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.124516,
+          "excess": -0.124516
+        },
+        {
+          "code": 28,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.125392,
+          "excess": -0.125392
+        },
+        {
+          "code": 24,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.149286,
+          "excess": -0.149286
+        },
+        {
+          "code": 607,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 0,
+          "expected": 0.170315,
+          "excess": -0.170315
+        },
+        {
+          "code": 670,
+          "word": 6,
+          "label": "henua",
+          "n": 21,
+          "hit": 1,
+          "expected": 1.17702,
+          "excess": -0.17702
+        },
+        {
+          "code": 383,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.196645,
+          "excess": -0.196645
+        },
+        {
+          "code": 215,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.197192,
+          "excess": -0.197192
+        },
+        {
+          "code": 209,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.199405,
+          "excess": -0.199405
+        },
+        {
+          "code": 275,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.199466,
+          "excess": -0.199466
+        },
+        {
+          "code": 360,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.200425,
+          "excess": -0.200425
+        },
+        {
+          "code": 770,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.200648,
+          "excess": -0.200648
+        },
+        {
+          "code": 630,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.20173,
+          "excess": -0.20173
+        },
+        {
+          "code": 420,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.217232,
+          "excess": -0.217232
+        },
+        {
+          "code": 38,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.223214,
+          "excess": -0.223214
+        },
+        {
+          "code": 83,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.225137,
+          "excess": -0.225137
+        },
+        {
+          "code": 47,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 0,
+          "expected": 0.236563,
+          "excess": -0.236563
+        },
+        {
+          "code": 44,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 0.244879,
+          "excess": -0.244879
+        },
+        {
+          "code": 206,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.258228,
+          "excess": -0.258228
+        },
+        {
+          "code": 306,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.283192,
+          "excess": -0.283192
+        },
+        {
+          "code": 56,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.290061,
+          "excess": -0.290061
+        },
+        {
+          "code": 62,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.292348,
+          "excess": -0.292348
+        },
+        {
+          "code": 305,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.331677,
+          "excess": -0.331677
+        },
+        {
+          "code": 325,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.351091,
+          "excess": -0.351091
+        },
+        {
+          "code": 205,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 0,
+          "expected": 0.363275,
+          "excess": -0.363275
+        },
+        {
+          "code": 244,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.383333,
+          "excess": -0.383333
+        },
+        {
+          "code": 17,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 0.40631,
+          "excess": -0.40631
+        },
+        {
+          "code": 69,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 0.415349,
+          "excess": -0.415349
+        },
+        {
+          "code": 52,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.427778,
+          "excess": -0.427778
+        },
+        {
+          "code": 208,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 0,
+          "expected": 0.43433,
+          "excess": -0.43433
+        },
+        {
+          "code": 99,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.439068,
+          "excess": -0.439068
+        },
+        {
+          "code": 27,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.446149,
+          "excess": -0.446149
+        },
+        {
+          "code": 711,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 0.500238,
+          "excess": -0.500238
+        },
+        {
+          "code": 254,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.504903,
+          "excess": -0.504903
+        },
+        {
+          "code": 522,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.51129,
+          "excess": -0.51129
+        },
+        {
+          "code": 67,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.552874,
+          "excess": -0.552874
+        },
+        {
+          "code": 34,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 0,
+          "expected": 0.594639,
+          "excess": -0.594639
+        },
+        {
+          "code": 211,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.615735,
+          "excess": -0.615735
+        },
+        {
+          "code": 760,
+          "word": 6,
+          "label": "henua",
+          "n": 22,
+          "hit": 0,
+          "expected": 0.61622,
+          "excess": -0.61622
+        },
+        {
+          "code": 70,
+          "word": 6,
+          "label": "henua",
+          "n": 16,
+          "hit": 0,
+          "expected": 0.67644,
+          "excess": -0.67644
+        },
+        {
+          "code": 64,
+          "word": 6,
+          "label": "henua",
+          "n": 19,
+          "hit": 1,
+          "expected": 1.68431,
+          "excess": -0.68431
+        },
+        {
+          "code": 400,
+          "word": 6,
+          "label": "henua",
+          "n": 14,
+          "hit": 0,
+          "expected": 0.688969,
+          "excess": -0.688969
+        },
+        {
+          "code": 20,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 0.745776,
+          "excess": -0.745776
+        },
+        {
+          "code": 37,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.748148,
+          "excess": -0.748148
+        },
+        {
+          "code": 280,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 0.767406,
+          "excess": -0.767406
+        },
+        {
+          "code": 10,
+          "word": 6,
+          "label": "henua",
+          "n": 28,
+          "hit": 1,
+          "expected": 1.769153,
+          "excess": -0.769153
+        },
+        {
+          "code": 300,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 0,
+          "expected": 0.821278,
+          "excess": -0.821278
+        },
+        {
+          "code": 65,
+          "word": 6,
+          "label": "henua",
+          "n": 27,
+          "hit": 1,
+          "expected": 1.852665,
+          "excess": -0.852665
+        },
+        {
+          "code": 8,
+          "word": 6,
+          "label": "henua",
+          "n": 30,
+          "hit": 1,
+          "expected": 1.862048,
+          "excess": -0.862048
+        },
+        {
+          "code": 42,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 0.904489,
+          "excess": -0.904489
+        },
+        {
+          "code": 53,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 0.92932,
+          "excess": -0.92932
+        },
+        {
+          "code": 9,
+          "word": 6,
+          "label": "henua",
+          "n": 12,
+          "hit": 0,
+          "expected": 0.954769,
+          "excess": -0.954769
+        },
+        {
+          "code": 74,
+          "word": 6,
+          "label": "henua",
+          "n": 17,
+          "hit": 0,
+          "expected": 1.077198,
+          "excess": -1.077198
+        },
+        {
+          "code": 66,
+          "word": 6,
+          "label": "henua",
+          "n": 26,
+          "hit": 0,
+          "expected": 1.099349,
+          "excess": -1.099349
+        },
+        {
+          "code": 290,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 0,
+          "expected": 1.104839,
+          "excess": -1.104839
+        },
+        {
+          "code": 700,
+          "word": 6,
+          "label": "henua",
+          "n": 23,
+          "hit": 1,
+          "expected": 2.111082,
+          "excess": -1.111082
+        },
+        {
+          "code": 600,
+          "word": 6,
+          "label": "henua",
+          "n": 30,
+          "hit": 1,
+          "expected": 2.136925,
+          "excess": -1.136925
+        },
+        {
+          "code": 3,
+          "word": 6,
+          "label": "henua",
+          "n": 49,
+          "hit": 2,
+          "expected": 3.174305,
+          "excess": -1.174305
+        },
+        {
+          "code": 730,
+          "word": 6,
+          "label": "henua",
+          "n": 11,
+          "hit": 0,
+          "expected": 1.187681,
+          "excess": -1.187681
+        },
+        {
+          "code": 22,
+          "word": 6,
+          "label": "henua",
+          "n": 44,
+          "hit": 2,
+          "expected": 3.199485,
+          "excess": -1.199485
+        },
+        {
+          "code": 41,
+          "word": 6,
+          "label": "henua",
+          "n": 24,
+          "hit": 0,
+          "expected": 1.233001,
+          "excess": -1.233001
+        },
+        {
+          "code": 430,
+          "word": 6,
+          "label": "henua",
+          "n": 19,
+          "hit": 0,
+          "expected": 1.246745,
+          "excess": -1.246745
+        },
+        {
+          "code": 91,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 0,
+          "expected": 1.48591,
+          "excess": -1.48591
+        },
+        {
+          "code": 95,
+          "word": 6,
+          "label": "henua",
+          "n": 28,
+          "hit": 0,
+          "expected": 1.642275,
+          "excess": -1.642275
+        },
+        {
+          "code": 5,
+          "word": 6,
+          "label": "henua",
+          "n": 18,
+          "hit": 0,
+          "expected": 1.702004,
+          "excess": -1.702004
+        },
+        {
+          "code": 2,
+          "word": 6,
+          "label": "henua",
+          "n": 88,
+          "hit": 3,
+          "expected": 4.870202,
+          "excess": -1.870202
+        },
+        {
+          "code": 40,
+          "word": 6,
+          "label": "henua",
+          "n": 47,
+          "hit": 0,
+          "expected": 1.892679,
+          "excess": -1.892679
+        }
+      ],
+      "wordCount": 485,
+      "wordTop": [
+        {
+          "code": 11,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 3,
+          "expected": 0.359611,
+          "excess": 2.640389
+        },
+        {
+          "code": 11,
+          "word": 3,
+          "label": "te",
+          "n": 6,
+          "hit": 5,
+          "expected": 3.238968,
+          "excess": 1.761032
+        },
+        {
+          "code": 11,
+          "word": 5,
+          "label": "ki",
+          "n": 6,
+          "hit": 3,
+          "expected": 1.441218,
+          "excess": 1.558782
+        },
+        {
+          "code": 11,
+          "word": 55,
+          "label": "haú",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.020833,
+          "excess": 0.979167
+        },
+        {
+          "code": 11,
+          "word": 98,
+          "label": "W98",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.020833,
+          "excess": 0.979167
+        },
+        {
+          "code": 11,
+          "word": 283,
+          "label": "W283",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.04,
+          "excess": 0.96
+        },
+        {
+          "code": 11,
+          "word": 189,
+          "label": "W189",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.059295,
+          "excess": 0.940705
+        },
+        {
+          "code": 11,
+          "word": 338,
+          "label": "W338",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.08,
+          "excess": 0.92
+        },
+        {
+          "code": 11,
+          "word": 66,
+          "label": "W66",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.080128,
+          "excess": 0.919872
+        },
+        {
+          "code": 11,
+          "word": 48,
+          "label": "ariki",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.081667,
+          "excess": 0.918333
+        }
+      ],
+      "wordRank": 1,
+      "signRank": 2
+    },
+    {
+      "r": 1,
+      "lines": 49,
+      "target": {
+        "code": 11,
+        "word": 6,
+        "label": "henua",
+        "n": 6,
+        "hit": 5,
+        "expected": 1.002683,
+        "excess": 3.997317,
+        "details": [
+          {
+            "id": "Br7",
+            "n": 1,
+            "matches": [],
+            "freq": [
+              39,
+              9
+            ]
+          },
+          {
+            "id": "Bv5",
+            "n": 2,
+            "matches": [
+              [
+                10,
+                12
+              ],
+              [
+                38,
+                48
+              ]
+            ],
+            "freq": [
+              35,
+              12,
+              3
+            ]
+          },
+          {
+            "id": "Bv6",
+            "n": 1,
+            "matches": [
+              [
+                23,
+                26
+              ]
+            ],
+            "freq": [
+              35,
+              13
+            ]
+          },
+          {
+            "id": "Cb6",
+            "n": 1,
+            "matches": [
+              [
+                32,
+                29
+              ]
+            ],
+            "freq": [
+              27,
+              2
+            ]
+          },
+          {
+            "id": "Ca9",
+            "n": 1,
+            "matches": [
+              [
+                16,
+                15
+              ]
+            ],
+            "freq": [
+              23,
+              3
+            ]
+          }
+        ],
+        "distribution": [
+          "29668275",
+          "34105575",
+          "17232234",
+          "4967028",
+          "817785",
+          "67797",
+          "2106"
+        ],
+        "tail": "69903",
+        "denominator": "86860800",
+        "fraction": 0.0008047703912466844
+      },
+      "signs": [
+        {
+          "code": 50,
+          "word": 6,
+          "label": "henua",
+          "n": 16,
+          "hit": 11,
+          "expected": 5.258799,
+          "excess": 5.741201
+        },
+        {
+          "code": 11,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 5,
+          "expected": 1.002683,
+          "excess": 3.997317
+        },
+        {
+          "code": 13,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 4,
+          "expected": 0.97861,
+          "excess": 3.02139
+        },
+        {
+          "code": 63,
+          "word": 6,
+          "label": "henua",
+          "n": 26,
+          "hit": 9,
+          "expected": 6.192564,
+          "excess": 2.807436
+        },
+        {
+          "code": 607,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 2,
+          "expected": 0.47013,
+          "excess": 1.52987
+        },
+        {
+          "code": 37,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 3,
+          "expected": 1.651852,
+          "excess": 1.348148
+        },
+        {
+          "code": 379,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 2,
+          "expected": 0.80719,
+          "excess": 1.19281
+        },
+        {
+          "code": 700,
+          "word": 6,
+          "label": "henua",
+          "n": 23,
+          "hit": 6,
+          "expected": 5.028034,
+          "excess": 0.971966
+        },
+        {
+          "code": 27,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 2,
+          "expected": 1.202775,
+          "excess": 0.797225
+        },
+        {
+          "code": 209,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 1,
+          "expected": 0.508929,
+          "excess": 0.491071
+        },
+        {
+          "code": 630,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.56673,
+          "excess": 0.43327
+        },
+        {
+          "code": 383,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 1,
+          "expected": 0.589935,
+          "excess": 0.410065
+        },
+        {
+          "code": 83,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.640888,
+          "excess": 0.359112
+        },
+        {
+          "code": 47,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 1,
+          "expected": 0.662071,
+          "excess": 0.337929
+        },
+        {
+          "code": 44,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 1,
+          "expected": 0.675965,
+          "excess": 0.324035
+        },
+        {
+          "code": 206,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.685399,
+          "excess": 0.314601
+        },
+        {
+          "code": 773,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 1,
+          "expected": 0.712727,
+          "excess": 0.287273
+        },
+        {
+          "code": 755,
+          "word": 6,
+          "label": "henua",
+          "n": 12,
+          "hit": 3,
+          "expected": 2.731442,
+          "excess": 0.268558
+        },
+        {
+          "code": 207,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.827273,
+          "excess": 0.172727
+        },
+        {
+          "code": 305,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 1,
+          "expected": 0.864596,
+          "excess": 0.135404
+        },
+        {
+          "code": 62,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.877045,
+          "excess": 0.122955
+        },
+        {
+          "code": 381,
+          "word": 6,
+          "label": "henua",
+          "n": 16,
+          "hit": 3,
+          "expected": 2.886895,
+          "excess": 0.113105
+        },
+        {
+          "code": 61,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.890729,
+          "excess": 0.109271
+        },
+        {
+          "code": 326,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 1,
+          "expected": 0.94438,
+          "excess": 0.05562
+        },
+        {
+          "code": 59,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 1,
+          "expected": 0.956854,
+          "excess": 0.043146
+        },
+        {
+          "code": 302,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0,
+          "excess": 0
+        },
+        {
+          "code": 244,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 1.022222,
+          "excess": -0.022222
+        },
+        {
+          "code": 670,
+          "word": 6,
+          "label": "henua",
+          "n": 21,
+          "hit": 3,
+          "expected": 3.057697,
+          "excess": -0.057697
+        },
+        {
+          "code": 99,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 1.136559,
+          "excess": -0.136559
+        },
+        {
+          "code": 49,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.142857,
+          "excess": -0.142857
+        },
+        {
+          "code": 384,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 1.169413,
+          "excess": -0.169413
+        },
+        {
+          "code": 300,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 2,
+          "expected": 2.208789,
+          "excess": -0.208789
+        },
+        {
+          "code": 465,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.22,
+          "excess": -0.22
+        },
+        {
+          "code": 520,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.226496,
+          "excess": -0.226496
+        },
+        {
+          "code": 19,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.248094,
+          "excess": -0.248094
+        },
+        {
+          "code": 254,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 1,
+          "expected": 1.270443,
+          "excess": -0.270443
+        },
+        {
+          "code": 608,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.325379,
+          "excess": -0.325379
+        },
+        {
+          "code": 440,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.336406,
+          "excess": -0.336406
+        },
+        {
+          "code": 73,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.364103,
+          "excess": -0.364103
+        },
+        {
+          "code": 663,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.373548,
+          "excess": -0.373548
+        },
+        {
+          "code": 28,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.376176,
+          "excess": -0.376176
+        },
+        {
+          "code": 60,
+          "word": 6,
+          "label": "henua",
+          "n": 18,
+          "hit": 2,
+          "expected": 2.388569,
+          "excess": -0.388569
+        },
+        {
+          "code": 42,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 2,
+          "expected": 2.4244,
+          "excess": -0.4244
+        },
+        {
+          "code": 360,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.434748,
+          "excess": -0.434748
+        },
+        {
+          "code": 24,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.447857,
+          "excess": -0.447857
+        },
+        {
+          "code": 211,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 1.486335,
+          "excess": -0.486335
+        },
+        {
+          "code": 770,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.498626,
+          "excess": -0.498626
+        },
+        {
+          "code": 275,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.524324,
+          "excess": -0.524324
+        },
+        {
+          "code": 420,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.535028,
+          "excess": -0.535028
+        },
+        {
+          "code": 54,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 1,
+          "expected": 1.576115,
+          "excess": -0.576115
+        },
+        {
+          "code": 215,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.591575,
+          "excess": -0.591575
+        },
+        {
+          "code": 34,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 1,
+          "expected": 1.613281,
+          "excess": -0.613281
+        },
+        {
+          "code": 38,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.620536,
+          "excess": -0.620536
+        },
+        {
+          "code": 306,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.719142,
+          "excess": -0.719142
+        },
+        {
+          "code": 385,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 2,
+          "expected": 2.76165,
+          "excess": -0.76165
+        },
+        {
+          "code": 56,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.776876,
+          "excess": -0.776876
+        },
+        {
+          "code": 74,
+          "word": 6,
+          "label": "henua",
+          "n": 17,
+          "hit": 2,
+          "expected": 2.851796,
+          "excess": -0.851796
+        },
+        {
+          "code": 730,
+          "word": 6,
+          "label": "henua",
+          "n": 11,
+          "hit": 2,
+          "expected": 2.868308,
+          "excess": -0.868308
+        },
+        {
+          "code": 325,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.875219,
+          "excess": -0.875219
+        },
+        {
+          "code": 280,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 1,
+          "expected": 1.922229,
+          "excess": -0.922229
+        },
+        {
+          "code": 205,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 0,
+          "expected": 0.929903,
+          "excess": -0.929903
+        },
+        {
+          "code": 65,
+          "word": 6,
+          "label": "henua",
+          "n": 27,
+          "hit": 4,
+          "expected": 4.930034,
+          "excess": -0.930034
+        },
+        {
+          "code": 17,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 1.040876,
+          "excess": -1.040876
+        },
+        {
+          "code": 95,
+          "word": 6,
+          "label": "henua",
+          "n": 28,
+          "hit": 3,
+          "expected": 4.078221,
+          "excess": -1.078221
+        },
+        {
+          "code": 69,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 1.087583,
+          "excess": -1.087583
+        },
+        {
+          "code": 208,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 0,
+          "expected": 1.113882,
+          "excess": -1.113882
+        },
+        {
+          "code": 52,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 1.1375,
+          "excess": -1.1375
+        },
+        {
+          "code": 6,
+          "word": 6,
+          "label": "henua",
+          "n": 35,
+          "hit": 3,
+          "expected": 4.179534,
+          "excess": -1.179534
+        },
+        {
+          "code": 522,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 1.286872,
+          "excess": -1.286872
+        },
+        {
+          "code": 711,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 1.288095,
+          "excess": -1.288095
+        },
+        {
+          "code": 9,
+          "word": 6,
+          "label": "henua",
+          "n": 12,
+          "hit": 1,
+          "expected": 2.341084,
+          "excess": -1.341084
+        },
+        {
+          "code": 7,
+          "word": 6,
+          "label": "henua",
+          "n": 13,
+          "hit": 1,
+          "expected": 2.366894,
+          "excess": -1.366894
+        },
+        {
+          "code": 64,
+          "word": 6,
+          "label": "henua",
+          "n": 19,
+          "hit": 3,
+          "expected": 4.44603,
+          "excess": -1.44603
+        },
+        {
+          "code": 67,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 1.629211,
+          "excess": -1.629211
+        },
+        {
+          "code": 3,
+          "word": 6,
+          "label": "henua",
+          "n": 49,
+          "hit": 6,
+          "expected": 7.645415,
+          "excess": -1.645415
+        },
+        {
+          "code": 290,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 1,
+          "expected": 2.676574,
+          "excess": -1.676574
+        },
+        {
+          "code": 760,
+          "word": 6,
+          "label": "henua",
+          "n": 22,
+          "hit": 0,
+          "expected": 1.732544,
+          "excess": -1.732544
+        },
+        {
+          "code": 10,
+          "word": 6,
+          "label": "henua",
+          "n": 28,
+          "hit": 3,
+          "expected": 4.850794,
+          "excess": -1.850794
+        },
+        {
+          "code": 70,
+          "word": 6,
+          "label": "henua",
+          "n": 16,
+          "hit": 0,
+          "expected": 1.8817,
+          "excess": -1.8817
+        },
+        {
+          "code": 400,
+          "word": 6,
+          "label": "henua",
+          "n": 14,
+          "hit": 0,
+          "expected": 1.971693,
+          "excess": -1.971693
+        },
+        {
+          "code": 22,
+          "word": 6,
+          "label": "henua",
+          "n": 44,
+          "hit": 6,
+          "expected": 8.000048,
+          "excess": -2.000048
+        },
+        {
+          "code": 20,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 2.087801,
+          "excess": -2.087801
+        },
+        {
+          "code": 200,
+          "word": 6,
+          "label": "henua",
+          "n": 29,
+          "hit": 4,
+          "expected": 6.131071,
+          "excess": -2.131071
+        },
+        {
+          "code": 41,
+          "word": 6,
+          "label": "henua",
+          "n": 24,
+          "hit": 1,
+          "expected": 3.209897,
+          "excess": -2.209897
+        },
+        {
+          "code": 40,
+          "word": 6,
+          "label": "henua",
+          "n": 47,
+          "hit": 2,
+          "expected": 4.326763,
+          "excess": -2.326763
+        },
+        {
+          "code": 600,
+          "word": 6,
+          "label": "henua",
+          "n": 30,
+          "hit": 3,
+          "expected": 5.429206,
+          "excess": -2.429206
+        },
+        {
+          "code": 53,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 2.512943,
+          "excess": -2.512943
+        },
+        {
+          "code": 5,
+          "word": 6,
+          "label": "henua",
+          "n": 18,
+          "hit": 2,
+          "expected": 4.542689,
+          "excess": -2.542689
+        },
+        {
+          "code": 430,
+          "word": 6,
+          "label": "henua",
+          "n": 19,
+          "hit": 0,
+          "expected": 2.779125,
+          "excess": -2.779125
+        },
+        {
+          "code": 66,
+          "word": 6,
+          "label": "henua",
+          "n": 26,
+          "hit": 0,
+          "expected": 2.904847,
+          "excess": -2.904847
+        },
+        {
+          "code": 4,
+          "word": 6,
+          "label": "henua",
+          "n": 63,
+          "hit": 8,
+          "expected": 10.976644,
+          "excess": -2.976644
+        },
+        {
+          "code": 91,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 1,
+          "expected": 3.989443,
+          "excess": -2.989443
+        },
+        {
+          "code": 8,
+          "word": 6,
+          "label": "henua",
+          "n": 30,
+          "hit": 1,
+          "expected": 4.760542,
+          "excess": -3.760542
+        },
+        {
+          "code": 2,
+          "word": 6,
+          "label": "henua",
+          "n": 88,
+          "hit": 7,
+          "expected": 11.731939,
+          "excess": -4.731939
+        }
+      ],
+      "wordCount": 485,
+      "wordTop": [
+        {
+          "code": 11,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 5,
+          "expected": 1.002683,
+          "excess": 3.997317
+        },
+        {
+          "code": 11,
+          "word": 21,
+          "label": "W21",
+          "n": 6,
+          "hit": 4,
+          "expected": 1.1925,
+          "excess": 2.8075
+        },
+        {
+          "code": 11,
+          "word": 20,
+          "label": "W20",
+          "n": 6,
+          "hit": 4,
+          "expected": 1.416667,
+          "excess": 2.583333
+        },
+        {
+          "code": 11,
+          "word": 5,
+          "label": "ki",
+          "n": 6,
+          "hit": 5,
+          "expected": 3.444487,
+          "excess": 1.555513
+        },
+        {
+          "code": 11,
+          "word": 70,
+          "label": "rima",
+          "n": 6,
+          "hit": 2,
+          "expected": 0.550769,
+          "excess": 1.449231
+        },
+        {
+          "code": 11,
+          "word": 178,
+          "label": "kava",
+          "n": 6,
+          "hit": 2,
+          "expected": 0.560816,
+          "excess": 1.439184
+        },
+        {
+          "code": 11,
+          "word": 74,
+          "label": "W74",
+          "n": 6,
+          "hit": 2,
+          "expected": 0.6187,
+          "excess": 1.3813
+        },
+        {
+          "code": 11,
+          "word": 36,
+          "label": "W36",
+          "n": 6,
+          "hit": 2,
+          "expected": 1.025,
+          "excess": 0.975
+        },
+        {
+          "code": 11,
+          "word": 55,
+          "label": "haú",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.0625,
+          "excess": 0.9375
+        },
+        {
+          "code": 11,
+          "word": 98,
+          "label": "W98",
+          "n": 6,
+          "hit": 1,
+          "expected": 0.0625,
+          "excess": 0.9375
+        }
+      ],
+      "wordRank": 1,
+      "signRank": 2
+    }
+  ],
+  [
+    {
+      "r": 0,
+      "lines": 49,
+      "target": {
+        "code": 11,
+        "word": 6,
+        "label": "henua",
+        "n": 5,
+        "hit": 3,
+        "expected": 0.297111,
+        "excess": 2.702889,
+        "details": [
+          {
+            "id": "Bv5",
+            "n": 2,
+            "matches": [
+              [
+                10,
+                12
+              ]
+            ],
+            "freq": [
+              44,
+              6,
+              0
+            ]
+          },
+          {
+            "id": "Bv6",
+            "n": 1,
+            "matches": [],
+            "freq": [
+              43,
+              5
+            ]
+          },
+          {
+            "id": "Cb6",
+            "n": 1,
+            "matches": [
+              [
+                31,
+                29
+              ]
+            ],
+            "freq": [
+              28,
+              1
+            ]
+          },
+          {
+            "id": "Ca9",
+            "n": 1,
+            "matches": [
+              [
+                16,
+                15
+              ]
+            ],
+            "freq": [
+              25,
+              1
+            ]
+          }
+        ],
+        "distribution": [
+          "1324400",
+          "434876",
+          "48226",
+          "2068",
+          "30",
+          "0"
+        ],
+        "tail": "2098",
+        "denominator": "1809600",
+        "fraction": 0.0011593722369584438
+      },
+      "signs": [
+        {
+          "code": 50,
+          "word": 6,
+          "label": "henua",
+          "n": 16,
+          "hit": 8,
+          "expected": 1.976703,
+          "excess": 6.023297
+        },
+        {
+          "code": 11,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 3,
+          "expected": 0.297111,
+          "excess": 2.702889
+        },
+        {
+          "code": 63,
+          "word": 6,
+          "label": "henua",
+          "n": 24,
+          "hit": 4,
+          "expected": 2.35159,
+          "excess": 1.64841
+        },
+        {
+          "code": 3,
+          "word": 6,
+          "label": "henua",
+          "n": 48,
+          "hit": 5,
+          "expected": 3.849321,
+          "excess": 1.150679
+        },
+        {
+          "code": 700,
+          "word": 6,
+          "label": "henua",
+          "n": 23,
+          "hit": 3,
+          "expected": 2.111082,
+          "excess": 0.888918
+        },
+        {
+          "code": 207,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.285561,
+          "excess": 0.714439
+        },
+        {
+          "code": 13,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 1,
+          "expected": 0.326203,
+          "excess": 0.673797
+        },
+        {
+          "code": 326,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 1,
+          "expected": 0.42105,
+          "excess": 0.57895
+        },
+        {
+          "code": 24,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.425148,
+          "excess": 0.574852
+        },
+        {
+          "code": 54,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 1,
+          "expected": 0.531288,
+          "excess": 0.468712
+        },
+        {
+          "code": 6,
+          "word": 6,
+          "label": "henua",
+          "n": 35,
+          "hit": 2,
+          "expected": 1.581404,
+          "excess": 0.418596
+        },
+        {
+          "code": 65,
+          "word": 6,
+          "label": "henua",
+          "n": 25,
+          "hit": 2,
+          "expected": 1.723372,
+          "excess": 0.276628
+        },
+        {
+          "code": 37,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.748148,
+          "excess": 0.251852
+        },
+        {
+          "code": 10,
+          "word": 6,
+          "label": "henua",
+          "n": 28,
+          "hit": 2,
+          "expected": 1.769153,
+          "excess": 0.230847
+        },
+        {
+          "code": 7,
+          "word": 6,
+          "label": "henua",
+          "n": 13,
+          "hit": 1,
+          "expected": 0.854937,
+          "excess": 0.145063
+        },
+        {
+          "code": 385,
+          "word": 6,
+          "label": "henua",
+          "n": 13,
+          "hit": 1,
+          "expected": 0.874242,
+          "excess": 0.125758
+        },
+        {
+          "code": 60,
+          "word": 6,
+          "label": "henua",
+          "n": 18,
+          "hit": 1,
+          "expected": 0.885208,
+          "excess": 0.114792
+        },
+        {
+          "code": 302,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0,
+          "excess": 0
+        },
+        {
+          "code": 445,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.033898,
+          "excess": -0.033898
+        },
+        {
+          "code": 49,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.061224,
+          "excess": -0.061224
+        },
+        {
+          "code": 520,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.075499,
+          "excess": -0.075499
+        },
+        {
+          "code": 19,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.082698,
+          "excess": -0.082698
+        },
+        {
+          "code": 465,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.093333,
+          "excess": -0.093333
+        },
+        {
+          "code": 670,
+          "word": 6,
+          "label": "henua",
+          "n": 20,
+          "hit": 1,
+          "expected": 1.108054,
+          "excess": -0.108054
+        },
+        {
+          "code": 440,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.112135,
+          "excess": -0.112135
+        },
+        {
+          "code": 73,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.121368,
+          "excess": -0.121368
+        },
+        {
+          "code": 608,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.122348,
+          "excess": -0.122348
+        },
+        {
+          "code": 663,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.124516,
+          "excess": -0.124516
+        },
+        {
+          "code": 28,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.125392,
+          "excess": -0.125392
+        },
+        {
+          "code": 607,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 0,
+          "expected": 0.170315,
+          "excess": -0.170315
+        },
+        {
+          "code": 383,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.196645,
+          "excess": -0.196645
+        },
+        {
+          "code": 215,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.197192,
+          "excess": -0.197192
+        },
+        {
+          "code": 209,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.199405,
+          "excess": -0.199405
+        },
+        {
+          "code": 275,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.199466,
+          "excess": -0.199466
+        },
+        {
+          "code": 360,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.200425,
+          "excess": -0.200425
+        },
+        {
+          "code": 770,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.200648,
+          "excess": -0.200648
+        },
+        {
+          "code": 630,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.20173,
+          "excess": -0.20173
+        },
+        {
+          "code": 420,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.217232,
+          "excess": -0.217232
+        },
+        {
+          "code": 83,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.225137,
+          "excess": -0.225137
+        },
+        {
+          "code": 306,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.235573,
+          "excess": -0.235573
+        },
+        {
+          "code": 47,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 0,
+          "expected": 0.236563,
+          "excess": -0.236563
+        },
+        {
+          "code": 44,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 0.244879,
+          "excess": -0.244879
+        },
+        {
+          "code": 773,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.250909,
+          "excess": -0.250909
+        },
+        {
+          "code": 206,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.258228,
+          "excess": -0.258228
+        },
+        {
+          "code": 200,
+          "word": 6,
+          "label": "henua",
+          "n": 29,
+          "hit": 2,
+          "expected": 2.279675,
+          "excess": -0.279675
+        },
+        {
+          "code": 56,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.290061,
+          "excess": -0.290061
+        },
+        {
+          "code": 62,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.292348,
+          "excess": -0.292348
+        },
+        {
+          "code": 34,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.298342,
+          "excess": -0.298342
+        },
+        {
+          "code": 61,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.310595,
+          "excess": -0.310595
+        },
+        {
+          "code": 205,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.324814,
+          "excess": -0.324814
+        },
+        {
+          "code": 305,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.331677,
+          "excess": -0.331677
+        },
+        {
+          "code": 59,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 0,
+          "expected": 0.336808,
+          "excess": -0.336808
+        },
+        {
+          "code": 325,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.351091,
+          "excess": -0.351091
+        },
+        {
+          "code": 244,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.383333,
+          "excess": -0.383333
+        },
+        {
+          "code": 17,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 0.40631,
+          "excess": -0.40631
+        },
+        {
+          "code": 69,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 0.415349,
+          "excess": -0.415349
+        },
+        {
+          "code": 52,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.427778,
+          "excess": -0.427778
+        },
+        {
+          "code": 208,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 0,
+          "expected": 0.43433,
+          "excess": -0.43433
+        },
+        {
+          "code": 99,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.439068,
+          "excess": -0.439068
+        },
+        {
+          "code": 27,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 0,
+          "expected": 0.483186,
+          "excess": -0.483186
+        },
+        {
+          "code": 711,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 0.500238,
+          "excess": -0.500238
+        },
+        {
+          "code": 522,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.51129,
+          "excess": -0.51129
+        },
+        {
+          "code": 67,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.560832,
+          "excess": -0.560832
+        },
+        {
+          "code": 70,
+          "word": 6,
+          "label": "henua",
+          "n": 14,
+          "hit": 0,
+          "expected": 0.599517,
+          "excess": -0.599517
+        },
+        {
+          "code": 211,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.615735,
+          "excess": -0.615735
+        },
+        {
+          "code": 760,
+          "word": 6,
+          "label": "henua",
+          "n": 22,
+          "hit": 0,
+          "expected": 0.61622,
+          "excess": -0.61622
+        },
+        {
+          "code": 400,
+          "word": 6,
+          "label": "henua",
+          "n": 14,
+          "hit": 0,
+          "expected": 0.688969,
+          "excess": -0.688969
+        },
+        {
+          "code": 20,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 0.745776,
+          "excess": -0.745776
+        },
+        {
+          "code": 755,
+          "word": 6,
+          "label": "henua",
+          "n": 11,
+          "hit": 0,
+          "expected": 0.748371,
+          "excess": -0.748371
+        },
+        {
+          "code": 254,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.815247,
+          "excess": -0.815247
+        },
+        {
+          "code": 300,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 0,
+          "expected": 0.821278,
+          "excess": -0.821278
+        },
+        {
+          "code": 8,
+          "word": 6,
+          "label": "henua",
+          "n": 29,
+          "hit": 1,
+          "expected": 1.862048,
+          "excess": -0.862048
+        },
+        {
+          "code": 280,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.878517,
+          "excess": -0.878517
+        },
+        {
+          "code": 42,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 0.904489,
+          "excess": -0.904489
+        },
+        {
+          "code": 53,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 0.92932,
+          "excess": -0.92932
+        },
+        {
+          "code": 9,
+          "word": 6,
+          "label": "henua",
+          "n": 12,
+          "hit": 0,
+          "expected": 0.954769,
+          "excess": -0.954769
+        },
+        {
+          "code": 290,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 0.993728,
+          "excess": -0.993728
+        },
+        {
+          "code": 730,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 1.000181,
+          "excess": -1.000181
+        },
+        {
+          "code": 381,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 0,
+          "expected": 1.035005,
+          "excess": -1.035005
+        },
+        {
+          "code": 22,
+          "word": 6,
+          "label": "henua",
+          "n": 42,
+          "hit": 2,
+          "expected": 3.073745,
+          "excess": -1.073745
+        },
+        {
+          "code": 74,
+          "word": 6,
+          "label": "henua",
+          "n": 17,
+          "hit": 0,
+          "expected": 1.077198,
+          "excess": -1.077198
+        },
+        {
+          "code": 66,
+          "word": 6,
+          "label": "henua",
+          "n": 26,
+          "hit": 0,
+          "expected": 1.099349,
+          "excess": -1.099349
+        },
+        {
+          "code": 430,
+          "word": 6,
+          "label": "henua",
+          "n": 19,
+          "hit": 0,
+          "expected": 1.246745,
+          "excess": -1.246745
+        },
+        {
+          "code": 41,
+          "word": 6,
+          "label": "henua",
+          "n": 26,
+          "hit": 0,
+          "expected": 1.337518,
+          "excess": -1.337518
+        },
+        {
+          "code": 91,
+          "word": 6,
+          "label": "henua",
+          "n": 14,
+          "hit": 0,
+          "expected": 1.451427,
+          "excess": -1.451427
+        },
+        {
+          "code": 64,
+          "word": 6,
+          "label": "henua",
+          "n": 17,
+          "hit": 0,
+          "expected": 1.460519,
+          "excess": -1.460519
+        },
+        {
+          "code": 95,
+          "word": 6,
+          "label": "henua",
+          "n": 28,
+          "hit": 0,
+          "expected": 1.573309,
+          "excess": -1.573309
+        },
+        {
+          "code": 5,
+          "word": 6,
+          "label": "henua",
+          "n": 17,
+          "hit": 0,
+          "expected": 1.772864,
+          "excess": -1.772864
+        },
+        {
+          "code": 40,
+          "word": 6,
+          "label": "henua",
+          "n": 50,
+          "hit": 0,
+          "expected": 1.932679,
+          "excess": -1.932679
+        },
+        {
+          "code": 600,
+          "word": 6,
+          "label": "henua",
+          "n": 29,
+          "hit": 0,
+          "expected": 1.976925,
+          "excess": -1.976925
+        },
+        {
+          "code": 4,
+          "word": 6,
+          "label": "henua",
+          "n": 62,
+          "hit": 2,
+          "expected": 4.212475,
+          "excess": -2.212475
+        },
+        {
+          "code": 2,
+          "word": 6,
+          "label": "henua",
+          "n": 84,
+          "hit": 2,
+          "expected": 4.417238,
+          "excess": -2.417238
+        }
+      ],
+      "wordCount": 485,
+      "wordTop": [
+        {
+          "code": 11,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 3,
+          "expected": 0.297111,
+          "excess": 2.702889
+        },
+        {
+          "code": 11,
+          "word": 3,
+          "label": "te",
+          "n": 5,
+          "hit": 5,
+          "expected": 2.676468,
+          "excess": 2.323532
+        },
+        {
+          "code": 11,
+          "word": 5,
+          "label": "ki",
+          "n": 5,
+          "hit": 3,
+          "expected": 1.024551,
+          "excess": 1.975449
+        },
+        {
+          "code": 11,
+          "word": 55,
+          "label": "haú",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.020833,
+          "excess": 0.979167
+        },
+        {
+          "code": 11,
+          "word": 98,
+          "label": "W98",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.020833,
+          "excess": 0.979167
+        },
+        {
+          "code": 11,
+          "word": 283,
+          "label": "W283",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.04,
+          "excess": 0.96
+        },
+        {
+          "code": 11,
+          "word": 48,
+          "label": "ariki",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.060833,
+          "excess": 0.939167
+        },
+        {
+          "code": 11,
+          "word": 338,
+          "label": "W338",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.08,
+          "excess": 0.92
+        },
+        {
+          "code": 11,
+          "word": 70,
+          "label": "rima",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.196923,
+          "excess": 0.803077
+        },
+        {
+          "code": 11,
+          "word": 49,
+          "label": "W49",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.281667,
+          "excess": 0.718333
+        }
+      ],
+      "wordRank": 1,
+      "signRank": 2
+    },
+    {
+      "r": 1,
+      "lines": 49,
+      "target": {
+        "code": 11,
+        "word": 6,
+        "label": "henua",
+        "n": 5,
+        "hit": 5,
+        "expected": 0.815183,
+        "excess": 4.184817,
+        "details": [
+          {
+            "id": "Bv5",
+            "n": 2,
+            "matches": [
+              [
+                10,
+                12
+              ],
+              [
+                38,
+                48
+              ]
+            ],
+            "freq": [
+              35,
+              12,
+              3
+            ]
+          },
+          {
+            "id": "Bv6",
+            "n": 1,
+            "matches": [
+              [
+                23,
+                26
+              ]
+            ],
+            "freq": [
+              35,
+              13
+            ]
+          },
+          {
+            "id": "Cb6",
+            "n": 1,
+            "matches": [
+              [
+                31,
+                29
+              ]
+            ],
+            "freq": [
+              27,
+              2
+            ]
+          },
+          {
+            "id": "Ca9",
+            "n": 1,
+            "matches": [
+              [
+                16,
+                15
+              ]
+            ],
+            "freq": [
+              23,
+              3
+            ]
+          }
+        ],
+        "distribution": [
+          "760725",
+          "698950",
+          "280556",
+          "62616",
+          "6519",
+          "234"
+        ],
+        "tail": "234",
+        "denominator": "1809600",
+        "fraction": 0.0001293103448275862
+      },
+      "signs": [
+        {
+          "code": 50,
+          "word": 6,
+          "label": "henua",
+          "n": 16,
+          "hit": 12,
+          "expected": 5.258799,
+          "excess": 6.741201
+        },
+        {
+          "code": 11,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 5,
+          "expected": 0.815183,
+          "excess": 4.184817
+        },
+        {
+          "code": 13,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 3,
+          "expected": 0.949198,
+          "excess": 2.050802
+        },
+        {
+          "code": 63,
+          "word": 6,
+          "label": "henua",
+          "n": 24,
+          "hit": 8,
+          "expected": 6.070342,
+          "excess": 1.929658
+        },
+        {
+          "code": 607,
+          "word": 6,
+          "label": "henua",
+          "n": 6,
+          "hit": 2,
+          "expected": 0.47013,
+          "excess": 1.52987
+        },
+        {
+          "code": 381,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 4,
+          "expected": 2.783447,
+          "excess": 1.216553
+        },
+        {
+          "code": 27,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 2,
+          "expected": 1.313886,
+          "excess": 0.686114
+        },
+        {
+          "code": 54,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 2,
+          "expected": 1.388615,
+          "excess": 0.611385
+        },
+        {
+          "code": 209,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 1,
+          "expected": 0.508929,
+          "excess": 0.491071
+        },
+        {
+          "code": 630,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.56673,
+          "excess": 0.43327
+        },
+        {
+          "code": 383,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 1,
+          "expected": 0.589935,
+          "excess": 0.410065
+        },
+        {
+          "code": 83,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.640888,
+          "excess": 0.359112
+        },
+        {
+          "code": 37,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 2,
+          "expected": 1.651852,
+          "excess": 0.348148
+        },
+        {
+          "code": 47,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 1,
+          "expected": 0.662071,
+          "excess": 0.337929
+        },
+        {
+          "code": 44,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 1,
+          "expected": 0.675965,
+          "excess": 0.324035
+        },
+        {
+          "code": 206,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.685399,
+          "excess": 0.314601
+        },
+        {
+          "code": 773,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 1,
+          "expected": 0.712727,
+          "excess": 0.287273
+        },
+        {
+          "code": 207,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.827273,
+          "excess": 0.172727
+        },
+        {
+          "code": 700,
+          "word": 6,
+          "label": "henua",
+          "n": 23,
+          "hit": 5,
+          "expected": 4.85562,
+          "excess": 0.14438
+        },
+        {
+          "code": 305,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 1,
+          "expected": 0.864596,
+          "excess": 0.135404
+        },
+        {
+          "code": 62,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 0.877045,
+          "excess": 0.122955
+        },
+        {
+          "code": 61,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.890729,
+          "excess": 0.109271
+        },
+        {
+          "code": 59,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 1,
+          "expected": 0.903282,
+          "excess": 0.096718
+        },
+        {
+          "code": 326,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 1,
+          "expected": 0.94438,
+          "excess": 0.05562
+        },
+        {
+          "code": 755,
+          "word": 6,
+          "label": "henua",
+          "n": 11,
+          "hit": 2,
+          "expected": 1.953664,
+          "excess": 0.046336
+        },
+        {
+          "code": 302,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0,
+          "excess": 0
+        },
+        {
+          "code": 445,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.101695,
+          "excess": -0.101695
+        },
+        {
+          "code": 99,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 1.136559,
+          "excess": -0.136559
+        },
+        {
+          "code": 49,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 0.142857,
+          "excess": -0.142857
+        },
+        {
+          "code": 24,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 1.171995,
+          "excess": -0.171995
+        },
+        {
+          "code": 300,
+          "word": 6,
+          "label": "henua",
+          "n": 15,
+          "hit": 2,
+          "expected": 2.208789,
+          "excess": -0.208789
+        },
+        {
+          "code": 465,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.22,
+          "excess": -0.22
+        },
+        {
+          "code": 520,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.226496,
+          "excess": -0.226496
+        },
+        {
+          "code": 19,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.248094,
+          "excess": -0.248094
+        },
+        {
+          "code": 608,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.325379,
+          "excess": -0.325379
+        },
+        {
+          "code": 440,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.336406,
+          "excess": -0.336406
+        },
+        {
+          "code": 711,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 1,
+          "expected": 1.350595,
+          "excess": -0.350595
+        },
+        {
+          "code": 73,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.364103,
+          "excess": -0.364103
+        },
+        {
+          "code": 663,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.373548,
+          "excess": -0.373548
+        },
+        {
+          "code": 28,
+          "word": 6,
+          "label": "henua",
+          "n": 2,
+          "hit": 0,
+          "expected": 0.376176,
+          "excess": -0.376176
+        },
+        {
+          "code": 60,
+          "word": 6,
+          "label": "henua",
+          "n": 18,
+          "hit": 2,
+          "expected": 2.388569,
+          "excess": -0.388569
+        },
+        {
+          "code": 42,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 2,
+          "expected": 2.4244,
+          "excess": -0.4244
+        },
+        {
+          "code": 360,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.434748,
+          "excess": -0.434748
+        },
+        {
+          "code": 770,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.498626,
+          "excess": -0.498626
+        },
+        {
+          "code": 275,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.524324,
+          "excess": -0.524324
+        },
+        {
+          "code": 420,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.535028,
+          "excess": -0.535028
+        },
+        {
+          "code": 65,
+          "word": 6,
+          "label": "henua",
+          "n": 25,
+          "hit": 4,
+          "expected": 4.538888,
+          "excess": -0.538888
+        },
+        {
+          "code": 3,
+          "word": 6,
+          "label": "henua",
+          "n": 48,
+          "hit": 8,
+          "expected": 8.546146,
+          "excess": -0.546146
+        },
+        {
+          "code": 306,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.576285,
+          "excess": -0.576285
+        },
+        {
+          "code": 215,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.591575,
+          "excess": -0.591575
+        },
+        {
+          "code": 70,
+          "word": 6,
+          "label": "henua",
+          "n": 14,
+          "hit": 1,
+          "expected": 1.650931,
+          "excess": -0.650931
+        },
+        {
+          "code": 5,
+          "word": 6,
+          "label": "henua",
+          "n": 17,
+          "hit": 4,
+          "expected": 4.720788,
+          "excess": -0.720788
+        },
+        {
+          "code": 56,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.776876,
+          "excess": -0.776876
+        },
+        {
+          "code": 34,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.835504,
+          "excess": -0.835504
+        },
+        {
+          "code": 74,
+          "word": 6,
+          "label": "henua",
+          "n": 17,
+          "hit": 2,
+          "expected": 2.851796,
+          "excess": -0.851796
+        },
+        {
+          "code": 205,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 0.85298,
+          "excess": -0.85298
+        },
+        {
+          "code": 325,
+          "word": 6,
+          "label": "henua",
+          "n": 3,
+          "hit": 0,
+          "expected": 0.875219,
+          "excess": -0.875219
+        },
+        {
+          "code": 400,
+          "word": 6,
+          "label": "henua",
+          "n": 14,
+          "hit": 1,
+          "expected": 1.971693,
+          "excess": -0.971693
+        },
+        {
+          "code": 244,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 0,
+          "expected": 1.022222,
+          "excess": -1.022222
+        },
+        {
+          "code": 64,
+          "word": 6,
+          "label": "henua",
+          "n": 17,
+          "hit": 3,
+          "expected": 4.024036,
+          "excess": -1.024036
+        },
+        {
+          "code": 17,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 1.040876,
+          "excess": -1.040876
+        },
+        {
+          "code": 385,
+          "word": 6,
+          "label": "henua",
+          "n": 13,
+          "hit": 1,
+          "expected": 2.044394,
+          "excess": -1.044394
+        },
+        {
+          "code": 69,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 1.087583,
+          "excess": -1.087583
+        },
+        {
+          "code": 254,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 1,
+          "expected": 2.09803,
+          "excess": -1.09803
+        },
+        {
+          "code": 95,
+          "word": 6,
+          "label": "henua",
+          "n": 28,
+          "hit": 3,
+          "expected": 4.10603,
+          "excess": -1.10603
+        },
+        {
+          "code": 208,
+          "word": 6,
+          "label": "henua",
+          "n": 9,
+          "hit": 0,
+          "expected": 1.113882,
+          "excess": -1.113882
+        },
+        {
+          "code": 52,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 1.1375,
+          "excess": -1.1375
+        },
+        {
+          "code": 6,
+          "word": 6,
+          "label": "henua",
+          "n": 35,
+          "hit": 3,
+          "expected": 4.179534,
+          "excess": -1.179534
+        },
+        {
+          "code": 280,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 1,
+          "expected": 2.200007,
+          "excess": -1.200007
+        },
+        {
+          "code": 522,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 1.286872,
+          "excess": -1.286872
+        },
+        {
+          "code": 9,
+          "word": 6,
+          "label": "henua",
+          "n": 12,
+          "hit": 1,
+          "expected": 2.341084,
+          "excess": -1.341084
+        },
+        {
+          "code": 7,
+          "word": 6,
+          "label": "henua",
+          "n": 13,
+          "hit": 1,
+          "expected": 2.366894,
+          "excess": -1.366894
+        },
+        {
+          "code": 290,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 1,
+          "expected": 2.398796,
+          "excess": -1.398796
+        },
+        {
+          "code": 211,
+          "word": 6,
+          "label": "henua",
+          "n": 4,
+          "hit": 0,
+          "expected": 1.486335,
+          "excess": -1.486335
+        },
+        {
+          "code": 67,
+          "word": 6,
+          "label": "henua",
+          "n": 8,
+          "hit": 0,
+          "expected": 1.576161,
+          "excess": -1.576161
+        },
+        {
+          "code": 730,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 1,
+          "expected": 2.649558,
+          "excess": -1.649558
+        },
+        {
+          "code": 760,
+          "word": 6,
+          "label": "henua",
+          "n": 22,
+          "hit": 0,
+          "expected": 1.732544,
+          "excess": -1.732544
+        },
+        {
+          "code": 10,
+          "word": 6,
+          "label": "henua",
+          "n": 28,
+          "hit": 3,
+          "expected": 4.850794,
+          "excess": -1.850794
+        },
+        {
+          "code": 670,
+          "word": 6,
+          "label": "henua",
+          "n": 20,
+          "hit": 1,
+          "expected": 2.850801,
+          "excess": -1.850801
+        },
+        {
+          "code": 20,
+          "word": 6,
+          "label": "henua",
+          "n": 7,
+          "hit": 0,
+          "expected": 2.087801,
+          "excess": -2.087801
+        },
+        {
+          "code": 200,
+          "word": 6,
+          "label": "henua",
+          "n": 29,
+          "hit": 4,
+          "expected": 6.131071,
+          "excess": -2.131071
+        },
+        {
+          "code": 53,
+          "word": 6,
+          "label": "henua",
+          "n": 10,
+          "hit": 0,
+          "expected": 2.512943,
+          "excess": -2.512943
+        },
+        {
+          "code": 430,
+          "word": 6,
+          "label": "henua",
+          "n": 19,
+          "hit": 0,
+          "expected": 2.605212,
+          "excess": -2.605212
+        },
+        {
+          "code": 8,
+          "word": 6,
+          "label": "henua",
+          "n": 29,
+          "hit": 2,
+          "expected": 4.760542,
+          "excess": -2.760542
+        },
+        {
+          "code": 22,
+          "word": 6,
+          "label": "henua",
+          "n": 42,
+          "hit": 5,
+          "expected": 7.766959,
+          "excess": -2.766959
+        },
+        {
+          "code": 91,
+          "word": 6,
+          "label": "henua",
+          "n": 14,
+          "hit": 1,
+          "expected": 3.885995,
+          "excess": -2.885995
+        },
+        {
+          "code": 2,
+          "word": 6,
+          "label": "henua",
+          "n": 84,
+          "hit": 8,
+          "expected": 10.919502,
+          "excess": -2.919502
+        },
+        {
+          "code": 66,
+          "word": 6,
+          "label": "henua",
+          "n": 26,
+          "hit": 0,
+          "expected": 2.96367,
+          "excess": -2.96367
+        },
+        {
+          "code": 600,
+          "word": 6,
+          "label": "henua",
+          "n": 29,
+          "hit": 2,
+          "expected": 4.987222,
+          "excess": -2.987222
+        },
+        {
+          "code": 41,
+          "word": 6,
+          "label": "henua",
+          "n": 26,
+          "hit": 0,
+          "expected": 3.483446,
+          "excess": -3.483446
+        },
+        {
+          "code": 4,
+          "word": 6,
+          "label": "henua",
+          "n": 62,
+          "hit": 7,
+          "expected": 10.555897,
+          "excess": -3.555897
+        },
+        {
+          "code": 40,
+          "word": 6,
+          "label": "henua",
+          "n": 50,
+          "hit": 0,
+          "expected": 4.406763,
+          "excess": -4.406763
+        }
+      ],
+      "wordCount": 485,
+      "wordTop": [
+        {
+          "code": 11,
+          "word": 6,
+          "label": "henua",
+          "n": 5,
+          "hit": 5,
+          "expected": 0.815183,
+          "excess": 4.184817
+        },
+        {
+          "code": 11,
+          "word": 21,
+          "label": "W21",
+          "n": 5,
+          "hit": 3,
+          "expected": 1.0675,
+          "excess": 1.9325
+        },
+        {
+          "code": 11,
+          "word": 20,
+          "label": "W20",
+          "n": 5,
+          "hit": 3,
+          "expected": 1.125,
+          "excess": 1.875
+        },
+        {
+          "code": 11,
+          "word": 70,
+          "label": "rima",
+          "n": 5,
+          "hit": 2,
+          "expected": 0.550769,
+          "excess": 1.449231
+        },
+        {
+          "code": 11,
+          "word": 74,
+          "label": "W74",
+          "n": 5,
+          "hit": 2,
+          "expected": 0.5562,
+          "excess": 1.4438
+        },
+        {
+          "code": 11,
+          "word": 5,
+          "label": "ki",
+          "n": 5,
+          "hit": 4,
+          "expected": 2.569487,
+          "excess": 1.430513
+        },
+        {
+          "code": 11,
+          "word": 55,
+          "label": "haú",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.0625,
+          "excess": 0.9375
+        },
+        {
+          "code": 11,
+          "word": 98,
+          "label": "W98",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.0625,
+          "excess": 0.9375
+        },
+        {
+          "code": 11,
+          "word": 241,
+          "label": "W241",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.068966,
+          "excess": 0.931034
+        },
+        {
+          "code": 11,
+          "word": 368,
+          "label": "W368",
+          "n": 5,
+          "hit": 1,
+          "expected": 0.115385,
+          "excess": 0.884615
+        }
+      ],
+      "wordRank": 1,
+      "signRank": 2
+    }
+  ]
+]
