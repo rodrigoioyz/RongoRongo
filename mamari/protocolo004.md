@@ -1,0 +1,14 @@
+# R089 · Separar 004 de 064
+
+[Resultado anterior](prediceToga.md) · [Bibliografía](../docs/BIBLIOGRAFIA.md)
+
+R087 midió la proximidad de *toga* al par. R088 apartó tablillas al elegir una palabra. R086 propuso dividir 600.064 en Cb2. Ninguna de esas pruebas distingue qué cambia dentro de un pasaje cuando se pierde uno de los componentes. La coexistencia de 4+64 con expresiones que contienen *toga* o *tonga* ya consta en Scheuermann (2023, p. 42). No se presupone la traducción de esas voces.
+
+## Predicciones y límites antes de examinar los contrastes
+
+1. **Sustitución o reducción.** Buscar en las dos matrices del corpus, sin utilizar la voz, el grupo exacto 004.064 entre dos componentes conocidos a cada lado y comparar con cualquier otro grupo en el mismo entorno de cuatro componentes. Separar 004, 064, 004.X, X.064 y los demás. Exigir el mismo orden. Registrar también grupos idénticos en ambos flancos y, como exploración menos estricta, un solo componente por lado. Buscar 004 y 064 contiguos pero separados por frontera de grupo como posible decisión editorial. No sumar las dos matrices como testimonios distintos.
+2. **Qué retiene el signo simple.** En las 83 líneas de voz distinguir los grupos simples 004 y 064, los compuestos exactos 004.064 y los controles con otra pareja. Examinar si los códigos orales 1 (*tuu*) o 53 (*tu*) se conservan con 004, y 93 (*toga*) con 064. Comparar también la atribución inversa. Las grafías *tu* y *tuu* se mantendrán separadas. Estas candidatas proceden de Cb2, Cb4 y los recitados vistos al estudiar R087. Una correspondencia consistente exige presencia en más de una tablilla. Registrar la cobertura real de los signos simples y aislar las líneas sin el par. Buscar un segmento oral con las dos palabras, no solo una ventana con menciones separadas.
+3. **Control interno.** En cada línea con el grupo exacto y otro grupo con 004 sin 064, comparar cada par con el control más próximo de la misma línea, excluyendo ventanas superpuestas. Emplear la proyección proporcional de R087, radio primario uno. Repetir con 064 sin 004 y registrar los empates. Este contraste mantiene el recitador y el contenido de la línea. Su unidad de contraste es la línea.
+4. **Control de forma.** En los casos informativos comprobar la transcripción con letras, el orden y los trazos frente a las fuentes digitales. No convertir una agrupación numérica en una segmentación lingüística. Si los controles no permiten identificar una contribución exclusiva, indicar exactamente qué análisis compiten.
+
+Se registran como exploratorias las pruebas adicionales sugeridas por los resultados. La búsqueda de pares sigue el criterio de vecinos de Davletshin (2017, p. 70). Los códigos de voz son índices de [R035](../experimentos/Diccionario_HPQ.js), independientes de los identificadores de los glifos de [R025](../experimentos/Prueba_anatomia.js).
