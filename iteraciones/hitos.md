@@ -729,3 +729,14 @@ En Bv3 figura 300.079 donde la regla exige 300.077. Fuera de H, P y Q faltan par
 **Decisión.** Descartar la regla estricta para 300. La propuesta para 304 sigue sin validación externa.
 
 [final300.md](../mamari/final300.md) · [final300.js](../mamari/final300.js) · [final300.json](../mamari/final300.json)
+
+## R067
+
+**Fotografías de B y P · ¿Se distinguen las dos configuraciones dentro de una misma tablilla?**
+2026-12-22 · Cotejo fotográfico
+
+En Bv3 se distingue el contorno con dos retornos a la derecha. En Bv11 se repite un apéndice por la espalda a la izquierda. La trama de P no permite resolver Pr2.
+
+**Decisión.** Separar la observación de la forma de la clasificación editorial. Mantener el cero de Pr2 en D1.
+
+[fotoB.md](../mamari/fotoB.md)

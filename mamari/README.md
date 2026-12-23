@@ -2,6 +2,10 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R067
+
+[Guía para localizar en la fotografía de B las dos formas de 079](fotoB.md). Se distinguen en una misma cara a distinto lado de figuras diferentes. El detalle de P queda sin resolver.
+
 ## R066
 
 **Qué se puede reconstruir.** Al comparar H, P y Q se conserva 592 después de tres figuras diferentes. En P los dibujos muestran una curva que la matriz D1 deja sin identificar. La comparación con H y Q no permite decidir entre 078 y 079. En Bv3 falla una predicción sobre la curva que sigue a 300. En Mamari sigue abierta la interpretación de 008.078.

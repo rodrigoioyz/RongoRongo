@@ -29,7 +29,7 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 | R047–R055 | ¿Qué comunica una línea completa de Mamari? | El orden lunar es reconstruible de manera condicional. Tres asociaciones con el recitado se sostienen fuera de la pieza. |
 | R056–R060 | ¿Qué identifica la transición en Mamari? | La orientación del pez cambia entre los cierres IV y V. Una incisión en el canto contradice la regla estricta. |
-| R061–R066 | ¿Puede anticiparse una curva a partir de la figura? | Las versiones de H, P y Q permiten ubicar la curva junto a 592. El final 300.077 no se generaliza a Bv3. |
+| R061–R067 | ¿Puede anticiparse una curva a partir de la figura? | Las versiones de H, P y Q permiten ubicar la curva junto a 592. El final 300.077 no se generaliza a Bv3. |
 
 ## 3. Material y método
 
@@ -80,6 +80,8 @@ Horley (2009, 2011) documenta un cierre con posición de la curva y dirección d
 El [cotejo de B y E](../mamari/cotejoBE.md) permite reconocer un motivo compuesto. Su segmentación cambia entre ediciones. Fuera de A, B, C y E, solo [una base](../mamari/moldes.md) presenta dos números de curva en igual posición. En [H, P y Q](../mamari/contexto592.md), 309, 349 y 209 preceden respectivamente a 592. El resto del pasaje también varía. Estos datos no permiten atribuir el cambio de significado a una parte de la figura.
 
 El [ensayo de restitución](../mamari/restitucion.md) permite distinguir dos casos que D1 registra como cero. En Q se puede conjeturar 721 por acuerdo de H y P. En P se puede situar un apéndice gráfico por comparación, pero H y Q difieren en el número. Aun cuando hay acuerdo, dos testigos pueden inducir a corregir erróneamente el tercero. Fuera del trío, [Bv3](../mamari/final300.md) da 300.079 donde la regla propuesta a partir de H y Q exigía 300.077.
+
+La [fotografía histórica de B](../mamari/fotoB.md) permite localizar dos configuraciones del mismo código editorial 079 en una sola cara, a la derecha junto a un brazo en Bv3 y a la izquierda junto a dos espaldas en Bv11. Cambian también las figuras. La imagen respalda la ubicación y el contorno general. No identifica un significado común. La reproducción disponible de P no resuelve la diferencia de Pr2.
 
 Para Mamari se mantiene abierta la propuesta de Valério (2024) de leer 008.078 como *huero*, asociada a la luz. La comparación no la valida de forma independiente. Por otra parte, el propio Valério (2024, nota 5) considera incierta la identificación del cierre del canto. Deben conservarse los dos escenarios de R060.
 

@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 66 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 156 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 67 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 157 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -72,3 +72,4 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R064](hitos.md#r064) | Entorno de 592 | ¿Se mantienen los cuatro vecinos de Q en H? | Predicción fallida |
 | [R065](hitos.md#r065) | Restitución en H, P y Q | ¿Dos testimonios iguales permiten completar el tercero? | Control retrospectivo |
 | [R066](hitos.md#r066) | Finales con 300 y 304 | ¿Permite la figura anticipar el tipo de curva? | Contraejemplo |
+| [R067](hitos.md#r067) | Fotografías de B y P | ¿Se distinguen las dos configuraciones dentro de una misma tablilla? | Cotejo fotográfico |

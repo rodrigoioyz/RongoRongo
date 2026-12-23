@@ -32,7 +32,7 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ### Distinguir el dibujo de la clasificación editorial
 
-[R062](../mamari/cotejoBE.md) completó el cotejo de B y E. [R063](../mamari/moldes.md) y [R064](../mamari/contexto592.md) localizaron un único paralelo con base 592. [R065](../mamari/restitucion.md) ya midió las restituciones por acuerdo y [R066](../mamari/final300.md) contrastó 300 y 304 fuera del trío. No repetir esos recuentos. El siguiente dato útil es una fotografía de detalle con procedencia documentada de Pr2, Hr2, Qr2 o Bv3. Clasificar por separado la unión al brazo, el número de retornos y el contorno sin mostrar los números. Conservar las discrepancias entre originales y dibujos. La reutilización de una matriz o de un mismo dibujo no agrega testimonios.
+[R062](../mamari/cotejoBE.md) completó el cotejo de B y E. [R063](../mamari/moldes.md) y [R064](../mamari/contexto592.md) localizaron un único paralelo con base 592. [R065](../mamari/restitucion.md) ya midió las restituciones por acuerdo y [R066](../mamari/final300.md) contrastó 300 y 304 fuera del trío. No repetir esos recuentos. [R067](../mamari/fotoB.md) ubicó Bv3 y Bv11 en la reproducción de Chauvet. La fotografía tramada de P fue insuficiente. Buscar un detalle nuevo de Pr2 con luz rasante y procedencia documentada, junto con imágenes comparables de Hr2 y Qr2. Clasificar por separado la unión al brazo, el número de retornos y el contorno sin mostrar los números. Conservar las discrepancias entre originales y dibujos. La reutilización de una matriz o de un mismo dibujo no agrega testimonios.
 
 ### Distinguir 016 y 017
 

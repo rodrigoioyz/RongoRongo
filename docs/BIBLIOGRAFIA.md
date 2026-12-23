@@ -69,13 +69,17 @@ Ministerio de Educación de Chile. (s. f.). *Programa de estudio de cuarto año 
 
 *MoeVarua Rapa Nui* (N.º 99). (2016, mayo). https://moevarua.com/wp-content/uploads/2022/09/Revista-moeVarua-Mayo-2016.pdf
 
-Museo del Trocadero. (s. f.). *Rongorongo A-b Tahua center* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_A-b_Tahua_center.jpg (Publicada en S.-C. Chauvet, 1935, *L’île de Pâques et ses mystères*, Éditions Tel).
+Museo del Trocadero. (s. f.-a). *Rongorongo A-b Tahua center* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_A-b_Tahua_center.jpg (Publicada en S.-C. Chauvet, 1935, *L’île de Pâques et ses mystères*, Éditions Tel).
+
+Museo del Trocadero. (s. f.-b). *Rongorongo B-v Aruku-Kurenga* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_B-v_Aruku-Kurenga.jpg (Publicada en S.-C. Chauvet, 1935, *L’île de Pâques et ses mystères*, Éditions Tel).
 
 Pozdniakov, I., & Pozdniakov, K. (2006). Rapanui writing and the Rapanui language: Preliminary results of a statistical analysis. *Forum for Anthropology and Culture, 3*. https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf
 
 Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui script. *Journal de la Société des Océanistes, 132*, 39–59. https://doi.org/10.4000/jso.6371
 
 Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 1979.206.1527]. The Metropolitan Museum of Art. https://www.metmuseum.org/art/collection/search/313716
+
+*Rongorongo P-r Great St Petersburg* [Fotografía]. (s. f.). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_P-r_Great_St_Petersburg.jpg (La ficha remite a I. K. Fedorova y Yu. V. Knorozov, 1988, *Мифы, предания и легенды острова Пасхи*).
 
 Rongorongo Research Platform. (s. f.). *About*. Recuperado el 22 de diciembre de 2026, de https://rongorongo.top/about
 
@@ -123,8 +127,9 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R044 · Rei](../informes/Rei_y_sus_acompanantes.html) | Barthel, 1958; Englert, 1993; Kieviet, 2017; Melka & Altmann, 2014; Ministerio de Educación de Chile, s. f.; Rapa Nui artist, siglo XIX; Spaelti, s. f. |
 | [R045 · Viento](../informes/Viento_lluvia_y_oleaje.html) | Barthel, 1958; Englert, 1993; Rongorongo Research Platform, s. f.; Spaelti, s. f. |
 | [R047–R055 · Mamari](../mamari/README.md) | Barthel, 1958, pp. 61, 206–207; Gregorio de Souza, 2023; Guy, 1990; Horley, 2009, fig. 3; Horley, 2011; Scheuermann, 2024, XXII; Valério, 2024, tablas 10.1 y 10.2. |
-| [R056–R060 · Curva y orientación](../mamari/canto.md) | Barthel, 1958; Fischer, 1997; Guy, 1990; Horley, 2009, fig. 3; Horley, 2011; Museo del Trocadero, s. f.; Spaelti, s. f.; Valério, 2024, fig. 10.8. |
+| [R056–R060 · Curva y orientación](../mamari/canto.md) | Barthel, 1958; Fischer, 1997; Guy, 1990; Horley, 2009, fig. 3; Horley, 2011; Museo del Trocadero, s. f.-a; Spaelti, s. f.; Valério, 2024, fig. 10.8. |
 | [R061–R066 · Curvas y restituciones](../mamari/restitucion.md) | Barthel, 1958, y Fischer, 1997, según Spaelti, s. f. · Horley, 2021, como se citó en Valério, 2024, fig. 10.8 · Gregorio de Souza, 2023 · Rongorongo Research Platform, s. f. |
+| [R067 · Fotografías de B y P](../mamari/fotoB.md) | Museo del Trocadero, s. f.-b · *Rongorongo P-r Great St Petersburg*, s. f. · Spaelti, s. f. |
 
 ## Ediciones digitales y pasajes
 
