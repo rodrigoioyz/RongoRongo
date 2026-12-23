@@ -18,7 +18,7 @@ El primer 003 es la parte final de un grupo. Los números son componentes normal
 | D1 | 8 + 7 | 5 + 3 | A la izquierda P da 0 frente a 504 en H. A la derecha P termina con 244 711 después del segundo 360. |
 | D2 | 10 + 5 | 7 + 2 | A la izquierda aparecen 048 en H y 045 en P. A la derecha P termina con el segundo 360 y H continúa el grupo con 244 711. |
 
-Se usaron todas las ocurrencias de 309 y 464, esta vez sin retirar la línea de 592. Hay seis de 309 y cuatro de 464 en D1, seis y tres en D2. De las 29 y 20 parejas en líneas distintas con al menos un 464, respectivamente, solo Hv7/Pv8 cumple el requisito de dos vecinos a cada lado. Son comparaciones del mismo inventario, no 49 ensayos independientes. Las matrices difieren en la representación de Pv7. No se atravesaron saltos de línea.
+Se usaron todas las ocurrencias de 309 y 464, esta vez sin retirar la línea de 592. Hay seis de 309 y cuatro de 464 en D1, seis y tres en D2. De las 29 y 20 parejas en líneas distintas con al menos un 464, respectivamente, solo Hv7/Pv8 cumple el requisito de dos vecinos a cada lado. Son comparaciones del mismo inventario, no 49 ensayos independientes. La diferencia en el recuento de 464 corresponde a Hv6 G53 en D1, que figura como cero en Hb6 G53 de D2. No se atravesaron saltos de línea.
 
 ## Qué muestran las figuras en el archivo de Spaelti
 
