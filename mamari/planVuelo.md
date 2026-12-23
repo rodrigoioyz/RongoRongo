@@ -1,0 +1,15 @@
+# R112 · ¿Qué permite anticipar el vuelo una vez mencionada el ave?
+
+23 de diciembre de 2026 · [Punto de partida](cuatroTablillas.md) · [Registro](../iteraciones/hitos.md)
+
+[R042](../informes/Aves_G_K.html) ya contó palabras en torno a 400 y 600. [Círculos](../informes/Circulos_Mamari.html) contrastó 400 y 430 en una serie. [R084](alternanciaCb4.md) y [R086](contrasteCb2.md) alinearon fragmentos de Cb4 y Cb2. Reutilizamos esos controles sin presentarlos como hallazgos nuevos. La nueva comparación se limita a segmentos donde Metoro **ya dijo manu**. Así evitamos atribuir al verbo la asociación entre una figura de ave y su nombre.
+
+## Criterios fijados antes del recuento
+
+- Retirar Gr2, Kr3, Hv12, Ra5 y sus equivalentes, y Bv12 y Ev6. Solo las dos últimas tienen voz en las matrices de [R035](../experimentos/Diccionario_HPQ.js). Usar las otras 81 líneas en el orden de esa matriz. Mantener D1 y D2 separadas, con una voz común.
+- Unidad de análisis, un segmento con el índice 40 (*manu*). Resultado positivo si incluye también 39 (*rere*) en cualquier orden. Inventariar aparte el 39 sin 40 y la contigüidad de las palabras. «Sin rere» significa ausencia de esa forma en ese segmento. No descarta otros verbos o una acción implícita.
+- Alinear por centro proporcional del segmento al grupo gráfico. Conservar los grupos con signos negativos, pero señalar la orientación y no fusionar códigos distintos. Registrar huecos y extremos. Clasificar 600 simple, 600 en un grupo mayor, 400, 660, otras formas de ave de R042 y resto sin esas formas. Una categoría residual no certifica la ausencia de aves. Comparar con el grupo más cercano que contenga 600 en un radio de un grupo, con desempate hacia el primero. No contar dos veces una misma voz.
+- Comparar los segmentos con y sin 600 **dentro de la misma línea**. Contar los pares en los que solo uno trae *rere* y resumir por línea y pieza. Repetir para el contraste entre 600 solo y unido. Examinar también si la respuesta depende de coincidir en la misma frase, ampliando a un segmento oral vecino.
+- Buscar componentes acompañantes dentro del grupo o en los dos grupos contiguos que añadan información a 600. Comprobar si algún candidato tiene positivos en dos piezas distintas. Para cualquier regla seleccionada por datos, elegirla fuera de cada tablilla evaluada y comparar sus errores con predecir siempre la respuesta más común entre los 600 de entrenamiento. Declarar las abstenciones y la falta de cobertura.
+- Como control de la alineación, buscar repeticiones de un mismo contexto que cambian de respuesta, y al menos un contraste localizado sin usar *rere* para fijar la posición. Comprobar los casos informativos con las formas publicadas, sin atribuir a la madera las decisiones editoriales.
+- Abrir al final las dos líneas de referencia como casos conocidos. Solo una diferencia reproducible entre piezas permitiría proponer una marca gráfica general del vuelo. Incluso si falla la predicción, pueden quedar diferencias no transcritas, otras expresiones gramaticales o decisiones de recitación. No inferir automáticamente libertad del recitador.
