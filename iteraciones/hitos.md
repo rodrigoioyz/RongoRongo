@@ -850,3 +850,124 @@ En Cb4 D1 apunta al segmento 24 y D2 al 27. Ningún 056 mantiene la cercanía en
 **Decisión.** No traducir 056 u 084 a partir de este indicio.
 
 [posicion084.md](../mamari/posicion084.md) · [posicion084.js](../mamari/posicion084.js) · [posicion084.json](../mamari/posicion084.json)
+
+## R078
+
+**Plan 307 y 607 · ¿Qué figura precede a la serie triple?**
+2026-12-23 · Protocolo
+
+Se fijaron la búsqueda por el marco y la predicción inversa.
+
+**Decisión.** Separar el fallo de la ausencia de casos.
+
+[protocolo607.md](../mamari/protocolo607.md)
+
+## R079
+
+**Tercera versión en Q · ¿Conserva Q el par de H y P?**
+2026-12-23 · Predicción fallida
+
+Q presenta 077 407 antes de las tres repeticiones. H y P tienen 022 607 y 022 307.
+
+**Decisión.** Mantener separados los dos puestos variables.
+
+[serie607.md](../mamari/serie607.md) · [serie607.js](../mamari/serie607.js) · [serie607.json](../mamari/serie607.json)
+
+## R080
+
+**Figuras de B · ¿Conserva 307 el extremo doblado?**
+2026-12-23 · Cotejo
+
+Los tres 307 de B lo conservan. Hay otros signos con ese rasgo.
+
+**Decisión.** No identificar un objeto por el contorno.
+
+[dibujos607.md](../mamari/dibujos607.md)
+
+## R081
+
+**Una unidad en Keiti · ¿Qué sigue a 062.006 fuera del trío?**
+2026-12-23 · Transferencia parcial
+
+Keiti da 001 en ambas ediciones. S presenta 302.003 en D2.
+
+**Decisión.** Distinguir unidad y serie.
+
+[unidad062.md](../mamari/unidad062.md) · [unidad062.js](../mamari/unidad062.js) · [unidad062.json](../mamari/unidad062.json)
+
+## R082
+
+**Tercera repetición · ¿Se puede completar el noveno puesto?**
+2026-12-23 · Control
+
+El pronóstico por período tres falla en Mamari y Tahua. Solo S aporta aciertos con ocho componentes previos.
+
+**Decisión.** Dar más peso a los paralelos de H.
+
+[periodo3.md](../mamari/periodo3.md) · [periodo3.js](../mamari/periodo3.js) · [periodo3.json](../mamari/periodo3.json)
+
+## R083
+
+**El recitado de B · ¿Se transfiere manu a 307 y 407?**
+2026-12-23 · Sin apoyo
+
+Ninguno de cuatro coincide en el centro. Dos coinciden a tres segmentos.
+
+**Decisión.** Evitar trasladar la lectura de 607.
+
+[voz407.md](../mamari/voz407.md) · [voz407.js](../mamari/voz407.js) · [voz407.json](../mamari/voz407.json)
+
+## R084
+
+**Las cinco posiciones de Cb4 · ¿Dónde se intercala kua tu?**
+2026-12-23 · Alineación local
+
+Entre marcas 380.001 hay tres pares 660 005 y dos 064h. Las dos fórmulas intermedias son iguales.
+
+**Decisión.** Preservar la diferencia entre las frases 16 y 18.
+
+[alternanciaCb4.md](../mamari/alternanciaCb4.md) · [alternanciaCb4.js](../mamari/alternanciaCb4.js) · [alternanciaCb4.json](../mamari/alternanciaCb4.json)
+
+## R085
+
+**Otro 064h · ¿Se mantiene kua tu en otras líneas?**
+2026-12-23 · Contraejemplo
+
+Cb2 tiene 64h entre figuras 660 sin la frase exacta.
+
+**Decisión.** Descartar la equivalencia invariable en la recitación.
+
+[kuaTu.md](../mamari/kuaTu.md) · [kuaTu.js](../mamari/kuaTu.js) · [kuaTu.json](../mamari/kuaTu.json)
+
+## R086
+
+**Siete posiciones de Cb2 · ¿Cuál de tres segmentaciones agota el intervalo?**
+2026-12-23 · Hipótesis
+
+Al separar 600.064 se ocupan los siete segmentos y quedan dos posiciones para toga.
+
+**Decisión.** Conservar las alternativas de alineación.
+
+[contrasteCb2.md](../mamari/contrasteCb2.md) · [contrasteCb2.js](../mamari/contrasteCb2.js) · [contrasteCb2.json](../mamari/contrasteCb2.json)
+
+## R087
+
+**004.064 y toga · ¿Dónde se concentra la palabra fuera de C?**
+2026-12-23 · Exploración
+
+Todas las líneas con el par incluyen toga. A un segmento hay 12/24 y 10/22.
+
+**Decisión.** Distinguir el compuesto de 064h.
+
+[toga064.md](../mamari/toga064.md) · [toga064.js](../mamari/toga064.js) · [toga064.json](../mamari/toga064.json)
+
+## R088
+
+**Predicción por tablilla · ¿Qué pasa al excluir Aruku-Kurenga?**
+2026-12-23 · Sensibilidad
+
+Sin B la palabra toga cae a los puestos 10 y 8 entre 534 términos.
+
+**Decisión.** No traducir H, P o Q por extrapolación.
+
+[prediceToga.md](../mamari/prediceToga.md) · [prediceToga.js](../mamari/prediceToga.js) · [prediceToga.json](../mamari/prediceToga.json)

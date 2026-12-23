@@ -2026,6 +2026,156 @@
         "posicion084.js",
         "posicion084.json"
       ]
+    },
+    {
+      "id": "R078",
+      "fecha": "2026-12-23",
+      "tema": "Plan 307 y 607",
+      "pregunta": "¿Qué figura precede a la serie triple?",
+      "estado": "Protocolo",
+      "hallazgo": "Se fijaron la búsqueda por el marco y la predicción inversa.",
+      "decision": "Separar el fallo de la ausencia de casos.",
+      "fuentes": [
+        "protocolo607.md"
+      ]
+    },
+    {
+      "id": "R079",
+      "fecha": "2026-12-23",
+      "tema": "Tercera versión en Q",
+      "pregunta": "¿Conserva Q el par de H y P?",
+      "estado": "Predicción fallida",
+      "hallazgo": "Q presenta 077 407 antes de las tres repeticiones. H y P tienen 022 607 y 022 307.",
+      "decision": "Mantener separados los dos puestos variables.",
+      "fuentes": [
+        "serie607.md",
+        "serie607.js",
+        "serie607.json"
+      ]
+    },
+    {
+      "id": "R080",
+      "fecha": "2026-12-23",
+      "tema": "Figuras de B",
+      "pregunta": "¿Conserva 307 el extremo doblado?",
+      "estado": "Cotejo",
+      "hallazgo": "Los tres 307 de B lo conservan. Hay otros signos con ese rasgo.",
+      "decision": "No identificar un objeto por el contorno.",
+      "fuentes": [
+        "dibujos607.md"
+      ]
+    },
+    {
+      "id": "R081",
+      "fecha": "2026-12-23",
+      "tema": "Una unidad en Keiti",
+      "pregunta": "¿Qué sigue a 062.006 fuera del trío?",
+      "estado": "Transferencia parcial",
+      "hallazgo": "Keiti da 001 en ambas ediciones. S presenta 302.003 en D2.",
+      "decision": "Distinguir unidad y serie.",
+      "fuentes": [
+        "unidad062.md",
+        "unidad062.js",
+        "unidad062.json"
+      ]
+    },
+    {
+      "id": "R082",
+      "fecha": "2026-12-23",
+      "tema": "Tercera repetición",
+      "pregunta": "¿Se puede completar el noveno puesto?",
+      "estado": "Control",
+      "hallazgo": "El pronóstico por período tres falla en Mamari y Tahua. Solo S aporta aciertos con ocho componentes previos.",
+      "decision": "Dar más peso a los paralelos de H.",
+      "fuentes": [
+        "periodo3.md",
+        "periodo3.js",
+        "periodo3.json"
+      ]
+    },
+    {
+      "id": "R083",
+      "fecha": "2026-12-23",
+      "tema": "El recitado de B",
+      "pregunta": "¿Se transfiere manu a 307 y 407?",
+      "estado": "Sin apoyo",
+      "hallazgo": "Ninguno de cuatro coincide en el centro. Dos coinciden a tres segmentos.",
+      "decision": "Evitar trasladar la lectura de 607.",
+      "fuentes": [
+        "voz407.md",
+        "voz407.js",
+        "voz407.json"
+      ]
+    },
+    {
+      "id": "R084",
+      "fecha": "2026-12-23",
+      "tema": "Las cinco posiciones de Cb4",
+      "pregunta": "¿Dónde se intercala kua tu?",
+      "estado": "Alineación local",
+      "hallazgo": "Entre marcas 380.001 hay tres pares 660 005 y dos 064h. Las dos fórmulas intermedias son iguales.",
+      "decision": "Preservar la diferencia entre las frases 16 y 18.",
+      "fuentes": [
+        "alternanciaCb4.md",
+        "alternanciaCb4.js",
+        "alternanciaCb4.json"
+      ]
+    },
+    {
+      "id": "R085",
+      "fecha": "2026-12-23",
+      "tema": "Otro 064h",
+      "pregunta": "¿Se mantiene kua tu en otras líneas?",
+      "estado": "Contraejemplo",
+      "hallazgo": "Cb2 tiene 64h entre figuras 660 sin la frase exacta.",
+      "decision": "Descartar la equivalencia invariable en la recitación.",
+      "fuentes": [
+        "kuaTu.md",
+        "kuaTu.js",
+        "kuaTu.json"
+      ]
+    },
+    {
+      "id": "R086",
+      "fecha": "2026-12-23",
+      "tema": "Siete posiciones de Cb2",
+      "pregunta": "¿Cuál de tres segmentaciones agota el intervalo?",
+      "estado": "Hipótesis",
+      "hallazgo": "Al separar 600.064 se ocupan los siete segmentos y quedan dos posiciones para toga.",
+      "decision": "Conservar las alternativas de alineación.",
+      "fuentes": [
+        "contrasteCb2.md",
+        "contrasteCb2.js",
+        "contrasteCb2.json"
+      ]
+    },
+    {
+      "id": "R087",
+      "fecha": "2026-12-23",
+      "tema": "004.064 y toga",
+      "pregunta": "¿Dónde se concentra la palabra fuera de C?",
+      "estado": "Exploración",
+      "hallazgo": "Todas las líneas con el par incluyen toga. A un segmento hay 12/24 y 10/22.",
+      "decision": "Distinguir el compuesto de 064h.",
+      "fuentes": [
+        "toga064.md",
+        "toga064.js",
+        "toga064.json"
+      ]
+    },
+    {
+      "id": "R088",
+      "fecha": "2026-12-23",
+      "tema": "Predicción por tablilla",
+      "pregunta": "¿Qué pasa al excluir Aruku-Kurenga?",
+      "estado": "Sensibilidad",
+      "hallazgo": "Sin B la palabra toga cae a los puestos 10 y 8 entre 534 términos.",
+      "decision": "No traducir H, P o Q por extrapolación.",
+      "fuentes": [
+        "prediceToga.md",
+        "prediceToga.js",
+        "prediceToga.json"
+      ]
     }
   ]
 }

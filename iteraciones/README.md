@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 77 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 167 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 88 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 178 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -83,3 +83,14 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R075](hitos.md#r075) | 084 y 084a | ¿Qué distingue las correspondencias con P? | Ajuste retrospectivo |
 | [R076](hitos.md#r076) | Voz de Metoro | ¿Comparten 056 y 084 una evocación oral? | Sin validación conjunta |
 | [R077](hitos.md#r077) | Posición de tagata | ¿Coinciden las dos ediciones en el mismo segmento? | Sensibilidad |
+| [R078](hitos.md#r078) | Plan 307 y 607 | ¿Qué figura precede a la serie triple? | Protocolo |
+| [R079](hitos.md#r079) | Tercera versión en Q | ¿Conserva Q el par de H y P? | Predicción fallida |
+| [R080](hitos.md#r080) | Figuras de B | ¿Conserva 307 el extremo doblado? | Cotejo |
+| [R081](hitos.md#r081) | Una unidad en Keiti | ¿Qué sigue a 062.006 fuera del trío? | Transferencia parcial |
+| [R082](hitos.md#r082) | Tercera repetición | ¿Se puede completar el noveno puesto? | Control |
+| [R083](hitos.md#r083) | El recitado de B | ¿Se transfiere manu a 307 y 407? | Sin apoyo |
+| [R084](hitos.md#r084) | Las cinco posiciones de Cb4 | ¿Dónde se intercala kua tu? | Alineación local |
+| [R085](hitos.md#r085) | Otro 064h | ¿Se mantiene kua tu en otras líneas? | Contraejemplo |
+| [R086](hitos.md#r086) | Siete posiciones de Cb2 | ¿Cuál de tres segmentaciones agota el intervalo? | Hipótesis |
+| [R087](hitos.md#r087) | 004.064 y toga | ¿Dónde se concentra la palabra fuera de C? | Exploración |
+| [R088](hitos.md#r088) | Predicción por tablilla | ¿Qué pasa al excluir Aruku-Kurenga? | Sensibilidad |

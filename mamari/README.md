@@ -2,6 +2,12 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R088 · Las dos alternancias de Mamari
+
+En [Cb4](alternanciaCb4.md) se recuperan cinco posiciones entre dos marcas. En [Cb2](contrasteCb2.md) el mismo 64h aparece con otra recitación. La [comparación entre tablillas](prediceToga.md) muestra hasta dónde se puede asociar *toga* al compuesto 004.064. Estos pasajes están en la cara b y son distintos del calendario de la cara a.
+
+[R078 · Plan 307 y 607](protocolo607.md) · [R079 · Tercera versión en Q](serie607.md) · [R080 · Figuras de B](dibujos607.md) · [R081 · Una unidad en Keiti](unidad062.md) · [R082 · Tercera repetición](periodo3.md) · [R083 · El recitado de B](voz407.md) · [R084 · Las cinco posiciones de Cb4](alternanciaCb4.md) · [R085 · Otro 064h](kuaTu.md) · [R086 · Siete posiciones de Cb2](contrasteCb2.md) · [R087 · 004.064 y toga](toga064.md) · [R088 · Predicción por tablilla](prediceToga.md)
+
 ## R077
 
 **Corrección de la clasificación de 309.** En el pasaje de 144, la figura de Hv7 conserva un extremo digitado y un perfil igual que la de Pv8. La comparación de las curvas 084 y 056 condujo a una segunda prueba sobre la recitación. En Mamari Cb4 la palabra candidata cae en dos segmentos diferentes según la edición. La lectura queda abierta.

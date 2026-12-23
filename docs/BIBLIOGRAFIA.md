@@ -63,6 +63,10 @@ Korovina, E. (2026). A computational evaluation of syllabic hypotheses for Rongo
 
 Melka, T. S., & Altmann, G. (2014). Script complexity: A case study. *Glottometrics, 28*, 56–74. https://glottometrics.iqla.org/wp-content/uploads/2021/06/g28zeit.pdf#page=59
 
+Melka, T. S., & Schoch, R. M. (2021). The quest for information retrieval: An inscribed relic from ancient Rapa Nui (Easter Island) – Part II. *Asian and African Studies, 30*(2), 405–450. https://www.sav.sk/journals/uploads/1129125106_Melka_KOR3.pdf
+
+*Metoro’s readings* [Transcripción digital del registro de Jaussen]. (s. f.). The Rongorongo of Easter Island. Recuperado el 23 de diciembre de 2026, de https://kohaumotu.org/rongorongo_org/metoro/index.html
+
 Ministerio de Desarrollo Social y Familia. (s. f.). *Diccionario de la lengua Rapa Nui* (M. Pont Tepano, Trad.). https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/17168/Diccionario_Rapa_Nui.pdf?sequence=1
 
 Ministerio de Educación de Chile. (s. f.). *Programa de estudio de cuarto año básico: Sector lengua indígena Rapa Nui*. https://peib.mineduc.cl/wp-content/uploads/2016/04/prog-4to-Rapa-Nui.pdf
@@ -132,6 +136,9 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R067 · Fotografías de B y P](../mamari/fotoB.md) | Museo del Trocadero, s. f.-b · *Rongorongo P-r Great St Petersburg*, s. f. · Spaelti, s. f. |
 | [R068–R072 · Figuras y 144](../mamari/paralelo464.md) | Davletshin, 2017, p. 70 · Wieczorek, 2011, figs. 2–3 · Barthel, 1958, y Fischer, 1997, según Spaelti, s. f. · Gregorio de Souza, 2023 · Rongorongo Research Platform, s. f. |
 | [R073–R077 · 084, 056 y Metoro](../mamari/voz084.md) | Davletshin, 2017, p. 70 · Spaelti, s. f. · Fuentes de la recitación indicadas en este documento y en el informe de R035. |
+| [R078–R083 · Figuras y repeticiones](../mamari/serie607.md) | Davletshin, 2017, p. 70 · Barthel, 1958, y Fischer, 1997, según Spaelti, s. f. · Gregorio de Souza, 2023 · R025 y R035 para las matrices |
+| [R084–R086 · Cb4 y Cb2](../mamari/alternanciaCb4.md) | *Metoro’s readings*, s. f. · Barthel, 1958 · Spaelti, s. f. · Melka y Schoch, 2021, pp. 410–411, para la serie anterior |
+| [R087–R088 · Toga](../mamari/toga064.md) | Scheuermann, 2023, p. 42 · *Metoro’s readings*, s. f. · R035 para las matrices |
 
 ## Ediciones digitales y pasajes
 
@@ -153,5 +160,6 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 - **R056–R060.** Se cotejaron los dibujos de [A](https://kohaumotu.org/Rongorongo_new/views/comp.php?item=A) y [C](https://kohaumotu.org/Rongorongo_new/views/comp.php?item=C) en el archivo de Spaelti (s. f.) y la fotografía histórica del centro de Tahua b. El dato del canto y la hipótesis de corrección se atribuyen a Horley (2009, 2011). El cotejo de códigos, el barrido de cortes y la prueba de exclusión corresponden al proyecto.
 - **R061–R066.** Los dibujos de Horley (2021) se examinaron a través de Valério (2024, fig. 10.8). La referencia del libro se verificó en su ficha bibliográfica. La identificación de 008.078 con *huero* es una conjetura de Valério. Las pruebas de sustitución, las ventanas de once posiciones y el contraste con Bv3 son análisis del proyecto. Los enlaces a los dibujos de B, E, H, P y Q se incluyen en [R062](../mamari/cotejoBE.md), [R064](../mamari/contexto592.md) y [R066](../mamari/final300.md).
 - **R068–R077.** Se adoptó el criterio de dos vecinos a cada lado de Davletshin (2017, p. 70). Las matrices de [R025](../experimentos/Prueba_anatomia.js) y [R035](../experimentos/Diccionario_HPQ.js) se reutilizaron sin completar lagunas. Los números y las variantes con letra del archivo de Spaelti se distinguen en [R071](../mamari/variantes309.md) y [R075](../mamari/sufijo084.md). La medición de longitudes, los emparejamientos y las rotaciones del recitado son cálculos del proyecto.
+- **R078–R088.** Los enlaces a las líneas cotejadas se conservan en cada análisis. El registro de Jaussen se consultó en la edición de [Cb4](https://kohaumotu.org/rongorongo_org/metoro/cb04.html), [Cb2](https://kohaumotu.org/rongorongo_org/metoro/cb02.html) y [Bv10](https://kohaumotu.org/rongorongo_org/metoro/bv10.html). Las [convenciones](https://kohaumotu.org/rongorongo_org/metoro/layout.html) explican la numeración. La clasificación de términos, las ventanas y las rotaciones son cálculos del proyecto. Scheuermann (2023) ya registra la asociación de 4+64 con formas que incluyen toga o tonga.
 
 El [inventario](../datos/inventario.json) indica el alcance de revisión del registro original y la ruta de las copias incluidas. Una ruta nula significa que solo se cita el archivo. Los enlaces externos identifican fuentes y ediciones y pueden cambiar de disponibilidad. Las conclusiones de esta investigación son responsabilidad del proyecto.

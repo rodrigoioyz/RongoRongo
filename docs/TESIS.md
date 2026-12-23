@@ -1,7 +1,7 @@
 # ¿Qué permite predecir el rongorongo?
 
 **Tesis de trabajo sobre la relación entre las inscripciones, la estructura gráfica y la recitación**
-Borrador de investigación · 22 de diciembre de 2026 · [Inicio](../README.md) · [Bibliografía](BIBLIOGRAFIA.md)
+Borrador de investigación · 23 de diciembre de 2026 · [Inicio](../README.md) · [Bibliografía](BIBLIOGRAFIA.md)
 
 ## 1. Proposición
 
@@ -32,6 +32,9 @@ El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada 
 | R061–R067 | ¿Puede anticiparse una curva a partir de la figura? | Las versiones de H, P y Q permiten ubicar la curva junto a 592. El final 300.077 no se generaliza a Bv3. |
 | R068–R072 | ¿Qué cambia en la figura después de 180? | Se mantienen el extremo digitado y el perfil. Las prolongaciones laterales de 309a no se ven en 464c. |
 | R073–R077 | ¿Qué pareja alterna más de una vez y qué se puede leer? | 084 y 056 alternan en dos marcos de H y P. La palabra candidata depende de la alineación. |
+| R078–R083 | ¿Se mantiene la figura que precede a las tres repeticiones? | Q cambia dos posiciones. En Keiti reaparece una unidad 062.006 001. |
+| R084–R086 | ¿Qué se recupera de la voz de Mamari? | En Cb4 se distinguen tres menciones de aves con dos intervalos. En Cb2 cambia la expresión intermedia. |
+| R087–R088 | ¿Se recupera toga a partir de 004.064? | La asociación se concentra en B. Sin B, toga deja de ser la primera candidata. |
 
 ## 3. Material y método
 
@@ -96,6 +99,12 @@ El [cotejo de Hv7 y Pv8](../mamari/paralelo464.md) identifica un centro variable
 Al adoptar el criterio de Davletshin (2017, p. 70) sobre componentes, [R073](../mamari/rangoHP.md) encuentra una pareja recurrente entre H y P, 084 y 056. Se conservan también posiciones con el mismo 084 en ambos textos. La [distinción gráfica entre 084a y 084](../mamari/sufijo084.md) mejora el ajuste retrospectivo. El segundo tipo aparece dos veces en la misma fórmula, por lo que su efecto no se puede separar del contexto.
 
 En las líneas de Metoro, [R076](../mamari/voz084.md) encuentra una asociación con *tagata* bajo una de las dos segmentaciones. Al exigir que se trate de la misma aparición de la palabra, [R077](../mamari/posicion084.md) muestra que la coincidencia de Cb4 se divide entre los segmentos 24 y 27. Ningún 056 retiene el apoyo con los dos métodos de alineación en ambas matrices. La asociación no se incorpora como lectura.
+
+### Lo que se repite en Cb4
+
+Entre dos marcas 380.001 de [Mamari](../mamari/alternanciaCb4.md) hay tres parejas 660 005 y dos 064h. En la recitación correspondiente se repiten los dos segmentos breves, mientras que cambia la primera de las tres frases de ave. Es posible proponer la posición de una expresión sin recuperar sus palabras exactas. [Cb2](../mamari/kuaTu.md) conserva 64h y carece del segmento exacto *kua tu*.
+
+El [análisis de 004.064](../mamari/toga064.md) cuantifica una asociación con *toga* ya documentada por Scheuermann (2023, p. 42). Al [apartar B](../mamari/prediceToga.md), el término pierde el primer lugar. Tanto las posiciones como las palabras de los dos casos provienen del mismo testimonio oral. Falta una prueba con otro recitador o una fuente independiente de contenido.
 
 ## 5. Tres modelos de escritura
 

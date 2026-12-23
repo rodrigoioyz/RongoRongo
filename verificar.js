@@ -87,3 +87,11 @@ for (const nombre of ['figuras','paralelo464','marco180','rangoHP','cambio084','
   assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
 }
 console.log('R068–R077 · ocho resultados numéricos reproducidos')
+
+// R078 y R080 son cotejos documentales. El resto incluye resultados numéricos.
+for (const nombre of ['serie607','unidad062','periodo3','voz407','alternanciaCb4','kuaTu','contrasteCb2','toga064','prediceToga']) {
+  const archivo = 'mamari/' + nombre
+  const salida = require('node:child_process').execFileSync(process.execPath, [require.resolve('./' + archivo + '.js')])
+  assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
+}
+console.log('R078–R088 · nueve resultados numéricos reproducidos')

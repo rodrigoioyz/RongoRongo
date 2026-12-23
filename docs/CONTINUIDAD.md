@@ -30,6 +30,12 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Qué queda abierto tras R088
+
+- Mantener el fallo de la predicción sobre Q. Buscar un paralelo del cambio de dos posiciones con otra continuación. [R079](../mamari/serie607.md) ya agotó los marcos estrictos.
+- En [Cb2](../mamari/contrasteCb2.md) la segmentación propuesta requiere separar 600.064. Solo existe una aparición agrupada de ese tipo en las matrices con voz. La atribución de *toga* a 064 depende de esa decisión. Preservar las letras de variante.
+- [R088](../mamari/prediceToga.md) ya retiró cada tablilla de la clasificación. Buscar pares de pasajes con 004 estable y diferente segundo componente, conservando vecinos y sin utilizar la posición de *toga* para alinearlos. No generalizar la palabra a H, P o Q.
+
 ### Variantes y restituciones en H y P
 
 [R068–R072](../mamari/variantes309.md) agotan los 309 del inventario y distinguen 309a. En [R073–R077](../mamari/posicion084.md) se contrastaron 084 y 056 con otros pasajes y con la voz de Metoro. No repetir las ventanas de dos vecinos, las rotaciones de vocabulario ni la misma regla de sustitución. Para discriminar si las formas de 084 se relacionan con 056, buscar una reproducción que resuelva Pr1 después del segundo 009 244, donde D1 identifica 059 y D2 identifica 056. Separar esa cuestión material de la asignación de palabras. Una comprobación lingüística posterior debería usar anclas independientes del término evaluado.
