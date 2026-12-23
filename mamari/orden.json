@@ -1,0 +1,148 @@
+[
+  {
+    "seq": [
+      "ahi",
+      "ika"
+    ],
+    "dentro": 7,
+    "fuera": 3,
+    "hits": [
+      {
+        "id": "Aa3",
+        "inicio": 55,
+        "fin": 56
+      },
+      {
+        "id": "Aa4",
+        "inicio": 57,
+        "fin": 58
+      },
+      {
+        "id": "Aa5",
+        "inicio": 70,
+        "fin": 71
+      },
+      {
+        "id": "Ca8",
+        "inicio": 5,
+        "fin": 6
+      },
+      {
+        "id": "Ca8",
+        "inicio": 14,
+        "fin": 15
+      },
+      {
+        "id": "Ca8",
+        "inicio": 22,
+        "fin": 23
+      },
+      {
+        "id": "Ca7",
+        "inicio": 6,
+        "fin": 7
+      },
+      {
+        "id": "Ca7",
+        "inicio": 17,
+        "fin": 18
+      },
+      {
+        "id": "Ca7",
+        "inicio": 27,
+        "fin": 28
+      },
+      {
+        "id": "Ca6",
+        "inicio": 19,
+        "fin": 20
+      }
+    ]
+  },
+  {
+    "seq": [
+      "moe",
+      "ahi",
+      "ika"
+    ],
+    "dentro": 5,
+    "fuera": 0,
+    "hits": [
+      {
+        "id": "Ca8",
+        "inicio": 13,
+        "fin": 15
+      },
+      {
+        "id": "Ca7",
+        "inicio": 5,
+        "fin": 7
+      },
+      {
+        "id": "Ca7",
+        "inicio": 16,
+        "fin": 18
+      },
+      {
+        "id": "Ca7",
+        "inicio": 26,
+        "fin": 28
+      },
+      {
+        "id": "Ca6",
+        "inicio": 18,
+        "fin": 20
+      }
+    ]
+  },
+  {
+    "seq": [
+      "moe",
+      "ika",
+      "ahi"
+    ],
+    "dentro": 0,
+    "fuera": 0,
+    "hits": []
+  },
+  {
+    "seq": [
+      "ahi",
+      "moe",
+      "ika"
+    ],
+    "dentro": 0,
+    "fuera": 0,
+    "hits": []
+  },
+  {
+    "seq": [
+      "ahi",
+      "ika",
+      "moe"
+    ],
+    "dentro": 0,
+    "fuera": 0,
+    "hits": []
+  },
+  {
+    "seq": [
+      "ika",
+      "moe",
+      "ahi"
+    ],
+    "dentro": 0,
+    "fuera": 0,
+    "hits": []
+  },
+  {
+    "seq": [
+      "ika",
+      "ahi",
+      "moe"
+    ],
+    "dentro": 0,
+    "fuera": 0,
+    "hits": []
+  }
+]
