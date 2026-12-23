@@ -35,6 +35,8 @@ El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada 
 | R078–R083 | ¿Se mantiene la figura que precede a las tres repeticiones? | Q cambia dos posiciones. En Keiti reaparece una unidad 062.006 001. |
 | R084–R086 | ¿Qué se recupera de la voz de Mamari? | En Cb4 se distinguen tres menciones de aves con dos intervalos. En Cb2 cambia la expresión intermedia. |
 | R087–R088 | ¿Se recupera toga a partir de 004.064? | La asociación se concentra en B. Sin B, toga deja de ser la primera candidata. |
+| R089–R094 | ¿Qué cambia al incorporar 064 al 004 vertical? | En Br6 se pasa de una frase con ihe a una con toga. El cambio inverso, incorporar 004 a 064, carece de control directo. |
+| R095–R100 | ¿Qué se conserva en dos versiones de la serie de 059? | En Bv12 y Ev6 se repiten las palabras extremas bajo una alineación retrospectiva. El doble 004 falla fuera de la serie. |
 
 ## 3. Material y método
 
@@ -105,6 +107,10 @@ En las líneas de Metoro, [R076](../mamari/voz084.md) encuentra una asociación 
 Entre dos marcas 380.001 de [Mamari](../mamari/alternanciaCb4.md) hay tres parejas 660 005 y dos 064h. En la recitación correspondiente se repiten los dos segmentos breves, mientras que cambia la primera de las tres frases de ave. Es posible proponer la posición de una expresión sin recuperar sus palabras exactas. [Cb2](../mamari/kuaTu.md) conserva 64h y carece del segmento exacto *kua tu*.
 
 El [análisis de 004.064](../mamari/toga064.md) cuantifica una asociación con *toga* ya documentada por Scheuermann (2023, p. 42). Al [apartar B](../mamari/prediceToga.md), el término pierde el primer lugar. Tanto las posiciones como las palabras de los dos casos provienen del mismo testimonio oral. Falta una prueba con otro recitador o una fuente independiente de contenido.
+
+### El problema de separar los componentes de 004.064
+
+La [comparación de Br6](../mamari/anclasBr6.md) relaciona un 004 con *ihe* y un 004.064 con una fórmula que incluye *toga*, manteniendo los vecinos inmediatos. [Dos series de siete posiciones](../mamari/orden059.md) apoyan una correspondencia local de 004 con *ihe*, pero en el otro extremo la voz puede conservar *toga* cuando cambia la segunda parte de la figura. [Los controles](../mamari/doble004.md) descartan que 004.004 sea una sustitución general. No hay por ahora base para asignar a cada componente una palabra fija ni para elegir una acepción del vocabulario de Churchill (1912).
 
 ## 5. Tres modelos de escritura
 

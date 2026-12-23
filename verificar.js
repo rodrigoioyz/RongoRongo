@@ -95,3 +95,11 @@ for (const nombre of ['serie607','unidad062','periodo3','voz407','alternanciaCb4
   assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
 }
 console.log('R078–R088 · nueve resultados numéricos reproducidos')
+
+// R089 fija el protocolo. El resto incluye resultados numéricos.
+for (const nombre of ['marcos004','solos004','anclasBr6','controles004','simetria004','sentidosToga','inversaToga','vecinosAa8','serie059','orden059','doble004']) {
+  const archivo = 'mamari/' + nombre
+  const salida = require('node:child_process').execFileSync(process.execPath, [require.resolve('./' + archivo + '.js')])
+  assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
+}
+console.log('R089–R100 · once resultados numéricos reproducidos')

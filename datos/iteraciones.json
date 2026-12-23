@@ -2176,6 +2176,172 @@
         "prediceToga.js",
         "prediceToga.json"
       ]
+    },
+    {
+      "id": "R089",
+      "fecha": "2026-12-23",
+      "tema": "Separar 004 y 064",
+      "pregunta": "¿Qué control permite atribuir una palabra a un componente?",
+      "estado": "Protocolo",
+      "hallazgo": "Se fijan controles gráficos y orales de ambos componentes.",
+      "decision": "No confundir la posición del par con el significado de las partes.",
+      "fuentes": [
+        "protocolo004.md"
+      ]
+    },
+    {
+      "id": "R090",
+      "fecha": "2026-12-23",
+      "tema": "Alternancias de 004.064",
+      "pregunta": "¿Se conserva 064 al perderse 004?",
+      "estado": "Sin contraste directo",
+      "hallazgo": "No aparece 064 solo en los marcos comparados. Br6 permite estudiar el cambio inverso.",
+      "decision": "Distinguir el aporte de 064 del de 004.",
+      "fuentes": [
+        "marcos004.md",
+        "marcos004.js",
+        "marcos004.json"
+      ]
+    },
+    {
+      "id": "R091",
+      "fecha": "2026-12-23",
+      "tema": "Palabras de los signos simples",
+      "pregunta": "¿Se distribuyen tuu y toga entre los dos signos?",
+      "estado": "Sin apoyo estable",
+      "hallazgo": "Fuera de las líneas con el par, tuu queda cerca de 1/59 y 2/63 signos 004 simples.",
+      "decision": "Rechazar el reparto fijo de las dos palabras.",
+      "fuentes": [
+        "solos004.md",
+        "solos004.js",
+        "solos004.json"
+      ]
+    },
+    {
+      "id": "R092",
+      "fecha": "2026-12-23",
+      "tema": "Quince anclas de Br6",
+      "pregunta": "¿Qué cambia entre dos puestos flanqueados por 063?",
+      "estado": "Lectura condicionada",
+      "hallazgo": "La correspondencia ordinal de 15 marcas con 15 menciones de toki sitúa ihe junto a 004 y una expresión con toga junto a 004.064.",
+      "decision": "Mantener la condición de que no haya omisiones ni duplicaciones.",
+      "fuentes": [
+        "anclasBr6.md",
+        "anclasBr6.js",
+        "anclasBr6.json"
+      ]
+    },
+    {
+      "id": "R093",
+      "fecha": "2026-12-23",
+      "tema": "Comparación dentro de línea",
+      "pregunta": "¿Cómo cambia la proximidad con el compañero de 004?",
+      "estado": "Control",
+      "hallazgo": "Toga favorece al par en 7 frente a 2 líneas de D1 y en 5 frente a 2 de D2, sin contar empates.",
+      "decision": "No asignar el efecto a 004 en ausencia de un control con 064.",
+      "fuentes": [
+        "controles004.md",
+        "controles004.js",
+        "controles004.json"
+      ]
+    },
+    {
+      "id": "R094",
+      "fecha": "2026-12-23",
+      "tema": "Simetría gráfica",
+      "pregunta": "¿Qué se ve en los dos extremos de la serie de H y P?",
+      "estado": "Cotejo",
+      "hallazgo": "Se repite la vertical libre en el interior y con prolongación en los extremos. El inicio de P varía entre matrices.",
+      "decision": "Preservar la incertidumbre de 004 en Q.",
+      "fuentes": [
+        "simetria004.md",
+        "simetria004.js",
+        "simetria004.json"
+      ]
+    },
+    {
+      "id": "R095",
+      "fecha": "2026-12-23",
+      "tema": "Dos sentidos de toga",
+      "pregunta": "¿Se mantiene tuu junto a toga en las distintas tablillas?",
+      "estado": "Contexto léxico",
+      "hallazgo": "La dirección del contraste varía entre B y A.",
+      "decision": "Dejar abierta la acepción. R096 corrige el artículo de Ca10.",
+      "fuentes": [
+        "sentidosToga.md",
+        "sentidosToga.js",
+        "sentidosToga.json"
+      ]
+    },
+    {
+      "id": "R096",
+      "fecha": "2026-12-23",
+      "tema": "Una fórmula compartida",
+      "pregunta": "¿Una misma recitación exige el par?",
+      "estado": "Contraejemplo",
+      "hallazgo": "Aa8 y Bv8 contienen ka tuu i te toga. Aa8 carece de 064 identificado.",
+      "decision": "No adjudicar la frase entera a un solo grupo.",
+      "fuentes": [
+        "inversaToga.md",
+        "inversaToga.js",
+        "inversaToga.json"
+      ]
+    },
+    {
+      "id": "R097",
+      "fecha": "2026-12-23",
+      "tema": "Ubicación de 004 en Aa8",
+      "pregunta": "¿Se pueden separar los segmentos 28 y 29?",
+      "estado": "Indicio",
+      "hallazgo": "Los otros ejemplos de ma to ihe favorecen el 28. La señal depende de la edición.",
+      "decision": "No escoger un grupo para la expresión siguiente por descarte.",
+      "fuentes": [
+        "vecinosAa8.md",
+        "vecinosAa8.js",
+        "vecinosAa8.json"
+      ]
+    },
+    {
+      "id": "R098",
+      "fecha": "2026-12-23",
+      "tema": "Seis versiones de la serie de 059",
+      "pregunta": "¿Qué sigue a la secuencia de cinco componentes?",
+      "estado": "Comparación",
+      "hallazgo": "Cuatro continuaciones incluyen 004.064. G tiene 004.006 y E presenta 324 antes de 004.004.",
+      "decision": "Examinar la inversión de los grupos de E.",
+      "fuentes": [
+        "serie059.md",
+        "serie059.js",
+        "serie059.json"
+      ]
+    },
+    {
+      "id": "R099",
+      "fecha": "2026-12-23",
+      "tema": "Siete posiciones en B y E",
+      "pregunta": "¿Qué ocurre al ocultar ihe y toga?",
+      "estado": "Alineación retrospectiva",
+      "hallazgo": "Las palabras interiores localizan Bv12 y Ev6 en sentidos opuestos. Los extremos contienen ihe y toga en ambas.",
+      "decision": "Distinguir las dos formas finales. La selección se hizo con los pasajes conocidos.",
+      "fuentes": [
+        "orden059.md",
+        "orden059.js",
+        "orden059.json"
+      ]
+    },
+    {
+      "id": "R100",
+      "fecha": "2026-12-23",
+      "tema": "El doble 004",
+      "pregunta": "¿Se generaliza la propuesta de Ev6?",
+      "estado": "Resultado negativo",
+      "hallazgo": "En las otras tres líneas con el grupo 004.004 no se recita toga.",
+      "decision": "Mantener códigos distintos. La contribución semántica exclusiva de 004 sigue abierta.",
+      "fuentes": [
+        "doble004.md",
+        "doble004.js",
+        "doble004.json"
+      ]
     }
   ]
 }

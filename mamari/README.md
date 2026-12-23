@@ -2,6 +2,12 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R100 · De Mamari a Aruku-Kurenga y Keiti
+
+[Qué aporta 004 a 064](doble004.md) · [Siete posiciones de Bv12 y Ev6](orden059.md) · [La comparación de Br6](anclasBr6.md)
+
+El contraste más directo conserva los dos signos 063 que rodean a 004 y a 004.064 en Br6. Los giros de Metoro son distintos. En Keiti se reconoce una fórmula afín con doble 004. En las otras tres líneas con ese doble signo falta la palabra esperada.
+
 ## R088 · Las dos alternancias de Mamari
 
 En [Cb4](alternanciaCb4.md) se recuperan cinco posiciones entre dos marcas. En [Cb2](contrasteCb2.md) el mismo 64h aparece con otra recitación. La [comparación entre tablillas](prediceToga.md) muestra hasta dónde se puede asociar *toga* al compuesto 004.064. Estos pasajes están en la cara b y son distintos del calendario de la cara a.

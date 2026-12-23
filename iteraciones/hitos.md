@@ -971,3 +971,135 @@ Sin B la palabra toga cae a los puestos 10 y 8 entre 534 términos.
 **Decisión.** No traducir H, P o Q por extrapolación.
 
 [prediceToga.md](../mamari/prediceToga.md) · [prediceToga.js](../mamari/prediceToga.js) · [prediceToga.json](../mamari/prediceToga.json)
+
+## R089
+
+**Separar 004 y 064 · ¿Qué control permite atribuir una palabra a un componente?**
+2026-12-23 · Protocolo
+
+Se fijan controles gráficos y orales de ambos componentes.
+
+**Decisión.** No confundir la posición del par con el significado de las partes.
+
+[protocolo004.md](../mamari/protocolo004.md)
+
+## R090
+
+**Alternancias de 004.064 · ¿Se conserva 064 al perderse 004?**
+2026-12-23 · Sin contraste directo
+
+No aparece 064 solo en los marcos comparados. Br6 permite estudiar el cambio inverso.
+
+**Decisión.** Distinguir el aporte de 064 del de 004.
+
+[marcos004.md](../mamari/marcos004.md) · [marcos004.js](../mamari/marcos004.js) · [marcos004.json](../mamari/marcos004.json)
+
+## R091
+
+**Palabras de los signos simples · ¿Se distribuyen tuu y toga entre los dos signos?**
+2026-12-23 · Sin apoyo estable
+
+Fuera de las líneas con el par, tuu queda cerca de 1/59 y 2/63 signos 004 simples.
+
+**Decisión.** Rechazar el reparto fijo de las dos palabras.
+
+[solos004.md](../mamari/solos004.md) · [solos004.js](../mamari/solos004.js) · [solos004.json](../mamari/solos004.json)
+
+## R092
+
+**Quince anclas de Br6 · ¿Qué cambia entre dos puestos flanqueados por 063?**
+2026-12-23 · Lectura condicionada
+
+La correspondencia ordinal de 15 marcas con 15 menciones de toki sitúa ihe junto a 004 y una expresión con toga junto a 004.064.
+
+**Decisión.** Mantener la condición de que no haya omisiones ni duplicaciones.
+
+[anclasBr6.md](../mamari/anclasBr6.md) · [anclasBr6.js](../mamari/anclasBr6.js) · [anclasBr6.json](../mamari/anclasBr6.json)
+
+## R093
+
+**Comparación dentro de línea · ¿Cómo cambia la proximidad con el compañero de 004?**
+2026-12-23 · Control
+
+Toga favorece al par en 7 frente a 2 líneas de D1 y en 5 frente a 2 de D2, sin contar empates.
+
+**Decisión.** No asignar el efecto a 004 en ausencia de un control con 064.
+
+[controles004.md](../mamari/controles004.md) · [controles004.js](../mamari/controles004.js) · [controles004.json](../mamari/controles004.json)
+
+## R094
+
+**Simetría gráfica · ¿Qué se ve en los dos extremos de la serie de H y P?**
+2026-12-23 · Cotejo
+
+Se repite la vertical libre en el interior y con prolongación en los extremos. El inicio de P varía entre matrices.
+
+**Decisión.** Preservar la incertidumbre de 004 en Q.
+
+[simetria004.md](../mamari/simetria004.md) · [simetria004.js](../mamari/simetria004.js) · [simetria004.json](../mamari/simetria004.json)
+
+## R095
+
+**Dos sentidos de toga · ¿Se mantiene tuu junto a toga en las distintas tablillas?**
+2026-12-23 · Contexto léxico
+
+La dirección del contraste varía entre B y A.
+
+**Decisión.** Dejar abierta la acepción. R096 corrige el artículo de Ca10.
+
+[sentidosToga.md](../mamari/sentidosToga.md) · [sentidosToga.js](../mamari/sentidosToga.js) · [sentidosToga.json](../mamari/sentidosToga.json)
+
+## R096
+
+**Una fórmula compartida · ¿Una misma recitación exige el par?**
+2026-12-23 · Contraejemplo
+
+Aa8 y Bv8 contienen ka tuu i te toga. Aa8 carece de 064 identificado.
+
+**Decisión.** No adjudicar la frase entera a un solo grupo.
+
+[inversaToga.md](../mamari/inversaToga.md) · [inversaToga.js](../mamari/inversaToga.js) · [inversaToga.json](../mamari/inversaToga.json)
+
+## R097
+
+**Ubicación de 004 en Aa8 · ¿Se pueden separar los segmentos 28 y 29?**
+2026-12-23 · Indicio
+
+Los otros ejemplos de ma to ihe favorecen el 28. La señal depende de la edición.
+
+**Decisión.** No escoger un grupo para la expresión siguiente por descarte.
+
+[vecinosAa8.md](../mamari/vecinosAa8.md) · [vecinosAa8.js](../mamari/vecinosAa8.js) · [vecinosAa8.json](../mamari/vecinosAa8.json)
+
+## R098
+
+**Seis versiones de la serie de 059 · ¿Qué sigue a la secuencia de cinco componentes?**
+2026-12-23 · Comparación
+
+Cuatro continuaciones incluyen 004.064. G tiene 004.006 y E presenta 324 antes de 004.004.
+
+**Decisión.** Examinar la inversión de los grupos de E.
+
+[serie059.md](../mamari/serie059.md) · [serie059.js](../mamari/serie059.js) · [serie059.json](../mamari/serie059.json)
+
+## R099
+
+**Siete posiciones en B y E · ¿Qué ocurre al ocultar ihe y toga?**
+2026-12-23 · Alineación retrospectiva
+
+Las palabras interiores localizan Bv12 y Ev6 en sentidos opuestos. Los extremos contienen ihe y toga en ambas.
+
+**Decisión.** Distinguir las dos formas finales. La selección se hizo con los pasajes conocidos.
+
+[orden059.md](../mamari/orden059.md) · [orden059.js](../mamari/orden059.js) · [orden059.json](../mamari/orden059.json)
+
+## R100
+
+**El doble 004 · ¿Se generaliza la propuesta de Ev6?**
+2026-12-23 · Resultado negativo
+
+En las otras tres líneas con el grupo 004.004 no se recita toga.
+
+**Decisión.** Mantener códigos distintos. La contribución semántica exclusiva de 004 sigue abierta.
+
+[doble004.md](../mamari/doble004.md) · [doble004.js](../mamari/doble004.js) · [doble004.json](../mamari/doble004.json)

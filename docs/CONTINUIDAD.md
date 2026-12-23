@@ -30,6 +30,12 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Después de R100
+
+- Se completó la búsqueda de contextos del par prevista en R088. [R090](../mamari/marcos004.md) distingue los vecinos estrictos de los grupos inmediatos. Ninguno da 064 simple en el mismo marco que el compuesto. En las líneas con recitado tampoco hay control suficiente para aislar el aporte de 004.
+- [R096](../mamari/inversaToga.md) corrige la omisión preliminar del artículo de Ca10. En Bv8 hay que distinguir el último elemento de D2 del contorno derecho del dibujo. No sustituir la matriz sin conservar ambas lecturas.
+- [R099](../mamari/orden059.md) emplea una sola recitación por línea en dos segmentaciones. Una prueba nueva podría revisar con fotografía la unión del extremo derecho en Bv8 y el inicio incierto de Qr5. La búsqueda del doble 004 en los demás recitados quedó agotada en [R100](../mamari/doble004.md).
+
 ### Qué queda abierto tras R088
 
 - Mantener el fallo de la predicción sobre Q. Buscar un paralelo del cambio de dos posiciones con otra continuación. [R079](../mamari/serie607.md) ya agotó los marcos estrictos.

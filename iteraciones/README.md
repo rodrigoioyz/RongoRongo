@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 88 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 178 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 100 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 190 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -94,3 +94,15 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R086](hitos.md#r086) | Siete posiciones de Cb2 | ¿Cuál de tres segmentaciones agota el intervalo? | Hipótesis |
 | [R087](hitos.md#r087) | 004.064 y toga | ¿Dónde se concentra la palabra fuera de C? | Exploración |
 | [R088](hitos.md#r088) | Predicción por tablilla | ¿Qué pasa al excluir Aruku-Kurenga? | Sensibilidad |
+| [R089](hitos.md#r089) | Separar 004 y 064 | ¿Qué control permite atribuir una palabra a un componente? | Protocolo |
+| [R090](hitos.md#r090) | Alternancias de 004.064 | ¿Se conserva 064 al perderse 004? | Sin contraste directo |
+| [R091](hitos.md#r091) | Palabras de los signos simples | ¿Se distribuyen tuu y toga entre los dos signos? | Sin apoyo estable |
+| [R092](hitos.md#r092) | Quince anclas de Br6 | ¿Qué cambia entre dos puestos flanqueados por 063? | Lectura condicionada |
+| [R093](hitos.md#r093) | Comparación dentro de línea | ¿Cómo cambia la proximidad con el compañero de 004? | Control |
+| [R094](hitos.md#r094) | Simetría gráfica | ¿Qué se ve en los dos extremos de la serie de H y P? | Cotejo |
+| [R095](hitos.md#r095) | Dos sentidos de toga | ¿Se mantiene tuu junto a toga en las distintas tablillas? | Contexto léxico |
+| [R096](hitos.md#r096) | Una fórmula compartida | ¿Una misma recitación exige el par? | Contraejemplo |
+| [R097](hitos.md#r097) | Ubicación de 004 en Aa8 | ¿Se pueden separar los segmentos 28 y 29? | Indicio |
+| [R098](hitos.md#r098) | Seis versiones de la serie de 059 | ¿Qué sigue a la secuencia de cinco componentes? | Comparación |
+| [R099](hitos.md#r099) | Siete posiciones en B y E | ¿Qué ocurre al ocultar ihe y toga? | Alineación retrospectiva |
+| [R100](hitos.md#r100) | El doble 004 | ¿Se generaliza la propuesta de Ev6? | Resultado negativo |
