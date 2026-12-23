@@ -30,6 +30,12 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Después de R135
+
+- Ya se cotejaron los cuatro perfiles de Br2, Ab1 y Ab4. Las etiquetas orales eran conocidas. Reservar otros casos para una clasificación a ciegas y marcar como dudosos los contactos con el signo vecino.
+- Conservar el fallo de longitud de R128. R130 compara grupos y R131 permite separar componentes. Mantener las dos etiquetas de Aa8 para un mismo lugar y el empate entre W44 y W45.
+- R132–R135 ya excluyeron Tahua y compararon la frase dentro de las líneas. Antes de otro ensayo revisar si existe un contraste directo entre 011 y 050 con los mismos vecinos. Si falta, buscar pares con dos componentes iguales por lado fuera de las líneas ya alineadas, agrupar paralelos y registrar también si no hay pares. El intercambio gráfico por sí solo no valida una palabra.
+
 ### Después de R123
 
 - [R112–R123](../mamari/vuelo600.md) resuelven la prueba pendiente sobre 600. Se hicieron controles condicionados a *manu*, pares por línea, transferencia por pieza, búsqueda inversa desde 022 y 755, marcos orales, prueba del ala en 527 y 737 y líneas enteras. No repetir esos recuentos con otros nombres.

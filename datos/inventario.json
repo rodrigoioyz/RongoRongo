@@ -2826,5 +2826,271 @@
     "version": null,
     "revision": "Mamari · R123",
     "ruta": "mamari/vuelo600.md"
+  },
+  {
+    "name": "planAlas.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R124",
+    "ruta": "mamari/planAlas.md"
+  },
+  {
+    "name": "fotoBr2.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R125",
+    "ruta": "mamari/fotoBr2.md"
+  },
+  {
+    "name": "extraerBr2.ps1",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R125",
+    "ruta": "mamari/extraerBr2.ps1"
+  },
+  {
+    "name": "Br2-G8.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R125",
+    "ruta": "mamari/Br2-G8.png"
+  },
+  {
+    "name": "Br2-G12.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R125",
+    "ruta": "mamari/Br2-G12.png"
+  },
+  {
+    "name": "Br2-G17.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R125",
+    "ruta": "mamari/Br2-G17.png"
+  },
+  {
+    "name": "Br2-G21.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R125",
+    "ruta": "mamari/Br2-G21.png"
+  },
+  {
+    "name": "fotoTahua.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R126",
+    "ruta": "mamari/fotoTahua.md"
+  },
+  {
+    "name": "extraerTahua.ps1",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R126",
+    "ruta": "mamari/extraerTahua.ps1"
+  },
+  {
+    "name": "Tahua-Ab1.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R126",
+    "ruta": "mamari/Tahua-Ab1.png"
+  },
+  {
+    "name": "Tahua-Ab4.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R126",
+    "ruta": "mamari/Tahua-Ab4.png"
+  },
+  {
+    "name": "variantesAla.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R127",
+    "ruta": "mamari/variantesAla.md"
+  },
+  {
+    "name": "variantesAla.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R127",
+    "ruta": "mamari/variantesAla.js"
+  },
+  {
+    "name": "variantesAla.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R127",
+    "ruta": "mamari/variantesAla.json"
+  },
+  {
+    "name": "marcoRei.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R128",
+    "ruta": "mamari/marcoRei.md"
+  },
+  {
+    "name": "marcoRei.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R128",
+    "ruta": "mamari/marcoRei.js"
+  },
+  {
+    "name": "marcoRei.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R128",
+    "ruta": "mamari/marcoRei.json"
+  },
+  {
+    "name": "interiorAa8.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R129",
+    "ruta": "mamari/interiorAa8.md"
+  },
+  {
+    "name": "interiorAa8.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R129",
+    "ruta": "mamari/interiorAa8.js"
+  },
+  {
+    "name": "interiorAa8.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R129",
+    "ruta": "mamari/interiorAa8.json"
+  },
+  {
+    "name": "controlRei.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R130",
+    "ruta": "mamari/controlRei.md"
+  },
+  {
+    "name": "controlRei.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R130",
+    "ruta": "mamari/controlRei.js"
+  },
+  {
+    "name": "controlRei.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R130",
+    "ruta": "mamari/controlRei.json"
+  },
+  {
+    "name": "partesAa8.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R131",
+    "ruta": "mamari/partesAa8.md"
+  },
+  {
+    "name": "partesAa8.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R131",
+    "ruta": "mamari/partesAa8.js"
+  },
+  {
+    "name": "partesAa8.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R131",
+    "ruta": "mamari/partesAa8.json"
+  },
+  {
+    "name": "henua011.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R132",
+    "ruta": "mamari/henua011.md"
+  },
+  {
+    "name": "henua011.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R132",
+    "ruta": "mamari/henua011.js"
+  },
+  {
+    "name": "henua011.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R132",
+    "ruta": "mamari/henua011.json"
+  },
+  {
+    "name": "fueraTahua.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R133",
+    "ruta": "mamari/fueraTahua.md"
+  },
+  {
+    "name": "fueraTahua.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R133",
+    "ruta": "mamari/fueraTahua.js"
+  },
+  {
+    "name": "fueraTahua.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R133",
+    "ruta": "mamari/fueraTahua.json"
+  },
+  {
+    "name": "limite011.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R134",
+    "ruta": "mamari/limite011.md"
+  },
+  {
+    "name": "limite011.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R134",
+    "ruta": "mamari/limite011.js"
+  },
+  {
+    "name": "limite011.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R134",
+    "ruta": "mamari/limite011.json"
+  },
+  {
+    "name": "kiTeHenua.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R135",
+    "ruta": "mamari/kiTeHenua.md"
+  },
+  {
+    "name": "kiTeHenua.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R135",
+    "ruta": "mamari/kiTeHenua.js"
+  },
+  {
+    "name": "kiTeHenua.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R135",
+    "ruta": "mamari/kiTeHenua.json"
   }
 ]

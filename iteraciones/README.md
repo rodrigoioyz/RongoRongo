@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 123 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 213 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 135 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 225 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -129,3 +129,15 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R121](hitos.md#r121) | La propuesta del ala | ¿Acompaña rere a las figuras 527 y 737? | Solo Tahua |
 | [R122](hitos.md#r122) | Líneas completas sin alineación | ¿Obliga 600 a decir rere en alguna parte de la línea? | Contraejemplos |
 | [R123](hitos.md#r123) | Ave, acción y recitador | ¿Qué añadir a las cuatro reconstrucciones sin voz? | Límite de la lectura |
+| [R124](hitos.md#r124) | Protocolo de postura | ¿La altura de las alas distingue las menciones de vuelo? | Protocolo |
+| [R125](hitos.md#r125) | Fotografía de Br2 | ¿Alternan los extremos del ave como alterna rere? | Rasgo constante |
+| [R126](hitos.md#r126) | Fotografía de Tahua | ¿Se conserva la silueta en una línea sin rere? | Cotejo descriptivo |
+| [R127](hitos.md#r127) | Variantes editoriales del ala | ¿Por qué no entró Aa8 en R121? | Ediciones distintas |
+| [R128](hitos.md#r128) | Distancia entre Rei y ariki | ¿Son siete posiciones en ambos registros? | Fallo documentado |
+| [R129](hitos.md#r129) | Intervalo de Aa8 | ¿Dónde cae W45 sin usar toki ni rere? | Alineación retrospectiva |
+| [R130](hitos.md#r130) | Controles léxicos del intervalo | ¿Qué posiciones resisten el cambio de puntuación? | Ambigüedad acotada |
+| [R131](hitos.md#r131) | Partición de los componentes | ¿Se puede separar 734 o 737 de la acción? | Empate |
+| [R132](hitos.md#r132) | Asociación de 011 | ¿Depende henua de otros signos cercanos? | Indicio en tres piezas |
+| [R133](hitos.md#r133) | 011 fuera de Tahua | ¿Qué término queda primero en B y C? | Primer puesto con poca cobertura |
+| [R134](hitos.md#r134) | Controles de borde y paralelos | ¿Qué expresiones sostienen el indicio? | Cuatro coincidencias interiores |
+| [R135](hitos.md#r135) | La terminación ki te henua | ¿Puede atribuirse toda la frase a 011? | Sin ventaja en el control local |

@@ -42,6 +42,9 @@ El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada 
 | R110–R111 | ¿Qué comunican las cuatro inscripciones sin voz? | La lectura temática vincula al ariki, el alimento y un ave. Falta evidencia para asignar un verbo a las cuatro piezas. |
 | R112–R117 | ¿Añade la composición de 600 una indicación de vuelo? | La unión posterior distingue las cuatro posiciones de Br2 pero no se generaliza. 022 y 755 dan indicios locales. |
 | R118–R123 | ¿Qué parte de la expresión de vuelo puede restituirse? | Se localiza la frase en Bv10. Hay cinco líneas con 600 y manu sin rere. No se puede identificar quién aporta el verbo. |
+| R124–R126 | ¿Los extremos de las alas predicen el vuelo en Br2? | Las cuatro figuras tienen extremos bajos y solo dos llevan *rere* en la recitación. |
+| R127–R131 | ¿Dónde se ubica el componente discutido de Aa8? | Admite dos asignaciones. Se conservan los apoyos de 007 en *Rei* y 011 en *henua*. |
+| R132–R135 | ¿Persiste 011 con *henua* al retirar Tahua? | Sí, con pocos casos. La expresión completa carece de ventaja local. |
 
 ## 3. Material y método
 
@@ -128,6 +131,14 @@ La relación con el alimento del jefe tiene un antecedente en Barthel (1958). [R
 Barthel (1958, pp. 207–209, 277–278) ya propuso una lectura de movimiento en figuras con alas. [R113](../mamari/avesVuelo.md) controla la mención del ave al preguntar cuándo se registra también *rere*. En [Br2](../mamari/marcoBr2.md) cuatro pasajes comparten 059f 600 y terminan en 430. Solo dos incluyen *rere*. La regla que los separa no se sostiene fuera de esa línea. En [Bv10](../mamari/anclasBv10.md) seis anclas permiten ubicar el segmento con la expresión de vuelo. El contraste con [Cb8 y Cb11](../mamari/contrasteVuelo.md) deja más de una diferencia entre las versiones.
 
 [Cinco líneas completas](../mamari/lineasVuelo.md) registran 600 y *manu* sin *rere*. Esa ausencia es independiente de la alineación dentro del renglón. Una lectura verbal obligatoria no describe las recitaciones conservadas. La información visual perdida al normalizar los dibujos, el contexto y las decisiones del recitador permanecen como explicaciones posibles. [R123](../mamari/vuelo600.md) mantiene la glosa de ave sin restituir el vuelo en las cuatro piezas sin voz.
+
+### ¿Qué parte del pasaje de Aa8 se puede anticipar?
+
+La [fotografía de Br2](../mamari/fotoBr2.md) permite comparar las posiciones primera y tercera, con *rere*, con las otras dos, sin esa palabra. La altura de los extremos laterales queda igual. El [cotejo de Tahua](../mamari/fotoTahua.md) advierte que la unión con otro signo puede alterar el perfil. Son observaciones retrospectivas. Sigue abierta la contribución de la composición gráfica y la del recitador.
+
+En [Aa8](../mamari/marcoRei.md) falló la predicción de igual longitud entre *Rei* y *ariki*. Hay seis grupos gráficos frente a siete segmentos orales. Al [separar los componentes](../mamari/partesAa8.md) y ocultar *rere* y *toki*, 007 recibe apoyo de *Rei* y 011 de *henua*. El componente 734b o V737 puede quedar a ambos lados de ese límite. La posición de *rere* dentro del segmento oral no basta para adjudicarla a uno de los trazos.
+
+[Sin Tahua](../mamari/fueraTahua.md), *henua* ocupa el primer lugar entre 485 términos para 011. Hay tres coincidencias centrales por edición y cinco con margen de un segmento. A la inversa, 050 supera a 011. Los [paralelos y extremos](../mamari/limite011.md) reducen la independencia de los casos. En las líneas comparadas, [ki te henua](../mamari/kiTeHenua.md) aparece en cuatro de cinco menciones próximas y cuatro de cinco lejanas de *henua*. Esto permite localizar una palabra candidata, sin recuperar las partículas ni demostrar la traducción.
 
 ## 5. Tres modelos de escritura
 

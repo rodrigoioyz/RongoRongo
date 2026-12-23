@@ -1356,3 +1356,135 @@ Ab1, Ab4, Ab6, Ca6 y Ca5 conservan 600 y manu sin rere. En Ev6 tampoco aparece r
 **Decisión.** Conservar el vuelo como dato de B y dejarlo sin restituir en G, K, H y R.
 
 [vuelo600.md](../mamari/vuelo600.md)
+
+## R124
+
+**Protocolo de postura · ¿La altura de las alas distingue las menciones de vuelo?**
+2026-12-23 · Protocolo
+
+Se fijan dos contrastes de silueta, un criterio de duda y una auditoría del índice de Barthel.
+
+**Decisión.** Comparar primero las cuatro posiciones de Br2.
+
+[planAlas.md](../mamari/planAlas.md)
+
+## R125
+
+**Fotografía de Br2 · ¿Alternan los extremos del ave como alterna rere?**
+2026-12-23 · Rasgo constante
+
+Las cuatro siluetas muestran dos extremos laterales bajos. Dos posiciones llevan rere. La zona superior de la primera es menos clara.
+
+**Decisión.** No deducir el vuelo de la altura de los extremos.
+
+[fotoBr2.md](../mamari/fotoBr2.md) · [extraerBr2.ps1](../mamari/extraerBr2.ps1) · [Br2-G8.png](../mamari/Br2-G8.png) · [Br2-G12.png](../mamari/Br2-G12.png) · [Br2-G17.png](../mamari/Br2-G17.png) · [Br2-G21.png](../mamari/Br2-G21.png)
+
+## R126
+
+**Fotografía de Tahua · ¿Se conserva la silueta en una línea sin rere?**
+2026-12-23 · Cotejo descriptivo
+
+En Ab1 se observa el mismo perfil lateral bajo. En Ab4 el contacto con 065 dificulta separar el extremo derecho.
+
+**Decisión.** No convertir el trazo de unión en ala levantada.
+
+[fotoTahua.md](../mamari/fotoTahua.md) · [extraerTahua.ps1](../mamari/extraerTahua.ps1) · [Tahua-Ab1.png](../mamari/Tahua-Ab1.png) · [Tahua-Ab4.png](../mamari/Tahua-Ab4.png)
+
+## R127
+
+**Variantes editoriales del ala · ¿Por qué no entró Aa8 en R121?**
+2026-12-23 · Ediciones distintas
+
+Barthel transcribe V737 y la edición digital 734b. Incluir Aa8 añade una proximidad en D1 y ninguna en D2.
+
+**Decisión.** Mantener las dos etiquetas sin alterar la matriz.
+
+[variantesAla.md](../mamari/variantesAla.md) · [variantesAla.js](../mamari/variantesAla.js) · [variantesAla.json](../mamari/variantesAla.json)
+
+## R128
+
+**Distancia entre Rei y ariki · ¿Son siete posiciones en ambos registros?**
+2026-12-23 · Fallo documentado
+
+Hay seis grupos gráficos y siete segmentos de voz. 007 y 522 recuperan sus primeras palabras candidatas fuera de Aa8.
+
+**Decisión.** Mantener el desfase y comparar las asignaciones interiores.
+
+[marcoRei.md](../mamari/marcoRei.md) · [marcoRei.js](../mamari/marcoRei.js) · [marcoRei.json](../mamari/marcoRei.json)
+
+## R129
+
+**Intervalo de Aa8 · ¿Dónde cae W45 sin usar toki ni rere?**
+2026-12-23 · Alineación retrospectiva
+
+De nueve posibilidades la mejor asigna los dos primeros segmentos al primer grupo. 011 suma puntos gracias a henua.
+
+**Decisión.** Comprobar el posible doble uso de palabras.
+
+[interiorAa8.md](../mamari/interiorAa8.md) · [interiorAa8.js](../mamari/interiorAa8.js) · [interiorAa8.json](../mamari/interiorAa8.json)
+
+## R130
+
+**Controles léxicos del intervalo · ¿Qué posiciones resisten el cambio de puntuación?**
+2026-12-23 · Ambigüedad acotada
+
+Con los grupos fijos las mejores opciones difieren en W43. Las otras cuatro posiciones se conservan.
+
+**Decisión.** Soltar las uniones gráficas como control.
+
+[controlRei.md](../mamari/controlRei.md) · [controlRei.js](../mamari/controlRei.js) · [controlRei.json](../mamari/controlRei.json)
+
+## R131
+
+**Partición de los componentes · ¿Se puede separar 734 o 737 de la acción?**
+2026-12-23 · Empate
+
+Las cinco fusiones simples dejan dos máximos. En 66 particiones más flexibles se sostienen 007 con Rei y 011 con henua.
+
+**Decisión.** No fijar la lectura del elemento disputado.
+
+[partesAa8.md](../mamari/partesAa8.md) · [partesAa8.js](../mamari/partesAa8.js) · [partesAa8.json](../mamari/partesAa8.json)
+
+## R132
+
+**Asociación de 011 · ¿Depende henua de otros signos cercanos?**
+2026-12-23 · Indicio en tres piezas
+
+Tras filtrar vecinos y huecos, 12/19 y 13/18 grupos concuerdan a un segmento de distancia. Aa2 aporta varios casos.
+
+**Decisión.** Excluir Tahua y evitar usar dos veces un mismo segmento.
+
+[henua011.md](../mamari/henua011.md) · [henua011.js](../mamari/henua011.js) · [henua011.json](../mamari/henua011.json)
+
+## R133
+
+**011 fuera de Tahua · ¿Qué término queda primero en B y C?**
+2026-12-23 · Primer puesto con poca cobertura
+
+Henua encabeza 485 índices para 011. En sentido inverso 050 queda primero y 011 segundo. Hay cinco aciertos con margen.
+
+**Decisión.** Controlar el extremo de Cb6 y la dependencia de Bv5 y Bv6.
+
+[fueraTahua.md](../mamari/fueraTahua.md) · [fueraTahua.js](../mamari/fueraTahua.js) · [fueraTahua.json](../mamari/fueraTahua.json)
+
+## R134
+
+**Controles de borde y paralelos · ¿Qué expresiones sostienen el indicio?**
+2026-12-23 · Cuatro coincidencias interiores
+
+381 y 011 compiten por la última mención de Cb6. Las otras cuatro coincidencias terminan en ki te henua.
+
+**Decisión.** Contrastar la expresión con los demás casos de henua en sus propias líneas.
+
+[limite011.md](../mamari/limite011.md) · [limite011.js](../mamari/limite011.js) · [limite011.json](../mamari/limite011.json)
+
+## R135
+
+**La terminación ki te henua · ¿Puede atribuirse toda la frase a 011?**
+2026-12-23 · Sin ventaja en el control local
+
+En las líneas de B y C con casos próximos, 4/5 menciones de henua acaban en ki te henua tanto junto a 011 como fuera del margen.
+
+**Decisión.** Mantener henua como asociación. No asignar las partículas ni el verbo a 011.
+
+[kiTeHenua.md](../mamari/kiTeHenua.md) · [kiTeHenua.js](../mamari/kiTeHenua.js) · [kiTeHenua.json](../mamari/kiTeHenua.json)

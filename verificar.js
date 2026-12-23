@@ -119,3 +119,15 @@ for (const nombre of ['avesVuelo','paresVuelo','marcoBr2','transferirVuelo','sig
   assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
 }
 console.log('R112–R123 · diez resultados numéricos reproducidos')
+
+// R124 es el plan. R125 y R126 conservan la evidencia fotográfica.
+for (const nombre of ['variantesAla','marcoRei','interiorAa8','controlRei','partesAa8','henua011','fueraTahua','limite011','kiTeHenua']) {
+  const archivo = 'mamari/' + nombre
+  const salida = require('node:child_process').execFileSync(process.execPath, [require.resolve('./' + archivo + '.js')], {maxBuffer: 16000000})
+  assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
+}
+for (const [file,w,h] of [['Br2-G8',208,170],['Br2-G12',208,170],['Br2-G17',208,170],['Br2-G21',208,170],['Tahua-Ab1',665,185],['Tahua-Ab4',430,205]]) {
+  const png = fs.readFileSync('mamari/'+file+'.png')
+  assert.equal(png.readUInt32BE(16),w); assert.equal(png.readUInt32BE(20),h)
+}
+console.log('R124–R135 · nueve resultados numéricos reproducidos y seis recortes verificados')

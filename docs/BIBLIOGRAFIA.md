@@ -73,6 +73,8 @@ Ministerio de Educación de Chile. (s. f.). *Programa de estudio de cuarto año 
 
 *MoeVarua Rapa Nui* (N.º 99). (2016, mayo). https://moevarua.com/wp-content/uploads/2022/09/Revista-moeVarua-Mayo-2016.pdf
 
+Museo del Trocadero. (1935). *Rongorongo B-r Aruku-Kurenga* [Fotografía reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_B-r_Aruku-Kurenga.jpg
+
 Museo del Trocadero. (s. f.-a). *Rongorongo A-b Tahua center* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_A-b_Tahua_center.jpg (Publicada en S.-C. Chauvet, 1935, *L’île de Pâques et ses mystères*, Éditions Tel).
 
 Museo del Trocadero. (s. f.-b). *Rongorongo B-v Aruku-Kurenga* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_B-v_Aruku-Kurenga.jpg (Publicada en S.-C. Chauvet, 1935, *L’île de Pâques et ses mystères*, Éditions Tel).
@@ -143,6 +145,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R095–R100 · Ihe y toga](../mamari/orden059.md) | Churchill, 1912, p. 261 y entrada *tuu* 1 · Scheuermann, 2023, p. 42 · Spaelti, s. f. · *Metoro’s readings*, s. f. · Matrices R025 y R035 |
 | [R101–R111 · Cinco signos en cuatro tablillas](../mamari/cuatroTablillas.md) | Barthel, 1958, p. 137 y cap. 8 · Englert, 1993 · Spaelti, s. f. · *Metoro’s readings*, s. f. · Matrices de R025 y R035 |
 | [R112–R123 · Ave y vuelo](../mamari/vuelo600.md) | Barthel, 1958, pp. 207–209 y 277–278 · Englert, 1993 · Spaelti, s. f. · *Metoro’s readings*, s. f. · Matrices de R025 y R035 |
+| [R124–R126 · Postura del ave](../mamari/fotoBr2.md) | Museo del Trocadero, 1935 y s. f.-a · Barthel, 1958 · *Metoro’s readings*, s. f. |
+| [R127–R135 · Aa8, 011 y henua](../mamari/kiTeHenua.md) | Barthel, 1958, pp. 40–42 e índices de 527 y 737 · Spaelti, s. f. · *Metoro’s readings*, s. f. · Matrices de R025 y R035 |
 
 ## Ediciones digitales y pasajes
 
@@ -168,5 +172,6 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 - **R089–R100.** Para las acepciones se consultó el [vocabulario de Churchill](https://upload.wikimedia.org/wikipedia/commons/2/29/Easter_Island_%3B_the_Rapanui_speech_and_the_peopling_of_southeast_Polynesia_%28IA_easterislandrapa00chur%29.pdf#page=277). Las transcripciones digitales de [Br6](https://kohaumotu.org/rongorongo_org/metoro/br06.html), [Bv12](https://kohaumotu.org/rongorongo_org/metoro/bv12.html) y [Ev6](https://kohaumotu.org/rongorongo_org/metoro/ev06.html) conservan las palabras de partida. Los dibujos se enlazan por pasaje en R092, R094, R096, R098 y R099. Las asignaciones de segmentos, comparaciones y pruebas de sensibilidad son propuestas del proyecto.
 - **R101–R111.** La hipótesis de alimentación se atribuye a Barthel (1958). Para las formas de 522 se consultó su [índice](https://kohaumotu.org/Rongorongo/Barthel/Barthel_82-150.pdf#page=56). Los cuatro pasajes gráficos y los recitados de B y E se enlazan por línea en [R110](../mamari/cuatroTablillas.md). Se mantienen las acepciones de *ika* y *kai* documentadas en [R041](../informes/Ariki_700.html). La clasificación de candidatos, los controles por tablilla y las reconstrucciones son del proyecto.
 - **R112–R123.** Barthel (1958) ya asoció 400 y 600 con expresiones de ave y propuso una función del ala en [527 y 737](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=20). Se consultaron las acepciones de *rere* en el diccionario digital, las transcripciones de [Br2](https://kohaumotu.org/rongorongo_org/metoro/br02.html), [Bv10](https://kohaumotu.org/rongorongo_org/metoro/bv10.html), [Cb8](https://kohaumotu.org/rongorongo_org/metoro/cb08.html) y [Cb11](https://kohaumotu.org/rongorongo_org/metoro/cb11.html) y sus transliteraciones. Los emparejamientos, criterios de exclusión y recuentos son análisis del proyecto. Las diferentes líneas proceden de un solo recitador.
+- **R124–R135.** Los recortes de [Br](../mamari/fotoBr2.md) y [Ab](../mamari/fotoTahua.md) conservan atribución, coordenadas y licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). En Aa8 se distingue la [edición gráfica](https://www.kohaumotu.org/Rongorongo/A/Aa08.html) de la [recitación](https://kohaumotu.org/rongorongo_org/metoro/aa08.html).
 
 El [inventario](../datos/inventario.json) indica el alcance de revisión del registro original y la ruta de las copias incluidas. Una ruta nula significa que solo se cita el archivo. Los enlaces externos identifican fuentes y ediciones y pueden cambiar de disponibilidad. Las conclusiones de esta investigación son responsabilidad del proyecto.

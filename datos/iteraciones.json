@@ -2656,6 +2656,176 @@
       "fuentes": [
         "vuelo600.md"
       ]
+    },
+    {
+      "id": "R124",
+      "fecha": "2026-12-23",
+      "tema": "Protocolo de postura",
+      "pregunta": "¿La altura de las alas distingue las menciones de vuelo?",
+      "estado": "Protocolo",
+      "hallazgo": "Se fijan dos contrastes de silueta, un criterio de duda y una auditoría del índice de Barthel.",
+      "decision": "Comparar primero las cuatro posiciones de Br2.",
+      "fuentes": [
+        "planAlas.md"
+      ]
+    },
+    {
+      "id": "R125",
+      "fecha": "2026-12-23",
+      "tema": "Fotografía de Br2",
+      "pregunta": "¿Alternan los extremos del ave como alterna rere?",
+      "estado": "Rasgo constante",
+      "hallazgo": "Las cuatro siluetas muestran dos extremos laterales bajos. Dos posiciones llevan rere. La zona superior de la primera es menos clara.",
+      "decision": "No deducir el vuelo de la altura de los extremos.",
+      "fuentes": [
+        "fotoBr2.md",
+        "extraerBr2.ps1",
+        "Br2-G8.png",
+        "Br2-G12.png",
+        "Br2-G17.png",
+        "Br2-G21.png"
+      ]
+    },
+    {
+      "id": "R126",
+      "fecha": "2026-12-23",
+      "tema": "Fotografía de Tahua",
+      "pregunta": "¿Se conserva la silueta en una línea sin rere?",
+      "estado": "Cotejo descriptivo",
+      "hallazgo": "En Ab1 se observa el mismo perfil lateral bajo. En Ab4 el contacto con 065 dificulta separar el extremo derecho.",
+      "decision": "No convertir el trazo de unión en ala levantada.",
+      "fuentes": [
+        "fotoTahua.md",
+        "extraerTahua.ps1",
+        "Tahua-Ab1.png",
+        "Tahua-Ab4.png"
+      ]
+    },
+    {
+      "id": "R127",
+      "fecha": "2026-12-23",
+      "tema": "Variantes editoriales del ala",
+      "pregunta": "¿Por qué no entró Aa8 en R121?",
+      "estado": "Ediciones distintas",
+      "hallazgo": "Barthel transcribe V737 y la edición digital 734b. Incluir Aa8 añade una proximidad en D1 y ninguna en D2.",
+      "decision": "Mantener las dos etiquetas sin alterar la matriz.",
+      "fuentes": [
+        "variantesAla.md",
+        "variantesAla.js",
+        "variantesAla.json"
+      ]
+    },
+    {
+      "id": "R128",
+      "fecha": "2026-12-23",
+      "tema": "Distancia entre Rei y ariki",
+      "pregunta": "¿Son siete posiciones en ambos registros?",
+      "estado": "Fallo documentado",
+      "hallazgo": "Hay seis grupos gráficos y siete segmentos de voz. 007 y 522 recuperan sus primeras palabras candidatas fuera de Aa8.",
+      "decision": "Mantener el desfase y comparar las asignaciones interiores.",
+      "fuentes": [
+        "marcoRei.md",
+        "marcoRei.js",
+        "marcoRei.json"
+      ]
+    },
+    {
+      "id": "R129",
+      "fecha": "2026-12-23",
+      "tema": "Intervalo de Aa8",
+      "pregunta": "¿Dónde cae W45 sin usar toki ni rere?",
+      "estado": "Alineación retrospectiva",
+      "hallazgo": "De nueve posibilidades la mejor asigna los dos primeros segmentos al primer grupo. 011 suma puntos gracias a henua.",
+      "decision": "Comprobar el posible doble uso de palabras.",
+      "fuentes": [
+        "interiorAa8.md",
+        "interiorAa8.js",
+        "interiorAa8.json"
+      ]
+    },
+    {
+      "id": "R130",
+      "fecha": "2026-12-23",
+      "tema": "Controles léxicos del intervalo",
+      "pregunta": "¿Qué posiciones resisten el cambio de puntuación?",
+      "estado": "Ambigüedad acotada",
+      "hallazgo": "Con los grupos fijos las mejores opciones difieren en W43. Las otras cuatro posiciones se conservan.",
+      "decision": "Soltar las uniones gráficas como control.",
+      "fuentes": [
+        "controlRei.md",
+        "controlRei.js",
+        "controlRei.json"
+      ]
+    },
+    {
+      "id": "R131",
+      "fecha": "2026-12-23",
+      "tema": "Partición de los componentes",
+      "pregunta": "¿Se puede separar 734 o 737 de la acción?",
+      "estado": "Empate",
+      "hallazgo": "Las cinco fusiones simples dejan dos máximos. En 66 particiones más flexibles se sostienen 007 con Rei y 011 con henua.",
+      "decision": "No fijar la lectura del elemento disputado.",
+      "fuentes": [
+        "partesAa8.md",
+        "partesAa8.js",
+        "partesAa8.json"
+      ]
+    },
+    {
+      "id": "R132",
+      "fecha": "2026-12-23",
+      "tema": "Asociación de 011",
+      "pregunta": "¿Depende henua de otros signos cercanos?",
+      "estado": "Indicio en tres piezas",
+      "hallazgo": "Tras filtrar vecinos y huecos, 12/19 y 13/18 grupos concuerdan a un segmento de distancia. Aa2 aporta varios casos.",
+      "decision": "Excluir Tahua y evitar usar dos veces un mismo segmento.",
+      "fuentes": [
+        "henua011.md",
+        "henua011.js",
+        "henua011.json"
+      ]
+    },
+    {
+      "id": "R133",
+      "fecha": "2026-12-23",
+      "tema": "011 fuera de Tahua",
+      "pregunta": "¿Qué término queda primero en B y C?",
+      "estado": "Primer puesto con poca cobertura",
+      "hallazgo": "Henua encabeza 485 índices para 011. En sentido inverso 050 queda primero y 011 segundo. Hay cinco aciertos con margen.",
+      "decision": "Controlar el extremo de Cb6 y la dependencia de Bv5 y Bv6.",
+      "fuentes": [
+        "fueraTahua.md",
+        "fueraTahua.js",
+        "fueraTahua.json"
+      ]
+    },
+    {
+      "id": "R134",
+      "fecha": "2026-12-23",
+      "tema": "Controles de borde y paralelos",
+      "pregunta": "¿Qué expresiones sostienen el indicio?",
+      "estado": "Cuatro coincidencias interiores",
+      "hallazgo": "381 y 011 compiten por la última mención de Cb6. Las otras cuatro coincidencias terminan en ki te henua.",
+      "decision": "Contrastar la expresión con los demás casos de henua en sus propias líneas.",
+      "fuentes": [
+        "limite011.md",
+        "limite011.js",
+        "limite011.json"
+      ]
+    },
+    {
+      "id": "R135",
+      "fecha": "2026-12-23",
+      "tema": "La terminación ki te henua",
+      "pregunta": "¿Puede atribuirse toda la frase a 011?",
+      "estado": "Sin ventaja en el control local",
+      "hallazgo": "En las líneas de B y C con casos próximos, 4/5 menciones de henua acaban en ki te henua tanto junto a 011 como fuera del margen.",
+      "decision": "Mantener henua como asociación. No asignar las partículas ni el verbo a 011.",
+      "fuentes": [
+        "kiTeHenua.md",
+        "kiTeHenua.js",
+        "kiTeHenua.json"
+      ]
     }
   ]
 }

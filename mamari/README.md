@@ -2,6 +2,12 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R135 · Las cuatro aves, Aa8 y henua
+
+- R124–R126 · [Protocolo](planAlas.md) · [Br2](fotoBr2.md) · [Tahua](fotoTahua.md)
+- R127–R131 · [Variante editorial](variantesAla.md) · [Longitud](marcoRei.md) · [Intervalo](interiorAa8.md) · [Controles](controlRei.md) · [Componentes](partesAa8.md)
+- R132–R135 · [011](henua011.md) · [Exclusión de Tahua](fueraTahua.md) · [Casos dudosos](limite011.md) · [La frase completa](kiTeHenua.md)
+
 ## R123 · El ave y el vuelo
 
 [Conclusión](vuelo600.md) · [Plan](planVuelo.md) · [Menciones de manu](avesVuelo.md) · [Pares por línea](paresVuelo.md) · [Br2](marcoBr2.md) · [Predicción por pieza](transferirVuelo.md) · [022 y 755](signosVuelo.md) · [Bv10](anclasBv10.md) · [Mamari](contrasteVuelo.md) · [Repeticiones](repeticionVuelo.md) · [527 y 737](alasVuelo.md) · [Líneas completas](lineasVuelo.md)
