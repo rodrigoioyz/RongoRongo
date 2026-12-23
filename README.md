@@ -1,0 +1,30 @@
+# Rongorongo · Estructura, recitación y lectura
+
+**Investigación en curso · Corte documental del 22 de diciembre de 2026**
+
+¿Hasta dónde se puede anticipar lo que contiene una inscripción sin conocer de antemano su recitado? Este proyecto compara inscripciones de Rapa Nui, transcripciones numéricas, paralelos entre tablillas y las recitaciones atribuidas a Metoro.
+
+**Resultado central.** En 81 de 83 líneas se identificó el recitado correspondiente entre alternativas. Al intentar producir siete segmentos completos sin recibir las alternativas, se obtuvieron 0 coincidencias exactas en 172 ventanas. Los resultados documentan una relación entre el texto y la recitación. Sigue pendiente demostrar una traducción independiente.
+
+| Para consultar | Contenido |
+|---|---|
+| [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
+| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 34 referencias, fuentes por informe y procedencia de los datos |
+| [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
+| [Bitácora posterior](iteraciones/README.md) | 46 hitos con evidencia y decisiones |
+| [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
+| [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 204 referencias de archivo |
+| [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
+
+## Tres puntos de entrada
+
+- [R010 · El Bastón de Santiago](iteraciones/hitos.md#r010). Una condición concreta permite anticipar 076 en 67 de 67 casos legibles de la concordancia.
+- [R019–R023 · Cuatro entradas de H y P](iteraciones/hitos.md#r019). Las repeticiones permiten emparejar los bloques. Sigue abierta la identidad de sus referentes.
+- [R043–R046 · Rei, viento y cierres](iteraciones/hitos.md#r043). Los casos positivos, los ceros compartidos y el margen entre segmentos cambian la interpretación.
+
+## Uso del repositorio
+
+Para consultar los resultados basta con seguir los enlaces de Markdown. Para abrir los HTML interactivos, descargar el repositorio y abrir los archivos de `informes/` en un navegador. Ejecutar `node verificar.js` desde la raíz para revisar las referencias y los archivos incluidos.
+
+Este repositorio es una reconstrucción documental asistida por IA. Los commits de importación agrupan trabajo anterior. Las fechas de la bitácora corresponden al registro de investigación. El inventario distingue los archivos incluidos de los citados. No se incluyen conversaciones privadas, facsímiles completos ni paquetes históricos sin revisar. El contenido permanece sujeto a revisión académica y al cotejo con las fuentes y el conocimiento de la comunidad rapanui.

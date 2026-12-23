@@ -1,0 +1,83 @@
+# ¿Qué permite predecir el rongorongo?
+
+**Tesis de trabajo sobre la relación entre las inscripciones, la estructura gráfica y la recitación**
+Borrador de investigación · 22 de diciembre de 2026 · [Inicio](../README.md) · [Bibliografía](BIBLIOGRAFIA.md)
+
+## 1. Proposición
+
+Las inscripciones estudiadas contienen regularidades que restringen la posición de ciertos signos y ayudan a reconocer recitaciones históricas. La evidencia disponible deja indeterminados tanto el valor lingüístico de gran parte de esos signos como la contribución exacta del recitador. Una lectura propuesta debe sobrevivir a un cambio de pasaje, de familia textual y, cuando sea posible, de testimonio oral.
+
+Esta formulación admite dos revisiones. Si el efecto desaparece al preservar las variantes o excluir los paralelos, se reduce el alcance de la regla. Si una predicción recupera contenido específico en un testimonio independiente y supera controles comparables, aumenta el respaldo de la lectura propuesta.
+
+### Antecedentes y aporte del proyecto
+
+La comparación de nombres parte de las listas históricas publicadas por Horley (2012, tabla 1). La identificación de un pasaje lunar en Mamari también antecede a este trabajo (Barthel, 1958; Guy, 1990). El análisis de Keiti tiene su propio antecedente en K. Pozdniakov (2011). La existencia de estas propuestas motivó preguntas que se podían contrastar en el corpus.
+
+El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las variantes gráficas y midió por separado la selección de un recitado y la generación de segmentos completos. Las cifras de las fichas V y R proceden del registro interno. La [bibliografía](BIBLIOGRAFIA.md) distingue los datos de partida, las publicaciones que los analizan y los resultados obtenidos aquí.
+
+## 2. Cómo cambió la pregunta
+
+| Etapa | Punto de partida | Qué cambió en la tesis |
+|---|---|---|
+| V1–V25 | ¿Hay listas identificables de ganadores o gobernantes? | Las listas comparadas no fijaron una lectura de nombres. La investigación pasó a medir qué se puede anticipar con información parcial. |
+| V26–V48 | ¿Determinan la frecuencia, los ciclos y las secuencias una clave? | Mejorar la predicción gráfica puede ayudar a segmentar. Se abandonó la clave de diez signos y se mantuvo el calendario como hipótesis local con antecedentes. |
+| V49–V78 | ¿Se conservan las funciones al cambiar la composición o la edición? | Las ligaduras y los límites alteran los recuentos. Una prueba debe especificar la forma gráfica y la unidad contada. |
+| V79–V90 | ¿El orden agrega información léxica y gramatical? | Los signos ayudaron a recuperar palabras de Metoro. Etiquetar los estados de un modelo no estableció su significado. |
+| R001–R018 | ¿Qué se transfiere entre textos? | Se separaron reconocimiento, generación y restitución gráfica. Se corrigió el índice usado para 006. |
+| R019–R046 | ¿Qué reglas sobreviven al cambio de contexto? | El orden de H/P se puede reconstruir. Los contraejemplos limitan las lecturas generales de 209, 076 y 093. Las hipótesis sobre 007, 016 y 017 requieren controles diferentes. |
+
+El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
+
+## 3. Material y método
+
+El catálogo de Barthel (1958) sustenta la numeración. La discusión de variantes de Davletshin (2017) y el estudio de los cuerpos dobles de Wieczorek (2011) orientan las comparaciones gráficas. El material numérico de D1 procede de dos recursos de Gregorio de Souza (2023, 2024). La plataforma consultada en la fase inicial declara haber extraído su corpus del archivo de Spaelti (Rongorongo Research Platform, s. f.). Por ello, una coincidencia entre ediciones puede deberse a una fuente común.
+
+Se distinguen la pieza física, la línea, el grupo de signos, los componentes de una ligadura y el segmento oral. Los números identifican signos dentro de una edición. Un punto representa agrupación en la notación de trabajo. El orden de los números dentro de un grupo puede reflejar una decisión del transcriptor. Las letras de variante se conservan cuando la hipótesis depende de la forma.
+
+El índice revisado de [R007](../iteraciones/hitos.md#r007) reúne 11.008 grupos y 14.977 componentes en 24 objetos. El cambio afectó a 6.771 límites y dejó 284 límites finales sin información suficiente. Las cifras anteriores pertenecen a sus propias ediciones. La serie oral abarca 83 líneas de A, B, C y E atribuidas a Metoro. Una segunda segmentación de esa voz sirve para medir sensibilidad. G/K y H/P/Q comparten pasajes y se deben identificar como familias en las pruebas de transferencia.
+
+Las comparaciones emplean exclusión de tablillas por turno, enmascaramiento de posiciones, permutaciones y referencias simples según la pregunta. Los contrastes históricos tienen diseños distintos. Este trabajo conserva sus denominadores y distingue la selección exploratoria de una predicción fijada de antemano.
+
+## 4. Resultados que acotan la interpretación
+
+### Reconocer y producir
+
+Guy (1999) examinó la fiabilidad del testimonio de Metoro. Para separar la identificación del recitado de la lectura productiva, el proyecto evaluó dos tareas.
+
+En [R004](../iteraciones/hitos.md#r004), al excluir una tablilla por turno y elegir entre recitados, se registraron 16/16 en A, 22/22 en B, 27/28 en C y 16/17 en E. Con palabras funcionales solas se acertó en 14/83. En [R005](../iteraciones/hitos.md#r005), tres ventanas de 172 recuperaron al menos una palabra por segmento en el orden previsto. Ninguna reprodujo las siete expresiones completas. Las ventanas pueden compartir material. Los dos diseños miden capacidades diferentes y sus porcentajes no se pueden restar para estimar cuánto añade una persona.
+
+### Predecir la estructura de un pasaje
+
+El antecedente estadístico sobre I, Gv y T es el trabajo de Gregorio de Souza (2025). Las dos pruebas siguientes son análisis del proyecto.
+
+En [R010](../iteraciones/hitos.md#r010), cuando el primer grupo después de un separador en el Bastón tiene dos componentes unidos, el segundo es 076 en 67/67 ejemplos legibles de la concordancia. La condición es parte del hallazgo. En [R033](../iteraciones/hitos.md#r033), una regla diferente basada en repetir X en X–076–200–X falla en los cuatro casos legibles del Bastón fuera del ejemplo de Gv6. La primera observación no justifica leer *ko*.
+
+Los numerales y las variantes en textos paralelos tienen antecedentes en Davletshin (2012b, 2017). En [R019–R023](../iteraciones/hitos.md#r019), la fórmula corta aparece en ambos extremos de cuatro entradas largas en H y P. Las distancias y repeticiones permiten emparejar los interiores. La tercera entrada contiene una disposición 3–4–2. El número de peces por sarta cambia. Las propuestas de *haú* dependen de la correspondencia con 059 y del recitado. Identificar el objeto de las cuatro entradas exige una fuente adicional.
+
+### Evitar la generalización por semejanza
+
+En [R024](../iteraciones/hitos.md#r024), 209 ocupa el centro en 6 de 31 contextos simétricos. Al retirar las series conocidas quedan 0 de 24. En [R025](../iteraciones/hitos.md#r025), el predictor por anatomía acierta 4/13 y 3/13 frente a referencias constantes de 9/13 y 10/13. En [R031](../iteraciones/hitos.md#r031), la distinción de 009a evita una aparente omisión de 005. El efecto lingüístico del trazo permanece abierto.
+
+Un pectoral conservado en The Metropolitan Museum of Art permite comparar la forma del objeto (Rapa Nui artist, siglo XIX). La relación con la recitación se mide por separado. En [R043–R044](../iteraciones/hitos.md#r043), el número de grupos con 007 coincide con los segmentos con *rei* en 75/83 líneas. De ellas, 43 carecen de ambos. Al limitar la comparación a las 36 líneas con 007 hay 32 aciertos. Conservar el conteo no implica conocer el significado de cada acompañante.
+
+## 5. Tres modelos de escritura
+
+La gramática descriptiva de Kieviet (2017) proporciona un marco de comparación lingüística. Valério (2024) propuso una interpretación del sistema en la que se omiten numerosas palabras gramaticales. El contraste de R034 examina predicciones compatibles con varias explicaciones. El estudio de Korovina (2026) sirve como comparación externa para el efecto de elegir una transcripción.
+
+| Modelo | Predicción que interesa | Límite observado |
+|---|---|---|
+| Logográfico | Un signo o grupo aporta contenido léxico recurrente. | Las asociaciones con Metoro admiten también una descripción de la figura. |
+| Logosilábico | Algunos componentes conservan valores reutilizables al cambiar la palabra. | Las claves ensayadas no produjeron nombres y frases transferibles de forma independiente. |
+| Mnemotécnico | La estructura gráfica orienta una recitación y deja libertad para completarla. | La diferencia entre reconocer y generar es compatible con esta hipótesis. También podría deberse al tamaño de la muestra o al alineamiento. |
+
+En [R034](../iteraciones/hitos.md#r034) se eligió entre dos órdenes. El acierto fue del 60,6–60,9 % para palabras y del 50,8–51,4 % para inicios gramaticales con la misma palabra, con referencia del 50 %. Esto deja abierta la proporción de gramática escrita. Los modelos pueden compartir rasgos.
+
+## 6. Contraste pendiente
+
+[R046](../iteraciones/hitos.md#r046) identifica Er5, Hv6 y Pv8 tras tres grupos con 053. E y H cierran con 017, P con 016. H y P comparten texto. Con Bv11 excluida y margen de dos segmentos, 017 y *kotia* coinciden en 7/14 frente a 1,72 esperadas en el control. Para 016 con *kotia* se obtienen 0/6. La hipótesis de *koti* en Er2 sigue abierta.
+
+La siguiente ficha debe registrar las cuatro combinaciones de 016 y 017 con *koti* y *kotia*, especificar segmentaciones y fijar la ventana antes de contar. El contraste previo de 5/11 frente a 0,80 excluía también E y usaba ±1. Una comprobación interna puede corregir la hipótesis. La validación externa requiere una familia o un testimonio que no intervino en su selección.
+
+## 7. Alcance
+
+El resultado defendible es un conjunto de restricciones gráficas, asociaciones orales y pruebas que descartaron generalizaciones concretas. Para proponer una traducción se exigirá documentar la lectura antes del cotejo, incluir los fallos, superar una referencia simple y obtener un control externo que permita elegir entre interpretaciones rivales. Los pasajes dañados requieren revisión de fotografías o calcos con procedencia. Véanse las [correcciones y preguntas pendientes](CONTINUIDAD.md).

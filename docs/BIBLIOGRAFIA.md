@@ -1,0 +1,135 @@
+# Referencias y procedencia de los datos
+
+[Inicio](../README.md) · [Tesis](TESIS.md) · [Bitácora](../iteraciones/README.md) · [Experimentos](../experimentos/README.md)
+
+Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de autor y año identifican aportes externos. Los códigos V y R identifican pruebas, decisiones y correcciones del proyecto. La tabla posterior a las referencias reúne las fuentes por informe.
+
+## Atribución de los materiales
+
+- **Listas de nombres.** Las 97 filas de V1 y V2 proceden de Horley (2012, tabla 1, pp. 58–61). La digitalización, las normalizaciones y sus comparaciones pertenecen al proyecto. La lectura de nombres tiene antecedentes en Davletshin (2012a).
+- **Transcripción y recitación.** Los códigos y los [pasajes atribuidos a Metoro](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf) se consultaron en Barthel (1958, pp. 169–225). Para evaluar el alcance del testimonio se consideró a Guy (1999). Las fuentes del archivo de Spaelti (s. f.) incluyen a Barthel (1958), Fischer (1997) y Englert (1993), según el [aviso de procedencia del archivo](https://www.kohaumotu.org/Rongorongo/copyright.html). Estas obras también se citan para indicar esa dependencia documental.
+- **D1.** El identificador `b08f391fbd305705fb2942ba9f8ca54d5826290a` corresponde al contenido de `ga_lstm/tablets/tablets.json` en Rongopy (Gregorio de Souza, 2023). Se verificó su coincidencia exacta con el archivo en el commit `f7f6e80de273d756f68215b351c05df986e1fa70`. Para el Bastón se identificó además el commit `ac2f977e5a2216f9dcff2699b19578f9e9ac85fc` de *santiago-staff*. El depósito de datos (Gregorio de Souza, 2024) y el artículo publicado (Gregorio de Souza, 2025) se citan por separado.
+- **D2.** La revisión de 006 y las matrices que usan los programas son transformaciones del proyecto. La [descripción del corpus](https://rongorongo.top/about) documenta la dependencia entre Rongorongo Research Platform (s. f.) y Spaelti (s. f.). Para contrastar resultados hay que conservar la versión de cada programa.
+- **Cotejo visual.** El visor del ERC INSCRIBE Project (s. f.) de la Universidad de Bolonia se cita como recurso externo. El repositorio no incorpora los modelos 3D. El pectoral de The Metropolitan Museum of Art aporta una comparación material para R044.
+- **Criterio editorial.** Se usa «s. f.» cuando no se confirmó la fecha de la edición consultada. Para el artículo de los Pozdniakov se sigue el [índice de la edición inglesa de 2006](https://anthropologie.kunstkamera.ru/en/09/2006_3). Se omite el intervalo de páginas por discrepancias entre referencias. Los índices de la revista permiten localizar los números de [2012](https://kohaumotu.org/blog/wp-content/uploads/2025/05/Rapa-Nui-Journal-Contents.pdf#page=96) y [2014](https://kohaumotu.org/blog/wp-content/uploads/2025/05/Rapa-Nui-Journal-Contents.pdf#page=100).
+
+## Referencias
+
+Barthel, T. S. (1958). *Grundlagen zur Entzifferung der Osterinselschrift*. Cram, de Gruyter & Co. https://doi.org/10.1515/9783111641256
+
+Biblioteca Nacional de Chile. (s. f.). *Contar en Rapa Nui*. Chile para Niños. https://www.chileparaninos.gob.cl/639/w3-article-321162.html
+
+Churchill, W. (1912). *Easter Island: The Rapanui speech and the peopling of southeast Polynesia*. Carnegie Institution of Washington. https://archive.org/details/easterislandrapa00churrich
+
+Davletshin, A. (2012a). Name in the Kohau Rongorongo script (Easter Island). *Journal de la Société des Océanistes, 134*, 95–110. https://doi.org/10.4000/jso.6658
+
+Davletshin, A. (2012b). Numerals and phonetic complements in the Kohau Rongorongo script of Easter Island. *The Journal of the Polynesian Society, 121*(3), 243–274. https://doi.org/10.15286/jps.121.3.243-274
+
+Davletshin, A. (2017). Allographs, graphic variants and iconic formulae in the Kohau Rongorongo script of Rapa Nui (Easter Island). *The Journal of the Polynesian Society, 126*(1), 61–92. https://doi.org/10.15286/jps.126.1.61-92
+
+de Laat, M. (2014). Ascension: Proposal for a reconstruction of Ure Vaeiko’s Apai recitation. *Rapa Nui Journal, 28*(1), 23–37.
+
+Englert, S. (1993). *La tierra de Hotu Matu’a: Historia y etnología de la Isla de Pascua, gramática y diccionario del antiguo idioma de la isla* (6.ª ed.). Editorial Universitaria.
+
+ERC INSCRIBE Project. (s. f.). *Rongorongo, Easter Island, Pacific* [Visor interactivo de modelos tridimensionales]. Universidad de Bolonia. https://www.inscribercproject.com/Rongorongo.php
+
+Fedorova, I. K. (1966). Areoi na ostrove Paskhi (po materialam rapanuiskogo fol’klora) [Los areoi en la isla de Pascua según materiales del folclore rapanui]. *Sovetskaia etnografiia*, (4), 66–82. https://eo.iea.ras.ru/wp-content/uploads/1966/04/eoarchive_1966_4_066_fedorova.pdf
+
+Fischer, S. R. (1997). *Rongorongo: The Easter Island script. History, traditions, texts*. Oxford University Press. https://doi.org/10.1093/oso/9780198237105.001.0001
+
+Gregorio de Souza, J. (2023). *Rongopy* [Software y datos de transcripción]. GitHub. https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json
+
+Gregorio de Souza, J. (2024). *A statistical reassessment of rongorongo texts I, Gv, and T: Implications for genre and content* [Datos y código]. Zenodo. https://doi.org/10.5281/zenodo.14251061
+
+Gregorio de Souza, J. (2025). A statistical reassessment of rongorongo texts I, Gv, and T: Implications for genre and content. *Digital Scholarship in the Humanities, 40*(4), 1126–1142. https://doi.org/10.1093/llc/fqaf101
+
+Guy, J. B. M. (1990). The lunar calendar of Tablet Mamari. *Journal de la Société des Océanistes, 91*, 135–149. https://doi.org/10.3406/jso.1990.2882
+
+Guy, J. B. M. (1999). Peut-on se fonder sur le témoignage de Métoro pour déchiffrer les rongo-rongo ? *Journal de la Société des Océanistes, 108*, 125–132. https://doi.org/10.3406/jso.1999.2083
+
+Horley, P. (2009). Rongorongo script: Carving techniques and scribal corrections. *Journal de la Société des Océanistes, 129*, 249–261. https://doi.org/10.4000/jso.5813
+
+Horley, P. (2012). Name lists connected with the birdman cult of Easter Island in the field notes of Katherine Routledge. *Rapa Nui Journal, 26*(2), 55–74. https://hdl.handle.net/10524/64987
+
+Horley, P. (2013). The large rongorongo tablet from the collections of the Smithsonian Institution, Washington, D.C. *Rapa Nui Journal, 27*(1), 37–61.
+
+Kieviet, P. (2017). *A grammar of Rapa Nui*. Language Science Press. https://doi.org/10.5281/zenodo.235525
+
+Korovina, E. (2026). A computational evaluation of syllabic hypotheses for Rongorongo: Evidence from N-gram analysis. En R. Sprugnoli & M. Passarotti (Eds.), *Proceedings of the Fourth Workshop on Language Technologies for Historical and Ancient Languages (LT4HALA 2026) @ LREC 2026* (pp. 177–183). European Language Resources Association. https://doi.org/10.63317/2os436inpm37
+
+Melka, T. S., & Altmann, G. (2014). Script complexity: A case study. *Glottometrics, 28*, 56–74. https://glottometrics.iqla.org/wp-content/uploads/2021/06/g28zeit.pdf#page=59
+
+Ministerio de Desarrollo Social y Familia. (s. f.). *Diccionario de la lengua Rapa Nui* (M. Pont Tepano, Trad.). https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/17168/Diccionario_Rapa_Nui.pdf?sequence=1
+
+Ministerio de Educación de Chile. (s. f.). *Programa de estudio de cuarto año básico: Sector lengua indígena Rapa Nui*. https://peib.mineduc.cl/wp-content/uploads/2016/04/prog-4to-Rapa-Nui.pdf
+
+*MoeVarua Rapa Nui* (N.º 99). (2016, mayo). https://moevarua.com/wp-content/uploads/2022/09/Revista-moeVarua-Mayo-2016.pdf
+
+Pozdniakov, I., & Pozdniakov, K. (2006). Rapanui writing and the Rapanui language: Preliminary results of a statistical analysis. *Forum for Anthropology and Culture, 3*. https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf
+
+Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui script. *Journal de la Société des Océanistes, 132*, 39–59. https://doi.org/10.4000/jso.6371
+
+Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 1979.206.1527]. The Metropolitan Museum of Art. https://www.metmuseum.org/art/collection/search/313716
+
+Rongorongo Research Platform. (s. f.). *About*. Recuperado el 22 de diciembre de 2026, de https://rongorongo.top/about
+
+Scheuermann, W. (2023). *Untersuchung zu Metoros Beschreibung der Rongorongo-Glyphen* (Versión 4-3.3). Forschungskontor. https://forschungskontor.hier-im-netz.de/4-Metoros%20Beschreibung%20der%20Rongorongo-Zeichen%20V4-3.3.pdf
+
+Spaelti, P. (s. f.). *Rongorongo* [Archivo digital de inscripciones, paralelos y recursos léxicos]. Kohau Motu. Recuperado el 22 de diciembre de 2026, de https://kohaumotu.org/Rongorongo/
+
+Thomson, W. J. (1891). *Te Pito te Henua, or Easter Island*. Smithsonian Institution. https://archive.org/details/cu31924105726222
+
+Valério, M. (2024). The Rongorongo ‘lunar calendar’ of Rapa Nui (Easter Island) and the type of script. En S. Ferrara, B. Montecchi & M. Valério (Eds.), *Writing from invention to decipherment* (pp. 189–224). Oxford University Press. https://doi.org/10.1093/oso/9780198908746.003.0011
+
+Wieczorek, R. (2011). The double-body glyphs and palaeographic chronology in the rongorongo script. *Rapa Nui Journal, 25*(2), 31–40.
+
+## Fuentes por informe
+
+La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparecen al final de cada informe. Los enlaces de consulta puntual se mantienen junto al pasaje. R046 comparte los materiales de R045 y usa también el registro de transferencia.
+
+| Informe | Fuentes para el cotejo |
+|---|---|
+| [R021 · 144 y 059](../informes/Rongorongo_144_y_hau.html) | Barthel, 1958; Davletshin, 2012b; Davletshin, 2017; Spaelti, s. f.; Valério, 2024 |
+| [R022 · Conteo](../informes/Conteo_y_lectura_144.html) | Barthel, 1958; Biblioteca Nacional de Chile, s. f.; Kieviet, 2017; Spaelti, s. f.; Valério, 2024 |
+| [R023 · HPQ 3–4–2](../informes/Las_cuatro_entradas_HPQ.html) | Barthel, 1958; Davletshin, 2017; Kieviet, 2017; MoeVarua Rapa Nui, 2016; Spaelti, s. f.; Valério, 2024 |
+| [R024 · 209](../informes/Rongorongo_209.html) | Barthel, 1958; Gregorio de Souza, 2025; Ministerio de Desarrollo Social y Familia, s. f.; Spaelti, s. f.; Wieczorek, 2011 |
+| [R025 · Anatomía](../informes/Anatomia_Rongorongo.html) | Barthel, 1958; Spaelti, s. f.; Wieczorek, 2011 |
+| [R026 · Composición](../informes/Composicion_rongorongo.html) | Barthel, 1958; Fedorova, 1966; Spaelti, s. f.; Wieczorek, 2011 |
+| [R027 · Tuhuga](../informes/Tres_Tuhuga.html) | Barthel, 1958; Spaelti, s. f. |
+| [R028 · Círculos](../informes/Circulos_Mamari.html) | Barthel, 1958; Scheuermann, 2023; Spaelti, s. f. |
+| [R029 · 047 y 048](../informes/Vecinos_047_048.html) | Barthel, 1958; Spaelti, s. f. |
+| [R030 · Aa7](../informes/Seis_grupos_Aa7.html) | Barthel, 1958; Spaelti, s. f. |
+| [R031 · 005 y 009](../informes/Funcion_005.html) | Barthel, 1958; ERC INSCRIBE Project, s. f.; Horley, 2009; Spaelti, s. f. |
+| [R032 · 080 y 004](../informes/Formula_080.html) | Barthel, 1958; de Laat, 2014; Horley, 2009; Spaelti, s. f. |
+| [R033 · Partícula 076](../informes/Particula_076.html) | Barthel, 1958; Davletshin, 2012a; Gregorio de Souza, 2025; Kieviet, 2017; Spaelti, s. f. |
+| [R034 · Gramática](../informes/Gramatica_rongorongo.html) | Barthel, 1958; Guy, 1999; Korovina, 2026; Spaelti, s. f. |
+| [R035 · Diccionario HPQ](../informes/Diccionario_HPQ.html) | Barthel, 1958; Guy, 1999; Spaelti, s. f. |
+| [R036 · 093](../informes/Funcion_093.html) | Barthel, 1958; Horley, 2009; Horley, 2013; Spaelti, s. f. |
+| [R037 · 003](../informes/Funcion_003.html) | Barthel, 1958; Horley, 2013; Spaelti, s. f.; Valério, 2024 |
+| [R038 · 380.001](../informes/Formula_380.html) | Barthel, 1958; Churchill, 1912; K. Pozdniakov, 2011; Scheuermann, 2023; Spaelti, s. f. |
+| [R039 · 022](../informes/Funcion_022.html) | Barthel, 1958; Scheuermann, 2023; Spaelti, s. f. |
+| [R040 · 522](../informes/Paralelos_522.html) | Barthel, 1958; Spaelti, s. f.; Thomson, 1891 |
+| [R041 · 700](../informes/Ariki_700.html) | Barthel, 1958; Englert, 1993; Spaelti, s. f. |
+| [R042 · Aves G/K](../informes/Aves_G_K.html) | Barthel, 1958; Englert, 1993; I. Pozdniakov & K. Pozdniakov, 2006; Spaelti, s. f. |
+| [R043 · Mau y rei](../informes/Mau_y_Rei.html) | Barthel, 1958; Spaelti, s. f. |
+| [R044 · Rei](../informes/Rei_y_sus_acompanantes.html) | Barthel, 1958; Englert, 1993; Kieviet, 2017; Melka & Altmann, 2014; Ministerio de Educación de Chile, s. f.; Rapa Nui artist, siglo XIX; Spaelti, s. f. |
+| [R045 · Viento](../informes/Viento_lluvia_y_oleaje.html) | Barthel, 1958; Englert, 1993; Rongorongo Research Platform, s. f.; Spaelti, s. f. |
+
+## Ediciones digitales y pasajes
+
+| Recurso | Uso | Precaución |
+|---|---|---|
+| [Kohau Motu, índice de tablillas](https://kohaumotu.org/Rongorongo/tablets.html) | Comparaciones de líneas, en especial [Er](https://kohaumotu.org/Rongorongo/E/comp_Er.html), [Hv](https://kohaumotu.org/Rongorongo/H/comp_Hv.html), [Pv](https://kohaumotu.org/Rongorongo/P/comp_Pv.html) y [Qv](https://kohaumotu.org/Rongorongo/Q/comp_Qv.html) | Registrar orientación y soporte gráfico. |
+| [Corpus rongorongo.top](https://rongorongo.top/api/v1/corpus) | Transcripción secundaria consultada en el período inicial, incluidas V52 y V54 | Las variantes y las marcas de daño cambian el universo analizado. |
+| [Rongopy, tablets.json](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json) | Transcripciones usadas para construir D1 | Se verificó el identificador del archivo en GitHub. |
+| [santiago-staff, revisión ac2f977](https://github.com/jgregoriods/santiago-staff/tree/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc) | Material comparativo para I | Mantener explícita la segmentación empleada. |
+| [Kohau Motu, diccionario](https://kohaumotu.org/Rongorongo/Dictionary/dictionary_complete.html) | Búsqueda de alternativas léxicas | Una posibilidad de diccionario requiere prueba contextual independiente. |
+
+## Fuentes internas y trazabilidad
+
+- **V1–V25.** Las instantáneas acumulativas de Tangata Manu documentan qué estudio se añadió en cada versión. Para V5–V24 se compararon los nombres de esos campos y se consultaron resultados conservados en V25. Se revisaron los encabezados iniciales de V1–V9 después de la auditoría.
+- **V26–V90.** La reconstrucción combina el inventario, los informes específicos V52 y V54, *Auditoría de las 90 iteraciones del proyecto Rongorongo* y *Metaanálisis de la evidencia acumulada*. Las conclusiones conjuntas permanecen identificadas en la [bitácora](../iteraciones/historico.md).
+- **R001–R020.** Los títulos de las fuentes históricas figuran al pie de cada ficha. Para R004 y R005 se empleó el mismo informe de transferencia. R007 corrige el índice antiguo.
+- **R021–R046.** Los [programas y los informes](../experimentos/README.md) se incluyen en el repositorio. R046 combina el material de R045 con antecedentes del informe de transferencia.
+
+El [inventario](../datos/inventario.json) indica el alcance de revisión del registro original y la ruta de las copias incluidas. Una ruta nula significa que solo se cita el archivo. Los enlaces externos identifican fuentes y ediciones y pueden cambiar de disponibilidad. Las conclusiones de esta investigación son responsabilidad del proyecto.
