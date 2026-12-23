@@ -1,0 +1,2503 @@
+{
+ "seed": 84056,
+ "N": 9999,
+ "shared": [],
+ "results": [
+  [
+   {
+    "radius": 1,
+    "observations": [
+     {
+      "id": "Br7",
+      "group": 29,
+      "tag": 84,
+      "pos": 33,
+      "window": [
+       32,
+       34
+      ],
+      "terms": [
+       "ihe",
+       "rei"
+      ]
+     },
+     {
+      "id": "Br7",
+      "group": 32,
+      "tag": 84,
+      "pos": 37,
+      "window": [
+       36,
+       38
+      ],
+      "terms": [
+       "ahine",
+       "vaha"
+      ]
+     },
+     {
+      "id": "Bv2",
+      "group": 44,
+      "tag": 84,
+      "pos": 55,
+      "window": [
+       54,
+       56
+      ],
+      "terms": [
+       "tagata",
+       "vaha",
+       "rei"
+      ]
+     },
+     {
+      "id": "Bv3",
+      "group": 24,
+      "tag": 56,
+      "pos": 28,
+      "window": [
+       27,
+       29
+      ],
+      "terms": [
+       "mago"
+      ]
+     },
+     {
+      "id": "Bv3",
+      "group": 26,
+      "tag": 56,
+      "pos": 30,
+      "window": [
+       29,
+       31
+      ],
+      "terms": [
+       "mago",
+       "marama"
+      ]
+     },
+     {
+      "id": "Ab4",
+      "group": 70,
+      "tag": 84,
+      "pos": 85,
+      "window": [
+       84,
+       86
+      ],
+      "terms": [
+       "ua",
+       "manu",
+       "tagata"
+      ]
+     },
+     {
+      "id": "Ab6",
+      "group": 35,
+      "tag": 56,
+      "pos": 44,
+      "window": [
+       43,
+       45
+      ],
+      "terms": [
+       "manu"
+      ]
+     },
+     {
+      "id": "Ab6",
+      "group": 36,
+      "tag": 56,
+      "pos": 46,
+      "window": [
+       45,
+       47
+      ],
+      "terms": [
+       "rima",
+       "maitaki"
+      ]
+     },
+     {
+      "id": "Aa8",
+      "group": 14,
+      "tag": 56,
+      "pos": 17,
+      "window": [
+       16,
+       18
+      ],
+      "terms": [
+       "tagata",
+       "henua",
+       "ragi"
+      ]
+     },
+     {
+      "id": "Cb4",
+      "group": 22,
+      "tag": 56,
+      "pos": 25,
+      "window": [
+       24,
+       26
+      ],
+      "terms": [
+       "tagata",
+       "vaha",
+       "moa"
+      ]
+     },
+     {
+      "id": "Ca13",
+      "group": 12,
+      "tag": 84,
+      "pos": 14,
+      "window": [
+       13,
+       15
+      ],
+      "terms": [
+       "vaha",
+       "maro",
+       "tagata"
+      ]
+     },
+     {
+      "id": "Ev1",
+      "group": 26,
+      "tag": 56,
+      "pos": 25,
+      "window": [
+       24,
+       26
+      ],
+      "terms": [
+       "henua",
+       "toki"
+      ]
+     },
+     {
+      "id": "Ev6",
+      "group": 36,
+      "tag": 56,
+      "pos": 41,
+      "window": [
+       40,
+       42
+      ],
+      "terms": [
+       "niu",
+       "ihe",
+       "rei",
+       "tara"
+      ]
+     }
+    ],
+    "max": 2,
+    "nullMax": [
+     48,
+     5996,
+     3696,
+     259,
+     0
+    ],
+    "adjusted": 0.3956,
+    "table": [
+     {
+      "word": "ragi",
+      "support": [
+       "A",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "henua",
+      "support": [
+       "AE",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tamaiti",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tagata",
+      "support": [
+       "AC",
+       "ABC"
+      ],
+      "min": 2,
+      "adjusted": 0.3956
+     },
+     {
+      "word": "manu",
+      "support": [
+       "A",
+       "A"
+      ],
+      "min": 1,
+      "adjusted": 0.9952
+     },
+     {
+      "word": "moa",
+      "support": [
+       "C",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "maitaki",
+      "support": [
+       "A",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ariki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rima",
+      "support": [
+       "A",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "maro",
+      "support": [
+       "",
+       "C"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "marama",
+      "support": [
+       "B",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "nuku",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "toki",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ahi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ihe",
+      "support": [
+       "E",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.9952
+     },
+     {
+      "word": "mata",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tara",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vai",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kihikihi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vaero",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tino",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "toa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "atua",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mago",
+      "support": [
+       "B",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hatu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "niu",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vaha",
+      "support": [
+       "C",
+       "BC"
+      ],
+      "min": 1,
+      "adjusted": 0.9952
+     },
+     {
+      "word": "ika",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "raa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hokohuki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kava",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hetu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rei",
+      "support": [
+       "E",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.9952
+     },
+     {
+      "word": "ahine",
+      "support": [
+       "",
+       "B"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "honu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ariga",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vae",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "moko",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ua",
+      "support": [
+       "",
+       "A"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "heke",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "poporo",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mauga",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "matagi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tapamea",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "matariki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kiore",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rakau",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     }
+    ],
+    "passed": []
+   },
+   {
+    "radius": 0,
+    "observations": [
+     {
+      "id": "Br7",
+      "group": 29,
+      "tag": 84,
+      "pos": 33,
+      "window": [
+       33,
+       33
+      ],
+      "terms": []
+     },
+     {
+      "id": "Br7",
+      "group": 32,
+      "tag": 84,
+      "pos": 37,
+      "window": [
+       37,
+       37
+      ],
+      "terms": [
+       "ahine"
+      ]
+     },
+     {
+      "id": "Bv2",
+      "group": 44,
+      "tag": 84,
+      "pos": 55,
+      "window": [
+       55,
+       55
+      ],
+      "terms": [
+       "vaha"
+      ]
+     },
+     {
+      "id": "Bv3",
+      "group": 24,
+      "tag": 56,
+      "pos": 28,
+      "window": [
+       28,
+       28
+      ],
+      "terms": []
+     },
+     {
+      "id": "Bv3",
+      "group": 26,
+      "tag": 56,
+      "pos": 30,
+      "window": [
+       30,
+       30
+      ],
+      "terms": []
+     },
+     {
+      "id": "Ab4",
+      "group": 70,
+      "tag": 84,
+      "pos": 85,
+      "window": [
+       85,
+       85
+      ],
+      "terms": [
+       "manu"
+      ]
+     },
+     {
+      "id": "Ab6",
+      "group": 35,
+      "tag": 56,
+      "pos": 44,
+      "window": [
+       44,
+       44
+      ],
+      "terms": [
+       "manu"
+      ]
+     },
+     {
+      "id": "Ab6",
+      "group": 36,
+      "tag": 56,
+      "pos": 46,
+      "window": [
+       46,
+       46
+      ],
+      "terms": [
+       "rima"
+      ]
+     },
+     {
+      "id": "Aa8",
+      "group": 14,
+      "tag": 56,
+      "pos": 17,
+      "window": [
+       17,
+       17
+      ],
+      "terms": [
+       "henua"
+      ]
+     },
+     {
+      "id": "Cb4",
+      "group": 22,
+      "tag": 56,
+      "pos": 25,
+      "window": [
+       25,
+       25
+      ],
+      "terms": [
+       "vaha"
+      ]
+     },
+     {
+      "id": "Ca13",
+      "group": 12,
+      "tag": 84,
+      "pos": 14,
+      "window": [
+       14,
+       14
+      ],
+      "terms": [
+       "maro"
+      ]
+     },
+     {
+      "id": "Ev1",
+      "group": 26,
+      "tag": 56,
+      "pos": 25,
+      "window": [
+       25,
+       25
+      ],
+      "terms": [
+       "toki"
+      ]
+     },
+     {
+      "id": "Ev6",
+      "group": 36,
+      "tag": 56,
+      "pos": 41,
+      "window": [
+       41,
+       41
+      ],
+      "terms": [
+       "ihe",
+       "rei"
+      ]
+     }
+    ],
+    "max": 1,
+    "nullMax": [
+     3795,
+     5985,
+     218,
+     1,
+     0
+    ],
+    "adjusted": 0.6205,
+    "table": [
+     {
+      "word": "ragi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "henua",
+      "support": [
+       "A",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tamaiti",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tagata",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "manu",
+      "support": [
+       "A",
+       "A"
+      ],
+      "min": 1,
+      "adjusted": 0.6205
+     },
+     {
+      "word": "moa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "maitaki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ariki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rima",
+      "support": [
+       "A",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "maro",
+      "support": [
+       "",
+       "C"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "marama",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "nuku",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "toki",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ahi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ihe",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mata",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tara",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vai",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kihikihi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vaero",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tino",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "toa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "atua",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mago",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hatu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "niu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vaha",
+      "support": [
+       "C",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.6205
+     },
+     {
+      "word": "ika",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "raa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hokohuki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kava",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hetu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rei",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ahine",
+      "support": [
+       "",
+       "B"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "honu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ariga",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vae",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "moko",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ua",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "heke",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "poporo",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mauga",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "matagi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tapamea",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "matariki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kiore",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rakau",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     }
+    ],
+    "passed": []
+   }
+  ],
+  [
+   {
+    "radius": 1,
+    "observations": [
+     {
+      "id": "Br5",
+      "group": 26,
+      "tag": 84,
+      "pos": 20,
+      "window": [
+       19,
+       21
+      ],
+      "terms": [
+       "tagata",
+       "rima",
+       "henua"
+      ]
+     },
+     {
+      "id": "Br7",
+      "group": 33,
+      "tag": 84,
+      "pos": 37,
+      "window": [
+       36,
+       38
+      ],
+      "terms": [
+       "ahine",
+       "vaha"
+      ]
+     },
+     {
+      "id": "Bv2",
+      "group": 46,
+      "tag": 84,
+      "pos": 55,
+      "window": [
+       54,
+       56
+      ],
+      "terms": [
+       "tagata",
+       "vaha",
+       "rei"
+      ]
+     },
+     {
+      "id": "Bv3",
+      "group": 22,
+      "tag": 56,
+      "pos": 27,
+      "window": [
+       26,
+       28
+      ],
+      "terms": [
+       "tagata"
+      ]
+     },
+     {
+      "id": "Bv3",
+      "group": 24,
+      "tag": 56,
+      "pos": 29,
+      "window": [
+       28,
+       30
+      ],
+      "terms": [
+       "mago"
+      ]
+     },
+     {
+      "id": "Ab4",
+      "group": 71,
+      "tag": 84,
+      "pos": 86,
+      "window": [
+       85,
+       87
+      ],
+      "terms": [
+       "manu",
+       "tagata",
+       "maro"
+      ]
+     },
+     {
+      "id": "Ab6",
+      "group": 36,
+      "tag": 56,
+      "pos": 45,
+      "window": [
+       44,
+       46
+      ],
+      "terms": [
+       "manu",
+       "rima"
+      ]
+     },
+     {
+      "id": "Ab6",
+      "group": 37,
+      "tag": 56,
+      "pos": 46,
+      "window": [
+       45,
+       47
+      ],
+      "terms": [
+       "rima",
+       "maitaki"
+      ]
+     },
+     {
+      "id": "Ab7",
+      "group": 15,
+      "tag": 84,
+      "pos": 17,
+      "window": [
+       16,
+       18
+      ],
+      "terms": [
+       "hokohuki"
+      ]
+     },
+     {
+      "id": "Aa8",
+      "group": 14,
+      "tag": 56,
+      "pos": 17,
+      "window": [
+       16,
+       18
+      ],
+      "terms": [
+       "tagata",
+       "henua",
+       "ragi"
+      ]
+     },
+     {
+      "id": "Cb4",
+      "group": 25,
+      "tag": 56,
+      "pos": 26,
+      "window": [
+       25,
+       27
+      ],
+      "terms": [
+       "vaha",
+       "moa",
+       "tagata"
+      ]
+     },
+     {
+      "id": "Ca13",
+      "group": 13,
+      "tag": 84,
+      "pos": 15,
+      "window": [
+       14,
+       16
+      ],
+      "terms": [
+       "maro",
+       "tagata"
+      ]
+     },
+     {
+      "id": "Ev1",
+      "group": 23,
+      "tag": 56,
+      "pos": 24,
+      "window": [
+       23,
+       25
+      ],
+      "terms": [
+       "tagata",
+       "henua",
+       "toki"
+      ]
+     },
+     {
+      "id": "Ev6",
+      "group": 34,
+      "tag": 56,
+      "pos": 40,
+      "window": [
+       39,
+       41
+      ],
+      "terms": [
+       "tagata",
+       "niu",
+       "ihe",
+       "rei"
+      ]
+     }
+    ],
+    "max": 3,
+    "nullMax": [
+     12,
+     4806,
+     4753,
+     428,
+     0
+    ],
+    "adjusted": 0.0429,
+    "table": [
+     {
+      "word": "ragi",
+      "support": [
+       "A",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "henua",
+      "support": [
+       "AE",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.9988
+     },
+     {
+      "word": "tamaiti",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tagata",
+      "support": [
+       "ABCE",
+       "ABC"
+      ],
+      "min": 3,
+      "adjusted": 0.0429
+     },
+     {
+      "word": "manu",
+      "support": [
+       "A",
+       "A"
+      ],
+      "min": 1,
+      "adjusted": 0.9988
+     },
+     {
+      "word": "moa",
+      "support": [
+       "C",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "maitaki",
+      "support": [
+       "A",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ariki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rima",
+      "support": [
+       "A",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.9988
+     },
+     {
+      "word": "maro",
+      "support": [
+       "",
+       "AC"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "marama",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "nuku",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "toki",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ahi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ihe",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mata",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tara",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vai",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kihikihi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vaero",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tino",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "toa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "atua",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mago",
+      "support": [
+       "B",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hatu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "niu",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vaha",
+      "support": [
+       "C",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.9988
+     },
+     {
+      "word": "ika",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "raa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hokohuki",
+      "support": [
+       "",
+       "A"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kava",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hetu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rei",
+      "support": [
+       "E",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.9988
+     },
+     {
+      "word": "ahine",
+      "support": [
+       "",
+       "B"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "honu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ariga",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vae",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "moko",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ua",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "heke",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "poporo",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mauga",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "matagi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tapamea",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "matariki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kiore",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rakau",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     }
+    ],
+    "passed": [
+     "tagata"
+    ]
+   },
+   {
+    "radius": 0,
+    "observations": [
+     {
+      "id": "Br5",
+      "group": 26,
+      "tag": 84,
+      "pos": 20,
+      "window": [
+       20,
+       20
+      ],
+      "terms": [
+       "tagata",
+       "rima",
+       "henua"
+      ]
+     },
+     {
+      "id": "Br7",
+      "group": 33,
+      "tag": 84,
+      "pos": 37,
+      "window": [
+       37,
+       37
+      ],
+      "terms": [
+       "ahine"
+      ]
+     },
+     {
+      "id": "Bv2",
+      "group": 46,
+      "tag": 84,
+      "pos": 55,
+      "window": [
+       55,
+       55
+      ],
+      "terms": [
+       "vaha"
+      ]
+     },
+     {
+      "id": "Bv3",
+      "group": 22,
+      "tag": 56,
+      "pos": 27,
+      "window": [
+       27,
+       27
+      ],
+      "terms": []
+     },
+     {
+      "id": "Bv3",
+      "group": 24,
+      "tag": 56,
+      "pos": 29,
+      "window": [
+       29,
+       29
+      ],
+      "terms": [
+       "mago"
+      ]
+     },
+     {
+      "id": "Ab4",
+      "group": 71,
+      "tag": 84,
+      "pos": 86,
+      "window": [
+       86,
+       86
+      ],
+      "terms": [
+       "tagata"
+      ]
+     },
+     {
+      "id": "Ab6",
+      "group": 36,
+      "tag": 56,
+      "pos": 45,
+      "window": [
+       45,
+       45
+      ],
+      "terms": []
+     },
+     {
+      "id": "Ab6",
+      "group": 37,
+      "tag": 56,
+      "pos": 46,
+      "window": [
+       46,
+       46
+      ],
+      "terms": [
+       "rima"
+      ]
+     },
+     {
+      "id": "Ab7",
+      "group": 15,
+      "tag": 84,
+      "pos": 17,
+      "window": [
+       17,
+       17
+      ],
+      "terms": []
+     },
+     {
+      "id": "Aa8",
+      "group": 14,
+      "tag": 56,
+      "pos": 17,
+      "window": [
+       17,
+       17
+      ],
+      "terms": [
+       "henua"
+      ]
+     },
+     {
+      "id": "Cb4",
+      "group": 25,
+      "tag": 56,
+      "pos": 26,
+      "window": [
+       26,
+       26
+      ],
+      "terms": [
+       "moa"
+      ]
+     },
+     {
+      "id": "Ca13",
+      "group": 13,
+      "tag": 84,
+      "pos": 15,
+      "window": [
+       15,
+       15
+      ],
+      "terms": [
+       "tagata"
+      ]
+     },
+     {
+      "id": "Ev1",
+      "group": 23,
+      "tag": 56,
+      "pos": 24,
+      "window": [
+       24,
+       24
+      ],
+      "terms": [
+       "henua"
+      ]
+     },
+     {
+      "id": "Ev6",
+      "group": 34,
+      "tag": 56,
+      "pos": 40,
+      "window": [
+       40,
+       40
+      ],
+      "terms": [
+       "niu"
+      ]
+     }
+    ],
+    "max": 1,
+    "nullMax": [
+     2776,
+     6857,
+     360,
+     6,
+     0
+    ],
+    "adjusted": 0.7224,
+    "table": [
+     {
+      "word": "ragi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "henua",
+      "support": [
+       "AE",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.7224
+     },
+     {
+      "word": "tamaiti",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tagata",
+      "support": [
+       "",
+       "ABC"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "manu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "moa",
+      "support": [
+       "C",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "maitaki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ariki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rima",
+      "support": [
+       "A",
+       "B"
+      ],
+      "min": 1,
+      "adjusted": 0.7224
+     },
+     {
+      "word": "maro",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "marama",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "nuku",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "toki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ahi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ihe",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mata",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tara",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vai",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kihikihi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vaero",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tino",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "toa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "atua",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mago",
+      "support": [
+       "B",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hatu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "niu",
+      "support": [
+       "E",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vaha",
+      "support": [
+       "",
+       "B"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ika",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "raa",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hokohuki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kava",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "hetu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rei",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ahine",
+      "support": [
+       "",
+       "B"
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "honu",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ariga",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "vae",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "moko",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "ua",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "heke",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "poporo",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "mauga",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "matagi",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "tapamea",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "matariki",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "kiore",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     },
+     {
+      "word": "rakau",
+      "support": [
+       "",
+       ""
+      ],
+      "min": 0,
+      "adjusted": 1
+     }
+    ],
+    "passed": []
+   }
+  ]
+ ]
+}
