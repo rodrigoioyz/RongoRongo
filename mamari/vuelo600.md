@@ -24,6 +24,12 @@ En las [cuatro tablillas sin recitación](cuatroTablillas.md) la reconstrucción
 
 El análisis parte de las matrices del proyecto y de ediciones publicadas. Un código numérico puede ocultar detalles del trazo. Todas las voces proceden de Metoro. Las pruebas de Br2 y Bv10 son retrospectivas. La ausencia de una regla en esta muestra no mide el porcentaje de gramática aportado por el recitador.
 
+## Cotejo de los calcos
+
+Se revisaron reproducciones de los calcos de Barthel (1958) después de conocer los recitados. En [Br](https://commons.wikimedia.org/wiki/File:Barthel_Br.png), segunda línea, se reconoce la repetición de las figuras y el cambio de los grupos intermedios de R115. En [Bv](https://commons.wikimedia.org/wiki/File:Barthel_Bv.png) se puede cotejar la distribución de los grupos de Bv10 y Bv12. La reproducción de [Cb](https://commons.wikimedia.org/wiki/File:Barthel_Cb.png) tiene 600 × 460 píxeles para la cara completa. No se asignaron valores de ángulo, incisión o profundidad a partir de esas imágenes. Los calcos y las transcripciones de Barthel comparten origen.
+
+Estas reproducciones permiten revisar la disposición general. No proporcionan una prueba independiente de que una diferencia pequeña de trazo sea intencional, ni sería ciega una clasificación de las cuatro aves de Br2 después de conocer su alternancia oral.
+
 ## Qué evidencia cambiaría la conclusión
 
 Una pista comprobable pendiente es si la **postura del ala** varía de manera sistemática dentro del mismo código 600. Para probarlo habría que clasificar la forma en calcos o fotografías sin consultar primero los verbos, registrar daños y desacuerdos de lectura, y reservar piezas enteras para la evaluación. Los códigos de esta serie no bastan para esa comparación visual.
