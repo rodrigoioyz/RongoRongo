@@ -2492,6 +2492,170 @@
         "verboFormula.js",
         "verboFormula.json"
       ]
+    },
+    {
+      "id": "R112",
+      "fecha": "2026-12-23",
+      "tema": "El vuelo en la recitación",
+      "pregunta": "¿Cómo separar la mención de un ave de la de volar?",
+      "estado": "Protocolo",
+      "hallazgo": "Los controles anteriores ya asociaron 600 y 400 con manu. Se fija como resultado la presencia de rere entre las menciones del ave.",
+      "decision": "Apartar las seis líneas de la fórmula y conservar las dos segmentaciones.",
+      "fuentes": [
+        "planVuelo.md"
+      ]
+    },
+    {
+      "id": "R113",
+      "fecha": "2026-12-23",
+      "tema": "Menciones de ave y movimiento",
+      "pregunta": "¿Cambia la frecuencia entre 600 simple y compuesto?",
+      "estado": "Asociación variable",
+      "hallazgo": "De 264 segmentos con manu, 85 incluyen rere. Con un grupo de margen cerca de 600, B da 15/20 y A 5/36.",
+      "decision": "Controlar la línea y la tablilla de procedencia.",
+      "fuentes": [
+        "avesVuelo.md",
+        "avesVuelo.js",
+        "avesVuelo.json"
+      ]
+    },
+    {
+      "id": "R114",
+      "fecha": "2026-12-23",
+      "tema": "Comparar dentro de cada línea",
+      "pregunta": "¿Se mantiene una ventaja de 600?",
+      "estado": "Sin ventaja general",
+      "hallazgo": "Al admitir un grupo vecino, siete líneas favorecen el 600 y diez el otro grupo en ambas matrices. Solo dos favorecen la unión frente a la forma simple.",
+      "decision": "Probar acompañantes concretos.",
+      "fuentes": [
+        "paresVuelo.md",
+        "paresVuelo.js",
+        "paresVuelo.json"
+      ]
+    },
+    {
+      "id": "R115",
+      "fecha": "2026-12-23",
+      "tema": "Las cuatro aves de Br2",
+      "pregunta": "¿Basta el comienzo 059f 600?",
+      "estado": "Alternancia local",
+      "hallazgo": "Dos de cuatro repeticiones incluyen rere. La unión en el grupo siguiente distingue los dos casos solo en esta línea.",
+      "decision": "Descartar la unión posterior como regla general.",
+      "fuentes": [
+        "marcoBr2.md",
+        "marcoBr2.js",
+        "marcoBr2.json"
+      ]
+    },
+    {
+      "id": "R116",
+      "fecha": "2026-12-23",
+      "tema": "Transferir los acompañantes",
+      "pregunta": "¿Se anticipa rere en una pieza retirada?",
+      "estado": "Cobertura escasa",
+      "hallazgo": "Los acompañantes seleccionados en otras tablillas cubren de cero a cuatro casos. Los errores superan los de predecir ausencia con margen.",
+      "decision": "Invertir el criterio de selección para 022 y 755.",
+      "fuentes": [
+        "transferirVuelo.md",
+        "transferirVuelo.js",
+        "transferirVuelo.json"
+      ]
+    },
+    {
+      "id": "R117",
+      "fecha": "2026-12-23",
+      "tema": "Partir del dibujo",
+      "pregunta": "¿Qué cambia si no se exige manu?",
+      "estado": "Siete pasajes",
+      "hallazgo": "La proximidad oral de manu y rere a 022 con 600 se cumple en dos de tres lugares. El 755 vecino tiene un fallo en Aa5 y otro dependiente de edición en Ca2.",
+      "decision": "Conservar el fallo en Bv10 e investigar anclas distintas.",
+      "fuentes": [
+        "signosVuelo.md",
+        "signosVuelo.js",
+        "signosVuelo.json"
+      ]
+    },
+    {
+      "id": "R118",
+      "fecha": "2026-12-23",
+      "tema": "Seis anclas de Bv10",
+      "pregunta": "¿Se ubica la frase sin usar los índices del ave y del vuelo?",
+      "estado": "Recuperación retrospectiva",
+      "hallazgo": "Una secuencia de seis puestos con 002 y 022 y otra de inoino y hokohuki sitúan 022.600 en W17. Ambas secuencias son únicas en la muestra.",
+      "decision": "Distinguir una frase localizada de la lectura de sus componentes.",
+      "fuentes": [
+        "anclasBv10.md",
+        "anclasBv10.js",
+        "anclasBv10.json"
+      ]
+    },
+    {
+      "id": "R119",
+      "fecha": "2026-12-23",
+      "tema": "Dos marcos de Mamari",
+      "pregunta": "¿Qué hay entre dos inoino?",
+      "estado": "Variación oral",
+      "hallazgo": "Cb8 y Cb11 repiten cinco códigos y varía la cuarta expresión. En Bv10, 022.600 coincide con la frase del ave.",
+      "decision": "No equiparar 004 y 022 ni asignar por contraste todo el verbo a 600.",
+      "fuentes": [
+        "contrasteVuelo.md",
+        "contrasteVuelo.js",
+        "contrasteVuelo.json"
+      ]
+    },
+    {
+      "id": "R120",
+      "fecha": "2026-12-23",
+      "tema": "Repeticiones sin duplicar figuras",
+      "pregunta": "¿Predice el grupo central por sí solo?",
+      "estado": "Respuestas discordantes",
+      "hallazgo": "Los 600, 600.007 y 004.600 admiten respuestas distintas. No quedan ternas repetidas con asignación única estable en las dos matrices.",
+      "decision": "Mantener abierta la influencia de los vecinos.",
+      "fuentes": [
+        "repeticionVuelo.md",
+        "repeticionVuelo.js",
+        "repeticionVuelo.json"
+      ]
+    },
+    {
+      "id": "R121",
+      "fecha": "2026-12-23",
+      "tema": "La propuesta del ala",
+      "pregunta": "¿Acompaña rere a las figuras 527 y 737?",
+      "estado": "Solo Tahua",
+      "hallazgo": "Dos de tres casos admiten rere a un segmento de distancia. No aparecen los dos pares léxicos propuestos dentro de un mismo segmento.",
+      "decision": "No confirmar una regla productiva de lectura del ala.",
+      "fuentes": [
+        "alasVuelo.md",
+        "alasVuelo.js",
+        "alasVuelo.json"
+      ]
+    },
+    {
+      "id": "R122",
+      "fecha": "2026-12-23",
+      "tema": "Líneas completas sin alineación",
+      "pregunta": "¿Obliga 600 a decir rere en alguna parte de la línea?",
+      "estado": "Contraejemplos",
+      "hallazgo": "Ab1, Ab4, Ab6, Ca6 y Ca5 conservan 600 y manu sin rere. En Ev6 tampoco aparece rere.",
+      "decision": "Rechazar la obligación de pronunciar el verbo en esta muestra.",
+      "fuentes": [
+        "lineasVuelo.md",
+        "lineasVuelo.js",
+        "lineasVuelo.json"
+      ]
+    },
+    {
+      "id": "R123",
+      "fecha": "2026-12-23",
+      "tema": "Ave, acción y recitador",
+      "pregunta": "¿Qué añadir a las cuatro reconstrucciones sin voz?",
+      "estado": "Límite de la lectura",
+      "hallazgo": "600 respalda ave. La forma verbal depende del pasaje y no se ha aislado su origen escrito u oral.",
+      "decision": "Conservar el vuelo como dato de B y dejarlo sin restituir en G, K, H y R.",
+      "fuentes": [
+        "vuelo600.md"
+      ]
     }
   ]
 }

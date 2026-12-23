@@ -30,6 +30,12 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Después de R123
+
+- [R112–R123](../mamari/vuelo600.md) resuelven la prueba pendiente sobre 600. Se hicieron controles condicionados a *manu*, pares por línea, transferencia por pieza, búsqueda inversa desde 022 y 755, marcos orales, prueba del ala en 527 y 737 y líneas enteras. No repetir esos recuentos con otros nombres.
+- Conservar el fallo proporcional de Bv10 de [R117](../mamari/signosVuelo.md) y la posterior recuperación mediante seis anclas en [R118](../mamari/anclasBv10.md). La diferencia de segmentación de Br2 se explica en [R115](../mamari/marcoBr2.md).
+- Para avanzar hace falta una variable que estas matrices no conservan. Contrastar postura del ala y daños sobre calcos o fotografías identificados por posición, ocultando primero las palabras. Separar las piezas destinadas a evaluación. La variación entre dos recitadores independientes sigue sin poder medirse.
+
 ### Después de R111
 
 - [R101–R109](../mamari/planFormula059.md) cubren variantes a un cambio, límites gráficos, restauración de 077, clasificación abierta de palabras, ambos sentidos de búsqueda, eliminación de puestos y búsqueda conjunta de las dos grafías. No presentar la reubicación de estos pasajes como una predicción ciega.

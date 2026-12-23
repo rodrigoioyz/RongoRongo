@@ -111,3 +111,11 @@ for (const nombre of ['variantesFormula','limitesFormula','antes034','lexicoForm
   assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
 }
 console.log('R101–R111 · nueve resultados numéricos reproducidos')
+
+// R112 fija el plan y R123 resume las conclusiones.
+for (const nombre of ['avesVuelo','paresVuelo','marcoBr2','transferirVuelo','signosVuelo','anclasBv10','contrasteVuelo','repeticionVuelo','alasVuelo','lineasVuelo']) {
+  const archivo = 'mamari/' + nombre
+  const salida = require('node:child_process').execFileSync(process.execPath, [require.resolve('./' + archivo + '.js')])
+  assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
+}
+console.log('R112–R123 · diez resultados numéricos reproducidos')

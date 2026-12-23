@@ -2602,5 +2602,229 @@
     "version": null,
     "revision": "Mamari · R111",
     "ruta": "mamari/verboFormula.json"
+  },
+  {
+    "name": "planVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R112",
+    "ruta": "mamari/planVuelo.md"
+  },
+  {
+    "name": "avesVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R113",
+    "ruta": "mamari/avesVuelo.md"
+  },
+  {
+    "name": "avesVuelo.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R113",
+    "ruta": "mamari/avesVuelo.js"
+  },
+  {
+    "name": "avesVuelo.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R113",
+    "ruta": "mamari/avesVuelo.json"
+  },
+  {
+    "name": "paresVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R114",
+    "ruta": "mamari/paresVuelo.md"
+  },
+  {
+    "name": "paresVuelo.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R114",
+    "ruta": "mamari/paresVuelo.js"
+  },
+  {
+    "name": "paresVuelo.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R114",
+    "ruta": "mamari/paresVuelo.json"
+  },
+  {
+    "name": "marcoBr2.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R115",
+    "ruta": "mamari/marcoBr2.md"
+  },
+  {
+    "name": "marcoBr2.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R115",
+    "ruta": "mamari/marcoBr2.js"
+  },
+  {
+    "name": "marcoBr2.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R115",
+    "ruta": "mamari/marcoBr2.json"
+  },
+  {
+    "name": "transferirVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R116",
+    "ruta": "mamari/transferirVuelo.md"
+  },
+  {
+    "name": "transferirVuelo.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R116",
+    "ruta": "mamari/transferirVuelo.js"
+  },
+  {
+    "name": "transferirVuelo.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R116",
+    "ruta": "mamari/transferirVuelo.json"
+  },
+  {
+    "name": "signosVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R117",
+    "ruta": "mamari/signosVuelo.md"
+  },
+  {
+    "name": "signosVuelo.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R117",
+    "ruta": "mamari/signosVuelo.js"
+  },
+  {
+    "name": "signosVuelo.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R117",
+    "ruta": "mamari/signosVuelo.json"
+  },
+  {
+    "name": "anclasBv10.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R118",
+    "ruta": "mamari/anclasBv10.md"
+  },
+  {
+    "name": "anclasBv10.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R118",
+    "ruta": "mamari/anclasBv10.js"
+  },
+  {
+    "name": "anclasBv10.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R118",
+    "ruta": "mamari/anclasBv10.json"
+  },
+  {
+    "name": "contrasteVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R119",
+    "ruta": "mamari/contrasteVuelo.md"
+  },
+  {
+    "name": "contrasteVuelo.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R119",
+    "ruta": "mamari/contrasteVuelo.js"
+  },
+  {
+    "name": "contrasteVuelo.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R119",
+    "ruta": "mamari/contrasteVuelo.json"
+  },
+  {
+    "name": "repeticionVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R120",
+    "ruta": "mamari/repeticionVuelo.md"
+  },
+  {
+    "name": "repeticionVuelo.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R120",
+    "ruta": "mamari/repeticionVuelo.js"
+  },
+  {
+    "name": "repeticionVuelo.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R120",
+    "ruta": "mamari/repeticionVuelo.json"
+  },
+  {
+    "name": "alasVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R121",
+    "ruta": "mamari/alasVuelo.md"
+  },
+  {
+    "name": "alasVuelo.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R121",
+    "ruta": "mamari/alasVuelo.js"
+  },
+  {
+    "name": "alasVuelo.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R121",
+    "ruta": "mamari/alasVuelo.json"
+  },
+  {
+    "name": "lineasVuelo.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R122",
+    "ruta": "mamari/lineasVuelo.md"
+  },
+  {
+    "name": "lineasVuelo.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R122",
+    "ruta": "mamari/lineasVuelo.js"
+  },
+  {
+    "name": "lineasVuelo.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R122",
+    "ruta": "mamari/lineasVuelo.json"
+  },
+  {
+    "name": "vuelo600.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R123",
+    "ruta": "mamari/vuelo600.md"
   }
 ]

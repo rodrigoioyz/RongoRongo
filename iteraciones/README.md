@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 111 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 201 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 123 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 213 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -117,3 +117,15 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R109](hitos.md#r109) | Piezas sin recitación | ¿Qué posición ocupa la variante de K en conjunto? | Dependencia del contexto |
 | [R110](hitos.md#r110) | Cuatro reconstrucciones | ¿Qué se puede proponer para G, K, H y R? | Lectura temática |
 | [R111](hitos.md#r111) | El verbo alimentar | ¿Predice hagai la proximidad de 522 y 700? | Insuficiente |
+| [R112](hitos.md#r112) | El vuelo en la recitación | ¿Cómo separar la mención de un ave de la de volar? | Protocolo |
+| [R113](hitos.md#r113) | Menciones de ave y movimiento | ¿Cambia la frecuencia entre 600 simple y compuesto? | Asociación variable |
+| [R114](hitos.md#r114) | Comparar dentro de cada línea | ¿Se mantiene una ventaja de 600? | Sin ventaja general |
+| [R115](hitos.md#r115) | Las cuatro aves de Br2 | ¿Basta el comienzo 059f 600? | Alternancia local |
+| [R116](hitos.md#r116) | Transferir los acompañantes | ¿Se anticipa rere en una pieza retirada? | Cobertura escasa |
+| [R117](hitos.md#r117) | Partir del dibujo | ¿Qué cambia si no se exige manu? | Siete pasajes |
+| [R118](hitos.md#r118) | Seis anclas de Bv10 | ¿Se ubica la frase sin usar los índices del ave y del vuelo? | Recuperación retrospectiva |
+| [R119](hitos.md#r119) | Dos marcos de Mamari | ¿Qué hay entre dos inoino? | Variación oral |
+| [R120](hitos.md#r120) | Repeticiones sin duplicar figuras | ¿Predice el grupo central por sí solo? | Respuestas discordantes |
+| [R121](hitos.md#r121) | La propuesta del ala | ¿Acompaña rere a las figuras 527 y 737? | Solo Tahua |
+| [R122](hitos.md#r122) | Líneas completas sin alineación | ¿Obliga 600 a decir rere en alguna parte de la línea? | Contraejemplos |
+| [R123](hitos.md#r123) | Ave, acción y recitador | ¿Qué añadir a las cuatro reconstrucciones sin voz? | Límite de la lectura |

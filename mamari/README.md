@@ -2,6 +2,10 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R123 · El ave y el vuelo
+
+[Conclusión](vuelo600.md) · [Plan](planVuelo.md) · [Menciones de manu](avesVuelo.md) · [Pares por línea](paresVuelo.md) · [Br2](marcoBr2.md) · [Predicción por pieza](transferirVuelo.md) · [022 y 755](signosVuelo.md) · [Bv10](anclasBv10.md) · [Mamari](contrasteVuelo.md) · [Repeticiones](repeticionVuelo.md) · [527 y 737](alasVuelo.md) · [Líneas completas](lineasVuelo.md)
+
 ## R111 · El contenido de la serie 004 522 700 600 059
 
 [Las cuatro fichas](cuatroTablillas.md) separan la lectura temática de los verbos. [Plan](planFormula059.md) · [Variantes](variantesFormula.md) · [Límites](limitesFormula.md) · [Restitución](antes034.md) · [Vocabulario](lexicoFormula.md) · [Orden](posicionFormula.md) · [Búsqueda oral](busquedaFormula.md) · [Búsqueda por pieza](retornoFormula.md) · [Todas las piezas](conjuntoFormula.md) · [Alimentar](verboFormula.md)

@@ -1224,3 +1224,135 @@ Sin Bv12 ni Ev6 hay cero aciertos en nueve ventanas legibles de cuatro líneas. 
 **Decisión.** No restituir el verbo en las cuatro piezas.
 
 [verboFormula.md](../mamari/verboFormula.md) · [verboFormula.js](../mamari/verboFormula.js) · [verboFormula.json](../mamari/verboFormula.json)
+
+## R112
+
+**El vuelo en la recitación · ¿Cómo separar la mención de un ave de la de volar?**
+2026-12-23 · Protocolo
+
+Los controles anteriores ya asociaron 600 y 400 con manu. Se fija como resultado la presencia de rere entre las menciones del ave.
+
+**Decisión.** Apartar las seis líneas de la fórmula y conservar las dos segmentaciones.
+
+[planVuelo.md](../mamari/planVuelo.md)
+
+## R113
+
+**Menciones de ave y movimiento · ¿Cambia la frecuencia entre 600 simple y compuesto?**
+2026-12-23 · Asociación variable
+
+De 264 segmentos con manu, 85 incluyen rere. Con un grupo de margen cerca de 600, B da 15/20 y A 5/36.
+
+**Decisión.** Controlar la línea y la tablilla de procedencia.
+
+[avesVuelo.md](../mamari/avesVuelo.md) · [avesVuelo.js](../mamari/avesVuelo.js) · [avesVuelo.json](../mamari/avesVuelo.json)
+
+## R114
+
+**Comparar dentro de cada línea · ¿Se mantiene una ventaja de 600?**
+2026-12-23 · Sin ventaja general
+
+Al admitir un grupo vecino, siete líneas favorecen el 600 y diez el otro grupo en ambas matrices. Solo dos favorecen la unión frente a la forma simple.
+
+**Decisión.** Probar acompañantes concretos.
+
+[paresVuelo.md](../mamari/paresVuelo.md) · [paresVuelo.js](../mamari/paresVuelo.js) · [paresVuelo.json](../mamari/paresVuelo.json)
+
+## R115
+
+**Las cuatro aves de Br2 · ¿Basta el comienzo 059f 600?**
+2026-12-23 · Alternancia local
+
+Dos de cuatro repeticiones incluyen rere. La unión en el grupo siguiente distingue los dos casos solo en esta línea.
+
+**Decisión.** Descartar la unión posterior como regla general.
+
+[marcoBr2.md](../mamari/marcoBr2.md) · [marcoBr2.js](../mamari/marcoBr2.js) · [marcoBr2.json](../mamari/marcoBr2.json)
+
+## R116
+
+**Transferir los acompañantes · ¿Se anticipa rere en una pieza retirada?**
+2026-12-23 · Cobertura escasa
+
+Los acompañantes seleccionados en otras tablillas cubren de cero a cuatro casos. Los errores superan los de predecir ausencia con margen.
+
+**Decisión.** Invertir el criterio de selección para 022 y 755.
+
+[transferirVuelo.md](../mamari/transferirVuelo.md) · [transferirVuelo.js](../mamari/transferirVuelo.js) · [transferirVuelo.json](../mamari/transferirVuelo.json)
+
+## R117
+
+**Partir del dibujo · ¿Qué cambia si no se exige manu?**
+2026-12-23 · Siete pasajes
+
+La proximidad oral de manu y rere a 022 con 600 se cumple en dos de tres lugares. El 755 vecino tiene un fallo en Aa5 y otro dependiente de edición en Ca2.
+
+**Decisión.** Conservar el fallo en Bv10 e investigar anclas distintas.
+
+[signosVuelo.md](../mamari/signosVuelo.md) · [signosVuelo.js](../mamari/signosVuelo.js) · [signosVuelo.json](../mamari/signosVuelo.json)
+
+## R118
+
+**Seis anclas de Bv10 · ¿Se ubica la frase sin usar los índices del ave y del vuelo?**
+2026-12-23 · Recuperación retrospectiva
+
+Una secuencia de seis puestos con 002 y 022 y otra de inoino y hokohuki sitúan 022.600 en W17. Ambas secuencias son únicas en la muestra.
+
+**Decisión.** Distinguir una frase localizada de la lectura de sus componentes.
+
+[anclasBv10.md](../mamari/anclasBv10.md) · [anclasBv10.js](../mamari/anclasBv10.js) · [anclasBv10.json](../mamari/anclasBv10.json)
+
+## R119
+
+**Dos marcos de Mamari · ¿Qué hay entre dos inoino?**
+2026-12-23 · Variación oral
+
+Cb8 y Cb11 repiten cinco códigos y varía la cuarta expresión. En Bv10, 022.600 coincide con la frase del ave.
+
+**Decisión.** No equiparar 004 y 022 ni asignar por contraste todo el verbo a 600.
+
+[contrasteVuelo.md](../mamari/contrasteVuelo.md) · [contrasteVuelo.js](../mamari/contrasteVuelo.js) · [contrasteVuelo.json](../mamari/contrasteVuelo.json)
+
+## R120
+
+**Repeticiones sin duplicar figuras · ¿Predice el grupo central por sí solo?**
+2026-12-23 · Respuestas discordantes
+
+Los 600, 600.007 y 004.600 admiten respuestas distintas. No quedan ternas repetidas con asignación única estable en las dos matrices.
+
+**Decisión.** Mantener abierta la influencia de los vecinos.
+
+[repeticionVuelo.md](../mamari/repeticionVuelo.md) · [repeticionVuelo.js](../mamari/repeticionVuelo.js) · [repeticionVuelo.json](../mamari/repeticionVuelo.json)
+
+## R121
+
+**La propuesta del ala · ¿Acompaña rere a las figuras 527 y 737?**
+2026-12-23 · Solo Tahua
+
+Dos de tres casos admiten rere a un segmento de distancia. No aparecen los dos pares léxicos propuestos dentro de un mismo segmento.
+
+**Decisión.** No confirmar una regla productiva de lectura del ala.
+
+[alasVuelo.md](../mamari/alasVuelo.md) · [alasVuelo.js](../mamari/alasVuelo.js) · [alasVuelo.json](../mamari/alasVuelo.json)
+
+## R122
+
+**Líneas completas sin alineación · ¿Obliga 600 a decir rere en alguna parte de la línea?**
+2026-12-23 · Contraejemplos
+
+Ab1, Ab4, Ab6, Ca6 y Ca5 conservan 600 y manu sin rere. En Ev6 tampoco aparece rere.
+
+**Decisión.** Rechazar la obligación de pronunciar el verbo en esta muestra.
+
+[lineasVuelo.md](../mamari/lineasVuelo.md) · [lineasVuelo.js](../mamari/lineasVuelo.js) · [lineasVuelo.json](../mamari/lineasVuelo.json)
+
+## R123
+
+**Ave, acción y recitador · ¿Qué añadir a las cuatro reconstrucciones sin voz?**
+2026-12-23 · Límite de la lectura
+
+600 respalda ave. La forma verbal depende del pasaje y no se ha aislado su origen escrito u oral.
+
+**Decisión.** Conservar el vuelo como dato de B y dejarlo sin restituir en G, K, H y R.
+
+[vuelo600.md](../mamari/vuelo600.md)

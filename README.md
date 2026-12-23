@@ -12,14 +12,15 @@
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
 | [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 42 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 111 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 123 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 372 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 404 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
-## Diez puntos de entrada
+## Once puntos de entrada
 
+- [R112–R123 · ¿Está escrito el vuelo?](mamari/vuelo600.md) [Br2](mamari/marcoBr2.md) alterna cuatro menciones de ave. [Bv10](mamari/anclasBv10.md) permite ubicar una frase. En [cinco líneas](mamari/lineasVuelo.md) hay 600 y *manu* sin *rere*.
 - [R101–R111 · El ariki, el alimento y el ave](mamari/cuatroTablillas.md). Cuatro reconstrucciones en G, K, H y R. [La búsqueda conjunta](mamari/conjuntoFormula.md) recupera las dos grafías entre más de seis mil cadenas. [El verbo alimentar](mamari/verboFormula.md) sigue abierto.
 - [R089–R100 · Qué aportan 004 y 064](mamari/doble004.md). En [dos pasajes de siete posiciones](mamari/orden059.md) el primer 004 coincide con *ihe*. En el extremo con *toga* cambia la figura. La lectura del doble 004 falla en las tres líneas de control.
 - [R078–R088 · Las tres menciones de aves en Mamari](mamari/alternanciaCb4.md). Dos intervalos de Cb4 coinciden con *kua tu*. El [contraste con Cb2](mamari/contrasteCb2.md) limita esa lectura y la [prueba fuera de Mamari](mamari/prediceToga.md) distingue 064h del compuesto 004.064.
