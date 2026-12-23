@@ -8,17 +8,19 @@
 
 | Para consultar | Contenido |
 |---|---|
+| [Mamari glifo por glifo](mamari/README.md) | Línea Ca7 completa, 43 componentes y [contraste en otras tres tablillas](mamari/especificidad.md) |
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
-| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 34 referencias, fuentes por informe y procedencia de los datos |
+| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 36 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 46 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 55 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 204 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 228 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
-## Tres puntos de entrada
+## Cuatro puntos de entrada
 
+- [R047–R055 · La luna llena en Mamari](mamari/README.md). La lectura propuesta sitúa tres fórmulas entre series de noches. El contraste fuera de Mamari favorece tres asociaciones con la voz de Metoro. El signo 078 queda abierto.
 - [R010 · El Bastón de Santiago](iteraciones/hitos.md#r010). Una condición concreta permite anticipar 076 en 67 de 67 casos legibles de la concordancia.
 - [R019–R023 · Cuatro entradas de H y P](iteraciones/hitos.md#r019). Las repeticiones permiten emparejar los bloques. Sigue abierta la identidad de sus referentes.
 - [R043–R046 · Rei, viento y cierres](iteraciones/hitos.md#r043). Los casos positivos, los ceros compartidos y el margen entre segmentos cambian la interpretación.

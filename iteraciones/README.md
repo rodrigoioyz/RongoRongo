@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 46 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 136 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 55 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 145 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -52,3 +52,12 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R044](hitos.md#r044) | Rei | Qué cambia con el acompañante de 007 | Metoro |
 | [R045](hitos.md#r045) | Viento | Prueba fuera de Bv11 | Metoro |
 | [R046](hitos.md#r046) | Cierres | Er5, Hv6 y Pv8 tras tres grupos con 053 | Pendiente |
+| [R047](hitos.md#r047) | Mamari | ¿Cuántos estribillos se prevén en Ca7? | Protocolo |
+| [R048](hitos.md#r048) | Fórmula de Ca7 | ¿Se mantiene rima en su puesto? | No se cumple |
+| [R049](hitos.md#r049) | Tahua | ¿Predice el par oral los extremos 670 y 711? | No se cumple |
+| [R050](hitos.md#r050) | Orden oral | ¿Distingue moe el estribillo de Mamari? | Metoro |
+| [R051](hitos.md#r051) | Mamari Ca7 | ¿Qué comunica la línea completa? | Lectura condicional |
+| [R052](hitos.md#r052) | Candidatos de moe | ¿Se distingue 670 de 390, 041 y 378? | Cobertura insuficiente |
+| [R053](hitos.md#r053) | 670 en A, B y E | ¿Persiste la asociación sin duplicar palabras? | Metoro |
+| [R054](hitos.md#r054) | Cierre lunar | ¿Qué palabra distingue cada signo? | Metoro |
+| [R055](hitos.md#r055) | 078 | ¿Corresponde el hueco a rima? | Cobertura insuficiente |

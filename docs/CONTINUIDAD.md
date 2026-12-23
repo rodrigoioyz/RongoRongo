@@ -30,6 +30,10 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Revisar 078 en la madera y los calcos
+
+[R055](../mamari/rima.md) agota el contraste previsto con *rima* en A, B y E. Antes de ampliar el repertorio, cotejar la forma de 078 en Ab1, Ab7, Aa8 y Ca7. Conservar escala, orientación, forma de unión y procedencia de cada registro. Comprobar si la forma es comparable sin usar el recitado para clasificarla. No presentar las dos ediciones como testigos independientes.
+
 ### Distinguir 016 y 017
 
 Cruzar ambas grafías con ambas formas, koti y kotia, en una única tabla. Conservar por separado las segmentaciones posibles y documentar el contexto de Er2. El contraste específico con koti es lo que falta en la prueba de los cierres.

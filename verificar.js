@@ -36,7 +36,7 @@ for (const m of inv.filter(m=>m.ruta)){
     matrices++
   }
 }
-for(const f of ['README.md',...['docs','iteraciones','experimentos'].flatMap(d=>fs.readdirSync(d).filter(n=>n.endsWith('.md')).map(n=>d+'/'+n))]){
+for(const f of ['README.md',...['docs','iteraciones','experimentos','mamari'].flatMap(d=>fs.readdirSync(d).filter(n=>n.endsWith('.md')).map(n=>d+'/'+n))]){
   for(const [,url] of read(f).matchAll(/\]\(([^)\s]+)\)/g)){
     if(/^https?:/.test(url)) continue
     const [file,id]=url.split('#')
@@ -65,3 +65,5 @@ for(const m of informes){
   }
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
+
+require('./mamari/cotejo.js')

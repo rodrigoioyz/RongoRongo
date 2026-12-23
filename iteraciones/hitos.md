@@ -509,3 +509,102 @@ Con un máximo de uno a cuatro grupos intermedios, solo esas líneas cumplen el 
 **Decisión.** El control 0,80 corresponde a otra prueba de 5/11 sin E y con ±1. H y P comparten texto. La forma koti de Er2 se debe contrastar separadamente.
 
 [Viento_lluvia_y_oleaje.html](../informes/Viento_lluvia_y_oleaje.html) · [Viento_lluvia.js](../experimentos/Viento_lluvia.js) · `Rongorongo_transferencia.md`
+
+## R047
+
+**Mamari · ¿Cuántos estribillos se prevén en Ca7?**
+2026-12-22 · Protocolo
+
+Tres cierres comparten los mismos componentes. Solo dos conservan la unión completa en D1.
+
+**Decisión.** Fijar la prueba de ahi y rima seguidos por ika y separar la predicción de manu.
+
+[protocolo.md](../mamari/protocolo.md)
+
+## R048
+
+**Fórmula de Ca7 · ¿Se mantiene rima en su puesto?**
+2026-12-22 · No se cumple
+
+Solo el tercer cierre cumple la regla estricta. En el primero cambia la posición de rima y en el segundo falta.
+
+**Decisión.** Conservar el fallo y contrastar la pareja abreviada en Tahua. R052 corrige la cobertura suplementaria de D2 a 255 líneas.
+
+[resultado.md](../mamari/resultado.md) · [contraste.js](../mamari/contraste.js) · [resultado.json](../mamari/resultado.json)
+
+## R049
+
+**Tahua · ¿Predice el par oral los extremos 670 y 711?**
+2026-12-22 · No se cumple
+
+Ninguna de las tres líneas Aa3, Aa4 y Aa5 contiene 711 en las dos ediciones.
+
+**Decisión.** Descartar la regla general y comprobar si moe discrimina entre recitados.
+
+[tahua.md](../mamari/tahua.md) · [tahua.js](../mamari/tahua.js) · [tahua.json](../mamari/tahua.json)
+
+## R050
+
+**Orden oral · ¿Distingue moe el estribillo de Mamari?**
+2026-12-22 · Metoro
+
+La tríada moe, ahi e ika en tres segmentos sucesivos aparece en cinco de siete parejas de Ca6–8 y en cero de tres externas.
+
+**Decisión.** Delimitar tres retornos en Ca7 y registrar las dos omisiones en Ca8.
+
+[orden.md](../mamari/orden.md) · [orden.js](../mamari/orden.js) · [orden.json](../mamari/orden.json)
+
+## R051
+
+**Mamari Ca7 · ¿Qué comunica la línea completa?**
+2026-12-22 · Lectura condicional
+
+Se anotaron 43 componentes en 32 grupos de D1 y se cotejaron los 33 de D2. Los tres retornos separan una cuenta que parece atravesar el plenilunio.
+
+**Decisión.** Mantener las incertidumbres de 059f, 143 y 152 y distinguir la numeración de grupos de los 29 segmentos orales.
+
+[README.md](../mamari/README.md) · [cotejo.js](../mamari/cotejo.js)
+
+## R052
+
+**Candidatos de moe · ¿Se distingue 670 de 390, 041 y 378?**
+2026-12-22 · Cobertura insuficiente
+
+Fuera de Ca6–8 hay 24/49 y 22/48 coincidencias con 670. Faltan casos de 390 y 378.
+
+**Decisión.** Comprobar la reutilización de menciones y retirar toda C. Se corrige además la duplicación de 39 líneas suplementarias de D2 en R048.
+
+[moe.md](../mamari/moe.md) · [moe.js](../mamari/moe.js) · [moe.json](../mamari/moe.json)
+
+## R053
+
+**670 en A, B y E · ¿Persiste la asociación sin duplicar palabras?**
+2026-12-22 · Metoro
+
+Sin Mamari quedan 16 y 15 pares sobre 38 grupos en las dos ediciones, frente a medias de 7,15 y 7,32. La ventaja persiste por tablilla y sin Er7.
+
+**Decisión.** Contrastar otras dos palabras del estribillo y citar el antecedente de Barthel (1958, pp. 206–207).
+
+[pares.md](../mamari/pares.md) · [pares.js](../mamari/pares.js) · [pares.json](../mamari/pares.json)
+
+## R054
+
+**Cierre lunar · ¿Qué palabra distingue cada signo?**
+2026-12-22 · Metoro
+
+Entre las tres alternativas, 670 favorece moe, 008 favorece ahi y 711 favorece ika. En las dos ediciones, 16 de 20 grupos con 711 tienen cerca ika.
+
+**Decisión.** Conservar la distinción entre evocación y lectura. Falta saber qué aporta 078.
+
+[especificidad.md](../mamari/especificidad.md) · [especificidad.js](../mamari/especificidad.js) · [especificidad.json](../mamari/especificidad.json)
+
+## R055
+
+**078 · ¿Corresponde el hueco a rima?**
+2026-12-22 · Cobertura insuficiente
+
+Solo tres grupos fuera de C y con voz, todos en Tahua. Ab1 tiene una coincidencia y Ab7 y Aa8 ninguna.
+
+**Decisión.** Dejar 078 sin asignación y priorizar el cotejo material de los trazos.
+
+[rima.md](../mamari/rima.md) · [rima.js](../mamari/rima.js) · [rima.json](../mamari/rima.json)

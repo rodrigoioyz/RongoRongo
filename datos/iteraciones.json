@@ -1609,6 +1609,129 @@
         "Viento_lluvia.js",
         "Rongorongo_transferencia.md"
       ]
+    },
+    {
+      "id": "R047",
+      "fecha": "2026-12-22",
+      "tema": "Mamari",
+      "pregunta": "¿Cuántos estribillos se prevén en Ca7?",
+      "estado": "Protocolo",
+      "hallazgo": "Tres cierres comparten los mismos componentes. Solo dos conservan la unión completa en D1.",
+      "decision": "Fijar la prueba de ahi y rima seguidos por ika y separar la predicción de manu.",
+      "fuentes": [
+        "protocolo.md"
+      ]
+    },
+    {
+      "id": "R048",
+      "fecha": "2026-12-22",
+      "tema": "Fórmula de Ca7",
+      "pregunta": "¿Se mantiene rima en su puesto?",
+      "estado": "No se cumple",
+      "hallazgo": "Solo el tercer cierre cumple la regla estricta. En el primero cambia la posición de rima y en el segundo falta.",
+      "decision": "Conservar el fallo y contrastar la pareja abreviada en Tahua. R052 corrige la cobertura suplementaria de D2 a 255 líneas.",
+      "fuentes": [
+        "resultado.md",
+        "contraste.js",
+        "resultado.json"
+      ]
+    },
+    {
+      "id": "R049",
+      "fecha": "2026-12-22",
+      "tema": "Tahua",
+      "pregunta": "¿Predice el par oral los extremos 670 y 711?",
+      "estado": "No se cumple",
+      "hallazgo": "Ninguna de las tres líneas Aa3, Aa4 y Aa5 contiene 711 en las dos ediciones.",
+      "decision": "Descartar la regla general y comprobar si moe discrimina entre recitados.",
+      "fuentes": [
+        "tahua.md",
+        "tahua.js",
+        "tahua.json"
+      ]
+    },
+    {
+      "id": "R050",
+      "fecha": "2026-12-22",
+      "tema": "Orden oral",
+      "pregunta": "¿Distingue moe el estribillo de Mamari?",
+      "estado": "Metoro",
+      "hallazgo": "La tríada moe, ahi e ika en tres segmentos sucesivos aparece en cinco de siete parejas de Ca6–8 y en cero de tres externas.",
+      "decision": "Delimitar tres retornos en Ca7 y registrar las dos omisiones en Ca8.",
+      "fuentes": [
+        "orden.md",
+        "orden.js",
+        "orden.json"
+      ]
+    },
+    {
+      "id": "R051",
+      "fecha": "2026-12-22",
+      "tema": "Mamari Ca7",
+      "pregunta": "¿Qué comunica la línea completa?",
+      "estado": "Lectura condicional",
+      "hallazgo": "Se anotaron 43 componentes en 32 grupos de D1 y se cotejaron los 33 de D2. Los tres retornos separan una cuenta que parece atravesar el plenilunio.",
+      "decision": "Mantener las incertidumbres de 059f, 143 y 152 y distinguir la numeración de grupos de los 29 segmentos orales.",
+      "fuentes": [
+        "README.md",
+        "cotejo.js"
+      ]
+    },
+    {
+      "id": "R052",
+      "fecha": "2026-12-22",
+      "tema": "Candidatos de moe",
+      "pregunta": "¿Se distingue 670 de 390, 041 y 378?",
+      "estado": "Cobertura insuficiente",
+      "hallazgo": "Fuera de Ca6–8 hay 24/49 y 22/48 coincidencias con 670. Faltan casos de 390 y 378.",
+      "decision": "Comprobar la reutilización de menciones y retirar toda C. Se corrige además la duplicación de 39 líneas suplementarias de D2 en R048.",
+      "fuentes": [
+        "moe.md",
+        "moe.js",
+        "moe.json"
+      ]
+    },
+    {
+      "id": "R053",
+      "fecha": "2026-12-22",
+      "tema": "670 en A, B y E",
+      "pregunta": "¿Persiste la asociación sin duplicar palabras?",
+      "estado": "Metoro",
+      "hallazgo": "Sin Mamari quedan 16 y 15 pares sobre 38 grupos en las dos ediciones, frente a medias de 7,15 y 7,32. La ventaja persiste por tablilla y sin Er7.",
+      "decision": "Contrastar otras dos palabras del estribillo y citar el antecedente de Barthel (1958, pp. 206–207).",
+      "fuentes": [
+        "pares.md",
+        "pares.js",
+        "pares.json"
+      ]
+    },
+    {
+      "id": "R054",
+      "fecha": "2026-12-22",
+      "tema": "Cierre lunar",
+      "pregunta": "¿Qué palabra distingue cada signo?",
+      "estado": "Metoro",
+      "hallazgo": "Entre las tres alternativas, 670 favorece moe, 008 favorece ahi y 711 favorece ika. En las dos ediciones, 16 de 20 grupos con 711 tienen cerca ika.",
+      "decision": "Conservar la distinción entre evocación y lectura. Falta saber qué aporta 078.",
+      "fuentes": [
+        "especificidad.md",
+        "especificidad.js",
+        "especificidad.json"
+      ]
+    },
+    {
+      "id": "R055",
+      "fecha": "2026-12-22",
+      "tema": "078",
+      "pregunta": "¿Corresponde el hueco a rima?",
+      "estado": "Cobertura insuficiente",
+      "hallazgo": "Solo tres grupos fuera de C y con voz, todos en Tahua. Ab1 tiene una coincidencia y Ab7 y Aa8 ninguna.",
+      "decision": "Dejar 078 sin asignación y priorizar el cotejo material de los trazos.",
+      "fuentes": [
+        "rima.md",
+        "rima.js",
+        "rima.json"
+      ]
     }
   ]
 }

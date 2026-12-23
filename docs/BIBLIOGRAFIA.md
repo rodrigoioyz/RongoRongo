@@ -49,6 +49,8 @@ Guy, J. B. M. (1999). Peut-on se fonder sur le témoignage de Métoro pour déch
 
 Horley, P. (2009). Rongorongo script: Carving techniques and scribal corrections. *Journal de la Société des Océanistes, 129*, 249–261. https://doi.org/10.4000/jso.5813
 
+Horley, P. (2011). Lunar calendar in rongorongo texts and rock art of Easter Island. *Journal de la Société des Océanistes, 132*, 17–38. https://doi.org/10.4000/jso.6314
+
 Horley, P. (2012). Name lists connected with the birdman cult of Easter Island in the field notes of Katherine Routledge. *Rapa Nui Journal, 26*(2), 55–74. https://hdl.handle.net/10524/64987
 
 Horley, P. (2013). The large rongorongo tablet from the collections of the Smithsonian Institution, Washington, D.C. *Rapa Nui Journal, 27*(1), 37–61.
@@ -74,6 +76,8 @@ Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 197
 Rongorongo Research Platform. (s. f.). *About*. Recuperado el 22 de diciembre de 2026, de https://rongorongo.top/about
 
 Scheuermann, W. (2023). *Untersuchung zu Metoros Beschreibung der Rongorongo-Glyphen* (Versión 4-3.3). Forschungskontor. https://forschungskontor.hier-im-netz.de/4-Metoros%20Beschreibung%20der%20Rongorongo-Zeichen%20V4-3.3.pdf
+
+Scheuermann, W. (2024). *Alt-Rapanui* (Versión 8-1.4). Forschungskontor. https://forschungskontor.hier-im-netz.de/8-Alt-Rapanui%20V8-1.4.pdf
 
 Spaelti, P. (s. f.). *Rongorongo* [Archivo digital de inscripciones, paralelos y recursos léxicos]. Kohau Motu. Recuperado el 22 de diciembre de 2026, de https://kohaumotu.org/Rongorongo/
 
@@ -114,6 +118,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R043 · Mau y rei](../informes/Mau_y_Rei.html) | Barthel, 1958; Spaelti, s. f. |
 | [R044 · Rei](../informes/Rei_y_sus_acompanantes.html) | Barthel, 1958; Englert, 1993; Kieviet, 2017; Melka & Altmann, 2014; Ministerio de Educación de Chile, s. f.; Rapa Nui artist, siglo XIX; Spaelti, s. f. |
 | [R045 · Viento](../informes/Viento_lluvia_y_oleaje.html) | Barthel, 1958; Englert, 1993; Rongorongo Research Platform, s. f.; Spaelti, s. f. |
+| [R047–R055 · Mamari](../mamari/README.md) | Barthel, 1958, pp. 61, 206–207; Gregorio de Souza, 2023; Guy, 1990; Horley, 2009, fig. 3; Horley, 2011; Scheuermann, 2024, XXII; Valério, 2024, tablas 10.1 y 10.2. |
 
 ## Ediciones digitales y pasajes
 
@@ -131,5 +136,6 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 - **V26–V90.** La reconstrucción combina el inventario, los informes específicos V52 y V54, *Auditoría de las 90 iteraciones del proyecto Rongorongo* y *Metaanálisis de la evidencia acumulada*. Las conclusiones conjuntas permanecen identificadas en la [bitácora](../iteraciones/historico.md).
 - **R001–R020.** Los títulos de las fuentes históricas figuran al pie de cada ficha. Para R004 y R005 se empleó el mismo informe de transferencia. R007 corrige el índice antiguo.
 - **R021–R046.** Los [programas y los informes](../experimentos/README.md) se incluyen en el repositorio. R046 combina el material de R045 con antecedentes del informe de transferencia.
+- **R047–R055.** Los [análisis de Mamari](../mamari/README.md) reutilizan las matrices de R045 y los resultados históricos de R006. Las listas de Thomson, Métraux y Englert se comparan en Valério (2024, tabla 10.1). El recitado se coteja con Scheuermann (2024, XXII).
 
 El [inventario](../datos/inventario.json) indica el alcance de revisión del registro original y la ruta de las copias incluidas. Una ruta nula significa que solo se cita el archivo. Los enlaces externos identifican fuentes y ediciones y pueden cambiar de disponibilidad. Las conclusiones de esta investigación son responsabilidad del proyecto.

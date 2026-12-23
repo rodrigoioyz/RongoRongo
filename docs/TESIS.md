@@ -27,6 +27,7 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R019–R046 | ¿Qué reglas sobreviven al cambio de contexto? | El orden de H/P se puede reconstruir. Los contraejemplos limitan las lecturas generales de 209, 076 y 093. Las hipótesis sobre 007, 016 y 017 requieren controles diferentes. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
+| R047–R055 | ¿Qué comunica una línea completa de Mamari? | El orden lunar es reconstruible de manera condicional. Tres asociaciones con el recitado se sostienen fuera de la pieza. |
 
 ## 3. Material y método
 
@@ -59,6 +60,12 @@ Los numerales y las variantes en textos paralelos tienen antecedentes en Davlets
 En [R024](../iteraciones/hitos.md#r024), 209 ocupa el centro en 6 de 31 contextos simétricos. Al retirar las series conocidas quedan 0 de 24. En [R025](../iteraciones/hitos.md#r025), el predictor por anatomía acierta 4/13 y 3/13 frente a referencias constantes de 9/13 y 10/13. En [R031](../iteraciones/hitos.md#r031), la distinción de 009a evita una aparente omisión de 005. El efecto lingüístico del trazo permanece abierto.
 
 Un pectoral conservado en The Metropolitan Museum of Art permite comparar la forma del objeto (Rapa Nui artist, siglo XIX). La relación con la recitación se mide por separado. En [R043–R044](../iteraciones/hitos.md#r043), el número de grupos con 007 coincide con los segmentos con *rei* en 75/83 líneas. De ellas, 43 carecen de ambos. Al limitar la comparación a las 36 líneas con 007 hay 32 aciertos. Conservar el conteo no implica conocer el significado de cada acompañante.
+
+### El pasaje lunar de Mamari
+
+[Ca7 anotada](../mamari/README.md) permite separar la reconstrucción de una serie, la evocación de una imagen y el nombre de una noche. En particular, 152 admite una interpretación como plenilunio en la secuencia. Metoro alude a una persona en un recinto. No pronuncia aquí el nombre Motohi. La identificación del calendario y las propuestas de nombres proceden de trabajos anteriores (Barthel, 1958; Guy, 1990; Horley, 2011; Valério, 2024).
+
+El [contraste R054](../mamari/especificidad.md) retira toda Mamari. En 55 líneas de otras tres tablillas, 670, 008 y 711 se asocian respectivamente con *moe*, *ahi* e *ika* más que con las otras dos alternativas, descontando la media de un control circular. En 16 de 20 grupos con 711 se localiza *ika* en ambas ediciones. La [prueba de 078](../mamari/rima.md) queda sin resolver. El método selecciona entre tres palabras conocidas, con ventanas aproximadas y un único recitador. No permite reconstruir la sintaxis de la fórmula.
 
 ## 5. Tres modelos de escritura
 

@@ -1426,5 +1426,173 @@
     "version": null,
     "revision": "Inventario",
     "ruta": "experimentos/Viento_lluvia.js"
+  },
+  {
+    "name": "protocolo.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R047",
+    "ruta": "mamari/protocolo.md"
+  },
+  {
+    "name": "resultado.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R048",
+    "ruta": "mamari/resultado.md"
+  },
+  {
+    "name": "contraste.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R048",
+    "ruta": "mamari/contraste.js"
+  },
+  {
+    "name": "resultado.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R048",
+    "ruta": "mamari/resultado.json"
+  },
+  {
+    "name": "tahua.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R049",
+    "ruta": "mamari/tahua.md"
+  },
+  {
+    "name": "tahua.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R049",
+    "ruta": "mamari/tahua.js"
+  },
+  {
+    "name": "tahua.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R049",
+    "ruta": "mamari/tahua.json"
+  },
+  {
+    "name": "orden.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R050",
+    "ruta": "mamari/orden.md"
+  },
+  {
+    "name": "orden.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R050",
+    "ruta": "mamari/orden.js"
+  },
+  {
+    "name": "orden.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R050",
+    "ruta": "mamari/orden.json"
+  },
+  {
+    "name": "README.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R051",
+    "ruta": "mamari/README.md"
+  },
+  {
+    "name": "cotejo.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R051",
+    "ruta": "mamari/cotejo.js"
+  },
+  {
+    "name": "moe.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R052",
+    "ruta": "mamari/moe.md"
+  },
+  {
+    "name": "moe.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R052",
+    "ruta": "mamari/moe.js"
+  },
+  {
+    "name": "moe.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R052",
+    "ruta": "mamari/moe.json"
+  },
+  {
+    "name": "pares.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R053",
+    "ruta": "mamari/pares.md"
+  },
+  {
+    "name": "pares.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R053",
+    "ruta": "mamari/pares.js"
+  },
+  {
+    "name": "pares.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R053",
+    "ruta": "mamari/pares.json"
+  },
+  {
+    "name": "especificidad.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R054",
+    "ruta": "mamari/especificidad.md"
+  },
+  {
+    "name": "especificidad.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R054",
+    "ruta": "mamari/especificidad.js"
+  },
+  {
+    "name": "especificidad.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R054",
+    "ruta": "mamari/especificidad.json"
+  },
+  {
+    "name": "rima.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R055",
+    "ruta": "mamari/rima.md"
+  },
+  {
+    "name": "rima.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R055",
+    "ruta": "mamari/rima.js"
+  },
+  {
+    "name": "rima.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R055",
+    "ruta": "mamari/rima.json"
   }
 ]
