@@ -1,0 +1,321 @@
+[
+  {
+    "entries": [
+      {
+        "id": "Br7",
+        "G": 21,
+        "group": [
+          11
+        ],
+        "W": 24,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [],
+        "exact": false
+      },
+      {
+        "id": "Bv5",
+        "G": 10,
+        "group": [
+          11,
+          6
+        ],
+        "W": 12,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [
+          [
+            12,
+            [
+              20,
+              21,
+              3,
+              283,
+              5,
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": true
+      },
+      {
+        "id": "Bv5",
+        "G": 38,
+        "group": [
+          11
+        ],
+        "W": 47,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [
+          [
+            48,
+            [
+              5,
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": false
+      },
+      {
+        "id": "Bv6",
+        "G": 23,
+        "group": [
+          11,
+          209
+        ],
+        "W": 27,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [
+          [
+            26,
+            [
+              5,
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": false
+      },
+      {
+        "id": "Cb6",
+        "G": 32,
+        "group": [
+          11
+        ],
+        "W": 29,
+        "edge": true,
+        "near": [
+          381
+        ],
+        "alternatives": [
+          [
+            31,
+            [
+              381
+            ]
+          ]
+        ],
+        "matches": [
+          [
+            29,
+            [
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": true
+      },
+      {
+        "id": "Ca9",
+        "G": 16,
+        "group": [
+          6,
+          11
+        ],
+        "W": 15,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [
+          [
+            15,
+            [
+              7,
+              70,
+              5,
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": true
+      }
+    ],
+    "sets": [
+      {
+        "omit": "Bv5",
+        "n": 3,
+        "exact": 1,
+        "hits": 2,
+        "lines": [
+          "Bv6",
+          "Ca9"
+        ]
+      },
+      {
+        "omit": "Bv6",
+        "n": 4,
+        "exact": 2,
+        "hits": 3,
+        "lines": [
+          "Bv5",
+          "Ca9"
+        ]
+      }
+    ]
+  },
+  {
+    "entries": [
+      {
+        "id": "Bv5",
+        "G": 10,
+        "group": [
+          11,
+          6
+        ],
+        "W": 12,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [
+          [
+            12,
+            [
+              20,
+              21,
+              3,
+              283,
+              5,
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": true
+      },
+      {
+        "id": "Bv5",
+        "G": 38,
+        "group": [
+          11
+        ],
+        "W": 47,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [
+          [
+            48,
+            [
+              5,
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": false
+      },
+      {
+        "id": "Bv6",
+        "G": 23,
+        "group": [
+          11,
+          209
+        ],
+        "W": 27,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [
+          [
+            26,
+            [
+              5,
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": false
+      },
+      {
+        "id": "Cb6",
+        "G": 31,
+        "group": [
+          11
+        ],
+        "W": 29,
+        "edge": true,
+        "near": [
+          381
+        ],
+        "alternatives": [
+          [
+            30,
+            [
+              381
+            ]
+          ]
+        ],
+        "matches": [
+          [
+            29,
+            [
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": true
+      },
+      {
+        "id": "Ca9",
+        "G": 16,
+        "group": [
+          6,
+          11
+        ],
+        "W": 15,
+        "edge": false,
+        "near": [],
+        "alternatives": [],
+        "matches": [
+          [
+            15,
+            [
+              7,
+              70,
+              5,
+              3,
+              6
+            ]
+          ]
+        ],
+        "exact": true
+      }
+    ],
+    "sets": [
+      {
+        "omit": "Bv5",
+        "n": 2,
+        "exact": 1,
+        "hits": 2,
+        "lines": [
+          "Bv6",
+          "Ca9"
+        ]
+      },
+      {
+        "omit": "Bv6",
+        "n": 3,
+        "exact": 2,
+        "hits": 3,
+        "lines": [
+          "Bv5",
+          "Ca9"
+        ]
+      }
+    ]
+  }
+]
