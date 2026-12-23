@@ -46,7 +46,7 @@ Es la única pieza de las cuatro que cambia el cuarto signo. El entorno de G y K
 
 [Hv12](https://kohaumotu.org/rongorongo_org/translit/h.html) · Hb12 en D2 · componentes 46–50
 
-**004 522y 700 600 059f** → 220.004.064 220.132 144f
+**004 522y 700 600 059f** → 220.004.064a 220.132 144f
 
 Lectura de trabajo — [*ihe*] · ariki · pescado o alimento · ave · [*haú … hia*].
 
@@ -71,6 +71,6 @@ El [índice de Barthel (1958, p. 137)](https://kohaumotu.org/Rongorongo/Barthel/
 
 La búsqueda fue retrospectiva y se conocían las respuestas al diseñarla. Las coincidencias localizan una fórmula. No deciden si se trata de una lista, una narración o una indicación ritual. Tampoco permiten calcular qué proporción de la frase estaba escrita. Las letras de variante se cotejaron con ediciones digitales e índices, sin examen directo de la madera.
 
-## Próxima diferencia comprobable
+## Prueba posterior sobre el verbo
 
-El detalle pendiente es si la noción de alimentar se puede predecir sin usar los términos de W20 de B. R041 ya enumeró los segmentos con *hagai*. La siguiente prueba debe comparar, sin usar ninguno de esos segmentos para seleccionar controles, pasajes con 522 y 700 frente a otros con solo uno de los dos, igualando longitud y pieza. Si faltan pares comparables o el resultado depende de una sola línea, conservar la lectura temática y dejar el verbo abierto.
+[R111](verboFormula.md) comparó pasajes con 522 y 700 frente a otros con solo uno de los dos, igualando longitud y pieza. Al excluir Bv12 y Ev6, el único ejemplo favorable dependió de admitir un hueco en Aa6. Se conserva la lectura temática y queda abierta la presencia del verbo en G, K, H y R.
