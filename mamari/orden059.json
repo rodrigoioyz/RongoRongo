@@ -1,0 +1,228 @@
+{
+  "checks": [
+    {
+      "i": 1,
+      "id": "Ev6",
+      "label": "Ev6",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "i": 1,
+      "id": "Bv12",
+      "label": "Bv12",
+      "forward": true,
+      "reverse": false
+    },
+    {
+      "i": 2,
+      "id": "Ev6",
+      "label": "Eb6",
+      "forward": false,
+      "reverse": true
+    },
+    {
+      "i": 2,
+      "id": "Bv12",
+      "label": "Bb12",
+      "forward": true,
+      "reverse": false
+    }
+  ],
+  "hits": [
+    {
+      "id": "Bv12",
+      "step": 1,
+      "anchor": 19,
+      "projected": [
+        {
+          "segment": 18,
+          "words": [
+            5,
+            36,
+            95
+          ]
+        },
+        {
+          "segment": 19,
+          "words": [
+            0,
+            278,
+            2,
+            3,
+            48
+          ]
+        },
+        {
+          "segment": 20,
+          "words": [
+            33,
+            3,
+            169,
+            239,
+            20,
+            13,
+            3,
+            48
+          ]
+        },
+        {
+          "segment": 21,
+          "words": [
+            0,
+            39,
+            3,
+            40
+          ]
+        },
+        {
+          "segment": 22,
+          "words": [
+            20,
+            21,
+            55,
+            131,
+            227,
+            72
+          ]
+        },
+        {
+          "segment": 23,
+          "words": [
+            0,
+            39,
+            30
+          ]
+        },
+        {
+          "segment": 24,
+          "words": [
+            5,
+            3,
+            93,
+            53
+          ]
+        }
+      ],
+      "ihe": true,
+      "toga": true
+    },
+    {
+      "id": "Ev6",
+      "step": -1,
+      "anchor": 34,
+      "projected": [
+        {
+          "segment": 35,
+          "words": [
+            36,
+            95
+          ]
+        },
+        {
+          "segment": 34,
+          "words": [
+            3,
+            48
+          ]
+        },
+        {
+          "segment": 33,
+          "words": [
+            3,
+            42
+          ]
+        },
+        {
+          "segment": 32,
+          "words": [
+            3,
+            40
+          ]
+        },
+        {
+          "segment": 31,
+          "words": [
+            55,
+            72
+          ]
+        },
+        {
+          "segment": 30,
+          "words": [
+            3,
+            28
+          ]
+        },
+        {
+          "segment": 29,
+          "words": [
+            278,
+            2,
+            3,
+            93
+          ]
+        }
+      ],
+      "ihe": true,
+      "toga": true
+    }
+  ],
+  "loose": [
+    {
+      "id": "Bv12",
+      "step": 1,
+      "anchor": 19
+    },
+    {
+      "id": "Ab1",
+      "step": -1,
+      "anchor": 25
+    },
+    {
+      "id": "Ab7",
+      "step": -1,
+      "anchor": 79
+    },
+    {
+      "id": "Ab8",
+      "step": 1,
+      "anchor": 62
+    },
+    {
+      "id": "Aa4",
+      "step": -1,
+      "anchor": 6
+    },
+    {
+      "id": "Aa7",
+      "step": -1,
+      "anchor": 17
+    },
+    {
+      "id": "Cb5",
+      "step": -1,
+      "anchor": 13
+    },
+    {
+      "id": "Cb11",
+      "step": -1,
+      "anchor": 15
+    },
+    {
+      "id": "Er7",
+      "step": -1,
+      "anchor": 31
+    },
+    {
+      "id": "Ev4",
+      "step": -1,
+      "anchor": 12
+    },
+    {
+      "id": "Ev6",
+      "step": -1,
+      "anchor": 34
+    }
+  ]
+}
