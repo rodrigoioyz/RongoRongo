@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 55 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 145 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 60 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 150 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -61,3 +61,8 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R053](hitos.md#r053) | 670 en A, B y E | ¿Persiste la asociación sin duplicar palabras? | Metoro |
 | [R054](hitos.md#r054) | Cierre lunar | ¿Qué palabra distingue cada signo? | Metoro |
 | [R055](hitos.md#r055) | 078 | ¿Corresponde el hueco a rima? | Cobertura insuficiente |
+| [R056](hitos.md#r056) | Cotejo de 078 | ¿Requiere 008 y 711 como vecinos? | Protocolo |
+| [R057](hitos.md#r057) | Vecinos de 078 | ¿Es un enlace obligatorio? | Distribución |
+| [R058](hitos.md#r058) | Tahua y Mamari | ¿Qué cambia al comparar los dibujos? | Cotejo |
+| [R059](hitos.md#r059) | 077 y 078 | ¿Se conserva la alternancia fuera de A? | Predicción fallida |
+| [R060](hitos.md#r060) | Canto de Mamari | ¿Dónde cambia la orientación al incluir el cierre del canto? | Análisis de sensibilidad |

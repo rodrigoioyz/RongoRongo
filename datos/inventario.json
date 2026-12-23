@@ -1594,5 +1594,82 @@
     "version": null,
     "revision": "Mamari · R055",
     "ruta": "mamari/rima.json"
+  },
+  {
+    "name": "protocolo078.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R056",
+    "ruta": "mamari/protocolo078.md"
+  },
+  {
+    "name": "vecinos078.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R057",
+    "ruta": "mamari/vecinos078.md"
+  },
+  {
+    "name": "vecinos078.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R057",
+    "ruta": "mamari/vecinos078.js"
+  },
+  {
+    "name": "vecinos078.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R057",
+    "ruta": "mamari/vecinos078.json"
+  },
+  {
+    "name": "calcos078.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R058",
+    "ruta": "mamari/calcos078.md"
+  },
+  {
+    "name": "alternancia.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R059",
+    "ruta": "mamari/alternancia.md"
+  },
+  {
+    "name": "alternancia.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R059",
+    "ruta": "mamari/alternancia.js"
+  },
+  {
+    "name": "alternancia.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R059",
+    "ruta": "mamari/alternancia.json"
+  },
+  {
+    "name": "canto.md",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R060",
+    "ruta": "mamari/canto.md"
+  },
+  {
+    "name": "canto.js",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R060",
+    "ruta": "mamari/canto.js"
+  },
+  {
+    "name": "canto.json",
+    "fecha": "2026-12-22",
+    "version": null,
+    "revision": "Mamari · R060",
+    "ruta": "mamari/canto.json"
   }
 ]

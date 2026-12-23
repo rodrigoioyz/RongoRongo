@@ -608,3 +608,58 @@ Solo tres grupos fuera de C y con voz, todos en Tahua. Ab1 tiene una coincidenci
 **Decisión.** Dejar 078 sin asignación y priorizar el cotejo material de los trazos.
 
 [rima.md](../mamari/rima.md) · [rima.js](../mamari/rima.js) · [rima.json](../mamari/rima.json)
+
+## R056
+
+**Cotejo de 078 · ¿Requiere 008 y 711 como vecinos?**
+2026-12-22 · Protocolo
+
+Se separaron la posición en el inventario, la unión en el dibujo y el posible valor de la curva.
+
+**Decisión.** No recurrir al recitado para clasificar los trazos. Conservar lagunas y separar ediciones.
+
+[protocolo078.md](../mamari/protocolo078.md)
+
+## R057
+
+**Vecinos de 078 · ¿Es un enlace obligatorio?**
+2026-12-22 · Distribución
+
+Los siete casos del calendario en las matrices tienen 008 y 711 a los lados. De 32 casos externos por edición, 30 tienen otros dos vecinos legibles.
+
+**Decisión.** Descartar la necesidad universal. Las matrices omiten el cierre del canto analizado en R060.
+
+[vecinos078.md](../mamari/vecinos078.md) · [vecinos078.js](../mamari/vecinos078.js) · [vecinos078.json](../mamari/vecinos078.json)
+
+## R058
+
+**Tahua y Mamari · ¿Qué cambia al comparar los dibujos?**
+2026-12-22 · Cotejo
+
+La curva sigue presente al cambiar la orientación del pez en Ca7. En Tahua, 004.077 de Aa5 ocupa un lugar paralelo a 004.078 de Ab7.
+
+**Decisión.** Distinguir el apéndice de la inversión de 711. Contrastar la codificación de Bv11 y Ev8.
+
+[calcos078.md](../mamari/calcos078.md)
+
+## R059
+
+**077 y 078 · ¿Se conserva la alternancia fuera de A?**
+2026-12-22 · Predicción fallida
+
+En Bv11 se registra 079.275. En Ev8 aparece 077 en otro compuesto. No hay sustituciones bajo el criterio de cinco vecinos fuera de Tahua.
+
+**Decisión.** Conservar los códigos por separado. La ausencia literal de 078 no descarta otra clasificación de la curva.
+
+[alternancia.md](../mamari/alternancia.md) · [alternancia.js](../mamari/alternancia.js) · [alternancia.json](../mamari/alternancia.json)
+
+## R060
+
+**Canto de Mamari · ¿Dónde cambia la orientación al incluir el cierre del canto?**
+2026-12-22 · Análisis de sensibilidad
+
+Con la excepción documentada por Horley, el mejor de nueve cortes queda tras IV con 7/8 orientaciones concordantes. Sin el canto da 7/7.
+
+**Decisión.** Acotar la transición a Ca7 G21–24 en D1. La observación no resuelve si el nombre Motohi corresponde a 143 o a 152.
+
+[canto.md](../mamari/canto.md) · [canto.js](../mamari/canto.js) · [canto.json](../mamari/canto.json)

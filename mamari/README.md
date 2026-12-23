@@ -2,6 +2,12 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R060
+
+**Actualización sobre 078 y 711.** El orden 008 · 078 · 711 de los siete cierres de las matrices tiene una excepción física en el canto descrito por Horley (2009, 2011). Allí la curva sigue al pez. Al incorporar el octavo cierre, la orientación del pez concuerda en siete de ocho casos con una transición en G21–24 de Ca7. La curva puede aparecer también sin estrella ni pez. Su lectura sigue abierta.
+
+[R056 · Protocolo](protocolo078.md) · [R057 · Vecinos](vecinos078.md) · [R058 · Dibujos](calcos078.md) · [R059 · Variantes](alternancia.md) · [R060 · Ocho cierres](canto.md)
+
 ## R051
 
 **Qué parece comunicar Ca7.** La línea ordena noches de una lunación. Permite situar la transición de una serie de seis noches al plenilunio y el inicio de otra serie. La hipótesis calendárica y varias identificaciones tienen antecedentes en Barthel (1958), Guy (1990), Horley (2011) y Valério (2024). El aporte aquí es cotejar todos los componentes con los tres retornos del recitado, incluidos sus desacuerdos.

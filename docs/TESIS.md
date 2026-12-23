@@ -28,6 +28,7 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 | R047–R055 | ¿Qué comunica una línea completa de Mamari? | El orden lunar es reconstruible de manera condicional. Tres asociaciones con el recitado se sostienen fuera de la pieza. |
+| R056–R060 | ¿Qué identifica la transición en Mamari? | La orientación del pez cambia entre los cierres IV y V. Una incisión en el canto contradice la regla estricta. |
 
 ## 3. Material y método
 
@@ -66,6 +67,12 @@ Un pectoral conservado en The Metropolitan Museum of Art permite comparar la for
 [Ca7 anotada](../mamari/README.md) permite separar la reconstrucción de una serie, la evocación de una imagen y el nombre de una noche. En particular, 152 admite una interpretación como plenilunio en la secuencia. Metoro alude a una persona en un recinto. No pronuncia aquí el nombre Motohi. La identificación del calendario y las propuestas de nombres proceden de trabajos anteriores (Barthel, 1958; Guy, 1990; Horley, 2011; Valério, 2024).
 
 El [contraste R054](../mamari/especificidad.md) retira toda Mamari. En 55 líneas de otras tres tablillas, 670, 008 y 711 se asocian respectivamente con *moe*, *ahi* e *ika* más que con las otras dos alternativas, descontando la media de un control circular. En 16 de 20 grupos con 711 se localiza *ika* en ambas ediciones. La [prueba de 078](../mamari/rima.md) queda sin resolver. El método selecciona entre tres palabras conocidas, con ventanas aproximadas y un único recitador. No permite reconstruir la sintaxis de la fórmula.
+
+### La excepción en el canto de Mamari
+
+El [cotejo de 078](../mamari/calcos078.md) separa tres rasgos que se confunden al normalizar el texto. La curva se mantiene en los tres cierres de Ca7, la unión a la estrella varía y el pez cambia de orientación. Los contraejemplos de Tahua y Cb11 impiden definir el código 078 como enlace exclusivo de 008 y 711. La identificación de los compuestos de Bv11 y Ev8 en Valério (2024, fig. 10.8) no coincide literalmente con las matrices. No se fusionan 077, 078 y 079.
+
+Horley (2009, 2011) documenta un cierre con posición de la curva y dirección del pez excepcionales. Al incorporarlo, [R060](../mamari/canto.md) obtiene un máximo único de siete concordancias sobre ocho tras el cierre IV. La localización coincide con el intervalo G21–24 de Ca7 en D1. Este resultado acota una transición de la serie. No selecciona el nombre de una noche dentro del intervalo, ni demuestra que el texto contenga una instrucción de pesca.
 
 ## 5. Tres modelos de escritura
 

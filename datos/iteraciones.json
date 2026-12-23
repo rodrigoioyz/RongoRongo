@@ -1732,6 +1732,72 @@
         "rima.js",
         "rima.json"
       ]
+    },
+    {
+      "id": "R056",
+      "fecha": "2026-12-22",
+      "tema": "Cotejo de 078",
+      "pregunta": "¿Requiere 008 y 711 como vecinos?",
+      "estado": "Protocolo",
+      "hallazgo": "Se separaron la posición en el inventario, la unión en el dibujo y el posible valor de la curva.",
+      "decision": "No recurrir al recitado para clasificar los trazos. Conservar lagunas y separar ediciones.",
+      "fuentes": [
+        "protocolo078.md"
+      ]
+    },
+    {
+      "id": "R057",
+      "fecha": "2026-12-22",
+      "tema": "Vecinos de 078",
+      "pregunta": "¿Es un enlace obligatorio?",
+      "estado": "Distribución",
+      "hallazgo": "Los siete casos del calendario en las matrices tienen 008 y 711 a los lados. De 32 casos externos por edición, 30 tienen otros dos vecinos legibles.",
+      "decision": "Descartar la necesidad universal. Las matrices omiten el cierre del canto analizado en R060.",
+      "fuentes": [
+        "vecinos078.md",
+        "vecinos078.js",
+        "vecinos078.json"
+      ]
+    },
+    {
+      "id": "R058",
+      "fecha": "2026-12-22",
+      "tema": "Tahua y Mamari",
+      "pregunta": "¿Qué cambia al comparar los dibujos?",
+      "estado": "Cotejo",
+      "hallazgo": "La curva sigue presente al cambiar la orientación del pez en Ca7. En Tahua, 004.077 de Aa5 ocupa un lugar paralelo a 004.078 de Ab7.",
+      "decision": "Distinguir el apéndice de la inversión de 711. Contrastar la codificación de Bv11 y Ev8.",
+      "fuentes": [
+        "calcos078.md"
+      ]
+    },
+    {
+      "id": "R059",
+      "fecha": "2026-12-22",
+      "tema": "077 y 078",
+      "pregunta": "¿Se conserva la alternancia fuera de A?",
+      "estado": "Predicción fallida",
+      "hallazgo": "En Bv11 se registra 079.275. En Ev8 aparece 077 en otro compuesto. No hay sustituciones bajo el criterio de cinco vecinos fuera de Tahua.",
+      "decision": "Conservar los códigos por separado. La ausencia literal de 078 no descarta otra clasificación de la curva.",
+      "fuentes": [
+        "alternancia.md",
+        "alternancia.js",
+        "alternancia.json"
+      ]
+    },
+    {
+      "id": "R060",
+      "fecha": "2026-12-22",
+      "tema": "Canto de Mamari",
+      "pregunta": "¿Dónde cambia la orientación al incluir el cierre del canto?",
+      "estado": "Análisis de sensibilidad",
+      "hallazgo": "Con la excepción documentada por Horley, el mejor de nueve cortes queda tras IV con 7/8 orientaciones concordantes. Sin el canto da 7/7.",
+      "decision": "Acotar la transición a Ca7 G21–24 en D1. La observación no resuelve si el nombre Motohi corresponde a 143 o a 152.",
+      "fuentes": [
+        "canto.md",
+        "canto.js",
+        "canto.json"
+      ]
     }
   ]
 }

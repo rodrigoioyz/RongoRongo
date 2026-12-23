@@ -67,6 +67,8 @@ Ministerio de Educación de Chile. (s. f.). *Programa de estudio de cuarto año 
 
 *MoeVarua Rapa Nui* (N.º 99). (2016, mayo). https://moevarua.com/wp-content/uploads/2022/09/Revista-moeVarua-Mayo-2016.pdf
 
+Museo del Trocadero. (s. f.). *Rongorongo A-b Tahua center* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_A-b_Tahua_center.jpg (Publicada en S.-C. Chauvet, 1935, *L’île de Pâques et ses mystères*, Éditions Tel).
+
 Pozdniakov, I., & Pozdniakov, K. (2006). Rapanui writing and the Rapanui language: Preliminary results of a statistical analysis. *Forum for Anthropology and Culture, 3*. https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf
 
 Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui script. *Journal de la Société des Océanistes, 132*, 39–59. https://doi.org/10.4000/jso.6371
@@ -119,6 +121,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R044 · Rei](../informes/Rei_y_sus_acompanantes.html) | Barthel, 1958; Englert, 1993; Kieviet, 2017; Melka & Altmann, 2014; Ministerio de Educación de Chile, s. f.; Rapa Nui artist, siglo XIX; Spaelti, s. f. |
 | [R045 · Viento](../informes/Viento_lluvia_y_oleaje.html) | Barthel, 1958; Englert, 1993; Rongorongo Research Platform, s. f.; Spaelti, s. f. |
 | [R047–R055 · Mamari](../mamari/README.md) | Barthel, 1958, pp. 61, 206–207; Gregorio de Souza, 2023; Guy, 1990; Horley, 2009, fig. 3; Horley, 2011; Scheuermann, 2024, XXII; Valério, 2024, tablas 10.1 y 10.2. |
+| [R056–R060 · Curva y orientación](../mamari/canto.md) | Barthel, 1958; Fischer, 1997; Guy, 1990; Horley, 2009, fig. 3; Horley, 2011; Museo del Trocadero, s. f.; Spaelti, s. f.; Valério, 2024, fig. 10.8. |
 
 ## Ediciones digitales y pasajes
 
@@ -137,5 +140,6 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 - **R001–R020.** Los títulos de las fuentes históricas figuran al pie de cada ficha. Para R004 y R005 se empleó el mismo informe de transferencia. R007 corrige el índice antiguo.
 - **R021–R046.** Los [programas y los informes](../experimentos/README.md) se incluyen en el repositorio. R046 combina el material de R045 con antecedentes del informe de transferencia.
 - **R047–R055.** Los [análisis de Mamari](../mamari/README.md) reutilizan las matrices de R045 y los resultados históricos de R006. Las listas de Thomson, Métraux y Englert se comparan en Valério (2024, tabla 10.1). El recitado se coteja con Scheuermann (2024, XXII).
+- **R056–R060.** Se cotejaron los dibujos de [A](https://kohaumotu.org/Rongorongo_new/views/comp.php?item=A) y [C](https://kohaumotu.org/Rongorongo_new/views/comp.php?item=C) en el archivo de Spaelti (s. f.) y la fotografía histórica del centro de Tahua b. El dato del canto y la hipótesis de corrección se atribuyen a Horley (2009, 2011). El cotejo de códigos, el barrido de cortes y la prueba de exclusión corresponden al proyecto.
 
 El [inventario](../datos/inventario.json) indica el alcance de revisión del registro original y la ruta de las copias incluidas. Una ruta nula significa que solo se cita el archivo. Los enlaces externos identifican fuentes y ediciones y pueden cambiar de disponibilidad. Las conclusiones de esta investigación son responsabilidad del proyecto.

@@ -67,3 +67,7 @@ for(const m of informes){
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
 require('./mamari/cotejo.js')
+const canto = require('./mamari/canto.json')
+assert.equal(canto.rows.length,8)
+assert.deepEqual(canto.all.filter(t=>t.hits===7),[{cutAfter:'IV',hits:7,errors:['II']}])
+assert.equal(canto.omitOne.filter(t=>t.cutAfter.length===1).length,6)

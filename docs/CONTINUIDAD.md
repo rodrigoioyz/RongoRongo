@@ -30,9 +30,9 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
-### Revisar 078 en la madera y los calcos
+### Contrastar las segmentaciones de B y E
 
-[R055](../mamari/rima.md) agota el contraste previsto con *rima* en A, B y E. Antes de ampliar el repertorio, cotejar la forma de 078 en Ab1, Ab7, Aa8 y Ca7. Conservar escala, orientación, forma de unión y procedencia de cada registro. Comprobar si la forma es comparable sin usar el recitado para clasificarla. No presentar las dos ediciones como testigos independientes.
+[R058](../mamari/calcos078.md) comparó los dibujos de Aa8, Ab1, Ab7, Ca6–8 y Cb11, y una foto histórica para Ab1 y Ab7. [R059](../mamari/alternancia.md) descartó la predicción exacta de 077 con 275 o 376 en ambos pasajes. Falta cotejar las líneas de la figura 10.8 de Valério (2024) con las imágenes de Bv11 y Ev8 sin asumir que las etiquetas son equivalentes. No repetir la proximidad de rima ni fusionar en bloque 077, 078 y 079. El canto se cuenta por separado en [R060](../mamari/canto.md).
 
 ### Distinguir 016 y 017
 
