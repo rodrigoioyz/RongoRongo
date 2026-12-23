@@ -20,3 +20,5 @@ Churchill (1912, p. 261, entradas *toga* 1 y 2, y entrada *tuu* 1) documenta la 
 ## Nuevo control de dirección inversa
 
 En la inspección de los segmentos apareció la misma secuencia oral [330, 1, 93] en Ab6 y Ca10. La presencia de esta expresión en Ca10 ya se mencionaba en [Círculos de Mamari](../informes/Circulos_Mamari.html). Para no seleccionar solo esa coincidencia, enumerar todas las expresiones completas con 93 idénticas entre líneas. Registrar sin correcciones los grupos proyectados en sentido inverso, si hay 004.064 en la propia línea y si la coincidencia permite predecir su presencia en otra tablilla. Comprobar las palabras y los rótulos de las dos líneas en la edición digital.
+
+**Corrección posterior en [R096](inversaToga.md).** Ca10 lleva un artículo inicial y su secuencia completa es [3, 330, 1, 93]. El protocolo conserva la observación preliminar para documentar la rectificación.
