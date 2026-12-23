@@ -1,0 +1,346 @@
+[
+ [
+  {
+   "external": false,
+   "lines": 244,
+   "markers": [
+    [
+     "Pv8",
+     60
+    ],
+    [
+     "Pv8",
+     63
+    ],
+    [
+     "Hv7",
+     24
+    ],
+    [
+     "Hv7",
+     27
+    ],
+    [
+     "Ev3",
+     16
+    ]
+   ],
+   "pairs": [
+    {
+     "id": "Pv8",
+     "from": 60,
+     "to": 63,
+     "inside": [
+      [
+       180
+      ],
+      [
+       464
+      ]
+     ],
+     "starts180": true,
+     "hit": true
+    },
+    {
+     "id": "Hv7",
+     "from": 24,
+     "to": 27,
+     "inside": [
+      [
+       180
+      ],
+      [
+       309
+      ]
+     ],
+     "starts180": true,
+     "hit": true
+    }
+   ],
+   "relaxed": [
+    {
+     "id": "Pv8",
+     "first": 77,
+     "second": 81,
+     "inside": [
+      180,
+      464
+     ],
+     "hit": true
+    },
+    {
+     "id": "Hv7",
+     "first": 34,
+     "second": 38,
+     "inside": [
+      180,
+      309
+     ],
+     "hit": true
+    },
+    {
+     "id": "Db2",
+     "first": 5,
+     "second": 10,
+     "inside": [
+      606,
+      3,
+      81
+     ],
+     "hit": false
+    }
+   ],
+   "centers": [
+    {
+     "id": "Pv8",
+     "group": 61,
+     "pos": 79,
+     "context": [
+      [
+       6,
+       3
+      ],
+      [
+       180
+      ],
+      [
+       464
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "prior": true,
+     "after": true,
+     "exact": true
+    },
+    {
+     "id": "Hv7",
+     "group": 25,
+     "pos": 36,
+     "context": [
+      [
+       6,
+       3
+      ],
+      [
+       180
+      ],
+      [
+       309
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "prior": true,
+     "after": true,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "external": true,
+   "lines": 180,
+   "markers": [
+    [
+     "Ev3",
+     16
+    ]
+   ],
+   "pairs": [],
+   "relaxed": [
+    {
+     "id": "Db2",
+     "first": 5,
+     "second": 10,
+     "inside": [
+      606,
+      3,
+      81
+     ],
+     "hit": false
+    }
+   ],
+   "centers": []
+  }
+ ],
+ [
+  {
+   "external": false,
+   "lines": 338,
+   "markers": [
+    [
+     "Eb3",
+     17
+    ],
+    [
+     "Hb7",
+     24
+    ],
+    [
+     "Hb7",
+     27
+    ],
+    [
+     "Pb8",
+     60
+    ],
+    [
+     "Pb8",
+     63
+    ],
+    [
+     "Sb7",
+     36
+    ]
+   ],
+   "pairs": [
+    {
+     "id": "Hb7",
+     "from": 24,
+     "to": 27,
+     "inside": [
+      [
+       180
+      ],
+      [
+       309
+      ]
+     ],
+     "starts180": true,
+     "hit": true
+    },
+    {
+     "id": "Pb8",
+     "from": 60,
+     "to": 63,
+     "inside": [
+      [
+       180
+      ],
+      [
+       464
+      ]
+     ],
+     "starts180": true,
+     "hit": true
+    }
+   ],
+   "relaxed": [
+    {
+     "id": "Db5",
+     "first": 5,
+     "second": 10,
+     "inside": [
+      606,
+      3,
+      81
+     ],
+     "hit": false
+    },
+    {
+     "id": "Hb7",
+     "first": 34,
+     "second": 38,
+     "inside": [
+      180,
+      309
+     ],
+     "hit": true
+    },
+    {
+     "id": "Pb8",
+     "first": 77,
+     "second": 81,
+     "inside": [
+      180,
+      464
+     ],
+     "hit": true
+    }
+   ],
+   "centers": [
+    {
+     "id": "Hb7",
+     "group": 25,
+     "pos": 36,
+     "context": [
+      [
+       6,
+       3
+      ],
+      [
+       180
+      ],
+      [
+       309
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "prior": true,
+     "after": true,
+     "exact": true
+    },
+    {
+     "id": "Pb8",
+     "group": 61,
+     "pos": 79,
+     "context": [
+      [
+       6,
+       3
+      ],
+      [
+       180
+      ],
+      [
+       464
+      ],
+      [
+       6,
+       3
+      ]
+     ],
+     "prior": true,
+     "after": true,
+     "exact": true
+    }
+   ]
+  },
+  {
+   "external": true,
+   "lines": 274,
+   "markers": [
+    [
+     "Eb3",
+     17
+    ],
+    [
+     "Sb7",
+     36
+    ]
+   ],
+   "pairs": [],
+   "relaxed": [
+    {
+     "id": "Db5",
+     "first": 5,
+     "second": 10,
+     "inside": [
+      606,
+      3,
+      81
+     ],
+     "hit": false
+    }
+   ],
+   "centers": []
+  }
+ ]
+]
