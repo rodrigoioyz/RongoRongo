@@ -1,0 +1,404 @@
+{
+  "Ca1": {
+    "titulo": "El pez, la tortuga y el ave",
+    "grado": "Asociación local",
+    "ref": "figuras290.md#r179",
+    "lee": "El grupo 290 está entre 700 y 600 en G8–10 de D1 y G7–9 de D2. Más adelante aparece 280 entre dos 001. Se pueden distinguir dos figuras candidatas a tortuga en la misma línea.",
+    "tramos": [
+      [
+        7,
+        "La voz vuelve a la tierra, menciona una mano, hau tea y una persona calificada de honui."
+      ],
+      [
+        15,
+        "Pez, tortuga, ave y tierra. Tras rei y hakagana vuelve la serie tierra, tortuga, tierra."
+      ],
+      [
+        23,
+        "Hua y tierra, una rata, otra mención de la tierra y los términos maitaki y kihikihi."
+      ],
+      [
+        27,
+        "Una persona, un ave en vuelo, una rata y una referencia al reposo junto al mar."
+      ]
+    ],
+    "infi": "El pez y el ave delimitan W9 sin usar la tortuga como pista. Eso da una razón concreta para vincular aquí 290 con honu. W14 permite considerar también 280.",
+    "falta": "Se desconoce por qué dos figuras reciben el mismo nombre y a quién se refiere el final. Honui en W7 se conserva separado de honu. El borde inferior es difícil de ver."
+  },
+  "Ca2": {
+    "titulo": "Personas en movimiento y agua",
+    "grado": "Correspondencias parciales",
+    "lee": "Aparecen dos 201 en G4 y G14, dos 770 en G10 y G12 y dos 091 en G16–17. Cerca del final, 380.001 se conserva en las dos versiones.",
+    "tramos": [
+      [
+        6,
+        "Heke, dos personas, tierra, alguien que va hacia un allegado y un ave en vuelo."
+      ],
+      [
+        14,
+        "Se repite tagata oho, «persona que va». Aparecen kea, una mano y el agua."
+      ],
+      [
+        22,
+        "Dos niños, una referencia a hoi hatu, una persona, agua, cuerpo, rei y una rata en la tierra."
+      ],
+      [
+        26,
+        "Niu se repite a ambos lados de una mención de red, kupega. Cierra ku huki."
+      ]
+    ],
+    "infi": "El par de 091 es compatible con la mención doble de niños. G24 de D1 y G25 de D2 ofrecen un punto de comparación con kiore y henua en W22 y con la serie siguiente.",
+    "falta": "No sabemos si las personas se desplazan juntas ni si el agua y la red describen pesca. La coincidencia de 26 grupos y 26 segmentos en D1 desaparece en D2."
+  },
+  "Ca3": {
+    "titulo": "Seis retornos a la tierra",
+    "grado": "Serie repetida",
+    "lee": "380.001 aparece seis veces en D1, en G1, 5, 10, 15, 18 y 22. En los primeros cinco casos le sigue un grupo que empieza por 022. En el sexto cambia la continuación.",
+    "tramos": [
+      [
+        5,
+        "Rata y tierra, después tapamea, una persona, un hacha o azuela, toki, y hau tea."
+      ],
+      [
+        9,
+        "Reaparecen la rata, la tierra y tapamea. Siguen una persona con toki y una alusión al viento."
+      ],
+      [
+        14,
+        "Otro regreso a la rata y la tierra. Vuelven tapamea y una persona. Siguen pa, hua y kotiga."
+      ],
+      [
+        18,
+        "Rata en la tierra, tapamea, una persona y una referencia al ariki, jefe."
+      ],
+      [
+        23,
+        "Vuelve la serie, esta vez con una mano, la tierra, hokohuki y kava."
+      ],
+      [
+        29,
+        "Última rata en la tierra, una persona con la mano arriba, maitaki, tierra, rei y tagata rogo."
+      ]
+    ],
+    "infi": "Los seis comienzos de la voz se localizan en W1, 6, 10, 15, 19 y 24. Los cinco primeros tienen tapamea cerca. La diferencia del sexto permite reconocer el fin de la repetición.",
+    "falta": "Ignoramos si se enumeran seres, acciones o fórmulas. No se puede decidir si 022 aporta toda la expresión tapamea. El 290 final carece de honu en el recitado."
+  },
+  "Ca4": {
+    "titulo": "El crecimiento y los retornos de hau tea",
+    "grado": "Serie repetida",
+    "lee": "Se duplican 031 al inicio, 777 en G21–22, 091 en G26–27 y 730 al cierre. G14–19 contiene tres pares cuyo primer grupo lleva 001 y cuyo segundo es 005.",
+    "tramos": [
+      [
+        6,
+        "Se menciona el crecimiento de un árbol, kihikihi, hau tea, una persona y rau hei."
+      ],
+      [
+        14,
+        "Entre repeticiones de rau hei se nombran moko, un ave y hokohuki."
+      ],
+      [
+        24,
+        "Tierra y hau tea vuelven tres veces. Entre ellas aparecen una montaña y el crecimiento del árbol."
+      ],
+      [
+        31,
+        "Sigue un pasaje con rere, un lugar de reposo, un lagarto, un ave en vuelo y un árbol. El cierre menciona dos niños y dos tiburones."
+      ]
+    ],
+    "infi": "La alternancia de G14–19 se parece a la de W16–17, 19–20 y 22–23. Los dos pares finales coinciden en orden con los dos plurales recitados.",
+    "falta": "No hay base para decidir si el árbol crece literalmente o si se nombra una forma. El 777 duplicado no tiene un equivalente oral seguro."
+  },
+  "Ca5": {
+    "titulo": "De los dos tiburones a la serie de peces",
+    "grado": "Continuidad posible",
+    "lee": "G8–9 repite la pareja 730 que termina Ca4. Hay dos 022, un 280 y dos 385. El tramo G26–30 contiene cuatro 700, tres juntos y uno separado por 408.",
+    "tramos": [
+      [
+        7,
+        "La voz alterna hua, huki y hau tea con menciones de la tierra. Termina este tramo con un árbol."
+      ],
+      [
+        14,
+        "Un niño, dos tiburones, dos hokohuki, la luna, maitaki y la tierra."
+      ],
+      [
+        20,
+        "Un ave, su cabeza y el fuego, después huki, una tortuga y una persona en reposo."
+      ],
+      [
+        24,
+        "Rei, un ave, tierra y una mano levantada."
+      ],
+      [
+        32,
+        "Tres kahi, un ave y otro kahi. Vuelven la tierra y la mano, después el cielo, dos fuegos y hau tea."
+      ]
+    ],
+    "infi": "La cuenta oral de W25–27 permite proponer «tres peces, un ave, otro pez» para el tramo de 700 y 408. El patrón de tres y uno aporta más información que un parecido aislado.",
+    "falta": "No es seguro que los cuatro peces se deban leer kahi ni que el final de Ca4 y el comienzo de Ca5 formen una sola escena. Hay varias posiciones inciertas al principio."
+  },
+  "Ca6": {
+    "titulo": "Entrada en el pasaje lunar",
+    "grado": "Tema lunar parcial",
+    "ref": "canto.md",
+    "lee": "En D1 se repite 001.006 cuatro veces y hay tres 381 consecutivos. Hacia el final aparecen 390.041, 670, 008.078.711 y varios signos con forma de creciente. La sección lunar empieza dentro de la línea.",
+    "tramos": [
+      [
+        7,
+        "Dos hau tea, tierra y mano, tres hipu y tres ratas. La tierra y la mano vuelven a aparecer."
+      ],
+      [
+        14,
+        "Heheu y niu, agua, un ave que se mueve hacia arriba y dos menciones de takaure. Vuelven tierra y mano."
+      ],
+      [
+        20,
+        "Una persona y una mano. Se repite la luna y aparece el primer conjunto con reposo, fuego y pez."
+      ],
+      [
+        25,
+        "La luna se asocia con hua y kihikihi. Se menciona una persona y vuelve marama."
+      ]
+    ],
+    "infi": "El triple 381 y las tres ratas de W6 ayudan a reconocer el primer tramo. En el segundo, W18–20 anticipa un cierre recurrente de Ca7. Aquí empieza a ser posible seguir un cómputo lunar.",
+    "falta": "El momento exacto de inicio del cómputo, la función de cada componente y la relación con las marcas del canto siguen abiertos. No se han añadido esas marcas a la matriz."
+  },
+  "Ca7": {
+    "titulo": "Seis crecientes y el probable plenilunio",
+    "grado": "Interpretación calendárica",
+    "ref": "nocheHua.md",
+    "lee": "G1–6 son seis 040. Tres conjuntos terminan con 670 y los componentes 008, 078 y 711. Entre ellos se distinguen 074.040, 059, 143 y 152. El cierre tiene dos 040.",
+    "tramos": [
+      [
+        4,
+        "Metoro menciona un pie, seis lunas, una persona y la luna."
+      ],
+      [
+        7,
+        "Primera secuencia de reposo, fuego, mano y pez."
+      ],
+      [
+        15,
+        "Luna y hua, una luna en su lugar y repeticiones de persona y luna."
+      ],
+      [
+        18,
+        "Segunda secuencia de reposo, fuego y pez."
+      ],
+      [
+        25,
+        "Kava y dos lunas. La voz sitúa a una persona dentro de una casa de oración. Vuelve la luna."
+      ],
+      [
+        29,
+        "Tercera secuencia de reposo, fuego, mano y pez. El cierre menciona dos lunas."
+      ]
+    ],
+    "infi": "Una lectura por etapas sería «seis noches de una serie, intervalo que podría incluir Maharu y Hua, paso por la luna llena y comienzo de otra serie». Las dos series pueden corresponder a Kokore. Motohi es candidato para el plenilunio.",
+    "falta": "Los nombres intermedios no están escritos de forma demostrada. W22 habla de una persona en una casa, sin pronunciar Motohi. No se ha establecido que 059f se lea Hua ni qué instrucciones expresan los cierres."
+  },
+  "Ca8": {
+    "titulo": "Últimos conjuntos del cómputo lunar",
+    "grado": "Interpretación calendárica parcial",
+    "ref": "bloqueCa8.md",
+    "lee": "D2 empieza con tres 040 y un 390.041 que faltan en D1. Ambas versiones contienen tres finales con 670 y 008.078.711. En D1 hay un 600 antes de cinco 040. Después del último 711 quedan 280 y dos 385.",
+    "tramos": [
+      [
+        6,
+        "Tres lunas. Una persona y la luna, después fuego en la mano y un pez."
+      ],
+      [
+        12,
+        "Dos lunas, kihikihi y nuevas menciones de la luna y de una persona."
+      ],
+      [
+        16,
+        "Reposo, fuego en la mano, pez y un ave en vuelo."
+      ],
+      [
+        23,
+        "Cinco lunas, una persona y la luna, después otra vez fuego, mano y pez."
+      ],
+      [
+        25,
+        "Una expresión de crecimiento vinculada a la tierra y dos ratas."
+      ]
+    ],
+    "infi": "Los tres crecientes iniciales de D2 completan una serie con los dos del final de Ca7. W17 menciona cinco lunas tras el ave. Se puede seguir la agrupación de noches hasta el último cierre.",
+    "falta": "La correspondencia uno a uno entre los crecientes y los segmentos con marama falla. No se ha demostrado si la serie prescribe ajustes del calendario ni qué función cumplen los tres grupos finales."
+  },
+  "Ca9": {
+    "titulo": "Dos aves y la entrada de inoino",
+    "grado": "Transición posible",
+    "lee": "Abren dos 040. En G12–15 se reparten 630, 054, 630 y 047. En la segunda mitad aparecen varios 002. D1 termina con tres componentes unidos y D2 con uno solo.",
+    "tramos": [
+      [
+        6,
+        "Dos lunas, movimiento hacia el agua, reposo, hakaraoa y una mano."
+      ],
+      [
+        14,
+        "Se menciona el crecimiento de poporo. Siguen kotia, el vuelo, la luna, dos menciones de moa separadas por kava y una montaña."
+      ],
+      [
+        19,
+        "Mano y tierra, honui, dos maitaki y una alusión a quien escucha."
+      ],
+      [
+        26,
+        "Inoino aparece cuatro veces. Se intercalan iri, hua y hau tea. El recitado termina con tres personas y hakaariki."
+      ]
+    ],
+    "infi": "La pareja de aves con un elemento entre ellas tiene un paralelo en W11–13, «moa, kava, moa». El final anticipa el vocabulario de Ca10. La doble mención lunar por sí sola no prolonga el calendario.",
+    "falta": "Ignoramos qué expresa la repetición de inoino, si moa designa aquí aves domésticas y cómo debe segmentarse el final."
+  },
+  "Ca10": {
+    "titulo": "Tres vueltas de lagarto, luna y kava",
+    "grado": "Serie repetida",
+    "ref": "serieMoko.md",
+    "lee": "Tres tramos empiezan por 760 040 006 en G8, G16 y G23. Los dos primeros siguen con 400 y el tercero con 430. El lugar siguiente es 047, 002 y 047, en ese orden.",
+    "tramos": [
+      [
+        8,
+        "Dos inoino, agua, una rata y otro inoino. Se mencionan una mano, toromiro y agua."
+      ],
+      [
+        13,
+        "Lagarto, luna, kava, ave en vuelo y monte."
+      ],
+      [
+        18,
+        "Crecimiento, inoino, toromiro y una mano junto al agua."
+      ],
+      [
+        23,
+        "El lagarto viene, siguen la luna, kava y el ave en vuelo. Esta vez se mencionan dos inoino en lugar del monte."
+      ],
+      [
+        31,
+        "Tras raau y agua, la tercera vuelta menciona lagarto, luna, kava, un ave calificada con kara etahi y monte. Cierra con inoino y una persona."
+      ]
+    ],
+    "infi": "La excepción de G20 coincide con la de W23. En las otras dos vueltas 047 se corresponde por orden con mauga. Es posible seguir el cambio sin fijar una traducción del pasaje.",
+    "falta": "Se desconoce qué es kava en esta serie, por qué cambia el ave y qué relación tienen el agua y el toromiro con la enumeración. El 290 final tampoco trae honu."
+  },
+  "Ca11": {
+    "titulo": "Dos vueltas y una cuenta de uno a tres",
+    "grado": "Serie repetida",
+    "ref": "serieMoko.md",
+    "lee": "Vuelven los cinco grupos en G5–9 y G16–20. Después se ve un 002, luego dos y luego tres. Cada serie antecede a 004 con 760 o con la variante 763.",
+    "tramos": [
+      [
+        4,
+        "Inoino, una acción expresada por haga y algo que crece en el agua."
+      ],
+      [
+        9,
+        "Lagarto, luna, kava, ave en vuelo y monte."
+      ],
+      [
+        13,
+        "Tres inoino, una mano, otro inoino y un árbol en el agua."
+      ],
+      [
+        18,
+        "Lagarto, luna, kava, el ave con kara etahi y monte."
+      ],
+      [
+        27,
+        "La voz pasa de inoino a dos y luego a tres inoino. Repite hokohuki y moko. En la tercera vuelta menciona mata del lagarto."
+      ],
+      [
+        29,
+        "Otro inoino y un árbol en el agua."
+      ]
+    ],
+    "infi": "Una lectura de la estructura es «una vez y un cierre, dos veces y el cierre, tres veces y un cierre modificado». G21, G24–25 y G28–30 se pueden cotejar con W19, W22 y W25 sin exigir que cada grupo ocupe una palabra.",
+    "falta": "La concordancia de cantidades no determina si 002 significa inoino. Tampoco prueba que el cambio de 760 a 763 escriba mata. Es el único contraste final de esta serie."
+  },
+  "Ca12": {
+    "titulo": "Última vuelta y cinco menciones de pie",
+    "grado": "Serie repetida",
+    "ref": "serieMoko.md",
+    "lee": "G1–5 repite 760 040 006 430 047. Más adelante hay cinco 060 simples en G9, 13, 16, 18 y 25 de D1. La última posición es 545 en D1 e indeterminada en D2.",
+    "tramos": [
+      [
+        5,
+        "Lagarto, luna, rima o kava, ave y monte."
+      ],
+      [
+        10,
+        "Una persona, un giro, el monte y un pie en movimiento. Se menciona raa, el sol."
+      ],
+      [
+        16,
+        "Se habla de una persona, hetu, un pie, agua y tierra."
+      ],
+      [
+        21,
+        "Vuelve dos veces la expresión de movimiento del pie. Entre ambas aparece pure. Sigue una mención de reposo."
+      ],
+      [
+        29,
+        "Niu, ua, maitaki, una red, mata y un pie. Vuelven niu y una mano. Cierra hagahaga."
+      ]
+    ],
+    "infi": "Es la sexta vuelta de la serie iniciada en Ca10. Luego W9, 14, 17, 19 y 26 mencionan vae en el mismo orden que las cinco figuras 060. Las cuatro primeras dicen oho te vae y la quinta cambia.",
+    "falta": "No se identifica una ruta, un protagonista o la acción del último pie a partir de las figuras. No está claro si la recitación vuelve desde el final hacia Ca11 siguiendo una unidad antigua."
+  },
+  "Ca13": {
+    "titulo": "Tres personas en un fragmento de canto",
+    "grado": "Asociación local",
+    "lee": "G1–2 repite 049.006. En G11 D1 agrupa tres 200 y una posición incierta. D2 solo identifica el primero de los cuatro. Hacia el final hay 067 y 060.",
+    "tramos": [
+      [
+        6,
+        "Se menciona a una persona, una petición, kihikihi, un desplazamiento y un ave en vuelo."
+      ],
+      [
+        10,
+        "Reposo, tahoga y varias formas con pu. Luego se nombran tres personas con tres expresiones que empiezan por tuhuga."
+      ],
+      [
+        16,
+        "Hokohuki, tapamea y kihikihi, dos bocas y dos menciones de maro en torno a una persona."
+      ],
+      [
+        23,
+        "Se repite ka pu te niu. Siguen un pie en movimiento, una persona con dos cabezas y dos expresiones finales con puo y vero."
+      ]
+    ],
+    "infi": "La nota de canto junto a W10 y la repetición de tres denominaciones hacen plausible una enumeración cantada. Los 200 de D1 ofrecen una comparación gráfica, muy dependiente de la edición.",
+    "falta": "Se desconoce el sentido preciso de los tres calificativos y si se trata de títulos o nombres. La doble cabeza mencionada en W21 corresponde en la voz a una persona. No se debe trasladar sin más al ave de Ca14."
+  },
+  "Ca14": {
+    "titulo": "Las tortugas del borde",
+    "grado": "Asociación local",
+    "ref": "figuras290.md",
+    "lee": "Al final, D1 G17–27 y D2 G19–29 contienen el mismo patrón normalizado. Son cuatro 290 reconocibles y un quinto dudoso. El extremo se publicó también como 001 dudoso y D290 dudoso. En G22 de D1 la identificación de 095f es incierta.",
+    "tramos": [
+      [
+        8,
+        "Algo crece en la tierra. Un ave se sumerge. Kihikihi se intercala con hoea, agua y vero."
+      ],
+      [
+        17,
+        "Tierra, heke, kihikihi, pua y vero. La última pareja es rata y tierra."
+      ],
+      [
+        22,
+        "Tortuga calificada de paka, tierra, tortuga con kau, mata y tortuga."
+      ],
+      [
+        28,
+        "Heheu, tierra, tortuga con kau, ave de dos cabezas, tierra y tortuga."
+      ],
+      [
+        29,
+        "La voz añade te rima, «la mano»."
+      ]
+    ],
+    "infi": "Los once lugares se pueden seguir por W18–28. La repetición permite proponer honu para las posiciones 1, 3, 5, 8 y 11 de ese tramo. El doble arco de 683 concuerda con la descripción del ave. La quinta identificación gráfica es parcial.",
+    "falta": "No sabemos por qué se distinguen honu paka y honu kau, si heheu se escribe con 095f o si W29 tiene un signo propio. No se inventa un grupo después del borde."
+  }
+}
