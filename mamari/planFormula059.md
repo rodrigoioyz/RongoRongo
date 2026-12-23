@@ -1,0 +1,15 @@
+# R101 · Cómo poner a prueba la reconstrucción de las cuatro versiones sin voz
+
+[Antecedente R041](../informes/Ariki_700.html) · [R098](serie059.md) · [R099](orden059.md) · [Bibliografía](../docs/BIBLIOGRAFIA.md)
+
+Barthel (1958) ya relacionó la fórmula con el alimento del *ariki*. R041 examinó el centro del recitado y R042 el cambio de ave. R098 reunió las seis formas y R099 alineó siete posiciones en B y E con palabras escogidas después de leerlas. Esta serie pregunta qué parte de ese contenido puede recuperarse con información ajena a esas dos líneas.
+
+## Plan previo
+
+1. **Buscar contraejemplos gráficos.** Retirar las seis líneas conocidas por completo. Buscar en las restantes la secuencia 004 522 700 X 059, con X en {600,400}, admitiendo un solo cambio, una supresión o una inserción de componente. Hacer un recuento separado de un único hueco en las cinco posiciones. Comprobar los cortes entre líneas consecutivas de la misma cara, sin saltar componentes ni reconstruir huecos. Una coincidencia aproximada no se admitirá automáticamente como otra versión.
+2. **Medir la extensión de la fórmula.** En las seis líneas conocidas alinear desde 004, conservando uniones y signos de orientación. Medir para cada pareja cuántos vecinos idénticos y legibles continúan antes y después de los cinco puestos. Como control exploratorio de la composición, separar similitud de grupos y de componentes. No tratar G y K como dos invenciones independientes.
+3. **Recuperar las palabras sin ofrecer candidatos.** Retirar Bv12 y Ev6 del entrenamiento. Para cada componente clasificar todo el vocabulario de las líneas restantes por el exceso de coincidencias a un segmento de distancia sobre la esperanza al rotar la línea. Usar el grupo que contiene el componente, contar cada palabra una vez por ventana, mantener las formas de voz separadas y desempatar por índice. Comparar con el centro exacto y repetir sin las tablillas B y E enteras. Registrar los primeros puestos aunque contradigan las glosas previas.
+4. **Recuperar el orden sin mostrar posiciones ni términos de prueba.** Para cada sucesión de cinco segmentos dentro de cada línea apartada, en ambos sentidos, sumar los excesos aprendidos de la palabra mejor clasificada presente en cada puesto, con suelo cero. Comparar la localización prevista con W18–22 en Bv12 y W35–31 en Ev6. Probar las 120 permutaciones de los cinco signos en las ventanas de referencia. Evaluar también la sustitución de 600 por 400. Si hay empate se informa. La regla se fijó conociendo las respuestas históricas. Se trata de una comprobación retrospectiva de transferencia.
+5. **Redactar cuatro fichas.** Cotejar el trazado y las variantes de cada testimonio sin voz. Distinguir el tema común, el contenido propio de B o E, las extensiones del pasaje y las palabras sin respaldo. Un cambio de forma no prueba un cambio de referente.
+
+Las bases de cálculo proceden de [R025](../experimentos/Prueba_anatomia.js) y [R035](../experimentos/Diccionario_HPQ.js). No se modifican las lecturas anteriores.
