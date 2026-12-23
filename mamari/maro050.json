@@ -1,0 +1,7008 @@
+[
+  {
+    "summary": [
+      {
+        "scope": "A",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 5,
+            "segments": 6,
+            "shared": 4
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab5",
+          "Ab6",
+          "Aa2",
+          "Aa5",
+          "Aa8"
+        ],
+        "n": 45,
+        "counts": {
+          "maro": {
+            "groups": 13,
+            "segments": 13,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab5",
+          "Ab6",
+          "Aa2",
+          "Aa5",
+          "Aa8"
+        ],
+        "n": 45,
+        "counts": {
+          "maro": {
+            "groups": 34,
+            "segments": 31,
+            "shared": 16
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 5,
+            "segments": 4,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab6",
+          "Ab7",
+          "Ab8",
+          "Aa2",
+          "Aa5",
+          "Aa6",
+          "Aa8"
+        ],
+        "n": 12,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab6",
+          "Ab7",
+          "Ab8",
+          "Aa2",
+          "Aa5",
+          "Aa6",
+          "Aa8"
+        ],
+        "n": 12,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 1
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 2,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 5,
+            "segments": 6,
+            "shared": 4
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 39,
+        "counts": {
+          "maro": {
+            "groups": 11,
+            "segments": 11,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 39,
+        "counts": {
+          "maro": {
+            "groups": 29,
+            "segments": 26,
+            "shared": 16
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 2,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Ab3"
+        ],
+        "n": 1,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Ab3"
+        ],
+        "n": 1,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 1
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 3,
+            "shared": 3
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 7,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 7,
+        "counts": {
+          "maro": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 5,
+            "segments": 5,
+            "shared": 3
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Cb13",
+          "Ca12",
+          "Ca3",
+          "Ca1"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Cb13",
+          "Ca12",
+          "Ca3",
+          "Ca1"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 3,
+            "shared": 3
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 7,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 7,
+        "counts": {
+          "maro": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 5,
+            "segments": 5,
+            "shared": 3
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Bv2",
+          "Bv3",
+          "Bv12"
+        ],
+        "n": 13,
+        "counts": {
+          "maro": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Bv2",
+          "Bv3",
+          "Bv12"
+        ],
+        "n": 13,
+        "counts": {
+          "maro": {
+            "groups": 11,
+            "segments": 10,
+            "shared": 3
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Br1",
+          "Br3",
+          "Br6",
+          "Br10",
+          "Bv2",
+          "Bv3",
+          "Bv10",
+          "Bv12"
+        ],
+        "n": 15,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 5,
+            "segments": 5,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Br1",
+          "Br3",
+          "Br6",
+          "Br10",
+          "Bv2",
+          "Bv3",
+          "Bv10",
+          "Bv12"
+        ],
+        "n": 15,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 8,
+            "segments": 9,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Ev1",
+          "Ev3"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Ev1",
+          "Ev3"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Er7",
+          "Er9",
+          "Ev1",
+          "Ev3",
+          "Ev8"
+        ],
+        "n": 8,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Er7",
+          "Er9",
+          "Ev1",
+          "Ev3",
+          "Ev8"
+        ],
+        "n": 8,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 5,
+            "segments": 5,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Bv2",
+          "Bv3",
+          "Bv12",
+          "Ev1",
+          "Ev3"
+        ],
+        "n": 18,
+        "counts": {
+          "maro": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Bv2",
+          "Bv3",
+          "Bv12",
+          "Ev1",
+          "Ev3"
+        ],
+        "n": 18,
+        "counts": {
+          "maro": {
+            "groups": 11,
+            "segments": 10,
+            "shared": 3
+          },
+          "kihikihi": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Br1",
+          "Br3",
+          "Br6",
+          "Br10",
+          "Bv2",
+          "Bv3",
+          "Bv10",
+          "Bv12",
+          "Er7",
+          "Er9",
+          "Ev1",
+          "Ev3",
+          "Ev8"
+        ],
+        "n": 23,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 7,
+            "segments": 7,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Br1",
+          "Br3",
+          "Br6",
+          "Br10",
+          "Bv2",
+          "Bv3",
+          "Bv10",
+          "Bv12",
+          "Er7",
+          "Er9",
+          "Ev1",
+          "Ev3",
+          "Ev8"
+        ],
+        "n": 23,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 13,
+            "segments": 14,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      }
+    ],
+    "rows": [
+      {
+        "id": "Br1",
+        "groups": [
+          {
+            "G": 3,
+            "group": [
+              50,
+              394
+            ],
+            "kind": "fifty",
+            "W": 3,
+            "hits": [
+              [
+                "henua",
+                2
+              ]
+            ]
+          },
+          {
+            "G": 7,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 6,
+            "hits": [
+              [
+                "henua",
+                6
+              ]
+            ]
+          },
+          {
+            "G": 20,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 17,
+            "hits": [
+              [
+                "henua",
+                17
+              ]
+            ]
+          },
+          {
+            "G": 25,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 22,
+            "hits": []
+          },
+          {
+            "G": 32,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 28,
+            "hits": [
+              [
+                "henua",
+                27
+              ],
+              [
+                "henua",
+                29
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Br3",
+        "groups": [
+          {
+            "G": 6,
+            "group": [
+              330,
+              43,
+              50
+            ],
+            "kind": "fifty",
+            "W": 6,
+            "hits": []
+          },
+          {
+            "G": 26,
+            "group": [
+              43,
+              50
+            ],
+            "kind": "fifty",
+            "W": 27,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Br6",
+        "groups": [
+          {
+            "G": 17,
+            "group": [
+              43,
+              50
+            ],
+            "kind": "fifty",
+            "W": 21,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Br10",
+        "groups": [
+          {
+            "G": 15,
+            "group": [
+              380,
+              50
+            ],
+            "kind": "fifty",
+            "W": 16,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Bv2",
+        "groups": [
+          {
+            "G": 15,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 19,
+            "hits": [
+              [
+                "henua",
+                19
+              ]
+            ]
+          },
+          {
+            "G": 47,
+            "group": [
+              700,
+              3
+            ],
+            "kind": "three",
+            "W": 59,
+            "hits": [
+              [
+                "maro",
+                59
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Bv3",
+        "groups": [
+          {
+            "G": 5,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 6,
+            "hits": [
+              [
+                "henua",
+                6
+              ]
+            ]
+          },
+          {
+            "G": 7,
+            "group": [
+              3
+            ],
+            "kind": "three",
+            "W": 8,
+            "hits": [
+              [
+                "maro",
+                8
+              ]
+            ]
+          },
+          {
+            "G": 35,
+            "group": [
+              65,
+              3
+            ],
+            "kind": "three",
+            "W": 40,
+            "hits": [
+              [
+                "maro",
+                41
+              ]
+            ]
+          },
+          {
+            "G": 37,
+            "group": [
+              235,
+              65,
+              3
+            ],
+            "kind": "three",
+            "W": 43,
+            "hits": [
+              [
+                "maro",
+                43
+              ]
+            ]
+          },
+          {
+            "G": 38,
+            "group": [
+              100,
+              3
+            ],
+            "kind": "three",
+            "W": 44,
+            "hits": [
+              [
+                "maro",
+                43
+              ],
+              [
+                "henua",
+                45
+              ]
+            ]
+          },
+          {
+            "G": 40,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 46,
+            "hits": [
+              [
+                "henua",
+                45
+              ]
+            ]
+          },
+          {
+            "G": 42,
+            "group": [
+              13,
+              3
+            ],
+            "kind": "three",
+            "W": 49,
+            "hits": [
+              [
+                "henua",
+                48
+              ]
+            ]
+          },
+          {
+            "G": 44,
+            "group": [
+              65,
+              3
+            ],
+            "kind": "three",
+            "W": 51,
+            "hits": [
+              [
+                "maro",
+                51
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Bv10",
+        "groups": [
+          {
+            "G": 36,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 39,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Bv12",
+        "groups": [
+          {
+            "G": 10,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 14,
+            "hits": []
+          },
+          {
+            "G": 21,
+            "group": [
+              202,
+              3
+            ],
+            "kind": "three",
+            "W": 29,
+            "hits": [
+              [
+                "maro",
+                30
+              ]
+            ]
+          },
+          {
+            "G": 22,
+            "group": [
+              405,
+              3
+            ],
+            "kind": "three",
+            "W": 31,
+            "hits": [
+              [
+                "maro",
+                30
+              ],
+              [
+                "maro",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 29,
+            "group": [
+              11,
+              3
+            ],
+            "kind": "three",
+            "W": 40,
+            "hits": [
+              [
+                "maro",
+                41
+              ],
+              [
+                "henua",
+                40
+              ]
+            ]
+          },
+          {
+            "G": 30,
+            "group": [
+              44,
+              3
+            ],
+            "kind": "three",
+            "W": 42,
+            "hits": [
+              [
+                "maro",
+                41
+              ],
+              [
+                "maro",
+                43
+              ]
+            ]
+          },
+          {
+            "G": 35,
+            "group": [
+              2,
+              3
+            ],
+            "kind": "three",
+            "W": 49,
+            "hits": []
+          },
+          {
+            "G": 36,
+            "group": [
+              445,
+              3
+            ],
+            "kind": "three",
+            "W": 50,
+            "hits": [
+              [
+                "maro",
+                51
+              ]
+            ]
+          },
+          {
+            "G": 45,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 63,
+            "hits": [
+              [
+                "henua",
+                63
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab3",
+        "groups": [
+          {
+            "G": 1,
+            "group": [
+              62,
+              3
+            ],
+            "kind": "three",
+            "W": 1,
+            "hits": [
+              [
+                "maro",
+                2
+              ]
+            ]
+          },
+          {
+            "G": 2,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 2,
+            "hits": [
+              [
+                "maro",
+                2
+              ]
+            ]
+          },
+          {
+            "G": 4,
+            "group": [
+              600,
+              4,
+              3
+            ],
+            "kind": "three",
+            "W": 5,
+            "hits": [
+              [
+                "maro",
+                4
+              ]
+            ]
+          },
+          {
+            "G": 5,
+            "group": [
+              40,
+              3
+            ],
+            "kind": "three",
+            "W": 6,
+            "hits": []
+          },
+          {
+            "G": 6,
+            "group": [
+              50,
+              3
+            ],
+            "kind": "both",
+            "W": 8,
+            "hits": [
+              [
+                "maro",
+                8
+              ]
+            ]
+          },
+          {
+            "G": 7,
+            "group": [
+              93,
+              3
+            ],
+            "kind": "three",
+            "W": 9,
+            "hits": [
+              [
+                "maro",
+                8
+              ],
+              [
+                "maro",
+                10
+              ]
+            ]
+          },
+          {
+            "G": 9,
+            "group": [
+              254,
+              3
+            ],
+            "kind": "three",
+            "W": 12,
+            "hits": [
+              [
+                "maro",
+                12
+              ]
+            ]
+          },
+          {
+            "G": 10,
+            "group": [
+              93,
+              3
+            ],
+            "kind": "three",
+            "W": 13,
+            "hits": [
+              [
+                "maro",
+                12
+              ],
+              [
+                "maro",
+                14
+              ]
+            ]
+          },
+          {
+            "G": 11,
+            "group": [
+              254,
+              3
+            ],
+            "kind": "three",
+            "W": 14,
+            "hits": [
+              [
+                "maro",
+                14
+              ]
+            ]
+          },
+          {
+            "G": 12,
+            "group": [
+              93,
+              3
+            ],
+            "kind": "three",
+            "W": 16,
+            "hits": [
+              [
+                "maro",
+                17
+              ]
+            ]
+          },
+          {
+            "G": 13,
+            "group": [
+              741,
+              3
+            ],
+            "kind": "three",
+            "W": 17,
+            "hits": [
+              [
+                "maro",
+                17
+              ]
+            ]
+          },
+          {
+            "G": 14,
+            "group": [
+              445,
+              3
+            ],
+            "kind": "three",
+            "W": 18,
+            "hits": [
+              [
+                "maro",
+                17
+              ],
+              [
+                "maro",
+                19
+              ]
+            ]
+          },
+          {
+            "G": 18,
+            "group": [
+              8,
+              3
+            ],
+            "kind": "three",
+            "W": 24,
+            "hits": [
+              [
+                "maro",
+                23
+              ],
+              [
+                "maro",
+                25
+              ]
+            ]
+          },
+          {
+            "G": 19,
+            "group": [
+              600,
+              3
+            ],
+            "kind": "three",
+            "W": 25,
+            "hits": [
+              [
+                "maro",
+                25
+              ]
+            ]
+          },
+          {
+            "G": 20,
+            "group": [
+              40,
+              3
+            ],
+            "kind": "three",
+            "W": 26,
+            "hits": [
+              [
+                "maro",
+                25
+              ],
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 21,
+            "group": [
+              50,
+              3
+            ],
+            "kind": "both",
+            "W": 27,
+            "hits": [
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 22,
+            "group": [
+              441,
+              3
+            ],
+            "kind": "three",
+            "W": 29,
+            "hits": []
+          },
+          {
+            "G": 23,
+            "group": [
+              670,
+              3
+            ],
+            "kind": "three",
+            "W": 30,
+            "hits": []
+          },
+          {
+            "G": 25,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 33,
+            "hits": [
+              [
+                "maro",
+                32
+              ],
+              [
+                "maro",
+                34
+              ]
+            ]
+          },
+          {
+            "G": 26,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 34,
+            "hits": [
+              [
+                "maro",
+                34
+              ]
+            ]
+          },
+          {
+            "G": 37,
+            "group": [
+              11,
+              3
+            ],
+            "kind": "three",
+            "W": 49,
+            "hits": []
+          },
+          {
+            "G": 38,
+            "group": [
+              739,
+              3
+            ],
+            "kind": "three",
+            "W": 50,
+            "hits": []
+          },
+          {
+            "G": 39,
+            "group": [
+              600,
+              3
+            ],
+            "kind": "three",
+            "W": 51,
+            "hits": []
+          },
+          {
+            "G": 40,
+            "group": [
+              670,
+              3
+            ],
+            "kind": "three",
+            "W": 53,
+            "hits": [
+              [
+                "henua",
+                54
+              ]
+            ]
+          },
+          {
+            "G": 41,
+            "group": [
+              736,
+              3
+            ],
+            "kind": "three",
+            "W": 54,
+            "hits": [
+              [
+                "henua",
+                54
+              ]
+            ]
+          },
+          {
+            "G": 44,
+            "group": [
+              448,
+              50
+            ],
+            "kind": "fifty",
+            "W": 58,
+            "hits": [
+              [
+                "maro",
+                58
+              ]
+            ]
+          },
+          {
+            "G": 45,
+            "group": [
+              736,
+              3
+            ],
+            "kind": "three",
+            "W": 59,
+            "hits": [
+              [
+                "maro",
+                58
+              ],
+              [
+                "maro",
+                60
+              ]
+            ]
+          },
+          {
+            "G": 48,
+            "group": [
+              447,
+              50,
+              44,
+              3
+            ],
+            "kind": "both",
+            "W": 63,
+            "hits": [
+              [
+                "maro",
+                62
+              ],
+              [
+                "maro",
+                64
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab5",
+        "groups": [
+          {
+            "G": 12,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 15,
+            "hits": [
+              [
+                "maro",
+                15
+              ]
+            ]
+          },
+          {
+            "G": 15,
+            "group": [
+              3,
+              40
+            ],
+            "kind": "three",
+            "W": 18,
+            "hits": [
+              [
+                "maro",
+                18
+              ]
+            ]
+          },
+          {
+            "G": 16,
+            "group": [
+              3,
+              50
+            ],
+            "kind": "both",
+            "W": 20,
+            "hits": [
+              [
+                "maro",
+                20
+              ]
+            ]
+          },
+          {
+            "G": 17,
+            "group": [
+              93,
+              3
+            ],
+            "kind": "three",
+            "W": 21,
+            "hits": [
+              [
+                "maro",
+                20
+              ],
+              [
+                "maro",
+                22
+              ]
+            ]
+          },
+          {
+            "G": 18,
+            "group": [
+              681,
+              3
+            ],
+            "kind": "three",
+            "W": 22,
+            "hits": [
+              [
+                "maro",
+                22
+              ]
+            ]
+          },
+          {
+            "G": 19,
+            "group": [
+              27,
+              9,
+              3
+            ],
+            "kind": "three",
+            "W": 23,
+            "hits": [
+              [
+                "maro",
+                22
+              ],
+              [
+                "maro",
+                24
+              ]
+            ]
+          },
+          {
+            "G": 20,
+            "group": [
+              95,
+              60,
+              3
+            ],
+            "kind": "three",
+            "W": 25,
+            "hits": [
+              [
+                "maro",
+                24
+              ]
+            ]
+          },
+          {
+            "G": 21,
+            "group": [
+              95,
+              60,
+              3
+            ],
+            "kind": "three",
+            "W": 26,
+            "hits": [
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 22,
+            "group": [
+              741,
+              3
+            ],
+            "kind": "three",
+            "W": 27,
+            "hits": [
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 23,
+            "group": [
+              445,
+              3
+            ],
+            "kind": "three",
+            "W": 28,
+            "hits": [
+              [
+                "maro",
+                27
+              ],
+              [
+                "maro",
+                29
+              ]
+            ]
+          },
+          {
+            "G": 26,
+            "group": [
+              8,
+              3
+            ],
+            "kind": "three",
+            "W": 32,
+            "hits": [
+              [
+                "maro",
+                31
+              ],
+              [
+                "maro",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 27,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 33,
+            "hits": [
+              [
+                "maro",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 28,
+            "group": [
+              40,
+              3
+            ],
+            "kind": "three",
+            "W": 34,
+            "hits": []
+          },
+          {
+            "G": 29,
+            "group": [
+              50,
+              3
+            ],
+            "kind": "both",
+            "W": 36,
+            "hits": [
+              [
+                "maro",
+                36
+              ]
+            ]
+          },
+          {
+            "G": 30,
+            "group": [
+              670,
+              3
+            ],
+            "kind": "three",
+            "W": 37,
+            "hits": [
+              [
+                "maro",
+                36
+              ],
+              [
+                "maro",
+                38
+              ]
+            ]
+          },
+          {
+            "G": 32,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 39,
+            "hits": [
+              [
+                "maro",
+                38
+              ]
+            ]
+          },
+          {
+            "G": 48,
+            "group": [
+              739,
+              3
+            ],
+            "kind": "three",
+            "W": 59,
+            "hits": [
+              [
+                "henua",
+                58
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab6",
+        "groups": [
+          {
+            "G": 9,
+            "group": [
+              0,
+              3
+            ],
+            "kind": "three",
+            "W": 11,
+            "hits": [
+              [
+                "maro",
+                10
+              ]
+            ]
+          },
+          {
+            "G": 12,
+            "group": [
+              96,
+              3
+            ],
+            "kind": "three",
+            "W": 15,
+            "hits": [
+              [
+                "maro",
+                14
+              ]
+            ]
+          },
+          {
+            "G": 72,
+            "group": [
+              2,
+              10,
+              3
+            ],
+            "kind": "three",
+            "W": 92,
+            "hits": [
+              [
+                "maro",
+                93
+              ]
+            ]
+          },
+          {
+            "G": 90,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 115,
+            "hits": [
+              [
+                "henua",
+                115
+              ]
+            ]
+          },
+          {
+            "G": 91,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 116,
+            "hits": [
+              [
+                "henua",
+                115
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab7",
+        "groups": [
+          {
+            "G": 32,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 36,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Ab8",
+        "groups": [
+          {
+            "G": 49,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 58,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Aa2",
+        "groups": [
+          {
+            "G": 10,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 10,
+            "hits": []
+          },
+          {
+            "G": 70,
+            "group": [
+              306,
+              3
+            ],
+            "kind": "three",
+            "W": 72,
+            "hits": [
+              [
+                "maro",
+                72
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa5",
+        "groups": [
+          {
+            "G": 13,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 14,
+            "hits": []
+          },
+          {
+            "G": 54,
+            "group": [
+              306,
+              3
+            ],
+            "kind": "three",
+            "W": 59,
+            "hits": [
+              [
+                "henua",
+                58
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa6",
+        "groups": [
+          {
+            "G": 17,
+            "group": [
+              74,
+              50,
+              10
+            ],
+            "kind": "fifty",
+            "W": 17,
+            "hits": []
+          },
+          {
+            "G": 30,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 31,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Aa8",
+        "groups": [
+          {
+            "G": 48,
+            "group": [
+              50,
+              10
+            ],
+            "kind": "fifty",
+            "W": 58,
+            "hits": [
+              [
+                "henua",
+                57
+              ]
+            ]
+          },
+          {
+            "G": 55,
+            "group": [
+              380,
+              50
+            ],
+            "kind": "fifty",
+            "W": 67,
+            "hits": []
+          },
+          {
+            "G": 57,
+            "group": [
+              625,
+              5,
+              10,
+              3
+            ],
+            "kind": "three",
+            "W": 69,
+            "hits": [
+              [
+                "maro",
+                69
+              ],
+              [
+                "henua",
+                70
+              ]
+            ]
+          },
+          {
+            "G": 68,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 83,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Cb10",
+        "groups": [
+          {
+            "G": 11,
+            "group": [
+              59,
+              3,
+              1
+            ],
+            "kind": "three",
+            "W": 15,
+            "hits": [
+              [
+                "kihikihi",
+                15
+              ],
+              [
+                "henua",
+                15
+              ]
+            ]
+          },
+          {
+            "G": 18,
+            "group": [
+              3,
+              305
+            ],
+            "kind": "three",
+            "W": 24,
+            "hits": [
+              [
+                "kihikihi",
+                25
+              ]
+            ]
+          },
+          {
+            "G": 20,
+            "group": [
+              3,
+              40
+            ],
+            "kind": "three",
+            "W": 27,
+            "hits": [
+              [
+                "kihikihi",
+                28
+              ]
+            ]
+          },
+          {
+            "G": 21,
+            "group": [
+              3,
+              50
+            ],
+            "kind": "both",
+            "W": 28,
+            "hits": [
+              [
+                "maro",
+                29
+              ],
+              [
+                "kihikihi",
+                28
+              ],
+              [
+                "henua",
+                29
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cb12",
+        "groups": [
+          {
+            "G": 5,
+            "group": [
+              3,
+              70
+            ],
+            "kind": "three",
+            "W": 5,
+            "hits": [
+              [
+                "maro",
+                5
+              ],
+              [
+                "henua",
+                4
+              ]
+            ]
+          },
+          {
+            "G": 11,
+            "group": [
+              3,
+              215
+            ],
+            "kind": "three",
+            "W": 12,
+            "hits": [
+              [
+                "maro",
+                11
+              ]
+            ]
+          },
+          {
+            "G": 13,
+            "group": [
+              40,
+              3
+            ],
+            "kind": "three",
+            "W": 14,
+            "hits": [
+              [
+                "kihikihi",
+                15
+              ]
+            ]
+          },
+          {
+            "G": 14,
+            "group": [
+              3,
+              50
+            ],
+            "kind": "both",
+            "W": 15,
+            "hits": [
+              [
+                "kihikihi",
+                15
+              ],
+              [
+                "kihikihi",
+                16
+              ],
+              [
+                "henua",
+                16
+              ]
+            ]
+          },
+          {
+            "G": 15,
+            "group": [
+              670,
+              3
+            ],
+            "kind": "three",
+            "W": 16,
+            "hits": [
+              [
+                "maro",
+                17
+              ],
+              [
+                "kihikihi",
+                15
+              ],
+              [
+                "kihikihi",
+                16
+              ],
+              [
+                "henua",
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cb13",
+        "groups": [
+          {
+            "G": 22,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 21,
+            "hits": [
+              [
+                "henua",
+                21
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ca12",
+        "groups": [
+          {
+            "G": 15,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 16,
+            "hits": [
+              [
+                "henua",
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ca3",
+        "groups": [
+          {
+            "G": 20,
+            "group": [
+              50,
+              10
+            ],
+            "kind": "fifty",
+            "W": 22,
+            "hits": [
+              [
+                "henua",
+                22
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ca1",
+        "groups": [
+          {
+            "G": 4,
+            "group": [
+              50,
+              10,
+              37
+            ],
+            "kind": "fifty",
+            "W": 4,
+            "hits": [
+              [
+                "henua",
+                3
+              ]
+            ]
+          },
+          {
+            "G": 29,
+            "group": [
+              370,
+              50
+            ],
+            "kind": "fifty",
+            "W": 26,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Er7",
+        "groups": [
+          {
+            "G": 9,
+            "group": [
+              50,
+              6
+            ],
+            "kind": "fifty",
+            "W": 10,
+            "hits": []
+          },
+          {
+            "G": 12,
+            "group": [
+              50,
+              6
+            ],
+            "kind": "fifty",
+            "W": 13,
+            "hits": [
+              [
+                "henua",
+                12
+              ]
+            ]
+          },
+          {
+            "G": 15,
+            "group": [
+              50,
+              6
+            ],
+            "kind": "fifty",
+            "W": 16,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Er9",
+        "groups": [
+          {
+            "G": 27,
+            "group": [
+              50,
+              10
+            ],
+            "kind": "fifty",
+            "W": 29,
+            "hits": [
+              [
+                "henua",
+                29
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ev1",
+        "groups": [
+          {
+            "G": 3,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 3,
+            "hits": []
+          },
+          {
+            "G": 19,
+            "group": [
+              0,
+              6,
+              3
+            ],
+            "kind": "three",
+            "W": 18,
+            "hits": []
+          },
+          {
+            "G": 33,
+            "group": [
+              306,
+              3
+            ],
+            "kind": "three",
+            "W": 31,
+            "hits": [
+              [
+                "kihikihi",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 36,
+            "group": [
+              306,
+              3
+            ],
+            "kind": "three",
+            "W": 34,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Ev3",
+        "groups": [
+          {
+            "G": 2,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 2,
+            "hits": [
+              [
+                "henua",
+                2
+              ]
+            ]
+          },
+          {
+            "G": 5,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 6,
+            "hits": [
+              [
+                "henua",
+                5
+              ]
+            ]
+          },
+          {
+            "G": 24,
+            "group": [
+              6,
+              3
+            ],
+            "kind": "three",
+            "W": 30,
+            "hits": []
+          },
+          {
+            "G": 32,
+            "group": [
+              40,
+              0,
+              3
+            ],
+            "kind": "three",
+            "W": 40,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Ev8",
+        "groups": [
+          {
+            "G": 22,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 23,
+            "hits": [
+              [
+                "henua",
+                24
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "summary": [
+      {
+        "scope": "A",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 4,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 4,
+        "counts": {
+          "maro": {
+            "groups": 4,
+            "segments": 6,
+            "shared": 4
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab5",
+          "Ab6",
+          "Aa2",
+          "Aa5",
+          "Aa8"
+        ],
+        "n": 46,
+        "counts": {
+          "maro": {
+            "groups": 16,
+            "segments": 16,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab5",
+          "Ab6",
+          "Aa2",
+          "Aa5",
+          "Aa8"
+        ],
+        "n": 46,
+        "counts": {
+          "maro": {
+            "groups": 35,
+            "segments": 29,
+            "shared": 18
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 4,
+            "segments": 3,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab6",
+          "Ab7",
+          "Ab8",
+          "Aa2",
+          "Aa5",
+          "Aa6",
+          "Aa8"
+        ],
+        "n": 13,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Ab3",
+          "Ab6",
+          "Ab7",
+          "Ab8",
+          "Aa2",
+          "Aa5",
+          "Aa6",
+          "Aa8"
+        ],
+        "n": 13,
+        "counts": {
+          "maro": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 2
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 2,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 4,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 4,
+        "counts": {
+          "maro": {
+            "groups": 4,
+            "segments": 6,
+            "shared": 4
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 40,
+        "counts": {
+          "maro": {
+            "groups": 15,
+            "segments": 15,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Ab3",
+          "Ab5"
+        ],
+        "n": 40,
+        "counts": {
+          "maro": {
+            "groups": 31,
+            "segments": 25,
+            "shared": 18
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 2,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Ab3"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "A",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Ab3"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 2
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 3,
+            "shared": 3
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 7,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 7,
+        "counts": {
+          "maro": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 5,
+            "segments": 5,
+            "shared": 3
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Cb13",
+          "Ca12",
+          "Ca3",
+          "Ca1"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Cb13",
+          "Ca12",
+          "Ca3",
+          "Ca1"
+        ],
+        "n": 5,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 2,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 3,
+            "shared": 3
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 7,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [
+          "Cb10",
+          "Cb12"
+        ],
+        "n": 7,
+        "counts": {
+          "maro": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 5,
+            "segments": 5,
+            "shared": 3
+          },
+          "henua": {
+            "groups": 3,
+            "segments": 3,
+            "shared": 1
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "C",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Bv3",
+          "Bv12"
+        ],
+        "n": 11,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Bv3",
+          "Bv12"
+        ],
+        "n": 11,
+        "counts": {
+          "maro": {
+            "groups": 9,
+            "segments": 7,
+            "shared": 4
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 2
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Br1",
+          "Br3",
+          "Br6",
+          "Br10",
+          "Bv2",
+          "Bv3",
+          "Bv10",
+          "Bv12"
+        ],
+        "n": 15,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 5,
+            "segments": 5,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Br1",
+          "Br3",
+          "Br6",
+          "Br10",
+          "Bv2",
+          "Bv3",
+          "Bv10",
+          "Bv12"
+        ],
+        "n": 15,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 9,
+            "segments": 10,
+            "shared": 2
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "B",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Ev1",
+          "Ev3"
+        ],
+        "n": 4,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Ev1",
+          "Ev3"
+        ],
+        "n": 4,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Er7",
+          "Er9",
+          "Ev1",
+          "Ev3",
+          "Ev8"
+        ],
+        "n": 8,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Er7",
+          "Er9",
+          "Ev1",
+          "Ev3",
+          "Ev8"
+        ],
+        "n": 8,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 5,
+            "segments": 5,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "E",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "both",
+        "r": 0,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "both",
+        "r": 1,
+        "paired": false,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "three",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Bv3",
+          "Bv12",
+          "Ev1",
+          "Ev3"
+        ],
+        "n": 15,
+        "counts": {
+          "maro": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 2,
+            "segments": 2,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "three",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Bv3",
+          "Bv12",
+          "Ev1",
+          "Ev3"
+        ],
+        "n": 15,
+        "counts": {
+          "maro": {
+            "groups": 9,
+            "segments": 7,
+            "shared": 4
+          },
+          "kihikihi": {
+            "groups": 1,
+            "segments": 1,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 4,
+            "segments": 4,
+            "shared": 2
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "fifty",
+        "r": 0,
+        "paired": false,
+        "ids": [
+          "Br1",
+          "Br3",
+          "Br6",
+          "Br10",
+          "Bv2",
+          "Bv3",
+          "Bv10",
+          "Bv12",
+          "Er7",
+          "Er9",
+          "Ev1",
+          "Ev3",
+          "Ev8"
+        ],
+        "n": 23,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 7,
+            "segments": 7,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "fifty",
+        "r": 1,
+        "paired": false,
+        "ids": [
+          "Br1",
+          "Br3",
+          "Br6",
+          "Br10",
+          "Bv2",
+          "Bv3",
+          "Bv10",
+          "Bv12",
+          "Er7",
+          "Er9",
+          "Ev1",
+          "Ev3",
+          "Ev8"
+        ],
+        "n": 23,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 14,
+            "segments": 15,
+            "shared": 2
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "both",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "both",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "three",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "three",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "fifty",
+        "r": 0,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      },
+      {
+        "scope": "BE",
+        "kind": "fifty",
+        "r": 1,
+        "paired": true,
+        "ids": [],
+        "n": 0,
+        "counts": {
+          "maro": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "kihikihi": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          },
+          "henua": {
+            "groups": 0,
+            "segments": 0,
+            "shared": 0
+          }
+        }
+      }
+    ],
+    "rows": [
+      {
+        "id": "Br1",
+        "groups": [
+          {
+            "G": 3,
+            "group": [
+              50,
+              394
+            ],
+            "kind": "fifty",
+            "W": 3,
+            "hits": [
+              [
+                "henua",
+                2
+              ]
+            ]
+          },
+          {
+            "G": 7,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 7,
+            "hits": [
+              [
+                "henua",
+                6
+              ],
+              [
+                "henua",
+                8
+              ]
+            ]
+          },
+          {
+            "G": 16,
+            "group": [
+              50,
+              394
+            ],
+            "kind": "fifty",
+            "W": 15,
+            "hits": [
+              [
+                "henua",
+                15
+              ]
+            ]
+          },
+          {
+            "G": 20,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 19,
+            "hits": [
+              [
+                "henua",
+                19
+              ]
+            ]
+          },
+          {
+            "G": 28,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 27,
+            "hits": [
+              [
+                "henua",
+                27
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Br3",
+        "groups": [
+          {
+            "G": 6,
+            "group": [
+              330,
+              50,
+              43
+            ],
+            "kind": "fifty",
+            "W": 6,
+            "hits": []
+          },
+          {
+            "G": 26,
+            "group": [
+              50,
+              43
+            ],
+            "kind": "fifty",
+            "W": 27,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Br6",
+        "groups": [
+          {
+            "G": 16,
+            "group": [
+              50,
+              43
+            ],
+            "kind": "fifty",
+            "W": 20,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Br10",
+        "groups": [
+          {
+            "G": 15,
+            "group": [
+              380,
+              50
+            ],
+            "kind": "fifty",
+            "W": 17,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Bv2",
+        "groups": [
+          {
+            "G": 15,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 18,
+            "hits": [
+              [
+                "henua",
+                19
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Bv3",
+        "groups": [
+          {
+            "G": 5,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 6,
+            "hits": [
+              [
+                "henua",
+                6
+              ]
+            ]
+          },
+          {
+            "G": 6,
+            "group": [
+              381,
+              3
+            ],
+            "kind": "three",
+            "W": 7,
+            "hits": [
+              [
+                "maro",
+                8
+              ],
+              [
+                "henua",
+                6
+              ]
+            ]
+          },
+          {
+            "G": 33,
+            "group": [
+              65,
+              3
+            ],
+            "kind": "three",
+            "W": 40,
+            "hits": [
+              [
+                "maro",
+                41
+              ]
+            ]
+          },
+          {
+            "G": 35,
+            "group": [
+              235,
+              65,
+              3
+            ],
+            "kind": "three",
+            "W": 42,
+            "hits": [
+              [
+                "maro",
+                41
+              ],
+              [
+                "maro",
+                43
+              ]
+            ]
+          },
+          {
+            "G": 36,
+            "group": [
+              100,
+              3
+            ],
+            "kind": "three",
+            "W": 44,
+            "hits": [
+              [
+                "maro",
+                43
+              ],
+              [
+                "henua",
+                45
+              ]
+            ]
+          },
+          {
+            "G": 38,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 46,
+            "hits": [
+              [
+                "henua",
+                45
+              ]
+            ]
+          },
+          {
+            "G": 40,
+            "group": [
+              13,
+              3
+            ],
+            "kind": "three",
+            "W": 48,
+            "hits": [
+              [
+                "henua",
+                48
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Bv10",
+        "groups": [
+          {
+            "G": 36,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 39,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Bv12",
+        "groups": [
+          {
+            "G": 10,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 14,
+            "hits": []
+          },
+          {
+            "G": 21,
+            "group": [
+              202,
+              3
+            ],
+            "kind": "three",
+            "W": 29,
+            "hits": [
+              [
+                "maro",
+                30
+              ]
+            ]
+          },
+          {
+            "G": 22,
+            "group": [
+              405,
+              3
+            ],
+            "kind": "three",
+            "W": 30,
+            "hits": [
+              [
+                "maro",
+                30
+              ]
+            ]
+          },
+          {
+            "G": 29,
+            "group": [
+              11,
+              3
+            ],
+            "kind": "three",
+            "W": 40,
+            "hits": [
+              [
+                "maro",
+                41
+              ],
+              [
+                "henua",
+                40
+              ]
+            ]
+          },
+          {
+            "G": 31,
+            "group": [
+              3
+            ],
+            "kind": "three",
+            "W": 42,
+            "hits": [
+              [
+                "maro",
+                41
+              ],
+              [
+                "maro",
+                43
+              ]
+            ]
+          },
+          {
+            "G": 36,
+            "group": [
+              2,
+              3
+            ],
+            "kind": "three",
+            "W": 49,
+            "hits": []
+          },
+          {
+            "G": 37,
+            "group": [
+              445,
+              3
+            ],
+            "kind": "three",
+            "W": 50,
+            "hits": [
+              [
+                "maro",
+                51
+              ]
+            ]
+          },
+          {
+            "G": 46,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 63,
+            "hits": [
+              [
+                "henua",
+                63
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab3",
+        "groups": [
+          {
+            "G": 1,
+            "group": [
+              62,
+              3
+            ],
+            "kind": "three",
+            "W": 1,
+            "hits": [
+              [
+                "maro",
+                2
+              ]
+            ]
+          },
+          {
+            "G": 2,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 2,
+            "hits": [
+              [
+                "maro",
+                2
+              ]
+            ]
+          },
+          {
+            "G": 4,
+            "group": [
+              600,
+              4,
+              3
+            ],
+            "kind": "three",
+            "W": 5,
+            "hits": [
+              [
+                "maro",
+                4
+              ]
+            ]
+          },
+          {
+            "G": 5,
+            "group": [
+              40,
+              3
+            ],
+            "kind": "three",
+            "W": 6,
+            "hits": []
+          },
+          {
+            "G": 6,
+            "group": [
+              50,
+              3
+            ],
+            "kind": "both",
+            "W": 8,
+            "hits": [
+              [
+                "maro",
+                8
+              ]
+            ]
+          },
+          {
+            "G": 7,
+            "group": [
+              93,
+              3
+            ],
+            "kind": "three",
+            "W": 9,
+            "hits": [
+              [
+                "maro",
+                8
+              ],
+              [
+                "maro",
+                10
+              ]
+            ]
+          },
+          {
+            "G": 9,
+            "group": [
+              254,
+              3
+            ],
+            "kind": "three",
+            "W": 12,
+            "hits": [
+              [
+                "maro",
+                12
+              ]
+            ]
+          },
+          {
+            "G": 10,
+            "group": [
+              93,
+              3
+            ],
+            "kind": "three",
+            "W": 13,
+            "hits": [
+              [
+                "maro",
+                12
+              ],
+              [
+                "maro",
+                14
+              ]
+            ]
+          },
+          {
+            "G": 11,
+            "group": [
+              254,
+              3
+            ],
+            "kind": "three",
+            "W": 14,
+            "hits": [
+              [
+                "maro",
+                14
+              ]
+            ]
+          },
+          {
+            "G": 12,
+            "group": [
+              93,
+              3
+            ],
+            "kind": "three",
+            "W": 15,
+            "hits": [
+              [
+                "maro",
+                14
+              ]
+            ]
+          },
+          {
+            "G": 14,
+            "group": [
+              3
+            ],
+            "kind": "three",
+            "W": 18,
+            "hits": [
+              [
+                "maro",
+                17
+              ],
+              [
+                "maro",
+                19
+              ]
+            ]
+          },
+          {
+            "G": 15,
+            "group": [
+              445,
+              3
+            ],
+            "kind": "three",
+            "W": 19,
+            "hits": [
+              [
+                "maro",
+                19
+              ]
+            ]
+          },
+          {
+            "G": 19,
+            "group": [
+              8,
+              3
+            ],
+            "kind": "three",
+            "W": 25,
+            "hits": [
+              [
+                "maro",
+                25
+              ]
+            ]
+          },
+          {
+            "G": 20,
+            "group": [
+              600,
+              3
+            ],
+            "kind": "three",
+            "W": 26,
+            "hits": [
+              [
+                "maro",
+                25
+              ],
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 21,
+            "group": [
+              40,
+              3
+            ],
+            "kind": "three",
+            "W": 27,
+            "hits": [
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 22,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 28,
+            "hits": [
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 23,
+            "group": [
+              3
+            ],
+            "kind": "three",
+            "W": 30,
+            "hits": []
+          },
+          {
+            "G": 24,
+            "group": [
+              441,
+              3
+            ],
+            "kind": "three",
+            "W": 31,
+            "hits": [
+              [
+                "maro",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 25,
+            "group": [
+              670,
+              3
+            ],
+            "kind": "three",
+            "W": 32,
+            "hits": [
+              [
+                "maro",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 27,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 35,
+            "hits": [
+              [
+                "maro",
+                34
+              ],
+              [
+                "maro",
+                36
+              ]
+            ]
+          },
+          {
+            "G": 28,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 36,
+            "hits": [
+              [
+                "maro",
+                36
+              ]
+            ]
+          },
+          {
+            "G": 39,
+            "group": [
+              11,
+              3
+            ],
+            "kind": "three",
+            "W": 51,
+            "hits": []
+          },
+          {
+            "G": 40,
+            "group": [
+              739,
+              3
+            ],
+            "kind": "three",
+            "W": 52,
+            "hits": []
+          },
+          {
+            "G": 41,
+            "group": [
+              600,
+              3
+            ],
+            "kind": "three",
+            "W": 53,
+            "hits": [
+              [
+                "henua",
+                54
+              ]
+            ]
+          },
+          {
+            "G": 42,
+            "group": [
+              670,
+              3
+            ],
+            "kind": "three",
+            "W": 54,
+            "hits": [
+              [
+                "henua",
+                54
+              ]
+            ]
+          },
+          {
+            "G": 43,
+            "group": [
+              736,
+              3
+            ],
+            "kind": "three",
+            "W": 56,
+            "hits": []
+          },
+          {
+            "G": 46,
+            "group": [
+              448,
+              50
+            ],
+            "kind": "fifty",
+            "W": 60,
+            "hits": [
+              [
+                "maro",
+                60
+              ]
+            ]
+          },
+          {
+            "G": 47,
+            "group": [
+              736,
+              3
+            ],
+            "kind": "three",
+            "W": 61,
+            "hits": [
+              [
+                "maro",
+                60
+              ],
+              [
+                "maro",
+                62
+              ]
+            ]
+          },
+          {
+            "G": 50,
+            "group": [
+              447,
+              50,
+              44,
+              3
+            ],
+            "kind": "both",
+            "W": 65,
+            "hits": [
+              [
+                "maro",
+                64
+              ],
+              [
+                "maro",
+                66
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab5",
+        "groups": [
+          {
+            "G": 11,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 14,
+            "hits": [
+              [
+                "maro",
+                15
+              ]
+            ]
+          },
+          {
+            "G": 14,
+            "group": [
+              3,
+              40
+            ],
+            "kind": "three",
+            "W": 17,
+            "hits": [
+              [
+                "maro",
+                18
+              ]
+            ]
+          },
+          {
+            "G": 15,
+            "group": [
+              3,
+              50
+            ],
+            "kind": "both",
+            "W": 19,
+            "hits": [
+              [
+                "maro",
+                18
+              ],
+              [
+                "maro",
+                20
+              ]
+            ]
+          },
+          {
+            "G": 16,
+            "group": [
+              93,
+              3
+            ],
+            "kind": "three",
+            "W": 20,
+            "hits": [
+              [
+                "maro",
+                20
+              ]
+            ]
+          },
+          {
+            "G": 17,
+            "group": [
+              681,
+              3
+            ],
+            "kind": "three",
+            "W": 21,
+            "hits": [
+              [
+                "maro",
+                20
+              ],
+              [
+                "maro",
+                22
+              ]
+            ]
+          },
+          {
+            "G": 18,
+            "group": [
+              27,
+              9,
+              3
+            ],
+            "kind": "three",
+            "W": 22,
+            "hits": [
+              [
+                "maro",
+                22
+              ]
+            ]
+          },
+          {
+            "G": 19,
+            "group": [
+              60,
+              95,
+              3
+            ],
+            "kind": "three",
+            "W": 24,
+            "hits": [
+              [
+                "maro",
+                24
+              ]
+            ]
+          },
+          {
+            "G": 20,
+            "group": [
+              60,
+              95,
+              3
+            ],
+            "kind": "three",
+            "W": 25,
+            "hits": [
+              [
+                "maro",
+                24
+              ]
+            ]
+          },
+          {
+            "G": 21,
+            "group": [
+              741,
+              3
+            ],
+            "kind": "three",
+            "W": 26,
+            "hits": [
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 22,
+            "group": [
+              445,
+              3
+            ],
+            "kind": "three",
+            "W": 27,
+            "hits": [
+              [
+                "maro",
+                27
+              ]
+            ]
+          },
+          {
+            "G": 25,
+            "group": [
+              8,
+              3
+            ],
+            "kind": "three",
+            "W": 31,
+            "hits": [
+              [
+                "maro",
+                31
+              ],
+              [
+                "maro",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 26,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 32,
+            "hits": [
+              [
+                "maro",
+                31
+              ],
+              [
+                "maro",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 27,
+            "group": [
+              40,
+              3
+            ],
+            "kind": "three",
+            "W": 34,
+            "hits": []
+          },
+          {
+            "G": 28,
+            "group": [
+              50,
+              3
+            ],
+            "kind": "both",
+            "W": 35,
+            "hits": [
+              [
+                "maro",
+                36
+              ]
+            ]
+          },
+          {
+            "G": 29,
+            "group": [
+              670,
+              3
+            ],
+            "kind": "three",
+            "W": 36,
+            "hits": [
+              [
+                "maro",
+                36
+              ]
+            ]
+          },
+          {
+            "G": 31,
+            "group": [
+              605,
+              3
+            ],
+            "kind": "three",
+            "W": 39,
+            "hits": [
+              [
+                "maro",
+                38
+              ]
+            ]
+          },
+          {
+            "G": 47,
+            "group": [
+              739,
+              3
+            ],
+            "kind": "three",
+            "W": 58,
+            "hits": [
+              [
+                "henua",
+                58
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab6",
+        "groups": [
+          {
+            "G": 9,
+            "group": [
+              326,
+              3
+            ],
+            "kind": "three",
+            "W": 11,
+            "hits": [
+              [
+                "maro",
+                10
+              ]
+            ]
+          },
+          {
+            "G": 13,
+            "group": [
+              3
+            ],
+            "kind": "three",
+            "W": 16,
+            "hits": []
+          },
+          {
+            "G": 74,
+            "group": [
+              2,
+              10,
+              3
+            ],
+            "kind": "three",
+            "W": 92,
+            "hits": [
+              [
+                "maro",
+                93
+              ]
+            ]
+          },
+          {
+            "G": 92,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 115,
+            "hits": [
+              [
+                "henua",
+                115
+              ]
+            ]
+          },
+          {
+            "G": 93,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 116,
+            "hits": [
+              [
+                "henua",
+                115
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ab7",
+        "groups": [
+          {
+            "G": 33,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 37,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Ab8",
+        "groups": [
+          {
+            "G": 51,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 57,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Aa2",
+        "groups": [
+          {
+            "G": 10,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 10,
+            "hits": []
+          },
+          {
+            "G": 70,
+            "group": [
+              306,
+              3
+            ],
+            "kind": "three",
+            "W": 72,
+            "hits": [
+              [
+                "maro",
+                72
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa5",
+        "groups": [
+          {
+            "G": 13,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 15,
+            "hits": []
+          },
+          {
+            "G": 51,
+            "group": [
+              306,
+              3
+            ],
+            "kind": "three",
+            "W": 58,
+            "hits": [
+              [
+                "maro",
+                57
+              ],
+              [
+                "henua",
+                58
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Aa6",
+        "groups": [
+          {
+            "G": 16,
+            "group": [
+              17,
+              17,
+              74,
+              50,
+              10
+            ],
+            "kind": "fifty",
+            "W": 17,
+            "hits": []
+          },
+          {
+            "G": 29,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 30,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Aa8",
+        "groups": [
+          {
+            "G": 47,
+            "group": [
+              50,
+              10
+            ],
+            "kind": "fifty",
+            "W": 58,
+            "hits": [
+              [
+                "henua",
+                57
+              ]
+            ]
+          },
+          {
+            "G": 52,
+            "group": [
+              380,
+              50
+            ],
+            "kind": "fifty",
+            "W": 65,
+            "hits": []
+          },
+          {
+            "G": 54,
+            "group": [
+              625,
+              5,
+              10,
+              3
+            ],
+            "kind": "three",
+            "W": 67,
+            "hits": []
+          },
+          {
+            "G": 63,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 78,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Cb10",
+        "groups": [
+          {
+            "G": 11,
+            "group": [
+              59,
+              3,
+              1
+            ],
+            "kind": "three",
+            "W": 15,
+            "hits": [
+              [
+                "kihikihi",
+                15
+              ],
+              [
+                "henua",
+                15
+              ]
+            ]
+          },
+          {
+            "G": 18,
+            "group": [
+              3,
+              305
+            ],
+            "kind": "three",
+            "W": 24,
+            "hits": [
+              [
+                "kihikihi",
+                25
+              ]
+            ]
+          },
+          {
+            "G": 20,
+            "group": [
+              3,
+              40
+            ],
+            "kind": "three",
+            "W": 27,
+            "hits": [
+              [
+                "kihikihi",
+                28
+              ]
+            ]
+          },
+          {
+            "G": 21,
+            "group": [
+              3,
+              50
+            ],
+            "kind": "both",
+            "W": 28,
+            "hits": [
+              [
+                "maro",
+                29
+              ],
+              [
+                "kihikihi",
+                28
+              ],
+              [
+                "henua",
+                29
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cb12",
+        "groups": [
+          {
+            "G": 5,
+            "group": [
+              3,
+              70
+            ],
+            "kind": "three",
+            "W": 5,
+            "hits": [
+              [
+                "maro",
+                5
+              ],
+              [
+                "henua",
+                4
+              ]
+            ]
+          },
+          {
+            "G": 11,
+            "group": [
+              3,
+              215
+            ],
+            "kind": "three",
+            "W": 12,
+            "hits": [
+              [
+                "maro",
+                11
+              ]
+            ]
+          },
+          {
+            "G": 13,
+            "group": [
+              40,
+              3
+            ],
+            "kind": "three",
+            "W": 14,
+            "hits": [
+              [
+                "kihikihi",
+                15
+              ]
+            ]
+          },
+          {
+            "G": 14,
+            "group": [
+              3,
+              50
+            ],
+            "kind": "both",
+            "W": 15,
+            "hits": [
+              [
+                "kihikihi",
+                15
+              ],
+              [
+                "kihikihi",
+                16
+              ],
+              [
+                "henua",
+                16
+              ]
+            ]
+          },
+          {
+            "G": 15,
+            "group": [
+              670,
+              3
+            ],
+            "kind": "three",
+            "W": 16,
+            "hits": [
+              [
+                "maro",
+                17
+              ],
+              [
+                "kihikihi",
+                15
+              ],
+              [
+                "kihikihi",
+                16
+              ],
+              [
+                "henua",
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Cb13",
+        "groups": [
+          {
+            "G": 22,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 21,
+            "hits": [
+              [
+                "henua",
+                21
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ca12",
+        "groups": [
+          {
+            "G": 15,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 16,
+            "hits": [
+              [
+                "henua",
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ca3",
+        "groups": [
+          {
+            "G": 22,
+            "group": [
+              50,
+              10
+            ],
+            "kind": "fifty",
+            "W": 22,
+            "hits": [
+              [
+                "henua",
+                22
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ca1",
+        "groups": [
+          {
+            "G": 3,
+            "group": [
+              50,
+              10,
+              37
+            ],
+            "kind": "fifty",
+            "W": 3,
+            "hits": [
+              [
+                "henua",
+                3
+              ]
+            ]
+          },
+          {
+            "G": 26,
+            "group": [
+              370,
+              50
+            ],
+            "kind": "fifty",
+            "W": 26,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Er7",
+        "groups": [
+          {
+            "G": 8,
+            "group": [
+              50,
+              6
+            ],
+            "kind": "fifty",
+            "W": 9,
+            "hits": [
+              [
+                "henua",
+                8
+              ]
+            ]
+          },
+          {
+            "G": 11,
+            "group": [
+              50,
+              6
+            ],
+            "kind": "fifty",
+            "W": 12,
+            "hits": [
+              [
+                "henua",
+                12
+              ]
+            ]
+          },
+          {
+            "G": 14,
+            "group": [
+              50,
+              6
+            ],
+            "kind": "fifty",
+            "W": 16,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Er9",
+        "groups": [
+          {
+            "G": 27,
+            "group": [
+              50,
+              10
+            ],
+            "kind": "fifty",
+            "W": 30,
+            "hits": [
+              [
+                "henua",
+                29
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Ev1",
+        "groups": [
+          {
+            "G": 2,
+            "group": [
+              50,
+              0
+            ],
+            "kind": "fifty",
+            "W": 2,
+            "hits": []
+          },
+          {
+            "G": 15,
+            "group": [
+              3
+            ],
+            "kind": "three",
+            "W": 15,
+            "hits": []
+          },
+          {
+            "G": 30,
+            "group": [
+              306,
+              3
+            ],
+            "kind": "three",
+            "W": 31,
+            "hits": [
+              [
+                "kihikihi",
+                32
+              ]
+            ]
+          },
+          {
+            "G": 33,
+            "group": [
+              306,
+              3
+            ],
+            "kind": "three",
+            "W": 34,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Ev3",
+        "groups": [
+          {
+            "G": 2,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 2,
+            "hits": [
+              [
+                "henua",
+                2
+              ]
+            ]
+          },
+          {
+            "G": 5,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 6,
+            "hits": [
+              [
+                "henua",
+                5
+              ]
+            ]
+          },
+          {
+            "G": 24,
+            "group": [
+              6,
+              3
+            ],
+            "kind": "three",
+            "W": 29,
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Ev8",
+        "groups": [
+          {
+            "G": 21,
+            "group": [
+              50
+            ],
+            "kind": "fifty",
+            "W": 22,
+            "hits": []
+          }
+        ]
+      }
+    ]
+  }
+]
