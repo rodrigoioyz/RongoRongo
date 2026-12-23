@@ -1,0 +1,1980 @@
+[
+  [
+    {
+      "scope": "BC",
+      "code": 11,
+      "r": 0,
+      "all": [
+        46,
+        157
+      ],
+      "near": [
+        2,
+        3
+      ],
+      "far": [
+        2,
+        2
+      ],
+      "byLine": [
+        {
+          "id": "Bv5",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            2,
+            2
+          ]
+        },
+        {
+          "id": "Cb6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ca9",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Bv5",
+          "W": 12,
+          "candidates": [
+            10
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb6",
+          "W": 29,
+          "candidates": [
+            32
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca9",
+          "W": 15,
+          "candidates": [
+            16
+          ],
+          "suffix": true
+        }
+      ]
+    },
+    {
+      "scope": "BC",
+      "code": 11,
+      "r": 1,
+      "all": [
+        46,
+        157
+      ],
+      "near": [
+        4,
+        5
+      ],
+      "far": [
+        4,
+        5
+      ],
+      "byLine": [
+        {
+          "id": "Bv5",
+          "near": [
+            2,
+            2
+          ],
+          "far": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "Bv6",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "Cb6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ca9",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Bv5",
+          "W": 12,
+          "candidates": [
+            10
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Bv5",
+          "W": 48,
+          "candidates": [
+            38
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Bv6",
+          "W": 26,
+          "candidates": [
+            23
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb6",
+          "W": 29,
+          "candidates": [
+            32
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca9",
+          "W": 15,
+          "candidates": [
+            16
+          ],
+          "suffix": true
+        }
+      ]
+    },
+    {
+      "scope": "BC",
+      "code": 50,
+      "r": 0,
+      "all": [
+        46,
+        157
+      ],
+      "near": [
+        2,
+        6
+      ],
+      "far": [
+        7,
+        21
+      ],
+      "byLine": [
+        {
+          "id": "Br1",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            4,
+            9
+          ]
+        },
+        {
+          "id": "Bv2",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Bv3",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "Cb13",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Ca12",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ca3",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            2,
+            8
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Br1",
+          "W": 17,
+          "candidates": [
+            20
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Bv2",
+          "W": 19,
+          "candidates": [
+            15
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Bv3",
+          "W": 6,
+          "candidates": [
+            5
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb13",
+          "W": 21,
+          "candidates": [
+            22
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca12",
+          "W": 16,
+          "candidates": [
+            15
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca3",
+          "W": 22,
+          "candidates": [
+            20
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "BC",
+      "code": 50,
+      "r": 1,
+      "all": [
+        46,
+        157
+      ],
+      "near": [
+        5,
+        12
+      ],
+      "far": [
+        8,
+        28
+      ],
+      "byLine": [
+        {
+          "id": "Br1",
+          "near": [
+            1,
+            3
+          ],
+          "far": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "Bv2",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Bv3",
+          "near": [
+            2,
+            2
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Cb10",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Cb12",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "Cb13",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Ca12",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ca3",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            2,
+            8
+          ]
+        },
+        {
+          "id": "Ca1",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            2,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Br1",
+          "W": 17,
+          "candidates": [
+            20
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Br1",
+          "W": 27,
+          "candidates": [
+            32
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Br1",
+          "W": 29,
+          "candidates": [
+            32
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Bv2",
+          "W": 19,
+          "candidates": [
+            15
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Bv3",
+          "W": 6,
+          "candidates": [
+            5
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Bv3",
+          "W": 45,
+          "candidates": [
+            40
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb10",
+          "W": 29,
+          "candidates": [
+            21
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Cb12",
+          "W": 16,
+          "candidates": [
+            14
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb13",
+          "W": 21,
+          "candidates": [
+            22
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca12",
+          "W": 16,
+          "candidates": [
+            15
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca3",
+          "W": 22,
+          "candidates": [
+            20
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca1",
+          "W": 3,
+          "candidates": [
+            4
+          ],
+          "suffix": true
+        }
+      ]
+    },
+    {
+      "scope": "A",
+      "code": 11,
+      "r": 0,
+      "all": [
+        16,
+        100
+      ],
+      "near": [
+        0,
+        2
+      ],
+      "far": [
+        1,
+        7
+      ],
+      "byLine": [
+        {
+          "id": "Aa2",
+          "near": [
+            0,
+            2
+          ],
+          "far": [
+            1,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Aa2",
+          "W": 56,
+          "candidates": [
+            54
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa2",
+          "W": 62,
+          "candidates": [
+            60
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "A",
+      "code": 11,
+      "r": 1,
+      "all": [
+        16,
+        100
+      ],
+      "near": [
+        1,
+        7
+      ],
+      "far": [
+        0,
+        17
+      ],
+      "byLine": [
+        {
+          "id": "Aa2",
+          "near": [
+            1,
+            5
+          ],
+          "far": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "Aa3",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "Aa5",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            10
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Aa2",
+          "W": 37,
+          "candidates": [
+            35
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa2",
+          "W": 51,
+          "candidates": [
+            50
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Aa2",
+          "W": 56,
+          "candidates": [
+            54
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa2",
+          "W": 62,
+          "candidates": [
+            60
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa2",
+          "W": 83,
+          "candidates": [
+            79
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa3",
+          "W": 13,
+          "candidates": [
+            11
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa5",
+          "W": 49,
+          "candidates": [
+            46
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "A",
+      "code": 50,
+      "r": 0,
+      "all": [
+        16,
+        100
+      ],
+      "near": [
+        0,
+        1
+      ],
+      "far": [
+        0,
+        7
+      ],
+      "byLine": [
+        {
+          "id": "Ab6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Ab6",
+          "W": 115,
+          "candidates": [
+            90
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "A",
+      "code": 50,
+      "r": 1,
+      "all": [
+        16,
+        100
+      ],
+      "near": [
+        0,
+        1
+      ],
+      "far": [
+        0,
+        7
+      ],
+      "byLine": [
+        {
+          "id": "Ab6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Ab6",
+          "W": 115,
+          "candidates": [
+            90,
+            91
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "E",
+      "code": 11,
+      "r": 0,
+      "all": [
+        5,
+        77
+      ],
+      "near": [
+        0,
+        0
+      ],
+      "far": [
+        0,
+        0
+      ],
+      "byLine": [],
+      "matches": []
+    },
+    {
+      "scope": "E",
+      "code": 11,
+      "r": 1,
+      "all": [
+        5,
+        77
+      ],
+      "near": [
+        0,
+        0
+      ],
+      "far": [
+        0,
+        0
+      ],
+      "byLine": [],
+      "matches": []
+    },
+    {
+      "scope": "E",
+      "code": 50,
+      "r": 0,
+      "all": [
+        5,
+        77
+      ],
+      "near": [
+        0,
+        2
+      ],
+      "far": [
+        2,
+        10
+      ],
+      "byLine": [
+        {
+          "id": "Er9",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": "Ev3",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Er9",
+          "W": 29,
+          "candidates": [
+            27
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ev3",
+          "W": 2,
+          "candidates": [
+            2
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "E",
+      "code": 50,
+      "r": 1,
+      "all": [
+        5,
+        77
+      ],
+      "near": [
+        0,
+        5
+      ],
+      "far": [
+        2,
+        13
+      ],
+      "byLine": [
+        {
+          "id": "Er7",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Er9",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            2,
+            3
+          ]
+        },
+        {
+          "id": "Ev3",
+          "near": [
+            0,
+            2
+          ],
+          "far": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "Ev8",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            3
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Er7",
+          "W": 12,
+          "candidates": [
+            12
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Er9",
+          "W": 29,
+          "candidates": [
+            27
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ev3",
+          "W": 2,
+          "candidates": [
+            2
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ev3",
+          "W": 5,
+          "candidates": [
+            5
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ev8",
+          "W": 24,
+          "candidates": [
+            22
+          ],
+          "suffix": false
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "scope": "BC",
+      "code": 11,
+      "r": 0,
+      "all": [
+        46,
+        157
+      ],
+      "near": [
+        2,
+        3
+      ],
+      "far": [
+        2,
+        2
+      ],
+      "byLine": [
+        {
+          "id": "Bv5",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            2,
+            2
+          ]
+        },
+        {
+          "id": "Cb6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ca9",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Bv5",
+          "W": 12,
+          "candidates": [
+            10
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb6",
+          "W": 29,
+          "candidates": [
+            31
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca9",
+          "W": 15,
+          "candidates": [
+            16
+          ],
+          "suffix": true
+        }
+      ]
+    },
+    {
+      "scope": "BC",
+      "code": 11,
+      "r": 1,
+      "all": [
+        46,
+        157
+      ],
+      "near": [
+        4,
+        5
+      ],
+      "far": [
+        4,
+        5
+      ],
+      "byLine": [
+        {
+          "id": "Bv5",
+          "near": [
+            2,
+            2
+          ],
+          "far": [
+            1,
+            1
+          ]
+        },
+        {
+          "id": "Bv6",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "Cb6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ca9",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Bv5",
+          "W": 12,
+          "candidates": [
+            10
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Bv5",
+          "W": 48,
+          "candidates": [
+            38
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Bv6",
+          "W": 26,
+          "candidates": [
+            23
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb6",
+          "W": 29,
+          "candidates": [
+            31
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca9",
+          "W": 15,
+          "candidates": [
+            16
+          ],
+          "suffix": true
+        }
+      ]
+    },
+    {
+      "scope": "BC",
+      "code": 50,
+      "r": 0,
+      "all": [
+        46,
+        157
+      ],
+      "near": [
+        4,
+        8
+      ],
+      "far": [
+        8,
+        25
+      ],
+      "byLine": [
+        {
+          "id": "Br1",
+          "near": [
+            2,
+            3
+          ],
+          "far": [
+            3,
+            7
+          ]
+        },
+        {
+          "id": "Bv3",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "Cb13",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Ca12",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ca3",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            2,
+            8
+          ]
+        },
+        {
+          "id": "Ca1",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            2,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Br1",
+          "W": 15,
+          "candidates": [
+            16
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Br1",
+          "W": 19,
+          "candidates": [
+            20
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Br1",
+          "W": 27,
+          "candidates": [
+            28
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Bv3",
+          "W": 6,
+          "candidates": [
+            5
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb13",
+          "W": 21,
+          "candidates": [
+            22
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca12",
+          "W": 16,
+          "candidates": [
+            15
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca3",
+          "W": 22,
+          "candidates": [
+            22
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca1",
+          "W": 3,
+          "candidates": [
+            3
+          ],
+          "suffix": true
+        }
+      ]
+    },
+    {
+      "scope": "BC",
+      "code": 50,
+      "r": 1,
+      "all": [
+        46,
+        157
+      ],
+      "near": [
+        6,
+        12
+      ],
+      "far": [
+        7,
+        28
+      ],
+      "byLine": [
+        {
+          "id": "Br1",
+          "near": [
+            2,
+            3
+          ],
+          "far": [
+            3,
+            7
+          ]
+        },
+        {
+          "id": "Bv2",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Bv3",
+          "near": [
+            2,
+            2
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Cb10",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Cb12",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            0,
+            2
+          ]
+        },
+        {
+          "id": "Cb13",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Ca12",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ca3",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            2,
+            8
+          ]
+        },
+        {
+          "id": "Ca1",
+          "near": [
+            1,
+            1
+          ],
+          "far": [
+            2,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Br1",
+          "W": 15,
+          "candidates": [
+            16
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Br1",
+          "W": 19,
+          "candidates": [
+            20
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Br1",
+          "W": 27,
+          "candidates": [
+            28
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Bv2",
+          "W": 19,
+          "candidates": [
+            15
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Bv3",
+          "W": 6,
+          "candidates": [
+            5
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Bv3",
+          "W": 45,
+          "candidates": [
+            38
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb10",
+          "W": 29,
+          "candidates": [
+            21
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Cb12",
+          "W": 16,
+          "candidates": [
+            14
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Cb13",
+          "W": 21,
+          "candidates": [
+            22
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca12",
+          "W": 16,
+          "candidates": [
+            15
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca3",
+          "W": 22,
+          "candidates": [
+            22
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ca1",
+          "W": 3,
+          "candidates": [
+            3
+          ],
+          "suffix": true
+        }
+      ]
+    },
+    {
+      "scope": "A",
+      "code": 11,
+      "r": 0,
+      "all": [
+        16,
+        100
+      ],
+      "near": [
+        0,
+        3
+      ],
+      "far": [
+        1,
+        17
+      ],
+      "byLine": [
+        {
+          "id": "Aa2",
+          "near": [
+            0,
+            2
+          ],
+          "far": [
+            1,
+            7
+          ]
+        },
+        {
+          "id": "Aa5",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            10
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Aa2",
+          "W": 56,
+          "candidates": [
+            54
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa2",
+          "W": 62,
+          "candidates": [
+            60
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa5",
+          "W": 49,
+          "candidates": [
+            43
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "A",
+      "code": 11,
+      "r": 1,
+      "all": [
+        16,
+        100
+      ],
+      "near": [
+        1,
+        8
+      ],
+      "far": [
+        0,
+        21
+      ],
+      "byLine": [
+        {
+          "id": "Aa2",
+          "near": [
+            1,
+            5
+          ],
+          "far": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "Aa3",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            3
+          ]
+        },
+        {
+          "id": "Aa5",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            10
+          ]
+        },
+        {
+          "id": "Aa6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            4
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Aa2",
+          "W": 37,
+          "candidates": [
+            35
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa2",
+          "W": 51,
+          "candidates": [
+            50
+          ],
+          "suffix": true
+        },
+        {
+          "id": "Aa2",
+          "W": 56,
+          "candidates": [
+            54
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa2",
+          "W": 62,
+          "candidates": [
+            60
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa2",
+          "W": 83,
+          "candidates": [
+            79
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa3",
+          "W": 13,
+          "candidates": [
+            11
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa5",
+          "W": 49,
+          "candidates": [
+            43
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Aa6",
+          "W": 64,
+          "candidates": [
+            61
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "A",
+      "code": 50,
+      "r": 0,
+      "all": [
+        16,
+        100
+      ],
+      "near": [
+        0,
+        1
+      ],
+      "far": [
+        0,
+        7
+      ],
+      "byLine": [
+        {
+          "id": "Ab6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Ab6",
+          "W": 115,
+          "candidates": [
+            92
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "A",
+      "code": 50,
+      "r": 1,
+      "all": [
+        16,
+        100
+      ],
+      "near": [
+        0,
+        1
+      ],
+      "far": [
+        0,
+        7
+      ],
+      "byLine": [
+        {
+          "id": "Ab6",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Ab6",
+          "W": 115,
+          "candidates": [
+            92,
+            93
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "E",
+      "code": 11,
+      "r": 0,
+      "all": [
+        5,
+        77
+      ],
+      "near": [
+        0,
+        0
+      ],
+      "far": [
+        0,
+        0
+      ],
+      "byLine": [],
+      "matches": []
+    },
+    {
+      "scope": "E",
+      "code": 11,
+      "r": 1,
+      "all": [
+        5,
+        77
+      ],
+      "near": [
+        0,
+        0
+      ],
+      "far": [
+        0,
+        0
+      ],
+      "byLine": [],
+      "matches": []
+    },
+    {
+      "scope": "E",
+      "code": 50,
+      "r": 0,
+      "all": [
+        5,
+        77
+      ],
+      "near": [
+        0,
+        2
+      ],
+      "far": [
+        0,
+        8
+      ],
+      "byLine": [
+        {
+          "id": "Er7",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Ev3",
+          "near": [
+            0,
+            1
+          ],
+          "far": [
+            0,
+            7
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Er7",
+          "W": 12,
+          "candidates": [
+            11
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ev3",
+          "W": 2,
+          "candidates": [
+            2
+          ],
+          "suffix": false
+        }
+      ]
+    },
+    {
+      "scope": "E",
+      "code": 50,
+      "r": 1,
+      "all": [
+        5,
+        77
+      ],
+      "near": [
+        0,
+        4
+      ],
+      "far": [
+        0,
+        6
+      ],
+      "byLine": [
+        {
+          "id": "Er7",
+          "near": [
+            0,
+            2
+          ],
+          "far": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Ev3",
+          "near": [
+            0,
+            2
+          ],
+          "far": [
+            0,
+            6
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "id": "Er7",
+          "W": 8,
+          "candidates": [
+            8
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Er7",
+          "W": 12,
+          "candidates": [
+            11
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ev3",
+          "W": 2,
+          "candidates": [
+            2
+          ],
+          "suffix": false
+        },
+        {
+          "id": "Ev3",
+          "W": 5,
+          "candidates": [
+            5
+          ],
+          "suffix": false
+        }
+      ]
+    }
+  ]
+]
