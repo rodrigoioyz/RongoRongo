@@ -1,0 +1,2798 @@
+{
+ "pass": false,
+ "common": [],
+ "editions": [
+  [
+   {
+    "r": 2,
+    "allHPQ": false,
+    "lines": 241,
+    "counts": {
+     "209": {
+      "total": 27,
+      "edge": 3,
+      "unknown": 2,
+      "eligible": 22
+     },
+     "309": {
+      "total": 5,
+      "edge": 0,
+      "unknown": 2,
+      "eligible": 3
+     },
+     "349": {
+      "total": 0,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 0
+     }
+    },
+    "matches": [
+     {
+      "frame": "4 64 81 50",
+      "rows": [
+       {
+        "id": "Qv5",
+        "pos": 18,
+        "group": 13,
+        "v": 209,
+        "cuts": "101111"
+       },
+       {
+        "id": "Pv4",
+        "pos": 56,
+        "group": 42,
+        "v": 209,
+        "cuts": "101111"
+       },
+       {
+        "id": "Hv2",
+        "pos": 38,
+        "group": 30,
+        "v": 209,
+        "cuts": "101111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       },
+       {
+        "a": 0,
+        "b": 2,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       },
+       {
+        "a": 1,
+        "b": 2,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "60 450 30 290",
+      "rows": [
+       {
+        "id": "Pv8",
+        "pos": 33,
+        "group": 24,
+        "v": 209,
+        "cuts": "011111"
+       },
+       {
+        "id": "Hv6",
+        "pos": 66,
+        "group": 44,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       }
+      ]
+     }
+    ],
+    "singles": [
+     {
+      "frame": "27 600 600 209",
+      "targets": [
+       {
+        "id": "Qv3",
+        "pos": 11,
+        "group": 11,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "209 600 48 21",
+      "targets": [
+       {
+        "id": "Qv3",
+        "pos": 13,
+        "group": 13,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "27 600 600 48",
+      "targets": [
+       {
+        "id": "Pv2",
+        "pos": 27,
+        "group": 25,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "206 730 200 451",
+      "targets": [
+       {
+        "id": "Pv6",
+        "pos": 35,
+        "group": 25,
+        "v": 209,
+        "cuts": "111101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "440 280 280 27",
+      "targets": [
+       {
+        "id": "Pv7",
+        "pos": 69,
+        "group": 45,
+        "v": 209,
+        "cuts": "011111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "3 180 6 3",
+      "targets": [
+       {
+        "id": "Hv7",
+        "pos": 37,
+        "group": 26,
+        "v": 309,
+        "cuts": "011101"
+       }
+      ],
+      "otherCenters": [
+       464
+      ]
+     },
+     {
+      "frame": "669 74 534 280",
+      "targets": [
+       {
+        "id": "Pv9",
+        "pos": 11,
+        "group": 9,
+        "v": 209,
+        "cuts": "111101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "205 20 53 2",
+      "targets": [
+       {
+        "id": "Hr9",
+        "pos": 40,
+        "group": 29,
+        "v": 209,
+        "cuts": "101111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "736 600 600 200",
+      "targets": [
+       {
+        "id": "Hv4",
+        "pos": 5,
+        "group": 3,
+        "v": 209,
+        "cuts": "110110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "216 730 200 451",
+      "targets": [
+       {
+        "id": "Hv4",
+        "pos": 37,
+        "group": 25,
+        "v": 209,
+        "cuts": "101101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "730 280 280 144",
+      "targets": [
+       {
+        "id": "Hv6",
+        "pos": 7,
+        "group": 5,
+        "v": 209,
+        "cuts": "011111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "461 74 537 280",
+      "targets": [
+       {
+        "id": "Hv7",
+        "pos": 56,
+        "group": 39,
+        "v": 209,
+        "cuts": "111101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "1 16 568 85",
+      "targets": [
+       {
+        "id": "Aa6",
+        "pos": 34,
+        "group": 26,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "700 11 34 27",
+      "targets": [
+       {
+        "id": "Bv6",
+        "pos": 36,
+        "group": 23,
+        "v": 209,
+        "cuts": "110111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "62 522 55 7",
+      "targets": [
+       {
+        "id": "Rb2",
+        "pos": 15,
+        "group": 12,
+        "v": 309,
+        "cuts": "101011"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "56 3 260 1",
+      "targets": [
+       {
+        "id": "Sa2",
+        "pos": 7,
+        "group": 5,
+        "v": 209,
+        "cuts": "101001"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "55 326 55 730",
+      "targets": [
+       {
+        "id": "Sb3",
+        "pos": 54,
+        "group": 43,
+        "v": 309,
+        "cuts": "111010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "76 55 209 76",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 108,
+        "group": 73,
+        "v": 209,
+        "cuts": "011010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "55 209 76 11",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 109,
+        "group": 73,
+        "v": 209,
+        "cuts": "110101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "76 11 76 600",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 112,
+        "group": 75,
+        "v": 209,
+        "cuts": "101110"
+       }
+      ],
+      "otherCenters": []
+     }
+    ],
+    "qualified": []
+   },
+   {
+    "r": 1,
+    "allHPQ": false,
+    "lines": 241,
+    "counts": {
+     "209": {
+      "total": 27,
+      "edge": 0,
+      "unknown": 2,
+      "eligible": 25
+     },
+     "309": {
+      "total": 5,
+      "edge": 0,
+      "unknown": 1,
+      "eligible": 4
+     },
+     "349": {
+      "total": 0,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 0
+     }
+    },
+    "matches": [
+     {
+      "frame": "600 600",
+      "rows": [
+       {
+        "id": "Qr4",
+        "pos": 5,
+        "group": 4,
+        "v": 121,
+        "cuts": "1111"
+       },
+       {
+        "id": "Qr4",
+        "pos": 7,
+        "group": 6,
+        "v": 600,
+        "cuts": "1111"
+       },
+       {
+        "id": "Qv1",
+        "pos": 6,
+        "group": 5,
+        "v": 4,
+        "cuts": "1101"
+       },
+       {
+        "id": "Qv3",
+        "pos": 11,
+        "group": 11,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Pr7",
+        "pos": 27,
+        "group": 18,
+        "v": 9,
+        "cuts": "1010"
+       },
+       {
+        "id": "Pr10",
+        "pos": 13,
+        "group": 9,
+        "v": 600,
+        "cuts": "1110"
+       },
+       {
+        "id": "Pr10",
+        "pos": 28,
+        "group": 21,
+        "v": 1,
+        "cuts": "1001"
+       },
+       {
+        "id": "Pv2",
+        "pos": 27,
+        "group": 25,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Pv4",
+        "pos": 20,
+        "group": 14,
+        "v": 290,
+        "cuts": "1111"
+       },
+       {
+        "id": "Pv6",
+        "pos": 2,
+        "group": 1,
+        "v": 209,
+        "cuts": "1011"
+       },
+       {
+        "id": "Pv6",
+        "pos": 4,
+        "group": 3,
+        "v": 200,
+        "cuts": "1100"
+       },
+       {
+        "id": "Hr8",
+        "pos": 59,
+        "group": 47,
+        "v": 660,
+        "cuts": "1111"
+       },
+       {
+        "id": "Hv2",
+        "pos": 2,
+        "group": 2,
+        "v": 280,
+        "cuts": "1111"
+       },
+       {
+        "id": "Hv4",
+        "pos": 5,
+        "group": 3,
+        "v": 209,
+        "cuts": "1011"
+       },
+       {
+        "id": "Aa3",
+        "pos": 25,
+        "group": 18,
+        "v": 75,
+        "cuts": "1010"
+       },
+       {
+        "id": "Aa3",
+        "pos": 39,
+        "group": 28,
+        "v": 75,
+        "cuts": "1010"
+       },
+       {
+        "id": "Ab2",
+        "pos": 37,
+        "group": 28,
+        "v": 666,
+        "cuts": "1111"
+       },
+       {
+        "id": "Ab4",
+        "pos": 70,
+        "group": 46,
+        "v": 65,
+        "cuts": "1010"
+       },
+       {
+        "id": "Br10",
+        "pos": 8,
+        "group": 8,
+        "v": 4,
+        "cuts": "1111"
+       },
+       {
+        "id": "Bv6",
+        "pos": 52,
+        "group": 34,
+        "v": 32,
+        "cuts": "1010"
+       },
+       {
+        "id": "Gv8",
+        "pos": 42,
+        "group": 29,
+        "v": 646,
+        "cuts": "1110"
+       },
+       {
+        "id": "Ra2",
+        "pos": 5,
+        "group": 4,
+        "v": 560,
+        "cuts": "1001"
+       },
+       {
+        "id": "Rb6",
+        "pos": 26,
+        "group": 20,
+        "v": 4,
+        "cuts": "1010"
+       },
+       {
+        "id": "Nb1",
+        "pos": 4,
+        "group": 4,
+        "v": 125,
+        "cuts": "1111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 3,
+        "b": 7,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       },
+       {
+        "a": 3,
+        "b": 9,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       },
+       {
+        "a": 3,
+        "b": 13,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       },
+       {
+        "a": 7,
+        "b": 9,
+        "kind": "piece",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       },
+       {
+        "a": 7,
+        "b": 13,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       },
+       {
+        "a": 9,
+        "b": 13,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "64 81",
+      "rows": [
+       {
+        "id": "Qv5",
+        "pos": 18,
+        "group": 13,
+        "v": 209,
+        "cuts": "0111"
+       },
+       {
+        "id": "Pv4",
+        "pos": 56,
+        "group": 42,
+        "v": 209,
+        "cuts": "0111"
+       },
+       {
+        "id": "Hv2",
+        "pos": 38,
+        "group": 30,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       },
+       {
+        "a": 0,
+        "b": 2,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       },
+       {
+        "a": 1,
+        "b": 2,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "730 200",
+      "rows": [
+       {
+        "id": "Pv6",
+        "pos": 35,
+        "group": 25,
+        "v": 209,
+        "cuts": "1110"
+       },
+       {
+        "id": "Hv4",
+        "pos": 37,
+        "group": 25,
+        "v": 209,
+        "cuts": "0110"
+       },
+       {
+        "id": "Gv6",
+        "pos": 14,
+        "group": 11,
+        "v": 76,
+        "cuts": "1011"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "280 280",
+      "rows": [
+       {
+        "id": "Pv7",
+        "pos": 69,
+        "group": 45,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Hv6",
+        "pos": 7,
+        "group": 5,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Cb2",
+        "pos": 2,
+        "group": 2,
+        "v": 5,
+        "cuts": "1110"
+       },
+       {
+        "id": "Br8",
+        "pos": 2,
+        "group": 2,
+        "v": 2,
+        "cuts": "1111"
+       },
+       {
+        "id": "Gr5",
+        "pos": 20,
+        "group": 13,
+        "v": 2,
+        "cuts": "1111"
+       },
+       {
+        "id": "Ev4",
+        "pos": 11,
+        "group": 8,
+        "v": 1,
+        "cuts": "1111"
+       },
+       {
+        "id": "Sa5",
+        "pos": 26,
+        "group": 25,
+        "v": 2,
+        "cuts": "1111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "450 30",
+      "rows": [
+       {
+        "id": "Pv8",
+        "pos": 33,
+        "group": 24,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Hv6",
+        "pos": 66,
+        "group": 44,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     }
+    ],
+    "singles": [
+     {
+      "frame": "600 48",
+      "targets": [
+       {
+        "id": "Qv3",
+        "pos": 13,
+        "group": 13,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "730 300",
+      "targets": [
+       {
+        "id": "Qv7",
+        "pos": 19,
+        "group": 15,
+        "v": 209,
+        "cuts": "0110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "180 6",
+      "targets": [
+       {
+        "id": "Hv7",
+        "pos": 37,
+        "group": 26,
+        "v": 309,
+        "cuts": "1110"
+       }
+      ],
+      "otherCenters": [
+       464
+      ]
+     },
+     {
+      "frame": "74 534",
+      "targets": [
+       {
+        "id": "Pv9",
+        "pos": 11,
+        "group": 9,
+        "v": 209,
+        "cuts": "1110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "20 53",
+      "targets": [
+       {
+        "id": "Hr9",
+        "pos": 40,
+        "group": 29,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "74 537",
+      "targets": [
+       {
+        "id": "Hv7",
+        "pos": 56,
+        "group": 39,
+        "v": 209,
+        "cuts": "1110"
+       }
+      ],
+      "otherCenters": [
+       76
+      ]
+     },
+     {
+      "frame": "381 54",
+      "targets": [
+       {
+        "id": "Hv9",
+        "pos": 48,
+        "group": 42,
+        "v": 309,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "16 568",
+      "targets": [
+       {
+        "id": "Aa6",
+        "pos": 34,
+        "group": 26,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "11 34",
+      "targets": [
+       {
+        "id": "Bv6",
+        "pos": 36,
+        "group": 23,
+        "v": 209,
+        "cuts": "1011"
+       }
+      ],
+      "otherCenters": [
+       2
+      ]
+     },
+     {
+      "frame": "145 40",
+      "targets": [
+       {
+        "id": "Cb14",
+        "pos": 2,
+        "group": 2,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "522 55",
+      "targets": [
+       {
+        "id": "Rb2",
+        "pos": 15,
+        "group": 12,
+        "v": 309,
+        "cuts": "0101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "3 260",
+      "targets": [
+       {
+        "id": "Sa2",
+        "pos": 7,
+        "group": 5,
+        "v": 209,
+        "cuts": "0100"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "326 55",
+      "targets": [
+       {
+        "id": "Sb3",
+        "pos": 54,
+        "group": 43,
+        "v": 309,
+        "cuts": "1101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "11 76",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 112,
+        "group": 75,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "otherCenters": [
+       76,
+       90,
+       386,
+       440
+      ]
+     },
+     {
+      "frame": "55 209",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 108,
+        "group": 73,
+        "v": 209,
+        "cuts": "1101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "209 76",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 109,
+        "group": 73,
+        "v": 209,
+        "cuts": "1010"
+       }
+      ],
+      "otherCenters": []
+     }
+    ],
+    "qualified": []
+   },
+   {
+    "r": 2,
+    "allHPQ": true,
+    "lines": 180,
+    "counts": {
+     "209": {
+      "total": 7,
+      "edge": 1,
+      "unknown": 0,
+      "eligible": 6
+     },
+     "309": {
+      "total": 2,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 2
+     },
+     "349": {
+      "total": 0,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 0
+     }
+    },
+    "matches": [],
+    "singles": [
+     {
+      "frame": "1 16 568 85",
+      "targets": [
+       {
+        "id": "Aa6",
+        "pos": 34,
+        "group": 26,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "700 11 34 27",
+      "targets": [
+       {
+        "id": "Bv6",
+        "pos": 36,
+        "group": 23,
+        "v": 209,
+        "cuts": "110111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "62 522 55 7",
+      "targets": [
+       {
+        "id": "Rb2",
+        "pos": 15,
+        "group": 12,
+        "v": 309,
+        "cuts": "101011"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "56 3 260 1",
+      "targets": [
+       {
+        "id": "Sa2",
+        "pos": 7,
+        "group": 5,
+        "v": 209,
+        "cuts": "101001"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "55 326 55 730",
+      "targets": [
+       {
+        "id": "Sb3",
+        "pos": 54,
+        "group": 43,
+        "v": 309,
+        "cuts": "111010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "76 55 209 76",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 108,
+        "group": 73,
+        "v": 209,
+        "cuts": "011010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "55 209 76 11",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 109,
+        "group": 73,
+        "v": 209,
+        "cuts": "110101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "76 11 76 600",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 112,
+        "group": 75,
+        "v": 209,
+        "cuts": "101110"
+       }
+      ],
+      "otherCenters": []
+     }
+    ],
+    "qualified": []
+   },
+   {
+    "r": 1,
+    "allHPQ": true,
+    "lines": 180,
+    "counts": {
+     "209": {
+      "total": 7,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 7
+     },
+     "309": {
+      "total": 2,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 2
+     },
+     "349": {
+      "total": 0,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 0
+     }
+    },
+    "matches": [],
+    "singles": [
+     {
+      "frame": "16 568",
+      "targets": [
+       {
+        "id": "Aa6",
+        "pos": 34,
+        "group": 26,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "11 34",
+      "targets": [
+       {
+        "id": "Bv6",
+        "pos": 36,
+        "group": 23,
+        "v": 209,
+        "cuts": "1011"
+       }
+      ],
+      "otherCenters": [
+       2
+      ]
+     },
+     {
+      "frame": "145 40",
+      "targets": [
+       {
+        "id": "Cb14",
+        "pos": 2,
+        "group": 2,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "522 55",
+      "targets": [
+       {
+        "id": "Rb2",
+        "pos": 15,
+        "group": 12,
+        "v": 309,
+        "cuts": "0101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "3 260",
+      "targets": [
+       {
+        "id": "Sa2",
+        "pos": 7,
+        "group": 5,
+        "v": 209,
+        "cuts": "0100"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "326 55",
+      "targets": [
+       {
+        "id": "Sb3",
+        "pos": 54,
+        "group": 43,
+        "v": 309,
+        "cuts": "1101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "11 76",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 112,
+        "group": 75,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "otherCenters": [
+       76,
+       90,
+       386,
+       440
+      ]
+     },
+     {
+      "frame": "55 209",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 108,
+        "group": 73,
+        "v": 209,
+        "cuts": "1101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "209 76",
+      "targets": [
+       {
+        "id": "Ia12",
+        "pos": 109,
+        "group": 73,
+        "v": 209,
+        "cuts": "1010"
+       }
+      ],
+      "otherCenters": []
+     }
+    ],
+    "qualified": []
+   }
+  ],
+  [
+   {
+    "r": 2,
+    "allHPQ": false,
+    "lines": 335,
+    "counts": {
+     "209": {
+      "total": 27,
+      "edge": 2,
+      "unknown": 2,
+      "eligible": 23
+     },
+     "309": {
+      "total": 5,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 5
+     },
+     "349": {
+      "total": 0,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 0
+     }
+    },
+    "matches": [
+     {
+      "frame": "60 450 30 290",
+      "rows": [
+       {
+        "id": "Hb6",
+        "pos": 66,
+        "group": 45,
+        "v": 209,
+        "cuts": "111111"
+       },
+       {
+        "id": "Pb8",
+        "pos": 33,
+        "group": 24,
+        "v": 209,
+        "cuts": "011111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "4 64 81 50",
+      "rows": [
+       {
+        "id": "Pb4",
+        "pos": 56,
+        "group": 40,
+        "v": 209,
+        "cuts": "101111"
+       },
+       {
+        "id": "Qb5",
+        "pos": 17,
+        "group": 12,
+        "v": 209,
+        "cuts": "101111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     }
+    ],
+    "singles": [
+     {
+      "frame": "1 16 568 85",
+      "targets": [
+       {
+        "id": "Aa6",
+        "pos": 36,
+        "group": 25,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "2 55 209 11",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 107,
+        "group": 71,
+        "v": 209,
+        "cuts": "010010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "55 209 11 76",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 108,
+        "group": 71,
+        "v": 209,
+        "cuts": "100101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "11 76 76 600",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 111,
+        "group": 73,
+        "v": 209,
+        "cuts": "101110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "700 11 34 27",
+      "targets": [
+       {
+        "id": "Bb6",
+        "pos": 36,
+        "group": 23,
+        "v": 209,
+        "cuts": "110111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "205 20 53 2",
+      "targets": [
+       {
+        "id": "Ha9",
+        "pos": 40,
+        "group": 30,
+        "v": 209,
+        "cuts": "101111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "736 600 600 200",
+      "targets": [
+       {
+        "id": "Hb4",
+        "pos": 5,
+        "group": 3,
+        "v": 209,
+        "cuts": "110110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "216 730 200 451",
+      "targets": [
+       {
+        "id": "Hb4",
+        "pos": 37,
+        "group": 24,
+        "v": 209,
+        "cuts": "101101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "730 280 280 144",
+      "targets": [
+       {
+        "id": "Hb6",
+        "pos": 7,
+        "group": 6,
+        "v": 209,
+        "cuts": "011111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "3 180 6 3",
+      "targets": [
+       {
+        "id": "Hb7",
+        "pos": 37,
+        "group": 26,
+        "v": 309,
+        "cuts": "011101"
+       }
+      ],
+      "otherCenters": [
+       464
+      ]
+     },
+     {
+      "frame": "461 74 537 280",
+      "targets": [
+       {
+        "id": "Hb7",
+        "pos": 56,
+        "group": 39,
+        "v": 209,
+        "cuts": "111101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "381 381 54 381",
+      "targets": [
+       {
+        "id": "Hb9",
+        "pos": 48,
+        "group": 42,
+        "v": 309,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "27 600 600 48",
+      "targets": [
+       {
+        "id": "Pb2",
+        "pos": 27,
+        "group": 23,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "206 730 200 451",
+      "targets": [
+       {
+        "id": "Pb6",
+        "pos": 35,
+        "group": 24,
+        "v": 209,
+        "cuts": "111101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "440 280 280 144",
+      "targets": [
+       {
+        "id": "Pb7",
+        "pos": 71,
+        "group": 43,
+        "v": 209,
+        "cuts": "011111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "669 74 534 280",
+      "targets": [
+       {
+        "id": "Pb9",
+        "pos": 11,
+        "group": 9,
+        "v": 209,
+        "cuts": "111101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "1 10 54 380",
+      "targets": [
+       {
+        "id": "Pb10",
+        "pos": 68,
+        "group": 47,
+        "v": 309,
+        "cuts": "101111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "27 600 600 209",
+      "targets": [
+       {
+        "id": "Qb3",
+        "pos": 11,
+        "group": 10,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "209 600 48 21",
+      "targets": [
+       {
+        "id": "Qb3",
+        "pos": 13,
+        "group": 12,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "300 736 736 67",
+      "targets": [
+       {
+        "id": "Qb5",
+        "pos": 33,
+        "group": 23,
+        "v": 209,
+        "cuts": "101110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "300 730 300 451",
+      "targets": [
+       {
+        "id": "Qb7",
+        "pos": 19,
+        "group": 16,
+        "v": 209,
+        "cuts": "101101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "62 522 55 7",
+      "targets": [
+       {
+        "id": "Ra2",
+        "pos": 14,
+        "group": 11,
+        "v": 309,
+        "cuts": "101011"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "55 326 55 730",
+      "targets": [
+       {
+        "id": "Sa3",
+        "pos": 54,
+        "group": 42,
+        "v": 309,
+        "cuts": "101010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "56 3 260 1",
+      "targets": [
+       {
+        "id": "Sb3",
+        "pos": 8,
+        "group": 6,
+        "v": 209,
+        "cuts": "101101"
+       }
+      ],
+      "otherCenters": []
+     }
+    ],
+    "qualified": []
+   },
+   {
+    "r": 1,
+    "allHPQ": false,
+    "lines": 335,
+    "counts": {
+     "209": {
+      "total": 27,
+      "edge": 0,
+      "unknown": 1,
+      "eligible": 26
+     },
+     "309": {
+      "total": 5,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 5
+     },
+     "349": {
+      "total": 0,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 0
+     }
+    },
+    "matches": [
+     {
+      "frame": "600 600",
+      "rows": [
+       {
+        "id": "Aa3",
+        "pos": 25,
+        "group": 18,
+        "v": 75,
+        "cuts": "1010"
+       },
+       {
+        "id": "Aa3",
+        "pos": 39,
+        "group": 28,
+        "v": 75,
+        "cuts": "1010"
+       },
+       {
+        "id": "Ab2",
+        "pos": 37,
+        "group": 27,
+        "v": 666,
+        "cuts": "1111"
+       },
+       {
+        "id": "Ab4",
+        "pos": 71,
+        "group": 46,
+        "v": 65,
+        "cuts": "1010"
+       },
+       {
+        "id": "Ua4",
+        "pos": 12,
+        "group": 10,
+        "v": 28,
+        "cuts": "1010"
+       },
+       {
+        "id": "Ba10",
+        "pos": 8,
+        "group": 8,
+        "v": 4,
+        "cuts": "1111"
+       },
+       {
+        "id": "Bb6",
+        "pos": 52,
+        "group": 34,
+        "v": 32,
+        "cuts": "1010"
+       },
+       {
+        "id": "Gb8",
+        "pos": 42,
+        "group": 27,
+        "v": 646,
+        "cuts": "1110"
+       },
+       {
+        "id": "Ha8",
+        "pos": 59,
+        "group": 45,
+        "v": 660,
+        "cuts": "1111"
+       },
+       {
+        "id": "Hb2",
+        "pos": 2,
+        "group": 2,
+        "v": 280,
+        "cuts": "1111"
+       },
+       {
+        "id": "Hb4",
+        "pos": 5,
+        "group": 3,
+        "v": 209,
+        "cuts": "1011"
+       },
+       {
+        "id": "Nb1",
+        "pos": 4,
+        "group": 4,
+        "v": 125,
+        "cuts": "1111"
+       },
+       {
+        "id": "Pa7",
+        "pos": 27,
+        "group": 18,
+        "v": 9,
+        "cuts": "1010"
+       },
+       {
+        "id": "Pa10",
+        "pos": 13,
+        "group": 9,
+        "v": 600,
+        "cuts": "1110"
+       },
+       {
+        "id": "Pa10",
+        "pos": 28,
+        "group": 21,
+        "v": 1,
+        "cuts": "1001"
+       },
+       {
+        "id": "Pb2",
+        "pos": 27,
+        "group": 23,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Pb4",
+        "pos": 20,
+        "group": 14,
+        "v": 290,
+        "cuts": "1111"
+       },
+       {
+        "id": "Pb6",
+        "pos": 2,
+        "group": 1,
+        "v": 209,
+        "cuts": "1011"
+       },
+       {
+        "id": "Pb6",
+        "pos": 4,
+        "group": 3,
+        "v": 200,
+        "cuts": "1100"
+       },
+       {
+        "id": "Pb11",
+        "pos": 37,
+        "group": 31,
+        "v": 116,
+        "cuts": "1111"
+       },
+       {
+        "id": "Qa9",
+        "pos": 8,
+        "group": 6,
+        "v": 4,
+        "cuts": "1111"
+       },
+       {
+        "id": "Qb1",
+        "pos": 6,
+        "group": 5,
+        "v": 4,
+        "cuts": "1101"
+       },
+       {
+        "id": "Qb1",
+        "pos": 19,
+        "group": 15,
+        "v": 1,
+        "cuts": "1011"
+       },
+       {
+        "id": "Qb3",
+        "pos": 11,
+        "group": 10,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Ra6",
+        "pos": 26,
+        "group": 20,
+        "v": 4,
+        "cuts": "1010"
+       },
+       {
+        "id": "Rb3",
+        "pos": 5,
+        "group": 4,
+        "v": 560,
+        "cuts": "1001"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 10,
+        "b": 15,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       },
+       {
+        "a": 10,
+        "b": 17,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       },
+       {
+        "a": 10,
+        "b": 23,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       },
+       {
+        "a": 15,
+        "b": 17,
+        "kind": "piece",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       },
+       {
+        "a": 15,
+        "b": 23,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       },
+       {
+        "a": 17,
+        "b": 23,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "280 280",
+      "rows": [
+       {
+        "id": "Cb2",
+        "pos": 2,
+        "group": 2,
+        "v": 5,
+        "cuts": "1110"
+       },
+       {
+        "id": "Ba8",
+        "pos": 2,
+        "group": 2,
+        "v": 2,
+        "cuts": "1111"
+       },
+       {
+        "id": "Eb4",
+        "pos": 11,
+        "group": 8,
+        "v": 1,
+        "cuts": "1111"
+       },
+       {
+        "id": "Ga5",
+        "pos": 20,
+        "group": 13,
+        "v": 2,
+        "cuts": "1111"
+       },
+       {
+        "id": "Hb6",
+        "pos": 7,
+        "group": 6,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Pb7",
+        "pos": 71,
+        "group": 43,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Sb6",
+        "pos": 29,
+        "group": 26,
+        "v": 2,
+        "cuts": "1111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 4,
+        "b": 5,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "730 200",
+      "rows": [
+       {
+        "id": "Gb6",
+        "pos": 14,
+        "group": 11,
+        "v": 76,
+        "cuts": "1011"
+       },
+       {
+        "id": "Hb4",
+        "pos": 37,
+        "group": 24,
+        "v": 209,
+        "cuts": "0110"
+       },
+       {
+        "id": "Pb6",
+        "pos": 35,
+        "group": 24,
+        "v": 209,
+        "cuts": "1110"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 1,
+        "b": 2,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": false,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "450 30",
+      "rows": [
+       {
+        "id": "Hb6",
+        "pos": 66,
+        "group": 45,
+        "v": 209,
+        "cuts": "1111"
+       },
+       {
+        "id": "Pb8",
+        "pos": 33,
+        "group": 24,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     },
+     {
+      "frame": "64 81",
+      "rows": [
+       {
+        "id": "Pb4",
+        "pos": 56,
+        "group": 40,
+        "v": 209,
+        "cuts": "0111"
+       },
+       {
+        "id": "Qb5",
+        "pos": 17,
+        "group": 12,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "pairs": [
+       {
+        "a": 0,
+        "b": 1,
+        "kind": "related",
+        "codes": "209/209",
+        "equal": true,
+        "pass": false
+       }
+      ]
+     }
+    ],
+    "singles": [
+     {
+      "frame": "16 568",
+      "targets": [
+       {
+        "id": "Aa6",
+        "pos": 36,
+        "group": 25,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "736 736",
+      "targets": [
+       {
+        "id": "Qb5",
+        "pos": 33,
+        "group": 23,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "otherCenters": [
+       3
+      ]
+     },
+     {
+      "frame": "11 34",
+      "targets": [
+       {
+        "id": "Bb6",
+        "pos": 36,
+        "group": 23,
+        "v": 209,
+        "cuts": "1011"
+       }
+      ],
+      "otherCenters": [
+       2
+      ]
+     },
+     {
+      "frame": "145 40",
+      "targets": [
+       {
+        "id": "Cb14",
+        "pos": 2,
+        "group": 2,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "76 76",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 111,
+        "group": 73,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "otherCenters": [
+       191,
+       49,
+       1,
+       280,
+       5,
+       90,
+       168,
+       59,
+       9,
+       430,
+       24,
+       161,
+       2,
+       1,
+       0,
+       202,
+       206,
+       13,
+       244,
+       90,
+       11,
+       2,
+       530,
+       71,
+       385,
+       17,
+       11,
+       6,
+       535,
+       90,
+       147,
+       430,
+       11,
+       295,
+       384,
+       11,
+       71,
+       71,
+       70,
+       670,
+       700,
+       71,
+       90,
+       71,
+       2,
+       406,
+       27,
+       664,
+       90,
+       55,
+       430,
+       430,
+       0,
+       430,
+       276,
+       430
+      ]
+     },
+     {
+      "frame": "74 537",
+      "targets": [
+       {
+        "id": "Hb7",
+        "pos": 56,
+        "group": 39,
+        "v": 209,
+        "cuts": "1110"
+       }
+      ],
+      "otherCenters": [
+       76
+      ]
+     },
+     {
+      "frame": "55 209",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 107,
+        "group": 71,
+        "v": 209,
+        "cuts": "1001"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "209 11",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 108,
+        "group": 71,
+        "v": 209,
+        "cuts": "0010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "20 53",
+      "targets": [
+       {
+        "id": "Ha9",
+        "pos": 40,
+        "group": 30,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "otherCenters": [
+       200
+      ]
+     },
+     {
+      "frame": "180 6",
+      "targets": [
+       {
+        "id": "Hb7",
+        "pos": 37,
+        "group": 26,
+        "v": 309,
+        "cuts": "1110"
+       }
+      ],
+      "otherCenters": [
+       464
+      ]
+     },
+     {
+      "frame": "381 54",
+      "targets": [
+       {
+        "id": "Hb9",
+        "pos": 48,
+        "group": 42,
+        "v": 309,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "736 6",
+      "targets": [
+       {
+        "id": "Pb4",
+        "pos": 72,
+        "group": 51,
+        "v": 209,
+        "cuts": "0110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "74 534",
+      "targets": [
+       {
+        "id": "Pb9",
+        "pos": 11,
+        "group": 9,
+        "v": 209,
+        "cuts": "1110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "10 54",
+      "targets": [
+       {
+        "id": "Pb10",
+        "pos": 68,
+        "group": 47,
+        "v": 309,
+        "cuts": "0111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "600 48",
+      "targets": [
+       {
+        "id": "Qb3",
+        "pos": 13,
+        "group": 12,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "730 300",
+      "targets": [
+       {
+        "id": "Qb7",
+        "pos": 19,
+        "group": 16,
+        "v": 209,
+        "cuts": "0110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "522 55",
+      "targets": [
+       {
+        "id": "Ra2",
+        "pos": 14,
+        "group": 11,
+        "v": 309,
+        "cuts": "0101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "326 55",
+      "targets": [
+       {
+        "id": "Sa3",
+        "pos": 54,
+        "group": 42,
+        "v": 309,
+        "cuts": "0101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "3 260",
+      "targets": [
+       {
+        "id": "Sb3",
+        "pos": 8,
+        "group": 6,
+        "v": 209,
+        "cuts": "0110"
+       }
+      ],
+      "otherCenters": []
+     }
+    ],
+    "qualified": []
+   },
+   {
+    "r": 2,
+    "allHPQ": true,
+    "lines": 274,
+    "counts": {
+     "209": {
+      "total": 8,
+      "edge": 1,
+      "unknown": 1,
+      "eligible": 6
+     },
+     "309": {
+      "total": 2,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 2
+     },
+     "349": {
+      "total": 0,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 0
+     }
+    },
+    "matches": [],
+    "singles": [
+     {
+      "frame": "1 16 568 85",
+      "targets": [
+       {
+        "id": "Aa6",
+        "pos": 36,
+        "group": 25,
+        "v": 209,
+        "cuts": "111111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "2 55 209 11",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 107,
+        "group": 71,
+        "v": 209,
+        "cuts": "010010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "55 209 11 76",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 108,
+        "group": 71,
+        "v": 209,
+        "cuts": "100101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "11 76 76 600",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 111,
+        "group": 73,
+        "v": 209,
+        "cuts": "101110"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "700 11 34 27",
+      "targets": [
+       {
+        "id": "Bb6",
+        "pos": 36,
+        "group": 23,
+        "v": 209,
+        "cuts": "110111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "62 522 55 7",
+      "targets": [
+       {
+        "id": "Ra2",
+        "pos": 14,
+        "group": 11,
+        "v": 309,
+        "cuts": "101011"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "55 326 55 730",
+      "targets": [
+       {
+        "id": "Sa3",
+        "pos": 54,
+        "group": 42,
+        "v": 309,
+        "cuts": "101010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "56 3 260 1",
+      "targets": [
+       {
+        "id": "Sb3",
+        "pos": 8,
+        "group": 6,
+        "v": 209,
+        "cuts": "101101"
+       }
+      ],
+      "otherCenters": []
+     }
+    ],
+    "qualified": []
+   },
+   {
+    "r": 1,
+    "allHPQ": true,
+    "lines": 274,
+    "counts": {
+     "209": {
+      "total": 8,
+      "edge": 0,
+      "unknown": 1,
+      "eligible": 7
+     },
+     "309": {
+      "total": 2,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 2
+     },
+     "349": {
+      "total": 0,
+      "edge": 0,
+      "unknown": 0,
+      "eligible": 0
+     }
+    },
+    "matches": [],
+    "singles": [
+     {
+      "frame": "16 568",
+      "targets": [
+       {
+        "id": "Aa6",
+        "pos": 36,
+        "group": 25,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "11 34",
+      "targets": [
+       {
+        "id": "Bb6",
+        "pos": 36,
+        "group": 23,
+        "v": 209,
+        "cuts": "1011"
+       }
+      ],
+      "otherCenters": [
+       2
+      ]
+     },
+     {
+      "frame": "145 40",
+      "targets": [
+       {
+        "id": "Cb14",
+        "pos": 2,
+        "group": 2,
+        "v": 209,
+        "cuts": "1111"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "76 76",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 111,
+        "group": 73,
+        "v": 209,
+        "cuts": "0111"
+       }
+      ],
+      "otherCenters": [
+       191,
+       49,
+       1,
+       280,
+       5,
+       90,
+       168,
+       59,
+       9,
+       430,
+       24,
+       161,
+       2,
+       1,
+       0,
+       202,
+       206,
+       13,
+       244,
+       90,
+       11,
+       2,
+       530,
+       71,
+       385,
+       17,
+       11,
+       6,
+       535,
+       90,
+       147,
+       430,
+       11,
+       295,
+       384,
+       11,
+       71,
+       71,
+       70,
+       670,
+       700,
+       71,
+       90,
+       71,
+       2,
+       406,
+       27,
+       664,
+       90,
+       55,
+       430,
+       430,
+       0
+      ]
+     },
+     {
+      "frame": "55 209",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 107,
+        "group": 71,
+        "v": 209,
+        "cuts": "1001"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "209 11",
+      "targets": [
+       {
+        "id": "Ia14",
+        "pos": 108,
+        "group": 71,
+        "v": 209,
+        "cuts": "0010"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "522 55",
+      "targets": [
+       {
+        "id": "Ra2",
+        "pos": 14,
+        "group": 11,
+        "v": 309,
+        "cuts": "0101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "326 55",
+      "targets": [
+       {
+        "id": "Sa3",
+        "pos": 54,
+        "group": 42,
+        "v": 309,
+        "cuts": "0101"
+       }
+      ],
+      "otherCenters": []
+     },
+     {
+      "frame": "3 260",
+      "targets": [
+       {
+        "id": "Sb3",
+        "pos": 8,
+        "group": 6,
+        "v": 209,
+        "cuts": "0110"
+       }
+      ],
+      "otherCenters": []
+     }
+    ],
+    "qualified": []
+   }
+  ]
+ ]
+}
