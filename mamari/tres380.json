@@ -1,0 +1,286 @@
+[
+  [
+    {
+      "id": "Br10",
+      "group": "380.50",
+      "G": 15,
+      "next": [
+        600
+      ],
+      "proportional": {
+        "K": 16,
+        "henua": [],
+        "kikiu": [
+          17
+        ],
+        "kiore": []
+      },
+      "nearestHenua": 7,
+      "cue": 40,
+      "projectedNext": 17,
+      "anchors": [
+        {
+          "j": 18,
+          "offset": 1,
+          "before": [
+            {
+              "k": 1,
+              "indices": [
+                241,
+                22
+              ],
+              "henua": false
+            },
+            {
+              "k": 2,
+              "indices": [
+                5,
+                35,
+                13,
+                3,
+                28
+              ],
+              "henua": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Aa8",
+      "group": "380.50",
+      "G": 55,
+      "next": [
+        2
+      ],
+      "proportional": {
+        "K": 67,
+        "henua": [],
+        "kikiu": [],
+        "kiore": []
+      },
+      "nearestHenua": 3,
+      "cue": 47,
+      "projectedNext": 68,
+      "anchors": [
+        {
+          "j": 66,
+          "offset": -2,
+          "before": [
+            {
+              "k": 1,
+              "indices": [
+                2,
+                15,
+                41
+              ],
+              "henua": false
+            },
+            {
+              "k": 2,
+              "indices": [
+                13,
+                3,
+                28,
+                16,
+                64,
+                49
+              ],
+              "henua": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ca1",
+      "group": "380.11",
+      "G": 20,
+      "next": [
+        2
+      ],
+      "proportional": {
+        "K": 18,
+        "henua": [
+          17,
+          19
+        ],
+        "kikiu": [
+          18
+        ],
+        "kiore": [
+          18
+        ]
+      },
+      "nearestHenua": 1,
+      "cue": 47,
+      "projectedNext": 19,
+      "anchors": [
+        {
+          "j": 20,
+          "offset": 1,
+          "before": [
+            {
+              "k": 1,
+              "indices": [
+                3,
+                6
+              ],
+              "henua": true
+            },
+            {
+              "k": 2,
+              "indices": [
+                635,
+                241
+              ],
+              "henua": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "id": "Br10",
+      "group": "380.50",
+      "G": 15,
+      "next": [
+        600
+      ],
+      "proportional": {
+        "K": 17,
+        "henua": [],
+        "kikiu": [
+          17
+        ],
+        "kiore": []
+      },
+      "nearestHenua": 6,
+      "cue": 40,
+      "projectedNext": 18,
+      "anchors": [
+        {
+          "j": 18,
+          "offset": 0,
+          "before": [
+            {
+              "k": 1,
+              "indices": [
+                241,
+                22
+              ],
+              "henua": false
+            },
+            {
+              "k": 2,
+              "indices": [
+                5,
+                35,
+                13,
+                3,
+                28
+              ],
+              "henua": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Aa8",
+      "group": "380.50",
+      "G": 52,
+      "next": [
+        2
+      ],
+      "proportional": {
+        "K": 65,
+        "henua": [],
+        "kikiu": [],
+        "kiore": []
+      },
+      "nearestHenua": 5,
+      "cue": 47,
+      "projectedNext": 66,
+      "anchors": [
+        {
+          "j": 66,
+          "offset": 0,
+          "before": [
+            {
+              "k": 1,
+              "indices": [
+                2,
+                15,
+                41
+              ],
+              "henua": false
+            },
+            {
+              "k": 2,
+              "indices": [
+                13,
+                3,
+                28,
+                16,
+                64,
+                49
+              ],
+              "henua": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Ca1",
+      "group": "380.11",
+      "G": 19,
+      "next": [
+        2,
+        34
+      ],
+      "proportional": {
+        "K": 19,
+        "henua": [
+          19
+        ],
+        "kikiu": [
+          18
+        ],
+        "kiore": [
+          18
+        ]
+      },
+      "nearestHenua": 0,
+      "cue": 47,
+      "projectedNext": 20,
+      "anchors": [
+        {
+          "j": 20,
+          "offset": 0,
+          "before": [
+            {
+              "k": 1,
+              "indices": [
+                3,
+                6
+              ],
+              "henua": true
+            },
+            {
+              "k": 2,
+              "indices": [
+                635,
+                241
+              ],
+              "henua": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+]
