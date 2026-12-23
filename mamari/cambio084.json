@@ -1,0 +1,477 @@
+[
+ {
+  "external": [],
+  "main": {
+   "H": {
+    "rows": [
+     {
+      "id": "Hr2",
+      "group": 58,
+      "pos": 71,
+      "v": 84,
+      "flank": "20 3"
+     },
+     {
+      "id": "Hv8",
+      "group": 26,
+      "pos": 33,
+      "v": 84,
+      "flank": "700 1"
+     },
+     {
+      "id": "Hv8",
+      "group": 28,
+      "pos": 35,
+      "v": 84,
+      "flank": "1 306"
+     },
+     {
+      "id": "Hv9",
+      "group": 60,
+      "pos": 71,
+      "v": 84,
+      "flank": "571 200"
+     },
+     {
+      "id": "Hv9",
+      "group": 62,
+      "pos": 74,
+      "v": 84,
+      "flank": "571 730"
+     },
+     {
+      "id": "Hv9",
+      "group": 64,
+      "pos": 77,
+      "v": 84,
+      "flank": "69 200"
+     }
+    ],
+    "hits": 6,
+    "n": 6
+   },
+   "P": {
+    "rows": [
+     {
+      "id": "Pv9",
+      "group": 43,
+      "pos": 62,
+      "v": 84,
+      "flank": "710 1"
+     },
+     {
+      "id": "Pv9",
+      "group": 45,
+      "pos": 64,
+      "v": 84,
+      "flank": "1 326"
+     },
+     {
+      "id": "Pv10",
+      "group": 4,
+      "pos": 4,
+      "v": 84,
+      "flank": "6 27"
+     }
+    ],
+    "hits": 0,
+    "n": 3
+   }
+  },
+  "matches": [
+   {
+    "source": {
+     "id": "Hr2",
+     "group": 58,
+     "pos": 71,
+     "v": 84,
+     "flank": "20 3"
+    },
+    "guess": 56,
+    "candidates": [
+     {
+      "id": "Pr2",
+      "group": 52,
+      "pos": 65,
+      "v": 0,
+      "flank": "20 3"
+     }
+    ],
+    "status": "unknown"
+   },
+   {
+    "source": {
+     "id": "Hv8",
+     "group": 26,
+     "pos": 33,
+     "v": 84,
+     "flank": "700 1"
+    },
+    "guess": 56,
+    "candidates": [],
+    "status": "missing"
+   },
+   {
+    "source": {
+     "id": "Hv8",
+     "group": 28,
+     "pos": 35,
+     "v": 84,
+     "flank": "1 306"
+    },
+    "guess": 56,
+    "candidates": [
+     {
+      "id": "Pr2",
+      "group": 41,
+      "pos": 50,
+      "v": 78,
+      "flank": "1 306"
+     }
+    ],
+    "status": "error"
+   },
+   {
+    "source": {
+     "id": "Hv9",
+     "group": 60,
+     "pos": 71,
+     "v": 84,
+     "flank": "571 200"
+    },
+    "guess": 56,
+    "candidates": [],
+    "status": "missing"
+   },
+   {
+    "source": {
+     "id": "Hv9",
+     "group": 62,
+     "pos": 74,
+     "v": 84,
+     "flank": "571 730"
+    },
+    "guess": 56,
+    "candidates": [],
+    "status": "missing"
+   },
+   {
+    "source": {
+     "id": "Hv9",
+     "group": 64,
+     "pos": 77,
+     "v": 84,
+     "flank": "69 200"
+    },
+    "guess": 56,
+    "candidates": [
+     {
+      "id": "Pr4",
+      "group": 55,
+      "pos": 76,
+      "v": 162,
+      "flank": "69 200"
+     }
+    ],
+    "status": "error"
+   }
+  ],
+  "score": {
+   "n": 9,
+   "hits": 6,
+   "count84": 9,
+   "count56": 0,
+   "baseline": 9
+  }
+ },
+ {
+  "external": [
+   {
+    "id": "Qa1",
+    "group": 4,
+    "pos": 7,
+    "v": 84,
+    "frame": "306 3 4 280",
+    "related": true,
+    "hit": true
+   }
+  ],
+  "main": {
+   "H": {
+    "rows": [
+     {
+      "id": "Ha2",
+      "group": 55,
+      "pos": 71,
+      "v": 84,
+      "flank": "20 3"
+     },
+     {
+      "id": "Hb8",
+      "group": 26,
+      "pos": 33,
+      "v": 84,
+      "flank": "700 1"
+     },
+     {
+      "id": "Hb8",
+      "group": 28,
+      "pos": 35,
+      "v": 84,
+      "flank": "1 306"
+     },
+     {
+      "id": "Hb9",
+      "group": 60,
+      "pos": 71,
+      "v": 84,
+      "flank": "571 200"
+     },
+     {
+      "id": "Hb9",
+      "group": 62,
+      "pos": 74,
+      "v": 84,
+      "flank": "571 730"
+     },
+     {
+      "id": "Hb9",
+      "group": 64,
+      "pos": 77,
+      "v": 84,
+      "flank": "69 200"
+     }
+    ],
+    "hits": 6,
+    "n": 6
+   },
+   "P": {
+    "rows": [
+     {
+      "id": "Pa2",
+      "group": 52,
+      "pos": 65,
+      "v": 56,
+      "flank": "20 3"
+     },
+     {
+      "id": "Pb9",
+      "group": 44,
+      "pos": 62,
+      "v": 84,
+      "flank": "710 1"
+     },
+     {
+      "id": "Pb9",
+      "group": 46,
+      "pos": 64,
+      "v": 84,
+      "flank": "1 326"
+     },
+     {
+      "id": "Pb10",
+      "group": 4,
+      "pos": 4,
+      "v": 84,
+      "flank": "6 27"
+     },
+     {
+      "id": "Pb11",
+      "group": 7,
+      "pos": 10,
+      "v": 56,
+      "flank": "571 205"
+     },
+     {
+      "id": "Pb11",
+      "group": 9,
+      "pos": 13,
+      "v": 56,
+      "flank": "571 730"
+     },
+     {
+      "id": "Pb11",
+      "group": 11,
+      "pos": 16,
+      "v": 84,
+      "flank": "69 200"
+     }
+    ],
+    "hits": 3,
+    "n": 7
+   }
+  },
+  "matches": [
+   {
+    "source": {
+     "id": "Ha2",
+     "group": 55,
+     "pos": 71,
+     "v": 84,
+     "flank": "20 3"
+    },
+    "guess": 56,
+    "candidates": [
+     {
+      "id": "Pa2",
+      "group": 52,
+      "pos": 65,
+      "v": 56,
+      "flank": "20 3"
+     }
+    ],
+    "status": "hit"
+   },
+   {
+    "source": {
+     "id": "Hb8",
+     "group": 26,
+     "pos": 33,
+     "v": 84,
+     "flank": "700 1"
+    },
+    "guess": 56,
+    "candidates": [],
+    "status": "missing"
+   },
+   {
+    "source": {
+     "id": "Hb8",
+     "group": 28,
+     "pos": 35,
+     "v": 84,
+     "flank": "1 306"
+    },
+    "guess": 56,
+    "candidates": [
+     {
+      "id": "Pa2",
+      "group": 40,
+      "pos": 50,
+      "v": 78,
+      "flank": "1 306"
+     }
+    ],
+    "status": "error"
+   },
+   {
+    "source": {
+     "id": "Hb9",
+     "group": 60,
+     "pos": 71,
+     "v": 84,
+     "flank": "571 200"
+    },
+    "guess": 56,
+    "candidates": [],
+    "status": "missing"
+   },
+   {
+    "source": {
+     "id": "Hb9",
+     "group": 62,
+     "pos": 74,
+     "v": 84,
+     "flank": "571 730"
+    },
+    "guess": 56,
+    "candidates": [
+     {
+      "id": "Pb11",
+      "group": 9,
+      "pos": 13,
+      "v": 56,
+      "flank": "571 730"
+     }
+    ],
+    "status": "hit"
+   },
+   {
+    "source": {
+     "id": "Hb9",
+     "group": 64,
+     "pos": 77,
+     "v": 84,
+     "flank": "69 200"
+    },
+    "guess": 56,
+    "candidates": [
+     {
+      "id": "Pa4",
+      "group": 48,
+      "pos": 76,
+      "v": 162,
+      "flank": "69 200"
+     },
+     {
+      "id": "Pb11",
+      "group": 11,
+      "pos": 16,
+      "v": 84,
+      "flank": "69 200"
+     }
+    ],
+    "status": "ambiguous"
+   },
+   {
+    "source": {
+     "id": "Pa2",
+     "group": 52,
+     "pos": 65,
+     "v": 56,
+     "flank": "20 3"
+    },
+    "guess": 84,
+    "candidates": [
+     {
+      "id": "Ha2",
+      "group": 55,
+      "pos": 71,
+      "v": 84,
+      "flank": "20 3"
+     }
+    ],
+    "status": "hit"
+   },
+   {
+    "source": {
+     "id": "Pb11",
+     "group": 7,
+     "pos": 10,
+     "v": 56,
+     "flank": "571 205"
+    },
+    "guess": 84,
+    "candidates": [],
+    "status": "missing"
+   },
+   {
+    "source": {
+     "id": "Pb11",
+     "group": 9,
+     "pos": 13,
+     "v": 56,
+     "flank": "571 730"
+    },
+    "guess": 84,
+    "candidates": [
+     {
+      "id": "Hb9",
+      "group": 62,
+      "pos": 74,
+      "v": 84,
+      "flank": "571 730"
+     }
+    ],
+    "status": "hit"
+   }
+  ],
+  "score": {
+   "n": 13,
+   "hits": 9,
+   "count84": 10,
+   "count56": 3,
+   "baseline": 10
+  }
+ }
+]
