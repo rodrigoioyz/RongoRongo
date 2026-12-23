@@ -3533,5 +3533,89 @@
     "version": null,
     "revision": "Síntesis · R158",
     "ruta": "docs/contrasteHua.md"
+  },
+  {
+    "name": "tresHua.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R159",
+    "ruta": "mamari/tresHua.md"
+  },
+  {
+    "name": "extraerHua.ps1",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R159",
+    "ruta": "mamari/extraerHua.ps1"
+  },
+  {
+    "name": "Rongorongo_C-a_Mamari.jpg",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R159",
+    "ruta": "mamari/Rongorongo_C-a_Mamari.jpg"
+  },
+  {
+    "name": "Rongorongo_G-v_Small_Santiago.jpg",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R159",
+    "ruta": "mamari/Rongorongo_G-v_Small_Santiago.jpg"
+  },
+  {
+    "name": "Rongorongo_H-v_Great_Santiago_unretouched.jpg",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R159",
+    "ruta": "mamari/Rongorongo_H-v_Great_Santiago_unretouched.jpg"
+  },
+  {
+    "name": "Ca7-074.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R159",
+    "ruta": "mamari/Ca7-074.png"
+  },
+  {
+    "name": "Gv4-074.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R159",
+    "ruta": "mamari/Gv4-074.png"
+  },
+  {
+    "name": "Hv11-074.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R159",
+    "ruta": "mamari/Hv11-074.png"
+  },
+  {
+    "name": "controlesHua.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R160",
+    "ruta": "mamari/controlesHua.js"
+  },
+  {
+    "name": "controlesHua.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R160",
+    "ruta": "mamari/controlesHua.json"
+  },
+  {
+    "name": "nocheHua.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R163",
+    "ruta": "mamari/nocheHua.md"
+  },
+  {
+    "name": "journal.pone.0353287.s002.csv",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R163",
+    "ruta": "mamari/journal.pone.0353287.s002.csv"
   }
 ]

@@ -3145,6 +3145,97 @@
         "cobertura.js",
         "cobertura.json"
       ]
+    },
+    {
+      "id": "R159",
+      "fecha": "2026-12-23",
+      "tema": "Reconstrucción de los tres grupos",
+      "pregunta": "¿Se repite la misma forma en Ca7, Gv4 y Hv11?",
+      "estado": "Cotejo de fuentes",
+      "hallazgo": "La ficha del CEIPP une 074f al creciente derecho de la pareja en Ca7. Gv4 antepone 040 y Hv11 registra 041.074bf. Horley trata G y H como 41.74f en el texto. La reproducción de G está retocada y la de H no resuelve la incisión.",
+      "decision": "Conservar las variantes y la lectura abierta de D2 en G. No atribuir al cambio de orientación un valor lingüístico por estas tres muestras.",
+      "fuentes": [
+        "tresHua.md",
+        "extraerHua.ps1",
+        "Rongorongo_C-a_Mamari.jpg",
+        "Rongorongo_G-v_Small_Santiago.jpg",
+        "Rongorongo_H-v_Great_Santiago_unretouched.jpg",
+        "Ca7-074.png",
+        "Gv4-074.png",
+        "Hv11-074.png"
+      ]
+    },
+    {
+      "id": "R160",
+      "fecha": "2026-12-23",
+      "tema": "Unión frente a vecindad",
+      "pregunta": "¿Qué pierde una búsqueda lineal de 074 con 040?",
+      "estado": "Control de segmentación",
+      "hallazgo": "En ambas matrices, solo una de cuatro secuencias 074 040 mantiene los dos componentes reunidos, Ca7. En Hv11 la secuencia atraviesa dos grupos y en Aa4 y Ab7 la ficha registra 074a dentro del grupo anterior.",
+      "decision": "Separar contigüidad de composición y mantener los sufijos incluso cuando la matriz numérica los omite.",
+      "fuentes": [
+        "tresHua.md",
+        "controlesHua.js",
+        "controlesHua.json"
+      ]
+    },
+    {
+      "id": "R161",
+      "fecha": "2026-12-23",
+      "tema": "Crecientes de Mamari",
+      "pregunta": "¿Predice el entorno de 315, 375 y 378 la orientación?",
+      "estado": "Patrón local",
+      "hallazgo": "Dentro del calendario son 041 los 15 crecientes vecinos en D1 y los 16 en D2. Los demás son 040, respectivamente 25 y 28. Fuera del tramo solo Hv10 conserva un contacto y ninguna figura queda entre dos 041.",
+      "decision": "Usar el contraste para segmentar Mamari. Mantener abierta la función de 041 en Hv11.",
+      "fuentes": [
+        "tresHua.md",
+        "controlesHua.js",
+        "controlesHua.json"
+      ]
+    },
+    {
+      "id": "R162",
+      "fecha": "2026-12-23",
+      "tema": "Alternancia entre piezas",
+      "pregunta": "¿Puede cambiar 040 por 041 si coinciden los vecinos?",
+      "estado": "Paralelo documentado",
+      "hallazgo": "Todos los cambios de orientación en los cuatro controles de contextos compartidos corresponden a Pv2 y Qv3, un paralelo ya indicado por Horley. Con dos grupos por lado queda un solo contexto comparable por edición y no contiene la pareja estudiada.",
+      "decision": "No multiplicar pruebas por ventanas. El paralelo P/Q impide atribuir automáticamente un significado nuevo a cada giro.",
+      "fuentes": [
+        "tresHua.md",
+        "controlesHua.js",
+        "controlesHua.json"
+      ]
+    },
+    {
+      "id": "R163",
+      "fecha": "2026-12-23",
+      "tema": "Hua fuera de Rapa Nui",
+      "pregunta": "¿Se recupera Hua ocultando una entrada entre Maharu y Atua?",
+      "estado": "Validación calendárica parcial",
+      "hallazgo": "De 44 calendarios externos, 15 admiten la prueba. Catorce dan fua. MRQ3_N da aivaku. Sin las Marquesas quedan 7/7. Usando solo el nombre anterior el resultado baja a 25/43.",
+      "decision": "La validación concierne a un nombre dentro de una secuencia. La posición forma parte de la codificación de los cognados y los dos vecinos no se leen por separado en Ca7.",
+      "fuentes": [
+        "nocheHua.md",
+        "journal.pone.0353287.s002.csv",
+        "controlesHua.js",
+        "controlesHua.json"
+      ]
+    },
+    {
+      "id": "R164",
+      "fecha": "2026-12-23",
+      "tema": "Qué sigue a Hua",
+      "pregunta": "¿Permiten los calendarios resolver la longitud y el orden de G14–15?",
+      "estado": "Dos lecturas abiertas",
+      "hallazgo": "De 25 listas externas con maharu y fua consecutivos, 14 continúan con atua simple. Cuatro dan la pareja exacta atua y fotu/fotu, dos la inversa. Solo tres listas sitúan maure dos o tres puestos intermedios después de maharu.",
+      "decision": "Preferir provisionalmente Atua como siguiente nombre sin decidir si 059f ocupa un puesto propio. No trasladar esta lectura a Gv4 ni a Hv11.",
+      "fuentes": [
+        "nocheHua.md",
+        "journal.pone.0353287.s002.csv",
+        "controlesHua.js",
+        "controlesHua.json"
+      ]
     }
   ]
 }

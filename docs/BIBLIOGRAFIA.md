@@ -21,6 +21,8 @@ Biblioteca Nacional de Chile. (s. f.). *Contar en Rapa Nui*. Chile para Niños. 
 
 Centro del Patrimonio Mundial de la UNESCO. (s. f.). *Parque Nacional Rapa Nui*. https://whc.unesco.org/es/list/715/
 
+Cercle d’Études sur l’Île de Pâques et la Polynésie. (s. f.). *The Rongorongo of Easter Island* [Transliteraciones en el sistema de Barthel, Ca7, Gv4, Hv11, Aa4 y Ab7]. Recuperado el 23 de diciembre de 2026, de https://kohaumotu.org/rongorongo_org/corpus/layout.html
+
 Churchill, W. (1912). *Easter Island: The Rapanui speech and the peopling of southeast Polynesia*. Carnegie Institution of Washington. https://archive.org/details/easterislandrapa00churrich
 
 Comisión de Constitución, Legislación, Justicia y Reglamento. (2018). *Informe de la Comisión de Constitución, Legislación, Justicia y Reglamento recaído en los proyectos de reforma constitucional que modifican la Carta Fundamental para sustituir la denominación del territorio especial de Isla de Pascua por la de Rapa Nui* (Boletines 10.685-07 y 10.692-07, apartado I.A). Cámara de Diputados de Chile. https://www.bcn.cl/laborparlamentaria/documento?id=685435
@@ -77,6 +79,8 @@ Lastilla, L., Ravanelli, R., Valério, M., & Ferrara, S. (2019). 3D modelling of
 
 Lastilla, L., Ravanelli, R., Valério, M., & Ferrara, S. (2022). Modelling the Rongorongo tablets: A new transcription of the Échancrée tablet and the foundation for decipherment attempts. *Digital Scholarship in the Humanities, 37*(2), 497–516. https://doi.org/10.1093/llc/fqab045
 
+Malo, D. (1903). *Hawaiian antiquities (Moolelo Hawaii)* (N. B. Emerson, Trad.). Hawaiian Gazette. https://hawaiian-grammar.org/resources/Malo-Hawaiian-Antiquities.pdf
+
 Melka, T. S., & Altmann, G. (2014). Script complexity: A case study. *Glottometrics, 28*, 56–74. https://glottometrics.iqla.org/wp-content/uploads/2021/06/g28zeit.pdf#page=59
 
 Melka, T. S., & Schoch, R. M. (2021). The quest for information retrieval: An inscribed relic from ancient Rapa Nui (Easter Island) – Part II. *Asian and African Studies, 30*(2), 405–450. https://www.sav.sk/journals/uploads/1129125106_Melka_KOR3.pdf
@@ -90,6 +94,8 @@ Memoria Chilena. (s. f.-b). *Navegantes holandeses en Chile*. Biblioteca Naciona
 Ministerio de Desarrollo Social y Familia. (s. f.). *Diccionario de la lengua Rapa Nui* (M. Pont Tepano, Trad.). https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/17168/Diccionario_Rapa_Nui.pdf?sequence=1
 
 Ministerio de Educación de Chile. (s. f.). *Programa de estudio de cuarto año básico: Sector lengua indígena Rapa Nui*. https://peib.mineduc.cl/wp-content/uploads/2016/04/prog-4to-Rapa-Nui.pdf
+
+Ministerio de Educación de Chile. (2012). *Programa de estudio de tercer año básico: Sector lengua indígena Rapa Nui*. https://peib.mineduc.cl/wp-content/uploads/2016/04/201210041824330.ProgRapaNui-3web.pdf
 
 *MoeVarua Rapa Nui* (N.º 99). (2016, mayo). https://moevarua.com/wp-content/uploads/2022/09/Revista-moeVarua-Mayo-2016.pdf
 
@@ -105,15 +111,23 @@ Museo del Trocadero. (s. f.-a). *Rongorongo A-b Tahua center* [Fotografía]. Wik
 
 Museo del Trocadero. (s. f.-b). *Rongorongo B-v Aruku-Kurenga* [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_B-v_Aruku-Kurenga.jpg (Publicada en S.-C. Chauvet, 1935, *L’île de Pâques et ses mystères*, Éditions Tel).
 
+Polynesian Lexicon Project Online. (s. f.). *FUA.3C [EP] A night of the waxing moon* [Entrada de base de datos léxica, con referencia a J. Fuentes, 1960]. Recuperado el 23 de diciembre de 2026, de https://pollex.org.nz/entry/fua.3c/
+
 Pozdniakov, I., & Pozdniakov, K. (2006). Rapanui writing and the Rapanui language: Preliminary results of a statistical analysis. *Forum for Anthropology and Culture, 3*. https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf
 
 Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui script. *Journal de la Société des Océanistes, 132*, 39–59. https://doi.org/10.4000/jso.6371
 
 Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 1979.206.1527]. The Metropolitan Museum of Art. https://www.metmuseum.org/art/collection/search/313716
 
+*Rongorongo C-a Mamari* [Fotografía reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_C-a_Mamari.jpg
+
 *Rongorongo C-b Mamari* [Fotografía de autor desconocido reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_C-b_Mamari.jpg
 
 *Rongorongo corpus* [Catálogo de piezas y colecciones]. (s. f.). The Rongorongo of Easter Island. Recuperado el 23 de diciembre de 2026, de https://kohaumotu.org/rongorongo_org/corpus/1.html
+
+*Rongorongo G-v Small Santiago* [Fotografía retocada reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_G-v_Small_Santiago.jpg
+
+*Rongorongo H-v Great Santiago (unretouched)* [Fotografía reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_H-v_Great_Santiago_%28unretouched%29.jpg
 
 *Rongorongo N-b Small Vienna* [Fotografía en formato JPEG, autor desconocido]. (s. f.). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_N-b_Small_Vienna.jpg
 
@@ -132,6 +146,10 @@ Spaelti, P. (s. f.). *Rongorongo* [Archivo digital de inscripciones, paralelos y
 Thomson, W. J. (1891). *Te Pito te Henua, or Easter Island*. Smithsonian Institution. https://archive.org/details/cu31924105726222
 
 Valério, M. (2024). The Rongorongo ‘lunar calendar’ of Rapa Nui (Easter Island) and the type of script. En S. Ferrara, B. Montecchi & M. Valério (Eds.), *Writing from invention to decipherment* (pp. 189–224). Oxford University Press. https://doi.org/10.1093/oso/9780198908746.003.0011
+
+Valério, M., Tamburini, F., & Corazza, M. (2026a). Computational analysis reveals historical trajectory of East Polynesian lunar calendars. *PLOS ONE, 21*(7), e0353287. https://doi.org/10.1371/journal.pone.0353287
+
+Valério, M., Tamburini, F., & Corazza, M. (2026b). *S1 Dataset. Spreadsheet with the calendrical lists in notational form as used for computational analysis* [Conjunto de datos]. PLOS ONE. https://doi.org/10.1371/journal.pone.0353287.s002
 
 Wieczorek, R. (2011). The double-body glyphs and palaeographic chronology in the rongorongo script. *Rapa Nui Journal, 25*(2), 31–40.
 
@@ -185,6 +203,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R140–R146 · Tahua y Mamari](../mamari/formasAC.md) | Barthel, 1958, índice de 380 y transcripción del recitado de Cb10 · *Metoro’s readings*, s. f. · Ediciones digitales A, B y C |
 | [R147–R151 · Fotografía y reconstrucción](../mamari/lineasCb.md) | *Rongorongo C-b Mamari*, 1935 · Barthel, 1958 · Inui, 2014, fig. 5 · ERC INSCRIBE Project, s. f. · Lastilla et al., 2019 |
 | [R152–R156 · Contrastes y Viena](../mamari/cruceCb.md) | Barthel, 1958, índices 4.600 y 40.3 · Fischer, 1997 · *Rongorongo N-b Small Vienna*, 1997 y s. f. · *Metoro’s readings*, s. f. |
+| [R159–R162 · Colgante y crecientes](../mamari/tresHua.md) | Barthel, 1958 · CEIPP, s. f. · Guy, 1990 · Horley, 2011 · Reproducciones C-a, G-v y H-v de Chauvet, 1935 · Valério, 2024 |
+| [R163–R164 · Calendarios de comparación](../mamari/nocheHua.md) | Malo, 1903 · Ministerio de Educación de Chile, 2012 · Polynesian Lexicon Project Online, s. f. · Valério et al., 2026a, 2026b |
 
 ## Ediciones digitales y pasajes
 

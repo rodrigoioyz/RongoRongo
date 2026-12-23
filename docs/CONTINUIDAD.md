@@ -85,6 +85,11 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 [R062](../mamari/cotejoBE.md) completó el cotejo de B y E. [R063](../mamari/moldes.md) y [R064](../mamari/contexto592.md) localizaron un único paralelo con base 592. [R065](../mamari/restitucion.md) ya midió las restituciones por acuerdo y [R066](../mamari/final300.md) contrastó 300 y 304 fuera del trío. No repetir esos recuentos. [R067](../mamari/fotoB.md) ubicó Bv3 y Bv11 en la reproducción de Chauvet. La fotografía tramada de P fue insuficiente. Buscar un detalle nuevo de Pr2 con luz rasante y procedencia documentada, junto con imágenes comparables de Hr2 y Qr2. Clasificar por separado la unión al brazo, el número de retornos y el contorno sin mostrar los números. Conservar las discrepancias entre originales y dibujos. La reutilización de una matriz o de un mismo dibujo no agrega testimonios.
 
+### Distinguir la noche de su escritura
+
+- [R159–R162](../mamari/tresHua.md) documentaron las tres reproducciones y la variante 074bf en la ficha de Hv11. Para mejorar el cotejo se necesitan fotografías sin retoque o relieves de Gv4 y Hv11 que permitan ver la unión superior, la orientación y el contorno inferior.
+- [R163–R164](../mamari/nocheHua.md) controlaron los calendarios externos. Para avanzar se necesita un anclaje de significado ajeno al orden de las noches. Un nuevo ajuste con las mismas listas no constituye otra validación.
+
 ### Distinguir 016 y 017
 
 Cruzar ambas grafías con ambas formas, koti y kotia, en una única tabla. Conservar por separado las segmentaciones posibles y documentar el contexto de Er2. El contraste específico con koti es lo que falta en la prueba de los cierres.

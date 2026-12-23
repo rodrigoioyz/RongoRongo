@@ -49,6 +49,8 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R147–R151 | ¿Qué se ve al comparar la madera y la recitación? | Cambian el perfil superior y la posición del creciente. La expresión de vuelo persiste y dos términos invierten su orden. |
 | R152–R156 | ¿Se puede separar la forma del ave del orden y trasladar la lectura? | Nb5 aporta un tercer cruce gráfico. Ca8 falla en la prueba contigua. El inicio común no produce casos nuevos con voz. |
 | R157–R158 | ¿Qué falta para recuperar expresiones? | [Coincidencia de las asociaciones de R054](METAANALISIS.md) y [lectura pendiente en Santiago](contrasteHua.md). |
+| R159–R162 | ¿Qué conserva el cambio de orientación? | [En Mamari los dos crecientes ocupan posiciones diferentes](../mamari/tresHua.md). El paralelo de P y Q alterna la orientación. |
+| R163–R164 | ¿Qué valida el calendario externo? | [Hua se recupera en 14 de 15 huecos definidos](../mamari/nocheHua.md). La forma 074f aún carece de verificación léxica independiente. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

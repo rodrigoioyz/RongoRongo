@@ -2,6 +2,10 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R164 · Qué indica Hua en Ca7
+
+[R159–R162 · Tres imágenes y controles de orientación](tresHua.md) · [R163–R164 · Prueba con calendarios externos y continuación de la serie](nocheHua.md)
+
 ## R156 · Mamari y Viena en imágenes
 
 - R147–R150 · [Protocolo](planCb.md) · [Fotografía completa](fuenteCb.md) · [Renglones y recortes](fotoCb.md) · [Relieve y discrepancia editorial](relieveCb.md)

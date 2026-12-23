@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 158 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 164 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -164,3 +164,9 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R156](hitos.md#r156) | Inicio de la fórmula del ave | ¿Qué precede a manu rere? | Delimitación retrospectiva |
 | [R157](hitos.md#r157) | Metaanálisis | ¿Se recuperan juntas las asociaciones de R054? | Cobertura retrospectiva |
 | [R158](hitos.md#r158) | Fuente gráfica de Hua | ¿Qué conserva cada edición en Ca7, Gv4 y Hv11? | Discrepancia editorial |
+| [R159](hitos.md#r159) | Reconstrucción de los tres grupos | ¿Se repite la misma forma en Ca7, Gv4 y Hv11? | Cotejo de fuentes |
+| [R160](hitos.md#r160) | Unión frente a vecindad | ¿Qué pierde una búsqueda lineal de 074 con 040? | Control de segmentación |
+| [R161](hitos.md#r161) | Crecientes de Mamari | ¿Predice el entorno de 315, 375 y 378 la orientación? | Patrón local |
+| [R162](hitos.md#r162) | Alternancia entre piezas | ¿Puede cambiar 040 por 041 si coinciden los vecinos? | Paralelo documentado |
+| [R163](hitos.md#r163) | Hua fuera de Rapa Nui | ¿Se recupera Hua ocultando una entrada entre Maharu y Atua? | Validación calendárica parcial |
+| [R164](hitos.md#r164) | Qué sigue a Hua | ¿Permiten los calendarios resolver la longitud y el orden de G14–15? | Dos lecturas abiertas |

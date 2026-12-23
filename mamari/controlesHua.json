@@ -1,0 +1,4832 @@
+{
+  "graficas": [
+    {
+      "edicion": "D1",
+      "lineas": 244,
+      "contactos": [
+        {
+          "linea": "Hv11",
+          "g": 41,
+          "componente": 54,
+          "iz": 41,
+          "de": 40,
+          "conAnterior": true,
+          "conSiguiente": false,
+          "zona": [
+            [
+              48,
+              42
+            ],
+            [
+              11,
+              42
+            ],
+            [
+              41,
+              74
+            ],
+            [
+              40,
+              62
+            ],
+            [
+              40
+            ]
+          ]
+        },
+        {
+          "linea": "Aa4",
+          "g": 79,
+          "componente": 108,
+          "iz": 62,
+          "de": 40,
+          "conAnterior": false,
+          "conSiguiente": false,
+          "zona": [
+            [
+              31
+            ],
+            [
+              64,
+              74
+            ],
+            [
+              1,
+              62,
+              74
+            ],
+            [
+              40
+            ],
+            [
+              4,
+              600
+            ]
+          ]
+        },
+        {
+          "linea": "Ab7",
+          "g": 15,
+          "componente": 22,
+          "iz": 450,
+          "de": 40,
+          "conAnterior": false,
+          "conSiguiente": false,
+          "zona": [
+            [
+              600
+            ],
+            [
+              4,
+              74
+            ],
+            [
+              450,
+              74
+            ],
+            [
+              40
+            ],
+            [
+              4
+            ]
+          ]
+        },
+        {
+          "linea": "Ca7",
+          "g": 13,
+          "componente": 16,
+          "iz": 40,
+          "de": 40,
+          "conAnterior": false,
+          "conSiguiente": true,
+          "zona": [
+            [
+              8,
+              78,
+              711
+            ],
+            [
+              40
+            ],
+            [
+              74,
+              40
+            ],
+            [
+              59
+            ],
+            [
+              40
+            ]
+          ]
+        },
+        {
+          "linea": "Gv4",
+          "g": 30,
+          "componente": 43,
+          "iz": 40,
+          "de": 0,
+          "conAnterior": true,
+          "conSiguiente": false,
+          "zona": [
+            [
+              8
+            ],
+            [
+              5,
+              76
+            ],
+            [
+              40,
+              74
+            ],
+            [
+              0
+            ],
+            [
+              9
+            ]
+          ]
+        }
+      ],
+      "entre": [
+        {
+          "linea": "Qv3",
+          "g": 23,
+          "terna": [
+            40,
+            360,
+            40
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Pv2",
+          "g": 33,
+          "terna": [
+            41,
+            360,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Hv11",
+          "g": 41,
+          "terna": [
+            41,
+            74,
+            40
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Hv11",
+          "g": 42,
+          "terna": [
+            40,
+            62,
+            40
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Ab7",
+          "g": 17,
+          "terna": [
+            40,
+            4,
+            40
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca6",
+          "g": 20,
+          "terna": [
+            41,
+            315,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca6",
+          "g": 24,
+          "terna": [
+            40,
+            10,
+            40
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Ca6",
+          "g": 28,
+          "terna": [
+            41,
+            375,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca7",
+          "g": 7,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca7",
+          "g": 8,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca7",
+          "g": 13,
+          "terna": [
+            40,
+            74,
+            40
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca7",
+          "g": 14,
+          "terna": [
+            40,
+            59,
+            40
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca7",
+          "g": 16,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca7",
+          "g": 17,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca7",
+          "g": 26,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca8",
+          "g": 7,
+          "terna": [
+            40,
+            3,
+            40
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca8",
+          "g": 8,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca8",
+          "g": 9,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca8",
+          "g": 19,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca8",
+          "g": 20,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Bv2",
+          "g": 8,
+          "terna": [
+            40,
+            445,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Er1",
+          "g": 10,
+          "terna": [
+            40,
+            300,
+            41
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Er1",
+          "g": 20,
+          "terna": [
+            40,
+            300,
+            40
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Er2",
+          "g": 9,
+          "terna": [
+            41,
+            300,
+            40
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Er2",
+          "g": 23,
+          "terna": [
+            40,
+            300,
+            40
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Er4",
+          "g": 3,
+          "terna": [
+            40,
+            300,
+            40
+          ],
+          "lado": "D"
+        }
+      ],
+      "pruebas": [
+        {
+          "nivel": "grupos",
+          "r": 1,
+          "elegibles": 116,
+          "compartidas": 6,
+          "cambian": 0,
+          "comunes": [
+            {
+              "clave": "2 * 220.9",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 220.9",
+                  "linea": "Qr5",
+                  "g": 15,
+                  "n": 41,
+                  "componente": 19,
+                  "original": "2 41 220.9"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 220.9",
+                  "linea": "Pr5",
+                  "g": 8,
+                  "n": 41,
+                  "componente": 12,
+                  "original": "2 41 220.9"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 220.9",
+                  "linea": "Hr5",
+                  "g": 26,
+                  "n": 41,
+                  "componente": 39,
+                  "original": "2 41 220.9"
+                }
+              ]
+            },
+            {
+              "clave": "2 * 50",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Qr6",
+                  "g": 38,
+                  "n": 40,
+                  "componente": 45,
+                  "original": "2 40 50"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Pr6",
+                  "g": 37,
+                  "n": 40,
+                  "componente": 43,
+                  "original": "2 40 50"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Hr7",
+                  "g": 7,
+                  "n": 40,
+                  "componente": 7,
+                  "original": "2 40 50"
+                }
+              ]
+            },
+            {
+              "clave": "530 *.522 571",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "530 *.522 571",
+                  "linea": "Qr7",
+                  "g": 5,
+                  "n": 40,
+                  "componente": 5,
+                  "original": "530 40.522 571"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "530 *.522 571",
+                  "linea": "Hr7",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 24,
+                  "original": "530 40.522 571"
+                }
+              ]
+            },
+            {
+              "clave": "739 * 140",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Qv5",
+                  "g": 7,
+                  "n": 40,
+                  "componente": 10,
+                  "original": "739 40 140"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Pv4",
+                  "g": 36,
+                  "n": 40,
+                  "componente": 48,
+                  "original": "739 40 140"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Hv2",
+                  "g": 24,
+                  "n": 40,
+                  "componente": 30,
+                  "original": "739 40 140"
+                }
+              ]
+            },
+            {
+              "clave": "57 * 600",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "57 * 600",
+                  "linea": "Pr4",
+                  "g": 34,
+                  "n": 40,
+                  "componente": 47,
+                  "original": "57 40 600"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "57 * 600",
+                  "linea": "Hr4",
+                  "g": 47,
+                  "n": 40,
+                  "componente": 66,
+                  "original": "57 40 600"
+                }
+              ]
+            },
+            {
+              "clave": "515 * 670",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "515 * 670",
+                  "linea": "Gr1",
+                  "g": 19,
+                  "n": 40,
+                  "componente": 26,
+                  "original": "515 40 670"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "515 * 670",
+                  "linea": "Ev6",
+                  "g": 28,
+                  "n": 40,
+                  "componente": 39,
+                  "original": "515 40 670"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nivel": "grupos",
+          "r": 2,
+          "elegibles": 125,
+          "compartidas": 1,
+          "cambian": 0,
+          "comunes": [
+            {
+              "clave": "21.5 2 * 220.9 220.9",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 2,
+                  "clave": "21.5 2 * 220.9 220.9",
+                  "linea": "Qr5",
+                  "g": 15,
+                  "n": 41,
+                  "componente": 19,
+                  "original": "21.5 2 41 220.9 220.9"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 2,
+                  "clave": "21.5 2 * 220.9 220.9",
+                  "linea": "Hr5",
+                  "g": 26,
+                  "n": 41,
+                  "componente": 39,
+                  "original": "21.5 2 41 220.9 220.9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nivel": "componentes",
+          "r": 1,
+          "elegibles": 130,
+          "compartidas": 9,
+          "cambian": 1,
+          "comunes": [
+            {
+              "clave": "2 * 220",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 220",
+                  "linea": "Qr5",
+                  "g": 15,
+                  "n": 41,
+                  "componente": 19,
+                  "original": "2 41 220"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 220",
+                  "linea": "Pr5",
+                  "g": 8,
+                  "n": 41,
+                  "componente": 12,
+                  "original": "2 41 220"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 220",
+                  "linea": "Hr5",
+                  "g": 26,
+                  "n": 41,
+                  "componente": 39,
+                  "original": "2 41 220"
+                }
+              ]
+            },
+            {
+              "clave": "2 * 50",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Qr6",
+                  "g": 38,
+                  "n": 40,
+                  "componente": 45,
+                  "original": "2 40 50"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Pr6",
+                  "g": 37,
+                  "n": 40,
+                  "componente": 43,
+                  "original": "2 40 50"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Hr7",
+                  "g": 7,
+                  "n": 40,
+                  "componente": 7,
+                  "original": "2 40 50"
+                }
+              ]
+            },
+            {
+              "clave": "530 * 522",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "530 * 522",
+                  "linea": "Qr7",
+                  "g": 5,
+                  "n": 40,
+                  "componente": 5,
+                  "original": "530 40 522"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "530 * 522",
+                  "linea": "Pr6",
+                  "g": 56,
+                  "n": 40,
+                  "componente": 67,
+                  "original": "530 40 522"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "530 * 522",
+                  "linea": "Hr7",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 24,
+                  "original": "530 40 522"
+                }
+              ]
+            },
+            {
+              "clave": "360 * 430",
+              "cambia": true,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "360 * 430",
+                  "linea": "Qv3",
+                  "g": 23,
+                  "n": 40,
+                  "componente": 25,
+                  "original": "360 40 430"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "360 * 430",
+                  "linea": "Pv2",
+                  "g": 33,
+                  "n": 41,
+                  "componente": 38,
+                  "original": "360 41 430"
+                }
+              ]
+            },
+            {
+              "clave": "60 * 3",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "60 * 3",
+                  "linea": "Qv3",
+                  "g": 48,
+                  "n": 40,
+                  "componente": 56,
+                  "original": "60 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "60 * 3",
+                  "linea": "Pv3",
+                  "g": 14,
+                  "n": 40,
+                  "componente": 14,
+                  "original": "60 40 3"
+                }
+              ]
+            },
+            {
+              "clave": "739 * 140",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Qv5",
+                  "g": 7,
+                  "n": 40,
+                  "componente": 10,
+                  "original": "739 40 140"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Pv4",
+                  "g": 36,
+                  "n": 40,
+                  "componente": 48,
+                  "original": "739 40 140"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Hv2",
+                  "g": 24,
+                  "n": 40,
+                  "componente": 30,
+                  "original": "739 40 140"
+                }
+              ]
+            },
+            {
+              "clave": "57 * 600",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "57 * 600",
+                  "linea": "Pr4",
+                  "g": 34,
+                  "n": 40,
+                  "componente": 47,
+                  "original": "57 40 600"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "57 * 600",
+                  "linea": "Hr4",
+                  "g": 47,
+                  "n": 40,
+                  "componente": 66,
+                  "original": "57 40 600"
+                }
+              ]
+            },
+            {
+              "clave": "3 * 3",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab2",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 28,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab3",
+                  "g": 5,
+                  "n": 40,
+                  "componente": 9,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab3",
+                  "g": 20,
+                  "n": 40,
+                  "componente": 36,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab5",
+                  "g": 15,
+                  "n": 40,
+                  "componente": 20,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab5",
+                  "g": 28,
+                  "n": 40,
+                  "componente": 47,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Cb10",
+                  "g": 20,
+                  "n": 40,
+                  "componente": 32,
+                  "original": "3 40 3"
+                }
+              ]
+            },
+            {
+              "clave": "515 * 670",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "515 * 670",
+                  "linea": "Gr1",
+                  "g": 19,
+                  "n": 40,
+                  "componente": 26,
+                  "original": "515 40 670"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "515 * 670",
+                  "linea": "Ev6",
+                  "g": 28,
+                  "n": 40,
+                  "componente": 39,
+                  "original": "515 40 670"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nivel": "componentes",
+          "r": 2,
+          "elegibles": 139,
+          "compartidas": 5,
+          "cambian": 0,
+          "comunes": [
+            {
+              "clave": "5 2 * 220 9",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "5 2 * 220 9",
+                  "linea": "Qr5",
+                  "g": 15,
+                  "n": 41,
+                  "componente": 19,
+                  "original": "5 2 41 220 9"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "5 2 * 220 9",
+                  "linea": "Pr5",
+                  "g": 8,
+                  "n": 41,
+                  "componente": 12,
+                  "original": "5 2 41 220 9"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "5 2 * 220 9",
+                  "linea": "Hr5",
+                  "g": 26,
+                  "n": 41,
+                  "componente": 39,
+                  "original": "5 2 41 220 9"
+                }
+              ]
+            },
+            {
+              "clave": "301 60 * 3 25",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "301 60 * 3 25",
+                  "linea": "Qv3",
+                  "g": 48,
+                  "n": 40,
+                  "componente": 56,
+                  "original": "301 60 40 3 25"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "301 60 * 3 25",
+                  "linea": "Pv3",
+                  "g": 14,
+                  "n": 40,
+                  "componente": 14,
+                  "original": "301 60 40 3 25"
+                }
+              ]
+            },
+            {
+              "clave": "61 739 * 140 316",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "61 739 * 140 316",
+                  "linea": "Qv5",
+                  "g": 7,
+                  "n": 40,
+                  "componente": 10,
+                  "original": "61 739 40 140 316"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "61 739 * 140 316",
+                  "linea": "Hv2",
+                  "g": 24,
+                  "n": 40,
+                  "componente": 30,
+                  "original": "61 739 40 140 316"
+                }
+              ]
+            },
+            {
+              "clave": "70 57 * 600 200",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "70 57 * 600 200",
+                  "linea": "Pr4",
+                  "g": 34,
+                  "n": 40,
+                  "componente": 47,
+                  "original": "70 57 40 600 200"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "70 57 * 600 200",
+                  "linea": "Hr4",
+                  "g": 47,
+                  "n": 40,
+                  "componente": 66,
+                  "original": "70 57 40 600 200"
+                }
+              ]
+            },
+            {
+              "clave": "600 3 * 3 50",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "600 3 * 3 50",
+                  "linea": "Ab3",
+                  "g": 20,
+                  "n": 40,
+                  "componente": 36,
+                  "original": "600 3 40 3 50"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "600 3 * 3 50",
+                  "linea": "Cb10",
+                  "g": 20,
+                  "n": 40,
+                  "componente": 32,
+                  "original": "600 3 40 3 50"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motivos": [
+        {
+          "otro": 522,
+          "orden": false,
+          "orientacion": false,
+          "casos": [
+            {
+              "linea": "Qr7",
+              "g": 5,
+              "grupo": [
+                40,
+                522
+              ],
+              "otro": 522,
+              "lado": "I"
+            },
+            {
+              "linea": "Hr7",
+              "g": 21,
+              "grupo": [
+                40,
+                522
+              ],
+              "otro": 522,
+              "lado": "I"
+            }
+          ]
+        },
+        {
+          "otro": 360,
+          "orden": false,
+          "orientacion": true,
+          "casos": [
+            {
+              "linea": "Qv3",
+              "g": 23,
+              "grupo": [
+                360,
+                40
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Pv2",
+              "g": 32,
+              "grupo": [
+                360,
+                41
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Pv2",
+              "g": 33,
+              "grupo": [
+                360,
+                41
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Ab7",
+              "g": 51,
+              "grupo": [
+                360,
+                40
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Bv2",
+              "g": 38,
+              "grupo": [
+                360,
+                40
+              ],
+              "otro": 360,
+              "lado": "D"
+            }
+          ]
+        },
+        {
+          "otro": 3,
+          "orden": true,
+          "orientacion": false,
+          "casos": [
+            {
+              "linea": "Qv3",
+              "g": 48,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Pv3",
+              "g": 14,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ab2",
+              "g": 21,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ab3",
+              "g": 5,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ab3",
+              "g": 20,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ab5",
+              "g": 15,
+              "grupo": [
+                3,
+                40
+              ],
+              "otro": 3,
+              "lado": "D"
+            },
+            {
+              "linea": "Ab5",
+              "g": 28,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ca8",
+              "g": 7,
+              "grupo": [
+                3,
+                40
+              ],
+              "otro": 3,
+              "lado": "D"
+            },
+            {
+              "linea": "Cb10",
+              "g": 20,
+              "grupo": [
+                3,
+                40
+              ],
+              "otro": 3,
+              "lado": "D"
+            },
+            {
+              "linea": "Cb12",
+              "g": 13,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Gv3",
+              "g": 28,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Nb5",
+              "g": 10,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            }
+          ]
+        },
+        {
+          "otro": 74,
+          "orden": true,
+          "orientacion": true,
+          "casos": [
+            {
+              "linea": "Hv11",
+              "g": 41,
+              "grupo": [
+                41,
+                74
+              ],
+              "otro": 74,
+              "lado": "I"
+            },
+            {
+              "linea": "Ca7",
+              "g": 13,
+              "grupo": [
+                74,
+                40
+              ],
+              "otro": 74,
+              "lado": "D"
+            },
+            {
+              "linea": "Gv4",
+              "g": 30,
+              "grupo": [
+                40,
+                74
+              ],
+              "otro": 74,
+              "lado": "I"
+            }
+          ]
+        },
+        {
+          "otro": 62,
+          "orden": false,
+          "orientacion": true,
+          "casos": [
+            {
+              "linea": "Hv11",
+              "g": 42,
+              "grupo": [
+                40,
+                62
+              ],
+              "otro": 62,
+              "lado": "I"
+            },
+            {
+              "linea": "Ia07",
+              "g": 129,
+              "grupo": [
+                41,
+                62
+              ],
+              "otro": 62,
+              "lado": "I"
+            }
+          ]
+        }
+      ],
+      "formula": {
+        "borde": [
+          {
+            "linea": "Ca6",
+            "posicion": 27,
+            "centro": 315,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca6",
+            "posicion": 39,
+            "centro": 375,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 9,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 22,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 36,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 1,
+            "centro": 378,
+            "iz": null,
+            "de": 41
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 13,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 27,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          }
+        ],
+        "fuera": [
+          {
+            "linea": "Hv10",
+            "posicion": 27,
+            "centro": 375,
+            "iz": 67,
+            "de": 41
+          },
+          {
+            "linea": "Aa6",
+            "posicion": 29,
+            "centro": 375,
+            "iz": 207,
+            "de": 7
+          },
+          {
+            "linea": "Gr4",
+            "posicion": 13,
+            "centro": 315,
+            "iz": 3,
+            "de": 380
+          },
+          {
+            "linea": "Kr5",
+            "posicion": 10,
+            "centro": 315,
+            "iz": 3,
+            "de": 380
+          }
+        ],
+        "otras": [
+          {
+            "linea": "Ca6",
+            "posicion": 33,
+            "n": 40
+          },
+          {
+            "linea": "Ca6",
+            "posicion": 35,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 1,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 2,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 3,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 4,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 5,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 6,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 15,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 17,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 19,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 29,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 30,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 42,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 43,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 7,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 8,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 10,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 20,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 21,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 22,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 23,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 24,
+            "n": 40
+          },
+          {
+            "linea": "Ca9",
+            "posicion": 1,
+            "n": 40
+          },
+          {
+            "linea": "Ca9",
+            "posicion": 2,
+            "n": 40
+          }
+        ],
+        "vecinos": {
+          "41": 15
+        },
+        "resto": {
+          "40": 25
+        }
+      }
+    },
+    {
+      "edicion": "D2",
+      "lineas": 338,
+      "contactos": [
+        {
+          "linea": "Aa4",
+          "g": 79,
+          "componente": 108,
+          "iz": 62,
+          "de": 40,
+          "conAnterior": false,
+          "conSiguiente": false,
+          "zona": [
+            [
+              31
+            ],
+            [
+              64,
+              74
+            ],
+            [
+              1,
+              62,
+              74
+            ],
+            [
+              40
+            ],
+            [
+              4,
+              600
+            ]
+          ]
+        },
+        {
+          "linea": "Ab7",
+          "g": 16,
+          "componente": 22,
+          "iz": 450,
+          "de": 40,
+          "conAnterior": false,
+          "conSiguiente": false,
+          "zona": [
+            [
+              600
+            ],
+            [
+              84,
+              74
+            ],
+            [
+              450,
+              74
+            ],
+            [
+              40
+            ],
+            [
+              4
+            ]
+          ]
+        },
+        {
+          "linea": "Ca7",
+          "g": 13,
+          "componente": 16,
+          "iz": 40,
+          "de": 40,
+          "conAnterior": false,
+          "conSiguiente": true,
+          "zona": [
+            [
+              8,
+              78,
+              711
+            ],
+            [
+              40
+            ],
+            [
+              74,
+              40
+            ],
+            [
+              59
+            ],
+            [
+              40
+            ]
+          ]
+        },
+        {
+          "linea": "Hb11",
+          "g": 42,
+          "componente": 54,
+          "iz": 41,
+          "de": 40,
+          "conAnterior": true,
+          "conSiguiente": false,
+          "zona": [
+            [
+              42,
+              48
+            ],
+            [
+              42,
+              11
+            ],
+            [
+              41,
+              74
+            ],
+            [
+              40,
+              62
+            ],
+            [
+              40
+            ]
+          ]
+        }
+      ],
+      "entre": [
+        {
+          "linea": "Ab7",
+          "g": 18,
+          "terna": [
+            40,
+            4,
+            40
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca6",
+          "g": 20,
+          "terna": [
+            41,
+            315,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca6",
+          "g": 25,
+          "terna": [
+            40,
+            10,
+            40
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Ca6",
+          "g": 29,
+          "terna": [
+            41,
+            375,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca7",
+          "g": 7,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca7",
+          "g": 8,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Ca7",
+          "g": 13,
+          "terna": [
+            40,
+            74,
+            40
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca7",
+          "g": 14,
+          "terna": [
+            40,
+            59,
+            40
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca7",
+          "g": 16,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca7",
+          "g": 17,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca7",
+          "g": 27,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca8",
+          "g": 4,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca8",
+          "g": 5,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca8",
+          "g": 11,
+          "terna": [
+            40,
+            3,
+            40
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca8",
+          "g": 12,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca8",
+          "g": 13,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ca8",
+          "g": 23,
+          "terna": [
+            40,
+            390,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ca8",
+          "g": 24,
+          "terna": [
+            41,
+            378,
+            41
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Bb2",
+          "g": 8,
+          "terna": [
+            40,
+            445,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ea1",
+          "g": 9,
+          "terna": [
+            40,
+            300,
+            41
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Ea1",
+          "g": 19,
+          "terna": [
+            40,
+            300,
+            40
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Ea2",
+          "g": 9,
+          "terna": [
+            41,
+            300,
+            40
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ea2",
+          "g": 22,
+          "terna": [
+            40,
+            300,
+            40
+          ],
+          "lado": "ninguno"
+        },
+        {
+          "linea": "Ea4",
+          "g": 3,
+          "terna": [
+            40,
+            300,
+            40
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Hb11",
+          "g": 42,
+          "terna": [
+            41,
+            74,
+            40
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Hb11",
+          "g": 43,
+          "terna": [
+            40,
+            62,
+            40
+          ],
+          "lado": "I"
+        },
+        {
+          "linea": "Pb2",
+          "g": 30,
+          "terna": [
+            41,
+            360,
+            41
+          ],
+          "lado": "D"
+        },
+        {
+          "linea": "Qb3",
+          "g": 22,
+          "terna": [
+            40,
+            360,
+            40
+          ],
+          "lado": "D"
+        }
+      ],
+      "pruebas": [
+        {
+          "nivel": "grupos",
+          "r": 1,
+          "elegibles": 124,
+          "compartidas": 7,
+          "cambian": 1,
+          "comunes": [
+            {
+              "clave": "515 * 670",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "515 * 670",
+                  "linea": "Eb6",
+                  "g": 27,
+                  "n": 40,
+                  "componente": 37,
+                  "original": "515 40 670"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "515 * 670",
+                  "linea": "Ga1",
+                  "g": 19,
+                  "n": 40,
+                  "componente": 26,
+                  "original": "515 40 670"
+                }
+              ]
+            },
+            {
+              "clave": "57 * 600",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "57 * 600",
+                  "linea": "Ha4",
+                  "g": 47,
+                  "n": 40,
+                  "componente": 66,
+                  "original": "57 40 600"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "57 * 600",
+                  "linea": "Pa4",
+                  "g": 28,
+                  "n": 40,
+                  "componente": 47,
+                  "original": "57 40 600"
+                }
+              ]
+            },
+            {
+              "clave": "2 * 220.9",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 220.9",
+                  "linea": "Ha5",
+                  "g": 26,
+                  "n": 41,
+                  "componente": 39,
+                  "original": "2 41 220.9"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 220.9",
+                  "linea": "Pa5",
+                  "g": 8,
+                  "n": 41,
+                  "componente": 12,
+                  "original": "2 41 220.9"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 220.9",
+                  "linea": "Qa5",
+                  "g": 16,
+                  "n": 41,
+                  "componente": 19,
+                  "original": "2 41 220.9"
+                }
+              ]
+            },
+            {
+              "clave": "530 *.522 571",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "530 *.522 571",
+                  "linea": "Ha7",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 25,
+                  "original": "530 40.522 571"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "530 *.522 571",
+                  "linea": "Qa7",
+                  "g": 4,
+                  "n": 40,
+                  "componente": 4,
+                  "original": "530 40.522 571"
+                }
+              ]
+            },
+            {
+              "clave": "739 * 140",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Hb2",
+                  "g": 23,
+                  "n": 40,
+                  "componente": 30,
+                  "original": "739 40 140"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Pb4",
+                  "g": 34,
+                  "n": 40,
+                  "componente": 48,
+                  "original": "739 40 140"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Qb5",
+                  "g": 6,
+                  "n": 40,
+                  "componente": 9,
+                  "original": "739 40 140"
+                }
+              ]
+            },
+            {
+              "clave": "2 * 50",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Pa6",
+                  "g": 37,
+                  "n": 40,
+                  "componente": 43,
+                  "original": "2 40 50"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Qa6",
+                  "g": 38,
+                  "n": 40,
+                  "componente": 45,
+                  "original": "2 40 50"
+                }
+              ]
+            },
+            {
+              "clave": "360.L 360.* 430",
+              "cambia": true,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "360.L 360.* 430",
+                  "linea": "Pb2",
+                  "g": 30,
+                  "n": 41,
+                  "componente": 38,
+                  "original": "360.41 360.41 430"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 1,
+                  "clave": "360.L 360.* 430",
+                  "linea": "Qb3",
+                  "g": 22,
+                  "n": 40,
+                  "componente": 25,
+                  "original": "360.40 360.40 430"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nivel": "grupos",
+          "r": 2,
+          "elegibles": 135,
+          "compartidas": 1,
+          "cambian": 0,
+          "comunes": [
+            {
+              "clave": "5.21 2 * 220.9 220.9",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "grupos",
+                  "r": 2,
+                  "clave": "5.21 2 * 220.9 220.9",
+                  "linea": "Ha5",
+                  "g": 26,
+                  "n": 41,
+                  "componente": 39,
+                  "original": "5.21 2 41 220.9 220.9"
+                },
+                {
+                  "nivel": "grupos",
+                  "r": 2,
+                  "clave": "5.21 2 * 220.9 220.9",
+                  "linea": "Qa5",
+                  "g": 16,
+                  "n": 41,
+                  "componente": 19,
+                  "original": "5.21 2 41 220.9 220.9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nivel": "componentes",
+          "r": 1,
+          "elegibles": 139,
+          "compartidas": 10,
+          "cambian": 2,
+          "comunes": [
+            {
+              "clave": "3 * 3",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab2",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 28,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab3",
+                  "g": 5,
+                  "n": 40,
+                  "componente": 9,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab3",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 36,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab5",
+                  "g": 14,
+                  "n": 40,
+                  "componente": 20,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Ab5",
+                  "g": 27,
+                  "n": 40,
+                  "componente": 47,
+                  "original": "3 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "3 * 3",
+                  "linea": "Cb10",
+                  "g": 20,
+                  "n": 40,
+                  "componente": 32,
+                  "original": "3 40 3"
+                }
+              ]
+            },
+            {
+              "clave": "515 * 670",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "515 * 670",
+                  "linea": "Eb6",
+                  "g": 27,
+                  "n": 40,
+                  "componente": 37,
+                  "original": "515 40 670"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "515 * 670",
+                  "linea": "Ga1",
+                  "g": 19,
+                  "n": 40,
+                  "componente": 26,
+                  "original": "515 40 670"
+                }
+              ]
+            },
+            {
+              "clave": "57 * 600",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "57 * 600",
+                  "linea": "Ha4",
+                  "g": 47,
+                  "n": 40,
+                  "componente": 66,
+                  "original": "57 40 600"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "57 * 600",
+                  "linea": "Pa4",
+                  "g": 28,
+                  "n": 40,
+                  "componente": 47,
+                  "original": "57 40 600"
+                }
+              ]
+            },
+            {
+              "clave": "2 * 220",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 220",
+                  "linea": "Ha5",
+                  "g": 26,
+                  "n": 41,
+                  "componente": 39,
+                  "original": "2 41 220"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 220",
+                  "linea": "Pa5",
+                  "g": 8,
+                  "n": 41,
+                  "componente": 12,
+                  "original": "2 41 220"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 220",
+                  "linea": "Qa5",
+                  "g": 16,
+                  "n": 41,
+                  "componente": 19,
+                  "original": "2 41 220"
+                }
+              ]
+            },
+            {
+              "clave": "2 * 50",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Ha7",
+                  "g": 7,
+                  "n": 40,
+                  "componente": 7,
+                  "original": "2 40 50"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Pa6",
+                  "g": 37,
+                  "n": 40,
+                  "componente": 43,
+                  "original": "2 40 50"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "2 * 50",
+                  "linea": "Qa6",
+                  "g": 38,
+                  "n": 40,
+                  "componente": 45,
+                  "original": "2 40 50"
+                }
+              ]
+            },
+            {
+              "clave": "530 * 522",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "530 * 522",
+                  "linea": "Ha7",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 25,
+                  "original": "530 40 522"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "530 * 522",
+                  "linea": "Pa6",
+                  "g": 54,
+                  "n": 40,
+                  "componente": 66,
+                  "original": "530 40 522"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "530 * 522",
+                  "linea": "Qa7",
+                  "g": 4,
+                  "n": 40,
+                  "componente": 4,
+                  "original": "530 40 522"
+                }
+              ]
+            },
+            {
+              "clave": "739 * 140",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Hb2",
+                  "g": 23,
+                  "n": 40,
+                  "componente": 30,
+                  "original": "739 40 140"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Pb4",
+                  "g": 34,
+                  "n": 40,
+                  "componente": 48,
+                  "original": "739 40 140"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "739 * 140",
+                  "linea": "Qb5",
+                  "g": 6,
+                  "n": 40,
+                  "componente": 9,
+                  "original": "739 40 140"
+                }
+              ]
+            },
+            {
+              "clave": "360 * 360",
+              "cambia": true,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "360 * 360",
+                  "linea": "Pb2",
+                  "g": 29,
+                  "n": 41,
+                  "componente": 36,
+                  "original": "360 41 360"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "360 * 360",
+                  "linea": "Qb3",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 23,
+                  "original": "360 40 360"
+                }
+              ]
+            },
+            {
+              "clave": "360 * 430",
+              "cambia": true,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "360 * 430",
+                  "linea": "Pb2",
+                  "g": 30,
+                  "n": 41,
+                  "componente": 38,
+                  "original": "360 41 430"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "360 * 430",
+                  "linea": "Qb3",
+                  "g": 22,
+                  "n": 40,
+                  "componente": 25,
+                  "original": "360 40 430"
+                }
+              ]
+            },
+            {
+              "clave": "60 * 3",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "60 * 3",
+                  "linea": "Pb3",
+                  "g": 14,
+                  "n": 40,
+                  "componente": 14,
+                  "original": "60 40 3"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 1,
+                  "clave": "60 * 3",
+                  "linea": "Qb3",
+                  "g": 46,
+                  "n": 40,
+                  "componente": 55,
+                  "original": "60 40 3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nivel": "componentes",
+          "r": 2,
+          "elegibles": 148,
+          "compartidas": 7,
+          "cambian": 1,
+          "comunes": [
+            {
+              "clave": "600 3 * 3 50",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "600 3 * 3 50",
+                  "linea": "Ab3",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 36,
+                  "original": "600 3 40 3 50"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "600 3 * 3 50",
+                  "linea": "Cb10",
+                  "g": 20,
+                  "n": 40,
+                  "componente": 32,
+                  "original": "600 3 40 3 50"
+                }
+              ]
+            },
+            {
+              "clave": "70 57 * 600 200",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "70 57 * 600 200",
+                  "linea": "Ha4",
+                  "g": 47,
+                  "n": 40,
+                  "componente": 66,
+                  "original": "70 57 40 600 200"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "70 57 * 600 200",
+                  "linea": "Pa4",
+                  "g": 28,
+                  "n": 40,
+                  "componente": 47,
+                  "original": "70 57 40 600 200"
+                }
+              ]
+            },
+            {
+              "clave": "21 2 * 220 9",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "21 2 * 220 9",
+                  "linea": "Ha5",
+                  "g": 26,
+                  "n": 41,
+                  "componente": 39,
+                  "original": "21 2 41 220 9"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "21 2 * 220 9",
+                  "linea": "Qa5",
+                  "g": 16,
+                  "n": 41,
+                  "componente": 19,
+                  "original": "21 2 41 220 9"
+                }
+              ]
+            },
+            {
+              "clave": "280 2 * 50 216",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "280 2 * 50 216",
+                  "linea": "Ha7",
+                  "g": 7,
+                  "n": 40,
+                  "componente": 7,
+                  "original": "280 2 40 50 216"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "280 2 * 50 216",
+                  "linea": "Qa6",
+                  "g": 38,
+                  "n": 40,
+                  "componente": 45,
+                  "original": "280 2 40 50 216"
+                }
+              ]
+            },
+            {
+              "clave": "61 739 * 140 316",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "61 739 * 140 316",
+                  "linea": "Hb2",
+                  "g": 23,
+                  "n": 40,
+                  "componente": 30,
+                  "original": "61 739 40 140 316"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "61 739 * 140 316",
+                  "linea": "Qb5",
+                  "g": 6,
+                  "n": 40,
+                  "componente": 9,
+                  "original": "61 739 40 140 316"
+                }
+              ]
+            },
+            {
+              "clave": "53 360 * 360 L",
+              "cambia": true,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "53 360 * 360 L",
+                  "linea": "Pb2",
+                  "g": 29,
+                  "n": 41,
+                  "componente": 36,
+                  "original": "53 360 41 360 41"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "53 360 * 360 L",
+                  "linea": "Qb3",
+                  "g": 21,
+                  "n": 40,
+                  "componente": 23,
+                  "original": "53 360 40 360 40"
+                }
+              ]
+            },
+            {
+              "clave": "301 60 * 3 25",
+              "cambia": false,
+              "casos": [
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "301 60 * 3 25",
+                  "linea": "Pb3",
+                  "g": 14,
+                  "n": 40,
+                  "componente": 14,
+                  "original": "301 60 40 3 25"
+                },
+                {
+                  "nivel": "componentes",
+                  "r": 2,
+                  "clave": "301 60 * 3 25",
+                  "linea": "Qb3",
+                  "g": 46,
+                  "n": 40,
+                  "componente": 55,
+                  "original": "301 60 40 3 25"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motivos": [
+        {
+          "otro": 3,
+          "orden": true,
+          "orientacion": false,
+          "casos": [
+            {
+              "linea": "Ab2",
+              "g": 21,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ab3",
+              "g": 5,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ab3",
+              "g": 21,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ab5",
+              "g": 14,
+              "grupo": [
+                3,
+                40
+              ],
+              "otro": 3,
+              "lado": "D"
+            },
+            {
+              "linea": "Ab5",
+              "g": 27,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Ca8",
+              "g": 11,
+              "grupo": [
+                3,
+                40
+              ],
+              "otro": 3,
+              "lado": "D"
+            },
+            {
+              "linea": "Cb10",
+              "g": 20,
+              "grupo": [
+                3,
+                40
+              ],
+              "otro": 3,
+              "lado": "D"
+            },
+            {
+              "linea": "Cb12",
+              "g": 13,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Gb3",
+              "g": 28,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Nb5",
+              "g": 10,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Pb3",
+              "g": 14,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            },
+            {
+              "linea": "Qb3",
+              "g": 46,
+              "grupo": [
+                40,
+                3
+              ],
+              "otro": 3,
+              "lado": "I"
+            }
+          ]
+        },
+        {
+          "otro": 360,
+          "orden": false,
+          "orientacion": true,
+          "casos": [
+            {
+              "linea": "Ab7",
+              "g": 52,
+              "grupo": [
+                360,
+                40
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Bb2",
+              "g": 40,
+              "grupo": [
+                360,
+                40
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Pb2",
+              "g": 29,
+              "grupo": [
+                360,
+                41
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Pb2",
+              "g": 30,
+              "grupo": [
+                360,
+                41
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Qb3",
+              "g": 21,
+              "grupo": [
+                360,
+                40
+              ],
+              "otro": 360,
+              "lado": "D"
+            },
+            {
+              "linea": "Qb3",
+              "g": 22,
+              "grupo": [
+                360,
+                40
+              ],
+              "otro": 360,
+              "lado": "D"
+            }
+          ]
+        },
+        {
+          "otro": 74,
+          "orden": true,
+          "orientacion": true,
+          "casos": [
+            {
+              "linea": "Ca7",
+              "g": 13,
+              "grupo": [
+                74,
+                40
+              ],
+              "otro": 74,
+              "lado": "D"
+            },
+            {
+              "linea": "Hb11",
+              "g": 42,
+              "grupo": [
+                41,
+                74
+              ],
+              "otro": 74,
+              "lado": "I"
+            }
+          ]
+        },
+        {
+          "otro": 522,
+          "orden": false,
+          "orientacion": false,
+          "casos": [
+            {
+              "linea": "Ha7",
+              "g": 21,
+              "grupo": [
+                40,
+                522
+              ],
+              "otro": 522,
+              "lado": "I"
+            },
+            {
+              "linea": "Qa7",
+              "g": 4,
+              "grupo": [
+                40,
+                522
+              ],
+              "otro": 522,
+              "lado": "I"
+            }
+          ]
+        }
+      ],
+      "formula": {
+        "borde": [
+          {
+            "linea": "Ca6",
+            "posicion": 27,
+            "centro": 315,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca6",
+            "posicion": 39,
+            "centro": 375,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 9,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 22,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 36,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 6,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 18,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 32,
+            "centro": 378,
+            "iz": 41,
+            "de": 41
+          }
+        ],
+        "fuera": [
+          {
+            "linea": "Aa6",
+            "posicion": 31,
+            "centro": 375,
+            "iz": 207,
+            "de": 7
+          },
+          {
+            "linea": "Ga4",
+            "posicion": 13,
+            "centro": 315,
+            "iz": 3,
+            "de": 380
+          },
+          {
+            "linea": "Hb10",
+            "posicion": 27,
+            "centro": 375,
+            "iz": 67,
+            "de": 41
+          },
+          {
+            "linea": "Ka5",
+            "posicion": 13,
+            "centro": 315,
+            "iz": 3,
+            "de": 380
+          },
+          {
+            "linea": "Pa8",
+            "posicion": 61,
+            "centro": 375,
+            "iz": 593,
+            "de": 50
+          },
+          {
+            "linea": "Pa11",
+            "posicion": 25,
+            "centro": 315,
+            "iz": 14,
+            "de": 11
+          },
+          {
+            "linea": "Qb7",
+            "posicion": 34,
+            "centro": 375,
+            "iz": 205,
+            "de": 8
+          }
+        ],
+        "otras": [
+          {
+            "linea": "Ca6",
+            "posicion": 33,
+            "n": 40
+          },
+          {
+            "linea": "Ca6",
+            "posicion": 35,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 1,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 2,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 3,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 4,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 5,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 6,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 15,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 17,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 19,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 29,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 30,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 42,
+            "n": 40
+          },
+          {
+            "linea": "Ca7",
+            "posicion": 43,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 1,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 2,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 3,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 12,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 13,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 15,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 25,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 26,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 27,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 28,
+            "n": 40
+          },
+          {
+            "linea": "Ca8",
+            "posicion": 29,
+            "n": 40
+          },
+          {
+            "linea": "Ca9",
+            "posicion": 1,
+            "n": 40
+          },
+          {
+            "linea": "Ca9",
+            "posicion": 2,
+            "n": 40
+          }
+        ],
+        "vecinos": {
+          "41": 16
+        },
+        "resto": {
+          "40": 28
+        }
+      }
+    }
+  ],
+  "calendarios": {
+    "archivo": "journal.pone.0353287.s002.csv",
+    "sha256": "14088bf2458d180a4bda1b8f8e0a6dd671745c5627bfeee7feac1cf98a9a8b3b",
+    "doi": "10.1371/journal.pone.0353287.s002",
+    "continuacion": {
+      "fuera": {
+        "sextoKore": [],
+        "pares": 25,
+        "siguiente": {
+          "atua": 14,
+          "fotu/fotu": 2,
+          "atua#mate1#fotu/fotu": 1,
+          "maitu": 8
+        },
+        "dos": {
+          "atua fotu/fotu": 4,
+          "atua turu": 2,
+          "fotu/fotu atua": 2,
+          "atua kiokio": 1,
+          "atua#mate1#fotu/fotu turu": 1,
+          "atua fotu/fotu#nui3": 6,
+          "atua fotu/fonu#nui3": 1,
+          "maitu fotu/fotu": 8
+        },
+        "extremos": [
+          [
+            "MGV",
+            [
+              "fua",
+              "atua",
+              "fotu/fotu"
+            ]
+          ],
+          [
+            "MORI",
+            [
+              "atua",
+              "fotu/fotu"
+            ]
+          ],
+          [
+            "MRQ4",
+            [
+              "fua",
+              "atua",
+              "fotu/fotu#nui3"
+            ]
+          ]
+        ]
+      },
+      "local": {
+        "sextoKore": [
+          "RPN1",
+          "RPN2",
+          "RPN3",
+          "RPN4"
+        ],
+        "pares": 3,
+        "siguiente": {
+          "atua": 3
+        },
+        "dos": {
+          "atua fotu/fotu": 2,
+          "atua maure": 1
+        },
+        "extremos": [
+          [
+            "RPN1",
+            [
+              "fua",
+              "atua",
+              "fotu/fotu"
+            ]
+          ],
+          [
+            "RPN2",
+            [
+              "fua",
+              "atua",
+              "fotu/fotu"
+            ]
+          ],
+          [
+            "RPN3",
+            [
+              "fua",
+              "atua"
+            ]
+          ]
+        ]
+      }
+    },
+    "externo": {
+      "n": 44,
+      "conFua": 40,
+      "posiciones": {
+        "10": 1,
+        "11": 5,
+        "12": 8,
+        "13": 19,
+        "14": 4,
+        "15": 2,
+        "19": 1
+      },
+      "trasM": {
+        "aplicables": 43,
+        "aciertos": 25,
+        "otros": {
+          "maitu": 9,
+          "atua": 4,
+          "maure": 2,
+          "aivaku": 1,
+          "atua_muʔa": 2
+        }
+      },
+      "antesA": {
+        "aplicables": 22,
+        "aciertos": 15,
+        "otros": {
+          "maharu": 4,
+          "fotu/fotu": 2,
+          "aivaku": 1
+        }
+      },
+      "hueco": {
+        "aplicables": 15,
+        "aciertos": 14,
+        "otros": {
+          "aivaku": 1
+        }
+      }
+    },
+    "porPrefijo": {
+      "AUSTR": {
+        "n": 1,
+        "conFua": 0,
+        "posiciones": {},
+        "trasM": {
+          "aplicables": 1,
+          "aciertos": 0,
+          "otros": {
+            "maitu": 1
+          }
+        },
+        "antesA": {
+          "aplicables": 0,
+          "aciertos": 0,
+          "otros": {}
+        },
+        "hueco": {
+          "aplicables": 0,
+          "aciertos": 0,
+          "otros": {}
+        }
+      },
+      "HAW": {
+        "n": 2,
+        "conFua": 2,
+        "posiciones": {
+          "13": 2
+        },
+        "trasM": {
+          "aplicables": 2,
+          "aciertos": 2,
+          "otros": {}
+        },
+        "antesA": {
+          "aplicables": 2,
+          "aciertos": 2,
+          "otros": {}
+        },
+        "hueco": {
+          "aplicables": 2,
+          "aciertos": 2,
+          "otros": {}
+        }
+      },
+      "MAO": {
+        "n": 10,
+        "conFua": 8,
+        "posiciones": {
+          "12": 1,
+          "13": 2,
+          "14": 3,
+          "15": 2
+        },
+        "trasM": {
+          "aplicables": 10,
+          "aciertos": 6,
+          "otros": {
+            "atua": 2,
+            "maure": 2
+          }
+        },
+        "antesA": {
+          "aplicables": 8,
+          "aciertos": 4,
+          "otros": {
+            "maharu": 2,
+            "fotu/fotu": 2
+          }
+        },
+        "hueco": {
+          "aplicables": 3,
+          "aciertos": 3,
+          "otros": {}
+        }
+      },
+      "MGV": {
+        "n": 1,
+        "conFua": 1,
+        "posiciones": {
+          "14": 1
+        },
+        "trasM": {
+          "aplicables": 1,
+          "aciertos": 1,
+          "otros": {}
+        },
+        "antesA": {
+          "aplicables": 1,
+          "aciertos": 1,
+          "otros": {}
+        },
+        "hueco": {
+          "aplicables": 1,
+          "aciertos": 1,
+          "otros": {}
+        }
+      },
+      "MORI": {
+        "n": 1,
+        "conFua": 1,
+        "posiciones": {
+          "12": 1
+        },
+        "trasM": {
+          "aplicables": 1,
+          "aciertos": 0,
+          "otros": {
+            "atua": 1
+          }
+        },
+        "antesA": {
+          "aplicables": 1,
+          "aciertos": 0,
+          "otros": {
+            "maharu": 1
+          }
+        },
+        "hueco": {
+          "aplicables": 0,
+          "aciertos": 0,
+          "otros": {}
+        }
+      },
+      "MRQ": {
+        "n": 8,
+        "conFua": 8,
+        "posiciones": {
+          "11": 2,
+          "13": 6
+        },
+        "trasM": {
+          "aplicables": 8,
+          "aciertos": 7,
+          "otros": {
+            "aivaku": 1
+          }
+        },
+        "antesA": {
+          "aplicables": 8,
+          "aciertos": 7,
+          "otros": {
+            "aivaku": 1
+          }
+        },
+        "hueco": {
+          "aplicables": 8,
+          "aciertos": 7,
+          "otros": {
+            "aivaku": 1
+          }
+        }
+      },
+      "NCOOK": {
+        "n": 3,
+        "conFua": 3,
+        "posiciones": {
+          "11": 1,
+          "12": 2
+        },
+        "trasM": {
+          "aplicables": 3,
+          "aciertos": 0,
+          "otros": {
+            "atua_muʔa": 2,
+            "atua": 1
+          }
+        },
+        "antesA": {
+          "aplicables": 1,
+          "aciertos": 0,
+          "otros": {
+            "maharu": 1
+          }
+        },
+        "hueco": {
+          "aplicables": 0,
+          "aciertos": 0,
+          "otros": {}
+        }
+      },
+      "SCOOK": {
+        "n": 5,
+        "conFua": 4,
+        "posiciones": {
+          "12": 2,
+          "13": 2
+        },
+        "trasM": {
+          "aplicables": 5,
+          "aciertos": 4,
+          "otros": {
+            "maitu": 1
+          }
+        },
+        "antesA": {
+          "aplicables": 1,
+          "aciertos": 1,
+          "otros": {}
+        },
+        "hueco": {
+          "aplicables": 1,
+          "aciertos": 1,
+          "otros": {}
+        }
+      },
+      "TAH": {
+        "n": 4,
+        "conFua": 4,
+        "posiciones": {
+          "12": 1,
+          "13": 3
+        },
+        "trasM": {
+          "aplicables": 4,
+          "aciertos": 4,
+          "otros": {}
+        },
+        "antesA": {
+          "aplicables": 0,
+          "aciertos": 0,
+          "otros": {}
+        },
+        "hueco": {
+          "aplicables": 0,
+          "aciertos": 0,
+          "otros": {}
+        }
+      },
+      "TUA": {
+        "n": 9,
+        "conFua": 9,
+        "posiciones": {
+          "10": 1,
+          "11": 2,
+          "12": 1,
+          "13": 4,
+          "19": 1
+        },
+        "trasM": {
+          "aplicables": 8,
+          "aciertos": 1,
+          "otros": {
+            "maitu": 7
+          }
+        },
+        "antesA": {
+          "aplicables": 0,
+          "aciertos": 0,
+          "otros": {}
+        },
+        "hueco": {
+          "aplicables": 0,
+          "aciertos": 0,
+          "otros": {}
+        }
+      }
+    },
+    "sinMarquesas": {
+      "n": 36,
+      "conFua": 32,
+      "posiciones": {
+        "10": 1,
+        "11": 3,
+        "12": 8,
+        "13": 13,
+        "14": 4,
+        "15": 2,
+        "19": 1
+      },
+      "trasM": {
+        "aplicables": 35,
+        "aciertos": 18,
+        "otros": {
+          "maitu": 9,
+          "atua": 4,
+          "maure": 2,
+          "atua_muʔa": 2
+        }
+      },
+      "antesA": {
+        "aplicables": 14,
+        "aciertos": 8,
+        "otros": {
+          "maharu": 4,
+          "fotu/fotu": 2
+        }
+      },
+      "hueco": {
+        "aplicables": 7,
+        "aciertos": 7,
+        "otros": {}
+      }
+    },
+    "local": {
+      "n": 4,
+      "conFua": 3,
+      "posiciones": {
+        "9": 1,
+        "10": 1,
+        "12": 1
+      },
+      "trasM": {
+        "aplicables": 3,
+        "aciertos": 3,
+        "otros": {}
+      },
+      "antesA": {
+        "aplicables": 3,
+        "aciertos": 3,
+        "otros": {}
+      },
+      "hueco": {
+        "aplicables": 3,
+        "aciertos": 3,
+        "otros": {}
+      }
+    },
+    "objetivo": {
+      "par": "maharu atua",
+      "listas": 15,
+      "soluciones": {
+        "fua": 14,
+        "aivaku": 1
+      }
+    },
+    "control": {
+      "otros": 4,
+      "unicos": 0,
+      "comparables": [
+        {
+          "par": "fotu/fotu turu",
+          "listas": 19,
+          "soluciones": {
+            "maa2#raŋi": 13,
+            "maseʔa2#raŋi": 1,
+            "atua": 2,
+            "maure": 2,
+            "raŋi": 1
+          }
+        },
+        {
+          "par": "funa fua",
+          "listas": 16,
+          "soluciones": {
+            "maharu": 14,
+            "ʔari/howaru": 1,
+            "ʔari/ʔari": 1
+          }
+        },
+        {
+          "par": "ʔari/ʔari maharu",
+          "listas": 16,
+          "soluciones": {
+            "fotu/fotu": 1,
+            "maure": 4,
+            "funa": 8,
+            "huka": 1,
+            "fua": 2
+          }
+        },
+        {
+          "par": "taŋaroa_roto taane",
+          "listas": 15,
+          "soluciones": {
+            "taŋaroa_kiokio": 6,
+            "kiokio": 3,
+            "taŋaroa_faka3#ʔoti": 2,
+            "taŋaroa_muri": 3,
+            "faka3#ʔoti_taŋaroa": 1
+          }
+        }
+      ]
+    },
+    "listas": [
+      {
+        "id": "AUSTR_RAI",
+        "zona": "AUSTR",
+        "maharu": 12,
+        "fua": null,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": null,
+        "compuestos": []
+      },
+      {
+        "id": "HAW1a",
+        "zona": "HAW",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "HAW1b",
+        "zona": "HAW",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MAO1_OTAKI-POROU",
+        "zona": "MAO",
+        "maharu": 13,
+        "fua": 15,
+        "atua": 14,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "atua",
+        "antesA": "maharu",
+        "hueco": null,
+        "alrededor": [
+          "atua",
+          "fua",
+          "turu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MAO2_TUHOE",
+        "zona": "MAO",
+        "maharu": 12,
+        "fua": 14,
+        "atua": 15,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": [],
+        "trasM": "maure",
+        "antesA": "fua",
+        "hueco": null,
+        "alrededor": [
+          "maure",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MAO3",
+        "zona": "MAO",
+        "maharu": 13,
+        "fua": 14,
+        "atua": 15,
+        "trasPar": [
+          "atua",
+          "turu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MAO4_TAKITUMU",
+        "zona": "MAO",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "turu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MAO5",
+        "zona": "MAO",
+        "maharu": 13,
+        "fua": null,
+        "atua": 14,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "atua",
+        "antesA": "maharu",
+        "hueco": null,
+        "alrededor": null,
+        "compuestos": []
+      },
+      {
+        "id": "MAO6_KAHUNGUNU",
+        "zona": "MAO",
+        "maharu": 11,
+        "fua": 12,
+        "atua": 14,
+        "trasPar": [
+          "fotu/fotu",
+          "atua"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fotu/fotu",
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "fotu/fotu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MAO7_TIEKEKAINGA",
+        "zona": "MAO",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "kiokio"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MAO8",
+        "zona": "MAO",
+        "maharu": 12,
+        "fua": null,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": [],
+        "trasM": "maure",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": null,
+        "compuestos": []
+      },
+      {
+        "id": "MAO_AWA",
+        "zona": "MAO",
+        "maharu": 14,
+        "fua": 15,
+        "atua": 17,
+        "trasPar": [
+          "fotu/fotu",
+          "atua"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fotu/fotu",
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "fotu/fotu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MAO_WAI",
+        "zona": "MAO",
+        "maharu": 13,
+        "fua": 14,
+        "atua": null,
+        "trasPar": [
+          "atua#mate1#fotu/fotu",
+          "turu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua#mate1#fotu/fotu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MGV",
+        "zona": "MGV",
+        "maharu": 13,
+        "fua": 14,
+        "atua": 15,
+        "trasPar": [
+          "atua",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": [
+          "fua",
+          "atua",
+          "fotu/fotu"
+        ],
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MORI",
+        "zona": "MORI",
+        "maharu": 13,
+        "fua": 12,
+        "atua": 14,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": [
+          "atua",
+          "fotu/fotu"
+        ],
+        "trasM": "atua",
+        "antesA": "maharu",
+        "hueco": null,
+        "alrededor": [
+          "ʔari/howaru",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MRQ1_S",
+        "zona": "MRQ",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "fotu/fotu#nui3"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MRQ2_S",
+        "zona": "MRQ",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "fotu/fotu#nui3"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MRQ3_N",
+        "zona": "MRQ",
+        "maharu": 12,
+        "fua": 11,
+        "atua": 14,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "aivaku",
+        "antesA": "aivaku",
+        "hueco": "aivaku",
+        "alrededor": [
+          "ʔari/ʔari",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MRQ4",
+        "zona": "MRQ",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "fotu/fotu#nui3"
+        ],
+        "finalKokore": false,
+        "entreM": [
+          "fua",
+          "atua",
+          "fotu/fotu#nui3"
+        ],
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MRQ5",
+        "zona": "MRQ",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "fotu/fonu#nui3"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MRQ6_HIVAʔOA",
+        "zona": "MRQ",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "fotu/fotu#nui3"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MRQ7_FATUHIVA",
+        "zona": "MRQ",
+        "maharu": 12,
+        "fua": 13,
+        "atua": 14,
+        "trasPar": [
+          "atua",
+          "fotu/fotu#nui3"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "MRQ8_UAHUKA",
+        "zona": "MRQ",
+        "maharu": 10,
+        "fua": 11,
+        "atua": 12,
+        "trasPar": [
+          "atua",
+          "fotu/fotu#nui3"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "NCOOK_MANI",
+        "zona": "NCOOK",
+        "maharu": 13,
+        "fua": 12,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "atua_muʔa",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "funa",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "NCOOK_RAKA",
+        "zona": "NCOOK",
+        "maharu": 12,
+        "fua": 11,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "atua_muʔa",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "funa",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "NCOOK_TGV",
+        "zona": "NCOOK",
+        "maharu": 13,
+        "fua": 12,
+        "atua": 14,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "atua",
+        "antesA": "maharu",
+        "hueco": null,
+        "alrededor": [
+          "ʔari/ʔari",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "SCOOK_ATIU",
+        "zona": "SCOOK",
+        "maharu": 12,
+        "fua": 13,
+        "atua": null,
+        "trasPar": [
+          "maitu",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "maitu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "SCOOK_MGA",
+        "zona": "SCOOK",
+        "maharu": 11,
+        "fua": 12,
+        "atua": 13,
+        "trasPar": [
+          "atua",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "SCOOK_RARO1",
+        "zona": "SCOOK",
+        "maharu": 11,
+        "fua": 12,
+        "atua": null,
+        "trasPar": [
+          "maitu",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "maitu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "SCOOK_RARO2",
+        "zona": "SCOOK",
+        "maharu": 12,
+        "fua": 13,
+        "atua": null,
+        "trasPar": [
+          "maitu",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "maitu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "SCOOK_RARO3",
+        "zona": "SCOOK",
+        "maharu": 12,
+        "fua": null,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": null,
+        "compuestos": []
+      },
+      {
+        "id": "RPN1",
+        "zona": "RPN",
+        "maharu": 8,
+        "fua": 9,
+        "atua": 10,
+        "trasPar": [
+          "atua",
+          "fotu/fotu"
+        ],
+        "finalKokore": true,
+        "entreM": [
+          "fua",
+          "atua",
+          "fotu/fotu"
+        ],
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "RPN2",
+        "zona": "RPN",
+        "maharu": 11,
+        "fua": 12,
+        "atua": 13,
+        "trasPar": [
+          "atua",
+          "fotu/fotu"
+        ],
+        "finalKokore": true,
+        "entreM": [
+          "fua",
+          "atua",
+          "fotu/fotu"
+        ],
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "RPN3",
+        "zona": "RPN",
+        "maharu": 9,
+        "fua": 10,
+        "atua": 11,
+        "trasPar": [
+          "atua",
+          "maure"
+        ],
+        "finalKokore": true,
+        "entreM": [
+          "fua",
+          "atua"
+        ],
+        "trasM": "fua",
+        "antesA": "fua",
+        "hueco": "fua",
+        "alrededor": [
+          "maharu",
+          "fua",
+          "atua"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "RPN4",
+        "zona": "RPN",
+        "maharu": null,
+        "fua": null,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": true,
+        "entreM": null,
+        "trasM": null,
+        "antesA": null,
+        "hueco": null,
+        "alrededor": null,
+        "compuestos": [
+          "waru_fua"
+        ]
+      },
+      {
+        "id": "TAH1",
+        "zona": "TAH",
+        "maharu": 11,
+        "fua": 12,
+        "atua": null,
+        "trasPar": [
+          "maitu",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "maitu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TAH2_PAPARAA",
+        "zona": "TAH",
+        "maharu": 12,
+        "fua": 13,
+        "atua": null,
+        "trasPar": [
+          "maitu",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "maitu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TAH3_MAIʔAO",
+        "zona": "TAH",
+        "maharu": 12,
+        "fua": 13,
+        "atua": null,
+        "trasPar": [
+          "maitu",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "maitu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TAH4_MOʔOREA-TAHITI",
+        "zona": "TAH",
+        "maharu": 12,
+        "fua": 13,
+        "atua": null,
+        "trasPar": [
+          "maitu",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "maitu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA1_ANAA",
+        "zona": "TUA",
+        "maharu": null,
+        "fua": 19,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": null,
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "turu",
+          "fua",
+          "raakau_rari"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA2_FAKAHINA",
+        "zona": "TUA",
+        "maharu": 13,
+        "fua": 11,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "ʔari/vari",
+          "fua",
+          "funa"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA3_HAO",
+        "zona": "TUA",
+        "maharu": 14,
+        "fua": 12,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "tamatea",
+          "fua",
+          "funa"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA4_HAO",
+        "zona": "TUA",
+        "maharu": 14,
+        "fua": 13,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "funa",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA5_HAO",
+        "zona": "TUA",
+        "maharu": 13,
+        "fua": 11,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "tamatea",
+          "fua",
+          "funa"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA6_HAO",
+        "zona": "TUA",
+        "maharu": 14,
+        "fua": 13,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "funa",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA7_NAPUKA",
+        "zona": "TUA",
+        "maharu": 11,
+        "fua": 10,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "tamatea",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA8_MAROKAU",
+        "zona": "TUA",
+        "maharu": 14,
+        "fua": 13,
+        "atua": null,
+        "trasPar": null,
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "maitu",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "funa",
+          "fua",
+          "maharu"
+        ],
+        "compuestos": []
+      },
+      {
+        "id": "TUA9_RAROIA",
+        "zona": "TUA",
+        "maharu": 12,
+        "fua": 13,
+        "atua": null,
+        "trasPar": [
+          "maitu",
+          "fotu/fotu"
+        ],
+        "finalKokore": false,
+        "entreM": null,
+        "trasM": "fua",
+        "antesA": null,
+        "hueco": null,
+        "alrededor": [
+          "maharu",
+          "fua",
+          "maitu"
+        ],
+        "compuestos": []
+      }
+    ]
+  }
+}

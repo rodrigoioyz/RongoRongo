@@ -9,7 +9,7 @@
 | Pieza y línea | Forma en la concordancia | Matriz D1 | Matriz D2 |
 |---|---|---|---|
 | C, Mamari, [Ca7](https://kohaumotu.org/rongorongo_org/mamari/ca0708.html) | `074f.040` | Ca7 grupo 13 · `074.040` | Ca7 grupo 13 · `074.040` |
-| G, Pequeña de Santiago, [Gv4](https://www.kohaumotu.org/rongorongo_org/g/gv0406.html) | `040.074f` | Gv4 grupo 30 · `040.074` | Gb4 grupo 30 · `040.000` |
+| G, Pequeña de Santiago, [Gv4](https://kohaumotu.org/rongorongo_org/g/gv0406.html) | `040.074f` | Gv4 grupo 30 · `040.074` | Gb4 grupo 30 · `040.000` |
 | H, Grande de Santiago, Hv11 | `041.074f` | Hv11 grupo 41 · `041.074` | Hb11 grupo 42 · `041.074` |
 
 Se buscaron grupos que contienen 074 junto a 040 o 041. Se conservó la frontera entre grupos. La revisión de [R006](../iteraciones/hitos.md#r006) había estudiado secuencias y nombres lunares. Aquí importa si los componentes siguen juntos en cada edición. La matriz de catálogo usada en [cobertura.js](cobertura.js) reúne 244 líneas de 14 objetos en D1 y 338 de 24 en D2. Esas coberturas distintas impiden comparar sus totales como si tuvieran denominadores iguales. Los tres lugares de la tabla están presentes en ambas.
@@ -35,3 +35,7 @@ En Ca7 podemos sugerir un nombre por su puesto incluso sin ver el detalle de 074
 La prioridad documental es el grupo 30 de Gv4 en la Pequeña de Santiago, del Museo Nacional de Historia Natural de Chile. Una imagen que resuelva la grafía sería un avance paleográfico. Seguiría pendiente establecer el sentido del pasaje.
 
 [Registro R158](../iteraciones/hitos.md#r158) · [Datos reproducibles, apartado R158](cobertura.json) · [Antecedentes en APA 7](BIBLIOGRAFIA.md)
+
+## Seguimiento
+
+[R159–R162](../mamari/tresHua.md) cotejaron los recortes y las formas de las fichas del CEIPP. [R163–R164](../mamari/nocheHua.md) distinguen la validación del nombre de la lectura del signo. En la ficha detallada de Hv11 consta 74bf, mientras que el índice de Barthel que resume R158 indica 74f.

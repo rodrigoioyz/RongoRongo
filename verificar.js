@@ -71,6 +71,30 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R159–R164. Solo la nueva comparación de signos y calendarios.
+const hua = require('./mamari/controlesHua.js')
+assert.deepEqual(hua,JSON.parse(read('mamari/controlesHua.json')))
+for (const [idx,d] of hua.graficas.entries()){
+  const seguidos=d.contactos.filter(v=>v.de===40)
+  assert.equal(seguidos.length,4)
+  assert.deepEqual(seguidos.filter(v=>v.conSiguiente).map(v=>v.linea),['Ca7'])
+  assert.deepEqual(d.formula.vecinos,{'41':15+idx})
+  assert.deepEqual(d.formula.resto,{'40':25+3*idx})
+  assert.equal(d.formula.fuera.filter(v=>v.iz===41&&v.de===41).length,0)
+  for (const t of d.pruebas) for (const u of t.comunes.filter(v=>v.cambia))
+    assert.deepEqual([...new Set(u.casos.map(x=>x.linea[0]))].sort(),['P','Q'])
+}
+const calendariosHua=hua.calendarios
+assert.equal(calendariosHua.externo.n,44)
+assert.equal(calendariosHua.local.n,4)
+assert.deepEqual(calendariosHua.externo.hueco,{aplicables:15,aciertos:14,otros:{aivaku:1}})
+assert.equal(calendariosHua.sinMarquesas.hueco.aciertos,7)
+assert.equal(calendariosHua.externo.trasM.aciertos,25)
+assert.equal(calendariosHua.continuacion.fuera.siguiente.atua,14)
+assert.equal(calendariosHua.continuacion.fuera.extremos.length,3)
+assert.deepEqual(calendariosHua.continuacion.fuera.sextoKore,[])
+console.log('R159–R164 · orientación, uniones y controles de Hua verificados')
+
 // R157–R158. Reutilizar solo los emparejamientos ya publicados.
 const cobertura = require('./docs/cobertura.js')
 assert.deepEqual(cobertura, JSON.parse(read('docs/cobertura.json')))
