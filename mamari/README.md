@@ -2,6 +2,14 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R077
+
+**Corrección de la clasificación de 309.** En el pasaje de 144, la figura de Hv7 conserva un extremo digitado y un perfil igual que la de Pv8. La comparación de las curvas 084 y 056 condujo a una segunda prueba sobre la recitación. En Mamari Cb4 la palabra candidata cae en dos segmentos diferentes según la edición. La lectura queda abierta.
+
+[R068 · Criterios](protocoloFiguras.md) · [R069 · Otras figuras](figuras.md) · [R070 · El pasaje de 144](paralelo464.md) · [R071 · Seis posiciones](variantes309.md) · [R072 · El marco de 180](marco180.md)
+
+[R073 · Comparación global](rangoHP.md) · [R074 · Fuera de las líneas iniciales](cambio084.md) · [R075 · Sufijos](sufijo084.md) · [R076 · Metoro](voz084.md) · [R077 · Cb4](posicion084.md)
+
 ## R067
 
 [Guía para localizar en la fotografía de B las dos formas de 079](fotoB.md). Se distinguen en una misma cara a distinto lado de figuras diferentes. El detalle de P queda sin resolver.

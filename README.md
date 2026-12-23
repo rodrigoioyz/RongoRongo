@@ -12,14 +12,15 @@
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
 | [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 40 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 67 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 77 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 254 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 280 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
-## Seis puntos de entrada
+## Siete puntos de entrada
 
+- [R068–R077 · Las figuras de la serie de 144](mamari/paralelo464.md). H y P conservan trece vecinos de 309a y 464c en las dos matrices. Un [contraste con la voz de Metoro](mamari/posicion084.md) descarta una lectura propuesta a partir de la proximidad.
 - [R061–R067 · Reconstrucción en H, P y Q](mamari/restitucion.md). Tres versiones conservan 592 aunque la figura anterior cambia. [Aruku-Kurenga](mamari/final300.md) contradice una predicción sobre la curva final. [Guía para comprobarlo en la fotografía](mamari/fotoB.md).
 - [R056–R060 · La excepción en el canto](mamari/canto.md). Con los ocho cierres, la orientación de los peces identifica un cambio entre dos fórmulas de Ca7. Un pez del canto rompe el patrón.
 - [R047–R055 · La luna llena en Mamari](mamari/README.md). La lectura propuesta sitúa tres fórmulas entre series de noches. El contraste fuera de Mamari favorece tres asociaciones con la voz de Metoro. El signo 078 queda abierto.

@@ -30,6 +30,10 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Variantes y restituciones en H y P
+
+[R068–R072](../mamari/variantes309.md) agotan los 309 del inventario y distinguen 309a. En [R073–R077](../mamari/posicion084.md) se contrastaron 084 y 056 con otros pasajes y con la voz de Metoro. No repetir las ventanas de dos vecinos, las rotaciones de vocabulario ni la misma regla de sustitución. Para discriminar si las formas de 084 se relacionan con 056, buscar una reproducción que resuelva Pr1 después del segundo 009 244, donde D1 identifica 059 y D2 identifica 056. Separar esa cuestión material de la asignación de palabras. Una comprobación lingüística posterior debería usar anclas independientes del término evaluado.
+
 ### Distinguir el dibujo de la clasificación editorial
 
 [R062](../mamari/cotejoBE.md) completó el cotejo de B y E. [R063](../mamari/moldes.md) y [R064](../mamari/contexto592.md) localizaron un único paralelo con base 592. [R065](../mamari/restitucion.md) ya midió las restituciones por acuerdo y [R066](../mamari/final300.md) contrastó 300 y 304 fuera del trío. No repetir esos recuentos. [R067](../mamari/fotoB.md) ubicó Bv3 y Bv11 en la reproducción de Chauvet. La fotografía tramada de P fue insuficiente. Buscar un detalle nuevo de Pr2 con luz rasante y procedencia documentada, junto con imágenes comparables de Hr2 y Qr2. Clasificar por separado la unión al brazo, el número de retornos y el contorno sin mostrar los números. Conservar las discrepancias entre originales y dibujos. La reutilización de una matriz o de un mismo dibujo no agrega testimonios.

@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 67 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 157 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 77 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 167 experimentos independientes.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -73,3 +73,13 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R065](hitos.md#r065) | Restitución en H, P y Q | ¿Dos testimonios iguales permiten completar el tercero? | Control retrospectivo |
 | [R066](hitos.md#r066) | Finales con 300 y 304 | ¿Permite la figura anticipar el tipo de curva? | Contraejemplo |
 | [R067](hitos.md#r067) | Fotografías de B y P | ¿Se distinguen las dos configuraciones dentro de una misma tablilla? | Cotejo fotográfico |
+| [R068](hitos.md#r068) | Sustituciones en contexto | ¿Cambian 209, 309 y 349 con los mismos cuatro vecinos? | Protocolo |
+| [R069](hitos.md#r069) | 309 y 464 | ¿Qué centro alterna con la terna original? | Exploratorio |
+| [R070](hitos.md#r070) | Paralelo de 144 | ¿Cuánto texto comparten Hv7 y Pv8? | Correspondencia local |
+| [R071](hitos.md#r071) | Seis apariciones de 309 | ¿Se ven dos perfiles en las seis posiciones? | Corrección de R025 |
+| [R072](hitos.md#r072) | 006.003 y 180 | ¿Se repite el marco fuera del trío? | Sin validación externa |
+| [R073](hitos.md#r073) | Sustituciones H y P | ¿Qué pareja reaparece en dos marcos estrictos? | Exploratorio |
+| [R074](hitos.md#r074) | Transferencia de 084 y 056 | ¿Basta conocer la tablilla para elegir el signo? | Predicción fallida |
+| [R075](hitos.md#r075) | 084 y 084a | ¿Qué distingue las correspondencias con P? | Ajuste retrospectivo |
+| [R076](hitos.md#r076) | Voz de Metoro | ¿Comparten 056 y 084 una evocación oral? | Sin validación conjunta |
+| [R077](hitos.md#r077) | Posición de tagata | ¿Coinciden las dos ediciones en el mismo segmento? | Sensibilidad |

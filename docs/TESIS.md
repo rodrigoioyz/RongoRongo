@@ -30,6 +30,8 @@ El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada 
 | R047–R055 | ¿Qué comunica una línea completa de Mamari? | El orden lunar es reconstruible de manera condicional. Tres asociaciones con el recitado se sostienen fuera de la pieza. |
 | R056–R060 | ¿Qué identifica la transición en Mamari? | La orientación del pez cambia entre los cierres IV y V. Una incisión en el canto contradice la regla estricta. |
 | R061–R067 | ¿Puede anticiparse una curva a partir de la figura? | Las versiones de H, P y Q permiten ubicar la curva junto a 592. El final 300.077 no se generaliza a Bv3. |
+| R068–R072 | ¿Qué cambia en la figura después de 180? | Se mantienen el extremo digitado y el perfil. Las prolongaciones laterales de 309a no se ven en 464c. |
+| R073–R077 | ¿Qué pareja alterna más de una vez y qué se puede leer? | 084 y 056 alternan en dos marcos de H y P. La palabra candidata depende de la alineación. |
 
 ## 3. Material y método
 
@@ -84,6 +86,16 @@ El [ensayo de restitución](../mamari/restitucion.md) permite distinguir dos cas
 La [fotografía histórica de B](../mamari/fotoB.md) permite localizar dos configuraciones del mismo código editorial 079 en una sola cara, a la derecha junto a un brazo en Bv3 y a la izquierda junto a dos espaldas en Bv11. Cambian también las figuras. La imagen respalda la ubicación y el contorno general. No identifica un significado común. La reproducción disponible de P no resuelve la diferencia de Pr2.
 
 Para Mamari se mantiene abierta la propuesta de Valério (2024) de leer 008.078 como *huero*, asociada a la luz. La comparación no la valida de forma independiente. Por otra parte, el propio Valério (2024, nota 5) considera incierta la identificación del cierre del canto. Deben conservarse los dos escenarios de R060.
+
+### La figura junto a 180 y los límites de la normalización
+
+El [cotejo de Hv7 y Pv8](../mamari/paralelo464.md) identifica un centro variable en el tramo de 144. Cada matriz conserva quince vecinos comunes entre los dos testimonios. Trece coinciden también entre matrices. La etiqueta 309a en H frente a 464c en P permite reconocer una disposición mano–perfil con variación de los apéndices laterales. La [revisión de las seis posiciones](../mamari/variantes309.md) corrige la clasificación anatómica de R025 en Hv7. Los demás 309 conservan dos perfiles. Los dos únicos ejemplos de 180 corresponden al mismo pasaje. No se puede decidir qué acción expresa la figura ni si representa un individuo o varios.
+
+### La diferencia entre repetir un contexto y recuperar una palabra
+
+Al adoptar el criterio de Davletshin (2017, p. 70) sobre componentes, [R073](../mamari/rangoHP.md) encuentra una pareja recurrente entre H y P, 084 y 056. Se conservan también posiciones con el mismo 084 en ambos textos. La [distinción gráfica entre 084a y 084](../mamari/sufijo084.md) mejora el ajuste retrospectivo. El segundo tipo aparece dos veces en la misma fórmula, por lo que su efecto no se puede separar del contexto.
+
+En las líneas de Metoro, [R076](../mamari/voz084.md) encuentra una asociación con *tagata* bajo una de las dos segmentaciones. Al exigir que se trate de la misma aparición de la palabra, [R077](../mamari/posicion084.md) muestra que la coincidencia de Cb4 se divide entre los segmentos 24 y 27. Ningún 056 retiene el apoyo con los dos métodos de alineación en ambas matrices. La asociación no se incorpora como lectura.
 
 ## 5. Tres modelos de escritura
 

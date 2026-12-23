@@ -740,3 +740,113 @@ En Bv3 se distingue el contorno con dos retornos a la derecha. En Bv11 se repite
 **Decisión.** Separar la observación de la forma de la clasificación editorial. Mantener el cero de Pr2 en D1.
 
 [fotoB.md](../mamari/fotoB.md)
+
+## R068
+
+**Sustituciones en contexto · ¿Cambian 209, 309 y 349 con los mismos cuatro vecinos?**
+2026-12-22 · Protocolo
+
+Se excluye el pasaje de 592 y se controla la dependencia entre textos y los límites de grupo.
+
+**Decisión.** Exigir dos marcos independientes de la selección inicial y distinguir las dos ediciones.
+
+[protocoloFiguras.md](../mamari/protocoloFiguras.md)
+
+## R069
+
+**309 y 464 · ¿Qué centro alterna con la terna original?**
+2026-12-22 · Exploratorio
+
+Ningún par de la terna alterna en la muestra restante. En el entorno 003 180 _ 006 003 aparece 309 en H y 464 en P.
+
+**Decisión.** Comprobar el entorno completo y cotejar los dibujos antes de interpretar el número.
+
+[figuras.md](../mamari/figuras.md) · [figuras.js](../mamari/figuras.js) · [figuras.json](../mamari/figuras.json)
+
+## R070
+
+**Paralelo de 144 · ¿Cuánto texto comparten Hv7 y Pv8?**
+2026-12-22 · Correspondencia local
+
+En cada edición coinciden 15 vecinos alrededor del centro. Trece se conservan en la intersección de ambas ventanas.
+
+**Decisión.** Separar el motivo mano y perfil de la clasificación global de dos cabezas.
+
+[paralelo464.md](../mamari/paralelo464.md) · [paralelo464.js](../mamari/paralelo464.js) · [paralelo464.json](../mamari/paralelo464.json)
+
+## R071
+
+**Seis apariciones de 309 · ¿Se ven dos perfiles en las seis posiciones?**
+2026-12-22 · Corrección de R025
+
+Cinco figuras sin sufijo muestran dos perfiles. En 309a el extremo izquierdo es digitado. El cero que explica la diferencia de 464 está en Hb6.
+
+**Decisión.** Conservar el sufijo. No equiparar todo 309 con 464 ni completar automáticamente el cero.
+
+[variantes309.md](../mamari/variantes309.md)
+
+## R072
+
+**006.003 y 180 · ¿Se repite el marco fuera del trío?**
+2026-12-22 · Sin validación externa
+
+Solo se ven dos 180, en Hv7 y Pv8. Retirar los límites de grupo produce en D una secuencia distinta.
+
+**Decisión.** No tratar 006.003 como delimitador universal.
+
+[marco180.md](../mamari/marco180.md) · [marco180.js](../mamari/marco180.js) · [marco180.json](../mamari/marco180.json)
+
+## R073
+
+**Sustituciones H y P · ¿Qué pareja reaparece en dos marcos estrictos?**
+2026-12-22 · Exploratorio
+
+084 frente a 056 es el único par con dos marcos distintos comunes a ambas ediciones bajo los controles. 309/464 destaca por longitud.
+
+**Decisión.** Reservar otras líneas para probar la asociación por tablilla.
+
+[rangoHP.md](../mamari/rangoHP.md) · [rangoHP.js](../mamari/rangoHP.js) · [rangoHP.json](../mamari/rangoHP.json)
+
+## R074
+
+**Transferencia de 084 y 056 · ¿Basta conocer la tablilla para elegir el signo?**
+2026-12-22 · Predicción fallida
+
+La regla por objeto acierta 6/9 y 9/13. Elegir siempre 084 da 9/9 y 10/13. Ambas piezas conservan 084 001 084.
+
+**Decisión.** No intercambiar los dos signos en bloque. Conservar las marcas del comparador.
+
+[cambio084.md](../mamari/cambio084.md) · [cambio084.js](../mamari/cambio084.js) · [cambio084.json](../mamari/cambio084.json)
+
+## R075
+
+**084 y 084a · ¿Qué distingue las correspondencias con P?**
+2026-12-22 · Ajuste retrospectivo
+
+Al separar el sufijo en H se ajustan 4/5 posiciones legibles en D1 y 8/9 en D2. Los dos casos sin sufijo pertenecen a una misma secuencia.
+
+**Decisión.** No atribuir significado al sufijo. Contrastar fuera del trío los códigos base.
+
+[sufijo084.md](../mamari/sufijo084.md) · [sufijo084.js](../mamari/sufijo084.js) · [sufijo084.json](../mamari/sufijo084.json)
+
+## R076
+
+**Voz de Metoro · ¿Comparten 056 y 084 una evocación oral?**
+2026-12-22 · Sin validación conjunta
+
+Para tagata con margen de un segmento, las fracciones corregidas son 0,3956 en D1 y 0,0429 en D2. Ningún término pasa en ambas.
+
+**Decisión.** Retener el resultado negativo y comprobar la identidad del segmento oral.
+
+[voz084.md](../mamari/voz084.md) · [voz084.js](../mamari/voz084.js) · [voz084.json](../mamari/voz084.json)
+
+## R077
+
+**Posición de tagata · ¿Coinciden las dos ediciones en el mismo segmento?**
+2026-12-22 · Sensibilidad
+
+En Cb4 D1 apunta al segmento 24 y D2 al 27. Ningún 056 mantiene la cercanía en dos ediciones y dos métodos de alineación.
+
+**Decisión.** No traducir 056 u 084 a partir de este indicio.
+
+[posicion084.md](../mamari/posicion084.md) · [posicion084.js](../mamari/posicion084.js) · [posicion084.json](../mamari/posicion084.json)
