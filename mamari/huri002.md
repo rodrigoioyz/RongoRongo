@@ -70,6 +70,8 @@ En 002 los casos son Aa5 y Ca12, ya visibles en R170. En 020 hay coincidencias e
 
 ## R173 · Reconstrucción de Ca14
 
+> **Revisión posterior.** La tabla sigue las matrices. Barthel marca una duda en los dos últimos grupos. [R174–R180](figuras290.md) conservan el recuento original y comprueban el tramo sin esos dos apoyos. [R181–R182](ave683.md) revisan 683 y 095f.
+
 Los once grupos finales son G17–27 de D1 y G19–29 de D2. Se deslizó ese bloque sobre las 19 posiciones posibles de once segmentos consecutivos en el recitado, sin saltos ni retornos al principio. Se puntúa la presencia de un término dentro de cada segmento. Los signos 095 y 683 se dejan sin puntuación.
 
 | D1 / D2 | Signo | Voz | Término que sirve de referencia |

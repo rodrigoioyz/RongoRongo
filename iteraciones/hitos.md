@@ -1906,3 +1906,102 @@ De 19 inicios solo W18 recupera los cuatro centros 001 y 020. Las cinco posicion
 **Decisión.** Dejar 095 y 683 abiertos y W29 sin asignar. Cotejar la variante de Ca14 con Ca1 y Ab6 antes de generalizar.
 
 [huri002.md](../mamari/huri002.md) · [contrastes059.js](../mamari/contrastes059.js) · [contrastes059.json](../mamari/contrastes059.json)
+
+## R174
+
+**El quinto 290 de Ca14 · ¿Por qué el índice de Barthel cuenta cuatro?**
+2026-12-23 · Corrección documental
+
+Barthel registra cuatro 290 y termina la transcripción con 1? y D290?. El CEIPP y las matrices conservan las dos posiciones sin esas dudas.
+
+**Decisión.** Distinguir las cuatro identificaciones ordinarias de la quinta parcial. Conservar la cuenta de R173 como lectura de las matrices.
+
+[figuras290.md](../mamari/figuras290.md) · [huri002.md](../mamari/huri002.md)
+
+## R175
+
+**Los cantos de Mamari y la foto de Tahua · ¿Se ve un signo más al final de Ca14?**
+2026-12-23 · Cotejo de fotografía y relieve
+
+No se aisló otro grupo tras el remate incierto de Ca14. En Ca1 se conservan 290 después de 700 y 280 entre dos barras. Para Ab6 las fuentes cotejadas concuerdan en 290.096.
+
+**Decisión.** Dejar te rima sin grupo propio. Retirar la sospecha de discrepancia numérica en Ab6 y conservar la fotografía completa de la sección izquierda.
+
+[figuras290.md](../mamari/figuras290.md) · [extraer290.ps1](../mamari/extraer290.ps1) · [Rongorongo_C-a_Mamari.jpg](../mamari/Rongorongo_C-a_Mamari.jpg) · [Ca14-borde.png](../mamari/Ca14-borde.png) · [Ca1-canto.png](../mamari/Ca1-canto.png) · [Rongorongo_A-b_Tahua_left.jpg](../mamari/Rongorongo_A-b_Tahua_left.jpg) · [Ab6-detalle.png](../mamari/Ab6-detalle.png)
+
+## R176
+
+**Ca14 sin el extremo incierto · ¿Se recuperan los cuatro 290 dejando sin puntuar los dos últimos grupos?**
+2026-12-23 · Sensibilidad documental
+
+Las tres posiciones interiores de 001 y 020 localizan solo W18 y recuperan cuatro menciones de honu. En sentido inverso también gana W18. El total es siete frente a tres del mejor rival.
+
+**Decisión.** Conservar la ubicación de R173 sin atribuir al extremo la misma seguridad que al interior.
+
+[figuras290.md](../mamari/figuras290.md) · [plan290.md](../mamari/plan290.md) · [figuras290.js](../mamari/figuras290.js) · [figuras290.json](../mamari/figuras290.json)
+
+## R177
+
+**Honu en 80 líneas · ¿Qué ocurre sin Ca14, Ca1 ni Ab6?**
+2026-12-23 · Contraste con protocolo
+
+Con grupos simples a cuatro puntos, 280 da 18 de 24 y 18 de 26 frente a fondos de 2,18 y 2,30. Para 290 hay 0 de 13 y 0 de 12 con fondo 0,41. En Br8 y Ab1 coexisten los dos tipos y las tres menciones caen cerca de 280.
+
+**Decisión.** Retener 280 como la señal más estable para honu en el recitado. El cero de 290 ofrece pocas oportunidades de contraste.
+
+[figuras290.md](../mamari/figuras290.md) · [plan290.md](../mamari/plan290.md) · [figuras290.js](../mamari/figuras290.js) · [figuras290.json](../mamari/figuras290.json)
+
+## R178
+
+**Las expresiones de persona · ¿Puede leerse 290 como ariki o tagata?**
+2026-12-23 · Resultado sensible al margen
+
+Se cumple el criterio doble a cuatro puntos, pero los seis pares con 290 y persona tienen fondos de 4,62 y 4,31. A ocho puntos no superan el fondo. Ariki solo da dos frente a dos esperados.
+
+**Decisión.** Mantener separadas las figuras 290 y 390. No adoptar ninguna de las dos palabras como traducción general de 290.
+
+[figuras290.md](../mamari/figuras290.md) · [plan290.md](../mamari/plan290.md) · [figuras290.js](../mamari/figuras290.js) · [figuras290.json](../mamari/figuras290.json)
+
+## R179
+
+**El pez y el ave de Ca1 · ¿Los vecinos identifican la primera mención de honu?**
+2026-12-23 · Reconstrucción local
+
+Solo W9 queda entre un segmento con ika y otro con manu. El otro marco con henua a ambos lados admite W14, W16 y W18. La grafía henna de una ficha elimina W14 de ese control.
+
+**Decisión.** Retener Ca1 como segundo contexto de 290 con honu en la misma pieza. Separar honui en W7.
+
+[figuras290.md](../mamari/figuras290.md) · [figuras290.js](../mamari/figuras290.js) · [figuras290.json](../mamari/figuras290.json)
+
+## R180
+
+**Desambiguación de Ab6 · ¿Cuál de los dos grupos precede a la mención de ragi?**
+2026-12-23 · Orden y variante editorial
+
+Solo 280 precede al último 009 como honu precede a ragi. Los cuatro 096 se emparejan con nuku rua en la matriz. La ficha reúne dos segmentos y escribe naku en el último caso, lo que reduce el total a tres.
+
+**Decisión.** Favorecer 280c para honu. Mantener el último 096 condicionado a la vocal y dejar abierta la función de 290 en el compuesto.
+
+[figuras290.md](../mamari/figuras290.md) · [figuras290.js](../mamari/figuras290.js) · [figuras290.json](../mamari/figuras290.json)
+
+## R181
+
+**El doble arco de Ca14 · ¿Qué respaldo tiene la denominación manu kake rua?**
+2026-12-23 · Comparación de familia gráfica
+
+Fuera de Ca14 hay cuatro segmentos con la expresión de Jaussen n.º 244. La familia 680–684 da tres aciertos en once grupos a cuatro puntos y cuatro a ocho. Aa3 falla en el margen estricto. La otra figura 683 está en Hv8, sin recitación.
+
+**Decisión.** Conservar ave de dos cabezas como descripción tradicional. La comprobación externa al pasaje no identifica el valor específico de 683.
+
+[ave683.md](../mamari/ave683.md) · [figuras290.js](../mamari/figuras290.js) · [figuras290.json](../mamari/figuras290.json) · [Ca14-borde.png](../mamari/Ca14-borde.png)
+
+## R182
+
+**La variante 095f · ¿Sirve nuku para leer W23?**
+2026-12-23 · Contraejemplo
+
+Fuera de Ca14 hay 27 coincidencias de 095 con nuku frente a 5,39 y 5,25 por desplazamiento. De dos variantes de B solo la de Bv4 queda cerca de nuku. En Ca14 falta la palabra.
+
+**Decisión.** Mantener 095f frente a kua heheu como posición sin lectura confirmada. No reemplazar el recitado por la pauta general.
+
+[ave683.md](../mamari/ave683.md) · [figuras290.js](../mamari/figuras290.js) · [figuras290.json](../mamari/figuras290.json) · [huri002.md](../mamari/huri002.md)

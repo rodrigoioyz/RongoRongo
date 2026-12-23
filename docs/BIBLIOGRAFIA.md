@@ -119,6 +119,8 @@ Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui scri
 
 Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 1979.206.1527]. The Metropolitan Museum of Art. https://www.metmuseum.org/art/collection/search/313716
 
+*Rongorongo A-b Tahua left* [Fotografía del Musée du Trocadéro reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_A-b_Tahua_left.jpg
+
 *Rongorongo A-b Tahua right* [Fotografía del Musée du Trocadéro reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_A-b_Tahua_right.jpg
 
 *Rongorongo C-a Mamari* [Fotografía reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_C-a_Mamari.jpg
@@ -209,6 +211,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R163–R164 · Calendarios de comparación](../mamari/nocheHua.md) | Malo, 1903 · Ministerio de Educación de Chile, 2012 · Polynesian Lexicon Project Online, s. f. · Valério et al., 2026a, 2026b |
 | [R165–R169 · Ca7 y Ab2](../mamari/relieve059.md) | Barthel, 1958 · [CEIPP, Ca7](https://kohaumotu.org/rongorongo_org/mamari/ca0708.html) y [Ab2](https://kohaumotu.org/rongorongo_org/a/ab02.html) · ERC INSCRIBE Project, s. f. · Guy, 1990 · *Metoro’s readings*, s. f. · Fotografías A-b y C-a, 1935 · Scheuermann, 2024 · Valério, 2024, notas 4 y 25 y fig. 10.7 |
 | [R170–R173 · Entre dos tortugas](../mamari/huri002.md) | *Metoro’s readings*, s. f., [Br8](https://kohaumotu.org/rongorongo_org/metoro/br08.html), [Ev4](https://kohaumotu.org/rongorongo_org/metoro/ev04.html) y [Ca14](https://kohaumotu.org/rongorongo_org/metoro/ca14.html) · Scheuermann, 2023, pp. 31–32 y 2024 · Spaelti, s. f. · Matrices R035 |
+| [R174–R180 · El extremo de Mamari y la voz en Tahua](../mamari/figuras290.md) | Barthel, 1958, caps. 3–5, recitados VI de A, XV y XXVIII de C e índices de 96 y 290 · [CEIPP, Ca14](https://www.kohaumotu.org/rongorongo_org/mamari/ca1314.html) y [Ab6](https://www.kohaumotu.org/rongorongo_org/a/ab06.html) · *Metoro’s readings*, s. f. · ERC INSCRIBE Project, s. f. · Fotos C-a y A-b izquierda, 1935 · Scheuermann, 2023 y 2024 · Valério, 2024, tabla 10.2 · R035 |
+| [R181–R182 · Doble arco y 095f](../mamari/ave683.md) | Barthel, 1958, índices 95 y 680–684, notas 2 y 3 sobre las descripciones de Metoro y Jaussen n.º 244 citado allí · Scheuermann, 2023, entrada 95 y p. 39 del PDF · Spaelti, s. f. · [CEIPP, B](https://kohaumotu.org/rongorongo_org/translit/b.html) · R035 |
 
 ## Ediciones digitales y pasajes
 

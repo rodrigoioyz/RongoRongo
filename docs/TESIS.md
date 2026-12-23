@@ -54,6 +54,9 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R165–R169 | ¿Qué sigue a Hua? | [En Ca7 se distinguen dos figuras](../mamari/relieve059.md). Ab2 comparte su orden. Sigue abierta la correspondencia con una o dos noches. |
 | R170–R172 | ¿Qué cambia entre dos figuras de tortuga? | [Tres candidatos](../mamari/huri002.md) conservan su orden de preferencia en 40 líneas sin 280 ni 290. El de 002 con *huri* solo aporta dos aciertos. |
 | R173 | ¿Qué se puede recuperar de Ca14? | [Nueve posiciones de once](../mamari/huri002.md) encajan con el recitado de Metoro. Dos centros siguen sin explicación y queda un segmento oral al final. |
+| R174–R176 | ¿Depende Ca14 del quinto signo? | [Barthel marca el último como D290?](../mamari/figuras290.md#r174). Sin los dos grupos finales, W18 gana por siete frente a tres. |
+| R177–R180 | ¿Describe honu a 290 en cualquier pieza? | [En 80 líneas](../mamari/figuras290.md#r177) hay 18 pares con 280 simple y ninguno con 290. Ca1 respalda una asociación local y el orden de Ab6 favorece a 280. |
+| R181–R182 | ¿Qué hay en las otras dos posiciones? | [La descripción del ave de dos cabezas](../mamari/ave683.md) tiene paralelos en la familia 680–684. Para 095f sigue faltando una lectura. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

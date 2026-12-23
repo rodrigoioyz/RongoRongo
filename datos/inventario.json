@@ -3687,5 +3687,75 @@
     "version": null,
     "revision": "Mamari · R172",
     "ruta": "mamari/planCentros.md"
+  },
+  {
+    "name": "figuras290.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R174",
+    "ruta": "mamari/figuras290.md"
+  },
+  {
+    "name": "extraer290.ps1",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R175",
+    "ruta": "mamari/extraer290.ps1"
+  },
+  {
+    "name": "Ca14-borde.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R175",
+    "ruta": "mamari/Ca14-borde.png"
+  },
+  {
+    "name": "Ca1-canto.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R175",
+    "ruta": "mamari/Ca1-canto.png"
+  },
+  {
+    "name": "Rongorongo_A-b_Tahua_left.jpg",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R175",
+    "ruta": "mamari/Rongorongo_A-b_Tahua_left.jpg"
+  },
+  {
+    "name": "Ab6-detalle.png",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R175",
+    "ruta": "mamari/Ab6-detalle.png"
+  },
+  {
+    "name": "plan290.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R176",
+    "ruta": "mamari/plan290.md"
+  },
+  {
+    "name": "figuras290.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R176",
+    "ruta": "mamari/figuras290.js"
+  },
+  {
+    "name": "figuras290.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R176",
+    "ruta": "mamari/figuras290.json"
+  },
+  {
+    "name": "ave683.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R181",
+    "ruta": "mamari/ave683.md"
   }
 ]

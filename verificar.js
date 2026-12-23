@@ -71,6 +71,53 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R174–R182. Mantener separadas las grafías dudosas y las ediciones del recitado.
+const ver290 = require('./mamari/figuras290.js')
+assert.deepEqual(ver290, JSON.parse(read('mamari/figuras290.json')))
+assert.equal(ver290.length,2)
+for(const [i,d] of ver290.entries()){
+  assert.deepEqual(d.apartadas,['Ca14','Ca1','Ab6'])
+  const [ultimo,ambos]=d.borde.ensayos
+  assert.equal(ultimo.total.puntos,8)
+  assert.deepEqual(ambos.sinG,[26+2*i,27+2*i])
+  assert.deepEqual(ambos.total,{inicios:[18],puntos:7,segundo:3})
+  assert.deepEqual(ambos.centros,{inicios:[18],puntos:3,segundo:1})
+  assert.deepEqual(ambos.figuras,{inicios:[18],puntos:4,segundo:2})
+  for(const p of d.pruebas){
+    for(const v of p.filas){
+      assert(v.aciertos<=v.grupos && v.aciertos<=v.segmentos)
+      assert(v.cola>=0 && v.cola<=1)
+      assert(v.casos.every(x=>!d.apartadas.includes(x.linea)))
+      for(const {pares} of v.casos) for(let j=1;j<pares.length;j++)
+        assert(pares[j-1][0]<pares[j][0] && pares[j-1][1]<pares[j][1])
+    }
+  }
+  const [p,q,,,ex]=d.pruebas
+  assert(p.doble && !q.doble && ex.doble)
+  const [a,,,,b,c]=p.filas
+  assert.deepEqual([a.lineas,a.grupos,a.segmentos,a.aciertos],[80,24+2*i,25,18])
+  assert.deepEqual(a.piezas,[...'ABCE'])
+  assert(Object.values(a.sin).every(x=>x.exceso>0))
+  assert.deepEqual([b.grupos,b.aciertos,c.aciertos],[13-i,0,6])
+  assert(c.cola>0.19&&c.cola<0.29)
+  assert.deepEqual(d.mixtas.map(x=>[x.lineas,x.grupos,x.aciertos]),[[2,5,3],[2,4,0]])
+  assert.deepEqual(d.ca1.map(x=>x.W),[[9],[14,16,18]])
+  assert.deepEqual(d.ca1[1].sinNormalizarW13,[16,18])
+  assert.deepEqual(d.ab6.candidatos.map(x=>[x.grupo,x.respetaRagi,x.respetaNuku]),[[[280],true,true],[[290,96],false,false]])
+  assert.deepEqual(d.ab6.giros.map(x=>x.aciertos),[2,4,4,4])
+  assert.deepEqual(d.ab6.variante.map(x=>[x.W,x.cielo,x.ajuste.aciertos]),[[101,104,4],[100,103,4],[100,103,3]])
+  assert(d.ab6.variante.every(x=>x.distancias[0]<x.distancias[1]&&x.distanciaRagi<2))
+  assert.equal(d.ab6.controlRagi.aciertos,75-i)
+  assert.equal(d.ab6.sinAb6.aciertos,0)
+  assert.deepEqual(d.ab6.contra.slice(0,2).map(x=>x.aciertos),[4,2])
+  assert.equal(d.ab6.contra[0].n,96)
+  assert.deepEqual(d.aves.pruebas.map(x=>[x.familia.lineas,x.familia.grupos,x.familia.segmentos,x.familia.aciertos,x.ordinarias.aciertos]),[[82,11,4,3,2],[82,11,4,4,3]])
+  assert.deepEqual(d.aves.pruebas[0].familia.filas.filter(x=>x.pares.length).map(x=>x.linea),['Ab5','Er6','Ev5'])
+  assert.deepEqual(d.aves.resto.filter(x=>x.linea!=='Ca14').map(x=>[x.linea,x.G]),[[i?'Hb8':'Hv8',35]])
+  assert.deepEqual([d.aves.nuku.grupos,d.aves.nuku.aciertos,d.aves.otras95.aciertos],[45-2*i,27,1])
+}
+console.log('R174–R182 · Canto de Ca14, Ca1, Ab6, 80 líneas de control, 680–684 y 095 verificados')
+
 // R165–R173. Reproducir los controles nuevos sin volver a ajustar los pasajes.
 const ver059 = require('./mamari/contrastes059.js')
 assert.deepEqual(ver059,JSON.parse(read('mamari/contrastes059.json')))

@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 173 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 182 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -179,3 +179,12 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R171](hitos.md#r171) | Entre dos 280 | ¿Se repite el centro de Br8? | Paralelo gráfico |
 | [R172](hitos.md#r172) | Tres centros fuera de las tortugas | ¿Se mantiene la asociación de 002, 001 y 020 con huri, henua y mata? | Generalización interna |
 | [R173](hitos.md#r173) | Once grupos finales de Ca14 | ¿Puede una parte del pasaje localizar la otra? | Correspondencia local |
+| [R174](hitos.md#r174) | El quinto 290 de Ca14 | ¿Por qué el índice de Barthel cuenta cuatro? | Corrección documental |
+| [R175](hitos.md#r175) | Los cantos de Mamari y la foto de Tahua | ¿Se ve un signo más al final de Ca14? | Cotejo de fotografía y relieve |
+| [R176](hitos.md#r176) | Ca14 sin el extremo incierto | ¿Se recuperan los cuatro 290 dejando sin puntuar los dos últimos grupos? | Sensibilidad documental |
+| [R177](hitos.md#r177) | Honu en 80 líneas | ¿Qué ocurre sin Ca14, Ca1 ni Ab6? | Contraste con protocolo |
+| [R178](hitos.md#r178) | Las expresiones de persona | ¿Puede leerse 290 como ariki o tagata? | Resultado sensible al margen |
+| [R179](hitos.md#r179) | El pez y el ave de Ca1 | ¿Los vecinos identifican la primera mención de honu? | Reconstrucción local |
+| [R180](hitos.md#r180) | Desambiguación de Ab6 | ¿Cuál de los dos grupos precede a la mención de ragi? | Orden y variante editorial |
+| [R181](hitos.md#r181) | El doble arco de Ca14 | ¿Qué respaldo tiene la denominación manu kake rua? | Comparación de familia gráfica |
+| [R182](hitos.md#r182) | La variante 095f | ¿Sirve nuku para leer W23? | Contraejemplo |

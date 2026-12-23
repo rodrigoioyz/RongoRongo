@@ -2,6 +2,10 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## R182 · Las figuras del canto
+
+[R174–R180 · Fotografías, relieve y voz en Ca14, Ca1 y Ab6](figuras290.md) · [R181–R182 · El doble arco y 095f](ave683.md) · [Protocolo](plan290.md) · [Datos](figuras290.json)
+
 ## R173 · Los once grupos finales de Ca14
 
 [R170–R173 · Dos tortugas y el signo que las separa](huri002.md) · [Prueba fuera de las líneas con 280 y 290](planCentros.md) · [Datos](contrastes059.json)

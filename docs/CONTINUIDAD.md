@@ -88,7 +88,8 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 ### Comparar las figuras que evocan honu
 
 - [R170–R173](../mamari/huri002.md) ya probaron los centros en 40 líneas sin 280 ni 290 y la correspondencia en ambos sentidos al final de Ca14. Evitar reajustar los mismos once grupos.
-- Cotejar fotografías de Ca14 G17, 19, 21, 24 y 27 de D1 con Ca1 G9 y G16 y con Ab6 G78 y G81. Documentar primero el contorno de cada figura sin usar la voz como criterio y después contrastar con las asignaciones de W9 y W14 en Ca1. Ab6 comparte un solo W101 entre dos candidatos. Conservar W29 de Ca14 sin asignar hasta revisar el borde.
+- [R174–R180](../mamari/figuras290.md) revisaron el borde en imagen y relieve. No reponer una figura para W29 sin un trazo delimitado. El orden de 009 favorece al 280 de Ab6 incluso con la variante *naku*. Cotejar en el manuscrito de Jaussen el número 105 de la ficha de Ab6 y la posición 13 de Ca1.
+- [R181–R182](../mamari/ave683.md) compararon las cuatro expresiones literales de *manu kake rua* fuera de Ca14. Falta cotejar la figura de Hv8 G35 con las fotografías y la transición Pv9–Pv10. Separar el cuerpo de las dos cabezas y registrar daños antes de asignar equivalencias.
 - En G y S queda pendiente comprobar la forma exacta de 002 entre dos 280. No contar como dos testimonios de voz los dos paralelos que siguen con 030.
 
 ### Distinguir la noche de su escritura
