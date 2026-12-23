@@ -1,0 +1,1298 @@
+[
+  {
+    "rows": [
+      {
+        "segment": 27,
+        "key": "83,3,176",
+        "candidates": [
+          {
+            "assignment": 28,
+            "a": [
+              46
+            ],
+            "external": [
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab7",
+              "Ab8",
+              "Aa5",
+              "Ca13",
+              "Ev8"
+            ]
+          },
+          {
+            "assignment": 29,
+            "a": [
+              242,
+              1
+            ],
+            "external": []
+          }
+        ],
+        "matches": [
+          {
+            "id": "Bv4",
+            "segment": 23,
+            "mid": 18,
+            "local": [
+              [
+                29
+              ],
+              [
+                22,
+                600
+              ],
+              [
+                60
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv9",
+            "segment": 17,
+            "mid": 14,
+            "local": [
+              [
+                4
+              ],
+              [
+                156
+              ],
+              [
+                7
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv9",
+            "segment": 27,
+            "mid": 23,
+            "local": [
+              [
+                24
+              ],
+              [
+                45,
+                9,
+                37
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv10",
+            "segment": 20,
+            "mid": 19,
+            "local": [
+              [
+                2
+              ],
+              [
+                59
+              ],
+              [
+                2
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv11",
+            "segment": 46,
+            "mid": 38,
+            "local": [
+              [
+                10,
+                53
+              ],
+              [
+                7,
+                52
+              ],
+              [
+                10,
+                53
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab4",
+            "segment": 7,
+            "mid": 6,
+            "local": [
+              [
+                91
+              ],
+              [
+                300,
+                460,
+                4
+              ],
+              [
+                487,
+                4
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab6",
+            "segment": 88,
+            "mid": 69,
+            "local": [
+              [
+                2
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                5
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab6",
+            "segment": 96,
+            "mid": 75,
+            "local": [
+              [
+                2,
+                10
+              ],
+              [
+                300
+              ],
+              [
+                390,
+                45
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab7",
+            "segment": 18,
+            "mid": 16,
+            "local": [
+              [
+                450,
+                74
+              ],
+              [
+                40
+              ],
+              [
+                4
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab7",
+            "segment": 20,
+            "mid": 18,
+            "local": [
+              [
+                4
+              ],
+              [
+                40
+              ],
+              [
+                4
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa1",
+            "segment": 34,
+            "mid": 30,
+            "local": [
+              [
+                22
+              ],
+              [
+                8
+              ],
+              [
+                4,
+                64
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa1",
+            "segment": 54,
+            "mid": 48,
+            "local": [
+              [
+                4
+              ],
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa3",
+            "segment": 63,
+            "mid": 58,
+            "local": [
+              [
+                605
+              ],
+              [
+                234
+              ],
+              [
+                605
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Er2",
+            "segment": 31,
+            "mid": 28,
+            "local": [
+              [
+                22,
+                380
+              ],
+              [
+                203
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ev7",
+            "segment": 4,
+            "mid": 4,
+            "local": [
+              [
+                79,
+                10
+              ],
+              [
+                79,
+                10
+              ],
+              [
+                20
+              ]
+            ],
+            "consistent": []
+          }
+        ]
+      },
+      {
+        "segment": 28,
+        "key": "83,36,95",
+        "candidates": [
+          {
+            "assignment": 28,
+            "a": [
+              4
+            ],
+            "external": [
+              "Br1",
+              "Br3",
+              "Br6",
+              "Br7",
+              "Br10",
+              "Bv4",
+              "Bv9",
+              "Bv11",
+              "Bv12",
+              "Ab1",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab6",
+              "Ab7",
+              "Ab8",
+              "Aa1",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa6",
+              "Aa7",
+              "Cb6",
+              "Cb7",
+              "Cb8",
+              "Cb10",
+              "Cb11",
+              "Ca11",
+              "Ca4",
+              "Er2",
+              "Ev2",
+              "Ev6"
+            ]
+          },
+          {
+            "assignment": 29,
+            "a": [
+              46
+            ],
+            "external": [
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab7",
+              "Ab8",
+              "Aa5",
+              "Ca13",
+              "Ev8"
+            ]
+          }
+        ],
+        "matches": [
+          {
+            "id": "Bv11",
+            "segment": 12,
+            "mid": 10,
+            "local": [
+              [
+                22
+              ],
+              [
+                68
+              ],
+              [
+                395,
+                6,
+                74
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv12",
+            "segment": 10,
+            "mid": 7,
+            "local": [
+              [
+                30
+              ],
+              [
+                4
+              ],
+              [
+                543
+              ]
+            ],
+            "consistent": [
+              28
+            ]
+          },
+          {
+            "id": "Aa3",
+            "segment": 6,
+            "mid": 6,
+            "local": [
+              [
+                600
+              ],
+              [
+                4,
+                61
+              ],
+              [
+                600,
+                4,
+                64
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa3",
+            "segment": 60,
+            "mid": 55,
+            "local": [
+              [
+                755
+              ],
+              [
+                607
+              ],
+              [
+                201
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa4",
+            "segment": 3,
+            "mid": 3,
+            "local": [
+              [
+                80
+              ],
+              [
+                4
+              ],
+              [
+                600,
+                7
+              ]
+            ],
+            "consistent": [
+              28
+            ]
+          },
+          {
+            "id": "Aa5",
+            "segment": 67,
+            "mid": 61,
+            "local": [
+              [
+                4
+              ],
+              [
+                81
+              ],
+              [
+                117
+              ]
+            ],
+            "consistent": [
+              28
+            ]
+          },
+          {
+            "id": "Aa6",
+            "segment": 37,
+            "mid": 36,
+            "local": [
+              [
+                2
+              ],
+              [
+                200,
+                2
+              ],
+              [
+                97
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa6",
+            "segment": 47,
+            "mid": 46,
+            "local": [
+              [
+                326
+              ],
+              [
+                232
+              ],
+              [
+                226
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa7",
+            "segment": 60,
+            "mid": 50,
+            "local": [
+              [
+                80
+              ],
+              [
+                4
+              ],
+              [
+                305,
+                20
+              ]
+            ],
+            "consistent": [
+              28
+            ]
+          },
+          {
+            "id": "Aa7",
+            "segment": 98,
+            "mid": 81,
+            "local": [
+              [
+                6,
+                1,
+                6
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                4
+              ]
+            ],
+            "consistent": [
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "segment": 30,
+        "key": "0,173,49",
+        "candidates": [
+          {
+            "assignment": 28,
+            "a": [
+              286
+            ],
+            "external": []
+          },
+          {
+            "assignment": 29,
+            "a": [
+              94,
+              711
+            ],
+            "external": []
+          }
+        ],
+        "matches": []
+      },
+      {
+        "segment": 31,
+        "key": "3,173",
+        "candidates": [
+          {
+            "assignment": 28,
+            "a": [
+              21
+            ],
+            "external": [
+              "Br10",
+              "Bv2",
+              "Bv9",
+              "Ab2",
+              "Ab3",
+              "Aa2",
+              "Aa6",
+              "Aa7"
+            ]
+          },
+          {
+            "assignment": 29,
+            "a": [
+              286
+            ],
+            "external": []
+          }
+        ],
+        "matches": []
+      }
+    ],
+    "rotation": [
+      {
+        "area": "ABCE",
+        "token": 4,
+        "hits": 5,
+        "n": 10,
+        "expected": 1.319370679744663,
+        "p": 0.0038672557498412473
+      },
+      {
+        "area": "ABCE",
+        "token": 46,
+        "hits": 0,
+        "n": 10,
+        "expected": 0.10347593582887699,
+        "p": 0.9999999999999999
+      },
+      {
+        "area": "BCE",
+        "token": 4,
+        "hits": 1,
+        "n": 2,
+        "expected": 0.2015151515151515,
+        "p": 0.19242424242424241
+      },
+      {
+        "area": "BCE",
+        "token": 46,
+        "hits": 0,
+        "n": 2,
+        "expected": 0.06818181818181818,
+        "p": 1
+      }
+    ]
+  },
+  {
+    "rows": [
+      {
+        "segment": 27,
+        "key": "83,3,176",
+        "candidates": [
+          {
+            "assignment": 28,
+            "a": [
+              45
+            ],
+            "external": [
+              "Bv8",
+              "Ab2",
+              "Aa6",
+              "Ca1",
+              "Er9"
+            ]
+          },
+          {
+            "assignment": 29,
+            "a": [
+              242,
+              1
+            ],
+            "external": []
+          }
+        ],
+        "matches": [
+          {
+            "id": "Bv4",
+            "segment": 23,
+            "mid": 17,
+            "local": [
+              [
+                600
+              ],
+              [
+                29
+              ],
+              [
+                22,
+                600
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv9",
+            "segment": 17,
+            "mid": 14,
+            "local": [
+              [
+                156
+              ],
+              [
+                7
+              ],
+              [
+                4
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv9",
+            "segment": 27,
+            "mid": 22,
+            "local": [
+              [
+                24
+              ],
+              [
+                45,
+                9,
+                37
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv10",
+            "segment": 20,
+            "mid": 19,
+            "local": [
+              [
+                2
+              ],
+              [
+                59
+              ],
+              [
+                2
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv11",
+            "segment": 46,
+            "mid": 38,
+            "local": [
+              [
+                10,
+                53
+              ],
+              [
+                7,
+                52
+              ],
+              [
+                10,
+                53
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab4",
+            "segment": 7,
+            "mid": 6,
+            "local": [
+              [
+                91
+              ],
+              [
+                300,
+                460,
+                4
+              ],
+              [
+                487,
+                4
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab6",
+            "segment": 88,
+            "mid": 71,
+            "local": [
+              [
+                2
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                5
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab6",
+            "segment": 96,
+            "mid": 77,
+            "local": [
+              [
+                2,
+                10
+              ],
+              [
+                300
+              ],
+              [
+                390,
+                45
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab7",
+            "segment": 18,
+            "mid": 16,
+            "local": [
+              [
+                84,
+                74
+              ],
+              [
+                450,
+                74
+              ],
+              [
+                40
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ab7",
+            "segment": 20,
+            "mid": 18,
+            "local": [
+              [
+                40
+              ],
+              [
+                4
+              ],
+              [
+                40
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa1",
+            "segment": 34,
+            "mid": 30,
+            "local": [
+              [
+                22
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                22
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa1",
+            "segment": 54,
+            "mid": 48,
+            "local": [
+              [
+                65,
+                9
+              ],
+              [
+                65,
+                6
+              ],
+              [
+                4
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa3",
+            "segment": 63,
+            "mid": 58,
+            "local": [
+              [
+                605
+              ],
+              [
+                234
+              ],
+              [
+                605
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Er2",
+            "segment": 31,
+            "mid": 28,
+            "local": [
+              [
+                203
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Ev7",
+            "segment": 4,
+            "mid": 4,
+            "local": [
+              [
+                79,
+                10
+              ],
+              [
+                79,
+                10
+              ],
+              [
+                20
+              ]
+            ],
+            "consistent": []
+          }
+        ]
+      },
+      {
+        "segment": 28,
+        "key": "83,36,95",
+        "candidates": [
+          {
+            "assignment": 28,
+            "a": [
+              4
+            ],
+            "external": [
+              "Br1",
+              "Br3",
+              "Br6",
+              "Br7",
+              "Br10",
+              "Bv4",
+              "Bv8",
+              "Bv9",
+              "Bv11",
+              "Bv12",
+              "Ab1",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab6",
+              "Ab7",
+              "Ab8",
+              "Aa1",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa6",
+              "Aa7",
+              "Cb6",
+              "Cb7",
+              "Cb8",
+              "Cb10",
+              "Cb11",
+              "Ca11",
+              "Ca4",
+              "Er2",
+              "Er5",
+              "Ev2",
+              "Ev6"
+            ]
+          },
+          {
+            "assignment": 29,
+            "a": [
+              45
+            ],
+            "external": [
+              "Bv8",
+              "Ab2",
+              "Aa6",
+              "Ca1",
+              "Er9"
+            ]
+          }
+        ],
+        "matches": [
+          {
+            "id": "Bv11",
+            "segment": 12,
+            "mid": 10,
+            "local": [
+              [
+                22
+              ],
+              [
+                68
+              ],
+              [
+                395,
+                6,
+                74
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Bv12",
+            "segment": 10,
+            "mid": 7,
+            "local": [
+              [
+                30
+              ],
+              [
+                4
+              ],
+              [
+                543
+              ]
+            ],
+            "consistent": [
+              28
+            ]
+          },
+          {
+            "id": "Aa3",
+            "segment": 6,
+            "mid": 6,
+            "local": [
+              [
+                600
+              ],
+              [
+                4,
+                64
+              ],
+              [
+                600,
+                4,
+                64
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa3",
+            "segment": 60,
+            "mid": 55,
+            "local": [
+              [
+                755
+              ],
+              [
+                607
+              ],
+              [
+                201
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa4",
+            "segment": 3,
+            "mid": 3,
+            "local": [
+              [
+                80
+              ],
+              [
+                4
+              ],
+              [
+                600,
+                7
+              ]
+            ],
+            "consistent": [
+              28
+            ]
+          },
+          {
+            "id": "Aa5",
+            "segment": 67,
+            "mid": 59,
+            "local": [
+              [
+                81
+              ],
+              [
+                117
+              ],
+              [
+                81
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa6",
+            "segment": 37,
+            "mid": 36,
+            "local": [
+              [
+                200,
+                2
+              ],
+              [
+                97
+              ],
+              [
+                69
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa6",
+            "segment": 47,
+            "mid": 45,
+            "local": [
+              [
+                326
+              ],
+              [
+                232
+              ],
+              [
+                226
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa7",
+            "segment": 60,
+            "mid": 48,
+            "local": [
+              [
+                2
+              ],
+              [
+                2
+              ],
+              [
+                80
+              ]
+            ],
+            "consistent": []
+          },
+          {
+            "id": "Aa7",
+            "segment": 98,
+            "mid": 79,
+            "local": [
+              [
+                6,
+                1,
+                6
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                4
+              ]
+            ],
+            "consistent": [
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "segment": 30,
+        "key": "0,173,49",
+        "candidates": [
+          {
+            "assignment": 28,
+            "a": [
+              286,
+              21
+            ],
+            "external": []
+          },
+          {
+            "assignment": 29,
+            "a": [
+              94,
+              711
+            ],
+            "external": []
+          }
+        ],
+        "matches": []
+      },
+      {
+        "segment": 31,
+        "key": "3,173",
+        "candidates": [
+          {
+            "assignment": 28,
+            "a": [
+              79
+            ],
+            "external": [
+              "Br5",
+              "Bv9",
+              "Ab1",
+              "Ab7",
+              "Aa5",
+              "Ca3",
+              "Er8"
+            ]
+          },
+          {
+            "assignment": 29,
+            "a": [
+              286,
+              21
+            ],
+            "external": []
+          }
+        ],
+        "matches": []
+      }
+    ],
+    "rotation": [
+      {
+        "area": "ABCE",
+        "token": 4,
+        "hits": 3,
+        "n": 10,
+        "expected": 1.3097384197470983,
+        "p": 0.13049899415918864
+      },
+      {
+        "area": "ABCE",
+        "token": 45,
+        "hits": 0,
+        "n": 10,
+        "expected": 0.06896551724137931,
+        "p": 1
+      },
+      {
+        "area": "BCE",
+        "token": 4,
+        "hits": 1,
+        "n": 2,
+        "expected": 0.19861660079051383,
+        "p": 0.18972332015810275
+      },
+      {
+        "area": "BCE",
+        "token": 45,
+        "hits": 0,
+        "n": 2,
+        "expected": 0,
+        "p": 1
+      }
+    ]
+  }
+]
