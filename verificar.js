@@ -1,0 +1,67 @@
+// Control del registro, sin ejecutar los experimentos históricos.
+'use strict'
+const fs = require('node:fs')
+const path = require('node:path')
+const assert = require('node:assert/strict')
+const {inflateSync} = require('node:zlib')
+const {Script} = require('node:vm')
+process.chdir(__dirname)
+const inv = require('./datos/inventario.json')
+const {versiones,hitos} = require('./datos/iteraciones.json')
+const read = file => fs.readFileSync(file, 'utf8')
+const map = new Map(inv.map(x=>[x.name,x]))
+assert.equal(inv.length,map.size)
+assert.ok(inv.length>=204 && versiones.length>=90 && hitos.length>=46)
+const fichas = read('iteraciones/hitos.md')
+const hist = read('iteraciones/historico.md')
+for (const [i,v] of versiones.entries()){
+  assert.equal(v.id,'V'+(i+1))
+  assert.ok(hist.includes('| '+v.id+' | '+v.avance+' |'),v.id)
+}
+for(const [i,r] of hitos.entries()){
+  assert.equal(r.id,'R'+String(i+1).padStart(3,'0'))
+  const body = fichas.split('## '+r.id+'\n')[1]?.split('\n## ')[0]
+  assert.ok(body?.includes(r.hallazgo) && body.includes(r.decision),r.id)
+}
+for(const t of [...versiones,...hitos]) for(const n of t.fuentes) assert.ok(map.has(n),n)
+let matrices=0,links=0
+for (const m of inv.filter(m=>m.ruta)){
+  assert.ok(fs.existsSync(m.ruta) && path.basename(m.ruta)===m.name,m.name)
+  if(!m.ruta.endsWith('.js')) continue
+  const s=read(m.ruta)
+  new Script(s,{filename:m.name})
+  for(const [blob] of s.matchAll(/[\w+/=]{500,}/g)){
+    const a=JSON.parse(inflateSync(Buffer.from(blob,'base64')))
+    assert.ok(Array.isArray(a),m.name)
+    matrices++
+  }
+}
+for(const f of ['README.md',...['docs','iteraciones','experimentos'].flatMap(d=>fs.readdirSync(d).filter(n=>n.endsWith('.md')).map(n=>d+'/'+n))]){
+  for(const [,url] of read(f).matchAll(/\]\(([^)\s]+)\)/g)){
+    if(/^https?:/.test(url)) continue
+    const [file,id]=url.split('#')
+    const target=path.join(path.dirname(f),file)
+    assert.ok(fs.existsSync(target),url)
+    if(id) assert.ok(read(target).includes('## '+id.toUpperCase()+'\n'),url)
+    links++
+  }
+}
+assert.ok(matrices>=25)
+console.log({versiones:versiones.length,hitos:hitos.length,referencias:inv.length,matrices,enlacesLocales:links})
+
+const bibliografia = read('docs/BIBLIOGRAFIA.md')
+const entradas = bibliografia.split('## Referencias\n\n')[1].split('\n\n## Fuentes por informe')[0].split('\n\n')
+assert.ok(entradas.length >= 34)
+const informes=inv.filter(m=>m.ruta?.endsWith('.html'))
+for(const m of informes){
+  const s=read(m.ruta)
+  const partes=s.split('<details class="rr-apa"')
+  assert.equal(partes.length,2,m.ruta)
+  const bloque=partes[1].split('</details>')[0]
+  assert.ok(bloque.includes('APA 7') && bibliografia.includes('../'+m.ruta),m.ruta)
+  for(const [,ref] of bloque.matchAll(/<p style="text-indent:[^>]+>(.*?)<\/p>/g)){
+    const plain=ref.replace(/<\/?em>/g,'*').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&')
+    assert.ok(entradas.includes(plain),plain)
+  }
+}
+console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
