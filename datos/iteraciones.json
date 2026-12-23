@@ -1,0 +1,1614 @@
+{
+  "versiones": [
+    {
+      "id": "V1",
+      "fecha": "2026-12-18",
+      "etapa": "V1–V2",
+      "tema": "La pregunta original sobre Tangata Manu",
+      "avance": "Comparación de seis listas de años tangata manu con G, K y E. Se conservaron 97 filas candidatas.",
+      "decision_de_etapa": "Conservar variantes y procedencia de las listas. Ningún ganador quedó identificado en una tablilla.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v01.json"
+      ]
+    },
+    {
+      "id": "V2",
+      "fecha": "2026-12-18",
+      "etapa": "V1–V2",
+      "tema": "La pregunta original sobre Tangata Manu",
+      "avance": "Se indexaron 176 referencias de manuscrito para las 97 filas. Las grafías siguen siendo tentativas.",
+      "decision_de_etapa": "Conservar variantes y procedencia de las listas. Ningún ganador quedó identificado en una tablilla.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v02.json"
+      ]
+    },
+    {
+      "id": "V3",
+      "fecha": "2026-12-18",
+      "etapa": "V3–V5",
+      "tema": "Lecturas de nombres y del signo 205",
+      "avance": "Primera validación fonética exploratoria de los nombres. La selección inicial no da una clave fija.",
+      "decision_de_etapa": "No usar 205 como punto de partida fijo para leer nombres.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v03.json"
+      ]
+    },
+    {
+      "id": "V4",
+      "fecha": "2026-12-18",
+      "etapa": "V3–V5",
+      "tema": "Lecturas de nombres y del signo 205",
+      "avance": "Se amplió el contraste al Bastón de Santiago y a paralelos entre textos. Ningún nombre completo quedó identificado.",
+      "decision_de_etapa": "No usar 205 como punto de partida fijo para leer nombres.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v04.json"
+      ]
+    },
+    {
+      "id": "V5",
+      "fecha": "2026-12-18",
+      "etapa": "V3–V5",
+      "tema": "Lecturas de nombres y del signo 205",
+      "avance": "En G se anotó un solo 205 en Gv1 y ninguno en Gv6. Se dejó en suspenso su lectura KA.",
+      "decision_de_etapa": "No usar 205 como punto de partida fijo para leer nombres.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v05.json"
+      ]
+    },
+    {
+      "id": "V6",
+      "fecha": "2026-12-18",
+      "etapa": "V6–V9",
+      "tema": "Metoro y las alternativas a 205",
+      "avance": "Se incorporaron los recitados de Metoro para examinar otras correspondencias posibles.",
+      "decision_de_etapa": "Los nueve archivos iniciales ya están localizados. Falta verificar las lecturas con testimonios que no dependan de esas listas.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v06.json"
+      ]
+    },
+    {
+      "id": "V7",
+      "fecha": "2026-12-18",
+      "etapa": "V6–V9",
+      "tema": "Metoro y las alternativas a 205",
+      "avance": "Se probó ariki. El estudio dejó 381 como alternativa a 205 para KA, sin identificar un ganador.",
+      "decision_de_etapa": "Los nueve archivos iniciales ya están localizados. Falta verificar las lecturas con testimonios que no dependan de esas listas.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v07.json"
+      ]
+    },
+    {
+      "id": "V8",
+      "fecha": "2026-12-18",
+      "etapa": "V6–V9",
+      "tema": "Metoro y las alternativas a 205",
+      "avance": "El contraste lunar añadió Ca6 y corrigió los recuentos de 205 y 380 a 78 y 157 en esa transcripción.",
+      "decision_de_etapa": "Los nueve archivos iniciales ya están localizados. Falta verificar las lecturas con testimonios que no dependan de esas listas.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v08.json"
+      ]
+    },
+    {
+      "id": "V9",
+      "fecha": "2026-12-18",
+      "etapa": "V6–V9",
+      "tema": "Metoro y las alternativas a 205",
+      "avance": "Al buscar paralelos lunares externos no aparecieron secuencias exactas de cuatro componentes o más.",
+      "decision_de_etapa": "Los nueve archivos iniciales ya están localizados. Falta verificar las lecturas con testimonios que no dependan de esas listas.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v09.json"
+      ]
+    },
+    {
+      "id": "V10",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Las sustituciones aconsejaron comparar 400 y 600 en contextos concretos y mantener distintas sus grafías.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v10.json"
+      ]
+    },
+    {
+      "id": "V11",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "La comparación KA y PA dejó ambigua la propuesta de Paka en Rb4. No usarla como nombre confirmado.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v11.json"
+      ]
+    },
+    {
+      "id": "V12",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Se contrastaron lecturas de secuencias. La recurrencia de 380–001 como separador admite una explicación sin asignar sonidos.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v12.json"
+      ]
+    },
+    {
+      "id": "V13",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Prueba de partículas y posibles grafías de la mano. Quedó pendiente separar la función de la variante gráfica.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v13.json"
+      ]
+    },
+    {
+      "id": "V14",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "004 precedió a 064 en 77/123 y a 006 en 4/348. La asimetría limita el intercambio automático entre las dos grafías.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v14.json"
+      ]
+    },
+    {
+      "id": "V15",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Se estudiaron fórmulas con 004 y la familia 006/064 dentro de cada línea. El orden expandido depende de la edición.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v15.json"
+      ]
+    },
+    {
+      "id": "V16",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Una enumeración de cinco elementos puso de relieve el efecto de agrupar 073 y 006 de distinta manera.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v16.json"
+      ]
+    },
+    {
+      "id": "V17",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "La interpretación de 206 como ma’u quedó abierta. La comparación no reveló una concentración especial de animales.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v17.json"
+      ]
+    },
+    {
+      "id": "V18",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Se registró una preferencia por el orden 006–074. Leer te hua exigiría justificar también el primer componente.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v18.json"
+      ]
+    },
+    {
+      "id": "V19",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Se buscaron expresiones de parentesco con hua. Los códigos previstos no se encontraron en la propuesta de Gb6.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v19.json"
+      ]
+    },
+    {
+      "id": "V20",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Se amplió el vocabulario a poki, matua, tupuna y ariki. Las listas orales sirven para comparar, sin equivalencia bilingüe asegurada.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v20.json"
+      ]
+    },
+    {
+      "id": "V21",
+      "fecha": "2026-12-18",
+      "etapa": "V10–V21",
+      "tema": "Ganadores, ariki, luna y parentesco",
+      "avance": "Se incluyeron atariki, hanau, tumu, tupu, uri y ure y se examinó la segmentación. No se identificó a un gobernante.",
+      "decision_de_etapa": "Mantener las hipótesis de nombres en suspenso. Contar una sola vez los resultados arrastrados.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v21.json"
+      ]
+    },
+    {
+      "id": "V22",
+      "fecha": "2026-12-18",
+      "etapa": "V22–V25",
+      "tema": "Corpus comparativo y genealogías",
+      "avance": "Se inició la evaluación computacional con validación cruzada y se separó la prueba del inventario de candidatos.",
+      "decision_de_etapa": "Conservar el corpus y separar las fuentes orales del texto gráfico.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v22.json",
+        "Rongorongo_lab_v22.js"
+      ]
+    },
+    {
+      "id": "V23",
+      "fecha": "2026-12-18",
+      "etapa": "V22–V25",
+      "tema": "Corpus comparativo y genealogías",
+      "avance": "Se compararon modelos fonéticos y normalizaciones, incluida la de Horley. Reducir a códigos base elimina sufijos de variante.",
+      "decision_de_etapa": "Conservar el corpus y separar las fuentes orales del texto gráfico.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v23.json",
+        "Rongorongo_lab_v23.js",
+        "Rongorongo_rapanui_counts_v23.json",
+        "Rongorongo_horley_map_v23.json",
+        "Rongorongo_lab_v23_results.json",
+        "Rongorongo_lab_v23_horley_results.json"
+      ]
+    },
+    {
+      "id": "V24",
+      "fecha": "2026-12-18",
+      "etapa": "V22–V25",
+      "tema": "Corpus comparativo y genealogías",
+      "avance": "Se amplió la prueba al corpus disponible de 25 letras y se reservaron datos de evaluación. Conservar la distinción entre etiquetas y objetos legibles.",
+      "decision_de_etapa": "Conservar el corpus y separar las fuentes orales del texto gráfico.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v24.json",
+        "Rongorongo_lab_v24.js",
+        "Rongorongo_anchors_v24.js",
+        "Rongorongo_corpus_v24.txt",
+        "Rongorongo_lab_v24_results.json"
+      ]
+    },
+    {
+      "id": "V25",
+      "fecha": "2026-12-18",
+      "etapa": "V22–V25",
+      "tema": "Corpus comparativo y genealogías",
+      "avance": "Se añadieron genealogías y nombres de gobernantes. La comparación con listas históricas siguió sin aportar una identificación validada.",
+      "decision_de_etapa": "Conservar el corpus y separar las fuentes orales del texto gráfico.",
+      "fuentes": [
+        "Rongorongo_Tangata_Manu_v25.json",
+        "Rongorongo_genealogias_v25.json",
+        "Rongorongo_lab_v25.js",
+        "Rongorongo_lab_v25_results.json"
+      ]
+    },
+    {
+      "id": "V26",
+      "fecha": "2026-12-18",
+      "etapa": "V26–V32",
+      "tema": "Segmentación, conteo y gramática visual",
+      "avance": "Se registraron las pruebas a ciegas y de ciclos. El inventario distingue el programa de sus resultados.",
+      "decision_de_etapa": "Usar la regularidad para buscar límites. No convertir la compresión en evidencia de una traducción.",
+      "fuentes": [
+        "Rongorongo_lab_v26_blind_results.json",
+        "Rongorongo_lab_v26_blind.js",
+        "Rongorongo_lab_v26_cycles.js"
+      ]
+    },
+    {
+      "id": "V27",
+      "fecha": "2026-12-18",
+      "etapa": "V26–V32",
+      "tema": "Segmentación, conteo y gramática visual",
+      "avance": "Solo hay un balance conjunto para V26–V32. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "Usar la regularidad para buscar límites. No convertir la compresión en evidencia de una traducción.",
+      "fuentes": [
+        "Rongorongo_lab_v27.zip"
+      ]
+    },
+    {
+      "id": "V28",
+      "fecha": "2026-12-18",
+      "etapa": "V26–V32",
+      "tema": "Segmentación, conteo y gramática visual",
+      "avance": "Se registraron un atlas y una vista de detalle como ayudas de inspección.",
+      "decision_de_etapa": "Usar la regularidad para buscar límites. No convertir la compresión en evidencia de una traducción.",
+      "fuentes": [
+        "Rongorongo_lab_v28.zip",
+        "Rongorongo_v28_atlas.png",
+        "v28_focus.png"
+      ]
+    },
+    {
+      "id": "V29",
+      "fecha": "2026-12-18",
+      "etapa": "V26–V32",
+      "tema": "Segmentación, conteo y gramática visual",
+      "avance": "Solo hay un balance conjunto para V26–V32. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "Usar la regularidad para buscar límites. No convertir la compresión en evidencia de una traducción.",
+      "fuentes": [
+        "Rongorongo_lab_v29.zip"
+      ]
+    },
+    {
+      "id": "V30",
+      "fecha": "2026-12-18",
+      "etapa": "V26–V32",
+      "tema": "Segmentación, conteo y gramática visual",
+      "avance": "Se ensayó el conteo por repetición y se exploraron equivalencias. Quedó abierta la interpretación de las unidades.",
+      "decision_de_etapa": "Usar la regularidad para buscar límites. No convertir la compresión en evidencia de una traducción.",
+      "fuentes": [
+        "Rongorongo_lab_v30.zip"
+      ]
+    },
+    {
+      "id": "V31",
+      "fecha": "2026-12-18",
+      "etapa": "V26–V32",
+      "tema": "Segmentación, conteo y gramática visual",
+      "avance": "Solo hay un balance conjunto para V26–V32. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "Usar la regularidad para buscar límites. No convertir la compresión en evidencia de una traducción.",
+      "fuentes": [
+        "Rongorongo_lab_v31.zip"
+      ]
+    },
+    {
+      "id": "V32",
+      "fecha": "2026-12-18",
+      "etapa": "V26–V32",
+      "tema": "Segmentación, conteo y gramática visual",
+      "avance": "La segmentación redujo la pérdida de 5,74459 a 5,60634 bits por componente en prueba. Se archivó un diccionario estructural.",
+      "decision_de_etapa": "Usar la regularidad para buscar límites. No convertir la compresión en evidencia de una traducción.",
+      "fuentes": [
+        "Rongorongo_lab_v32.zip",
+        "Rongorongo_v32_diccionario_estructural.tsv"
+      ]
+    },
+    {
+      "id": "V33",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Las alternancias 073/006 y 006/074 reaparecieron en diferentes codificaciones.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v33.zip"
+      ]
+    },
+    {
+      "id": "V34",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v34.zip"
+      ]
+    },
+    {
+      "id": "V35",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v35.zip"
+      ]
+    },
+    {
+      "id": "V36",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v36.zip"
+      ]
+    },
+    {
+      "id": "V37",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v37.zip"
+      ]
+    },
+    {
+      "id": "V38",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v38.zip"
+      ]
+    },
+    {
+      "id": "V39",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v39.zip"
+      ]
+    },
+    {
+      "id": "V40",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v40.zip"
+      ]
+    },
+    {
+      "id": "V41",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v41.zip"
+      ]
+    },
+    {
+      "id": "V42",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "Solo hay un balance conjunto para V33–V43. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v42.zip"
+      ]
+    },
+    {
+      "id": "V43",
+      "fecha": "2026-12-18",
+      "etapa": "V33–V43",
+      "tema": "Variantes, posiciones, calendario y alternancias",
+      "avance": "La predicción por familia alcanzó 94,44 % en 126 contextos locales, con peso importante de los paralelos G/K.",
+      "decision_de_etapa": "La cifra corresponde al diseño local. Exigir familias textuales distintas antes de generalizar.",
+      "fuentes": [
+        "Rongorongo_lab_v43.zip"
+      ]
+    },
+    {
+      "id": "V44",
+      "fecha": "2026-12-18",
+      "etapa": "V44–V45",
+      "tema": "Frecuencia, segmentación y nombres propios",
+      "avance": "La candidatura de Pua Hau obtuvo p nominal de 0,0809. No anticipó la entrada vecina.",
+      "decision_de_etapa": "No seleccionar nombres tras mirar los resultados y presentarlos como predicciones.",
+      "fuentes": [
+        "Rongorongo_engine_v44.zip"
+      ]
+    },
+    {
+      "id": "V45",
+      "fecha": "2026-12-18",
+      "etapa": "V44–V45",
+      "tema": "Frecuencia, segmentación y nombres propios",
+      "avance": "Seis pruebas arrojaron cero coincidencias exactas elegibles. Los grupos se superponían.",
+      "decision_de_etapa": "No seleccionar nombres tras mirar los resultados y presentarlos como predicciones.",
+      "fuentes": [
+        "Rongorongo_engine_v45.zip"
+      ]
+    },
+    {
+      "id": "V46",
+      "fecha": "2026-12-18",
+      "etapa": "V46",
+      "tema": "Papa Mahina y las series de noches",
+      "avance": "La prueba de calendario anual no encontró tres intervalos completos consecutivos de 29 o 30. Se conservó la propuesta lunar local.",
+      "decision_de_etapa": "Diferenciar una serie lunar local de un calendario anual reconstruido.",
+      "fuentes": [
+        "Rongorongo_engine_v46.zip"
+      ]
+    },
+    {
+      "id": "V47",
+      "fecha": "2026-12-18",
+      "etapa": "V47–V48",
+      "tema": "Cantos de Thomson y clave de diez glifos",
+      "avance": "La búsqueda global en los cantos de Thomson dio p de 0,804. No se adoptó una clave.",
+      "decision_de_etapa": "Archivar esta clave. Una nueva prueba requiere un criterio de separación externo.",
+      "fuentes": [
+        "Rongorongo_engine_v47.zip"
+      ]
+    },
+    {
+      "id": "V48",
+      "fecha": "2026-12-18",
+      "etapa": "V47–V48",
+      "tema": "Cantos de Thomson y clave de diez glifos",
+      "avance": "Dos contrastes de tres sílabas dieron p de 0,11329 y 0,24638. La segmentación cambió con la transcripción.",
+      "decision_de_etapa": "Archivar esta clave. Una nueva prueba requiere un criterio de separación externo.",
+      "fuentes": [
+        "Rongorongo_engine_v48.zip"
+      ]
+    },
+    {
+      "id": "V49",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "Apareció una señal de orden en componentes ligados. Su alcance quedó limitado a ese formato.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v49.zip"
+      ]
+    },
+    {
+      "id": "V50",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "El inventario incorpora un atlas de apoyo al análisis gráfico.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v50.zip",
+        "Rongorongo_v50_atlas.png"
+      ]
+    },
+    {
+      "id": "V51",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "Solo hay un balance conjunto para V49–V60. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v51.zip"
+      ]
+    },
+    {
+      "id": "V52",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "Los modelos de relación y acción no mejoraron la predicción del signo siguiente. El orden observado pertenecía a una familia.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v52_README.md"
+      ]
+    },
+    {
+      "id": "V53",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "Solo hay un balance conjunto para V49–V60. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v53.zip"
+      ]
+    },
+    {
+      "id": "V54",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "Al comparar 022 unido o separado se compartieron tres contextos frente a 2,4916 esperados en 10.000 permutaciones. El contraste dio p de 0,49165.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v54_README.md"
+      ]
+    },
+    {
+      "id": "V55",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "La auditoría agrupó este resultado con V54 como evidencia de colocación gráfica.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v55.zip"
+      ]
+    },
+    {
+      "id": "V56",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "V56 y V57 aportaron evidencia conjunta sobre el orden de las ligaduras.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v56.zip"
+      ]
+    },
+    {
+      "id": "V57",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "El balance conjunto de V56 y V57 limitó el resultado a los componentes unidos. No se extendió a los separados.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v57.zip"
+      ]
+    },
+    {
+      "id": "V58",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "La prueba de concentración temática no apoyó una asignación de tema.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v58.zip"
+      ]
+    },
+    {
+      "id": "V59",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "La auditoría calificó de tentativas las identificaciones materiales del tramo V59–V60.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v59.zip"
+      ]
+    },
+    {
+      "id": "V60",
+      "fecha": "2026-12-18",
+      "etapa": "V49–V60",
+      "tema": "Ligaduras, espaciado, separadores y objetos cortos",
+      "avance": "El cotejo de manuscritos del tramo V59–V60 quedó incompleto.",
+      "decision_de_etapa": "Conservar la forma y la colocación de los componentes. V52 y V54 cuentan con informes en el inventario.",
+      "fuentes": [
+        "Rongorongo_engine_v60.zip"
+      ]
+    },
+    {
+      "id": "V61",
+      "fecha": null,
+      "etapa": "V61–V65",
+      "tema": "Recalibración y concordancia entre índices",
+      "avance": "La auditoría menciona una imagen. No se pudo identificar el archivo individual. No se atribuye un resultado.",
+      "decision_de_etapa": "Consultar la revisión posterior de 006. La auditoría menciona una imagen para V61. Su archivo no está identificado por nombre en este inventario.",
+      "fuentes": []
+    },
+    {
+      "id": "V62",
+      "fecha": "2026-12-19",
+      "etapa": "V61–V65",
+      "tema": "Recalibración y concordancia entre índices",
+      "avance": "Se propuso un inventario de ligaduras que se revisaría en V63.",
+      "decision_de_etapa": "Consultar la revisión posterior de 006. La auditoría menciona una imagen para V61. Su archivo no está identificado por nombre en este inventario.",
+      "fuentes": [
+        "Rongorongo_v62.zip"
+      ]
+    },
+    {
+      "id": "V63",
+      "fecha": "2026-12-19",
+      "etapa": "V61–V65",
+      "tema": "Recalibración y concordancia entre índices",
+      "avance": "Se retiraron seis ligaduras de V62. Las equivalencias dependen de la edición utilizada.",
+      "decision_de_etapa": "Consultar la revisión posterior de 006. La auditoría menciona una imagen para V61. Su archivo no está identificado por nombre en este inventario.",
+      "fuentes": [
+        "Rongorongo_v63.zip"
+      ]
+    },
+    {
+      "id": "V64",
+      "fecha": "2026-12-19",
+      "etapa": "V61–V65",
+      "tema": "Recalibración y concordancia entre índices",
+      "avance": "La mejora sobre el modelo de frecuencias fue del 1,14 % y alcanzó 19,1 % en el control sintético.",
+      "decision_de_etapa": "Consultar la revisión posterior de 006. La auditoría menciona una imagen para V61. Su archivo no está identificado por nombre en este inventario.",
+      "fuentes": [
+        "Rongorongo_v64.zip"
+      ]
+    },
+    {
+      "id": "V65",
+      "fecha": "2026-12-19",
+      "etapa": "V61–V65",
+      "tema": "Recalibración y concordancia entre índices",
+      "avance": "La concordancia de 11.003 posiciones registró 3.140 discrepancias y 446 lagunas. Consultar R007 antes de usar ese índice.",
+      "decision_de_etapa": "Consultar la revisión posterior de 006. La auditoría menciona una imagen para V61. Su archivo no está identificado por nombre en este inventario.",
+      "fuentes": [
+        "Rongorongo_v65.zip"
+      ]
+    },
+    {
+      "id": "V66",
+      "fecha": "2026-12-19",
+      "etapa": "V66–V73",
+      "tema": "Bastón, Honolulu, 076 y fórmulas de autoridad",
+      "avance": "La prueba entre unidades del Bastón no mostró el rendimiento predictivo buscado.",
+      "decision_de_etapa": "Tratar el 5/5 como pista para otra muestra. Una posición recurrente admite varias funciones.",
+      "fuentes": [
+        "Rongorongo_v66.zip"
+      ]
+    },
+    {
+      "id": "V67",
+      "fecha": "2026-12-19",
+      "etapa": "V66–V73",
+      "tema": "Bastón, Honolulu, 076 y fórmulas de autoridad",
+      "avance": "La segmentación no se transfirió entre codificaciones.",
+      "decision_de_etapa": "Tratar el 5/5 como pista para otra muestra. Una posición recurrente admite varias funciones.",
+      "fuentes": [
+        "Rongorongo_v67.zip"
+      ]
+    },
+    {
+      "id": "V68",
+      "fecha": "2026-12-19",
+      "etapa": "V66–V73",
+      "tema": "Bastón, Honolulu, 076 y fórmulas de autoridad",
+      "avance": "V68 y V69 documentaron posiciones y fórmulas. La auditoría las evaluó en conjunto.",
+      "decision_de_etapa": "Tratar el 5/5 como pista para otra muestra. Una posición recurrente admite varias funciones.",
+      "fuentes": [
+        "Rongorongo_v68.zip"
+      ]
+    },
+    {
+      "id": "V69",
+      "fecha": "2026-12-19",
+      "etapa": "V66–V73",
+      "tema": "Bastón, Honolulu, 076 y fórmulas de autoridad",
+      "avance": "El balance compartido con V68 mantuvo sin asignar el valor de las fórmulas.",
+      "decision_de_etapa": "Tratar el 5/5 como pista para otra muestra. Una posición recurrente admite varias funciones.",
+      "fuentes": [
+        "Rongorongo_v69.zip"
+      ]
+    },
+    {
+      "id": "V70",
+      "fecha": "2026-12-19",
+      "etapa": "V66–V73",
+      "tema": "Bastón, Honolulu, 076 y fórmulas de autoridad",
+      "avance": "077–034 precedió a 522 o 004–522 en 5/5 ejemplos elegidos tras explorar. Se requiere otra muestra.",
+      "decision_de_etapa": "Tratar el 5/5 como pista para otra muestra. Una posición recurrente admite varias funciones.",
+      "fuentes": [
+        "Rongorongo_v70.zip"
+      ]
+    },
+    {
+      "id": "V71",
+      "fecha": "2026-12-19",
+      "etapa": "V66–V73",
+      "tema": "Bastón, Honolulu, 076 y fórmulas de autoridad",
+      "avance": "La interpretación general de 004 como separador no fue estable.",
+      "decision_de_etapa": "Tratar el 5/5 como pista para otra muestra. Una posición recurrente admite varias funciones.",
+      "fuentes": [
+        "Rongorongo_v71.zip"
+      ]
+    },
+    {
+      "id": "V72",
+      "fecha": "2026-12-19",
+      "etapa": "V66–V73",
+      "tema": "Bastón, Honolulu, 076 y fórmulas de autoridad",
+      "avance": "Solo hay un balance conjunto para V66–V73. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "Tratar el 5/5 como pista para otra muestra. Una posición recurrente admite varias funciones.",
+      "fuentes": [
+        "Rongorongo_v72.zip"
+      ]
+    },
+    {
+      "id": "V73",
+      "fecha": "2026-12-19",
+      "etapa": "V66–V73",
+      "tema": "Bastón, Honolulu, 076 y fórmulas de autoridad",
+      "avance": "El análisis incorporó familias de compuestos. Las regularidades no bastaron para asignar glosas.",
+      "decision_de_etapa": "Tratar el 5/5 como pista para otra muestra. Una posición recurrente admite varias funciones.",
+      "fuentes": [
+        "Rongorongo_v73.zip"
+      ]
+    },
+    {
+      "id": "V74",
+      "fecha": "2026-12-19",
+      "etapa": "V74–V75",
+      "tema": "Calibración con una escritura conocida",
+      "avance": "Se calibró el método con una sustitución simulada en escritura conocida.",
+      "decision_de_etapa": "Para obtener una lectura hace falta un testimonio independiente que asocie una palabra a una posición concreta.",
+      "fuentes": [
+        "Rongorongo_v74.zip"
+      ]
+    },
+    {
+      "id": "V75",
+      "fecha": "2026-12-19",
+      "etapa": "V74–V75",
+      "tema": "Calibración con una escritura conocida",
+      "avance": "La revisión de procedencia no admitió nuevas anclas léxicas.",
+      "decision_de_etapa": "Para obtener una lectura hace falta un testimonio independiente que asocie una palabra a una posición concreta.",
+      "fuentes": [
+        "Rongorongo_v75.zip"
+      ]
+    },
+    {
+      "id": "V76",
+      "fecha": "2026-12-19",
+      "etapa": "V76–V78",
+      "tema": "Marama, predicción histórica y pares de sustitución",
+      "avance": "La comparación lunar con Metoro aportó coincidencias y contraejemplos.",
+      "decision_de_etapa": "No usar esas equivalencias como punto de partida de un diccionario.",
+      "fuentes": [
+        "Rongorongo_v76.zip"
+      ]
+    },
+    {
+      "id": "V77",
+      "fecha": "2026-12-19",
+      "etapa": "V76–V78",
+      "tema": "Marama, predicción histórica y pares de sustitución",
+      "avance": "La predicción de marama acertó 5/6, igual que la referencia.",
+      "decision_de_etapa": "No usar esas equivalencias como punto de partida de un diccionario.",
+      "fuentes": [
+        "Rongorongo_v77.zip"
+      ]
+    },
+    {
+      "id": "V78",
+      "fecha": "2026-12-19",
+      "etapa": "V76–V78",
+      "tema": "Marama, predicción histórica y pares de sustitución",
+      "avance": "Ninguno de los 13 pares de V63 se confirmó literalmente en V24.",
+      "decision_de_etapa": "No usar esas equivalencias como punto de partida de un diccionario.",
+      "fuentes": [
+        "Rongorongo_v78.zip"
+      ]
+    },
+    {
+      "id": "V79",
+      "fecha": "2026-12-19",
+      "etapa": "V79–V82",
+      "tema": "Modelos generativos y fuentes manuscritas",
+      "avance": "Los modelos generativos conservaron la pérdida al cambiar los nombres de sus estados. El significado seguía indeterminado.",
+      "decision_de_etapa": "Conservar las etiquetas como índice de búsqueda. Verificar cada página y su procedencia antes de citarla como lectura.",
+      "fuentes": [
+        "Rongorongo_v79.zip"
+      ]
+    },
+    {
+      "id": "V80",
+      "fecha": "2026-12-19",
+      "etapa": "V79–V82",
+      "tema": "Modelos generativos y fuentes manuscritas",
+      "avance": "El algoritmo distinguió los generadores diseñados en 18/18 simulaciones. El resultado se limita a la calibración.",
+      "decision_de_etapa": "Conservar las etiquetas como índice de búsqueda. Verificar cada página y su procedencia antes de citarla como lectura.",
+      "fuentes": [
+        "Rongorongo_v80.zip"
+      ]
+    },
+    {
+      "id": "V81",
+      "fecha": "2026-12-19",
+      "etapa": "V79–V82",
+      "tema": "Modelos generativos y fuentes manuscritas",
+      "avance": "La revisión de evidencia escrita externa no admitió ninguna correspondencia léxica.",
+      "decision_de_etapa": "Conservar las etiquetas como índice de búsqueda. Verificar cada página y su procedencia antes de citarla como lectura.",
+      "fuentes": [
+        "Rongorongo_v81.zip"
+      ]
+    },
+    {
+      "id": "V82",
+      "fecha": "2026-12-19",
+      "etapa": "V79–V82",
+      "tema": "Modelos generativos y fuentes manuscritas",
+      "avance": "Se identificaron 49 etiquetas de descripción automática, seis truncadas. Se retiró su condición de transcripción directa.",
+      "decision_de_etapa": "Conservar las etiquetas como índice de búsqueda. Verificar cada página y su procedencia antes de citarla como lectura.",
+      "fuentes": [
+        "Rongorongo_v82.zip"
+      ]
+    },
+    {
+      "id": "V83",
+      "fecha": "2026-12-19",
+      "etapa": "V83–V85",
+      "tema": "Dirección de lectura y vocabulario",
+      "avance": "La auditoría agrupa V83–V85 en el estudio de posición, orientación y vocabulario de las recitaciones.",
+      "decision_de_etapa": "Las pruebas posteriores con C y E pueden medir estabilidad, pero esas tablillas ya influyeron en la selección.",
+      "fuentes": [
+        "Rongorongo_v83.zip"
+      ]
+    },
+    {
+      "id": "V84",
+      "fecha": "2026-12-19",
+      "etapa": "V83–V85",
+      "tema": "Dirección de lectura y vocabulario",
+      "avance": "Solo hay un balance conjunto para V83–V85. Queda por aislar el cambio de esta versión.",
+      "decision_de_etapa": "Las pruebas posteriores con C y E pueden medir estabilidad, pero esas tablillas ya influyeron en la selección.",
+      "fuentes": [
+        "Rongorongo_v84.zip"
+      ]
+    },
+    {
+      "id": "V85",
+      "fecha": "2026-12-19",
+      "etapa": "V83–V85",
+      "tema": "Dirección de lectura y vocabulario",
+      "avance": "Con 108 etiquetas, la pérdida fue 0,08450 frente a 0,09481 del modelo oral. C y E intervinieron en la selección de 29 candidatos.",
+      "decision_de_etapa": "Las pruebas posteriores con C y E pueden medir estabilidad, pero esas tablillas ya influyeron en la selección.",
+      "fuentes": [
+        "Rongorongo_v85.zip"
+      ]
+    },
+    {
+      "id": "V86",
+      "fecha": "2026-12-19",
+      "etapa": "V86–V87",
+      "tema": "Lectura frente a descripción y roles gramaticales",
+      "avance": "El contexto ordenado añadió una mejora relativa de 0,055 % en el metaanálisis. No se validó una traducción de H/Q.",
+      "decision_de_etapa": "Mantener abiertas la descripción visual y la recitación de memoria.",
+      "fuentes": [
+        "Rongorongo_v86.zip"
+      ]
+    },
+    {
+      "id": "V87",
+      "fecha": "2026-12-19",
+      "etapa": "V86–V87",
+      "tema": "Lectura frente a descripción y roles gramaticales",
+      "avance": "El modelo gramatical quedó por debajo del léxico directo. No se validaron roles ni frases en esa prueba.",
+      "decision_de_etapa": "Mantener abiertas la descripción visual y la recitación de memoria.",
+      "fuentes": [
+        "Rongorongo_v87.zip"
+      ]
+    },
+    {
+      "id": "V88",
+      "fecha": "2026-12-19",
+      "etapa": "V88–V90",
+      "tema": "Dirección de las uniones y posición",
+      "avance": "Se aprendieron convenciones de agrupación. El efecto no justifica una dirección gramatical general.",
+      "decision_de_etapa": "Retirar la regla general de prefijo o sufijo. Mantener disponibles ambas agrupaciones.",
+      "fuentes": [
+        "Rongorongo_v88.zip"
+      ]
+    },
+    {
+      "id": "V89",
+      "fecha": "2026-12-19",
+      "etapa": "V88–V90",
+      "tema": "Dirección de las uniones y posición",
+      "avance": "El sentido del efecto cambió según la notación CEIPP. Se retiró la regla general de prefijo y sufijo.",
+      "decision_de_etapa": "Retirar la regla general de prefijo o sufijo. Mantener disponibles ambas agrupaciones.",
+      "fuentes": [
+        "Rongorongo_v89.zip"
+      ]
+    },
+    {
+      "id": "V90",
+      "fecha": "2026-12-19",
+      "etapa": "V88–V90",
+      "tema": "Dirección de las uniones y posición",
+      "avance": "Sobre 505 casos la mejora global fue 0,095 % con intervalo que incluía cero. La auditoría reprodujo dos cálculos de esta versión.",
+      "decision_de_etapa": "Retirar la regla general de prefijo o sufijo. Mantener disponibles ambas agrupaciones.",
+      "fuentes": [
+        "Rongorongo_v90.zip"
+      ]
+    }
+  ],
+  "hitos": [
+    {
+      "id": "R001",
+      "fecha": "2026-12-19",
+      "tema": "Auditoría",
+      "pregunta": "Qué aportaron las 90 versiones",
+      "estado": "Base",
+      "hallazgo": "La auditoría reprodujo dos cálculos de V90. El metaanálisis encontró mejor predicción de las palabras de Metoro en V85, con una reducción de pérdida de 10,873 % frente al control oral. El contexto ordenado apenas añadió 0,055 % en V86.",
+      "decision": "La auditoría tenía V10–V90. Este registro localizó además V1–V9. Son iteraciones relacionadas y sus porcentajes miden tareas distintas.",
+      "fuentes": [
+        "Auditoria_Rongorongo_V1-V90.md",
+        "Auditoria_Rongorongo_V1-V90.zip",
+        "Rongorongo_metaanalisis.md"
+      ]
+    },
+    {
+      "id": "R002",
+      "fecha": "2026-12-19",
+      "tema": "Otras fuentes",
+      "pregunta": "Correcciones de escribas, Tomenika y duplicación",
+      "estado": "Exploratorio",
+      "hallazgo": "El registro del 19 de diciembre consigna cuatro posibles omisiones en Mamari, la pista de 041 en la fórmula lunar y una equivalencia local 133/067. Se archivaron pruebas de correcciones y duplicación.",
+      "decision": "La existencia de otra voz histórica no basta para disponer de un texto bilingüe. Los ZIP se registran por su nombre y no se reejecutaron.",
+      "fuentes": [
+        "Rongorongo_evidencia_independiente.zip",
+        "Rongorongo_prueba_correcciones.zip",
+        "Rongorongo_duplicacion.zip"
+      ]
+    },
+    {
+      "id": "R003",
+      "fecha": "2026-12-19",
+      "tema": "Moko",
+      "pregunta": "760 y moko fuera de Mamari",
+      "estado": "Metoro",
+      "hallazgo": "Se retiraron las 28 líneas de Mamari para comparar las otras 55. Moko fue la candidata más fuerte para 760. La relación tenía antecedentes publicados.",
+      "decision": "El término adicional tagata en «hombre lagarto» no se recupera automáticamente.",
+      "fuentes": [
+        "Rongorongo_Moko.md",
+        "rongorongo_83.js"
+      ]
+    },
+    {
+      "id": "R004",
+      "fecha": "2026-12-19",
+      "tema": "Transferencia",
+      "pregunta": "Elegir una recitación entre alternativas",
+      "estado": "Metoro",
+      "hallazgo": "Al excluir cada tablilla por turno se eligió la recitación correcta en 81 de 83 líneas. A dio 16/16, B 22/22, C 27/28 y E 16/17. Con solo palabras funcionales se acertó en 14/83.",
+      "decision": "La tarea ofrecía los recitados posibles de la tablilla evaluada. Evitar presentar el resultado como porcentaje de traducción.",
+      "fuentes": [
+        "Rongorongo_transferencia.md",
+        "rongorongo_transferencia.js"
+      ]
+    },
+    {
+      "id": "R005",
+      "fecha": "2026-12-19",
+      "tema": "Generación",
+      "pregunta": "Predecir siete segmentos sin alternativas",
+      "estado": "Metoro",
+      "hallazgo": "En 172 ventanas, tres recuperaron una palabra por segmento en orden. Ninguna reprodujo las siete expresiones completas. Al contrastar 42 cadenas con 46 secciones de cantos hubo cero coincidencias completas.",
+      "decision": "La longitud siete se destacó después de explorar varias. En Er2 ya aparecía koti para 016 y en la lista de candidatos figuraba kotia para 017.",
+      "fuentes": [
+        "Rongorongo_transferencia.md"
+      ]
+    },
+    {
+      "id": "R006",
+      "fecha": "2026-12-19",
+      "tema": "Mamari",
+      "pregunta": "Noches lunares y signos 040 y 074",
+      "estado": "Exploratorio",
+      "hallazgo": "Ca7 permite situar Maharu y Hua si se acepta el límite de seis Kokore. Ca8 admite otras correspondencias por posición. La propuesta tenía antecedentes bibliográficos.",
+      "decision": "Distinguir la noche que ocuparía un lugar de la palabra efectivamente escrita allí.",
+      "fuentes": [
+        "Mamari_contrastes.md",
+        "mamari_contrastes.js"
+      ]
+    },
+    {
+      "id": "R007",
+      "fecha": "2026-12-19",
+      "tema": "Corpus 006",
+      "pregunta": "Límites entre componentes",
+      "estado": "Corrección",
+      "hallazgo": "La revisión de 24 objetos detectó un desfase. El índice pasó de 11.003 a 11.008 grupos, con 14.977 componentes y cambios en 6.771 límites. Quedaron 284 límites finales sin información suficiente.",
+      "decision": "Usar el índice corregido. Se retiró la propuesta de 006.670 y se revisaron las direcciones de 003, 009 y 010. La función única de 006 no se demostró.",
+      "fuentes": [
+        "Revision_006.md",
+        "corpus_006_corregido.jsonl",
+        "motor_006.js"
+      ]
+    },
+    {
+      "id": "R008",
+      "fecha": "2026-12-20",
+      "tema": "HPQ",
+      "pregunta": "Variación de 006 en tres copias",
+      "estado": "Estructura",
+      "hallazgo": "Una secuencia de P agrega marcas ausentes en las otras piezas. P y Q permiten proponer 700 en una laguna de H, sin agregarle 006.",
+      "decision": "Registrar la restitución entre corchetes. La posición en el índice no corresponde al número de incisión física.",
+      "fuentes": [
+        "HPQ_informe.html",
+        "HPQ_006.js"
+      ]
+    },
+    {
+      "id": "R009",
+      "fecha": "2026-12-20",
+      "tema": "Ia14",
+      "pregunta": "¿Se puede restituir 009?",
+      "estado": "Corrección",
+      "hallazgo": "La secuencia numérica sugería 009. La disposición de los signos debilitó la propuesta.",
+      "decision": "El hueco conserva 000. La inspección física tendría prioridad.",
+      "fuentes": [
+        "Contraste_Ia14.html",
+        "Contraste_Ia14.js"
+      ]
+    },
+    {
+      "id": "R010",
+      "fecha": "2026-12-20",
+      "tema": "I6",
+      "pregunta": "Una predicción de 076 en el Bastón",
+      "estado": "Estructura",
+      "hallazgo": "Después de un separador, si el grupo siguiente tiene dos componentes unidos, el segundo es 076 en 67 de 67 casos legibles de la concordancia analizada.",
+      "decision": "607.[076] sigue siendo una propuesta de restitución. Falta identificar el trazo y descartar que el criterio de clasificación induzca el resultado.",
+      "fuentes": [
+        "Baston_I6.html",
+        "Baston_I6.js"
+      ]
+    },
+    {
+      "id": "R011",
+      "fecha": "2026-12-20",
+      "tema": "Orden",
+      "pregunta": "Orden de los dos grupos posteriores a 076",
+      "estado": "Estructura",
+      "hallazgo": "Las posiciones Y y Z tienen preferencias distintas en el Bastón. El modelo recupera parte del orden en líneas reservadas. Pierde rendimiento al pasar a Honolulu y G.",
+      "decision": "Usar como modelo local del Bastón.",
+      "fuentes": [
+        "Orden_076.html",
+        "Orden_076.js"
+      ]
+    },
+    {
+      "id": "R012",
+      "fecha": "2026-12-20",
+      "tema": "Pectorales",
+      "pregunta": "El pectoral L y los bloques del Bastón",
+      "estado": "Exploratorio",
+      "hallazgo": "En la posición intermedia del segundo tramo, 071, 011 y 020.010 explican 30 de 32 coincidencias.",
+      "decision": "No se obtuvo una cadena completa que permita identificar a una persona.",
+      "fuentes": [
+        "Pectorales_076.html",
+        "Pectorales_076.js"
+      ]
+    },
+    {
+      "id": "R013",
+      "fecha": "2026-12-20",
+      "tema": "Enlace",
+      "pregunta": "053.076 seguido de 020.010",
+      "estado": "Estructura",
+      "hallazgo": "I12 e I14 comparten el inicio. El tercer grupo pasa de 019 a 050 y el siguiente grupo con 076 también cambia.",
+      "decision": "El inicio sirve para localizar un patrón. El final queda abierto.",
+      "fuentes": [
+        "Enlace_076.html",
+        "Enlace_076.js"
+      ]
+    },
+    {
+      "id": "R014",
+      "fecha": "2026-12-20",
+      "tema": "Fase",
+      "pregunta": "Predicción de marcas sin observarlas",
+      "estado": "Estructura",
+      "hallazgo": "El orden de los demás signos permite ubicar parte de las marcas. El rendimiento se concentra en intervalos regulares de tres posiciones.",
+      "decision": "Las 23 decisiones consecutivas de I14 se destacaron después de ver los resultados.",
+      "fuentes": [
+        "Fase_Rongorongo.html",
+        "Fase_Rongorongo.js"
+      ]
+    },
+    {
+      "id": "R015",
+      "fecha": "2026-12-20",
+      "tema": "Intervalos",
+      "pregunta": "Los 92 intervalos del Bastón",
+      "estado": "Exploratorio",
+      "hallazgo": "En algunos tramos se repite una estructura y en otros cambia la presencia de 076. Hay pares comparables en I6/I12 e I8/I9.",
+      "decision": "No se demostró ninguna omisión. Una unidad podría participar en dos expresiones.",
+      "fuentes": [
+        "Intervalos_092.html",
+        "Intervalos_092.js"
+      ]
+    },
+    {
+      "id": "R016",
+      "fecha": "2026-12-20",
+      "tema": "Variantes",
+      "pregunta": "021t frente a 021e en H/P/Q",
+      "estado": "Estructura",
+      "hallazgo": "021t puede carecer de contraparte en otra copia. En tres lugares comparables, 021e tiene un signo enfrente.",
+      "decision": "Conservar las letras del catálogo al formular predicciones. El contraste es pequeño.",
+      "fuentes": [
+        "Variantes_021.html",
+        "Variantes_021.js"
+      ]
+    },
+    {
+      "id": "R017",
+      "fecha": "2026-12-20",
+      "tema": "Restitución",
+      "pregunta": "Pasajes Qv6, Qv7 y Hr6",
+      "estado": "Estructura",
+      "hallazgo": "Qv6 admite 522 por H y P y por la edición de Barthel. En Qv7 se propuso 381–755–381. Para Hr6 solo hay una continuación tentativa.",
+      "decision": "Separar una lectura publicada recuperada de una reconstrucción inédita y de un tramo con una sola fuente.",
+      "fuentes": [
+        "Pasajes_HPQ.html",
+        "Pasajes_HPQ.js"
+      ]
+    },
+    {
+      "id": "R018",
+      "fecha": "2026-12-20",
+      "tema": "Qv9",
+      "pregunta": "Extremo dañado de Q",
+      "estado": "Exploratorio",
+      "hallazgo": "La comparación con Hv6 y Pv8 deja como candidatos 144 y 670 junto al 008 visible. El cierre está incompleto.",
+      "decision": "Qv9 no permite confirmar el cierre de la serie de 053. Conservar las lagunas.",
+      "fuentes": [
+        "Cierre_Qv9.html",
+        "Cierre_Qv9.js"
+      ]
+    },
+    {
+      "id": "R019",
+      "fecha": "2026-12-22",
+      "tema": "Serie 144",
+      "pregunta": "Dos marcos y cuatro posiciones interiores",
+      "estado": "Estructura",
+      "hallazgo": "La fórmula corta aparece tanto al comienzo como al final en H y P. Entre ambas hay cuatro fórmulas largas.",
+      "decision": "Descartar que la forma corta sea exclusiva del cierre en este tramo.",
+      "fuentes": [
+        "Serie_144.html",
+        "Serie_144.js"
+      ]
+    },
+    {
+      "id": "R020",
+      "fecha": "2026-12-22",
+      "tema": "Entradas",
+      "pregunta": "Orden de los cuatro pasajes",
+      "estado": "Estructura",
+      "hallazgo": "El lugar y la distancia de las repeticiones internas permiten volver a emparejar las entradas de H y P.",
+      "decision": "Se recuperó la correspondencia entre pasajes. Sus referentes permanecen desconocidos.",
+      "fuentes": [
+        "Cuatro_entradas_144.html",
+        "Cuatro_entradas_144.js"
+      ]
+    },
+    {
+      "id": "R021",
+      "fecha": "2026-12-22",
+      "tema": "144 y 059",
+      "pregunta": "La pista de haú",
+      "estado": "Exploratorio",
+      "hallazgo": "Dos pasajes de H ocupan posiciones que en B corresponden a 059. El recitado de Metoro permite explorar haú.",
+      "decision": "En estos casos el 144 digital corresponde al 59f de Barthel. Ni el número ni la semejanza de posición constituyen una lectura universal.",
+      "fuentes": [
+        "Rongorongo_144_y_hau.html",
+        "Contraste_144_059.js"
+      ]
+    },
+    {
+      "id": "R022",
+      "fecha": "2026-12-22",
+      "tema": "Conteo",
+      "pregunta": "Dos y tres repeticiones en Mamari",
+      "estado": "Estructura",
+      "hallazgo": "Seis inicios con dos o tres dan un recuento concordante tras cotejar la omisión inicial de Ca8 en D1. Se revisaron 040 con marama y 005 con hau tea.",
+      "decision": "El número de elementos pronunciados puede conservarse aunque varios signos compartan un segmento oral.",
+      "fuentes": [
+        "Conteo_y_lectura_144.html",
+        "Prueba_144_Tahua.js"
+      ]
+    },
+    {
+      "id": "R023",
+      "fecha": "2026-12-22",
+      "tema": "HPQ 3–4–2",
+      "pregunta": "Una serie dentro de la tercera entrada",
+      "estado": "Estructura",
+      "hallazgo": "En las copias relacionadas, un motivo se repite tres veces, otro ocupa cuatro posiciones y el primero vuelve en dos combinaciones. La cantidad de peces por sarta varía según la copia.",
+      "decision": "Conservar el patrón. El paralelo parcial de Gv1 no identifica los objetos enumerados.",
+      "fuentes": [
+        "Las_cuatro_entradas_HPQ.html",
+        "Prueba_HPQ_342.js"
+      ]
+    },
+    {
+      "id": "R024",
+      "fecha": "2026-12-22",
+      "tema": "209",
+      "pregunta": "Figura entre dos animales iguales",
+      "estado": "Sin respaldo",
+      "hallazgo": "De 31 contextos simétricos, 6 tienen 209. Al retirar las series conocidas quedan 0 de 24 con 209 en el centro.",
+      "decision": "Descartar el uso como conector animal universal. El sentido local sigue abierto.",
+      "fuentes": [
+        "Rongorongo_209.html",
+        "Prueba_209.js"
+      ]
+    },
+    {
+      "id": "R025",
+      "fecha": "2026-12-22",
+      "tema": "Anatomía",
+      "pregunta": "208, 209, 308, 309 y 349",
+      "estado": "Exploratorio",
+      "hallazgo": "En dos pasajes el torso conserva su forma y las cabezas varían. El predictor acertó 4/13 en D1 y 3/13 en D2. La opción constante acertó 9/13 y 10/13.",
+      "decision": "Separar los rasgos dibujados de la función lingüística. No dar por resuelta la diferencia de cabeza.",
+      "fuentes": [
+        "Anatomia_Rongorongo.html",
+        "Prueba_anatomia.js"
+      ]
+    },
+    {
+      "id": "R026",
+      "fecha": "2026-12-22",
+      "tema": "Composición",
+      "pregunta": "209.209 frente a cadenas de 200",
+      "estado": "Estructura",
+      "hallazgo": "I12 presenta tres cabezas y dos espacios cerrados. Las once cadenas de 200 en D1 no producen el mismo efecto. En Ra1 los calcos muestran tres figuras donde D1 daba cuatro componentes.",
+      "decision": "La cantidad de códigos no determina por sí sola el número de individuos representados.",
+      "fuentes": [
+        "Composicion_rongorongo.html",
+        "Prueba_composicion.js"
+      ]
+    },
+    {
+      "id": "R027",
+      "fecha": "2026-12-22",
+      "tema": "Tuhuga",
+      "pregunta": "Ca13 y los tres objetos",
+      "estado": "Exploratorio",
+      "hallazgo": "La recitación diferencia dos series. Fuera de Ca13 hay una pista para 046 y pu en determinados entornos.",
+      "decision": "La posición anterior al grupo humano no basta para identificar nombres.",
+      "fuentes": [
+        "Tres_Tuhuga.html",
+        "Prueba_Tuhuga.js"
+      ]
+    },
+    {
+      "id": "R028",
+      "fecha": "2026-12-22",
+      "tema": "Círculos",
+      "pregunta": "Marcas interiores de Mamari",
+      "estado": "Exploratorio",
+      "hallazgo": "Se pudo comparar el papel del signo completo en una repetición. Las marcas interiores no dieron una lectura separada verificable.",
+      "decision": "Conservar sin resolver las alternativas de perforación, cantidad o rasgo gráfico.",
+      "fuentes": [
+        "Circulos_Mamari.html",
+        "Prueba_circulos.js"
+      ]
+    },
+    {
+      "id": "R029",
+      "fecha": "2026-12-22",
+      "tema": "047 y 048",
+      "pregunta": "¿El vecino permite distinguir montaña y pulpo?",
+      "estado": "Sin respaldo",
+      "hallazgo": "Las palabras del recitado no quedan discriminadas de manera fiable al pasar a otra tablilla.",
+      "decision": "No trasladar una glosa elegida en Tahua a todas las piezas.",
+      "fuentes": [
+        "Vecinos_047_048.html",
+        "Prueba_vecinos.js"
+      ]
+    },
+    {
+      "id": "R030",
+      "fecha": "2026-12-22",
+      "tema": "Aa7",
+      "pregunta": "Dos series de seis grupos",
+      "estado": "Metoro",
+      "hallazgo": "Los dos cierres comparten la sucesión tierra y cielo. La asociación con ragi se concentra en 009.",
+      "decision": "Las dos formulaciones orales cambian. Aislar 005 requiere evidencia adicional.",
+      "fuentes": [
+        "Seis_grupos_Aa7.html",
+        "Prueba_seis_grupos.js"
+      ]
+    },
+    {
+      "id": "R031",
+      "fecha": "2026-12-22",
+      "tema": "005 y 009",
+      "pregunta": "El componente integrado en 009a",
+      "estado": "Corrección",
+      "hallazgo": "Al eliminar la letra de variante se produjo una aparente omisión en Ab1. El calco conserva un trazo interno. La asociación con ragi persiste sin exigir una segunda palabra.",
+      "decision": "Mantener 009a y su disposición. La función específica de 005 queda abierta.",
+      "fuentes": [
+        "Funcion_005.html",
+        "Funcion_005.js"
+      ]
+    },
+    {
+      "id": "R032",
+      "fecha": "2026-12-22",
+      "tema": "080 y 004",
+      "pregunta": "Fórmula de apertura o cierre en Aa7",
+      "estado": "Estructura",
+      "hallazgo": "La combinación delimita entradas variables y 080 se relaciona con estrellas. La regla local de Aa7 pierde fuerza fuera del pasaje.",
+      "decision": "Queda abierta la contribución de 004.",
+      "fuentes": [
+        "Formula_080.html",
+        "Formula_080.js"
+      ]
+    },
+    {
+      "id": "R033",
+      "fecha": "2026-12-22",
+      "tema": "Partícula 076",
+      "pregunta": "Hipótesis ko y serie X–076–200–X",
+      "estado": "Sin respaldo",
+      "hallazgo": "Gv6 ofrece tres repeticiones. Fuera de ese pasaje ninguno de los cuatro casos legibles del Bastón repite X. Gv5 tampoco cumple la regla.",
+      "decision": "No asumir una lectura de 076 como ko ni usarla para convertir bloques en genealogías.",
+      "fuentes": [
+        "Particula_076.html",
+        "Particula_076.js"
+      ]
+    },
+    {
+      "id": "R034",
+      "fecha": "2026-12-22",
+      "tema": "Gramática",
+      "pregunta": "Palabras, partículas y recitación",
+      "estado": "Metoro",
+      "hallazgo": "En elección entre dos órdenes, las dos ediciones dan 60,6–60,9 % para palabras y 50,8–51,4 % para inicios gramaticales con la misma palabra. El azar aporta 50 %. Se compararon modelos logográfico, logosilábico y mnemotécnico.",
+      "decision": "La proporción de gramática escrita sigue sin determinar. Ya se estudiaron terminaciones, composición y orden. No volver a empezar por una búsqueda general de fonemas.",
+      "fuentes": [
+        "Gramatica_rongorongo.html",
+        "Gramatica_rongorongo.js"
+      ]
+    },
+    {
+      "id": "R035",
+      "fecha": "2026-12-22",
+      "tema": "Diccionario HPQ",
+      "pregunta": "Predicciones con 009 y 591",
+      "estado": "Exploratorio",
+      "hallazgo": "Se ensayaron asociaciones aprendidas del recitado y sustituciones entre H, P y Q. La posición compartida orienta la comparación de 009 y 591.",
+      "decision": "Mantener las palabras como candidatos para inspección. H, P y Q no aportan tres recitaciones independientes.",
+      "fuentes": [
+        "Diccionario_HPQ.html",
+        "Diccionario_HPQ.js"
+      ]
+    },
+    {
+      "id": "R036",
+      "fecha": "2026-12-22",
+      "tema": "093",
+      "pregunta": "Nuku en las series de Tahua",
+      "estado": "Metoro",
+      "hallazgo": "La posición respecto de los maro de Ab3 sostiene la comparación. En Ab5 la regla posicional falla en los tres casos examinados.",
+      "decision": "Registrar los fallos. 093 no permite por sí solo leer cualquier compuesto.",
+      "fuentes": [
+        "Funcion_093.html",
+        "Prueba_093.js"
+      ]
+    },
+    {
+      "id": "R037",
+      "fecha": "2026-12-22",
+      "tema": "003",
+      "pregunta": "Recuentos de maro y kihikihi",
+      "estado": "Metoro",
+      "hallazgo": "Las series estudiadas permiten anticipar parte del total combinado de ambas palabras. La ubicación del componente distingue ciertas listas.",
+      "decision": "El recuento conjunto no decide qué palabra escoger en cada posición.",
+      "fuentes": [
+        "Funcion_003.html",
+        "Prueba_003.js"
+      ]
+    },
+    {
+      "id": "R038",
+      "fecha": "2026-12-22",
+      "tema": "380.001",
+      "pregunta": "Kiore y henua en dos órdenes",
+      "estado": "Metoro",
+      "hallazgo": "En Ca3 las seis menciones tienen kiore antes de henua. En Ev3 las cinco invierten ese orden. Ev2 contiene ambos órdenes en una línea.",
+      "decision": "Evitar invertir automáticamente el interior de todos los compuestos.",
+      "fuentes": [
+        "Formula_380.html",
+        "Prueba_380.js"
+      ]
+    },
+    {
+      "id": "R039",
+      "fecha": "2026-12-22",
+      "tema": "022",
+      "pregunta": "Variante 022f y tapamea",
+      "estado": "Exploratorio",
+      "hallazgo": "Tras conservar las variantes se observó concentración de tapamea en una forma gráfica. Se dejaron aparte las cinco marcas de Ca3 que motivaron la prueba.",
+      "decision": "La relación se debilita al retirar Tahua.",
+      "fuentes": [
+        "Funcion_022.html",
+        "Prueba_022.js"
+      ]
+    },
+    {
+      "id": "R040",
+      "fecha": "2026-12-22",
+      "tema": "522",
+      "pregunta": "Ariki frente a la hipótesis de tapairu",
+      "estado": "Metoro",
+      "hallazgo": "La familia 522 conserva la pista ariki. La asociación de 022f con tapairu en S no quedó acreditada.",
+      "decision": "La palabra ariki en el recitado no identifica el nombre de un gobernante.",
+      "fuentes": [
+        "Paralelos_522.html",
+        "Prueba_522.js"
+      ]
+    },
+    {
+      "id": "R041",
+      "fecha": "2026-12-22",
+      "tema": "700",
+      "pregunta": "Pez o alimento en medio de una expresión",
+      "estado": "Metoro",
+      "hallazgo": "Dos entornos comparten las palabras vecinas. En el centro se menciona pescado en B y alimento en E.",
+      "decision": "Conservar el contexto. 700 no exige una traducción idéntica en todas las frases.",
+      "fuentes": [
+        "Ariki_700.html",
+        "Prueba_700.js"
+      ]
+    },
+    {
+      "id": "R042",
+      "fecha": "2026-12-22",
+      "tema": "Aves G/K",
+      "pregunta": "Cambio entre 600 y 400",
+      "estado": "Metoro",
+      "hallazgo": "El dibujo cambia en posiciones paralelas y ambos tipos evocan manu. No se pudo distinguir una especie con fiabilidad. Las cuatro fórmulas de ave con poporo se concentran en Bv6 y Bv12.",
+      "decision": "Comprobar por separado 032 en el compuesto y 034 en la lista del 19 de diciembre. No fusionar los dos códigos por compartir una etiqueta.",
+      "fuentes": [
+        "Aves_G_K.html",
+        "Prueba_400.js"
+      ]
+    },
+    {
+      "id": "R043",
+      "fecha": "2026-12-22",
+      "tema": "Mau y rei",
+      "pregunta": "¿Unir signos obliga a pronunciar mau?",
+      "estado": "Metoro",
+      "hallazgo": "La unión no predice un verbo único. El número de grupos con 007 iguala los segmentos con rei en 75/83 líneas, incluidas 43 sin ambos. Entre las líneas con 007 acierta 32/36.",
+      "decision": "Es un conteo por segmento. No mide el porcentaje de líneas traducidas.",
+      "fuentes": [
+        "Mau_y_Rei.html",
+        "Prueba_mau.js"
+      ]
+    },
+    {
+      "id": "R044",
+      "fecha": "2026-12-22",
+      "tema": "Rei",
+      "pregunta": "Qué cambia con el acompañante de 007",
+      "estado": "Metoro",
+      "hallazgo": "En 11 de 12 vecindades de ave, manu está del lado previsto. Al estudiar por separado todos los componentes internos evaluables, la palabra elegida acierta en 10 de 22.",
+      "decision": "El pectoral es una interpretación visual plausible. La equivalencia semántica universal sigue sin probarse.",
+      "fuentes": [
+        "Rei_y_sus_acompanantes.html",
+        "Rei_007.js"
+      ]
+    },
+    {
+      "id": "R045",
+      "fecha": "2026-12-22",
+      "tema": "Viento",
+      "pregunta": "Prueba fuera de Bv11",
+      "estado": "Metoro",
+      "hallazgo": "Con margen de dos segmentos, 053 y ua coinciden en 24/38 y 23/37 según edición. 052 y matagi dan 8/25. Para 001.052 el resultado es 0/8. El compuesto 010.053 da una coincidencia con ua en dos casos.",
+      "decision": "Mantener la distinción 052x. La regla que intentó recuperar 053 por frecuencia en 052–X–? falló en los cinco casos buscados.",
+      "fuentes": [
+        "Viento_lluvia_y_oleaje.html",
+        "Viento_lluvia.js"
+      ]
+    },
+    {
+      "id": "R046",
+      "fecha": "2026-12-22",
+      "tema": "Cierres",
+      "pregunta": "Er5, Hv6 y Pv8 tras tres grupos con 053",
+      "estado": "Pendiente",
+      "hallazgo": "Con un máximo de uno a cuatro grupos intermedios, solo esas líneas cumplen el criterio. Después viene 017 en E y H, y 016 en P. Er5 incluye otro 017 interior. En ±2 segmentos, 017 se asocia con kotia en 7/14, frente a 1,72 en el control. Para 016 y kotia, 0/6.",
+      "decision": "El control 0,80 corresponde a otra prueba de 5/11 sin E y con ±1. H y P comparten texto. La forma koti de Er2 se debe contrastar separadamente.",
+      "fuentes": [
+        "Viento_lluvia_y_oleaje.html",
+        "Viento_lluvia.js",
+        "Rongorongo_transferencia.md"
+      ]
+    }
+  ]
+}

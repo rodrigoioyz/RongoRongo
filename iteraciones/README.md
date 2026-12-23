@@ -1,0 +1,54 @@
+# Bitácora de investigación
+
+[Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
+
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 46 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 136 experimentos independientes.
+
+| Hito | Tema | Pregunta o contraste | Alcance |
+|---|---|---|---|
+| [R001](hitos.md#r001) | Auditoría | Qué aportaron las 90 versiones | Base |
+| [R002](hitos.md#r002) | Otras fuentes | Correcciones de escribas, Tomenika y duplicación | Exploratorio |
+| [R003](hitos.md#r003) | Moko | 760 y moko fuera de Mamari | Metoro |
+| [R004](hitos.md#r004) | Transferencia | Elegir una recitación entre alternativas | Metoro |
+| [R005](hitos.md#r005) | Generación | Predecir siete segmentos sin alternativas | Metoro |
+| [R006](hitos.md#r006) | Mamari | Noches lunares y signos 040 y 074 | Exploratorio |
+| [R007](hitos.md#r007) | Corpus 006 | Límites entre componentes | Corrección |
+| [R008](hitos.md#r008) | HPQ | Variación de 006 en tres copias | Estructura |
+| [R009](hitos.md#r009) | Ia14 | ¿Se puede restituir 009? | Corrección |
+| [R010](hitos.md#r010) | I6 | Una predicción de 076 en el Bastón | Estructura |
+| [R011](hitos.md#r011) | Orden | Orden de los dos grupos posteriores a 076 | Estructura |
+| [R012](hitos.md#r012) | Pectorales | El pectoral L y los bloques del Bastón | Exploratorio |
+| [R013](hitos.md#r013) | Enlace | 053.076 seguido de 020.010 | Estructura |
+| [R014](hitos.md#r014) | Fase | Predicción de marcas sin observarlas | Estructura |
+| [R015](hitos.md#r015) | Intervalos | Los 92 intervalos del Bastón | Exploratorio |
+| [R016](hitos.md#r016) | Variantes | 021t frente a 021e en H/P/Q | Estructura |
+| [R017](hitos.md#r017) | Restitución | Pasajes Qv6, Qv7 y Hr6 | Estructura |
+| [R018](hitos.md#r018) | Qv9 | Extremo dañado de Q | Exploratorio |
+| [R019](hitos.md#r019) | Serie 144 | Dos marcos y cuatro posiciones interiores | Estructura |
+| [R020](hitos.md#r020) | Entradas | Orden de los cuatro pasajes | Estructura |
+| [R021](hitos.md#r021) | 144 y 059 | La pista de haú | Exploratorio |
+| [R022](hitos.md#r022) | Conteo | Dos y tres repeticiones en Mamari | Estructura |
+| [R023](hitos.md#r023) | HPQ 3–4–2 | Una serie dentro de la tercera entrada | Estructura |
+| [R024](hitos.md#r024) | 209 | Figura entre dos animales iguales | Sin respaldo |
+| [R025](hitos.md#r025) | Anatomía | 208, 209, 308, 309 y 349 | Exploratorio |
+| [R026](hitos.md#r026) | Composición | 209.209 frente a cadenas de 200 | Estructura |
+| [R027](hitos.md#r027) | Tuhuga | Ca13 y los tres objetos | Exploratorio |
+| [R028](hitos.md#r028) | Círculos | Marcas interiores de Mamari | Exploratorio |
+| [R029](hitos.md#r029) | 047 y 048 | ¿El vecino permite distinguir montaña y pulpo? | Sin respaldo |
+| [R030](hitos.md#r030) | Aa7 | Dos series de seis grupos | Metoro |
+| [R031](hitos.md#r031) | 005 y 009 | El componente integrado en 009a | Corrección |
+| [R032](hitos.md#r032) | 080 y 004 | Fórmula de apertura o cierre en Aa7 | Estructura |
+| [R033](hitos.md#r033) | Partícula 076 | Hipótesis ko y serie X–076–200–X | Sin respaldo |
+| [R034](hitos.md#r034) | Gramática | Palabras, partículas y recitación | Metoro |
+| [R035](hitos.md#r035) | Diccionario HPQ | Predicciones con 009 y 591 | Exploratorio |
+| [R036](hitos.md#r036) | 093 | Nuku en las series de Tahua | Metoro |
+| [R037](hitos.md#r037) | 003 | Recuentos de maro y kihikihi | Metoro |
+| [R038](hitos.md#r038) | 380.001 | Kiore y henua en dos órdenes | Metoro |
+| [R039](hitos.md#r039) | 022 | Variante 022f y tapamea | Exploratorio |
+| [R040](hitos.md#r040) | 522 | Ariki frente a la hipótesis de tapairu | Metoro |
+| [R041](hitos.md#r041) | 700 | Pez o alimento en medio de una expresión | Metoro |
+| [R042](hitos.md#r042) | Aves G/K | Cambio entre 600 y 400 | Metoro |
+| [R043](hitos.md#r043) | Mau y rei | ¿Unir signos obliga a pronunciar mau? | Metoro |
+| [R044](hitos.md#r044) | Rei | Qué cambia con el acompañante de 007 | Metoro |
+| [R045](hitos.md#r045) | Viento | Prueba fuera de Bv11 | Metoro |
+| [R046](hitos.md#r046) | Cierres | Er5, Hv6 y Pv8 tras tres grupos con 053 | Pendiente |

@@ -1,0 +1,18 @@
+# Solo publicar materiales revisados
+.env
+.env.*
+*.pem
+*.key
+*.zip
+*.pdf
+*.bundle
+*.log
+node_modules/
+privado/
+work/
+outputs/
+resultados/
+*.local
+/rei.json
+.DS_Store
+Thumbs.db

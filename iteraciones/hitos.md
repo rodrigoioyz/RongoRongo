@@ -1,0 +1,511 @@
+# Hitos posteriores a V90
+
+[Índice](README.md) · [Histórico](historico.md) · [Tesis](../docs/TESIS.md)
+
+Los identificadores R son referencias editoriales. Dos hitos pueden partir del mismo experimento. Las fechas corresponden al registro en diciembre de 2026. Los nombres sin enlace identifican materiales de archivo.
+
+## R001
+
+**Auditoría · Qué aportaron las 90 versiones**
+2026-12-19 · Base
+
+La auditoría reprodujo dos cálculos de V90. El metaanálisis encontró mejor predicción de las palabras de Metoro en V85, con una reducción de pérdida de 10,873 % frente al control oral. El contexto ordenado apenas añadió 0,055 % en V86.
+
+**Decisión.** La auditoría tenía V10–V90. Este registro localizó además V1–V9. Son iteraciones relacionadas y sus porcentajes miden tareas distintas.
+
+`Auditoria_Rongorongo_V1-V90.md` · `Auditoria_Rongorongo_V1-V90.zip` · `Rongorongo_metaanalisis.md`
+
+## R002
+
+**Otras fuentes · Correcciones de escribas, Tomenika y duplicación**
+2026-12-19 · Exploratorio
+
+El registro del 19 de diciembre consigna cuatro posibles omisiones en Mamari, la pista de 041 en la fórmula lunar y una equivalencia local 133/067. Se archivaron pruebas de correcciones y duplicación.
+
+**Decisión.** La existencia de otra voz histórica no basta para disponer de un texto bilingüe. Los ZIP se registran por su nombre y no se reejecutaron.
+
+`Rongorongo_evidencia_independiente.zip` · `Rongorongo_prueba_correcciones.zip` · `Rongorongo_duplicacion.zip`
+
+## R003
+
+**Moko · 760 y moko fuera de Mamari**
+2026-12-19 · Metoro
+
+Se retiraron las 28 líneas de Mamari para comparar las otras 55. Moko fue la candidata más fuerte para 760. La relación tenía antecedentes publicados.
+
+**Decisión.** El término adicional tagata en «hombre lagarto» no se recupera automáticamente.
+
+`Rongorongo_Moko.md` · `rongorongo_83.js`
+
+## R004
+
+**Transferencia · Elegir una recitación entre alternativas**
+2026-12-19 · Metoro
+
+Al excluir cada tablilla por turno se eligió la recitación correcta en 81 de 83 líneas. A dio 16/16, B 22/22, C 27/28 y E 16/17. Con solo palabras funcionales se acertó en 14/83.
+
+**Decisión.** La tarea ofrecía los recitados posibles de la tablilla evaluada. Evitar presentar el resultado como porcentaje de traducción.
+
+`Rongorongo_transferencia.md` · `rongorongo_transferencia.js`
+
+## R005
+
+**Generación · Predecir siete segmentos sin alternativas**
+2026-12-19 · Metoro
+
+En 172 ventanas, tres recuperaron una palabra por segmento en orden. Ninguna reprodujo las siete expresiones completas. Al contrastar 42 cadenas con 46 secciones de cantos hubo cero coincidencias completas.
+
+**Decisión.** La longitud siete se destacó después de explorar varias. En Er2 ya aparecía koti para 016 y en la lista de candidatos figuraba kotia para 017.
+
+`Rongorongo_transferencia.md`
+
+## R006
+
+**Mamari · Noches lunares y signos 040 y 074**
+2026-12-19 · Exploratorio
+
+Ca7 permite situar Maharu y Hua si se acepta el límite de seis Kokore. Ca8 admite otras correspondencias por posición. La propuesta tenía antecedentes bibliográficos.
+
+**Decisión.** Distinguir la noche que ocuparía un lugar de la palabra efectivamente escrita allí.
+
+`Mamari_contrastes.md` · `mamari_contrastes.js`
+
+## R007
+
+**Corpus 006 · Límites entre componentes**
+2026-12-19 · Corrección
+
+La revisión de 24 objetos detectó un desfase. El índice pasó de 11.003 a 11.008 grupos, con 14.977 componentes y cambios en 6.771 límites. Quedaron 284 límites finales sin información suficiente.
+
+**Decisión.** Usar el índice corregido. Se retiró la propuesta de 006.670 y se revisaron las direcciones de 003, 009 y 010. La función única de 006 no se demostró.
+
+`Revision_006.md` · `corpus_006_corregido.jsonl` · `motor_006.js`
+
+## R008
+
+**HPQ · Variación de 006 en tres copias**
+2026-12-20 · Estructura
+
+Una secuencia de P agrega marcas ausentes en las otras piezas. P y Q permiten proponer 700 en una laguna de H, sin agregarle 006.
+
+**Decisión.** Registrar la restitución entre corchetes. La posición en el índice no corresponde al número de incisión física.
+
+`HPQ_informe.html` · `HPQ_006.js`
+
+## R009
+
+**Ia14 · ¿Se puede restituir 009?**
+2026-12-20 · Corrección
+
+La secuencia numérica sugería 009. La disposición de los signos debilitó la propuesta.
+
+**Decisión.** El hueco conserva 000. La inspección física tendría prioridad.
+
+`Contraste_Ia14.html` · `Contraste_Ia14.js`
+
+## R010
+
+**I6 · Una predicción de 076 en el Bastón**
+2026-12-20 · Estructura
+
+Después de un separador, si el grupo siguiente tiene dos componentes unidos, el segundo es 076 en 67 de 67 casos legibles de la concordancia analizada.
+
+**Decisión.** 607.[076] sigue siendo una propuesta de restitución. Falta identificar el trazo y descartar que el criterio de clasificación induzca el resultado.
+
+`Baston_I6.html` · `Baston_I6.js`
+
+## R011
+
+**Orden · Orden de los dos grupos posteriores a 076**
+2026-12-20 · Estructura
+
+Las posiciones Y y Z tienen preferencias distintas en el Bastón. El modelo recupera parte del orden en líneas reservadas. Pierde rendimiento al pasar a Honolulu y G.
+
+**Decisión.** Usar como modelo local del Bastón.
+
+`Orden_076.html` · `Orden_076.js`
+
+## R012
+
+**Pectorales · El pectoral L y los bloques del Bastón**
+2026-12-20 · Exploratorio
+
+En la posición intermedia del segundo tramo, 071, 011 y 020.010 explican 30 de 32 coincidencias.
+
+**Decisión.** No se obtuvo una cadena completa que permita identificar a una persona.
+
+`Pectorales_076.html` · `Pectorales_076.js`
+
+## R013
+
+**Enlace · 053.076 seguido de 020.010**
+2026-12-20 · Estructura
+
+I12 e I14 comparten el inicio. El tercer grupo pasa de 019 a 050 y el siguiente grupo con 076 también cambia.
+
+**Decisión.** El inicio sirve para localizar un patrón. El final queda abierto.
+
+`Enlace_076.html` · `Enlace_076.js`
+
+## R014
+
+**Fase · Predicción de marcas sin observarlas**
+2026-12-20 · Estructura
+
+El orden de los demás signos permite ubicar parte de las marcas. El rendimiento se concentra en intervalos regulares de tres posiciones.
+
+**Decisión.** Las 23 decisiones consecutivas de I14 se destacaron después de ver los resultados.
+
+`Fase_Rongorongo.html` · `Fase_Rongorongo.js`
+
+## R015
+
+**Intervalos · Los 92 intervalos del Bastón**
+2026-12-20 · Exploratorio
+
+En algunos tramos se repite una estructura y en otros cambia la presencia de 076. Hay pares comparables en I6/I12 e I8/I9.
+
+**Decisión.** No se demostró ninguna omisión. Una unidad podría participar en dos expresiones.
+
+`Intervalos_092.html` · `Intervalos_092.js`
+
+## R016
+
+**Variantes · 021t frente a 021e en H/P/Q**
+2026-12-20 · Estructura
+
+021t puede carecer de contraparte en otra copia. En tres lugares comparables, 021e tiene un signo enfrente.
+
+**Decisión.** Conservar las letras del catálogo al formular predicciones. El contraste es pequeño.
+
+`Variantes_021.html` · `Variantes_021.js`
+
+## R017
+
+**Restitución · Pasajes Qv6, Qv7 y Hr6**
+2026-12-20 · Estructura
+
+Qv6 admite 522 por H y P y por la edición de Barthel. En Qv7 se propuso 381–755–381. Para Hr6 solo hay una continuación tentativa.
+
+**Decisión.** Separar una lectura publicada recuperada de una reconstrucción inédita y de un tramo con una sola fuente.
+
+`Pasajes_HPQ.html` · `Pasajes_HPQ.js`
+
+## R018
+
+**Qv9 · Extremo dañado de Q**
+2026-12-20 · Exploratorio
+
+La comparación con Hv6 y Pv8 deja como candidatos 144 y 670 junto al 008 visible. El cierre está incompleto.
+
+**Decisión.** Qv9 no permite confirmar el cierre de la serie de 053. Conservar las lagunas.
+
+`Cierre_Qv9.html` · `Cierre_Qv9.js`
+
+## R019
+
+**Serie 144 · Dos marcos y cuatro posiciones interiores**
+2026-12-22 · Estructura
+
+La fórmula corta aparece tanto al comienzo como al final en H y P. Entre ambas hay cuatro fórmulas largas.
+
+**Decisión.** Descartar que la forma corta sea exclusiva del cierre en este tramo.
+
+`Serie_144.html` · `Serie_144.js`
+
+## R020
+
+**Entradas · Orden de los cuatro pasajes**
+2026-12-22 · Estructura
+
+El lugar y la distancia de las repeticiones internas permiten volver a emparejar las entradas de H y P.
+
+**Decisión.** Se recuperó la correspondencia entre pasajes. Sus referentes permanecen desconocidos.
+
+`Cuatro_entradas_144.html` · `Cuatro_entradas_144.js`
+
+## R021
+
+**144 y 059 · La pista de haú**
+2026-12-22 · Exploratorio
+
+Dos pasajes de H ocupan posiciones que en B corresponden a 059. El recitado de Metoro permite explorar haú.
+
+**Decisión.** En estos casos el 144 digital corresponde al 59f de Barthel. Ni el número ni la semejanza de posición constituyen una lectura universal.
+
+[Rongorongo_144_y_hau.html](../informes/Rongorongo_144_y_hau.html) · [Contraste_144_059.js](../experimentos/Contraste_144_059.js)
+
+## R022
+
+**Conteo · Dos y tres repeticiones en Mamari**
+2026-12-22 · Estructura
+
+Seis inicios con dos o tres dan un recuento concordante tras cotejar la omisión inicial de Ca8 en D1. Se revisaron 040 con marama y 005 con hau tea.
+
+**Decisión.** El número de elementos pronunciados puede conservarse aunque varios signos compartan un segmento oral.
+
+[Conteo_y_lectura_144.html](../informes/Conteo_y_lectura_144.html) · [Prueba_144_Tahua.js](../experimentos/Prueba_144_Tahua.js)
+
+## R023
+
+**HPQ 3–4–2 · Una serie dentro de la tercera entrada**
+2026-12-22 · Estructura
+
+En las copias relacionadas, un motivo se repite tres veces, otro ocupa cuatro posiciones y el primero vuelve en dos combinaciones. La cantidad de peces por sarta varía según la copia.
+
+**Decisión.** Conservar el patrón. El paralelo parcial de Gv1 no identifica los objetos enumerados.
+
+[Las_cuatro_entradas_HPQ.html](../informes/Las_cuatro_entradas_HPQ.html) · [Prueba_HPQ_342.js](../experimentos/Prueba_HPQ_342.js)
+
+## R024
+
+**209 · Figura entre dos animales iguales**
+2026-12-22 · Sin respaldo
+
+De 31 contextos simétricos, 6 tienen 209. Al retirar las series conocidas quedan 0 de 24 con 209 en el centro.
+
+**Decisión.** Descartar el uso como conector animal universal. El sentido local sigue abierto.
+
+[Rongorongo_209.html](../informes/Rongorongo_209.html) · [Prueba_209.js](../experimentos/Prueba_209.js)
+
+## R025
+
+**Anatomía · 208, 209, 308, 309 y 349**
+2026-12-22 · Exploratorio
+
+En dos pasajes el torso conserva su forma y las cabezas varían. El predictor acertó 4/13 en D1 y 3/13 en D2. La opción constante acertó 9/13 y 10/13.
+
+**Decisión.** Separar los rasgos dibujados de la función lingüística. No dar por resuelta la diferencia de cabeza.
+
+[Anatomia_Rongorongo.html](../informes/Anatomia_Rongorongo.html) · [Prueba_anatomia.js](../experimentos/Prueba_anatomia.js)
+
+## R026
+
+**Composición · 209.209 frente a cadenas de 200**
+2026-12-22 · Estructura
+
+I12 presenta tres cabezas y dos espacios cerrados. Las once cadenas de 200 en D1 no producen el mismo efecto. En Ra1 los calcos muestran tres figuras donde D1 daba cuatro componentes.
+
+**Decisión.** La cantidad de códigos no determina por sí sola el número de individuos representados.
+
+[Composicion_rongorongo.html](../informes/Composicion_rongorongo.html) · [Prueba_composicion.js](../experimentos/Prueba_composicion.js)
+
+## R027
+
+**Tuhuga · Ca13 y los tres objetos**
+2026-12-22 · Exploratorio
+
+La recitación diferencia dos series. Fuera de Ca13 hay una pista para 046 y pu en determinados entornos.
+
+**Decisión.** La posición anterior al grupo humano no basta para identificar nombres.
+
+[Tres_Tuhuga.html](../informes/Tres_Tuhuga.html) · [Prueba_Tuhuga.js](../experimentos/Prueba_Tuhuga.js)
+
+## R028
+
+**Círculos · Marcas interiores de Mamari**
+2026-12-22 · Exploratorio
+
+Se pudo comparar el papel del signo completo en una repetición. Las marcas interiores no dieron una lectura separada verificable.
+
+**Decisión.** Conservar sin resolver las alternativas de perforación, cantidad o rasgo gráfico.
+
+[Circulos_Mamari.html](../informes/Circulos_Mamari.html) · [Prueba_circulos.js](../experimentos/Prueba_circulos.js)
+
+## R029
+
+**047 y 048 · ¿El vecino permite distinguir montaña y pulpo?**
+2026-12-22 · Sin respaldo
+
+Las palabras del recitado no quedan discriminadas de manera fiable al pasar a otra tablilla.
+
+**Decisión.** No trasladar una glosa elegida en Tahua a todas las piezas.
+
+[Vecinos_047_048.html](../informes/Vecinos_047_048.html) · [Prueba_vecinos.js](../experimentos/Prueba_vecinos.js)
+
+## R030
+
+**Aa7 · Dos series de seis grupos**
+2026-12-22 · Metoro
+
+Los dos cierres comparten la sucesión tierra y cielo. La asociación con ragi se concentra en 009.
+
+**Decisión.** Las dos formulaciones orales cambian. Aislar 005 requiere evidencia adicional.
+
+[Seis_grupos_Aa7.html](../informes/Seis_grupos_Aa7.html) · [Prueba_seis_grupos.js](../experimentos/Prueba_seis_grupos.js)
+
+## R031
+
+**005 y 009 · El componente integrado en 009a**
+2026-12-22 · Corrección
+
+Al eliminar la letra de variante se produjo una aparente omisión en Ab1. El calco conserva un trazo interno. La asociación con ragi persiste sin exigir una segunda palabra.
+
+**Decisión.** Mantener 009a y su disposición. La función específica de 005 queda abierta.
+
+[Funcion_005.html](../informes/Funcion_005.html) · [Funcion_005.js](../experimentos/Funcion_005.js)
+
+## R032
+
+**080 y 004 · Fórmula de apertura o cierre en Aa7**
+2026-12-22 · Estructura
+
+La combinación delimita entradas variables y 080 se relaciona con estrellas. La regla local de Aa7 pierde fuerza fuera del pasaje.
+
+**Decisión.** Queda abierta la contribución de 004.
+
+[Formula_080.html](../informes/Formula_080.html) · [Formula_080.js](../experimentos/Formula_080.js)
+
+## R033
+
+**Partícula 076 · Hipótesis ko y serie X–076–200–X**
+2026-12-22 · Sin respaldo
+
+Gv6 ofrece tres repeticiones. Fuera de ese pasaje ninguno de los cuatro casos legibles del Bastón repite X. Gv5 tampoco cumple la regla.
+
+**Decisión.** No asumir una lectura de 076 como ko ni usarla para convertir bloques en genealogías.
+
+[Particula_076.html](../informes/Particula_076.html) · [Particula_076.js](../experimentos/Particula_076.js)
+
+## R034
+
+**Gramática · Palabras, partículas y recitación**
+2026-12-22 · Metoro
+
+En elección entre dos órdenes, las dos ediciones dan 60,6–60,9 % para palabras y 50,8–51,4 % para inicios gramaticales con la misma palabra. El azar aporta 50 %. Se compararon modelos logográfico, logosilábico y mnemotécnico.
+
+**Decisión.** La proporción de gramática escrita sigue sin determinar. Ya se estudiaron terminaciones, composición y orden. No volver a empezar por una búsqueda general de fonemas.
+
+[Gramatica_rongorongo.html](../informes/Gramatica_rongorongo.html) · [Gramatica_rongorongo.js](../experimentos/Gramatica_rongorongo.js)
+
+## R035
+
+**Diccionario HPQ · Predicciones con 009 y 591**
+2026-12-22 · Exploratorio
+
+Se ensayaron asociaciones aprendidas del recitado y sustituciones entre H, P y Q. La posición compartida orienta la comparación de 009 y 591.
+
+**Decisión.** Mantener las palabras como candidatos para inspección. H, P y Q no aportan tres recitaciones independientes.
+
+[Diccionario_HPQ.html](../informes/Diccionario_HPQ.html) · [Diccionario_HPQ.js](../experimentos/Diccionario_HPQ.js)
+
+## R036
+
+**093 · Nuku en las series de Tahua**
+2026-12-22 · Metoro
+
+La posición respecto de los maro de Ab3 sostiene la comparación. En Ab5 la regla posicional falla en los tres casos examinados.
+
+**Decisión.** Registrar los fallos. 093 no permite por sí solo leer cualquier compuesto.
+
+[Funcion_093.html](../informes/Funcion_093.html) · [Prueba_093.js](../experimentos/Prueba_093.js)
+
+## R037
+
+**003 · Recuentos de maro y kihikihi**
+2026-12-22 · Metoro
+
+Las series estudiadas permiten anticipar parte del total combinado de ambas palabras. La ubicación del componente distingue ciertas listas.
+
+**Decisión.** El recuento conjunto no decide qué palabra escoger en cada posición.
+
+[Funcion_003.html](../informes/Funcion_003.html) · [Prueba_003.js](../experimentos/Prueba_003.js)
+
+## R038
+
+**380.001 · Kiore y henua en dos órdenes**
+2026-12-22 · Metoro
+
+En Ca3 las seis menciones tienen kiore antes de henua. En Ev3 las cinco invierten ese orden. Ev2 contiene ambos órdenes en una línea.
+
+**Decisión.** Evitar invertir automáticamente el interior de todos los compuestos.
+
+[Formula_380.html](../informes/Formula_380.html) · [Prueba_380.js](../experimentos/Prueba_380.js)
+
+## R039
+
+**022 · Variante 022f y tapamea**
+2026-12-22 · Exploratorio
+
+Tras conservar las variantes se observó concentración de tapamea en una forma gráfica. Se dejaron aparte las cinco marcas de Ca3 que motivaron la prueba.
+
+**Decisión.** La relación se debilita al retirar Tahua.
+
+[Funcion_022.html](../informes/Funcion_022.html) · [Prueba_022.js](../experimentos/Prueba_022.js)
+
+## R040
+
+**522 · Ariki frente a la hipótesis de tapairu**
+2026-12-22 · Metoro
+
+La familia 522 conserva la pista ariki. La asociación de 022f con tapairu en S no quedó acreditada.
+
+**Decisión.** La palabra ariki en el recitado no identifica el nombre de un gobernante.
+
+[Paralelos_522.html](../informes/Paralelos_522.html) · [Prueba_522.js](../experimentos/Prueba_522.js)
+
+## R041
+
+**700 · Pez o alimento en medio de una expresión**
+2026-12-22 · Metoro
+
+Dos entornos comparten las palabras vecinas. En el centro se menciona pescado en B y alimento en E.
+
+**Decisión.** Conservar el contexto. 700 no exige una traducción idéntica en todas las frases.
+
+[Ariki_700.html](../informes/Ariki_700.html) · [Prueba_700.js](../experimentos/Prueba_700.js)
+
+## R042
+
+**Aves G/K · Cambio entre 600 y 400**
+2026-12-22 · Metoro
+
+El dibujo cambia en posiciones paralelas y ambos tipos evocan manu. No se pudo distinguir una especie con fiabilidad. Las cuatro fórmulas de ave con poporo se concentran en Bv6 y Bv12.
+
+**Decisión.** Comprobar por separado 032 en el compuesto y 034 en la lista del 19 de diciembre. No fusionar los dos códigos por compartir una etiqueta.
+
+[Aves_G_K.html](../informes/Aves_G_K.html) · [Prueba_400.js](../experimentos/Prueba_400.js)
+
+## R043
+
+**Mau y rei · ¿Unir signos obliga a pronunciar mau?**
+2026-12-22 · Metoro
+
+La unión no predice un verbo único. El número de grupos con 007 iguala los segmentos con rei en 75/83 líneas, incluidas 43 sin ambos. Entre las líneas con 007 acierta 32/36.
+
+**Decisión.** Es un conteo por segmento. No mide el porcentaje de líneas traducidas.
+
+[Mau_y_Rei.html](../informes/Mau_y_Rei.html) · [Prueba_mau.js](../experimentos/Prueba_mau.js)
+
+## R044
+
+**Rei · Qué cambia con el acompañante de 007**
+2026-12-22 · Metoro
+
+En 11 de 12 vecindades de ave, manu está del lado previsto. Al estudiar por separado todos los componentes internos evaluables, la palabra elegida acierta en 10 de 22.
+
+**Decisión.** El pectoral es una interpretación visual plausible. La equivalencia semántica universal sigue sin probarse.
+
+[Rei_y_sus_acompanantes.html](../informes/Rei_y_sus_acompanantes.html) · [Rei_007.js](../experimentos/Rei_007.js)
+
+## R045
+
+**Viento · Prueba fuera de Bv11**
+2026-12-22 · Metoro
+
+Con margen de dos segmentos, 053 y ua coinciden en 24/38 y 23/37 según edición. 052 y matagi dan 8/25. Para 001.052 el resultado es 0/8. El compuesto 010.053 da una coincidencia con ua en dos casos.
+
+**Decisión.** Mantener la distinción 052x. La regla que intentó recuperar 053 por frecuencia en 052–X–? falló en los cinco casos buscados.
+
+[Viento_lluvia_y_oleaje.html](../informes/Viento_lluvia_y_oleaje.html) · [Viento_lluvia.js](../experimentos/Viento_lluvia.js)
+
+## R046
+
+**Cierres · Er5, Hv6 y Pv8 tras tres grupos con 053**
+2026-12-22 · Pendiente
+
+Con un máximo de uno a cuatro grupos intermedios, solo esas líneas cumplen el criterio. Después viene 017 en E y H, y 016 en P. Er5 incluye otro 017 interior. En ±2 segmentos, 017 se asocia con kotia en 7/14, frente a 1,72 en el control. Para 016 y kotia, 0/6.
+
+**Decisión.** El control 0,80 corresponde a otra prueba de 5/11 sin E y con ±1. H y P comparten texto. La forma koti de Er2 se debe contrastar separadamente.
+
+[Viento_lluvia_y_oleaje.html](../informes/Viento_lluvia_y_oleaje.html) · [Viento_lluvia.js](../experimentos/Viento_lluvia.js) · `Rongorongo_transferencia.md`
