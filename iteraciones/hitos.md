@@ -1719,3 +1719,25 @@ Solo Cb10 y Cb12 coinciden en las dos búsquedas de 83 líneas. No queda otro ac
 **Decisión.** Conservar el paralelo local y los controles de N, H y P sin asignarles una voz.
 
 [inicioAve.md](../mamari/inicioAve.md) · [inicioAve.js](../mamari/inicioAve.js) · [inicioAve.json](../mamari/inicioAve.json)
+
+## R157
+
+**Metaanálisis · ¿Se recuperan juntas las asociaciones de R054?**
+2026-12-23 · Cobertura retrospectiva
+
+Fuera de Mamari, solo Aa1 contiene los tres signos y las tres palabras en la misma línea. El orden de 670 y 711 se invierte respecto de moe e ika. En cuatro de cinco líneas con 008 y 711 se conservan las dos proximidades de R054.
+
+**Decisión.** Separar la recuperación de palabras de la interpretación de una frase. Exigir un contraste que supere la descripción de las figuras y tenga una comprobación independiente.
+
+[METAANALISIS.md](../docs/METAANALISIS.md) · [cobertura.js](../docs/cobertura.js) · [cobertura.json](../docs/cobertura.json) · [especificidad.json](../mamari/especificidad.json)
+
+## R158
+
+**Fuente gráfica de Hua · ¿Qué conserva cada edición en Ca7, Gv4 y Hv11?**
+2026-12-23 · Discrepancia editorial
+
+Barthel ya distingue 074f.040, 040.074f y 041.074f. En el grupo 30 de Gv4, D1 registra 040.074 y D2 registra 040.000. Ambas matrices pierden la letra de variante.
+
+**Decisión.** Priorizar el examen material de Gv4 y conservar las dos codificaciones. La posición lunar en Ca7 no acredita por sí sola la lectura de G ni de H.
+
+[contrasteHua.md](../docs/contrasteHua.md) · [cobertura.js](../docs/cobertura.js) · [cobertura.json](../docs/cobertura.json)

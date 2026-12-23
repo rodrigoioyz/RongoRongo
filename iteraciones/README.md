@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 156 hitos posteriores, incluidos controles y correcciones. Las dos series no suman 246 experimentos independientes.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 158 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -162,3 +162,5 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R154](hitos.md#r154) | Imágenes de Viena | ¿Se puede recuperar el final de Nb5? | Indeterminado |
 | [R155](hitos.md#r155) | Bloque local de Ca8 | ¿Se conserva el orden de cuatro componentes? | Predicción fallida |
 | [R156](hitos.md#r156) | Inicio de la fórmula del ave | ¿Qué precede a manu rere? | Delimitación retrospectiva |
+| [R157](hitos.md#r157) | Metaanálisis | ¿Se recuperan juntas las asociaciones de R054? | Cobertura retrospectiva |
+| [R158](hitos.md#r158) | Fuente gráfica de Hua | ¿Qué conserva cada edición en Ca7, Gv4 y Hv11? | Discrepancia editorial |

@@ -1,0 +1,1451 @@
+{
+  "R157": {
+    "comunes": [
+      {
+        "codigo": 670,
+        "palabra": "moe",
+        "D1": 16,
+        "D2": 15,
+        "comunes": 15,
+        "lineas": 12,
+        "soloD1": [
+          "Ev3-W32"
+        ],
+        "soloD2": []
+      },
+      {
+        "codigo": 8,
+        "palabra": "ahi",
+        "D1": 16,
+        "D2": 16,
+        "comunes": 16,
+        "lineas": 10,
+        "soloD1": [],
+        "soloD2": []
+      },
+      {
+        "codigo": 711,
+        "palabra": "ika",
+        "D1": 16,
+        "D2": 16,
+        "comunes": 16,
+        "lineas": 8,
+        "soloD1": [],
+        "soloD2": []
+      }
+    ],
+    "resultados": [
+      {
+        "edicion": "D1",
+        "pares": {
+          "8": [
+            {
+              "id": "Br3",
+              "grupo": 2,
+              "segmento": 3
+            },
+            {
+              "id": "Br7",
+              "grupo": 6,
+              "segmento": 10
+            },
+            {
+              "id": "Br9",
+              "grupo": 1,
+              "segmento": 1
+            },
+            {
+              "id": "Bv1",
+              "grupo": 6,
+              "segmento": 8
+            },
+            {
+              "id": "Bv1",
+              "grupo": 20,
+              "segmento": 24
+            },
+            {
+              "id": "Bv6",
+              "grupo": 18,
+              "segmento": 21
+            },
+            {
+              "id": "Bv8",
+              "grupo": 26,
+              "segmento": 34
+            },
+            {
+              "id": "Aa1",
+              "grupo": 24,
+              "segmento": 28
+            },
+            {
+              "id": "Aa1",
+              "grupo": 26,
+              "segmento": 30
+            },
+            {
+              "id": "Aa1",
+              "grupo": 28,
+              "segmento": 33
+            },
+            {
+              "id": "Aa1",
+              "grupo": 30,
+              "segmento": 35
+            },
+            {
+              "id": "Aa1",
+              "grupo": 57,
+              "segmento": 66
+            },
+            {
+              "id": "Aa1",
+              "grupo": 58,
+              "segmento": 69
+            },
+            {
+              "id": "Aa3",
+              "grupo": 47,
+              "segmento": 55
+            },
+            {
+              "id": "Aa8",
+              "grupo": 31,
+              "segmento": 37
+            },
+            {
+              "id": "Er6",
+              "grupo": 10,
+              "segmento": 12
+            }
+          ],
+          "670": [
+            {
+              "id": "Br10",
+              "grupo": 23,
+              "segmento": 24
+            },
+            {
+              "id": "Bv7",
+              "grupo": 10,
+              "segmento": 12
+            },
+            {
+              "id": "Bv10",
+              "grupo": 40,
+              "segmento": 41
+            },
+            {
+              "id": "Ab5",
+              "grupo": 30,
+              "segmento": 44
+            },
+            {
+              "id": "Ab6",
+              "grupo": 21,
+              "segmento": 23
+            },
+            {
+              "id": "Aa2",
+              "grupo": 50,
+              "segmento": 52
+            },
+            {
+              "id": "Aa5",
+              "grupo": 14,
+              "segmento": 13
+            },
+            {
+              "id": "Aa6",
+              "grupo": 19,
+              "segmento": 22
+            },
+            {
+              "id": "Aa6",
+              "grupo": 64,
+              "segmento": 66
+            },
+            {
+              "id": "Er4",
+              "grupo": 13,
+              "segmento": 16
+            },
+            {
+              "id": "Er5",
+              "grupo": 20,
+              "segmento": 21
+            },
+            {
+              "id": "Er7",
+              "grupo": 10,
+              "segmento": 14
+            },
+            {
+              "id": "Er7",
+              "grupo": 13,
+              "segmento": 16
+            },
+            {
+              "id": "Er7",
+              "grupo": 16,
+              "segmento": 18
+            },
+            {
+              "id": "Er9",
+              "grupo": 23,
+              "segmento": 25
+            },
+            {
+              "id": "Ev3",
+              "grupo": 23,
+              "segmento": 32
+            }
+          ],
+          "711": [
+            {
+              "id": "Br7",
+              "grupo": 4,
+              "segmento": 6
+            },
+            {
+              "id": "Br7",
+              "grupo": 5,
+              "segmento": 8
+            },
+            {
+              "id": "Bv8",
+              "grupo": 14,
+              "segmento": 23
+            },
+            {
+              "id": "Bv8",
+              "grupo": 16,
+              "segmento": 27
+            },
+            {
+              "id": "Bv9",
+              "grupo": 29,
+              "segmento": 37
+            },
+            {
+              "id": "Ab1",
+              "grupo": 41,
+              "segmento": 38
+            },
+            {
+              "id": "Ab1",
+              "grupo": 52,
+              "segmento": 57
+            },
+            {
+              "id": "Ab1",
+              "grupo": 67,
+              "segmento": 71
+            },
+            {
+              "id": "Aa7",
+              "grupo": 15,
+              "segmento": 21
+            },
+            {
+              "id": "Aa7",
+              "grupo": 34,
+              "segmento": 39
+            },
+            {
+              "id": "Aa7",
+              "grupo": 46,
+              "segmento": 56
+            },
+            {
+              "id": "Aa7",
+              "grupo": 56,
+              "segmento": 70
+            },
+            {
+              "id": "Aa8",
+              "grupo": 70,
+              "segmento": 86
+            },
+            {
+              "id": "Er6",
+              "grupo": 37,
+              "segmento": 47
+            },
+            {
+              "id": "Ev3",
+              "grupo": 22,
+              "segmento": 29
+            },
+            {
+              "id": "Ev3",
+              "grupo": 23,
+              "segmento": 31
+            }
+          ]
+        },
+        "resumen": [
+          {
+            "codigos": [
+              670,
+              8
+            ],
+            "graficas": [
+              "Br10",
+              "Bv8",
+              "Bv10",
+              "Ab2",
+              "Ab3",
+              "Ab4",
+              "Ab5",
+              "Ab7",
+              "Aa1",
+              "Aa5",
+              "Er4",
+              "Er7",
+              "Er8"
+            ],
+            "orales": [
+              "Br3",
+              "Br7",
+              "Br9",
+              "Aa1",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa8",
+              "Er6"
+            ],
+            "ambas": [
+              "Aa1",
+              "Aa5"
+            ],
+            "coincidencias": [],
+            "ordenes": [
+              {
+                "id": "Aa1",
+                "g": [
+                  [
+                    81
+                  ],
+                  [
+                    24,
+                    26,
+                    28,
+                    30,
+                    57,
+                    58
+                  ]
+                ],
+                "w": [
+                  [
+                    83
+                  ],
+                  [
+                    28,
+                    30,
+                    33,
+                    35,
+                    37,
+                    66,
+                    69
+                  ]
+                ],
+                "grafico": "segundo antes",
+                "oral": "segundo antes",
+                "acuerdo": true
+              },
+              {
+                "id": "Aa5",
+                "g": [
+                  [
+                    14
+                  ],
+                  [
+                    45,
+                    76
+                  ]
+                ],
+                "w": [
+                  [
+                    13,
+                    60,
+                    71,
+                    86
+                  ],
+                  [
+                    62,
+                    63,
+                    68,
+                    69,
+                    70
+                  ]
+                ],
+                "grafico": "primero antes",
+                "oral": "ambiguo",
+                "acuerdo": null
+              }
+            ]
+          },
+          {
+            "codigos": [
+              670,
+              711
+            ],
+            "graficas": [
+              "Bv8",
+              "Ab1",
+              "Aa1",
+              "Ev3"
+            ],
+            "orales": [
+              "Br7",
+              "Br9",
+              "Br10",
+              "Bv2",
+              "Bv3",
+              "Bv9",
+              "Bv10",
+              "Bv12",
+              "Ab5",
+              "Ab6",
+              "Aa1",
+              "Aa2",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa6",
+              "Aa8",
+              "Er1",
+              "Er4",
+              "Er5",
+              "Er6",
+              "Er9",
+              "Ev3"
+            ],
+            "ambas": [
+              "Aa1",
+              "Ev3"
+            ],
+            "coincidencias": [
+              "Ev3"
+            ],
+            "ordenes": [
+              {
+                "id": "Aa1",
+                "g": [
+                  [
+                    81
+                  ],
+                  [
+                    82
+                  ]
+                ],
+                "w": [
+                  [
+                    83
+                  ],
+                  [
+                    55,
+                    78
+                  ]
+                ],
+                "grafico": "primero antes",
+                "oral": "segundo antes",
+                "acuerdo": false
+              },
+              {
+                "id": "Ev3",
+                "g": [
+                  [
+                    16,
+                    23
+                  ],
+                  [
+                    22,
+                    23
+                  ]
+                ],
+                "w": [
+                  [
+                    32
+                  ],
+                  [
+                    29,
+                    31
+                  ]
+                ],
+                "grafico": "ambiguo",
+                "oral": "segundo antes",
+                "acuerdo": null
+              }
+            ]
+          },
+          {
+            "codigos": [
+              8,
+              711
+            ],
+            "graficas": [
+              "Br7",
+              "Bv8",
+              "Aa1",
+              "Aa8",
+              "Er6"
+            ],
+            "orales": [
+              "Br7",
+              "Br9",
+              "Bv1",
+              "Bv6",
+              "Bv8",
+              "Aa1",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa8",
+              "Er6"
+            ],
+            "ambas": [
+              "Br7",
+              "Bv8",
+              "Aa1",
+              "Aa8",
+              "Er6"
+            ],
+            "coincidencias": [
+              "Br7",
+              "Bv8",
+              "Aa8",
+              "Er6"
+            ],
+            "ordenes": [
+              {
+                "id": "Br7",
+                "g": [
+                  [
+                    6,
+                    13,
+                    33,
+                    35,
+                    41
+                  ],
+                  [
+                    4,
+                    5
+                  ]
+                ],
+                "w": [
+                  [
+                    10
+                  ],
+                  [
+                    6,
+                    8
+                  ]
+                ],
+                "grafico": "segundo antes",
+                "oral": "segundo antes",
+                "acuerdo": true
+              },
+              {
+                "id": "Bv8",
+                "g": [
+                  [
+                    19,
+                    20,
+                    26,
+                    37,
+                    39
+                  ],
+                  [
+                    14,
+                    16
+                  ]
+                ],
+                "w": [
+                  [
+                    34
+                  ],
+                  [
+                    23,
+                    27
+                  ]
+                ],
+                "grafico": "segundo antes",
+                "oral": "segundo antes",
+                "acuerdo": true
+              },
+              {
+                "id": "Aa1",
+                "g": [
+                  [
+                    24,
+                    26,
+                    28,
+                    30,
+                    57,
+                    58
+                  ],
+                  [
+                    82
+                  ]
+                ],
+                "w": [
+                  [
+                    28,
+                    30,
+                    33,
+                    35,
+                    37,
+                    66,
+                    69
+                  ],
+                  [
+                    55,
+                    78
+                  ]
+                ],
+                "grafico": "primero antes",
+                "oral": "ambiguo",
+                "acuerdo": null
+              },
+              {
+                "id": "Aa8",
+                "g": [
+                  [
+                    31
+                  ],
+                  [
+                    24,
+                    70
+                  ]
+                ],
+                "w": [
+                  [
+                    37
+                  ],
+                  [
+                    14,
+                    86
+                  ]
+                ],
+                "grafico": "ambiguo",
+                "oral": "ambiguo",
+                "acuerdo": null
+              },
+              {
+                "id": "Er6",
+                "g": [
+                  [
+                    10
+                  ],
+                  [
+                    37
+                  ]
+                ],
+                "w": [
+                  [
+                    12
+                  ],
+                  [
+                    47,
+                    48,
+                    49
+                  ]
+                ],
+                "grafico": "primero antes",
+                "oral": "primero antes",
+                "acuerdo": true
+              }
+            ]
+          },
+          {
+            "codigos": [
+              670,
+              8,
+              711
+            ],
+            "graficas": [
+              "Bv8",
+              "Aa1"
+            ],
+            "orales": [
+              "Br7",
+              "Br9",
+              "Aa1",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa8",
+              "Er6"
+            ],
+            "ambas": [
+              "Aa1"
+            ],
+            "coincidencias": [],
+            "ordenes": []
+          }
+        ]
+      },
+      {
+        "edicion": "D2",
+        "pares": {
+          "8": [
+            {
+              "id": "Br3",
+              "grupo": 2,
+              "segmento": 3
+            },
+            {
+              "id": "Br7",
+              "grupo": 7,
+              "segmento": 10
+            },
+            {
+              "id": "Br9",
+              "grupo": 1,
+              "segmento": 1
+            },
+            {
+              "id": "Bv1",
+              "grupo": 6,
+              "segmento": 8
+            },
+            {
+              "id": "Bv1",
+              "grupo": 20,
+              "segmento": 24
+            },
+            {
+              "id": "Bv6",
+              "grupo": 18,
+              "segmento": 21
+            },
+            {
+              "id": "Bv8",
+              "grupo": 20,
+              "segmento": 34
+            },
+            {
+              "id": "Aa1",
+              "grupo": 26,
+              "segmento": 28
+            },
+            {
+              "id": "Aa1",
+              "grupo": 28,
+              "segmento": 30
+            },
+            {
+              "id": "Aa1",
+              "grupo": 30,
+              "segmento": 33
+            },
+            {
+              "id": "Aa1",
+              "grupo": 32,
+              "segmento": 35
+            },
+            {
+              "id": "Aa1",
+              "grupo": 59,
+              "segmento": 66
+            },
+            {
+              "id": "Aa1",
+              "grupo": 60,
+              "segmento": 69
+            },
+            {
+              "id": "Aa3",
+              "grupo": 47,
+              "segmento": 55
+            },
+            {
+              "id": "Aa8",
+              "grupo": 30,
+              "segmento": 37
+            },
+            {
+              "id": "Er6",
+              "grupo": 10,
+              "segmento": 12
+            }
+          ],
+          "670": [
+            {
+              "id": "Br10",
+              "grupo": 22,
+              "segmento": 24
+            },
+            {
+              "id": "Bv7",
+              "grupo": 10,
+              "segmento": 12
+            },
+            {
+              "id": "Bv10",
+              "grupo": 40,
+              "segmento": 41
+            },
+            {
+              "id": "Ab5",
+              "grupo": 29,
+              "segmento": 44
+            },
+            {
+              "id": "Ab6",
+              "grupo": 22,
+              "segmento": 23
+            },
+            {
+              "id": "Aa2",
+              "grupo": 50,
+              "segmento": 52
+            },
+            {
+              "id": "Aa5",
+              "grupo": 14,
+              "segmento": 13
+            },
+            {
+              "id": "Aa6",
+              "grupo": 18,
+              "segmento": 22
+            },
+            {
+              "id": "Aa6",
+              "grupo": 64,
+              "segmento": 66
+            },
+            {
+              "id": "Er4",
+              "grupo": 14,
+              "segmento": 16
+            },
+            {
+              "id": "Er5",
+              "grupo": 20,
+              "segmento": 21
+            },
+            {
+              "id": "Er7",
+              "grupo": 12,
+              "segmento": 14
+            },
+            {
+              "id": "Er7",
+              "grupo": 15,
+              "segmento": 16
+            },
+            {
+              "id": "Er7",
+              "grupo": 17,
+              "segmento": 18
+            },
+            {
+              "id": "Er9",
+              "grupo": 23,
+              "segmento": 25
+            }
+          ],
+          "711": [
+            {
+              "id": "Br7",
+              "grupo": 4,
+              "segmento": 6
+            },
+            {
+              "id": "Br7",
+              "grupo": 5,
+              "segmento": 8
+            },
+            {
+              "id": "Bv8",
+              "grupo": 14,
+              "segmento": 23
+            },
+            {
+              "id": "Bv8",
+              "grupo": 16,
+              "segmento": 27
+            },
+            {
+              "id": "Bv9",
+              "grupo": 28,
+              "segmento": 37
+            },
+            {
+              "id": "Ab1",
+              "grupo": 44,
+              "segmento": 38
+            },
+            {
+              "id": "Ab1",
+              "grupo": 55,
+              "segmento": 57
+            },
+            {
+              "id": "Ab1",
+              "grupo": 70,
+              "segmento": 71
+            },
+            {
+              "id": "Aa7",
+              "grupo": 16,
+              "segmento": 21
+            },
+            {
+              "id": "Aa7",
+              "grupo": 34,
+              "segmento": 39
+            },
+            {
+              "id": "Aa7",
+              "grupo": 46,
+              "segmento": 56
+            },
+            {
+              "id": "Aa7",
+              "grupo": 56,
+              "segmento": 70
+            },
+            {
+              "id": "Aa8",
+              "grupo": 67,
+              "segmento": 86
+            },
+            {
+              "id": "Er6",
+              "grupo": 38,
+              "segmento": 47
+            },
+            {
+              "id": "Ev3",
+              "grupo": 22,
+              "segmento": 29
+            },
+            {
+              "id": "Ev3",
+              "grupo": 23,
+              "segmento": 31
+            }
+          ]
+        },
+        "resumen": [
+          {
+            "codigos": [
+              670,
+              8
+            ],
+            "graficas": [
+              "Br10",
+              "Bv8",
+              "Bv10",
+              "Ab2",
+              "Ab3",
+              "Ab4",
+              "Ab5",
+              "Ab7",
+              "Aa1",
+              "Aa5",
+              "Er4",
+              "Er7",
+              "Er8"
+            ],
+            "orales": [
+              "Br3",
+              "Br7",
+              "Br9",
+              "Aa1",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa8",
+              "Er6"
+            ],
+            "ambas": [
+              "Aa1",
+              "Aa5"
+            ],
+            "coincidencias": [],
+            "ordenes": [
+              {
+                "id": "Aa1",
+                "g": [
+                  [
+                    83
+                  ],
+                  [
+                    26,
+                    28,
+                    30,
+                    32,
+                    59,
+                    60
+                  ]
+                ],
+                "w": [
+                  [
+                    83
+                  ],
+                  [
+                    28,
+                    30,
+                    33,
+                    35,
+                    37,
+                    66,
+                    69
+                  ]
+                ],
+                "grafico": "segundo antes",
+                "oral": "segundo antes",
+                "acuerdo": true
+              },
+              {
+                "id": "Aa5",
+                "g": [
+                  [
+                    14
+                  ],
+                  [
+                    42,
+                    73
+                  ]
+                ],
+                "w": [
+                  [
+                    13,
+                    60,
+                    71,
+                    86
+                  ],
+                  [
+                    62,
+                    63,
+                    68,
+                    69,
+                    70
+                  ]
+                ],
+                "grafico": "primero antes",
+                "oral": "ambiguo",
+                "acuerdo": null
+              }
+            ]
+          },
+          {
+            "codigos": [
+              670,
+              711
+            ],
+            "graficas": [
+              "Bv8",
+              "Ab1",
+              "Aa1",
+              "Ev3"
+            ],
+            "orales": [
+              "Br7",
+              "Br9",
+              "Br10",
+              "Bv2",
+              "Bv3",
+              "Bv9",
+              "Bv10",
+              "Bv12",
+              "Ab5",
+              "Ab6",
+              "Aa1",
+              "Aa2",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa6",
+              "Aa8",
+              "Er1",
+              "Er4",
+              "Er5",
+              "Er6",
+              "Er9",
+              "Ev3"
+            ],
+            "ambas": [
+              "Aa1",
+              "Ev3"
+            ],
+            "coincidencias": [],
+            "ordenes": [
+              {
+                "id": "Aa1",
+                "g": [
+                  [
+                    83
+                  ],
+                  [
+                    84
+                  ]
+                ],
+                "w": [
+                  [
+                    83
+                  ],
+                  [
+                    55,
+                    78
+                  ]
+                ],
+                "grafico": "primero antes",
+                "oral": "segundo antes",
+                "acuerdo": false
+              },
+              {
+                "id": "Ev3",
+                "g": [
+                  [
+                    16,
+                    23
+                  ],
+                  [
+                    22,
+                    23
+                  ]
+                ],
+                "w": [
+                  [
+                    32
+                  ],
+                  [
+                    29,
+                    31
+                  ]
+                ],
+                "grafico": "ambiguo",
+                "oral": "segundo antes",
+                "acuerdo": null
+              }
+            ]
+          },
+          {
+            "codigos": [
+              8,
+              711
+            ],
+            "graficas": [
+              "Br7",
+              "Bv8",
+              "Aa1",
+              "Aa8",
+              "Er6"
+            ],
+            "orales": [
+              "Br7",
+              "Br9",
+              "Bv1",
+              "Bv6",
+              "Bv8",
+              "Aa1",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa8",
+              "Er6"
+            ],
+            "ambas": [
+              "Br7",
+              "Bv8",
+              "Aa1",
+              "Aa8",
+              "Er6"
+            ],
+            "coincidencias": [
+              "Br7",
+              "Bv8",
+              "Aa8",
+              "Er6"
+            ],
+            "ordenes": [
+              {
+                "id": "Br7",
+                "g": [
+                  [
+                    7,
+                    14,
+                    34,
+                    36,
+                    42
+                  ],
+                  [
+                    4,
+                    5
+                  ]
+                ],
+                "w": [
+                  [
+                    10
+                  ],
+                  [
+                    6,
+                    8
+                  ]
+                ],
+                "grafico": "segundo antes",
+                "oral": "segundo antes",
+                "acuerdo": true
+              },
+              {
+                "id": "Bv8",
+                "g": [
+                  [
+                    19,
+                    20,
+                    26,
+                    37,
+                    39
+                  ],
+                  [
+                    14,
+                    16
+                  ]
+                ],
+                "w": [
+                  [
+                    34
+                  ],
+                  [
+                    23,
+                    27
+                  ]
+                ],
+                "grafico": "segundo antes",
+                "oral": "segundo antes",
+                "acuerdo": true
+              },
+              {
+                "id": "Aa1",
+                "g": [
+                  [
+                    26,
+                    28,
+                    30,
+                    32,
+                    59,
+                    60
+                  ],
+                  [
+                    84
+                  ]
+                ],
+                "w": [
+                  [
+                    28,
+                    30,
+                    33,
+                    35,
+                    37,
+                    66,
+                    69
+                  ],
+                  [
+                    55,
+                    78
+                  ]
+                ],
+                "grafico": "primero antes",
+                "oral": "ambiguo",
+                "acuerdo": null
+              },
+              {
+                "id": "Aa8",
+                "g": [
+                  [
+                    30
+                  ],
+                  [
+                    24,
+                    67
+                  ]
+                ],
+                "w": [
+                  [
+                    37
+                  ],
+                  [
+                    14,
+                    86
+                  ]
+                ],
+                "grafico": "ambiguo",
+                "oral": "ambiguo",
+                "acuerdo": null
+              },
+              {
+                "id": "Er6",
+                "g": [
+                  [
+                    10
+                  ],
+                  [
+                    38
+                  ]
+                ],
+                "w": [
+                  [
+                    12
+                  ],
+                  [
+                    47,
+                    48,
+                    49
+                  ]
+                ],
+                "grafico": "primero antes",
+                "oral": "primero antes",
+                "acuerdo": true
+              }
+            ]
+          },
+          {
+            "codigos": [
+              670,
+              8,
+              711
+            ],
+            "graficas": [
+              "Bv8",
+              "Aa1"
+            ],
+            "orales": [
+              "Br7",
+              "Br9",
+              "Aa1",
+              "Aa3",
+              "Aa4",
+              "Aa5",
+              "Aa8",
+              "Er6"
+            ],
+            "ambas": [
+              "Aa1"
+            ],
+            "coincidencias": [],
+            "ordenes": []
+          }
+        ]
+      }
+    ]
+  },
+  "R158": [
+    {
+      "edicion": "D1",
+      "lineas": 244,
+      "objetos": 14,
+      "grupos": [
+        {
+          "id": "Hv11",
+          "grupo": 41,
+          "componentes": [
+            41,
+            74
+          ]
+        },
+        {
+          "id": "Ca7",
+          "grupo": 13,
+          "componentes": [
+            74,
+            40
+          ]
+        },
+        {
+          "id": "Gv4",
+          "grupo": 30,
+          "componentes": [
+            40,
+            74
+          ]
+        }
+      ],
+      "santiago": {
+        "id": "Gv4",
+        "desde": 28,
+        "hasta": 33,
+        "contexto": [
+          [
+            8
+          ],
+          [
+            5,
+            76
+          ],
+          [
+            40,
+            74
+          ],
+          [
+            0
+          ],
+          [
+            9
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "edicion": "D2",
+      "lineas": 338,
+      "objetos": 24,
+      "grupos": [
+        {
+          "id": "Ca7",
+          "grupo": 13,
+          "componentes": [
+            74,
+            40
+          ]
+        },
+        {
+          "id": "Hb11",
+          "grupo": 42,
+          "componentes": [
+            41,
+            74
+          ]
+        }
+      ],
+      "santiago": {
+        "id": "Gb4",
+        "desde": 28,
+        "hasta": 33,
+        "contexto": [
+          [
+            8
+          ],
+          [
+            5,
+            76
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            0
+          ],
+          [
+            9
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    }
+  ]
+}

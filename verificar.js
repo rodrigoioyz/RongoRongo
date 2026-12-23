@@ -71,6 +71,18 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R157–R158. Reutilizar solo los emparejamientos ya publicados.
+const cobertura = require('./docs/cobertura.js')
+assert.deepEqual(cobertura, JSON.parse(read('docs/cobertura.json')))
+for(const ed of cobertura.R157.resultados){
+  assert.deepEqual(ed.resumen[3].ambas,['Aa1'])
+  assert.deepEqual(ed.resumen[3].coincidencias,[])
+  assert.deepEqual(ed.resumen[2].coincidencias,['Br7','Bv8','Aa8','Er6'])
+  assert.equal(ed.resumen[1].ordenes.find(t=>t.id==='Aa1').acuerdo,false)
+}
+assert.deepEqual(cobertura.R158.map(e=>e.santiago.contexto[2]),[[40,74],[40,0]])
+console.log('R157–R158 · cobertura de R054 y contraste de Gv4 verificados')
+
 require('./mamari/cotejo.js')
 const canto = require('./mamari/canto.json')
 assert.equal(canto.rows.length,8)

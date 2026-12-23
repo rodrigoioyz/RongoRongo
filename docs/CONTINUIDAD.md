@@ -30,6 +30,11 @@ Otra agrupación digital sirve para medir sensibilidad. Los paralelos G/K y H/P/
 
 ## Agenda de investigación
 
+### Después de R158
+
+- [R157](METAANALISIS.md) cruzó la cobertura de las tres asociaciones de R054 en A, B y E. No reutilizar Aa1, Br7, Bv8, Er6 o Aa8 como validación ciega de sus resultados.
+- [R158](contrasteHua.md) identificó el grupo 30 de Gv4 como prioridad material. La concordancia de Barthel ya incluye las dos disposiciones con 040. Para avanzar hace falta una observación independiente de los trazos o del sentido, según la pregunta.
+
 ### Después de R156
 
 - R147–R151 ya cubren fotografía, relieve de INSCRIBE, figura 5 de Inui y las dos líneas completas. La etiqueta de Cb12 difiere entre fuentes. Mantener este desacuerdo visible. Los recortes provienen del mismo JPEG.

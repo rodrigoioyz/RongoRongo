@@ -25,8 +25,6 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | V79–V90 | ¿El orden agrega información léxica y gramatical? | Los signos ayudaron a recuperar palabras de Metoro. Etiquetar los estados de un modelo no estableció su significado. |
 | R001–R018 | ¿Qué se transfiere entre textos? | Se separaron reconocimiento, generación y restitución gráfica. Se corrigió el índice usado para 006. |
 | R019–R046 | ¿Qué reglas sobreviven al cambio de contexto? | El orden de H/P se puede reconstruir. Los contraejemplos limitan las lecturas generales de 209, 076 y 093. Las hipótesis sobre 007, 016 y 017 requieren controles diferentes. |
-
-El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 | R047–R055 | ¿Qué comunica una línea completa de Mamari? | El orden lunar es reconstruible de manera condicional. Tres asociaciones con el recitado se sostienen fuera de la pieza. |
 | R056–R060 | ¿Qué identifica la transición en Mamari? | La orientación del pez cambia entre los cierres IV y V. Una incisión en el canto contradice la regla estricta. |
 | R061–R067 | ¿Puede anticiparse una curva a partir de la figura? | Las versiones de H, P y Q permiten ubicar la curva junto a 592. El final 300.077 no se generaliza a Bv3. |
@@ -50,6 +48,9 @@ El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada 
 | R144–R146 | ¿Qué conserva el paralelo de Mamari? | Se mantiene manu rere con dos aves distintas. Persiste la diferencia entre A y C para 050 sin sufijo. |
 | R147–R151 | ¿Qué se ve al comparar la madera y la recitación? | Cambian el perfil superior y la posición del creciente. La expresión de vuelo persiste y dos términos invierten su orden. |
 | R152–R156 | ¿Se puede separar la forma del ave del orden y trasladar la lectura? | Nb5 aporta un tercer cruce gráfico. Ca8 falla en la prueba contigua. El inicio común no produce casos nuevos con voz. |
+| R157–R158 | ¿Qué falta para recuperar expresiones? | [Coincidencia de las asociaciones de R054](METAANALISIS.md) y [lectura pendiente en Santiago](contrasteHua.md). |
+
+El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 
 ## 3. Material y método
 
@@ -172,6 +173,8 @@ La gramática descriptiva de Kieviet (2017) proporciona un marco de comparación
 En [R034](../iteraciones/hitos.md#r034) se eligió entre dos órdenes. El acierto fue del 60,6–60,9 % para palabras y del 50,8–51,4 % para inicios gramaticales con la misma palabra, con referencia del 50 %. Esto deja abierta la proporción de gramática escrita. Los modelos pueden compartir rasgos.
 
 ## 6. Contraste pendiente
+
+La [síntesis de R157](METAANALISIS.md) distingue la prueba de significado de los controles internos. El [cotejo de R158](contrasteHua.md) prioriza Gv4 para resolver una diferencia material. El siguiente contraste de vocabulario permitiría revisar la consistencia de la segmentación.
 
 [R046](../iteraciones/hitos.md#r046) identifica Er5, Hv6 y Pv8 tras tres grupos con 053. E y H cierran con 017, P con 016. H y P comparten texto. Con Bv11 excluida y margen de dos segmentos, 017 y *kotia* coinciden en 7/14 frente a 1,72 esperadas en el control. Para 016 con *kotia* se obtienen 0/6. La hipótesis de *koti* en Er2 sigue abierta.
 

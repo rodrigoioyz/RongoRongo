@@ -3505,5 +3505,33 @@
     "version": null,
     "revision": "Mamari · R156",
     "ruta": "mamari/inicioAve.json"
+  },
+  {
+    "name": "METAANALISIS.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Síntesis · R157",
+    "ruta": "docs/METAANALISIS.md"
+  },
+  {
+    "name": "cobertura.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Síntesis · R157",
+    "ruta": "docs/cobertura.js"
+  },
+  {
+    "name": "cobertura.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Síntesis · R157",
+    "ruta": "docs/cobertura.json"
+  },
+  {
+    "name": "contrasteHua.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Síntesis · R158",
+    "ruta": "docs/contrasteHua.md"
   }
 ]
