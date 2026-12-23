@@ -1,0 +1,28 @@
+[
+  {
+    "lines": 238,
+    "cuts": 199,
+    "counts": {
+      "within4": 13487,
+      "within5": 13252,
+      "within6": 13017,
+      "across4": 593,
+      "across5": 789,
+      "across6": 985
+    },
+    "hits": []
+  },
+  {
+    "lines": 332,
+    "cuts": 280,
+    "counts": {
+      "within4": 13853,
+      "within5": 13583,
+      "within6": 13315,
+      "across4": 691,
+      "across5": 920,
+      "across6": 1149
+    },
+    "hits": []
+  }
+]
