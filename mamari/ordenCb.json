@@ -1,0 +1,376 @@
+[
+  {
+    "stats": [
+      {
+        "order": "3.40",
+        "n": 2,
+        "lines": 2,
+        "nearA": 1,
+        "nearB": 1,
+        "counts": {
+          "match": 0,
+          "opposite": 1,
+          "ambiguous": 0,
+          "none": 1
+        }
+      },
+      {
+        "order": "40.3",
+        "n": 4,
+        "lines": 3,
+        "nearA": 0,
+        "nearB": 0,
+        "counts": {
+          "match": 0,
+          "opposite": 0,
+          "ambiguous": 0,
+          "none": 4
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "Ab2",
+        "G": 21,
+        "order": "40.3",
+        "W": 22,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Ab3",
+        "G": 5,
+        "order": "40.3",
+        "W": 6,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Ab3",
+        "G": 20,
+        "order": "40.3",
+        "W": 26,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Ab5",
+        "G": 15,
+        "order": "3.40",
+        "W": 18,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Ab5",
+        "G": 28,
+        "order": "40.3",
+        "W": 34,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Cb10",
+        "G": 20,
+        "order": "3.40",
+        "W": 27,
+        "nearA": true,
+        "nearB": true,
+        "local": [
+          {
+            "start": 28,
+            "end": 28,
+            "order": "3.40"
+          }
+        ],
+        "alignment": "match"
+      },
+      {
+        "id": "Cb12",
+        "G": 13,
+        "order": "40.3",
+        "W": 14,
+        "nearA": true,
+        "nearB": true,
+        "local": [
+          {
+            "start": 14,
+            "end": 15,
+            "order": "40.3"
+          }
+        ],
+        "alignment": "match"
+      },
+      {
+        "id": "Ca8",
+        "G": 7,
+        "order": "3.40",
+        "W": 7,
+        "nearA": true,
+        "nearB": true,
+        "local": [
+          {
+            "start": 7,
+            "end": 8,
+            "order": "40.3"
+          }
+        ],
+        "alignment": "opposite"
+      }
+    ],
+    "oral": [
+      {
+        "id": "Cb10",
+        "pairs": [
+          {
+            "start": 28,
+            "end": 28,
+            "order": "3.40"
+          }
+        ]
+      },
+      {
+        "id": "Cb12",
+        "pairs": [
+          {
+            "start": 14,
+            "end": 15,
+            "order": "40.3"
+          }
+        ]
+      },
+      {
+        "id": "Ca8",
+        "pairs": [
+          {
+            "start": 7,
+            "end": 8,
+            "order": "40.3"
+          },
+          {
+            "start": 8,
+            "end": 9,
+            "order": "3.40"
+          }
+        ]
+      },
+      {
+        "id": "Ca6",
+        "pairs": [
+          {
+            "start": 21,
+            "end": 22,
+            "order": "40.3"
+          },
+          {
+            "start": 22,
+            "end": 22,
+            "order": "40.3"
+          },
+          {
+            "start": 22,
+            "end": 23,
+            "order": "3.40"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stats": [
+      {
+        "order": "3.40",
+        "n": 2,
+        "lines": 2,
+        "nearA": 1,
+        "nearB": 1,
+        "counts": {
+          "match": 1,
+          "opposite": 0,
+          "ambiguous": 0,
+          "none": 1
+        }
+      },
+      {
+        "order": "40.3",
+        "n": 4,
+        "lines": 3,
+        "nearA": 0,
+        "nearB": 0,
+        "counts": {
+          "match": 0,
+          "opposite": 0,
+          "ambiguous": 0,
+          "none": 4
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "Ab2",
+        "G": 21,
+        "order": "40.3",
+        "W": 22,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Ab3",
+        "G": 5,
+        "order": "40.3",
+        "W": 6,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Ab3",
+        "G": 21,
+        "order": "40.3",
+        "W": 27,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Ab5",
+        "G": 14,
+        "order": "3.40",
+        "W": 17,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Ab5",
+        "G": 27,
+        "order": "40.3",
+        "W": 34,
+        "nearA": false,
+        "nearB": false,
+        "local": [],
+        "alignment": "none"
+      },
+      {
+        "id": "Cb10",
+        "G": 20,
+        "order": "3.40",
+        "W": 27,
+        "nearA": true,
+        "nearB": true,
+        "local": [
+          {
+            "start": 28,
+            "end": 28,
+            "order": "3.40"
+          }
+        ],
+        "alignment": "match"
+      },
+      {
+        "id": "Cb12",
+        "G": 13,
+        "order": "40.3",
+        "W": 14,
+        "nearA": true,
+        "nearB": true,
+        "local": [
+          {
+            "start": 14,
+            "end": 15,
+            "order": "40.3"
+          }
+        ],
+        "alignment": "match"
+      },
+      {
+        "id": "Ca8",
+        "G": 11,
+        "order": "3.40",
+        "W": 9,
+        "nearA": true,
+        "nearB": true,
+        "local": [
+          {
+            "start": 8,
+            "end": 9,
+            "order": "3.40"
+          }
+        ],
+        "alignment": "match"
+      }
+    ],
+    "oral": [
+      {
+        "id": "Cb10",
+        "pairs": [
+          {
+            "start": 28,
+            "end": 28,
+            "order": "3.40"
+          }
+        ]
+      },
+      {
+        "id": "Cb12",
+        "pairs": [
+          {
+            "start": 14,
+            "end": 15,
+            "order": "40.3"
+          }
+        ]
+      },
+      {
+        "id": "Ca8",
+        "pairs": [
+          {
+            "start": 7,
+            "end": 8,
+            "order": "40.3"
+          },
+          {
+            "start": 8,
+            "end": 9,
+            "order": "3.40"
+          }
+        ]
+      },
+      {
+        "id": "Ca6",
+        "pairs": [
+          {
+            "start": 21,
+            "end": 22,
+            "order": "40.3"
+          },
+          {
+            "start": 22,
+            "end": 22,
+            "order": "40.3"
+          },
+          {
+            "start": 22,
+            "end": 23,
+            "order": "3.40"
+          }
+        ]
+      }
+    ]
+  }
+]
