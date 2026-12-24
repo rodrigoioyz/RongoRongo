@@ -1,0 +1,21 @@
+# Mamari · Qué contaría como evidencia sobre 600 en Ca8
+
+24 de diciembre de 2026 · [Antecedentes y supuestos conocidos](rongoCa8.md) · [Variante de 2012](ordenFinalCa8.md) · [Cierre del canto](canto.md)
+
+Ya se conocen la secuencia 711 / 600 / cinco 040 / 390.041, los nombres locales y las fotografías de R237. Guy (1990, p. 143) propone una pista para Tane. Horley (2011, fig. 9) discute otra explicación. Valério (2024, p. 212) deja abierta la relación entre 600 y 040. Este es un protocolo exploratorio escrito antes de calcular los contrastes que siguen. Se prescinde del recitado en todos ellos. No se vuelve a buscar Rongo desde Mutu.
+
+## Hipótesis que se pueden distinguir
+
+- A. El ave consume una noche y los cinco crecientes consumen otras cinco. Predice seis puestos en VII. Si un creciente deja de contar, ya es otra hipótesis.
+- B. El ave califica el primer creciente sin ocupar otro puesto. Predice cinco puestos y algún indicio de asociación preferente a la derecha. Una ligadura apoyaría la unión gráfica. La falta de ligadura no excluye una relación entre signos separados.
+- C. El ave marca el comienzo de una sección. En la versión fuerte debe funcionar como el delimitador habitual o reemplazarlo. En la versión débil es una indicación especial que se suma a ese delimitador solo en algunos lugares. Una marca inicial y un modificador del primer signo pueden ocupar exactamente el mismo punto.
+- D. Como control, podría ser una indicación sin valor de noche que depende del cierre anterior o del conjunto completo. No se elegirá B por descarte si los datos también permiten C débil o D.
+
+## Pruebas previstas
+
+1. **Contar alrededor del cambio de ciclo.** En las listas S1 con dos series de *kore*, contar cuántas entradas quedan entre el final de la segunda y el principio de la primera volviendo por el comienzo. Excluir los propios *kore*. Comparar primero RPN1–3, que tienen series de seis y cinco, y separar las listas externas. Conservar huecos interiores e informar de ellos. En la madera fijar tres puestos en VI, cinco o seis en VII y dos o tres en I según cuente 030. Mostrar qué ocurre al admitir cero, una o dos noches adicionales de los dos 040 de Ca9. Enumerar todos los ajustes que cierran el intervalo, sin darles probabilidades iguales ni contarlos como votos. El grupo 280 385 385 se deja sin valor nocturno en ese modelo. Comprobar qué cambia si se le asigna una noche. Contrastar además el número total de grupos por tramo con los huecos que deja cada lista entre ambas series en la otra mitad.
+2. **Ocultar el ave y localizar el límite.** Derivar la secuencia común de los cierres completos distintos de VII en las dos matrices. Comprobar si el final de VII se reconoce sin 600 y si el ave está sistemáticamente en la primera posición posterior. Distinguir el 600 combinado de Ca7, la laguna de D1 al inicio de Ca8 y el canto II. Examinar todos los 711 de fuera del pasaje como control. Este contraste busca la extensión del delimitador, no el giro del pez de R060.
+3. **Comparar la unión gráfica.** Examinar la relación de 600 con el pez anterior y con el primer arco posterior. Usar como referencia los cuatro espacios internos entre los cinco 040 y la unión 074f.040 de Ca7. Buscar contacto de trazos en el relieve o en fotografías sin realzar. En la lámina histórica, medir distancias entre contornos visibles de la misma línea y explicitar la incertidumbre de los realces. No convertir una distancia en una frontera de palabra.
+4. **Buscar una repetición fuera del pasaje.** En cada edición, sin cruzar líneas, separar contactos de 600 y 040 en ambos órdenes dentro del grupo y entre grupos. Contar también si 600 aislado precede o sigue series máximas de al menos dos grupos simples idénticos de otro código legible. Publicar los casos y contrastar el umbral de tres. Para sostener una tendencia general de apertura se exigirán ejemplos en más de una tablilla ajena a C y el mismo sentido al elevar el umbral. No atribuir a otras repeticiones función calendárica.
+
+La coincidencia de D1 y D2 es una comprobación editorial. Las listas tienen dependencias y las posiciones del grupo ya se han examinado. Estos controles no constituyen una validación lingüística independiente. Todo contraste añadido tras ver los resultados se identificará como exploratorio.
