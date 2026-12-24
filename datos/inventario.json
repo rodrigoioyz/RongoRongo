@@ -4009,5 +4009,75 @@
     "version": null,
     "revision": "Serie 022 · R203",
     "ruta": "serie022/voz022.js"
+  },
+  {
+    "name": "planNumerales.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R204",
+    "ruta": "mamari/planNumerales.md"
+  },
+  {
+    "name": "numerales.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R205",
+    "ruta": "mamari/numerales.md"
+  },
+  {
+    "name": "numerales.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R205",
+    "ruta": "mamari/numerales.js"
+  },
+  {
+    "name": "numerales.json",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R205",
+    "ruta": "mamari/numerales.json"
+  },
+  {
+    "name": "comprobarNumerales.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R205",
+    "ruta": "mamari/comprobarNumerales.js"
+  },
+  {
+    "name": "vozYSignos.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Mamari · R206",
+    "ruta": "mamari/vozYSignos.md"
+  },
+  {
+    "name": "pares022.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R207",
+    "ruta": "serie022/pares022.md"
+  },
+  {
+    "name": "pares022.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R207",
+    "ruta": "serie022/pares022.js"
+  },
+  {
+    "name": "limites022.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R208",
+    "ruta": "serie022/limites022.md"
+  },
+  {
+    "name": "limites022.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R208",
+    "ruta": "serie022/limites022.js"
   }
 ]

@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 203 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 208 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -209,3 +209,8 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R201](hitos.md#r201) | Auditoría del corpus rapanui | ¿Cuánto depende la búsqueda de los duplicados y del límite de fila? | Control de datos |
 | [R202](hitos.md#r202) | Ocho territorios | ¿Ocho referentes exigen ocho comienzos iguales? | Contraste lingüístico |
 | [R203](hitos.md#r203) | La voz en Aa1 | ¿Completan las menciones de hokohuki la cuenta de tapamea? | Prueba de transferencia |
+| [R204](hitos.md#r204) | Dos y tres en el recitado | ¿Se conserva la cantidad una vez fijadas las posiciones? | Protocolo de réplica |
+| [R205](hitos.md#r205) | Numerales en 81 líneas | ¿Aparecen erua y etoru junto a repeticiones del mismo número? | Réplica parcial |
+| [R206](hitos.md#r206) | Voz y signos en 28 líneas | ¿Hasta dónde permite interpretar la tablilla la serie del ave? | Revisión de la evidencia |
+| [R207](hitos.md#r207) | Dos 022 en Mamari y Keiti | ¿La expresión hokohuki erua coincide con un par de figuras? | Paralelo exploratorio |
+| [R208](hitos.md#r208) | Límites de la serie de 022 | ¿Se recuperan los extremos ocultando 554 y 553? | Control estructural |

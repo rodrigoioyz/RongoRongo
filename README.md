@@ -10,6 +10,8 @@
 
 | Para consultar | Contenido |
 |---|---|
+| [Qué recitó Metoro en cada línea](mamari/vozYSignos.md) · [Dos y tres en 81 líneas](mamari/numerales.md) | R204–R206 · Las cantidades se corresponden con repeticiones en Mamari. El resultado externo depende del margen. El vínculo entre 400 y el vuelo se restringe a una serie. |
+| [Pares de 022](serie022/pares022.md) · [Límites sin usar la voz](serie022/limites022.md) | R207–R208 · Dos casos de *hokohuki erua* cerca de pares simples. Tahua y P conservan los mismos extremos al ocultar 554 y 553. |
 | [La serie de 022](serie022/README.md) · [Comparación de los dibujos](serie022/formas.md) · [Metoro y Mamari](serie022/voz022.md) | R198–R203 · Tahua y P coinciden en los últimos cinco intervalos. Las diez marcas de Aa1 superan las siete menciones de *tapamea*. Se contrastó la hipótesis de ocho nombres con 94 tablas distintas del corpus rapanui. |
 | [Mamari, las 28 líneas](mamari/README.md#mamari-línea-por-línea) · [Ca1–Ca14](mamari/lecturaCa.md) · [Cb1–Cb14](mamari/lecturaCb.md) | R192–R197 · Dos transcripciones, 802 segmentos de Metoro y 140 glosas en español. Cada línea distingue lo que se reconoce, lo que se infiere y lo que sigue abierto. |
 | [Las seis vueltas de Ca10 a Ca12](mamari/serieMoko.md) | R194 · En esta serie 400 y 430 coinciden con dos maneras de describir el ave. El contraste no se sostiene como regla general. |
@@ -25,10 +27,10 @@
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
 | [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 73 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 203 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 208 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 573 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 583 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
 ## Contexto

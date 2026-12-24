@@ -224,6 +224,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R197 · Visor de las 28 líneas](../mamari/lecturaMamari.html) | R192–R196 · *Rongorongo C-a Mamari* y *Rongorongo C-b Mamari*, 1935, Wikimedia Commons, CC BY-SA 3.0. Franjas orientativas y giros del proyecto. |
 | [R198](../serie022/plan.md) · [R199](../serie022/intervalos.md) · [R200](../serie022/formas.md) | Barthel, 1958, pp. 44, 61–62 · Spaelti, s. f., biblioteca gráfica Barthel/CEIPP y paralelos P–H–Q 4 y 5 · matrices del proyecto |
 | [R201](../serie022/corpus.md) · [R202](../serie022/ejemplos.md) · [R203](../serie022/voz022.md) | Davletshin, Kozmin y Korovina, s. f., ediciones digitales de Vives Solar, Métraux y Englert · *Metoro’s readings*, s. f. · Barthel, 1958 · R039 |
+| [R204](../mamari/planNumerales.md) · [R205](../mamari/numerales.md) · [R206](../mamari/vozYSignos.md) | Resumen de contraste suministrado al proyecto, sin programa adjunto y conservado como antecedente en R204 · Barthel, 1958, pp. 190–195 · R192–R197 · Valério, 2024 · matrices del proyecto |
+| [R207](../serie022/pares022.md) · [R208](../serie022/limites022.md) | Barthel, 1958, pp. 50, 56, 181, 194, 199 y 279, notas 3 y 11 · clasificación de R039 · R199 y R205 · matrices del proyecto |
 
 ## Ediciones digitales y pasajes
 

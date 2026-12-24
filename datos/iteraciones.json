@@ -3802,6 +3802,73 @@
         "voz022.js",
         "listas.json"
       ]
+    },
+    {
+      "id": "R204",
+      "fecha": "2026-12-23",
+      "tema": "Dos y tres en el recitado",
+      "pregunta": "¿Se conserva la cantidad una vez fijadas las posiciones?",
+      "estado": "Protocolo de réplica",
+      "hallazgo": "El informe aportado no incluía programa ni criterio de proyección. Se fijó una réplica conceptual con rachas máximas, margen de dos segmentos, una pareja por mención y dos pruebas que distinguen proximidad de cantidad.",
+      "decision": "Excluir Ca10 y Ca11. Documentar diferencias con la tabla de partida sin ajustar el margen a sus aciertos.",
+      "fuentes": [
+        "planNumerales.md"
+      ]
+    },
+    {
+      "id": "R205",
+      "fecha": "2026-12-23",
+      "tema": "Numerales en 81 líneas",
+      "pregunta": "¿Aparecen erua y etoru junto a repeticiones del mismo número?",
+      "estado": "Réplica parcial",
+      "hallazgo": "En Mamari se reproducen 16 y 17 aciertos de 32 menciones. Fuera hay 6 de 34 en ambas ediciones frente a 4,08 y 4,07 esperados, con p de 0,194 y 0,191. Ampliar el margen a tres da 9 fuera y 17 en C en ambas. Solo cuatro líneas de C discriminan las cantidades en la prueba condicional.",
+      "decision": "Mantener separados recuento visual y expresión de un numeral escrito. Informar la sensibilidad del control externo y conservar las cuentas por línea.",
+      "fuentes": [
+        "numerales.md",
+        "numerales.js",
+        "numerales.json",
+        "comprobarNumerales.js"
+      ]
+    },
+    {
+      "id": "R206",
+      "fecha": "2026-12-23",
+      "tema": "Voz y signos en 28 líneas",
+      "pregunta": "¿Hasta dónde permite interpretar la tablilla la serie del ave?",
+      "estado": "Revisión de la evidencia",
+      "hallazgo": "La síntesis separa las palabras atribuidas a Metoro de las formas gráficas. La tabla de las seis vueltas tiene una separación en veinte en la dirección observada y dos en veinte contando la inversa. El patrón se identificó retrospectivamente.",
+      "decision": "Registrar 400 con rere como asociación local sin confirmar fuera de la serie. En Ca11 W19 no hay numeral explícito para uno.",
+      "fuentes": [
+        "vozYSignos.md",
+        "serieMoko.md",
+        "serieMoko.js"
+      ]
+    },
+    {
+      "id": "R207",
+      "fecha": "2026-12-23",
+      "tema": "Dos 022 en Mamari y Keiti",
+      "pregunta": "¿La expresión hokohuki erua coincide con un par de figuras?",
+      "estado": "Paralelo exploratorio",
+      "hallazgo": "Ca5 W10 y Ev8 W32 se sitúan cerca de parejas de 022 sin sufijo. En solo dos de seis parejas simples aparece la expresión. Bv12 W33 invierte el orden verbal y no tiene 022 identificado. Allí se observa el grupo simétrico 065.200.065.",
+      "decision": "Distinguir el 022 sin sufijo de 022f y conservar la grafía separada de Ev8. No proyectar la expresión a las diez marcas de Aa1.",
+      "fuentes": [
+        "pares022.md",
+        "pares022.js"
+      ]
+    },
+    {
+      "id": "R208",
+      "fecha": "2026-12-23",
+      "tema": "Límites de la serie de 022",
+      "pregunta": "¿Se recuperan los extremos ocultando 554 y 553?",
+      "estado": "Control estructural",
+      "hallazgo": "Al rastrear 022 y 015 022 en todas las líneas, Aa1 y P5 son las dos únicas series de diez marcas a distancia interior de uno a tres componentes. En las dos, 554 precede a la primera marca y 553 ocupa el último intervalo. Otros códigos tienen rachas más largas.",
+      "decision": "Dejar abiertas la hipótesis de ocho entradas enmarcadas y la de 553 como novena. La detección retrospectiva no establece una función gramatical ni solar.",
+      "fuentes": [
+        "limites022.md",
+        "limites022.js"
+      ]
     }
   ]
 }

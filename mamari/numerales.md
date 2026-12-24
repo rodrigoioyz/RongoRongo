@@ -64,6 +64,6 @@ En la secuencia final, G21, G24–25 y G28–30 contienen respectivamente uno, d
 
 ## Reproducción
 
-Desde la raíz ejecutar `node mamari/numerales.js`. El argumento `--guardar` regenera el JSON. Cada fila contiene las rachas, las menciones, las parejas G y W, el histograma de giros por número de aciertos desde cero y las puntuaciones de las permutaciones. Los controles automáticos cubren daños, rachas largas, asignación ordenada y cálculo de la cola. La enumeración directa de emparejamientos se contrastó además con la programación dinámica en 8448 giros, incluidas las dos líneas excluidas de cada matriz.
+Desde la raíz ejecutar `node mamari/numerales.js`. El argumento `--guardar` regenera el JSON. Cada fila contiene las rachas, las menciones, las parejas G y W, el histograma de giros por número de aciertos desde cero y las puntuaciones de las permutaciones. Los controles automáticos cubren daños, rachas largas, asignación ordenada y cálculo de la cola. La [enumeración directa de emparejamientos](comprobarNumerales.js) se contrastó además con la programación dinámica en 8448 giros, incluidas las dos líneas excluidas de cada matriz.
 
 [Transcripción de Mamari, Barthel, p. 194](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=26) · [Ca5](lecturaCa.md#ca5) · [Cb13](lecturaCb.md#cb13) · [Voz y variantes](vozMamari.md)

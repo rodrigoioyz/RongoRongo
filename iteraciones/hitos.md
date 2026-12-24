@@ -2236,3 +2236,58 @@ En Aa1 hay siete segmentos con tapamea. Con dos hokohuki en W20–41 se llega a 
 **Decisión.** Descartar la equivalencia automática. Mantener separadas la recitación y las diez marcas 022f del pasaje.
 
 [voz022.md](../serie022/voz022.md) · [voz022.js](../serie022/voz022.js) · [listas.json](../serie022/listas.json)
+
+## R204
+
+**Dos y tres en el recitado · ¿Se conserva la cantidad una vez fijadas las posiciones?**
+2026-12-23 · Protocolo de réplica
+
+El informe aportado no incluía programa ni criterio de proyección. Se fijó una réplica conceptual con rachas máximas, margen de dos segmentos, una pareja por mención y dos pruebas que distinguen proximidad de cantidad.
+
+**Decisión.** Excluir Ca10 y Ca11. Documentar diferencias con la tabla de partida sin ajustar el margen a sus aciertos.
+
+[planNumerales.md](../mamari/planNumerales.md)
+
+## R205
+
+**Numerales en 81 líneas · ¿Aparecen erua y etoru junto a repeticiones del mismo número?**
+2026-12-23 · Réplica parcial
+
+En Mamari se reproducen 16 y 17 aciertos de 32 menciones. Fuera hay 6 de 34 en ambas ediciones frente a 4,08 y 4,07 esperados, con p de 0,194 y 0,191. Ampliar el margen a tres da 9 fuera y 17 en C en ambas. Solo cuatro líneas de C discriminan las cantidades en la prueba condicional.
+
+**Decisión.** Mantener separados recuento visual y expresión de un numeral escrito. Informar la sensibilidad del control externo y conservar las cuentas por línea.
+
+[numerales.md](../mamari/numerales.md) · [numerales.js](../mamari/numerales.js) · [numerales.json](../mamari/numerales.json) · [comprobarNumerales.js](../mamari/comprobarNumerales.js)
+
+## R206
+
+**Voz y signos en 28 líneas · ¿Hasta dónde permite interpretar la tablilla la serie del ave?**
+2026-12-23 · Revisión de la evidencia
+
+La síntesis separa las palabras atribuidas a Metoro de las formas gráficas. La tabla de las seis vueltas tiene una separación en veinte en la dirección observada y dos en veinte contando la inversa. El patrón se identificó retrospectivamente.
+
+**Decisión.** Registrar 400 con rere como asociación local sin confirmar fuera de la serie. En Ca11 W19 no hay numeral explícito para uno.
+
+[vozYSignos.md](../mamari/vozYSignos.md) · [serieMoko.md](../mamari/serieMoko.md) · [serieMoko.js](../mamari/serieMoko.js)
+
+## R207
+
+**Dos 022 en Mamari y Keiti · ¿La expresión hokohuki erua coincide con un par de figuras?**
+2026-12-23 · Paralelo exploratorio
+
+Ca5 W10 y Ev8 W32 se sitúan cerca de parejas de 022 sin sufijo. En solo dos de seis parejas simples aparece la expresión. Bv12 W33 invierte el orden verbal y no tiene 022 identificado. Allí se observa el grupo simétrico 065.200.065.
+
+**Decisión.** Distinguir el 022 sin sufijo de 022f y conservar la grafía separada de Ev8. No proyectar la expresión a las diez marcas de Aa1.
+
+[pares022.md](../serie022/pares022.md) · [pares022.js](../serie022/pares022.js)
+
+## R208
+
+**Límites de la serie de 022 · ¿Se recuperan los extremos ocultando 554 y 553?**
+2026-12-23 · Control estructural
+
+Al rastrear 022 y 015 022 en todas las líneas, Aa1 y P5 son las dos únicas series de diez marcas a distancia interior de uno a tres componentes. En las dos, 554 precede a la primera marca y 553 ocupa el último intervalo. Otros códigos tienen rachas más largas.
+
+**Decisión.** Dejar abiertas la hipótesis de ocho entradas enmarcadas y la de 553 como novena. La detección retrospectiva no establece una función gramatical ni solar.
+
+[limites022.md](../serie022/limites022.md) · [limites022.js](../serie022/limites022.js)

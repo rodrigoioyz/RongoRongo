@@ -119,6 +119,10 @@ Los [28 renglones](../mamari/README.md#mamari-línea-por-línea) conservan la se
 
 La [comparación de 551](../serie022/formas.md) ya agotó los pares contiguos en D1 y D2. Revisar los rectos originales en P3, H3, Q3, P5, H5–6 y Q5 sin mostrar al clasificador los signos siguientes. En Aa1, verificar en el manuscrito el tránsito de W41 a W42 antes de vincular [W54](../serie022/voz022.md) con la serie. Para el corpus, contrastar la edición de Métraux con [las dos páginas idénticas](../serie022/corpus.md) antes de incorporar el relato ausente.
 
+### Numerales y extremos de la serie
+
+En [Ca11](../mamari/numerales.md) ya se cotejaron 81 líneas con radios de uno a tres segmentos. Para replicar literalmente la otra tabla hace falta la regla original de asignación. En [Ev8 y Bv12](../serie022/pares022.md) conviene revisar la anotación de Jaussen y el dibujo independiente de 065.200.065. En [R208](../serie022/limites022.md) ya se ocultaron los extremos y se ensayaron varios tamaños de intervalo. Una prueba nueva debería separar las hipótesis de 553 como cierre y como entrada usando evidencia de otro pasaje.
+
 ### Actualizar este registro
 
 Buscar primero por glifo, pieza y tipo de prueba. Para añadir un resultado, anotar fecha, pregunta, dato nuevo, edición, pasaje excluido, control, aciertos, fallos, decisión y archivo. Evitar repetir la gramática visual, las búsquedas fonéticas generales o los conteos existentes sin evidencia nueva.

@@ -71,6 +71,43 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R204–R208. Proximidad, cantidad y cortes de la serie de 022.
+{
+  const n=require('./mamari/numerales.js')
+  n.pruebas()
+  const datos=n.calcular()
+  assert.deepEqual(datos,JSON.parse(read('mamari/numerales.json')))
+  assert.equal(require('./mamari/comprobarNumerales.js'),8448)
+  for(const [d,a] of datos.entries()){
+    const {total,C,externas,sinLunar}=a.principal
+    assert.deepEqual(a.detalle.filter(x=>x.excluida).map(x=>x.l).sort(),['Ca10','Ca11'])
+    assert.deepEqual([total.lineas,C.menciones,externas.menciones,total.aciertos,C.aciertos,externas.aciertos,sinLunar.aciertos],[81,32,34,22+d,16+d,6,12-d])
+    assert.equal(C.permutacion.lineasVariables.length,4)
+    assert.equal(externas.permutacion.lineasVariables.length,0)
+    assert(Math.abs(C.permutacion.p-1/108)<1e-10)
+    assert.equal(a.sensibilidad.radio3.externas.aciertos,9)
+    assert.deepEqual(a.detalle.find(v=>v.l==='Ca5').pares,[[8,9],[10,10],[26,25],[33,31]])
+    assert.equal(a.detalle.find(v=>v.l==='Cb13').pares.length,0)
+  }
+  const aves=require('./mamari/serieMoko.js').contrasteLocal()
+  assert.deepEqual(aves,{hist:[1,9,9,1],n:20,observado:3,unaCola:0.05,dosColas:0.1})
+  const lineas=Array.from(read('mamari/vozYSignos.md').matchAll(/^\| \[(C[ab]\d+)\]/gm),m=>m[1])
+  assert.deepEqual(lineas,require('./mamari/baseMamari.js').fichas.map(f=>f.l))
+  for(const p of require('./serie022/pares022.js').comprobar()){
+    assert.deepEqual(p.pares.filter(x=>x.conDos.length).map(x=>[x.l,x.tipo,x.conDos[0]]),[['Ca5','bb',10],['Ev8','bb',32]])
+    assert.deepEqual(p.voces[0].otros,[{G:23,grupo:[65,200,65]}])
+  }
+  for(const [i,d] of require('./serie022/limites022.js').comprobar().entries()){
+    assert.equal(d.soloLineas.frecuencias[10],2)
+    for(const r of d.conPuenteH.slice(1)){
+      assert.deepEqual(r.series.slice(0,3).map(x=>x.marcas),[10,10,i?8:6])
+      assert.deepEqual(r.series.slice(0,2).map(x=>x.despues),[65,67])
+    }
+    assert.equal(d.todasConCuatro[0].marcas,16)
+  }
+  console.log('R204–R208 · 8448 giros cotejados, 28 fichas y dos series de diez marcas')
+}
+
 // R198–R203. El texto del corpus permanece en la copia privada de R198.
 {
   const g=require('./serie022/graficos.js')

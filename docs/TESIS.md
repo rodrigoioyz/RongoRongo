@@ -64,6 +64,8 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R195–R197 | ¿Qué se puede leer de Mamari? | [Las 28 fichas](../mamari/README.md#mamari-línea-por-línea) muestran una sección lunar, listas y correspondencias locales. La sintaxis y el sentido global siguen abiertos. |
 | R198–R200 | ¿Se repite una palabra ocho veces? | [Nueve intervalos](../serie022/intervalos.md) en A y P, con 553 en el último. El [intercambio con 551](../serie022/formas.md) solo se observa localmente. |
 | R201–R203 | ¿La cantidad de referentes se deduce de una fórmula? | [El ejemplo de los ocho territorios](../serie022/ejemplos.md) y [la voz de Metoro](../serie022/voz022.md) muestran que el resultado depende de dónde se delimite la serie. |
+| R204–R206 | ¿Qué se puede atribuir al recitador? | [Dos y tres](../mamari/numerales.md) siguen repeticiones de Mamari. La [síntesis de las 28 líneas](../mamari/vozYSignos.md) distingue voz y transcripción. |
+| R207–R208 | ¿Todos los 022 desempeñan el mismo papel? | Los [pares de 022](../serie022/pares022.md) y las [series con 022f](../serie022/limites022.md) requieren comparaciones separadas. Las series largas de A y P se recuperan sin la voz. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 
