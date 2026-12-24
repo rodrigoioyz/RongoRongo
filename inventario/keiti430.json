@@ -1,0 +1,7589 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "D1": {
+    "bloques": {
+      "E": {
+        "hk": {
+          "1": {
+            "n": 15,
+            "aciertos": 6,
+            "esperado": 0.8155
+          },
+          "2": {
+            "n": 15,
+            "aciertos": 7,
+            "esperado": 1.63101
+          },
+          "3": {
+            "n": 15,
+            "aciertos": 7,
+            "esperado": 2.44651
+          },
+          "4": {
+            "n": 15,
+            "aciertos": 7,
+            "esperado": 3.26201
+          }
+        },
+        "luna": {
+          "n": 15,
+          "aciertos": 2,
+          "esperado": 3.0044
+        },
+        "curva": {
+          "n": 25,
+          "aciertos": 21,
+          "esperado": 9.1452
+        },
+        "kiore": {
+          "430": {
+            "n": 23,
+            "aciertos": 11,
+            "esperado": 7.73857
+          },
+          "431": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 1.38403
+          },
+          "630": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.83721
+          }
+        }
+      },
+      "ABC": {
+        "hk": {
+          "1": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "2": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "3": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "4": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        },
+        "luna": {
+          "n": 0,
+          "aciertos": 0,
+          "esperado": 0
+        },
+        "curva": {
+          "n": 98,
+          "aciertos": 85,
+          "esperado": 47.93172
+        },
+        "kiore": {
+          "430": {
+            "n": 35,
+            "aciertos": 0,
+            "esperado": 1.50598
+          },
+          "431": {
+            "n": 5,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "630": {
+            "n": 12,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 17,
+            "aciertos": 1,
+            "esperado": 0.35294
+          }
+        }
+      },
+      "A": {
+        "hk": {
+          "1": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "2": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "3": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "4": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        },
+        "luna": {
+          "n": 0,
+          "aciertos": 0,
+          "esperado": 0
+        },
+        "curva": {
+          "n": 21,
+          "aciertos": 14,
+          "esperado": 2.64414
+        },
+        "kiore": {
+          "430": {
+            "n": 12,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "431": {
+            "n": 4,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "630": {
+            "n": 5,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 16,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        }
+      },
+      "B": {
+        "hk": {
+          "1": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "2": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "3": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "4": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        },
+        "luna": {
+          "n": 0,
+          "aciertos": 0,
+          "esperado": 0
+        },
+        "curva": {
+          "n": 15,
+          "aciertos": 11,
+          "esperado": 3.03748
+        },
+        "kiore": {
+          "430": {
+            "n": 17,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "431": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "630": {
+            "n": 4,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        }
+      },
+      "C": {
+        "hk": {
+          "1": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "2": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "3": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "4": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        },
+        "luna": {
+          "n": 0,
+          "aciertos": 0,
+          "esperado": 0
+        },
+        "curva": {
+          "n": 62,
+          "aciertos": 60,
+          "esperado": 42.2501
+        },
+        "kiore": {
+          "430": {
+            "n": 6,
+            "aciertos": 0,
+            "esperado": 1.50598
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "630": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.35294
+          }
+        }
+      }
+    },
+    "repeticiones": [
+      {
+        "l": "Er3",
+        "inicio": 15
+      },
+      {
+        "l": "Er3",
+        "inicio": 36
+      },
+      {
+        "l": "Er6",
+        "inicio": 42
+      },
+      {
+        "l": "Er7",
+        "inicio": 35
+      },
+      {
+        "l": "Er8",
+        "inicio": 9
+      },
+      {
+        "l": "Er8",
+        "inicio": 19
+      },
+      {
+        "l": "Er8",
+        "inicio": 30
+      }
+    ],
+    "giros": 4559940,
+    "empates": 6552,
+    "porCodigo": {
+      "430_430": {
+        "n": 2,
+        "aciertos": 0
+      },
+      "430_380": {
+        "n": 9,
+        "aciertos": 6
+      },
+      "431_380": {
+        "n": 2,
+        "aciertos": 1
+      },
+      "670_380": {
+        "n": 1,
+        "aciertos": 0
+      },
+      "670_430": {
+        "n": 1,
+        "aciertos": 0
+      }
+    },
+    "datos": [
+      {
+        "linea": "Br1",
+        "grupos": 53,
+        "segmentos": 46,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            9.61321
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 46,
+          "rotaciones": 46
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              33.04717,
+              34.78302,
+              36.51887
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          }
+        }
+      },
+      {
+        "linea": "Br2",
+        "grupos": 40,
+        "segmentos": 46,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.13043,
+          "centros": [
+            29.825
+          ],
+          "voz": [
+            30
+          ],
+          "pares": [
+            [
+              29.825,
+              30
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 46
+        },
+        "kiore": {
+          "430": {
+            "n": 5,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              11.425,
+              17.175,
+              21.775,
+              27.525,
+              44.775
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              3.375
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          }
+        }
+      },
+      {
+        "linea": "Br5",
+        "grupos": 44,
+        "segmentos": 33,
+        "focos": [],
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              15.125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 33,
+            "rotaciones": 33
+          }
+        }
+      },
+      {
+        "linea": "Br6",
+        "grupos": 48,
+        "segmentos": 60,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              12.375
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 60,
+            "rotaciones": 60
+          }
+        }
+      },
+      {
+        "linea": "Br7",
+        "grupos": 42,
+        "segmentos": 48,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 0.5,
+          "centros": [
+            18.21429,
+            42.21429
+          ],
+          "voz": [
+            23,
+            43
+          ],
+          "pares": [
+            [
+              42.21429,
+              43
+            ]
+          ],
+          "igualesOMejores": 20,
+          "rotaciones": 48
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Br9",
+        "grupos": 49,
+        "segmentos": 56,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.23214,
+          "centros": [
+            10.21429
+          ],
+          "voz": [
+            12,
+            13,
+            26
+          ],
+          "pares": [
+            [
+              10.21429,
+              12
+            ]
+          ],
+          "igualesOMejores": 13,
+          "rotaciones": 56
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Br10",
+        "grupos": 34,
+        "segmentos": 36,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.16667,
+          "centros": [
+            10.55882
+          ],
+          "voz": [
+            10
+          ],
+          "pares": [
+            [
+              10.55882,
+              10
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 36
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              17.97059,
+              19.02941,
+              20.08824
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 36,
+            "rotaciones": 36
+          }
+        }
+      },
+      {
+        "linea": "Bv2",
+        "grupos": 47,
+        "segmentos": 59,
+        "focos": [],
+        "curva": {
+          "n": 7,
+          "aciertos": 5,
+          "esperado": 1.77966,
+          "centros": [
+            7.40426,
+            8.65957,
+            9.91489,
+            11.17021,
+            38.78723,
+            40.04255,
+            47.57447
+          ],
+          "voz": [
+            6,
+            8,
+            9,
+            48
+          ],
+          "pares": [
+            [
+              7.40426,
+              6
+            ],
+            [
+              8.65957,
+              6
+            ],
+            [
+              9.91489,
+              8
+            ],
+            [
+              11.17021,
+              9
+            ],
+            [
+              47.57447,
+              48
+            ]
+          ],
+          "igualesOMejores": 3,
+          "rotaciones": 59
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              14.93617,
+              27.48936
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 59,
+            "rotaciones": 59
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              48.82979
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 59,
+            "rotaciones": 59
+          }
+        }
+      },
+      {
+        "linea": "Bv4",
+        "grupos": 43,
+        "segmentos": 56,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              51.94186
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 56,
+            "rotaciones": 56
+          }
+        }
+      },
+      {
+        "linea": "Bv5",
+        "grupos": 40,
+        "segmentos": 50,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              46.125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 50,
+            "rotaciones": 50
+          }
+        }
+      },
+      {
+        "linea": "Bv9",
+        "grupos": 53,
+        "segmentos": 63,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.09524,
+          "centros": [
+            55.77358
+          ],
+          "voz": [
+            57
+          ],
+          "pares": [
+            [
+              55.77358,
+              57
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 63
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              3.4717
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 63,
+            "rotaciones": 63
+          }
+        }
+      },
+      {
+        "linea": "Bv10",
+        "grupos": 42,
+        "segmentos": 45,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.13333,
+          "centros": [
+            34.25
+          ],
+          "voz": [
+            33
+          ],
+          "pares": [
+            [
+              34.25,
+              33
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 45
+        },
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              24.60714
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 45,
+            "rotaciones": 45
+          }
+        }
+      },
+      {
+        "linea": "Ab2",
+        "grupos": 88,
+        "segmentos": 92,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 0.13043,
+          "centros": [
+            11.47727,
+            21.93182
+          ],
+          "voz": [
+            9
+          ],
+          "pares": [
+            [
+              11.47727,
+              9
+            ]
+          ],
+          "igualesOMejores": 12,
+          "rotaciones": 92
+        },
+        "kiore": {
+          "631": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              91.97727
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 92,
+            "rotaciones": 92
+          }
+        }
+      },
+      {
+        "linea": "Ab3",
+        "grupos": 79,
+        "segmentos": 104,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 2,
+          "esperado": 0.51923,
+          "centros": [
+            6.42405,
+            26.17089,
+            93.31013
+          ],
+          "voz": [
+            9,
+            35,
+            96
+          ],
+          "pares": [
+            [
+              6.42405,
+              9
+            ],
+            [
+              93.31013,
+              96
+            ]
+          ],
+          "igualesOMejores": 9,
+          "rotaciones": 104
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              78.82911,
+              91.99367
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 104,
+            "rotaciones": 104
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              38.01899
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 104,
+            "rotaciones": 104
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              60.39873
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 104,
+            "rotaciones": 104
+          }
+        }
+      },
+      {
+        "linea": "Ab4",
+        "grupos": 81,
+        "segmentos": 99,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 0.12121,
+          "centros": [
+            12.11111,
+            37.77778
+          ],
+          "voz": [
+            10
+          ],
+          "pares": [
+            [
+              12.11111,
+              10
+            ]
+          ],
+          "igualesOMejores": 12,
+          "rotaciones": 99
+        },
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              13.33333
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 99,
+            "rotaciones": 99
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              3.55556
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 99,
+            "rotaciones": 99
+          }
+        }
+      },
+      {
+        "linea": "Ab5",
+        "grupos": 82,
+        "segmentos": 101,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 1,
+          "esperado": 0.53465,
+          "centros": [
+            18.35976,
+            34.37195,
+            89.79878
+          ],
+          "voz": [
+            15,
+            39,
+            91
+          ],
+          "pares": [
+            [
+              89.79878,
+              91
+            ]
+          ],
+          "igualesOMejores": 50,
+          "rotaciones": 101
+        },
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              81.17683
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 101,
+            "rotaciones": 101
+          },
+          "631": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              67.62805,
+              71.32317
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 101,
+            "rotaciones": 101
+          }
+        }
+      },
+      {
+        "linea": "Ab6",
+        "grupos": 91,
+        "segmentos": 116,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            1.13736
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 116,
+          "rotaciones": 116
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              17.70879,
+              54.67582
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 116,
+            "rotaciones": 116
+          }
+        }
+      },
+      {
+        "linea": "Ab7",
+        "grupos": 85,
+        "segmentos": 95,
+        "focos": [],
+        "curva": {
+          "n": 5,
+          "aciertos": 4,
+          "esperado": 0.94737,
+          "centros": [
+            3.29412,
+            17.82353,
+            20.05882,
+            22.29412,
+            56.94118
+          ],
+          "voz": [
+            4,
+            22,
+            55
+          ],
+          "pares": [
+            [
+              3.29412,
+              4
+            ],
+            [
+              20.05882,
+              22
+            ],
+            [
+              22.29412,
+              22
+            ],
+            [
+              56.94118,
+              55
+            ]
+          ],
+          "igualesOMejores": 4,
+          "rotaciones": 95
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              30.11765
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 95,
+            "rotaciones": 95
+          },
+          "631": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              51.35294,
+              74.82353
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 95,
+            "rotaciones": 95
+          }
+        }
+      },
+      {
+        "linea": "Ab8",
+        "grupos": 79,
+        "segmentos": 93,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.06452,
+          "centros": [
+            50.53165
+          ],
+          "voz": [
+            48
+          ],
+          "pares": [
+            [
+              50.53165,
+              48
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 93
+        },
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              85.8481
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 93,
+            "rotaciones": 93
+          },
+          "631": {
+            "n": 4,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              11.68354,
+              59.94937,
+              87.02532,
+              89.37975
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 93,
+            "rotaciones": 93
+          }
+        }
+      },
+      {
+        "linea": "Aa1",
+        "grupos": 89,
+        "segmentos": 101,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.07921,
+          "centros": [
+            1.06742
+          ],
+          "voz": [
+            2,
+            23
+          ],
+          "pares": [
+            [
+              1.06742,
+              2
+            ]
+          ],
+          "igualesOMejores": 8,
+          "rotaciones": 101
+        },
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              80.50562
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 101,
+            "rotaciones": 101
+          }
+        }
+      },
+      {
+        "linea": "Aa2",
+        "grupos": 87,
+        "segmentos": 90,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              34.12069
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 90,
+            "rotaciones": 90
+          }
+        }
+      },
+      {
+        "linea": "Aa3",
+        "grupos": 76,
+        "segmentos": 83,
+        "focos": [],
+        "kiore": {
+          "631": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              18.51974,
+              28.34868
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 83,
+            "rotaciones": 83
+          }
+        }
+      },
+      {
+        "linea": "Aa4",
+        "grupos": 83,
+        "segmentos": 94,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.18085,
+          "centros": [
+            90.53614,
+            92.8012
+          ],
+          "voz": [
+            89,
+            92
+          ],
+          "pares": [
+            [
+              90.53614,
+              89
+            ],
+            [
+              92.8012,
+              92
+            ]
+          ],
+          "igualesOMejores": 7,
+          "rotaciones": 94
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              35.04217,
+              37.30723,
+              80.34337
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 94,
+            "rotaciones": 94
+          }
+        }
+      },
+      {
+        "linea": "Aa5",
+        "grupos": 85,
+        "segmentos": 93,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              9.8,
+              92.95294
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 93,
+            "rotaciones": 93
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              27.30588
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 93,
+            "rotaciones": 93
+          }
+        }
+      },
+      {
+        "linea": "Aa6",
+        "grupos": 88,
+        "segmentos": 90,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.06667,
+          "centros": [
+            86.92045
+          ],
+          "voz": [
+            86
+          ],
+          "pares": [
+            [
+              86.92045,
+              86
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 90
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              34.76136
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 90,
+            "rotaciones": 90
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              3.05682
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 90,
+            "rotaciones": 90
+          },
+          "631": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              18.39773,
+              69.53409
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 90,
+            "rotaciones": 90
+          }
+        }
+      },
+      {
+        "linea": "Aa7",
+        "grupos": 93,
+        "segmentos": 112,
+        "focos": [],
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              7.12366
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 112,
+            "rotaciones": 112
+          }
+        }
+      },
+      {
+        "linea": "Aa8",
+        "grupos": 88,
+        "segmentos": 107,
+        "focos": [],
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              46.09659
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 107,
+            "rotaciones": 107
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              98.38068
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 107,
+            "rotaciones": 107
+          }
+        }
+      },
+      {
+        "linea": "Cb1",
+        "grupos": 30,
+        "segmentos": 29,
+        "focos": [],
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              14.51667
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 29,
+            "rotaciones": 29
+          }
+        }
+      },
+      {
+        "linea": "Cb2",
+        "grupos": 27,
+        "segmentos": 34,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            8.68519
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 34,
+          "rotaciones": 34
+        },
+        "kiore": {
+          "631": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.35294,
+            "centros": [
+              17.5
+            ],
+            "voz": [
+              9,
+              19
+            ],
+            "pares": [
+              [
+                17.5,
+                19
+              ]
+            ],
+            "igualesOMejores": 12,
+            "rotaciones": 34
+          }
+        }
+      },
+      {
+        "linea": "Cb3",
+        "grupos": 23,
+        "segmentos": 33,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.48485,
+            "centros": [
+              12.69565
+            ],
+            "voz": [
+              19,
+              23,
+              29
+            ],
+            "pares": [],
+            "igualesOMejores": 33,
+            "rotaciones": 33
+          }
+        }
+      },
+      {
+        "linea": "Cb4",
+        "grupos": 25,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.41379,
+          "centros": [
+            21.96,
+            23.12
+          ],
+          "voz": [
+            23
+          ],
+          "pares": [
+            [
+              21.96,
+              23
+            ],
+            [
+              23.12,
+              23
+            ]
+          ],
+          "igualesOMejores": 4,
+          "rotaciones": 29
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.82759,
+            "centros": [
+              26.6
+            ],
+            "voz": [
+              2,
+              8,
+              15,
+              21
+            ],
+            "pares": [],
+            "igualesOMejores": 29,
+            "rotaciones": 29
+          }
+        }
+      },
+      {
+        "linea": "Cb5",
+        "grupos": 22,
+        "segmentos": 24,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              14.13636
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 24,
+            "rotaciones": 24
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              2.13636
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 24,
+            "rotaciones": 24
+          }
+        }
+      },
+      {
+        "linea": "Cb6",
+        "grupos": 32,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.2069,
+          "centros": [
+            4.57813
+          ],
+          "voz": [
+            5
+          ],
+          "pares": [
+            [
+              4.57813,
+              5
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 29
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb9",
+        "grupos": 31,
+        "segmentos": 33,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.18182,
+          "centros": [
+            3.16129
+          ],
+          "voz": [
+            3
+          ],
+          "pares": [
+            [
+              3.16129,
+              3
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 33
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb10",
+        "grupos": 22,
+        "segmentos": 30,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.2,
+          "centros": [
+            27.09091
+          ],
+          "voz": [
+            28
+          ],
+          "pares": [
+            [
+              27.09091,
+              28
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 30
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb11",
+        "grupos": 28,
+        "segmentos": 30,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.2,
+          "centros": [
+            13.89286
+          ],
+          "voz": [
+            14
+          ],
+          "pares": [
+            [
+              13.89286,
+              14
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 30
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb12",
+        "grupos": 25,
+        "segmentos": 27,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.25926,
+          "centros": [
+            14
+          ],
+          "voz": [
+            14
+          ],
+          "pares": [
+            [
+              14,
+              14
+            ]
+          ],
+          "igualesOMejores": 7,
+          "rotaciones": 27
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb13",
+        "grupos": 32,
+        "segmentos": 31,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 3,
+          "esperado": 0.67742,
+          "centros": [
+            15.51563,
+            16.48438,
+            17.45313
+          ],
+          "voz": [
+            15,
+            16
+          ],
+          "pares": [
+            [
+              15.51563,
+              15
+            ],
+            [
+              16.48438,
+              15
+            ],
+            [
+              17.45313,
+              15
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 31
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb14",
+        "grupos": 20,
+        "segmentos": 21,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 1.14286,
+          "centros": [
+            3.125,
+            10.475
+          ],
+          "voz": [
+            3,
+            11
+          ],
+          "pares": [
+            [
+              3.125,
+              3
+            ],
+            [
+              10.475,
+              11
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 21
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ca12",
+        "grupos": 28,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 0.37931,
+          "centros": [
+            2.05357,
+            23.80357
+          ],
+          "voz": [
+            2
+          ],
+          "pares": [
+            [
+              2.05357,
+              2
+            ]
+          ],
+          "igualesOMejores": 11,
+          "rotaciones": 29
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              4.125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 29,
+            "rotaciones": 29
+          }
+        }
+      },
+      {
+        "linea": "Ca11",
+        "grupos": 33,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.89655,
+          "centros": [
+            5.33333,
+            15
+          ],
+          "voz": [
+            6,
+            15
+          ],
+          "pares": [
+            [
+              5.33333,
+              6
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 29
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              16.75758
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 29,
+            "rotaciones": 29
+          }
+        }
+      },
+      {
+        "linea": "Ca10",
+        "grupos": 29,
+        "segmentos": 31,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 3,
+          "esperado": 1.74194,
+          "centros": [
+            9.58621,
+            18.13793,
+            25.62069
+          ],
+          "voz": [
+            10,
+            20,
+            26
+          ],
+          "pares": [
+            [
+              9.58621,
+              10
+            ],
+            [
+              18.13793,
+              20
+            ],
+            [
+              25.62069,
+              26
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 31
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.19355,
+            "centros": [
+              27.75862
+            ],
+            "voz": [
+              3
+            ],
+            "pares": [],
+            "igualesOMejores": 31,
+            "rotaciones": 31
+          }
+        }
+      },
+      {
+        "linea": "Ca9",
+        "grupos": 27,
+        "segmentos": 26,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 3,
+          "esperado": 1,
+          "centros": [
+            0.98148,
+            1.94444,
+            10.61111
+          ],
+          "voz": [
+            1,
+            10
+          ],
+          "pares": [
+            [
+              0.98148,
+              1
+            ],
+            [
+              1.94444,
+              1
+            ],
+            [
+              10.61111,
+              10
+            ]
+          ],
+          "igualesOMejores": 3,
+          "rotaciones": 26
+        },
+        "kiore": {
+          "630": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              11.57407,
+              13.5
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 26,
+            "rotaciones": 26
+          }
+        }
+      },
+      {
+        "linea": "Ca8",
+        "grupos": 26,
+        "segmentos": 25,
+        "focos": [],
+        "curva": {
+          "n": 13,
+          "aciertos": 13,
+          "esperado": 12.84,
+          "centros": [
+            1.94231,
+            4.82692,
+            5.78846,
+            6.75,
+            7.71154,
+            9.63462,
+            13.48077,
+            14.44231,
+            15.40385,
+            16.36538,
+            17.32692,
+            18.28846,
+            20.21154
+          ],
+          "voz": [
+            1,
+            2,
+            7,
+            9,
+            10,
+            12,
+            17,
+            18,
+            20
+          ],
+          "pares": [
+            [
+              1.94231,
+              1
+            ],
+            [
+              4.82692,
+              2
+            ],
+            [
+              5.78846,
+              7
+            ],
+            [
+              6.75,
+              7
+            ],
+            [
+              7.71154,
+              7
+            ],
+            [
+              9.63462,
+              7
+            ],
+            [
+              13.48077,
+              12
+            ],
+            [
+              14.44231,
+              12
+            ],
+            [
+              15.40385,
+              17
+            ],
+            [
+              16.36538,
+              17
+            ],
+            [
+              17.32692,
+              17
+            ],
+            [
+              18.28846,
+              17
+            ],
+            [
+              20.21154,
+              18
+            ]
+          ],
+          "igualesOMejores": 21,
+          "rotaciones": 25
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ca7",
+        "grupos": 32,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 19,
+          "aciertos": 19,
+          "esperado": 18.48276,
+          "centros": [
+            0.95313,
+            1.85938,
+            2.76563,
+            3.67188,
+            4.57813,
+            5.48438,
+            6.39063,
+            8.20313,
+            10.92188,
+            11.82813,
+            13.64063,
+            14.54688,
+            16.35938,
+            19.07813,
+            19.98438,
+            22.70313,
+            24.51563,
+            28.14063,
+            29.04688
+          ],
+          "voz": [
+            2,
+            3,
+            4,
+            8,
+            10,
+            12,
+            14,
+            20,
+            21,
+            23,
+            25,
+            29
+          ],
+          "pares": [
+            [
+              0.95313,
+              2
+            ],
+            [
+              1.85938,
+              2
+            ],
+            [
+              2.76563,
+              2
+            ],
+            [
+              3.67188,
+              2
+            ],
+            [
+              4.57813,
+              2
+            ],
+            [
+              5.48438,
+              3
+            ],
+            [
+              6.39063,
+              4
+            ],
+            [
+              8.20313,
+              8
+            ],
+            [
+              10.92188,
+              8
+            ],
+            [
+              11.82813,
+              10
+            ],
+            [
+              13.64063,
+              12
+            ],
+            [
+              14.54688,
+              12
+            ],
+            [
+              16.35938,
+              14
+            ],
+            [
+              19.07813,
+              20
+            ],
+            [
+              19.98438,
+              20
+            ],
+            [
+              22.70313,
+              20
+            ],
+            [
+              24.51563,
+              23
+            ],
+            [
+              28.14063,
+              29
+            ],
+            [
+              29.04688,
+              29
+            ]
+          ],
+          "igualesOMejores": 19,
+          "rotaciones": 29
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ca6",
+        "grupos": 29,
+        "segmentos": 25,
+        "focos": [],
+        "curva": {
+          "n": 6,
+          "aciertos": 6,
+          "esperado": 3.44,
+          "centros": [
+            16.44828,
+            18.17241,
+            20.75862,
+            21.62069,
+            23.34483,
+            25.06897
+          ],
+          "voz": [
+            16,
+            18,
+            21,
+            22,
+            23,
+            25
+          ],
+          "pares": [
+            [
+              16.44828,
+              16
+            ],
+            [
+              18.17241,
+              16
+            ],
+            [
+              20.75862,
+              18
+            ],
+            [
+              21.62069,
+              21
+            ],
+            [
+              23.34483,
+              21
+            ],
+            [
+              25.06897,
+              23
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 25
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ca5",
+        "grupos": 35,
+        "segmentos": 32,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.1875,
+          "centros": [
+            11.01429
+          ],
+          "voz": [
+            11
+          ],
+          "pares": [
+            [
+              11.01429,
+              11
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 32
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Er1",
+        "grupos": 33,
+        "segmentos": 39,
+        "focos": [
+          {
+            "g": 14,
+            "x": 430,
+            "y": 430,
+            "c": 17.04545
+          },
+          {
+            "g": 23,
+            "x": 430,
+            "y": 430,
+            "c": 27.68182
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              17.04545,
+              27.68182
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "2": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              17.04545,
+              27.68182
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "3": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              17.04545,
+              27.68182
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "4": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              17.04545,
+              27.68182
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          }
+        },
+        "luna": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 1.12821,
+          "centros": [
+            17.04545,
+            27.68182
+          ],
+          "voz": [
+            8,
+            10,
+            19,
+            21,
+            34
+          ],
+          "pares": [
+            [
+              17.04545,
+              19
+            ]
+          ],
+          "igualesOMejores": 31,
+          "rotaciones": 39
+        },
+        "curva": {
+          "n": 6,
+          "aciertos": 6,
+          "esperado": 3.38462,
+          "centros": [
+            11.72727,
+            12.90909,
+            22.36364,
+            23.54545,
+            34.18182,
+            35.36364
+          ],
+          "voz": [
+            8,
+            10,
+            19,
+            21,
+            34
+          ],
+          "pares": [
+            [
+              11.72727,
+              10
+            ],
+            [
+              12.90909,
+              10
+            ],
+            [
+              22.36364,
+              21
+            ],
+            [
+              23.54545,
+              21
+            ],
+            [
+              34.18182,
+              34
+            ],
+            [
+              35.36364,
+              34
+            ]
+          ],
+          "igualesOMejores": 9,
+          "rotaciones": 39
+        },
+        "kiore": {
+          "430": {
+            "n": 5,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              16.45455,
+              17.63636,
+              27.09091,
+              28.27273,
+              37.72727
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          }
+        }
+      },
+      {
+        "linea": "Er2",
+        "grupos": 41,
+        "segmentos": 46,
+        "focos": [
+          {
+            "g": 26,
+            "x": 430,
+            "y": 380,
+            "c": 29.67073
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              29.67073
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              29.67073
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              29.67073
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              29.67073
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.47826,
+          "centros": [
+            29.67073
+          ],
+          "voz": [
+            8,
+            10,
+            26,
+            28,
+            42
+          ],
+          "pares": [
+            [
+              29.67073,
+              28
+            ]
+          ],
+          "igualesOMejores": 22,
+          "rotaciones": 46
+        },
+        "curva": {
+          "n": 6,
+          "aciertos": 6,
+          "esperado": 2.86957,
+          "centros": [
+            8.91463,
+            11.15854,
+            24.62195,
+            26.86585,
+            41.45122,
+            42.57317
+          ],
+          "voz": [
+            8,
+            10,
+            26,
+            28,
+            42
+          ],
+          "pares": [
+            [
+              8.91463,
+              8
+            ],
+            [
+              11.15854,
+              10
+            ],
+            [
+              24.62195,
+              26
+            ],
+            [
+              26.86585,
+              26
+            ],
+            [
+              41.45122,
+              42
+            ],
+            [
+              42.57317,
+              42
+            ]
+          ],
+          "igualesOMejores": 7,
+          "rotaciones": 46
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.15217,
+            "centros": [
+              29.10976
+            ],
+            "voz": [
+              15,
+              16
+            ],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          }
+        }
+      },
+      {
+        "linea": "Er3",
+        "grupos": 39,
+        "segmentos": 45,
+        "focos": [
+          {
+            "g": 14,
+            "x": 430,
+            "y": 380,
+            "c": 16.65385
+          },
+          {
+            "g": 32,
+            "x": 430,
+            "y": 380,
+            "c": 37.42308
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 2,
+            "aciertos": 2,
+            "esperado": 0.17778,
+            "centros": [
+              16.65385,
+              37.42308
+            ],
+            "voz": [
+              16.5,
+              37.5
+            ],
+            "pares": [
+              [
+                16.65385,
+                16.5
+              ],
+              [
+                37.42308,
+                37.5
+              ]
+            ],
+            "igualesOMejores": 1,
+            "rotaciones": 45
+          },
+          "2": {
+            "n": 2,
+            "aciertos": 2,
+            "esperado": 0.35556,
+            "centros": [
+              16.65385,
+              37.42308
+            ],
+            "voz": [
+              16.5,
+              37.5
+            ],
+            "pares": [
+              [
+                16.65385,
+                16.5
+              ],
+              [
+                37.42308,
+                37.5
+              ]
+            ],
+            "igualesOMejores": 3,
+            "rotaciones": 45
+          },
+          "3": {
+            "n": 2,
+            "aciertos": 2,
+            "esperado": 0.53333,
+            "centros": [
+              16.65385,
+              37.42308
+            ],
+            "voz": [
+              16.5,
+              37.5
+            ],
+            "pares": [
+              [
+                16.65385,
+                16.5
+              ],
+              [
+                37.42308,
+                37.5
+              ]
+            ],
+            "igualesOMejores": 7,
+            "rotaciones": 45
+          },
+          "4": {
+            "n": 2,
+            "aciertos": 2,
+            "esperado": 0.71111,
+            "centros": [
+              16.65385,
+              37.42308
+            ],
+            "voz": [
+              16.5,
+              37.5
+            ],
+            "pares": [
+              [
+                16.65385,
+                16.5
+              ],
+              [
+                37.42308,
+                37.5
+              ]
+            ],
+            "igualesOMejores": 11,
+            "rotaciones": 45
+          }
+        },
+        "luna": {
+          "n": 2,
+          "aciertos": 0,
+          "esperado": 0.88889,
+          "centros": [
+            16.65385,
+            37.42308
+          ],
+          "voz": [
+            11,
+            12,
+            32,
+            33,
+            44
+          ],
+          "pares": [],
+          "igualesOMejores": 45,
+          "rotaciones": 45
+        },
+        "curva": {
+          "n": 5,
+          "aciertos": 5,
+          "esperado": 2.15556,
+          "centros": [
+            12.61538,
+            13.76923,
+            33.38462,
+            34.53846,
+            43.76923
+          ],
+          "voz": [
+            11,
+            12,
+            32,
+            33,
+            44
+          ],
+          "pares": [
+            [
+              12.61538,
+              11
+            ],
+            [
+              13.76923,
+              11
+            ],
+            [
+              33.38462,
+              32
+            ],
+            [
+              34.53846,
+              32
+            ],
+            [
+              43.76923,
+              44
+            ]
+          ],
+          "igualesOMejores": 3,
+          "rotaciones": 45
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 3,
+            "esperado": 1.66667,
+            "centros": [
+              16.07692,
+              24.15385,
+              36.84615
+            ],
+            "voz": [
+              16,
+              18,
+              24,
+              26,
+              37,
+              39,
+              40
+            ],
+            "pares": [
+              [
+                16.07692,
+                16
+              ],
+              [
+                24.15385,
+                24
+              ],
+              [
+                36.84615,
+                37
+              ]
+            ],
+            "igualesOMejores": 7,
+            "rotaciones": 45
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.55556,
+            "centros": [
+              25.30769
+            ],
+            "voz": [
+              16,
+              18,
+              24,
+              26,
+              37,
+              39,
+              40
+            ],
+            "pares": [
+              [
+                25.30769,
+                24
+              ]
+            ],
+            "igualesOMejores": 25,
+            "rotaciones": 45
+          }
+        }
+      },
+      {
+        "linea": "Er4",
+        "grupos": 39,
+        "segmentos": 53,
+        "focos": [
+          {
+            "g": 22,
+            "x": 430,
+            "y": 380,
+            "c": 30.39744
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              30.39744
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              30.39744
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              30.39744
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              30.39744
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0.26415,
+          "centros": [
+            30.39744
+          ],
+          "voz": [
+            2,
+            4,
+            20
+          ],
+          "pares": [],
+          "igualesOMejores": 53,
+          "rotaciones": 53
+        },
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.49057,
+          "centros": [
+            2.53846,
+            3.89744
+          ],
+          "voz": [
+            2,
+            4,
+            20
+          ],
+          "pares": [
+            [
+              2.53846,
+              2
+            ],
+            [
+              3.89744,
+              2
+            ]
+          ],
+          "igualesOMejores": 12,
+          "rotaciones": 53
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.22642,
+            "centros": [
+              6.61538,
+              29.71795
+            ],
+            "voz": [
+              30
+            ],
+            "pares": [
+              [
+                29.71795,
+                30
+              ]
+            ],
+            "igualesOMejores": 12,
+            "rotaciones": 53
+          }
+        }
+      },
+      {
+        "linea": "Er5",
+        "grupos": 42,
+        "segmentos": 51,
+        "focos": [
+          {
+            "g": 32,
+            "x": 430,
+            "y": 380,
+            "c": 39.35714
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              39.35714
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 51,
+            "rotaciones": 51
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              39.35714
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 51,
+            "rotaciones": 51
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              39.35714
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 51,
+            "rotaciones": 51
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              39.35714
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 51,
+            "rotaciones": 51
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            39.35714
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 51,
+          "rotaciones": 51
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.27451,
+            "centros": [
+              38.75,
+              50.89286
+            ],
+            "voz": [
+              34,
+              36
+            ],
+            "pares": [
+              [
+                38.75,
+                36
+              ]
+            ],
+            "igualesOMejores": 14,
+            "rotaciones": 51
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.15686,
+            "centros": [
+              30.25
+            ],
+            "voz": [
+              34,
+              36
+            ],
+            "pares": [],
+            "igualesOMejores": 51,
+            "rotaciones": 51
+          }
+        }
+      },
+      {
+        "linea": "Er6",
+        "grupos": 38,
+        "segmentos": 49,
+        "focos": [
+          {
+            "g": 15,
+            "x": 431,
+            "y": 380,
+            "c": 19.84211
+          },
+          {
+            "g": 33,
+            "x": 430,
+            "y": 380,
+            "c": 43.05263
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.08163,
+            "centros": [
+              19.84211,
+              43.05263
+            ],
+            "voz": [
+              43.5
+            ],
+            "pares": [
+              [
+                43.05263,
+                43.5
+              ]
+            ],
+            "igualesOMejores": 4,
+            "rotaciones": 49
+          },
+          "2": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.16327,
+            "centros": [
+              19.84211,
+              43.05263
+            ],
+            "voz": [
+              43.5
+            ],
+            "pares": [
+              [
+                43.05263,
+                43.5
+              ]
+            ],
+            "igualesOMejores": 8,
+            "rotaciones": 49
+          },
+          "3": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.2449,
+            "centros": [
+              19.84211,
+              43.05263
+            ],
+            "voz": [
+              43.5
+            ],
+            "pares": [
+              [
+                43.05263,
+                43.5
+              ]
+            ],
+            "igualesOMejores": 12,
+            "rotaciones": 49
+          },
+          "4": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.32653,
+            "centros": [
+              19.84211,
+              43.05263
+            ],
+            "voz": [
+              43.5
+            ],
+            "pares": [
+              [
+                43.05263,
+                43.5
+              ]
+            ],
+            "igualesOMejores": 16,
+            "rotaciones": 49
+          }
+        },
+        "luna": {
+          "n": 2,
+          "aciertos": 0,
+          "esperado": 0.2449,
+          "centros": [
+            19.84211,
+            43.05263
+          ],
+          "voz": [
+            39
+          ],
+          "pares": [],
+          "igualesOMejores": 49,
+          "rotaciones": 49
+        },
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.2449,
+          "centros": [
+            38.53947,
+            39.82895
+          ],
+          "voz": [
+            39
+          ],
+          "pares": [
+            [
+              38.53947,
+              39
+            ],
+            [
+              39.82895,
+              39
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 49
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 2,
+            "esperado": 1.46939,
+            "centros": [
+              8.88158,
+              11.46053,
+              42.40789
+            ],
+            "voz": [
+              6,
+              8,
+              21,
+              23,
+              43,
+              45
+            ],
+            "pares": [
+              [
+                8.88158,
+                6
+              ],
+              [
+                42.40789,
+                43
+              ]
+            ],
+            "igualesOMejores": 24,
+            "rotaciones": 49
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.4898,
+            "centros": [
+              19.19737
+            ],
+            "voz": [
+              6,
+              8,
+              21,
+              23,
+              43,
+              45
+            ],
+            "pares": [
+              [
+                19.19737,
+                21
+              ]
+            ],
+            "igualesOMejores": 24,
+            "rotaciones": 49
+          }
+        }
+      },
+      {
+        "linea": "Er7",
+        "grupos": 41,
+        "segmentos": 44,
+        "focos": [
+          {
+            "g": 35,
+            "x": 431,
+            "y": 380,
+            "c": 38.06098
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.04545,
+            "centros": [
+              38.06098
+            ],
+            "voz": [
+              36.5
+            ],
+            "pares": [],
+            "igualesOMejores": 44,
+            "rotaciones": 44
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.09091,
+            "centros": [
+              38.06098
+            ],
+            "voz": [
+              36.5
+            ],
+            "pares": [
+              [
+                38.06098,
+                36.5
+              ]
+            ],
+            "igualesOMejores": 4,
+            "rotaciones": 44
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.13636,
+            "centros": [
+              38.06098
+            ],
+            "voz": [
+              36.5
+            ],
+            "pares": [
+              [
+                38.06098,
+                36.5
+              ]
+            ],
+            "igualesOMejores": 6,
+            "rotaciones": 44
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.18182,
+            "centros": [
+              38.06098
+            ],
+            "voz": [
+              36.5
+            ],
+            "pares": [
+              [
+                38.06098,
+                36.5
+              ]
+            ],
+            "igualesOMejores": 8,
+            "rotaciones": 44
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            38.06098
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 44,
+          "rotaciones": 44
+        },
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.18182,
+            "centros": [
+              37.52439
+            ],
+            "voz": [
+              36,
+              38
+            ],
+            "pares": [
+              [
+                37.52439,
+                36
+              ]
+            ],
+            "igualesOMejores": 8,
+            "rotaciones": 44
+          }
+        }
+      },
+      {
+        "linea": "Er8",
+        "grupos": 35,
+        "segmentos": 47,
+        "focos": [
+          {
+            "g": 7,
+            "x": 430,
+            "y": 380,
+            "c": 9.9
+          },
+          {
+            "g": 15,
+            "x": 430,
+            "y": 380,
+            "c": 20.64286
+          },
+          {
+            "g": 23,
+            "x": 430,
+            "y": 380,
+            "c": 31.38571
+          },
+          {
+            "g": 31,
+            "x": 670,
+            "y": 380,
+            "c": 42.12857
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 0.51064,
+            "centros": [
+              9.9,
+              20.64286,
+              31.38571,
+              42.12857
+            ],
+            "voz": [
+              10.5,
+              20.5,
+              31.5
+            ],
+            "pares": [
+              [
+                9.9,
+                10.5
+              ],
+              [
+                20.64286,
+                20.5
+              ],
+              [
+                31.38571,
+                31.5
+              ]
+            ],
+            "igualesOMejores": 3,
+            "rotaciones": 47
+          },
+          "2": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 1.02128,
+            "centros": [
+              9.9,
+              20.64286,
+              31.38571,
+              42.12857
+            ],
+            "voz": [
+              10.5,
+              20.5,
+              31.5
+            ],
+            "pares": [
+              [
+                9.9,
+                10.5
+              ],
+              [
+                20.64286,
+                20.5
+              ],
+              [
+                31.38571,
+                31.5
+              ]
+            ],
+            "igualesOMejores": 7,
+            "rotaciones": 47
+          },
+          "3": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 1.53191,
+            "centros": [
+              9.9,
+              20.64286,
+              31.38571,
+              42.12857
+            ],
+            "voz": [
+              10.5,
+              20.5,
+              31.5
+            ],
+            "pares": [
+              [
+                9.9,
+                10.5
+              ],
+              [
+                20.64286,
+                20.5
+              ],
+              [
+                31.38571,
+                31.5
+              ]
+            ],
+            "igualesOMejores": 13,
+            "rotaciones": 47
+          },
+          "4": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 2.04255,
+            "centros": [
+              9.9,
+              20.64286,
+              31.38571,
+              42.12857
+            ],
+            "voz": [
+              10.5,
+              20.5,
+              31.5
+            ],
+            "pares": [
+              [
+                9.9,
+                10.5
+              ],
+              [
+                20.64286,
+                20.5
+              ],
+              [
+                31.38571,
+                31.5
+              ]
+            ],
+            "igualesOMejores": 21,
+            "rotaciones": 47
+          }
+        },
+        "luna": {
+          "n": 4,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            9.9,
+            20.64286,
+            31.38571,
+            42.12857
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 47,
+          "rotaciones": 47
+        },
+        "kiore": {
+          "430": {
+            "n": 4,
+            "aciertos": 4,
+            "esperado": 2.55319,
+            "centros": [
+              9.22857,
+              19.97143,
+              28.02857,
+              30.71429
+            ],
+            "voz": [
+              10,
+              12,
+              20,
+              22,
+              31,
+              33,
+              43
+            ],
+            "pares": [
+              [
+                9.22857,
+                10
+              ],
+              [
+                19.97143,
+                20
+              ],
+              [
+                28.02857,
+                31
+              ],
+              [
+                30.71429,
+                31
+              ]
+            ],
+            "igualesOMejores": 12,
+            "rotaciones": 47
+          }
+        }
+      },
+      {
+        "linea": "Er9",
+        "grupos": 36,
+        "segmentos": 39,
+        "focos": [
+          {
+            "g": 23,
+            "x": 670,
+            "y": 430,
+            "c": 25.41667
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              25.41667
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              25.41667
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              25.41667
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              25.41667
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            25.41667
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 39,
+          "rotaciones": 39
+        },
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            6.45833
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 39,
+          "rotaciones": 39
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              25.95833
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          }
+        }
+      },
+      {
+        "linea": "Ev3",
+        "grupos": 39,
+        "segmentos": 49,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            40.07692
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 49,
+          "rotaciones": 49
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ev4",
+        "grupos": 42,
+        "segmentos": 53,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 1.39623,
+            "centros": [
+              4.91667,
+              6.17857
+            ],
+            "voz": [
+              14,
+              18,
+              22,
+              27,
+              38,
+              46,
+              52
+            ],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          }
+        }
+      },
+      {
+        "linea": "Ev5",
+        "grupos": 37,
+        "segmentos": 43,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            25.48649
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 43,
+          "rotaciones": 43
+        },
+        "kiore": {
+          "631": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.83721,
+            "centros": [
+              16.18919
+            ],
+            "voz": [
+              8,
+              14,
+              18,
+              23,
+              28,
+              32,
+              40
+            ],
+            "pares": [
+              [
+                16.18919,
+                14
+              ]
+            ],
+            "igualesOMejores": 36,
+            "rotaciones": 43
+          }
+        }
+      },
+      {
+        "linea": "Ev6",
+        "grupos": 39,
+        "segmentos": 45,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            13.76923
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 45,
+          "rotaciones": 45
+        },
+        "kiore": {}
+      }
+    ]
+  },
+  "D2": {
+    "bloques": {
+      "E": {
+        "hk": {
+          "1": {
+            "n": 14,
+            "aciertos": 5,
+            "esperado": 0.8155
+          },
+          "2": {
+            "n": 14,
+            "aciertos": 6,
+            "esperado": 1.63101
+          },
+          "3": {
+            "n": 14,
+            "aciertos": 7,
+            "esperado": 2.44651
+          },
+          "4": {
+            "n": 14,
+            "aciertos": 7,
+            "esperado": 3.26201
+          }
+        },
+        "luna": {
+          "n": 14,
+          "aciertos": 2,
+          "esperado": 3.0044
+        },
+        "curva": {
+          "n": 25,
+          "aciertos": 21,
+          "esperado": 9.1452
+        },
+        "kiore": {
+          "430": {
+            "n": 21,
+            "aciertos": 9,
+            "esperado": 7.17557
+          },
+          "431": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 1.38403
+          },
+          "630": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.83721
+          }
+        }
+      },
+      "ABC": {
+        "hk": {
+          "1": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "2": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "3": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "4": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        },
+        "luna": {
+          "n": 0,
+          "aciertos": 0,
+          "esperado": 0
+        },
+        "curva": {
+          "n": 103,
+          "aciertos": 90,
+          "esperado": 51.88805
+        },
+        "kiore": {
+          "430": {
+            "n": 37,
+            "aciertos": 0,
+            "esperado": 1.50598
+          },
+          "431": {
+            "n": 5,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "630": {
+            "n": 13,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 18,
+            "aciertos": 1,
+            "esperado": 0.35294
+          }
+        }
+      },
+      "A": {
+        "hk": {
+          "1": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "2": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "3": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "4": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        },
+        "luna": {
+          "n": 0,
+          "aciertos": 0,
+          "esperado": 0
+        },
+        "curva": {
+          "n": 21,
+          "aciertos": 15,
+          "esperado": 2.66394
+        },
+        "kiore": {
+          "430": {
+            "n": 14,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "431": {
+            "n": 4,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "630": {
+            "n": 6,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 17,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        }
+      },
+      "B": {
+        "hk": {
+          "1": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "2": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "3": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "4": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        },
+        "luna": {
+          "n": 0,
+          "aciertos": 0,
+          "esperado": 0
+        },
+        "curva": {
+          "n": 15,
+          "aciertos": 11,
+          "esperado": 3.03748
+        },
+        "kiore": {
+          "430": {
+            "n": 17,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "431": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "630": {
+            "n": 4,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        }
+      },
+      "C": {
+        "hk": {
+          "1": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "2": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "3": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "4": {
+            "n": 0,
+            "aciertos": 0,
+            "esperado": 0
+          }
+        },
+        "luna": {
+          "n": 0,
+          "aciertos": 0,
+          "esperado": 0
+        },
+        "curva": {
+          "n": 67,
+          "aciertos": 64,
+          "esperado": 46.18663
+        },
+        "kiore": {
+          "430": {
+            "n": 6,
+            "aciertos": 0,
+            "esperado": 1.50598
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "630": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.35294
+          }
+        }
+      }
+    },
+    "repeticiones": [
+      {
+        "l": "Er3",
+        "inicio": 15
+      },
+      {
+        "l": "Er3",
+        "inicio": 36
+      },
+      {
+        "l": "Er6",
+        "inicio": 42
+      },
+      {
+        "l": "Er7",
+        "inicio": 35
+      },
+      {
+        "l": "Er8",
+        "inicio": 9
+      },
+      {
+        "l": "Er8",
+        "inicio": 19
+      },
+      {
+        "l": "Er8",
+        "inicio": 30
+      }
+    ],
+    "giros": 4559940,
+    "empates": 8424,
+    "porCodigo": {
+      "430_430": {
+        "n": 2,
+        "aciertos": 0
+      },
+      "430_380": {
+        "n": 8,
+        "aciertos": 6
+      },
+      "431_380": {
+        "n": 2,
+        "aciertos": 1
+      },
+      "670_380": {
+        "n": 1,
+        "aciertos": 0
+      },
+      "670_430": {
+        "n": 1,
+        "aciertos": 0
+      }
+    },
+    "datos": [
+      {
+        "linea": "Br1",
+        "grupos": 48,
+        "segmentos": 46,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            10.5625
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 46,
+          "rotaciones": 46
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              32.60417,
+              34.52083,
+              36.4375
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          }
+        }
+      },
+      {
+        "linea": "Br2",
+        "grupos": 41,
+        "segmentos": 46,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.13043,
+          "centros": [
+            29.10976
+          ],
+          "voz": [
+            30
+          ],
+          "pares": [
+            [
+              29.10976,
+              30
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 46
+        },
+        "kiore": {
+          "430": {
+            "n": 5,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              11.15854,
+              16.76829,
+              21.2561,
+              26.86585,
+              44.81707
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              3.30488
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          }
+        }
+      },
+      {
+        "linea": "Br5",
+        "grupos": 44,
+        "segmentos": 33,
+        "focos": [],
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              15.125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 33,
+            "rotaciones": 33
+          }
+        }
+      },
+      {
+        "linea": "Br6",
+        "grupos": 47,
+        "segmentos": 60,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              11.35106
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 60,
+            "rotaciones": 60
+          }
+        }
+      },
+      {
+        "linea": "Br7",
+        "grupos": 43,
+        "segmentos": 48,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 0.5,
+          "centros": [
+            18.9186,
+            42.36047
+          ],
+          "voz": [
+            23,
+            43
+          ],
+          "pares": [
+            [
+              42.36047,
+              43
+            ]
+          ],
+          "igualesOMejores": 20,
+          "rotaciones": 48
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Br9",
+        "grupos": 49,
+        "segmentos": 56,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.23214,
+          "centros": [
+            10.21429
+          ],
+          "voz": [
+            12,
+            13,
+            26
+          ],
+          "pares": [
+            [
+              10.21429,
+              12
+            ]
+          ],
+          "igualesOMejores": 13,
+          "rotaciones": 56
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Br10",
+        "grupos": 32,
+        "segmentos": 36,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.16667,
+          "centros": [
+            11.1875
+          ],
+          "voz": [
+            10
+          ],
+          "pares": [
+            [
+              11.1875,
+              10
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 36
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              19.0625,
+              20.1875,
+              21.3125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 36,
+            "rotaciones": 36
+          }
+        }
+      },
+      {
+        "linea": "Bv2",
+        "grupos": 49,
+        "segmentos": 59,
+        "focos": [],
+        "curva": {
+          "n": 7,
+          "aciertos": 5,
+          "esperado": 1.77966,
+          "centros": [
+            7.12245,
+            8.32653,
+            9.53061,
+            10.73469,
+            39.63265,
+            40.83673,
+            48.06122
+          ],
+          "voz": [
+            6,
+            8,
+            9,
+            48
+          ],
+          "pares": [
+            [
+              7.12245,
+              6
+            ],
+            [
+              8.32653,
+              6
+            ],
+            [
+              9.53061,
+              8
+            ],
+            [
+              10.73469,
+              8
+            ],
+            [
+              48.06122,
+              48
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 59
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              14.34694,
+              27.59184
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 59,
+            "rotaciones": 59
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              49.26531
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 59,
+            "rotaciones": 59
+          }
+        }
+      },
+      {
+        "linea": "Bv4",
+        "grupos": 42,
+        "segmentos": 56,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              51.83333
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 56,
+            "rotaciones": 56
+          }
+        }
+      },
+      {
+        "linea": "Bv5",
+        "grupos": 40,
+        "segmentos": 50,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              46.125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 50,
+            "rotaciones": 50
+          }
+        }
+      },
+      {
+        "linea": "Bv9",
+        "grupos": 51,
+        "segmentos": 63,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.09524,
+          "centros": [
+            56.70588
+          ],
+          "voz": [
+            57
+          ],
+          "pares": [
+            [
+              56.70588,
+              57
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 63
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              3.58824
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 63,
+            "rotaciones": 63
+          }
+        }
+      },
+      {
+        "linea": "Bv10",
+        "grupos": 42,
+        "segmentos": 45,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.13333,
+          "centros": [
+            34.25
+          ],
+          "voz": [
+            33
+          ],
+          "pares": [
+            [
+              34.25,
+              33
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 45
+        },
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              24.60714
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 45,
+            "rotaciones": 45
+          }
+        }
+      },
+      {
+        "linea": "Ab2",
+        "grupos": 87,
+        "segmentos": 92,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 0.13043,
+          "centros": [
+            11.60345,
+            22.17816
+          ],
+          "voz": [
+            9
+          ],
+          "pares": [
+            [
+              11.60345,
+              9
+            ]
+          ],
+          "igualesOMejores": 12,
+          "rotaciones": 92
+        },
+        "kiore": {
+          "631": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              91.97126
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 92,
+            "rotaciones": 92
+          }
+        }
+      },
+      {
+        "linea": "Ab3",
+        "grupos": 80,
+        "segmentos": 104,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 2,
+          "esperado": 0.51923,
+          "centros": [
+            6.35,
+            27.15,
+            93.45
+          ],
+          "voz": [
+            9,
+            35,
+            96
+          ],
+          "pares": [
+            [
+              6.35,
+              9
+            ],
+            [
+              93.45,
+              96
+            ]
+          ],
+          "igualesOMejores": 8,
+          "rotaciones": 104
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              80.45,
+              92.15
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 104,
+            "rotaciones": 104
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              40.15
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 104,
+            "rotaciones": 104
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              62.25
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 104,
+            "rotaciones": 104
+          }
+        }
+      },
+      {
+        "linea": "Ab4",
+        "grupos": 82,
+        "segmentos": 99,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 0.12121,
+          "centros": [
+            11.96951,
+            37.32317
+          ],
+          "voz": [
+            10
+          ],
+          "pares": [
+            [
+              11.96951,
+              10
+            ]
+          ],
+          "igualesOMejores": 12,
+          "rotaciones": 99
+        },
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              13.17683
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 99,
+            "rotaciones": 99
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              3.51829
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 99,
+            "rotaciones": 99
+          }
+        }
+      },
+      {
+        "linea": "Ab5",
+        "grupos": 81,
+        "segmentos": 101,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 2,
+          "esperado": 0.53465,
+          "centros": [
+            17.33333,
+            33.54321,
+            89.65432
+          ],
+          "voz": [
+            15,
+            39,
+            91
+          ],
+          "pares": [
+            [
+              17.33333,
+              15
+            ],
+            [
+              89.65432,
+              91
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 101
+        },
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              80.92593
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 101,
+            "rotaciones": 101
+          },
+          "631": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              67.20988,
+              70.95062
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 101,
+            "rotaciones": 101
+          }
+        }
+      },
+      {
+        "linea": "Ab6",
+        "grupos": 93,
+        "segmentos": 116,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            1.12366
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 116,
+          "rotaciones": 116
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              9.85484,
+              18.58602,
+              54.75806
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 116,
+            "rotaciones": 116
+          }
+        }
+      },
+      {
+        "linea": "Ab7",
+        "grupos": 84,
+        "segmentos": 95,
+        "focos": [],
+        "curva": {
+          "n": 5,
+          "aciertos": 4,
+          "esperado": 0.94737,
+          "centros": [
+            4.45833,
+            19.16071,
+            21.42262,
+            23.68452,
+            58.74405
+          ],
+          "voz": [
+            4,
+            22,
+            55
+          ],
+          "pares": [
+            [
+              4.45833,
+              4
+            ],
+            [
+              19.16071,
+              22
+            ],
+            [
+              21.42262,
+              22
+            ],
+            [
+              23.68452,
+              22
+            ]
+          ],
+          "igualesOMejores": 4,
+          "rotaciones": 95
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              31.60119
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 95,
+            "rotaciones": 95
+          },
+          "631": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              53.08929,
+              76.83929
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 95,
+            "rotaciones": 95
+          }
+        }
+      },
+      {
+        "linea": "Ab8",
+        "grupos": 83,
+        "segmentos": 93,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.06452,
+          "centros": [
+            50.36145
+          ],
+          "voz": [
+            48
+          ],
+          "pares": [
+            [
+              50.36145,
+              48
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 93
+        },
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              85.09639
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 93,
+            "rotaciones": 93
+          },
+          "631": {
+            "n": 4,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              11.14458,
+              59.3253,
+              87.33735,
+              89.57831
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 93,
+            "rotaciones": 93
+          }
+        }
+      },
+      {
+        "linea": "Aa1",
+        "grupos": 90,
+        "segmentos": 101,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.09901,
+          "centros": [
+            2.18333
+          ],
+          "voz": [
+            2,
+            23
+          ],
+          "pares": [
+            [
+              2.18333,
+              2
+            ]
+          ],
+          "igualesOMejores": 10,
+          "rotaciones": 101
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              1.06111
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 101,
+            "rotaciones": 101
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              81.86111
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 101,
+            "rotaciones": 101
+          }
+        }
+      },
+      {
+        "linea": "Aa2",
+        "grupos": 87,
+        "segmentos": 90,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              34.12069
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 90,
+            "rotaciones": 90
+          }
+        }
+      },
+      {
+        "linea": "Aa3",
+        "grupos": 76,
+        "segmentos": 83,
+        "focos": [],
+        "kiore": {
+          "631": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              18.51974,
+              22.88816,
+              28.34868
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 83,
+            "rotaciones": 83
+          }
+        }
+      },
+      {
+        "linea": "Aa4",
+        "grupos": 83,
+        "segmentos": 94,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.18085,
+          "centros": [
+            90.53614,
+            92.8012
+          ],
+          "voz": [
+            89,
+            92
+          ],
+          "pares": [
+            [
+              90.53614,
+              89
+            ],
+            [
+              92.8012,
+              92
+            ]
+          ],
+          "igualesOMejores": 7,
+          "rotaciones": 94
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              35.04217,
+              37.30723,
+              80.34337
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 94,
+            "rotaciones": 94
+          }
+        }
+      },
+      {
+        "linea": "Aa5",
+        "grupos": 82,
+        "segmentos": 93,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              10.14024,
+              92.93293
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 93,
+            "rotaciones": 93
+          },
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              28.28659
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 93,
+            "rotaciones": 93
+          }
+        }
+      },
+      {
+        "linea": "Aa6",
+        "grupos": 87,
+        "segmentos": 90,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.06667,
+          "centros": [
+            86.87931
+          ],
+          "voz": [
+            86
+          ],
+          "pares": [
+            [
+              86.87931,
+              86
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 90
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              34.12069
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 90,
+            "rotaciones": 90
+          },
+          "630": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              1.01724,
+              3.08621
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 90,
+            "rotaciones": 90
+          },
+          "631": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              17.56897,
+              69.2931
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 90,
+            "rotaciones": 90
+          }
+        }
+      },
+      {
+        "linea": "Aa7",
+        "grupos": 90,
+        "segmentos": 112,
+        "focos": [],
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              8.58889
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 112,
+            "rotaciones": 112
+          }
+        }
+      },
+      {
+        "linea": "Aa8",
+        "grupos": 86,
+        "segmentos": 107,
+        "focos": [],
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              45.91279
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 107,
+            "rotaciones": 107
+          },
+          "631": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              96.92442
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 107,
+            "rotaciones": 107
+          }
+        }
+      },
+      {
+        "linea": "Cb1",
+        "grupos": 28,
+        "segmentos": 29,
+        "focos": [],
+        "kiore": {
+          "630": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              14.48214
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 29,
+            "rotaciones": 29
+          }
+        }
+      },
+      {
+        "linea": "Cb2",
+        "grupos": 27,
+        "segmentos": 34,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            8.68519
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 34,
+          "rotaciones": 34
+        },
+        "kiore": {
+          "631": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.35294,
+            "centros": [
+              17.5
+            ],
+            "voz": [
+              9,
+              19
+            ],
+            "pares": [
+              [
+                17.5,
+                19
+              ]
+            ],
+            "igualesOMejores": 12,
+            "rotaciones": 34
+          }
+        }
+      },
+      {
+        "linea": "Cb3",
+        "grupos": 24,
+        "segmentos": 33,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.48485,
+            "centros": [
+              12.1875
+            ],
+            "voz": [
+              19,
+              23,
+              29
+            ],
+            "pares": [],
+            "igualesOMejores": 33,
+            "rotaciones": 33
+          }
+        }
+      },
+      {
+        "linea": "Cb4",
+        "grupos": 28,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.41379,
+          "centros": [
+            22.76786,
+            23.80357
+          ],
+          "voz": [
+            23
+          ],
+          "pares": [
+            [
+              22.76786,
+              23
+            ],
+            [
+              23.80357,
+              23
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 29
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.82759,
+            "centros": [
+              26.91071
+            ],
+            "voz": [
+              2,
+              8,
+              15,
+              21
+            ],
+            "pares": [],
+            "igualesOMejores": 29,
+            "rotaciones": 29
+          }
+        }
+      },
+      {
+        "linea": "Cb5",
+        "grupos": 22,
+        "segmentos": 24,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              14.13636
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 24,
+            "rotaciones": 24
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              2.13636
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 24,
+            "rotaciones": 24
+          }
+        }
+      },
+      {
+        "linea": "Cb6",
+        "grupos": 31,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.2069,
+          "centros": [
+            4.70968
+          ],
+          "voz": [
+            5
+          ],
+          "pares": [
+            [
+              4.70968,
+              5
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 29
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb9",
+        "grupos": 31,
+        "segmentos": 33,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.18182,
+          "centros": [
+            3.16129
+          ],
+          "voz": [
+            3
+          ],
+          "pares": [
+            [
+              3.16129,
+              3
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 33
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb10",
+        "grupos": 22,
+        "segmentos": 30,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.2,
+          "centros": [
+            27.09091
+          ],
+          "voz": [
+            28
+          ],
+          "pares": [
+            [
+              27.09091,
+              28
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 30
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb11",
+        "grupos": 28,
+        "segmentos": 30,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.2,
+          "centros": [
+            13.89286
+          ],
+          "voz": [
+            14
+          ],
+          "pares": [
+            [
+              13.89286,
+              14
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 30
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb12",
+        "grupos": 25,
+        "segmentos": 27,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.25926,
+          "centros": [
+            14
+          ],
+          "voz": [
+            14
+          ],
+          "pares": [
+            [
+              14,
+              14
+            ]
+          ],
+          "igualesOMejores": 7,
+          "rotaciones": 27
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb13",
+        "grupos": 32,
+        "segmentos": 31,
+        "focos": [],
+        "curva": {
+          "n": 4,
+          "aciertos": 3,
+          "esperado": 0.83871,
+          "centros": [
+            1.95313,
+            15.51563,
+            16.48438,
+            17.45313
+          ],
+          "voz": [
+            15,
+            16
+          ],
+          "pares": [
+            [
+              15.51563,
+              15
+            ],
+            [
+              16.48438,
+              15
+            ],
+            [
+              17.45313,
+              15
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 31
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Cb14",
+        "grupos": 19,
+        "segmentos": 21,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 1.2381,
+          "centros": [
+            3.26316,
+            11
+          ],
+          "voz": [
+            3,
+            11
+          ],
+          "pares": [
+            [
+              3.26316,
+              3
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "igualesOMejores": 7,
+          "rotaciones": 21
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ca12",
+        "grupos": 27,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 0.37931,
+          "centros": [
+            2.11111,
+            23.59259
+          ],
+          "voz": [
+            2
+          ],
+          "pares": [
+            [
+              2.11111,
+              2
+            ]
+          ],
+          "igualesOMejores": 11,
+          "rotaciones": 29
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              4.25926
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 29,
+            "rotaciones": 29
+          }
+        }
+      },
+      {
+        "linea": "Ca11",
+        "grupos": 33,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.89655,
+          "centros": [
+            5.33333,
+            15
+          ],
+          "voz": [
+            6,
+            15
+          ],
+          "pares": [
+            [
+              5.33333,
+              6
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 29
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              16.75758
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 29,
+            "rotaciones": 29
+          }
+        }
+      },
+      {
+        "linea": "Ca10",
+        "grupos": 29,
+        "segmentos": 31,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 3,
+          "esperado": 1.74194,
+          "centros": [
+            9.58621,
+            18.13793,
+            25.62069
+          ],
+          "voz": [
+            10,
+            20,
+            26
+          ],
+          "pares": [
+            [
+              9.58621,
+              10
+            ],
+            [
+              18.13793,
+              20
+            ],
+            [
+              25.62069,
+              26
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 31
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.19355,
+            "centros": [
+              27.75862
+            ],
+            "voz": [
+              3
+            ],
+            "pares": [],
+            "igualesOMejores": 31,
+            "rotaciones": 31
+          }
+        }
+      },
+      {
+        "linea": "Ca9",
+        "grupos": 27,
+        "segmentos": 26,
+        "focos": [],
+        "curva": {
+          "n": 3,
+          "aciertos": 3,
+          "esperado": 1,
+          "centros": [
+            0.98148,
+            1.94444,
+            10.61111
+          ],
+          "voz": [
+            1,
+            10
+          ],
+          "pares": [
+            [
+              0.98148,
+              1
+            ],
+            [
+              1.94444,
+              1
+            ],
+            [
+              10.61111,
+              10
+            ]
+          ],
+          "igualesOMejores": 3,
+          "rotaciones": 26
+        },
+        "kiore": {
+          "630": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              11.57407,
+              13.5
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 26,
+            "rotaciones": 26
+          }
+        }
+      },
+      {
+        "linea": "Ca8",
+        "grupos": 30,
+        "segmentos": 25,
+        "focos": [],
+        "curva": {
+          "n": 17,
+          "aciertos": 17,
+          "esperado": 16.52,
+          "centros": [
+            0.91667,
+            1.75,
+            2.58333,
+            3.41667,
+            5.08333,
+            7.58333,
+            8.41667,
+            9.25,
+            10.08333,
+            11.75,
+            15.08333,
+            15.91667,
+            16.75,
+            17.58333,
+            18.41667,
+            19.25,
+            20.91667
+          ],
+          "voz": [
+            1,
+            2,
+            7,
+            9,
+            10,
+            12,
+            17,
+            18,
+            20
+          ],
+          "pares": [
+            [
+              0.91667,
+              1
+            ],
+            [
+              1.75,
+              1
+            ],
+            [
+              2.58333,
+              1
+            ],
+            [
+              3.41667,
+              1
+            ],
+            [
+              5.08333,
+              7
+            ],
+            [
+              7.58333,
+              7
+            ],
+            [
+              8.41667,
+              7
+            ],
+            [
+              9.25,
+              7
+            ],
+            [
+              10.08333,
+              9
+            ],
+            [
+              11.75,
+              9
+            ],
+            [
+              15.08333,
+              17
+            ],
+            [
+              15.91667,
+              17
+            ],
+            [
+              16.75,
+              17
+            ],
+            [
+              17.58333,
+              17
+            ],
+            [
+              18.41667,
+              17
+            ],
+            [
+              19.25,
+              17
+            ],
+            [
+              20.91667,
+              18
+            ]
+          ],
+          "igualesOMejores": 18,
+          "rotaciones": 25
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ca7",
+        "grupos": 33,
+        "segmentos": 29,
+        "focos": [],
+        "curva": {
+          "n": 19,
+          "aciertos": 19,
+          "esperado": 18.48276,
+          "centros": [
+            0.93939,
+            1.81818,
+            2.69697,
+            3.57576,
+            4.45455,
+            5.33333,
+            7.09091,
+            7.9697,
+            10.60606,
+            11.48485,
+            13.24242,
+            14.12121,
+            15.87879,
+            19.39394,
+            20.27273,
+            22.90909,
+            24.66667,
+            28.18182,
+            29.06061
+          ],
+          "voz": [
+            2,
+            3,
+            4,
+            8,
+            10,
+            12,
+            14,
+            20,
+            21,
+            23,
+            25,
+            29
+          ],
+          "pares": [
+            [
+              0.93939,
+              2
+            ],
+            [
+              1.81818,
+              2
+            ],
+            [
+              2.69697,
+              2
+            ],
+            [
+              3.57576,
+              2
+            ],
+            [
+              4.45455,
+              2
+            ],
+            [
+              5.33333,
+              3
+            ],
+            [
+              7.09091,
+              8
+            ],
+            [
+              7.9697,
+              8
+            ],
+            [
+              10.60606,
+              8
+            ],
+            [
+              11.48485,
+              10
+            ],
+            [
+              13.24242,
+              12
+            ],
+            [
+              14.12121,
+              12
+            ],
+            [
+              15.87879,
+              14
+            ],
+            [
+              19.39394,
+              20
+            ],
+            [
+              20.27273,
+              20
+            ],
+            [
+              22.90909,
+              20
+            ],
+            [
+              24.66667,
+              23
+            ],
+            [
+              28.18182,
+              29
+            ],
+            [
+              29.06061,
+              29
+            ]
+          ],
+          "igualesOMejores": 19,
+          "rotaciones": 29
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ca6",
+        "grupos": 30,
+        "segmentos": 25,
+        "focos": [],
+        "curva": {
+          "n": 6,
+          "aciertos": 6,
+          "esperado": 3.44,
+          "centros": [
+            15.91667,
+            17.58333,
+            20.91667,
+            21.75,
+            23.41667,
+            25.08333
+          ],
+          "voz": [
+            16,
+            18,
+            21,
+            22,
+            23,
+            25
+          ],
+          "pares": [
+            [
+              15.91667,
+              16
+            ],
+            [
+              17.58333,
+              16
+            ],
+            [
+              20.91667,
+              18
+            ],
+            [
+              21.75,
+              21
+            ],
+            [
+              23.41667,
+              21
+            ],
+            [
+              25.08333,
+              23
+            ]
+          ],
+          "igualesOMejores": 5,
+          "rotaciones": 25
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ca5",
+        "grupos": 35,
+        "segmentos": 32,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.1875,
+          "centros": [
+            11.01429
+          ],
+          "voz": [
+            11
+          ],
+          "pares": [
+            [
+              11.01429,
+              11
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 32
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Er1",
+        "grupos": 32,
+        "segmentos": 39,
+        "focos": [
+          {
+            "g": 13,
+            "x": 430,
+            "y": 430,
+            "c": 16.34375
+          },
+          {
+            "g": 22,
+            "x": 430,
+            "y": 430,
+            "c": 27.3125
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              16.34375,
+              27.3125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "2": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              16.34375,
+              27.3125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "3": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              16.34375,
+              27.3125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "4": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              16.34375,
+              27.3125
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          }
+        },
+        "luna": {
+          "n": 2,
+          "aciertos": 1,
+          "esperado": 1.12821,
+          "centros": [
+            16.34375,
+            27.3125
+          ],
+          "voz": [
+            8,
+            10,
+            19,
+            21,
+            34
+          ],
+          "pares": [
+            [
+              16.34375,
+              19
+            ]
+          ],
+          "igualesOMejores": 28,
+          "rotaciones": 39
+        },
+        "curva": {
+          "n": 6,
+          "aciertos": 6,
+          "esperado": 3.38462,
+          "centros": [
+            10.85938,
+            12.07813,
+            21.82813,
+            23.04688,
+            34.01563,
+            35.23438
+          ],
+          "voz": [
+            8,
+            10,
+            19,
+            21,
+            34
+          ],
+          "pares": [
+            [
+              10.85938,
+              8
+            ],
+            [
+              12.07813,
+              10
+            ],
+            [
+              21.82813,
+              19
+            ],
+            [
+              23.04688,
+              21
+            ],
+            [
+              34.01563,
+              34
+            ],
+            [
+              35.23438,
+              34
+            ]
+          ],
+          "igualesOMejores": 8,
+          "rotaciones": 39
+        },
+        "kiore": {
+          "430": {
+            "n": 5,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              15.73438,
+              16.95313,
+              26.70313,
+              27.92188,
+              37.67188
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          }
+        }
+      },
+      {
+        "linea": "Er2",
+        "grupos": 41,
+        "segmentos": 46,
+        "focos": [
+          {
+            "g": 25,
+            "x": 430,
+            "y": 380,
+            "c": 28.54878
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              28.54878
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              28.54878
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              28.54878
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              28.54878
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 1,
+          "esperado": 0.47826,
+          "centros": [
+            28.54878
+          ],
+          "voz": [
+            8,
+            10,
+            26,
+            28,
+            42
+          ],
+          "pares": [
+            [
+              28.54878,
+              26
+            ]
+          ],
+          "igualesOMejores": 22,
+          "rotaciones": 46
+        },
+        "curva": {
+          "n": 6,
+          "aciertos": 6,
+          "esperado": 2.86957,
+          "centros": [
+            8.91463,
+            11.15854,
+            23.5,
+            25.7439,
+            41.45122,
+            42.57317
+          ],
+          "voz": [
+            8,
+            10,
+            26,
+            28,
+            42
+          ],
+          "pares": [
+            [
+              8.91463,
+              8
+            ],
+            [
+              11.15854,
+              10
+            ],
+            [
+              23.5,
+              26
+            ],
+            [
+              25.7439,
+              26
+            ],
+            [
+              41.45122,
+              42
+            ],
+            [
+              42.57317,
+              42
+            ]
+          ],
+          "igualesOMejores": 6,
+          "rotaciones": 46
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.15217,
+            "centros": [
+              27.9878
+            ],
+            "voz": [
+              15,
+              16
+            ],
+            "pares": [],
+            "igualesOMejores": 46,
+            "rotaciones": 46
+          }
+        }
+      },
+      {
+        "linea": "Er3",
+        "grupos": 37,
+        "segmentos": 45,
+        "focos": [
+          {
+            "g": 12,
+            "x": 430,
+            "y": 380,
+            "c": 15.09459
+          },
+          {
+            "g": 30,
+            "x": 430,
+            "y": 380,
+            "c": 36.98649
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.17778,
+            "centros": [
+              15.09459,
+              36.98649
+            ],
+            "voz": [
+              16.5,
+              37.5
+            ],
+            "pares": [
+              [
+                36.98649,
+                37.5
+              ]
+            ],
+            "igualesOMejores": 7,
+            "rotaciones": 45
+          },
+          "2": {
+            "n": 2,
+            "aciertos": 2,
+            "esperado": 0.35556,
+            "centros": [
+              15.09459,
+              36.98649
+            ],
+            "voz": [
+              16.5,
+              37.5
+            ],
+            "pares": [
+              [
+                15.09459,
+                16.5
+              ],
+              [
+                36.98649,
+                37.5
+              ]
+            ],
+            "igualesOMejores": 5,
+            "rotaciones": 45
+          },
+          "3": {
+            "n": 2,
+            "aciertos": 2,
+            "esperado": 0.53333,
+            "centros": [
+              15.09459,
+              36.98649
+            ],
+            "voz": [
+              16.5,
+              37.5
+            ],
+            "pares": [
+              [
+                15.09459,
+                16.5
+              ],
+              [
+                36.98649,
+                37.5
+              ]
+            ],
+            "igualesOMejores": 9,
+            "rotaciones": 45
+          },
+          "4": {
+            "n": 2,
+            "aciertos": 2,
+            "esperado": 0.71111,
+            "centros": [
+              15.09459,
+              36.98649
+            ],
+            "voz": [
+              16.5,
+              37.5
+            ],
+            "pares": [
+              [
+                15.09459,
+                16.5
+              ],
+              [
+                36.98649,
+                37.5
+              ]
+            ],
+            "igualesOMejores": 13,
+            "rotaciones": 45
+          }
+        },
+        "luna": {
+          "n": 2,
+          "aciertos": 0,
+          "esperado": 0.88889,
+          "centros": [
+            15.09459,
+            36.98649
+          ],
+          "voz": [
+            11,
+            12,
+            32,
+            33,
+            44
+          ],
+          "pares": [],
+          "igualesOMejores": 45,
+          "rotaciones": 45
+        },
+        "curva": {
+          "n": 5,
+          "aciertos": 5,
+          "esperado": 2.15556,
+          "centros": [
+            10.83784,
+            12.05405,
+            32.72973,
+            33.94595,
+            43.67568
+          ],
+          "voz": [
+            11,
+            12,
+            32,
+            33,
+            44
+          ],
+          "pares": [
+            [
+              10.83784,
+              11
+            ],
+            [
+              12.05405,
+              11
+            ],
+            [
+              32.72973,
+              32
+            ],
+            [
+              33.94595,
+              32
+            ],
+            [
+              43.67568,
+              44
+            ]
+          ],
+          "igualesOMejores": 4,
+          "rotaciones": 45
+        },
+        "kiore": {
+          "430": {
+            "n": 3,
+            "aciertos": 3,
+            "esperado": 1.71111,
+            "centros": [
+              14.48649,
+              23,
+              36.37838
+            ],
+            "voz": [
+              16,
+              18,
+              24,
+              26,
+              37,
+              39,
+              40
+            ],
+            "pares": [
+              [
+                14.48649,
+                16
+              ],
+              [
+                23,
+                24
+              ],
+              [
+                36.37838,
+                37
+              ]
+            ],
+            "igualesOMejores": 8,
+            "rotaciones": 45
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.55556,
+            "centros": [
+              24.21622
+            ],
+            "voz": [
+              16,
+              18,
+              24,
+              26,
+              37,
+              39,
+              40
+            ],
+            "pares": [
+              [
+                24.21622,
+                24
+              ]
+            ],
+            "igualesOMejores": 25,
+            "rotaciones": 45
+          }
+        }
+      },
+      {
+        "linea": "Er4",
+        "grupos": 39,
+        "segmentos": 53,
+        "focos": [
+          {
+            "g": 23,
+            "x": 430,
+            "y": 380,
+            "c": 31.75641
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              31.75641
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              31.75641
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              31.75641
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              31.75641
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0.26415,
+          "centros": [
+            31.75641
+          ],
+          "voz": [
+            2,
+            4,
+            20
+          ],
+          "pares": [],
+          "igualesOMejores": 53,
+          "rotaciones": 53
+        },
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.49057,
+          "centros": [
+            2.53846,
+            3.89744
+          ],
+          "voz": [
+            2,
+            4,
+            20
+          ],
+          "pares": [
+            [
+              2.53846,
+              2
+            ],
+            [
+              3.89744,
+              2
+            ]
+          ],
+          "igualesOMejores": 12,
+          "rotaciones": 53
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.22642,
+            "centros": [
+              6.61538,
+              31.07692
+            ],
+            "voz": [
+              30
+            ],
+            "pares": [
+              [
+                31.07692,
+                30
+              ]
+            ],
+            "igualesOMejores": 12,
+            "rotaciones": 53
+          }
+        }
+      },
+      {
+        "linea": "Er5",
+        "grupos": 42,
+        "segmentos": 51,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.15686,
+            "centros": [
+              38.75
+            ],
+            "voz": [
+              34,
+              36
+            ],
+            "pares": [
+              [
+                38.75,
+                36
+              ]
+            ],
+            "igualesOMejores": 8,
+            "rotaciones": 51
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.15686,
+            "centros": [
+              30.25
+            ],
+            "voz": [
+              34,
+              36
+            ],
+            "pares": [],
+            "igualesOMejores": 51,
+            "rotaciones": 51
+          }
+        }
+      },
+      {
+        "linea": "Er6",
+        "grupos": 39,
+        "segmentos": 49,
+        "focos": [
+          {
+            "g": 15,
+            "x": 431,
+            "y": 380,
+            "c": 19.34615
+          },
+          {
+            "g": 34,
+            "x": 430,
+            "y": 380,
+            "c": 43.21795
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.08163,
+            "centros": [
+              19.34615,
+              43.21795
+            ],
+            "voz": [
+              43.5
+            ],
+            "pares": [
+              [
+                43.21795,
+                43.5
+              ]
+            ],
+            "igualesOMejores": 4,
+            "rotaciones": 49
+          },
+          "2": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.16327,
+            "centros": [
+              19.34615,
+              43.21795
+            ],
+            "voz": [
+              43.5
+            ],
+            "pares": [
+              [
+                43.21795,
+                43.5
+              ]
+            ],
+            "igualesOMejores": 8,
+            "rotaciones": 49
+          },
+          "3": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.2449,
+            "centros": [
+              19.34615,
+              43.21795
+            ],
+            "voz": [
+              43.5
+            ],
+            "pares": [
+              [
+                43.21795,
+                43.5
+              ]
+            ],
+            "igualesOMejores": 12,
+            "rotaciones": 49
+          },
+          "4": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.32653,
+            "centros": [
+              19.34615,
+              43.21795
+            ],
+            "voz": [
+              43.5
+            ],
+            "pares": [
+              [
+                43.21795,
+                43.5
+              ]
+            ],
+            "igualesOMejores": 16,
+            "rotaciones": 49
+          }
+        },
+        "luna": {
+          "n": 2,
+          "aciertos": 0,
+          "esperado": 0.2449,
+          "centros": [
+            19.34615,
+            43.21795
+          ],
+          "voz": [
+            39
+          ],
+          "pares": [],
+          "igualesOMejores": 49,
+          "rotaciones": 49
+        },
+        "curva": {
+          "n": 2,
+          "aciertos": 2,
+          "esperado": 0.2449,
+          "centros": [
+            38.82051,
+            40.07692
+          ],
+          "voz": [
+            39
+          ],
+          "pares": [
+            [
+              38.82051,
+              39
+            ],
+            [
+              40.07692,
+              39
+            ]
+          ],
+          "igualesOMejores": 4,
+          "rotaciones": 49
+        },
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 1,
+            "esperado": 0.97959,
+            "centros": [
+              11.17949,
+              42.58974
+            ],
+            "voz": [
+              6,
+              8,
+              21,
+              23,
+              43,
+              45
+            ],
+            "pares": [
+              [
+                42.58974,
+                43
+              ]
+            ],
+            "igualesOMejores": 37,
+            "rotaciones": 49
+          },
+          "431": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.4898,
+            "centros": [
+              18.71795
+            ],
+            "voz": [
+              6,
+              8,
+              21,
+              23,
+              43,
+              45
+            ],
+            "pares": [
+              [
+                18.71795,
+                21
+              ]
+            ],
+            "igualesOMejores": 24,
+            "rotaciones": 49
+          }
+        }
+      },
+      {
+        "linea": "Er7",
+        "grupos": 39,
+        "segmentos": 44,
+        "focos": [
+          {
+            "g": 34,
+            "x": 431,
+            "y": 380,
+            "c": 38.85897
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.04545,
+            "centros": [
+              38.85897
+            ],
+            "voz": [
+              36.5
+            ],
+            "pares": [],
+            "igualesOMejores": 44,
+            "rotaciones": 44
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0.09091,
+            "centros": [
+              38.85897
+            ],
+            "voz": [
+              36.5
+            ],
+            "pares": [],
+            "igualesOMejores": 44,
+            "rotaciones": 44
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.13636,
+            "centros": [
+              38.85897
+            ],
+            "voz": [
+              36.5
+            ],
+            "pares": [
+              [
+                38.85897,
+                36.5
+              ]
+            ],
+            "igualesOMejores": 6,
+            "rotaciones": 44
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.18182,
+            "centros": [
+              38.85897
+            ],
+            "voz": [
+              36.5
+            ],
+            "pares": [
+              [
+                38.85897,
+                36.5
+              ]
+            ],
+            "igualesOMejores": 8,
+            "rotaciones": 44
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            38.85897
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 44,
+          "rotaciones": 44
+        },
+        "kiore": {
+          "431": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.18182,
+            "centros": [
+              38.29487
+            ],
+            "voz": [
+              36,
+              38
+            ],
+            "pares": [
+              [
+                38.29487,
+                36
+              ]
+            ],
+            "igualesOMejores": 8,
+            "rotaciones": 44
+          }
+        }
+      },
+      {
+        "linea": "Er8",
+        "grupos": 34,
+        "segmentos": 47,
+        "focos": [
+          {
+            "g": 7,
+            "x": 430,
+            "y": 380,
+            "c": 10.17647
+          },
+          {
+            "g": 14,
+            "x": 430,
+            "y": 380,
+            "c": 19.85294
+          },
+          {
+            "g": 22,
+            "x": 430,
+            "y": 380,
+            "c": 30.91176
+          },
+          {
+            "g": 30,
+            "x": 670,
+            "y": 380,
+            "c": 41.97059
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 0.51064,
+            "centros": [
+              10.17647,
+              19.85294,
+              30.91176,
+              41.97059
+            ],
+            "voz": [
+              10.5,
+              20.5,
+              31.5
+            ],
+            "pares": [
+              [
+                10.17647,
+                10.5
+              ],
+              [
+                19.85294,
+                20.5
+              ],
+              [
+                30.91176,
+                31.5
+              ]
+            ],
+            "igualesOMejores": 3,
+            "rotaciones": 47
+          },
+          "2": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 1.02128,
+            "centros": [
+              10.17647,
+              19.85294,
+              30.91176,
+              41.97059
+            ],
+            "voz": [
+              10.5,
+              20.5,
+              31.5
+            ],
+            "pares": [
+              [
+                10.17647,
+                10.5
+              ],
+              [
+                19.85294,
+                20.5
+              ],
+              [
+                30.91176,
+                31.5
+              ]
+            ],
+            "igualesOMejores": 7,
+            "rotaciones": 47
+          },
+          "3": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 1.53191,
+            "centros": [
+              10.17647,
+              19.85294,
+              30.91176,
+              41.97059
+            ],
+            "voz": [
+              10.5,
+              20.5,
+              31.5
+            ],
+            "pares": [
+              [
+                10.17647,
+                10.5
+              ],
+              [
+                19.85294,
+                20.5
+              ],
+              [
+                30.91176,
+                31.5
+              ]
+            ],
+            "igualesOMejores": 13,
+            "rotaciones": 47
+          },
+          "4": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 2.04255,
+            "centros": [
+              10.17647,
+              19.85294,
+              30.91176,
+              41.97059
+            ],
+            "voz": [
+              10.5,
+              20.5,
+              31.5
+            ],
+            "pares": [
+              [
+                10.17647,
+                10.5
+              ],
+              [
+                19.85294,
+                20.5
+              ],
+              [
+                30.91176,
+                31.5
+              ]
+            ],
+            "igualesOMejores": 21,
+            "rotaciones": 47
+          }
+        },
+        "luna": {
+          "n": 4,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            10.17647,
+            19.85294,
+            30.91176,
+            41.97059
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 47,
+          "rotaciones": 47
+        },
+        "kiore": {
+          "430": {
+            "n": 4,
+            "aciertos": 3,
+            "esperado": 2.55319,
+            "centros": [
+              9.48529,
+              19.16176,
+              27.45588,
+              30.22059
+            ],
+            "voz": [
+              10,
+              12,
+              20,
+              22,
+              31,
+              33,
+              43
+            ],
+            "pares": [
+              [
+                9.48529,
+                10
+              ],
+              [
+                19.16176,
+                20
+              ],
+              [
+                30.22059,
+                31
+              ]
+            ],
+            "igualesOMejores": 26,
+            "rotaciones": 47
+          }
+        }
+      },
+      {
+        "linea": "Er9",
+        "grupos": 35,
+        "segmentos": 39,
+        "focos": [
+          {
+            "g": 23,
+            "x": 670,
+            "y": 430,
+            "c": 26.12857
+          }
+        ],
+        "hk": {
+          "1": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              26.12857
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "2": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              26.12857
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "3": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              26.12857
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          },
+          "4": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              26.12857
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          }
+        },
+        "luna": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            26.12857
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 39,
+          "rotaciones": 39
+        },
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            6.62857
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 39,
+          "rotaciones": 39
+        },
+        "kiore": {
+          "430": {
+            "n": 1,
+            "aciertos": 0,
+            "esperado": 0,
+            "centros": [
+              26.68571
+            ],
+            "voz": [],
+            "pares": [],
+            "igualesOMejores": 39,
+            "rotaciones": 39
+          }
+        }
+      },
+      {
+        "linea": "Ev3",
+        "grupos": 40,
+        "segmentos": 49,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            40.3125
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 49,
+          "rotaciones": 49
+        },
+        "kiore": {}
+      },
+      {
+        "linea": "Ev4",
+        "grupos": 43,
+        "segmentos": 53,
+        "focos": [],
+        "kiore": {
+          "430": {
+            "n": 2,
+            "aciertos": 0,
+            "esperado": 1.39623,
+            "centros": [
+              4.81395,
+              6.04651
+            ],
+            "voz": [
+              14,
+              18,
+              22,
+              27,
+              38,
+              46,
+              52
+            ],
+            "pares": [],
+            "igualesOMejores": 53,
+            "rotaciones": 53
+          }
+        }
+      },
+      {
+        "linea": "Ev5",
+        "grupos": 36,
+        "segmentos": 43,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            26.18056
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 43,
+          "rotaciones": 43
+        },
+        "kiore": {
+          "631": {
+            "n": 1,
+            "aciertos": 1,
+            "esperado": 0.83721,
+            "centros": [
+              16.625
+            ],
+            "voz": [
+              8,
+              14,
+              18,
+              23,
+              28,
+              32,
+              40
+            ],
+            "pares": [
+              [
+                16.625,
+                14
+              ]
+            ],
+            "igualesOMejores": 36,
+            "rotaciones": 43
+          }
+        }
+      },
+      {
+        "linea": "Ev6",
+        "grupos": 38,
+        "segmentos": 45,
+        "focos": [],
+        "curva": {
+          "n": 1,
+          "aciertos": 0,
+          "esperado": 0,
+          "centros": [
+            14.11842
+          ],
+          "voz": [],
+          "pares": [],
+          "igualesOMejores": 45,
+          "rotaciones": 45
+        },
+        "kiore": {}
+      }
+    ]
+  }
+}
