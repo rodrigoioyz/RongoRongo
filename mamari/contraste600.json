@@ -1,0 +1,2025 @@
+{
+ "contexto": [
+  {
+   "objetivos": [
+    {
+     "l": "Pr8",
+     "g": 38,
+     "c": 2,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        606,
+        4
+       ],
+       "der": [
+        40,
+        220
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 3,
+       "izq": [
+        242,
+        606,
+        4
+       ],
+       "der": [
+        40,
+        220,
+        48
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 1,
+       "izq": [
+        4
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ab4",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ab7",
+         "g": 18,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ra3",
+         "g": 28,
+         "c": 1,
+         "mismaTablilla": false
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ab3",
+         "g": 4,
+         "c": 3,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab4",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 4
+        },
+        {
+         "l": "Ab5",
+         "g": 15,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab7",
+         "g": 20,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 578
+        },
+        {
+         "l": "Cb12",
+         "g": 12,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 400
+        },
+        {
+         "l": "Br1",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 2
+        },
+        {
+         "l": "Ra3",
+         "g": 27,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 4
+        }
+       ],
+       "con": [
+        {
+         "l": "Aa4",
+         "g": 81,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Br10",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Nb5",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "l": "Aa4",
+     "g": 81,
+     "c": 2,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        40,
+        4
+       ],
+       "der": [
+        40,
+        4
+       ],
+       "sin": [
+        {
+         "l": "Ab7",
+         "g": 18,
+         "c": 1,
+         "mismaTablilla": true
+        }
+       ],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 3,
+       "izq": [
+        74,
+        40,
+        4
+       ],
+       "der": [
+        40,
+        4,
+        600
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 1,
+       "izq": [
+        4
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ab4",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ab7",
+         "g": 18,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ra3",
+         "g": 28,
+         "c": 1,
+         "mismaTablilla": false
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ab3",
+         "g": 4,
+         "c": 3,
+         "mismaTablilla": true,
+         "signo": 3
+        },
+        {
+         "l": "Ab4",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": true,
+         "signo": 4
+        },
+        {
+         "l": "Ab5",
+         "g": 15,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 3
+        },
+        {
+         "l": "Ab7",
+         "g": 20,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 578
+        },
+        {
+         "l": "Cb12",
+         "g": 12,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 400
+        },
+        {
+         "l": "Br1",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 2
+        },
+        {
+         "l": "Ra3",
+         "g": 27,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 4
+        }
+       ],
+       "con": [
+        {
+         "l": "Pr8",
+         "g": 38,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Br10",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Nb5",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "l": "Ca8",
+     "g": 13,
+     "c": 1,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        78,
+        711
+       ],
+       "der": [
+        40,
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ca7",
+         "g": 31,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ca8",
+         "g": 5,
+         "c": 1,
+         "mismaTablilla": true
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ca7",
+         "g": 21,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 44
+        }
+       ],
+       "con": []
+      },
+      {
+       "radio": 3,
+       "izq": [
+        8,
+        78,
+        711
+       ],
+       "der": [
+        40,
+        40,
+        40
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 1,
+       "izq": [
+        711
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ca6",
+         "g": 24,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ca7",
+         "g": 12,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ca7",
+         "g": 31,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ca8",
+         "g": 5,
+         "c": 1,
+         "mismaTablilla": true
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ca7",
+         "g": 21,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 44
+        },
+        {
+         "l": "Ca7",
+         "g": 31,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 40
+        },
+        {
+         "l": "Ca8",
+         "g": 5,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 40
+        }
+       ],
+       "con": []
+      }
+     ]
+    },
+    {
+     "l": "Br10",
+     "g": 9,
+     "c": 1,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        600,
+        4
+       ],
+       "der": [
+        40,
+        700
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 3,
+       "izq": [
+        242,
+        600,
+        4
+       ],
+       "der": [
+        40,
+        700,
+        324
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 1,
+       "izq": [
+        4
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ab4",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ab7",
+         "g": 18,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ra3",
+         "g": 28,
+         "c": 1,
+         "mismaTablilla": false
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ab3",
+         "g": 4,
+         "c": 3,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab4",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 4
+        },
+        {
+         "l": "Ab5",
+         "g": 15,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab7",
+         "g": 20,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 578
+        },
+        {
+         "l": "Cb12",
+         "g": 12,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 400
+        },
+        {
+         "l": "Br1",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 2
+        },
+        {
+         "l": "Ra3",
+         "g": 27,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 4
+        }
+       ],
+       "con": [
+        {
+         "l": "Pr8",
+         "g": 38,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Aa4",
+         "g": 81,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Nb5",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "l": "Nb5",
+     "g": 9,
+     "c": 2,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        3,
+        4
+       ],
+       "der": [
+        40,
+        3
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      null,
+      {
+       "radio": 1,
+       "izq": [
+        4
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ab4",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ab7",
+         "g": 18,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ra3",
+         "g": 28,
+         "c": 1,
+         "mismaTablilla": false
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ab3",
+         "g": 4,
+         "c": 3,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab4",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 4
+        },
+        {
+         "l": "Ab5",
+         "g": 15,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab7",
+         "g": 20,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 578
+        },
+        {
+         "l": "Cb12",
+         "g": 12,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 400
+        },
+        {
+         "l": "Br1",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 2
+        },
+        {
+         "l": "Ra3",
+         "g": 27,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 4
+        }
+       ],
+       "con": [
+        {
+         "l": "Pr8",
+         "g": 38,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Aa4",
+         "g": 81,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Br10",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 600
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cuatro": [
+    {
+     "juntos": true,
+     "n": 13,
+     "legibles": 11,
+     "con040": 3,
+     "casos": [
+      {
+       "l": "Qv1",
+       "g": 5,
+       "c": 2,
+       "juntos": true,
+       "sigue": 0
+      },
+      {
+       "l": "Pr3",
+       "g": 20,
+       "c": 2,
+       "juntos": true,
+       "sigue": 600
+      },
+      {
+       "l": "Pr8",
+       "g": 38,
+       "c": 2,
+       "juntos": true,
+       "sigue": 40
+      },
+      {
+       "l": "Pr10",
+       "g": 4,
+       "c": 2,
+       "juntos": true,
+       "sigue": 290
+      },
+      {
+       "l": "Hr3",
+       "g": 27,
+       "c": 2,
+       "juntos": true,
+       "sigue": 4
+      },
+      {
+       "l": "Hr10",
+       "g": 34,
+       "c": 2,
+       "juntos": true,
+       "sigue": 290
+      },
+      {
+       "l": "Aa2",
+       "g": 81,
+       "c": 2,
+       "juntos": true,
+       "sigue": 741
+      },
+      {
+       "l": "Aa4",
+       "g": 62,
+       "c": 2,
+       "juntos": true,
+       "sigue": 7
+      },
+      {
+       "l": "Aa4",
+       "g": 81,
+       "c": 2,
+       "juntos": true,
+       "sigue": 40
+      },
+      {
+       "l": "Aa4",
+       "g": 83,
+       "c": 2,
+       "juntos": true,
+       "sigue": null
+      },
+      {
+       "l": "Ab8",
+       "g": 66,
+       "c": 2,
+       "juntos": true,
+       "sigue": 461
+      },
+      {
+       "l": "Cb10",
+       "g": 19,
+       "c": 2,
+       "juntos": true,
+       "sigue": 3
+      },
+      {
+       "l": "Nb5",
+       "g": 9,
+       "c": 2,
+       "juntos": true,
+       "sigue": 40
+      }
+     ]
+    },
+    {
+     "juntos": false,
+     "n": 12,
+     "legibles": 11,
+     "con040": 1,
+     "casos": [
+      {
+       "l": "Qr3",
+       "g": 15,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Qr7",
+       "g": 27,
+       "c": 1,
+       "juntos": false,
+       "sigue": 522
+      },
+      {
+       "l": "Pr7",
+       "g": 12,
+       "c": 1,
+       "juntos": false,
+       "sigue": 522
+      },
+      {
+       "l": "Hr7",
+       "g": 42,
+       "c": 1,
+       "juntos": false,
+       "sigue": 522
+      },
+      {
+       "l": "Aa4",
+       "g": 4,
+       "c": 1,
+       "juntos": false,
+       "sigue": 7
+      },
+      {
+       "l": "Ab3",
+       "g": 4,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Ab5",
+       "g": 14,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Ab7",
+       "g": 13,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Br10",
+       "g": 9,
+       "c": 1,
+       "juntos": false,
+       "sigue": 40
+      },
+      {
+       "l": "Gv8",
+       "g": 24,
+       "c": 1,
+       "juntos": false,
+       "sigue": 600
+      },
+      {
+       "l": "Rb6",
+       "g": 21,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Sb3",
+       "g": 19,
+       "c": 1,
+       "juntos": false,
+       "sigue": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "objetivos": [
+    {
+     "l": "Aa4",
+     "g": 81,
+     "c": 2,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        40,
+        4
+       ],
+       "der": [
+        40,
+        4
+       ],
+       "sin": [
+        {
+         "l": "Ab7",
+         "g": 19,
+         "c": 1,
+         "mismaTablilla": true
+        }
+       ],
+       "otra": [],
+       "con": []
+      },
+      null,
+      {
+       "radio": 1,
+       "izq": [
+        4
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ab4",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ab7",
+         "g": 19,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Oa5",
+         "g": 5,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Rb4",
+         "g": 27,
+         "c": 1,
+         "mismaTablilla": false
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ab3",
+         "g": 4,
+         "c": 3,
+         "mismaTablilla": true,
+         "signo": 3
+        },
+        {
+         "l": "Ab4",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": true,
+         "signo": 4
+        },
+        {
+         "l": "Ab5",
+         "g": 14,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 3
+        },
+        {
+         "l": "Ab7",
+         "g": 21,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 578
+        },
+        {
+         "l": "Cb12",
+         "g": 12,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 400
+        },
+        {
+         "l": "Ba1",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 2
+        },
+        {
+         "l": "Rb4",
+         "g": 26,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 4
+        }
+       ],
+       "con": [
+        {
+         "l": "Ba10",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Nb5",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Pa8",
+         "g": 37,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "l": "Ca8",
+     "g": 17,
+     "c": 1,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        78,
+        711
+       ],
+       "der": [
+        40,
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ca7",
+         "g": 32,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ca8",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": true
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ca7",
+         "g": 22,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 44
+        }
+       ],
+       "con": []
+      },
+      {
+       "radio": 3,
+       "izq": [
+        8,
+        78,
+        711
+       ],
+       "der": [
+        40,
+        40,
+        40
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 1,
+       "izq": [
+        711
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ca6",
+         "g": 25,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ca7",
+         "g": 12,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ca7",
+         "g": 32,
+         "c": 1,
+         "mismaTablilla": true
+        },
+        {
+         "l": "Ca8",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": true
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ca7",
+         "g": 22,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 44
+        },
+        {
+         "l": "Ca7",
+         "g": 32,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 40
+        },
+        {
+         "l": "Ca8",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 40
+        }
+       ],
+       "con": []
+      }
+     ]
+    },
+    {
+     "l": "Ba10",
+     "g": 9,
+     "c": 1,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        600,
+        4
+       ],
+       "der": [
+        40,
+        700
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 3,
+       "izq": [
+        242,
+        600,
+        4
+       ],
+       "der": [
+        40,
+        700,
+        324
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 1,
+       "izq": [
+        4
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ab4",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ab7",
+         "g": 19,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Oa5",
+         "g": 5,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Rb4",
+         "g": 27,
+         "c": 1,
+         "mismaTablilla": false
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ab3",
+         "g": 4,
+         "c": 3,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab4",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 4
+        },
+        {
+         "l": "Ab5",
+         "g": 14,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab7",
+         "g": 21,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 578
+        },
+        {
+         "l": "Cb12",
+         "g": 12,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 400
+        },
+        {
+         "l": "Ba1",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": true,
+         "signo": 2
+        },
+        {
+         "l": "Rb4",
+         "g": 26,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 4
+        }
+       ],
+       "con": [
+        {
+         "l": "Aa4",
+         "g": 81,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Nb5",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Pa8",
+         "g": 37,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "l": "Nb5",
+     "g": 9,
+     "c": 2,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        3,
+        4
+       ],
+       "der": [
+        40,
+        3
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      null,
+      {
+       "radio": 1,
+       "izq": [
+        4
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ab4",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ab7",
+         "g": 19,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Oa5",
+         "g": 5,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Rb4",
+         "g": 27,
+         "c": 1,
+         "mismaTablilla": false
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ab3",
+         "g": 4,
+         "c": 3,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab4",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 4
+        },
+        {
+         "l": "Ab5",
+         "g": 14,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab7",
+         "g": 21,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 578
+        },
+        {
+         "l": "Cb12",
+         "g": 12,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 400
+        },
+        {
+         "l": "Ba1",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 2
+        },
+        {
+         "l": "Rb4",
+         "g": 26,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 4
+        }
+       ],
+       "con": [
+        {
+         "l": "Aa4",
+         "g": 81,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Ba10",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Pa8",
+         "g": 37,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "l": "Pa8",
+     "g": 37,
+     "c": 2,
+     "ventanas": [
+      {
+       "radio": 2,
+       "izq": [
+        606,
+        4
+       ],
+       "der": [
+        40,
+        220
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 3,
+       "izq": [
+        242,
+        606,
+        4
+       ],
+       "der": [
+        40,
+        220,
+        48
+       ],
+       "sin": [],
+       "otra": [],
+       "con": []
+      },
+      {
+       "radio": 1,
+       "izq": [
+        4
+       ],
+       "der": [
+        40
+       ],
+       "sin": [
+        {
+         "l": "Ab4",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Ab7",
+         "g": 19,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Oa5",
+         "g": 5,
+         "c": 1,
+         "mismaTablilla": false
+        },
+        {
+         "l": "Rb4",
+         "g": 27,
+         "c": 1,
+         "mismaTablilla": false
+        }
+       ],
+       "otra": [
+        {
+         "l": "Ab3",
+         "g": 4,
+         "c": 3,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab4",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 4
+        },
+        {
+         "l": "Ab5",
+         "g": 14,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 3
+        },
+        {
+         "l": "Ab7",
+         "g": 21,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 578
+        },
+        {
+         "l": "Cb12",
+         "g": 12,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 400
+        },
+        {
+         "l": "Ba1",
+         "g": 10,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 2
+        },
+        {
+         "l": "Rb4",
+         "g": 26,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 4
+        }
+       ],
+       "con": [
+        {
+         "l": "Aa4",
+         "g": 81,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Ba10",
+         "g": 9,
+         "c": 1,
+         "mismaTablilla": false,
+         "signo": 600
+        },
+        {
+         "l": "Nb5",
+         "g": 9,
+         "c": 2,
+         "mismaTablilla": false,
+         "signo": 600
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cuatro": [
+    {
+     "juntos": true,
+     "n": 12,
+     "legibles": 12,
+     "con040": 3,
+     "casos": [
+      {
+       "l": "Aa2",
+       "g": 81,
+       "c": 2,
+       "juntos": true,
+       "sigue": 741
+      },
+      {
+       "l": "Aa4",
+       "g": 62,
+       "c": 2,
+       "juntos": true,
+       "sigue": 7
+      },
+      {
+       "l": "Aa4",
+       "g": 81,
+       "c": 2,
+       "juntos": true,
+       "sigue": 40
+      },
+      {
+       "l": "Ab8",
+       "g": 69,
+       "c": 2,
+       "juntos": true,
+       "sigue": 461
+      },
+      {
+       "l": "Cb10",
+       "g": 19,
+       "c": 2,
+       "juntos": true,
+       "sigue": 3
+      },
+      {
+       "l": "Ha3",
+       "g": 27,
+       "c": 2,
+       "juntos": true,
+       "sigue": 4
+      },
+      {
+       "l": "Ha10",
+       "g": 34,
+       "c": 2,
+       "juntos": true,
+       "sigue": 290
+      },
+      {
+       "l": "Nb5",
+       "g": 9,
+       "c": 2,
+       "juntos": true,
+       "sigue": 40
+      },
+      {
+       "l": "Pa3",
+       "g": 20,
+       "c": 2,
+       "juntos": true,
+       "sigue": 600
+      },
+      {
+       "l": "Pa8",
+       "g": 37,
+       "c": 2,
+       "juntos": true,
+       "sigue": 40
+      },
+      {
+       "l": "Pa10",
+       "g": 4,
+       "c": 2,
+       "juntos": true,
+       "sigue": 290
+      },
+      {
+       "l": "Qb1",
+       "g": 5,
+       "c": 2,
+       "juntos": true,
+       "sigue": 260
+      }
+     ]
+    },
+    {
+     "juntos": false,
+     "n": 14,
+     "legibles": 12,
+     "con040": 1,
+     "casos": [
+      {
+       "l": "Aa4",
+       "g": 4,
+       "c": 1,
+       "juntos": false,
+       "sigue": 7
+      },
+      {
+       "l": "Ab3",
+       "g": 4,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Ab5",
+       "g": 13,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Ab7",
+       "g": 14,
+       "c": 1,
+       "juntos": false,
+       "sigue": 84
+      },
+      {
+       "l": "Ba10",
+       "g": 9,
+       "c": 1,
+       "juntos": false,
+       "sigue": 40
+      },
+      {
+       "l": "Gb8",
+       "g": 22,
+       "c": 1,
+       "juntos": false,
+       "sigue": 600
+      },
+      {
+       "l": "Ha7",
+       "g": 43,
+       "c": 1,
+       "juntos": false,
+       "sigue": 522
+      },
+      {
+       "l": "Pa7",
+       "g": 13,
+       "c": 1,
+       "juntos": false,
+       "sigue": 522
+      },
+      {
+       "l": "Qa3",
+       "g": 15,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Qa7",
+       "g": 25,
+       "c": 1,
+       "juntos": false,
+       "sigue": 522
+      },
+      {
+       "l": "Qa9",
+       "g": 5,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Qa9",
+       "g": 7,
+       "c": 1,
+       "juntos": false,
+       "sigue": 0
+      },
+      {
+       "l": "Ra6",
+       "g": 21,
+       "c": 1,
+       "juntos": false,
+       "sigue": 4
+      },
+      {
+       "l": "Sa3",
+       "g": 19,
+       "c": 1,
+       "juntos": false,
+       "sigue": 0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "encajes": [
+  {
+   "id": "RPN1",
+   "ave": 0,
+   "treinta": 0,
+   "ca9": 0,
+   "final": 0,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": true,
+   "crecientesVII": [
+    "roŋo#taane",
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo"
+   ],
+   "VIII": [],
+   "I": [
+    "so#ʔata",
+    "ʔari/ʔari"
+   ],
+   "ataAri": true,
+   "treintaHiro": false,
+   "ochoDentro": true
+  },
+  {
+   "id": "RPN2",
+   "ave": 0,
+   "treinta": 0,
+   "ca9": 0,
+   "final": 1,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": true,
+   "crecientesVII": [
+    "roŋo#taane",
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo"
+   ],
+   "VIII": [
+    "firo"
+   ],
+   "I": [
+    "so#ʔata",
+    "ʔari/ʔari"
+   ],
+   "ataAri": true,
+   "treintaHiro": false,
+   "ochoDentro": true
+  },
+  {
+   "id": "RPN3",
+   "ave": 0,
+   "treinta": 0,
+   "ca9": 0,
+   "final": 1,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": true,
+   "crecientesVII": [
+    "roŋo#taane",
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo"
+   ],
+   "VIII": [
+    "so#ʔata"
+   ],
+   "I": [
+    "ʔari/ʔari",
+    "firo"
+   ],
+   "ataAri": false,
+   "treintaHiro": false,
+   "ochoDentro": false
+  },
+  {
+   "id": "RPN2",
+   "ave": 0,
+   "treinta": 0,
+   "ca9": 1,
+   "final": 0,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": true,
+   "crecientesVII": [
+    "roŋo#taane",
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo"
+   ],
+   "VIII": [
+    "firo"
+   ],
+   "I": [
+    "so#ʔata",
+    "ʔari/ʔari"
+   ],
+   "ataAri": true,
+   "treintaHiro": false,
+   "ochoDentro": true
+  },
+  {
+   "id": "RPN3",
+   "ave": 0,
+   "treinta": 0,
+   "ca9": 1,
+   "final": 0,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": true,
+   "crecientesVII": [
+    "roŋo#taane",
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo"
+   ],
+   "VIII": [
+    "so#ʔata"
+   ],
+   "I": [
+    "ʔari/ʔari",
+    "firo"
+   ],
+   "ataAri": false,
+   "treintaHiro": false,
+   "ochoDentro": false
+  },
+  {
+   "id": "RPN2",
+   "ave": 0,
+   "treinta": 1,
+   "ca9": 0,
+   "final": 0,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": true,
+   "crecientesVII": [
+    "roŋo#taane",
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo"
+   ],
+   "VIII": [],
+   "I": [
+    "firo",
+    "so#ʔata",
+    "ʔari/ʔari"
+   ],
+   "ataAri": false,
+   "treintaHiro": false,
+   "ochoDentro": true
+  },
+  {
+   "id": "RPN3",
+   "ave": 0,
+   "treinta": 1,
+   "ca9": 0,
+   "final": 0,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": true,
+   "crecientesVII": [
+    "roŋo#taane",
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo"
+   ],
+   "VIII": [],
+   "I": [
+    "so#ʔata",
+    "ʔari/ʔari",
+    "firo"
+   ],
+   "ataAri": true,
+   "treintaHiro": true,
+   "ochoDentro": false
+  },
+  {
+   "id": "RPN2",
+   "ave": 1,
+   "treinta": 0,
+   "ca9": 0,
+   "final": 0,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": false,
+   "crecientesVII": [
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo",
+    "firo"
+   ],
+   "VIII": [],
+   "I": [
+    "so#ʔata",
+    "ʔari/ʔari"
+   ],
+   "ataAri": true,
+   "treintaHiro": false,
+   "ochoDentro": true
+  },
+  {
+   "id": "RPN3",
+   "ave": 1,
+   "treinta": 0,
+   "ca9": 0,
+   "final": 0,
+   "VI": [
+    "tapume",
+    "matua",
+    "roŋo"
+   ],
+   "puestoAve": "roŋo#taane",
+   "comparte": false,
+   "crecientesVII": [
+    "mauri#nui5",
+    "mauri#kero",
+    "mutu",
+    "tireo/tireo",
+    "so#ʔata"
+   ],
+   "VIII": [],
+   "I": [
+    "ʔari/ʔari",
+    "firo"
+   ],
+   "ataAri": false,
+   "treintaHiro": false,
+   "ochoDentro": false
+  }
+ ]
+}
