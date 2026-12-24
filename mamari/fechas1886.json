@@ -1,0 +1,97 @@
+{
+ "llegada": "1886-12-18",
+ "etiquetas": [
+  {
+   "nombre": "Orongo",
+   "fecha": "1886-12-18",
+   "hastaOari": 7,
+   "desdeLlegada": 0
+  },
+  {
+   "nombre": "Orongo taane",
+   "fecha": "1886-12-19",
+   "hastaOari": 6,
+   "desdeLlegada": 1
+  },
+  {
+   "nombre": "Mauri nui",
+   "fecha": "1886-12-20",
+   "hastaOari": 5,
+   "desdeLlegada": 2
+  },
+  {
+   "nombre": "Marui Kero",
+   "fecha": "1886-12-21",
+   "hastaOari": 4,
+   "desdeLlegada": 3
+  },
+  {
+   "nombre": "Omutu",
+   "fecha": "1886-12-22",
+   "hastaOari": 3,
+   "desdeLlegada": 4
+  },
+  {
+   "nombre": "Tueo",
+   "fecha": "1886-12-23",
+   "hastaOari": 2,
+   "desdeLlegada": 5
+  },
+  {
+   "nombre": "Oata",
+   "fecha": "1886-12-24",
+   "hastaOari": 1,
+   "desdeLlegada": 6
+  },
+  {
+   "nombre": "Oari",
+   "fecha": "1886-12-25",
+   "hastaOari": 0,
+   "desdeLlegada": 7
+  },
+  {
+   "nombre": "Kokore tahi",
+   "fecha": "1886-12-26",
+   "hastaOari": -1,
+   "desdeLlegada": 8
+  }
+ ],
+ "segundosOeste": 26264,
+ "fases": [
+  {
+   "fase": "cuarto creciente",
+   "nombre": "Maharu",
+   "fechaTabla": "1886-12-03",
+   "ut": "1886-12-03T14:25",
+   "solarMediaAprox": "1886-12-03T07:07",
+   "diferenciaEnFechas": 0
+  },
+  {
+   "fase": "luna llena",
+   "nombre": "Omotohi",
+   "fechaTabla": "1886-12-10",
+   "ut": "1886-12-11T09:30",
+   "solarMediaAprox": "1886-12-11T02:12",
+   "diferenciaEnFechas": -1
+  },
+  {
+   "fase": "cuarto menguante",
+   "nombre": "Orongo",
+   "fechaTabla": "1886-12-18",
+   "ut": "1886-12-18T06:39",
+   "solarMediaAprox": "1886-12-17T23:21",
+   "diferenciaEnFechas": 1
+  },
+  {
+   "fase": "luna nueva",
+   "nombre": "Oari",
+   "fechaTabla": "1886-12-25",
+   "ut": "1886-12-25T09:55",
+   "solarMediaAprox": "1886-12-25T02:37",
+   "diferenciaEnFechas": 0
+  }
+ ],
+ "separacion": 2,
+ "hastaOariDesdeMauri": 5,
+ "hastaOariDesdeOmutu": 3
+}
