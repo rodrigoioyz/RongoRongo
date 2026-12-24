@@ -1,0 +1,442 @@
+{
+ "nombres": [
+  "matofi",
+  "roŋo",
+  "roŋo#taane",
+  "mauri#nui5",
+  "mauri#kero",
+  "mutu",
+  "tireo/tireo"
+ ],
+ "listas": [
+  {
+   "id": "RPN1",
+   "n": 29,
+   "puestos": [
+    15,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ],
+   "desdeMotohi": [
+    0,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "RPN2",
+   "n": 30,
+   "puestos": [
+    18,
+    26,
+    27,
+    28,
+    29,
+    30,
+    1
+   ],
+   "desdeMotohi": [
+    0,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "RPN3",
+   "n": 29,
+   "puestos": [
+    15,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ],
+   "desdeMotohi": [
+    0,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  }
+ ],
+ "fechaOrigen": "1886-12-10",
+ "thomson": [
+  [
+   "Orongo",
+   8
+  ],
+  [
+   "Orongo taane",
+   9
+  ],
+  [
+   "Mauri nui",
+   10
+  ],
+  [
+   "Marui Kero",
+   11
+  ],
+  [
+   "Omutu",
+   12
+  ],
+  [
+   "Tueo",
+   13
+  ],
+  [
+   "Oata",
+   14
+  ],
+  [
+   "Oari",
+   15
+  ],
+  [
+   "Kokore tahi",
+   16
+  ]
+ ],
+ "V": 5,
+ "VI": 3,
+ "VII": 5,
+ "ensayos": [
+  {
+   "s": 0,
+   "b": 0,
+   "primeraNoche": "Rongo Tane",
+   "vi": 3,
+   "mauri": 2,
+   "mutu": 4,
+   "posiciones": [
+    10,
+    12
+   ],
+   "errores": [
+    0,
+    0
+   ],
+   "final": 13,
+   "despues": 2,
+   "costo": [
+    {
+     "id": "RPN1",
+     "hastaFilaFinal": 1,
+     "finVII": 28
+    },
+    {
+     "id": "RPN2",
+     "hastaFilaFinal": -1,
+     "finVII": 1
+    },
+    {
+     "id": "RPN3",
+     "hastaFilaFinal": 1,
+     "finVII": 28
+    }
+   ]
+  },
+  {
+   "s": 0,
+   "b": 0,
+   "primeraNoche": "Rongo Tane",
+   "vi": 2,
+   "mauri": 2,
+   "mutu": 4,
+   "posiciones": [
+    9,
+    11
+   ],
+   "errores": [
+    -1,
+    -1
+   ],
+   "final": 12,
+   "despues": 3,
+   "costo": [
+    {
+     "id": "RPN1",
+     "hastaFilaFinal": 2,
+     "finVII": 27
+    },
+    {
+     "id": "RPN2",
+     "hastaFilaFinal": 0,
+     "finVII": 30
+    },
+    {
+     "id": "RPN3",
+     "hastaFilaFinal": 2,
+     "finVII": 27
+    }
+   ]
+  },
+  {
+   "s": 0,
+   "b": 1,
+   "primeraNoche": "Rongo Tane",
+   "vi": 3,
+   "mauri": 1,
+   "mutu": 3,
+   "posiciones": [
+    10,
+    12
+   ],
+   "errores": [
+    0,
+    0
+   ],
+   "final": 14,
+   "despues": 1,
+   "costo": [
+    {
+     "id": "RPN1",
+     "hastaFilaFinal": 0,
+     "finVII": 29
+    },
+    {
+     "id": "RPN2",
+     "hastaFilaFinal": -2,
+     "finVII": 2
+    },
+    {
+     "id": "RPN3",
+     "hastaFilaFinal": 0,
+     "finVII": 29
+    }
+   ]
+  },
+  {
+   "s": 0,
+   "b": 1,
+   "primeraNoche": "Rongo Tane",
+   "vi": 2,
+   "mauri": 1,
+   "mutu": 3,
+   "posiciones": [
+    9,
+    11
+   ],
+   "errores": [
+    -1,
+    -1
+   ],
+   "final": 13,
+   "despues": 2,
+   "costo": [
+    {
+     "id": "RPN1",
+     "hastaFilaFinal": 1,
+     "finVII": 28
+    },
+    {
+     "id": "RPN2",
+     "hastaFilaFinal": -1,
+     "finVII": 1
+    },
+    {
+     "id": "RPN3",
+     "hastaFilaFinal": 1,
+     "finVII": 28
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "b": 0,
+   "primeraNoche": "Rongo",
+   "vi": 3,
+   "mauri": 3,
+   "mutu": 5,
+   "posiciones": [
+    11,
+    13
+   ],
+   "errores": [
+    1,
+    1
+   ],
+   "final": 13,
+   "despues": 2,
+   "costo": [
+    {
+     "id": "RPN1",
+     "hastaFilaFinal": 1,
+     "finVII": 28
+    },
+    {
+     "id": "RPN2",
+     "hastaFilaFinal": -1,
+     "finVII": 1
+    },
+    {
+     "id": "RPN3",
+     "hastaFilaFinal": 1,
+     "finVII": 28
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "b": 0,
+   "primeraNoche": "Rongo",
+   "vi": 2,
+   "mauri": 3,
+   "mutu": 5,
+   "posiciones": [
+    10,
+    12
+   ],
+   "errores": [
+    0,
+    0
+   ],
+   "final": 12,
+   "despues": 3,
+   "costo": [
+    {
+     "id": "RPN1",
+     "hastaFilaFinal": 2,
+     "finVII": 27
+    },
+    {
+     "id": "RPN2",
+     "hastaFilaFinal": 0,
+     "finVII": 30
+    },
+    {
+     "id": "RPN3",
+     "hastaFilaFinal": 2,
+     "finVII": 27
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "b": 1,
+   "primeraNoche": "Rongo",
+   "vi": 3,
+   "mauri": 2,
+   "mutu": 4,
+   "posiciones": [
+    11,
+    13
+   ],
+   "errores": [
+    1,
+    1
+   ],
+   "final": 14,
+   "despues": 1,
+   "costo": [
+    {
+     "id": "RPN1",
+     "hastaFilaFinal": 0,
+     "finVII": 29
+    },
+    {
+     "id": "RPN2",
+     "hastaFilaFinal": -2,
+     "finVII": 2
+    },
+    {
+     "id": "RPN3",
+     "hastaFilaFinal": 0,
+     "finVII": 29
+    }
+   ]
+  },
+  {
+   "s": 1,
+   "b": 1,
+   "primeraNoche": "Rongo",
+   "vi": 2,
+   "mauri": 2,
+   "mutu": 4,
+   "posiciones": [
+    10,
+    12
+   ],
+   "errores": [
+    0,
+    0
+   ],
+   "final": 13,
+   "despues": 2,
+   "costo": [
+    {
+     "id": "RPN1",
+     "hastaFilaFinal": 1,
+     "finVII": 28
+    },
+    {
+     "id": "RPN2",
+     "hastaFilaFinal": -1,
+     "finVII": 1
+    },
+    {
+     "id": "RPN3",
+     "hastaFilaFinal": 1,
+     "finVII": 28
+    }
+   ]
+  }
+ ],
+ "H": {
+  "llena": 15,
+  "finVII": 28,
+  "posteriores": 2
+ },
+ "desglose": [
+  {
+   "b": 0,
+   "vi": 3,
+   "fin": 28,
+   "conDosPosteriores": 30,
+   "posterioresParaTreinta": 2,
+   "cambioFrenteA": 0
+  },
+  {
+   "b": 0,
+   "vi": 2,
+   "fin": 27,
+   "conDosPosteriores": 29,
+   "posterioresParaTreinta": 3,
+   "cambioFrenteA": -1
+  },
+  {
+   "b": 1,
+   "vi": 3,
+   "fin": 29,
+   "conDosPosteriores": 31,
+   "posterioresParaTreinta": 1,
+   "cambioFrenteA": 1
+  },
+  {
+   "b": 1,
+   "vi": 2,
+   "fin": 28,
+   "conDosPosteriores": 30,
+   "posterioresParaTreinta": 2,
+   "cambioFrenteA": 0
+  }
+ ]
+}
