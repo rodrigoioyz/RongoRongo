@@ -34,6 +34,16 @@ En Bv1 G28, por ejemplo, 400 tiene una sola pareja según este criterio, W31, si
 
 El cambio de 047 por 002 acompaña un cambio de palabra en un único lugar de las seis series. Tampoco prueba una equivalencia fija. La comprobación decisiva sería encontrar en otra pieza el marco de tres grupos y predecir a ciegas sus últimas dos posiciones con un testimonio distinto.
 
+## R206 · Alcance del contraste de vuelo
+
+La asociación entre 400 y *rere* es **local y sin confirmar fuera de la serie**. Manteniendo tres 400, tres 430 y tres menciones de *rere*, hay veinte maneras de distribuir las tres menciones entre las seis posiciones. Las que asignan cero, una, dos o tres menciones a 400 son respectivamente 1, 9, 9 y 1. Una sola reproduce la separación observada. La separación inversa sería igual de llamativa.
+
+Si los seis lugares fueran intercambiables, la probabilidad sería 1/20 en la dirección observada y 2/20 al admitir las dos direcciones. La dirección se observó después de examinar las seis vueltas y las fórmulas están emparentadas. Las cifras describen la tabla y no validan una hipótesis elegida de antemano.
+
+Fuera de la serie, 1 de 13 y 2 de 14 son proporciones sobre **todos** los 400 simples examinados. Entre los que admiten un único emparejamiento no compartido con *manu*, corresponden a *rere* 1 de 5 y 2 de 6, respectivamente. Una ausencia de pareja no es evidencia de que Metoro negara el vuelo.
+
+Desde la raíz se puede ejecutar `node -p "require('./mamari/serieMoko').contrasteLocal()"`. Véanse también [la cuenta de Ca11](numerales.md) y [las 28 líneas con voz y signos separados](vozYSignos.md).
+
 ## Comprobación
 
 Ejecutar `node mamari/serieMoko.js` en la raíz del proyecto. La salida incluye todos los candidatos, los índices de las alternativas y los segmentos completos de las seis series. [Código](serieMoko.js) · [Clave oral](vozMamari.md) · [Transliteración](https://kohaumotu.org/rongorongo_org/translit/mamari.html) · [Ca10 en Barthel, p. 194](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=26) · [Ca11 y Ca12, p. 193](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=25) · [Otros contextos del vuelo](vuelo600.md).

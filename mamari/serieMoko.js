@@ -48,4 +48,19 @@ const datos=[0,1].map(medir)
 assert.deepEqual(datos[0].casos,datos[1].casos)
 assert.equal(datos[0].casos.length,6)
 if(require.main===module)console.log(JSON.stringify(datos,null,2))
-module.exports={datos}
+// R206. Reasignar tres menciones de rere entre las seis posiciones, con márgenes fijos.
+function contrasteLocal(){
+ const casos=datos[0].casos
+ const cuantos=f=>casos.filter(f).length
+ const total=cuantos(x=>x.rere)
+ const observado=cuantos(x=>x.rere&&x.grupo[3]===400)
+ const hist=Array(total+1).fill(0)
+ for(let mascara=0;mascara<2**casos.length;mascara++){
+  const puestos=casos.filter((x,i)=>mascara&(1<<i))
+  if(puestos.length===total)hist[puestos.filter(x=>x.grupo[3]===400).length]++
+ }
+ const n=hist.reduce((a,b)=>a+b,0)
+ return {hist,n,observado,unaCola:hist.slice(observado).reduce((a,b)=>a+b,0)/n,
+  dosColas:hist.filter(k=>k<=hist[observado]).reduce((a,b)=>a+b,0)/n}
+}
+module.exports={datos,contrasteLocal}
