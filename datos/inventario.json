@@ -4464,5 +4464,47 @@
     "version": null,
     "revision": "Inventario · R234",
     "ruta": "inventario/keiti430.json"
+  },
+  {
+    "name": "revisionKeiti.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R236",
+    "ruta": "inventario/revisionKeiti.md"
+  },
+  {
+    "name": "revisionKeiti.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R236",
+    "ruta": "inventario/revisionKeiti.js"
+  },
+  {
+    "name": "planRongoCa8.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R237",
+    "ruta": "mamari/planRongoCa8.md"
+  },
+  {
+    "name": "rongoCa8.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R237",
+    "ruta": "mamari/rongoCa8.md"
+  },
+  {
+    "name": "rongoCa8.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R237",
+    "ruta": "mamari/rongoCa8.js"
+  },
+  {
+    "name": "rongoCa8.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R237",
+    "ruta": "mamari/rongoCa8.json"
   }
 ]

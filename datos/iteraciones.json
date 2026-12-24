@@ -4248,6 +4248,69 @@
         "keiti430.md",
         "keiti430.json"
       ]
+    },
+    {
+      "id": "R236",
+      "fecha": "2026-12-24",
+      "tema": "La réplica de Keiti",
+      "pregunta": "¿Qué queda al separar el marco oral de la expresión completa?",
+      "estado": "Auditoría reproducida",
+      "hallazgo": "Hay dos hokohuki en 10/15 pares completos en D1 y 10/14 en D2. Siete repiten también kiore, seis junto al par gráfico exacto. Entre 91 expresiones y 50 o 51 pares exactos esa combinación no destaca. Er9 W25 dice koia kua moe.",
+      "decision": "Conservar la asociación local y suspender la inferencia palabra por signo. El inventario corregido reproduce los 151 y 176 códigos comparables de R223.",
+      "fuentes": [
+        "revisionKeiti.md",
+        "revisionKeiti.js",
+        "keiti430.md",
+        "cotejo.md"
+      ]
+    },
+    {
+      "id": "R237",
+      "fecha": "2026-12-24",
+      "tema": "Los crecientes de Ca8",
+      "pregunta": "¿Dónde queda 003.040 si se cuenta desde Kokore y desde Mutu?",
+      "estado": "Ajuste local condicionado",
+      "hallazgo": "D1 G7 y D2 G11 presentan 003.040 en el tercer creciente después de VI. En RPN1–3 ese puesto es Rongo si 600 no añade una noche y Mutu ocupa el cuarto de los cinco crecientes tras VII. Desde Mutu, un desfase de una noche da Matua y dos dan Tapume.",
+      "decision": "Conservar separados los supuestos de cómputo y la observación de las formas en la reproducción histórica.",
+      "fuentes": [
+        "planRongoCa8.md",
+        "rongoCa8.md",
+        "rongoCa8.js",
+        "rongoCa8.json",
+        "Rongorongo_C-a_Mamari.jpg",
+        "lecturaCa.md"
+      ]
+    },
+    {
+      "id": "R238",
+      "fecha": "2026-12-24",
+      "tema": "Rongo fuera de Rapa Nui",
+      "pregunta": "¿Se puede predecir el mismo nombre en las otras 44 listas?",
+      "estado": "Sin transferencia del nombre",
+      "hallazgo": "El componente roŋo está en 42 listas externas, pero en 0/25 tres noches después de la segunda serie y 0/17 cuatro noches antes de Mutu. Ambas referencias se pueden aplicar en diez listas y señalan la misma fila en nueve. Ninguna reproduce las dos series de seis y cinco.",
+      "decision": "No sumar los denominadores ni tratar calendarios emparentados como réplicas independientes. El criterio estricto carece de ejemplos externos.",
+      "fuentes": [
+        "planRongoCa8.md",
+        "rongoCa8.md",
+        "rongoCa8.js",
+        "rongoCa8.json",
+        "journal.pone.0353287.s002.csv"
+      ]
+    },
+    {
+      "id": "R239",
+      "fecha": "2026-12-24",
+      "tema": "Dos noches contiguas",
+      "pregunta": "¿Se repite el signo 003 cuando vuelve el componente Rongo?",
+      "estado": "Repetición gráfica ausente",
+      "hallazgo": "Rongo y Rongo Tane son consecutivos en tres listas locales y en ninguna externa. Solo el primer creciente propuesto lleva 003. En las nueve listas externas que conservan el intervalo, Tangaroa ocupa el tercer puesto, Tane figura en el cuarto en ocho y Mauri en el sexto en nueve.",
+      "decision": "Distinguir el control de repetición previsto del examen posterior de los nombres vecinos. No asignar una lectura a 003 ni a 600 por posición.",
+      "fuentes": [
+        "planRongoCa8.md",
+        "rongoCa8.md",
+        "rongoCa8.js",
+        "rongoCa8.json"
+      ]
     }
   ]
 }

@@ -586,3 +586,8 @@ for(const [n,sha] of Object.entries({
   assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[360,166])
 }
 console.log('R228–R235 · Tres cálculos y cinco fotografías parciales de Tahua verificados')
+
+// R236 comprueba recuentos y localizaciones. R237–R239 reconstruyen las 48 listas.
+for(const script of ['./inventario/revisionKeiti.js','./mamari/rongoCa8.js']){
+  require('node:child_process').execFileSync(process.execPath,[require.resolve(script),'--verificar'],{stdio:'inherit'})
+}

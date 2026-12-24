@@ -137,4 +137,8 @@ En [R210](../mamari/sensibilidadMetoro.md) y [R211](../mamari/calibracionMetoro.
 
 [R228–R229](../inventario/prueba430.md) y [R231–R233](../inventario/contrastes430.md) agotan los dos diseños registrados para el cambio de centena en estas matrices. Evitar volver a contar sus ventanas como validación. [R230](../inventario/formas430.md) separa las fotografías de Tahua y Mamari de los dibujos del trío. Faltan tomas identificables de Hr2–3, Pr2–3 y Qr2–3 para comparar los mismos lugares en la madera y verificar la orientación de 420ay.
 
-[R234–R235](../inventario/keiti430.md) localizan siete expresiones orales en Keiti. Los dos casos reservados con 022.430 fallaron. No ajustar la ventana para salvarlos. Una prueba distinta tendría que anticipar qué ocupa el lugar de la repetición donde aparece 022.430, con un testimonio no utilizado en el ajuste. Antes de tratar 431 como contraste gráfico, comprobar la lectura en gamma 4 y 5 de R. M. Wieczorek (2011, tabla 3).
+[R234–R235](../inventario/keiti430.md) localizan siete expresiones orales en Keiti. Los dos casos reservados con 022.430 fallaron. No ajustar la ventana para salvarlos. Antes de tratar 431 como contraste gráfico, comprobar la lectura en gamma 4 y 5 de R. M. Wieczorek (2011, tabla 3).
+
+[R236](../inventario/revisionKeiti.md) reproduce la prueba externa. El número de pares exactos cambia entre ediciones. En Er9 la última expresión de la ventana es *koia kua moe*. Mantener cerrada esa serie como prueba de lectura individual.
+
+[R237–R239](../mamari/rongoCa8.md) separan la posición de 003.040 de la identificación de un signo. Los dos criterios externos ya se probaron en las 44 listas disponibles. No presentar Tangaroa ni el desplazamiento de Rongo como predicciones previas. Buscar un testimonio rapanui independiente que documente la transición hacia Mutu y permita distinguir si 600 ocupa una noche. Un nuevo ejemplar de una de las mismas listas no resolvería la dependencia.

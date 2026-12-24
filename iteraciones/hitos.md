@@ -2588,3 +2588,47 @@ En las otras 66 líneas no hay pares de grupos completos. Solo 631 en Cb2 queda 
 **Decisión.** No asignar kiore a una figura ni una lectura calendárica al par. Exigir un contraste que distinga ambas posibilidades con un testimonio independiente.
 
 [keiti430.md](../inventario/keiti430.md) · [keiti430.json](../inventario/keiti430.json)
+
+## R236
+
+**La réplica de Keiti · ¿Qué queda al separar el marco oral de la expresión completa?**
+2026-12-24 · Auditoría reproducida
+
+Hay dos hokohuki en 10/15 pares completos en D1 y 10/14 en D2. Siete repiten también kiore, seis junto al par gráfico exacto. Entre 91 expresiones y 50 o 51 pares exactos esa combinación no destaca. Er9 W25 dice koia kua moe.
+
+**Decisión.** Conservar la asociación local y suspender la inferencia palabra por signo. El inventario corregido reproduce los 151 y 176 códigos comparables de R223.
+
+[revisionKeiti.md](../inventario/revisionKeiti.md) · [revisionKeiti.js](../inventario/revisionKeiti.js) · [keiti430.md](../inventario/keiti430.md) · [cotejo.md](../inventario/cotejo.md)
+
+## R237
+
+**Los crecientes de Ca8 · ¿Dónde queda 003.040 si se cuenta desde Kokore y desde Mutu?**
+2026-12-24 · Ajuste local condicionado
+
+D1 G7 y D2 G11 presentan 003.040 en el tercer creciente después de VI. En RPN1–3 ese puesto es Rongo si 600 no añade una noche y Mutu ocupa el cuarto de los cinco crecientes tras VII. Desde Mutu, un desfase de una noche da Matua y dos dan Tapume.
+
+**Decisión.** Conservar separados los supuestos de cómputo y la observación de las formas en la reproducción histórica.
+
+[planRongoCa8.md](../mamari/planRongoCa8.md) · [rongoCa8.md](../mamari/rongoCa8.md) · [rongoCa8.js](../mamari/rongoCa8.js) · [rongoCa8.json](../mamari/rongoCa8.json) · [Rongorongo_C-a_Mamari.jpg](../mamari/Rongorongo_C-a_Mamari.jpg) · [lecturaCa.md](../mamari/lecturaCa.md)
+
+## R238
+
+**Rongo fuera de Rapa Nui · ¿Se puede predecir el mismo nombre en las otras 44 listas?**
+2026-12-24 · Sin transferencia del nombre
+
+El componente roŋo está en 42 listas externas, pero en 0/25 tres noches después de la segunda serie y 0/17 cuatro noches antes de Mutu. Ambas referencias se pueden aplicar en diez listas y señalan la misma fila en nueve. Ninguna reproduce las dos series de seis y cinco.
+
+**Decisión.** No sumar los denominadores ni tratar calendarios emparentados como réplicas independientes. El criterio estricto carece de ejemplos externos.
+
+[planRongoCa8.md](../mamari/planRongoCa8.md) · [rongoCa8.md](../mamari/rongoCa8.md) · [rongoCa8.js](../mamari/rongoCa8.js) · [rongoCa8.json](../mamari/rongoCa8.json) · [journal.pone.0353287.s002.csv](../mamari/journal.pone.0353287.s002.csv)
+
+## R239
+
+**Dos noches contiguas · ¿Se repite el signo 003 cuando vuelve el componente Rongo?**
+2026-12-24 · Repetición gráfica ausente
+
+Rongo y Rongo Tane son consecutivos en tres listas locales y en ninguna externa. Solo el primer creciente propuesto lleva 003. En las nueve listas externas que conservan el intervalo, Tangaroa ocupa el tercer puesto, Tane figura en el cuarto en ocho y Mauri en el sexto en nueve.
+
+**Decisión.** Distinguir el control de repetición previsto del examen posterior de los nombres vecinos. No asignar una lectura a 003 ni a 600 por posición.
+
+[planRongoCa8.md](../mamari/planRongoCa8.md) · [rongoCa8.md](../mamari/rongoCa8.md) · [rongoCa8.js](../mamari/rongoCa8.js) · [rongoCa8.json](../mamari/rongoCa8.json)

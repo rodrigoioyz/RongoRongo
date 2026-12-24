@@ -2,6 +2,10 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## La posición de Rongo en Ca8
+
+[R237–R239](rongoCa8.md) comparan los crecientes de Ca8 con 48 listas de noches sin usar el recitado. El nombre que encaja en tres listas locales cambia al pasar a otros calendarios. El [plan previo](planRongoCa8.md) separa lo previsto de las coincidencias observadas después.
+
 ## Mamari línea por línea
 
 R192–R197, R204–R206, R210–R212, R214–R218 y R221–R222 · 24 de diciembre de 2026

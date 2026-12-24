@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 235 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 239 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -241,3 +241,7 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R233](hitos.md#r233) | El 117 de P | ¿Sustituye 117 a 072 también fuera del recto 3? | Un contraste legible |
 | [R234](hitos.md#r234) | La fórmula oral de Keiti | ¿Se mantiene el doble hokohuki y kiore si 430 ocupa el lugar de 380? | Dos predicciones fallidas |
 | [R235](hitos.md#r235) | Fuera de Keiti | ¿Basta una de las figuras para anticipar kiore en A, B y C? | Sin lectura aislada |
+| [R236](hitos.md#r236) | La réplica de Keiti | ¿Qué queda al separar el marco oral de la expresión completa? | Auditoría reproducida |
+| [R237](hitos.md#r237) | Los crecientes de Ca8 | ¿Dónde queda 003.040 si se cuenta desde Kokore y desde Mutu? | Ajuste local condicionado |
+| [R238](hitos.md#r238) | Rongo fuera de Rapa Nui | ¿Se puede predecir el mismo nombre en las otras 44 listas? | Sin transferencia del nombre |
+| [R239](hitos.md#r239) | Dos noches contiguas | ¿Se repite el signo 003 cuando vuelve el componente Rongo? | Repetición gráfica ausente |

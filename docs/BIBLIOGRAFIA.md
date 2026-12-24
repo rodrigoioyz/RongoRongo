@@ -246,6 +246,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R223–R224](../inventario/cotejo.md) · [R225–R227](../inventario/transferencia.md) | Barthel (1958, pp. 38–42 y [láminas 3–7](https://kohaumotu.org/Rongorongo/Barthel/Barthel_Formentafeln.pdf)) · CEIPP, [sistema de códigos](https://www.kohaumotu.org/rongorongo_org/corpus/codes.html) · Pozdniakov y Pozdniakov (2006) como antecedente estadístico · matrices de Viento_lluvia y archivos identificados en R223. |
 | [R228–R229](../inventario/prueba430.md) · [R230](../inventario/formas430.md) · [R231–R233](../inventario/contrastes430.md) | Spaelti, s. f., paralelos P–H–Q 2 y 3, Ab y Cb · Thomson, 1891 · Fotografías de Tahua, Mamari y P indicadas en R230 · Matrices de R045 |
 | [R234–R235](../inventario/keiti430.md) | R. M. Wieczorek, 2011, tabla 3 · Barthel, 1958, recitación de Keiti · *Rongorongo E-r Keiti* y *Rongorongo E-r Keiti raw* · R035 y R045 |
+| [R236](../inventario/revisionKeiti.md) · [R237–R239](../mamari/rongoCa8.md) | Barthel, 1958, recitación de Keiti IX · Programas de contraste identificados en R236 · *Rongorongo C-a Mamari* · Valério, 2024, fig. 10.4 y apartado sobre 3.40 · Valério, Tamburini y Corazza, 2026a y 2026b |
 
 ## Ediciones digitales y pasajes
 
