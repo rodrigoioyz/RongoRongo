@@ -71,6 +71,7 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R213 | ¿Qué distingue a una lista candidata? | En la [comparación exacta](../serie022/listasExactas.md) la mejor correspondencia depende de agrupar o separar 008 y 081. |
 | R214–R216 | ¿Se recupera el traslado descrito por Guy? | [Keiti](../mamari/keitiGuy.md) y [controles](../mamari/controlesKeiti.md). Se localiza el cambio entre Ev1 y Ev2. Las ediciones discrepan sobre el tamaño y el sentido del bloque. |
 | R217 | ¿Qué efecto pudo tener la toma de notas? | El [registro se acorta](../mamari/registroJaussen.md). No se puede medir qué habría omitido Jaussen. |
+| R218 | ¿Oculta la mezcla de tablillas una dependencia local? | El [contraste por período](../mamari/vecinosPorPeriodo.md) vuelve a entrenar en cada par de tablillas y separa las versiones completa y estricta. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

@@ -234,6 +234,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R210](../mamari/sensibilidadMetoro.md) · [R211](../mamari/calibracionMetoro.md) · [R212](../mamari/diferenciaNumerales.md) | Matrices del proyecto, R205, programas y resultados de referencia identificados por huella en R210. Para el uso de Metoro, Guy (1999) y Valério (2024, p. 197). |
 | [R213](../serie022/listasExactas.md) | Davletshin (2022, p. 204) · Barthel (1978, discusión etnobotánica, apartado 3) · R199 y R209 · posiciones de palabras repetidas de once listas de trabajo. |
 | [R214–R215](../mamari/keitiGuy.md) · [R216](../mamari/controlesKeiti.md) · [R217](../mamari/registroJaussen.md) | Guy (1999, pp. 125–132, especialmente fig. 2 y pp. 128–131) · Barthel (1958, p. 198) · [recitado digital de Ev2](https://www.kohaumotu.org/rongorongo_org/metoro/ev02.html) · matrices D1/D2. Métraux y la nota de Jaussen se citan a través de Guy. |
+| [R218](../mamari/vecinosPorPeriodo.md) | Guy (1999, pp. 128–129) · R210 y R217 · módulo de referencia identificado por SHA-256 en R215. |
 
 ## Ediciones digitales y pasajes
 

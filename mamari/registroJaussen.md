@@ -45,3 +45,5 @@ El último control desplaza los segmentos de cada línea circularmente en la mit
 La prueba de vecinos opera sobre lo que quedó registrado. Una abreviación selectiva podría debilitar las conexiones entre palabras próximas incluso si el recitado completo las contenía. La reducción de longitud observada tampoco identifica qué clase de información se habría perdido. Para distinguir el efecto de la toma de notas del contenido harían falta registros paralelos de un mismo pasaje o una comprobación documental de las omisiones.
 
 Ejecutar `node mamari/registroJaussen.js`. Los datos proceden de [Viento_lluvia.js](../experimentos/Viento_lluvia.js). Para cotejar el archivo de resultados guardado se usa `node verificar.js`.
+
+En la p. 129, Guy atribuye a Barthel la impresión de una mayor verbosidad en Mamari y Keiti. La extensión de ciertos fragmentos y la media de unidades por posición son medidas distintas. La [prueba de vecinos por período](vecinosPorPeriodo.md) examina si al separar estas muestras se detecta una dependencia local.

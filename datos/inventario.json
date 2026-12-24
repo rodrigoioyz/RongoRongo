@@ -4212,5 +4212,26 @@
     "version": null,
     "revision": "Mamari · R217",
     "ruta": "mamari/longitudRegistro.json"
+  },
+  {
+    "name": "vecinosPorPeriodo.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R218",
+    "ruta": "mamari/vecinosPorPeriodo.md"
+  },
+  {
+    "name": "vecinosPorPeriodo.py",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R218",
+    "ruta": "mamari/vecinosPorPeriodo.py"
+  },
+  {
+    "name": "vecinosPorPeriodo.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R218",
+    "ruta": "mamari/vecinosPorPeriodo.json"
   }
 ]

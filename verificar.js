@@ -71,6 +71,24 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R218. Control de las cuatro salidas redondeadas. El recálculo usa el módulo Python de referencia.
+{
+ const x=JSON.parse(read('mamari/vecinosPorPeriodo.json'))
+ assert.equal(x.filas.length,4)
+ for(const [i,r] of x.filas.entries()){
+  assert.deepEqual([r.edicion,r.piezas,r.lineas,r.permutaciones],['D'+(1+(i>>1)),i%2?'CE':'BA',i%2?44:38,100])
+  assert.deepEqual(r.semilla,[218,i>>1,i%2])
+  for(const a of [r.bruto,r.estricto]){
+   assert.ok(a.pares>0 && a.sd_nulo>0 && a.p>0 && a.p<=1)
+   assert.ok(Math.abs(a.sim_un_vecino-a.sim_sin_vecino-a.dif)<0.00101)
+   assert.equal(a.p,Number((Math.round(101*a.p)/101).toFixed(3)))
+  }
+  assert.ok(r.estricto.pares<=r.bruto.pares)
+ }
+ assert.deepEqual(x.filas.map(r=>[r.bruto.pares,r.estricto.pares,r.bruto.p,r.estricto.p]),[[315,304,0.347,0.277],[425,345,0.574,0.891],[350,338,0.911,0.921],[425,327,0.475,0.525]])
+ console.log('R218 · Cuatro resultados por período, dos versiones y 100 permutaciones por contraste')
+}
+
 // R214–R217. El JSON externo puede cotejarse con transposicionKeiti.js.
 {
  const k=require('./mamari/transposicionKeiti.js')

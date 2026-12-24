@@ -3993,6 +3993,20 @@
         "registroJaussen.js",
         "longitudRegistro.json"
       ]
+    },
+    {
+      "id": "R218",
+      "fecha": "2026-12-24",
+      "tema": "Registro de Jaussen",
+      "pregunta": "¿Qué sucede al repetir el contraste de vecinos por separado antes y después de Cb1?",
+      "estado": "Análisis exploratorio",
+      "hallazgo": "Con 100 intercambios por edición y período, los cuatro contrastes unilaterales de B y A dan p entre 0,277 y 0,921, y los de C sin Cb1 y E entre 0,475 y 0,891. La prueba tampoco detecta un aumento claro antes de la nota.",
+      "decision": "Examinar por separado el número de pares y el ajuste de cada período. Con dos tablillas por muestra cambia el entrenamiento y la comparación no identifica el efecto causal del registro de Jaussen.",
+      "fuentes": [
+        "vecinosPorPeriodo.md",
+        "vecinosPorPeriodo.py",
+        "vecinosPorPeriodo.json"
+      ]
     }
   ]
 }

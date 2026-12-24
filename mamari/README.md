@@ -4,7 +4,7 @@
 
 ## Mamari línea por línea
 
-R192–R197, R204–R206, R210–R212 y R214–R217 · 24 de diciembre de 2026
+R192–R197, R204–R206, R210–R212 y R214–R218 · 24 de diciembre de 2026
 
 **[Qué recitó Metoro en cada línea](vozYSignos.md)** separa la síntesis de la voz, las observaciones gráficas y el respaldo independiente del tramo lunar. La edición cubre los testimonios de las dos caras. El contenido continuo sigue sin traducción.
 
@@ -13,6 +13,8 @@ La [prueba de los numerales](numerales.md) excluye Ca10 y Ca11 y compara 81 lín
 [R210](sensibilidadMetoro.md) compara el recitado con 800 simulaciones. [R211](calibracionMetoro.md) muestra el efecto de cambiar el umbral. [R212](diferenciaNumerales.md) identifica los tres casos que cambian al contar *rua*.
 
 [Guy y la transposición de Keiti](keitiGuy.md) · [Controles de posición y orden](controlesKeiti.md) · [La nota de Jaussen en Mamari](registroJaussen.md). R214–R217 distinguen las correspondencias del recitado, la reubicación de un bloque y el posible efecto del registro abreviado.
+
+[R218 · Vecinos antes y después de la nota](vecinosPorPeriodo.md) compara los dos períodos con 100 intercambios por edición y período.
 
 La lectura más segura del contenido es el **pasaje lunar de parte de Ca6 a parte de Ca8**. Fuera de él se pueden seguir enumeraciones y cambios de fórmula. El recitado de Metoro aporta otras asociaciones, aunque su relación con lo que quiso comunicar el escriba sigue abierta.
 

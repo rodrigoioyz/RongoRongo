@@ -1,0 +1,123 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sha256": "f8f2382829994ae2166bd0e24a389c3363f6019f8c2eaf03c6d026a2cbfaa3a1",
+  "filas": [
+    {
+      "edicion": "D1",
+      "piezas": "BA",
+      "lineas": 38,
+      "semilla": [
+        218,
+        0,
+        0
+      ],
+      "permutaciones": 100,
+      "bruto": {
+        "pares": 315,
+        "sim_sin_vecino": 0.231,
+        "sim_un_vecino": 0.244,
+        "dif": 0.013,
+        "dif_nulo": 0.003,
+        "sd_nulo": 0.023,
+        "p": 0.347
+      },
+      "estricto": {
+        "pares": 304,
+        "sim_sin_vecino": 0.242,
+        "sim_un_vecino": 0.273,
+        "dif": 0.031,
+        "dif_nulo": 0.015,
+        "sd_nulo": 0.025,
+        "p": 0.277
+      }
+    },
+    {
+      "edicion": "D1",
+      "piezas": "CE",
+      "lineas": 44,
+      "semilla": [
+        218,
+        0,
+        1
+      ],
+      "permutaciones": 100,
+      "bruto": {
+        "pares": 425,
+        "sim_sin_vecino": 0.477,
+        "sim_un_vecino": 0.422,
+        "dif": -0.055,
+        "dif_nulo": -0.044,
+        "sd_nulo": 0.034,
+        "p": 0.574
+      },
+      "estricto": {
+        "pares": 345,
+        "sim_sin_vecino": 0.509,
+        "sim_un_vecino": 0.409,
+        "dif": -0.1,
+        "dif_nulo": -0.059,
+        "sd_nulo": 0.036,
+        "p": 0.891
+      }
+    },
+    {
+      "edicion": "D2",
+      "piezas": "BA",
+      "lineas": 38,
+      "semilla": [
+        218,
+        1,
+        0
+      ],
+      "permutaciones": 100,
+      "bruto": {
+        "pares": 350,
+        "sim_sin_vecino": 0.231,
+        "sim_un_vecino": 0.246,
+        "dif": 0.016,
+        "dif_nulo": 0.042,
+        "sd_nulo": 0.019,
+        "p": 0.911
+      },
+      "estricto": {
+        "pares": 338,
+        "sim_sin_vecino": 0.235,
+        "sim_un_vecino": 0.26,
+        "dif": 0.025,
+        "dif_nulo": 0.055,
+        "sd_nulo": 0.021,
+        "p": 0.921
+      }
+    },
+    {
+      "edicion": "D2",
+      "piezas": "CE",
+      "lineas": 44,
+      "semilla": [
+        218,
+        1,
+        1
+      ],
+      "permutaciones": 100,
+      "bruto": {
+        "pares": 425,
+        "sim_sin_vecino": 0.501,
+        "sim_un_vecino": 0.46,
+        "dif": -0.041,
+        "dif_nulo": -0.043,
+        "sd_nulo": 0.032,
+        "p": 0.475
+      },
+      "estricto": {
+        "pares": 327,
+        "sim_sin_vecino": 0.527,
+        "sim_un_vecino": 0.466,
+        "dif": -0.061,
+        "dif_nulo": -0.059,
+        "sd_nulo": 0.037,
+        "p": 0.525
+      }
+    }
+  ]
+}

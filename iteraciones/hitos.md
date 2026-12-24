@@ -2390,3 +2390,14 @@ Entre B+A y el resto de C más E, con Cb1 aparte, las unidades orales por grupo 
 **Decisión.** Referir la prueba de vecinos al registro conservado. El contenido, la secuencia de las tablillas y la intervención de Jaussen no se pueden separar.
 
 [registroJaussen.md](../mamari/registroJaussen.md) · [registroJaussen.js](../mamari/registroJaussen.js) · [longitudRegistro.json](../mamari/longitudRegistro.json)
+
+## R218
+
+**Registro de Jaussen · ¿Qué sucede al repetir el contraste de vecinos por separado antes y después de Cb1?**
+2026-12-24 · Análisis exploratorio
+
+Con 100 intercambios por edición y período, los cuatro contrastes unilaterales de B y A dan p entre 0,277 y 0,921, y los de C sin Cb1 y E entre 0,475 y 0,891. La prueba tampoco detecta un aumento claro antes de la nota.
+
+**Decisión.** Examinar por separado el número de pares y el ajuste de cada período. Con dos tablillas por muestra cambia el entrenamiento y la comparación no identifica el efecto causal del registro de Jaussen.
+
+[vecinosPorPeriodo.md](../mamari/vecinosPorPeriodo.md) · [vecinosPorPeriodo.py](../mamari/vecinosPorPeriodo.py) · [vecinosPorPeriodo.json](../mamari/vecinosPorPeriodo.json)
