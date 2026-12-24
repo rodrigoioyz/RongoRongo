@@ -656,7 +656,7 @@
       "intentos": 90,
       "insuficiente": 65,
       "empate": 1,
-      "�nico": 24,
+      "único": 24,
       "pares": 16,
       "igual": 9,
       "cambio": 0,
@@ -1151,7 +1151,7 @@
         "x": 431,
         "t": "H",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hr6g38.1"
         ]
@@ -1169,7 +1169,7 @@
         "x": 430,
         "t": "H",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hr6g57.1"
         ]
@@ -1179,7 +1179,7 @@
         "x": 430,
         "t": "P",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pr6g24.1"
         ]
@@ -1205,7 +1205,7 @@
         "x": 430,
         "t": "H",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hr11g21.1"
         ]
@@ -1247,7 +1247,7 @@
         "x": 430,
         "t": "P",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pv3g28.1"
         ]
@@ -1257,7 +1257,7 @@
         "x": 430,
         "t": "H",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hv3g37.1"
         ]
@@ -1267,7 +1267,7 @@
         "x": 430,
         "t": "P",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pv5g40.1"
         ]
@@ -1296,7 +1296,7 @@
         "x": 430,
         "t": "H",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hv5g25.1"
         ]
@@ -1330,7 +1330,7 @@
         "x": 430,
         "t": "H",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hr6g57.1"
         ]
@@ -1340,7 +1340,7 @@
         "x": 430,
         "t": "Q",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qr6g25.1"
         ]
@@ -1422,7 +1422,7 @@
         "x": 431,
         "t": "Q",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qv4g8.1"
         ]
@@ -1440,7 +1440,7 @@
         "x": 430,
         "t": "Q",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qv4g13.1"
         ]
@@ -1530,7 +1530,7 @@
         "x": 431,
         "t": "H",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hv6g37.1"
         ]
@@ -1588,7 +1588,7 @@
         "x": 431,
         "t": "Q",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qr6g7.1"
         ]
@@ -1598,7 +1598,7 @@
         "x": 430,
         "t": "P",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pr6g24.1"
         ]
@@ -1608,7 +1608,7 @@
         "x": 430,
         "t": "Q",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qr6g25.1"
         ]
@@ -1626,7 +1626,7 @@
         "x": 430,
         "t": "Q",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qr9g17.1"
         ]
@@ -1660,7 +1660,7 @@
         "x": 430,
         "t": "Q",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qv2g25.1"
         ]
@@ -1678,7 +1678,7 @@
         "x": 430,
         "t": "Q",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qv2g26.1"
         ]
@@ -1696,7 +1696,7 @@
         "x": 430,
         "t": "Q",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qv7g30.1"
         ]
@@ -1714,7 +1714,7 @@
         "x": 430,
         "t": "Q",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qv8g8.1"
         ]
@@ -1804,7 +1804,7 @@
         "x": 430,
         "t": "K",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Kr3g20.1"
         ]
@@ -1886,7 +1886,7 @@
         "x": 431,
         "t": "G",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Gr1g26.2"
         ]
@@ -1896,7 +1896,7 @@
         "x": 430,
         "t": "G",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Gr3g4.1"
         ]
@@ -2354,7 +2354,7 @@
       "intentos": 98,
       "insuficiente": 70,
       "empate": 1,
-      "�nico": 27,
+      "único": 27,
       "pares": 17,
       "igual": 10,
       "cambio": 0,
@@ -2886,7 +2886,7 @@
         "x": 431,
         "t": "Q",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qa6g7.1"
         ]
@@ -2896,7 +2896,7 @@
         "x": 430,
         "t": "P",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pa6g24.1"
         ]
@@ -2906,7 +2906,7 @@
         "x": 430,
         "t": "Q",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qa6g25.1"
         ]
@@ -2924,7 +2924,7 @@
         "x": 430,
         "t": "Q",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qa9g17.1"
         ]
@@ -2942,7 +2942,7 @@
         "x": 430,
         "t": "Q",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qa9g18.1"
         ]
@@ -2960,7 +2960,7 @@
         "x": 430,
         "t": "Q",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qb2g24.2"
         ]
@@ -2978,7 +2978,7 @@
         "x": 430,
         "t": "Q",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qb2g25.1"
         ]
@@ -2996,7 +2996,7 @@
         "x": 430,
         "t": "Q",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qb7g31.1"
         ]
@@ -3014,7 +3014,7 @@
         "x": 430,
         "t": "Q",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qb8g6.1"
         ]
@@ -3136,7 +3136,7 @@
         "x": 430,
         "t": "H",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Ha6g56.1"
         ]
@@ -3146,7 +3146,7 @@
         "x": 430,
         "t": "Q",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qa6g25.1"
         ]
@@ -3228,7 +3228,7 @@
         "x": 431,
         "t": "Q",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qb4g8.1"
         ]
@@ -3246,7 +3246,7 @@
         "x": 430,
         "t": "Q",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Qb4g13.1"
         ]
@@ -3336,7 +3336,7 @@
         "x": 431,
         "t": "H",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hb6g38.1"
         ]
@@ -3418,7 +3418,7 @@
         "x": 431,
         "t": "H",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Ha6g37.1"
         ]
@@ -3436,7 +3436,7 @@
         "x": 430,
         "t": "H",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Ha6g56.1"
         ]
@@ -3446,7 +3446,7 @@
         "x": 430,
         "t": "P",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pa6g24.1"
         ]
@@ -3456,7 +3456,7 @@
         "x": 430,
         "t": "H",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Ha9g20.1"
         ]
@@ -3474,7 +3474,7 @@
         "x": 430,
         "t": "H",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Ha9g21.1"
         ]
@@ -3516,7 +3516,7 @@
         "x": 430,
         "t": "P",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pb3g23.1"
         ]
@@ -3534,7 +3534,7 @@
         "x": 430,
         "t": "P",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pb3g28.1"
         ]
@@ -3544,7 +3544,7 @@
         "x": 430,
         "t": "H",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hb3g35.1"
         ]
@@ -3554,7 +3554,7 @@
         "x": 430,
         "t": "P",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Pb5g39.1"
         ]
@@ -3583,7 +3583,7 @@
         "x": 430,
         "t": "H",
         "max": 6,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Hb5g25.1"
         ]
@@ -3601,7 +3601,7 @@
         "x": 430,
         "t": "K",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Ka3g20.1"
         ]
@@ -3683,7 +3683,7 @@
         "x": 431,
         "t": "G",
         "max": 5,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Ga1g26.2"
         ]
@@ -3693,7 +3693,7 @@
         "x": 430,
         "t": "G",
         "max": 4,
-        "estado": "�nico",
+        "estado": "único",
         "blancos": [
           "Ga3g4.1"
         ]
