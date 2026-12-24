@@ -1,0 +1,7948 @@
+{
+ "csv": "14088bf2458d180a4bda1b8f8e0a6dd671745c5627bfeee7feac1cf98a9a8b3b",
+ "fuente": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+ "D1": {
+  "crecientesEntreVyVI": 2,
+  "parteVI": [
+   {
+    "g": 5,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 6,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 7,
+    "codigos": [
+     3,
+     40
+    ]
+   }
+  ],
+  "parteVII": [
+   {
+    "g": 13,
+    "codigos": [
+     600
+    ]
+   },
+   {
+    "g": 14,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 15,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 16,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 17,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 18,
+    "codigos": [
+     40
+    ]
+   }
+  ]
+ },
+ "D2": {
+  "crecientesEntreVyVI": 5,
+  "parteVI": [
+   {
+    "g": 9,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 10,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 11,
+    "codigos": [
+     3,
+     40
+    ]
+   }
+  ],
+  "parteVII": [
+   {
+    "g": 17,
+    "codigos": [
+     600
+    ]
+   },
+   {
+    "g": 18,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 19,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 20,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 21,
+    "codigos": [
+     40
+    ]
+   },
+   {
+    "g": 22,
+    "codigos": [
+     40
+    ]
+   }
+  ]
+ },
+ "externas": {
+  "listas": 44,
+  "conR": 2,
+  "conRaiz": 42,
+  "dosSeries": 25,
+  "seisCinco": [],
+  "mutuUnico": 17,
+  "ambos": 10,
+  "igual": 9,
+  "parLiteral": [],
+  "parRaiz": [],
+  "izq": [
+   {
+    "d": 1,
+    "n": 25,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "taŋaroa_tahi": 10,
+     "taŋaroa": 3,
+     "taŋaroa_muʔa": 2,
+     "taŋaroa_tuu#tahi": 2,
+     "tuu2#hiva": 2,
+     "maseʔa/samia_tahi": 1,
+     "taaiva_tahi": 1,
+     "tahi_taŋaroa": 1,
+     "tuu#hiva": 1,
+     "vehi": 1,
+     "vehi_tahi": 1
+    }
+   },
+   {
+    "d": 2,
+    "n": 25,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "taŋaroa_roto": 9,
+     "roto_taŋaroa": 5,
+     "atiati": 2,
+     "taŋaroa_tuu#rua": 2,
+     "taŋaroa_waheŋa": 2,
+     "maseʔa/samia_roto": 1,
+     "taaiva_roto": 1,
+     "taane": 1,
+     "taŋaroa_tahi": 1,
+     "vehi_rua": 1
+    }
+   },
+   {
+    "d": 3,
+    "n": 25,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "faka3#ʔoti_taŋaroa": 6,
+     "taŋaroa_faka3#ʔoti": 6,
+     "taŋaroa_faka2#pau": 2,
+     "taŋaroa_muri": 2,
+     "taŋaroa_pau": 2,
+     "vaka": 2,
+     "heeheeia": 1,
+     "maseʔa/samia_faka3#ʔoti": 1,
+     "taaiva_faka3#ʔoti": 1,
+     "taŋaroa_waheŋa": 1,
+     "vehi_toru": 1
+    }
+   },
+   {
+    "d": 4,
+    "n": 25,
+    "exactos": 0,
+    "raiz": 3,
+    "nombres": {
+     "taane": 11,
+     "roŋo#nui6": 2,
+     "tika/tikatika": 2,
+     "vehi": 2,
+     "puu#hiva": 1,
+     "roŋo#mauri#tia": 1,
+     "tahi_raakau": 1,
+     "tahi_taŋaroa": 1,
+     "taukume": 1,
+     "taŋaroa_faka2#pau": 1,
+     "tika/tika": 1,
+     "vehi_riro": 1
+    }
+   },
+   {
+    "d": 5,
+    "n": 25,
+    "exactos": 2,
+    "raiz": 16,
+    "nombres": {
+     "roŋo#nui6": 12,
+     "taane": 6,
+     "roŋo": 2,
+     "kumea": 1,
+     "mauri": 1,
+     "roto_raakau": 1,
+     "roŋo#mauri": 1,
+     "roŋo#mauri#kakere": 1
+    }
+   },
+   {
+    "d": 6,
+    "n": 25,
+    "exactos": 0,
+    "raiz": 13,
+    "nombres": {
+     "roŋo#mauri": 8,
+     "mauri": 6,
+     "roŋo#nui6": 5,
+     "mauri#mate2": 2,
+     "faka3#ʔoti_raakau": 1,
+     "mauri#kero": 1,
+     "taaiva_tahi": 1,
+     "tanahau_vaka": 1
+    }
+   },
+   {
+    "d": 7,
+    "n": 23,
+    "exactos": 0,
+    "raiz": 6,
+    "nombres": {
+     "mutu": 9,
+     "roŋo#mate2": 5,
+     "mauri#kero": 3,
+     "kero": 1,
+     "mauri#mate2": 1,
+     "roŋo#mauri": 1,
+     "taaiva_roto": 1,
+     "tanahau_vehi": 1,
+     "tika/tikatika": 1
+    }
+   }
+  ],
+  "der": [
+   {
+    "d": 1,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 7,
+    "nombres": {
+     "mauri": 9,
+     "roŋo#mauri": 6,
+     "mauri#mate2": 1,
+     "roŋo#nui6": 1
+    }
+   },
+   {
+    "d": 2,
+    "n": 17,
+    "exactos": 2,
+    "raiz": 14,
+    "nombres": {
+     "roŋo#nui6": 11,
+     "roŋo": 2,
+     "mauri": 1,
+     "mauri#mate2": 1,
+     "roŋo#mai": 1,
+     "taane": 1
+    }
+   },
+   {
+    "d": 3,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 2,
+    "nombres": {
+     "taane": 15,
+     "roŋo#nui6": 2
+    }
+   },
+   {
+    "d": 4,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "faka3#ʔoti_taŋaroa": 5,
+     "taŋaroa_kiokio": 4,
+     "taŋaroa_faka3#ʔoti": 2,
+     "taŋaroa_muri": 2,
+     "taŋaroa_pau": 2,
+     "kiokio": 1,
+     "taane": 1
+    }
+   },
+   {
+    "d": 5,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "taŋaroa_roto": 10,
+     "roto_taŋaroa": 4,
+     "taŋaroa_tuu#rua": 2,
+     "faka3#ʔoti_taŋaroa": 1
+    }
+   },
+   {
+    "d": 6,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "taŋaroa_muʔa": 7,
+     "taŋaroa": 3,
+     "taŋaroa_tahi": 3,
+     "taŋaroa_tuu#tahi": 2,
+     "roto_taŋaroa": 1,
+     "tahi_taŋaroa": 1
+    }
+   },
+   {
+    "d": 7,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "faka3#ʔoti_kore#kore": 5,
+     "kore#kore_faka2#pau": 2,
+     "kore#kore_faka3#ʔoti": 2,
+     "kore#kore_muri": 2,
+     "kore_pau": 2,
+     "kore#kore_faka4#piri_taŋaroa": 1,
+     "kore#kore_hahani": 1,
+     "kore#kore_piri_taŋaroa": 1,
+     "taŋaroa_tahi": 1
+    }
+   }
+  ],
+  "ciclo": [
+   {
+    "d": 1,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 7,
+    "nombres": {
+     "mauri": 9,
+     "roŋo#mauri": 6,
+     "mauri#mate2": 1,
+     "roŋo#nui6": 1
+    }
+   },
+   {
+    "d": 2,
+    "n": 17,
+    "exactos": 2,
+    "raiz": 14,
+    "nombres": {
+     "roŋo#nui6": 11,
+     "roŋo": 2,
+     "mauri": 1,
+     "mauri#mate2": 1,
+     "roŋo#mai": 1,
+     "taane": 1
+    }
+   },
+   {
+    "d": 3,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 2,
+    "nombres": {
+     "taane": 15,
+     "roŋo#nui6": 2
+    }
+   },
+   {
+    "d": 4,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "faka3#ʔoti_taŋaroa": 5,
+     "taŋaroa_kiokio": 4,
+     "taŋaroa_faka3#ʔoti": 2,
+     "taŋaroa_muri": 2,
+     "taŋaroa_pau": 2,
+     "kiokio": 1,
+     "taane": 1
+    }
+   },
+   {
+    "d": 5,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "taŋaroa_roto": 10,
+     "roto_taŋaroa": 4,
+     "taŋaroa_tuu#rua": 2,
+     "faka3#ʔoti_taŋaroa": 1
+    }
+   },
+   {
+    "d": 6,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "taŋaroa_muʔa": 7,
+     "taŋaroa": 3,
+     "taŋaroa_tahi": 3,
+     "taŋaroa_tuu#tahi": 2,
+     "roto_taŋaroa": 1,
+     "tahi_taŋaroa": 1
+    }
+   },
+   {
+    "d": 7,
+    "n": 17,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {
+     "faka3#ʔoti_kore#kore": 5,
+     "kore#kore_faka2#pau": 2,
+     "kore#kore_faka3#ʔoti": 2,
+     "kore#kore_muri": 2,
+     "kore_pau": 2,
+     "kore#kore_faka4#piri_taŋaroa": 1,
+     "kore#kore_hahani": 1,
+     "kore#kore_piri_taŋaroa": 1,
+     "taŋaroa_tahi": 1
+    }
+   }
+  ]
+ },
+ "exploratorio": {
+  "izq": [
+   {
+    "d": 1,
+    "n": 25,
+    "taŋaroa": 18,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 2,
+    "n": 25,
+    "taŋaroa": 19,
+    "taane": 1,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 3,
+    "n": 25,
+    "taŋaroa": 19,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 4,
+    "n": 25,
+    "taŋaroa": 2,
+    "taane": 11,
+    "roŋo": 3,
+    "mauri": 1
+   },
+   {
+    "d": 5,
+    "n": 25,
+    "taŋaroa": 0,
+    "taane": 6,
+    "roŋo": 16,
+    "mauri": 3
+   },
+   {
+    "d": 6,
+    "n": 25,
+    "taŋaroa": 0,
+    "taane": 0,
+    "roŋo": 13,
+    "mauri": 17
+   },
+   {
+    "d": 7,
+    "n": 23,
+    "taŋaroa": 0,
+    "taane": 0,
+    "roŋo": 6,
+    "mauri": 5
+   }
+  ],
+  "der": [
+   {
+    "d": 1,
+    "n": 17,
+    "taŋaroa": 0,
+    "taane": 0,
+    "roŋo": 7,
+    "mauri": 16
+   },
+   {
+    "d": 2,
+    "n": 17,
+    "taŋaroa": 0,
+    "taane": 1,
+    "roŋo": 14,
+    "mauri": 2
+   },
+   {
+    "d": 3,
+    "n": 17,
+    "taŋaroa": 0,
+    "taane": 15,
+    "roŋo": 2,
+    "mauri": 0
+   },
+   {
+    "d": 4,
+    "n": 17,
+    "taŋaroa": 15,
+    "taane": 1,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 5,
+    "n": 17,
+    "taŋaroa": 17,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 6,
+    "n": 17,
+    "taŋaroa": 17,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 7,
+    "n": 17,
+    "taŋaroa": 3,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   }
+  ],
+  "mismoIndice": [
+   {
+    "d": 1,
+    "n": 9,
+    "taŋaroa": 9,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 2,
+    "n": 9,
+    "taŋaroa": 9,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 3,
+    "n": 9,
+    "taŋaroa": 9,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 4,
+    "n": 9,
+    "taŋaroa": 0,
+    "taane": 8,
+    "roŋo": 1,
+    "mauri": 0
+   },
+   {
+    "d": 5,
+    "n": 9,
+    "taŋaroa": 0,
+    "taane": 1,
+    "roŋo": 8,
+    "mauri": 0
+   },
+   {
+    "d": 6,
+    "n": 9,
+    "taŋaroa": 0,
+    "taane": 0,
+    "roŋo": 3,
+    "mauri": 9
+   },
+   {
+    "d": 7,
+    "n": 9,
+    "taŋaroa": 0,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   }
+  ],
+  "ids": [
+   "HAW1a",
+   "HAW1b",
+   "SCOOK_ATIU",
+   "SCOOK_MGA",
+   "SCOOK_RARO1",
+   "SCOOK_RARO2",
+   "SCOOK_RARO3",
+   "TAH1",
+   "TAH4_MOʔOREA-TAHITI"
+  ],
+  "distintas": [
+   {
+    "d": 1,
+    "n": 7,
+    "taŋaroa": 7,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 2,
+    "n": 7,
+    "taŋaroa": 7,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 3,
+    "n": 7,
+    "taŋaroa": 7,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   },
+   {
+    "d": 4,
+    "n": 7,
+    "taŋaroa": 0,
+    "taane": 6,
+    "roŋo": 1,
+    "mauri": 0
+   },
+   {
+    "d": 5,
+    "n": 7,
+    "taŋaroa": 0,
+    "taane": 1,
+    "roŋo": 6,
+    "mauri": 0
+   },
+   {
+    "d": 6,
+    "n": 7,
+    "taŋaroa": 0,
+    "taane": 0,
+    "roŋo": 3,
+    "mauri": 7
+   },
+   {
+    "d": 7,
+    "n": 7,
+    "taŋaroa": 0,
+    "taane": 0,
+    "roŋo": 0,
+    "mauri": 0
+   }
+  ],
+  "zonas": {
+   "HAW": [
+    {
+     "d": 1,
+     "n": 2,
+     "taŋaroa": 2,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 2,
+     "n": 2,
+     "taŋaroa": 2,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 3,
+     "n": 2,
+     "taŋaroa": 2,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 4,
+     "n": 2,
+     "taŋaroa": 0,
+     "taane": 2,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 5,
+     "n": 2,
+     "taŋaroa": 0,
+     "taane": 0,
+     "roŋo": 2,
+     "mauri": 0
+    },
+    {
+     "d": 6,
+     "n": 2,
+     "taŋaroa": 0,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 2
+    },
+    {
+     "d": 7,
+     "n": 2,
+     "taŋaroa": 0,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    }
+   ],
+   "SCOOK": [
+    {
+     "d": 1,
+     "n": 5,
+     "taŋaroa": 5,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 2,
+     "n": 5,
+     "taŋaroa": 5,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 3,
+     "n": 5,
+     "taŋaroa": 5,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 4,
+     "n": 5,
+     "taŋaroa": 0,
+     "taane": 4,
+     "roŋo": 1,
+     "mauri": 0
+    },
+    {
+     "d": 5,
+     "n": 5,
+     "taŋaroa": 0,
+     "taane": 1,
+     "roŋo": 4,
+     "mauri": 0
+    },
+    {
+     "d": 6,
+     "n": 5,
+     "taŋaroa": 0,
+     "taane": 0,
+     "roŋo": 1,
+     "mauri": 5
+    },
+    {
+     "d": 7,
+     "n": 5,
+     "taŋaroa": 0,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    }
+   ],
+   "TAH": [
+    {
+     "d": 1,
+     "n": 2,
+     "taŋaroa": 2,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 2,
+     "n": 2,
+     "taŋaroa": 2,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 3,
+     "n": 2,
+     "taŋaroa": 2,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 4,
+     "n": 2,
+     "taŋaroa": 0,
+     "taane": 2,
+     "roŋo": 0,
+     "mauri": 0
+    },
+    {
+     "d": 5,
+     "n": 2,
+     "taŋaroa": 0,
+     "taane": 0,
+     "roŋo": 2,
+     "mauri": 0
+    },
+    {
+     "d": 6,
+     "n": 2,
+     "taŋaroa": 0,
+     "taane": 0,
+     "roŋo": 2,
+     "mauri": 2
+    },
+    {
+     "d": 7,
+     "n": 2,
+     "taŋaroa": 0,
+     "taane": 0,
+     "roŋo": 0,
+     "mauri": 0
+    }
+   ]
+  }
+ },
+ "filtradas": {
+  "listas": 0,
+  "conR": 0,
+  "conRaiz": 0,
+  "dosSeries": 0,
+  "seisCinco": [],
+  "mutuUnico": 0,
+  "ambos": 0,
+  "igual": 0,
+  "parLiteral": [],
+  "parRaiz": [],
+  "izq": [
+   {
+    "d": 1,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 2,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 3,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 4,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 5,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 6,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 7,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   }
+  ],
+  "der": [
+   {
+    "d": 1,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 2,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 3,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 4,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 5,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 6,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 7,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   }
+  ],
+  "ciclo": [
+   {
+    "d": 1,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 2,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 3,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 4,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 5,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 6,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   },
+   {
+    "d": 7,
+    "n": 0,
+    "exactos": 0,
+    "raiz": 0,
+    "nombres": {}
+   }
+  ]
+ },
+ "regiones": {
+  "AUSTR": {
+   "listas": 1,
+   "conR": 0,
+   "conRaiz": 1,
+   "dosSeries": 1,
+   "seisCinco": [],
+   "mutuUnico": 1,
+   "ambos": 1,
+   "igual": 0,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tahi": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "roto_taŋaroa": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_taŋaroa": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#mate2": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#mauri": 1
+     }
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#mauri": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#mate2": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_taŋaroa": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "roto_taŋaroa": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tahi": 1
+     }
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#mauri": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#mate2": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_taŋaroa": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "roto_taŋaroa": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tahi": 1
+     }
+    }
+   ]
+  },
+  "HAW": {
+   "listas": 2,
+   "conR": 2,
+   "conRaiz": 2,
+   "dosSeries": 2,
+   "seisCinco": [],
+   "mutuUnico": 2,
+   "ambos": 2,
+   "igual": 2,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tuu#tahi": 2
+     }
+    },
+    {
+     "d": 2,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tuu#rua": 2
+     }
+    },
+    {
+     "d": 3,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_pau": 2
+     }
+    },
+    {
+     "d": 4,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 2
+     }
+    },
+    {
+     "d": 5,
+     "n": 2,
+     "exactos": 2,
+     "raiz": 2,
+     "nombres": {
+      "roŋo": 2
+     }
+    },
+    {
+     "d": 6,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri": 2
+     }
+    },
+    {
+     "d": 7,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mutu": 2
+     }
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri": 2
+     }
+    },
+    {
+     "d": 2,
+     "n": 2,
+     "exactos": 2,
+     "raiz": 2,
+     "nombres": {
+      "roŋo": 2
+     }
+    },
+    {
+     "d": 3,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 2
+     }
+    },
+    {
+     "d": 4,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_pau": 2
+     }
+    },
+    {
+     "d": 5,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tuu#rua": 2
+     }
+    },
+    {
+     "d": 6,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tuu#tahi": 2
+     }
+    },
+    {
+     "d": 7,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "kore_pau": 2
+     }
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri": 2
+     }
+    },
+    {
+     "d": 2,
+     "n": 2,
+     "exactos": 2,
+     "raiz": 2,
+     "nombres": {
+      "roŋo": 2
+     }
+    },
+    {
+     "d": 3,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 2
+     }
+    },
+    {
+     "d": 4,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_pau": 2
+     }
+    },
+    {
+     "d": 5,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tuu#rua": 2
+     }
+    },
+    {
+     "d": 6,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tuu#tahi": 2
+     }
+    },
+    {
+     "d": 7,
+     "n": 2,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "kore_pau": 2
+     }
+    }
+   ]
+  },
+  "MAO": {
+   "listas": 10,
+   "conR": 0,
+   "conRaiz": 10,
+   "dosSeries": 0,
+   "seisCinco": [],
+   "mutuUnico": 4,
+   "ambos": 0,
+   "igual": 0,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri": 4
+     }
+    },
+    {
+     "d": 2,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 4,
+     "nombres": {
+      "roŋo#nui6": 3,
+      "roŋo#mai": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 4
+     }
+    },
+    {
+     "d": 4,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_kiokio": 3,
+      "kiokio": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_roto": 4
+     }
+    },
+    {
+     "d": 6,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muʔa": 4
+     }
+    },
+    {
+     "d": 7,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "kore#kore_faka2#pau": 1,
+      "kore#kore_faka4#piri_taŋaroa": 1,
+      "kore#kore_hahani": 1,
+      "kore#kore_piri_taŋaroa": 1
+     }
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri": 4
+     }
+    },
+    {
+     "d": 2,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 4,
+     "nombres": {
+      "roŋo#nui6": 3,
+      "roŋo#mai": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 4
+     }
+    },
+    {
+     "d": 4,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_kiokio": 3,
+      "kiokio": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_roto": 4
+     }
+    },
+    {
+     "d": 6,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muʔa": 4
+     }
+    },
+    {
+     "d": 7,
+     "n": 4,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "kore#kore_faka2#pau": 1,
+      "kore#kore_faka4#piri_taŋaroa": 1,
+      "kore#kore_hahani": 1,
+      "kore#kore_piri_taŋaroa": 1
+     }
+    }
+   ]
+  },
+  "MGV": {
+   "listas": 1,
+   "conR": 0,
+   "conRaiz": 0,
+   "dosSeries": 1,
+   "seisCinco": [],
+   "mutuUnico": 0,
+   "ambos": 0,
+   "igual": 0,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "vehi_tahi": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "vehi_rua": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "vehi_toru": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "vehi_riro": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ]
+  },
+  "MORI": {
+   "listas": 1,
+   "conR": 0,
+   "conRaiz": 1,
+   "dosSeries": 0,
+   "seisCinco": [],
+   "mutuUnico": 1,
+   "ambos": 0,
+   "igual": 0,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#mauri": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_kiokio": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_roto": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muʔa": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "kore#kore_faka2#pau": 1
+     }
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#mauri": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_kiokio": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_roto": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muʔa": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "kore#kore_faka2#pau": 1
+     }
+    }
+   ]
+  },
+  "MRQ": {
+   "listas": 8,
+   "conR": 0,
+   "conRaiz": 8,
+   "dosSeries": 6,
+   "seisCinco": [],
+   "mutuUnico": 0,
+   "ambos": 0,
+   "igual": 0,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 6,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tahi": 2,
+      "tuu2#hiva": 2,
+      "tuu#hiva": 1,
+      "vehi": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 6,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "atiati": 2,
+      "taŋaroa_waheŋa": 2,
+      "taane": 1,
+      "taŋaroa_tahi": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 6,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_faka2#pau": 2,
+      "vaka": 2,
+      "heeheeia": 1,
+      "taŋaroa_waheŋa": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 6,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "vehi": 2,
+      "puu#hiva": 1,
+      "taane": 1,
+      "taukume": 1,
+      "taŋaroa_faka2#pau": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 6,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 4,
+      "kumea": 1,
+      "mauri": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 6,
+     "exactos": 0,
+     "raiz": 5,
+     "nombres": {
+      "roŋo#nui6": 5,
+      "tanahau_vaka": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 6,
+     "exactos": 0,
+     "raiz": 5,
+     "nombres": {
+      "roŋo#mate2": 5,
+      "tanahau_vehi": 1
+     }
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ]
+  },
+  "NCOOK": {
+   "listas": 3,
+   "conR": 0,
+   "conRaiz": 3,
+   "dosSeries": 0,
+   "seisCinco": [],
+   "mutuUnico": 1,
+   "ambos": 0,
+   "igual": 0,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_taŋaroa": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "roto_taŋaroa": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "tahi_taŋaroa": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_kore#kore": 1
+     }
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_taŋaroa": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "roto_taŋaroa": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "tahi_taŋaroa": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 1,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_kore#kore": 1
+     }
+    }
+   ]
+  },
+  "SCOOK": {
+   "listas": 5,
+   "conR": 0,
+   "conRaiz": 5,
+   "dosSeries": 5,
+   "seisCinco": [],
+   "mutuUnico": 5,
+   "ambos": 5,
+   "igual": 5,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa": 3,
+      "taŋaroa_tahi": 2
+     }
+    },
+    {
+     "d": 2,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "roto_taŋaroa": 3,
+      "taŋaroa_roto": 2
+     }
+    },
+    {
+     "d": 3,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_taŋaroa": 3,
+      "taŋaroa_faka3#ʔoti": 2
+     }
+    },
+    {
+     "d": 4,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "taane": 4,
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 4,
+     "nombres": {
+      "roŋo#nui6": 4,
+      "taane": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "mauri": 3,
+      "mauri#mate2": 1,
+      "roŋo#mauri": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mutu": 5
+     }
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "mauri": 3,
+      "mauri#mate2": 1,
+      "roŋo#mauri": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 4,
+     "nombres": {
+      "roŋo#nui6": 4,
+      "taane": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "taane": 4,
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_taŋaroa": 3,
+      "taŋaroa_faka3#ʔoti": 2
+     }
+    },
+    {
+     "d": 5,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "roto_taŋaroa": 3,
+      "taŋaroa_roto": 2
+     }
+    },
+    {
+     "d": 6,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa": 3,
+      "taŋaroa_tahi": 2
+     }
+    },
+    {
+     "d": 7,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_kore#kore": 3,
+      "kore#kore_faka3#ʔoti": 2
+     }
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "mauri": 3,
+      "mauri#mate2": 1,
+      "roŋo#mauri": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 4,
+     "nombres": {
+      "roŋo#nui6": 4,
+      "taane": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 1,
+     "nombres": {
+      "taane": 4,
+      "roŋo#nui6": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_taŋaroa": 3,
+      "taŋaroa_faka3#ʔoti": 2
+     }
+    },
+    {
+     "d": 5,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "roto_taŋaroa": 3,
+      "taŋaroa_roto": 2
+     }
+    },
+    {
+     "d": 6,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa": 3,
+      "taŋaroa_tahi": 2
+     }
+    },
+    {
+     "d": 7,
+     "n": 5,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "faka3#ʔoti_kore#kore": 3,
+      "kore#kore_faka3#ʔoti": 2
+     }
+    }
+   ]
+  },
+  "RPN": {
+   "listas": 4,
+   "conR": 3,
+   "conRaiz": 3,
+   "dosSeries": 3,
+   "seisCinco": [
+    "RPN1",
+    "RPN2",
+    "RPN3"
+   ],
+   "mutuUnico": 3,
+   "ambos": 3,
+   "igual": 3,
+   "parLiteral": [
+    "RPN1",
+    "RPN2",
+    "RPN3"
+   ],
+   "parRaiz": [
+    "RPN1",
+    "RPN2",
+    "RPN3"
+   ],
+   "izq": [
+    {
+     "d": 1,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "tapume": 3
+     }
+    },
+    {
+     "d": 2,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "matua": 3
+     }
+    },
+    {
+     "d": 3,
+     "n": 3,
+     "exactos": 3,
+     "raiz": 3,
+     "nombres": {
+      "roŋo": 3
+     }
+    },
+    {
+     "d": 4,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#taane": 3
+     }
+    },
+    {
+     "d": 5,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#nui5": 3
+     }
+    },
+    {
+     "d": 6,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#kero": 3
+     }
+    },
+    {
+     "d": 7,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mutu": 3
+     }
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#kero": 3
+     }
+    },
+    {
+     "d": 2,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#nui5": 3
+     }
+    },
+    {
+     "d": 3,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#taane": 3
+     }
+    },
+    {
+     "d": 4,
+     "n": 3,
+     "exactos": 3,
+     "raiz": 3,
+     "nombres": {
+      "roŋo": 3
+     }
+    },
+    {
+     "d": 5,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "matua": 3
+     }
+    },
+    {
+     "d": 6,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "tapume": 3
+     }
+    },
+    {
+     "d": 7,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "ko#kore_rima": 3
+     }
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#kero": 3
+     }
+    },
+    {
+     "d": 2,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#nui5": 3
+     }
+    },
+    {
+     "d": 3,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#taane": 3
+     }
+    },
+    {
+     "d": 4,
+     "n": 3,
+     "exactos": 3,
+     "raiz": 3,
+     "nombres": {
+      "roŋo": 3
+     }
+    },
+    {
+     "d": 5,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "matua": 3
+     }
+    },
+    {
+     "d": 6,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "tapume": 3
+     }
+    },
+    {
+     "d": 7,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "ko#kore_rima": 3
+     }
+    }
+   ]
+  },
+  "TAH": {
+   "listas": 4,
+   "conR": 0,
+   "conRaiz": 4,
+   "dosSeries": 3,
+   "seisCinco": [],
+   "mutuUnico": 3,
+   "ambos": 2,
+   "igual": 2,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muʔa": 2,
+      "taŋaroa_tahi": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_roto": 3
+     }
+    },
+    {
+     "d": 3,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muri": 2,
+      "faka3#ʔoti_taŋaroa": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 3
+     }
+    },
+    {
+     "d": 5,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#nui6": 3
+     }
+    },
+    {
+     "d": 6,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#mauri": 3
+     }
+    },
+    {
+     "d": 7,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mutu": 2,
+      "mauri#mate2": 1
+     }
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#mauri": 3
+     }
+    },
+    {
+     "d": 2,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#nui6": 3
+     }
+    },
+    {
+     "d": 3,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 3
+     }
+    },
+    {
+     "d": 4,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muri": 2,
+      "faka3#ʔoti_taŋaroa": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_roto": 3
+     }
+    },
+    {
+     "d": 6,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muʔa": 2,
+      "taŋaroa_tahi": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "kore#kore_muri": 2,
+      "faka3#ʔoti_kore#kore": 1
+     }
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#mauri": 3
+     }
+    },
+    {
+     "d": 2,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 3,
+     "nombres": {
+      "roŋo#nui6": 3
+     }
+    },
+    {
+     "d": 3,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taane": 3
+     }
+    },
+    {
+     "d": 4,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muri": 2,
+      "faka3#ʔoti_taŋaroa": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_roto": 3
+     }
+    },
+    {
+     "d": 6,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_muʔa": 2,
+      "taŋaroa_tahi": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 3,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "kore#kore_muri": 2,
+      "faka3#ʔoti_kore#kore": 1
+     }
+    }
+   ]
+  },
+  "TUA": {
+   "listas": 9,
+   "conR": 0,
+   "conRaiz": 8,
+   "dosSeries": 7,
+   "seisCinco": [],
+   "mutuUnico": 0,
+   "ambos": 0,
+   "igual": 0,
+   "parLiteral": [],
+   "parRaiz": [],
+   "izq": [
+    {
+     "d": 1,
+     "n": 7,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_tahi": 4,
+      "maseʔa/samia_tahi": 1,
+      "taaiva_tahi": 1,
+      "tahi_taŋaroa": 1
+     }
+    },
+    {
+     "d": 2,
+     "n": 7,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_roto": 4,
+      "maseʔa/samia_roto": 1,
+      "roto_taŋaroa": 1,
+      "taaiva_roto": 1
+     }
+    },
+    {
+     "d": 3,
+     "n": 7,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "taŋaroa_faka3#ʔoti": 4,
+      "faka3#ʔoti_taŋaroa": 1,
+      "maseʔa/samia_faka3#ʔoti": 1,
+      "taaiva_faka3#ʔoti": 1
+     }
+    },
+    {
+     "d": 4,
+     "n": 7,
+     "exactos": 0,
+     "raiz": 2,
+     "nombres": {
+      "tika/tikatika": 2,
+      "roŋo#mauri#tia": 1,
+      "roŋo#nui6": 1,
+      "tahi_raakau": 1,
+      "tahi_taŋaroa": 1,
+      "tika/tika": 1
+     }
+    },
+    {
+     "d": 5,
+     "n": 7,
+     "exactos": 0,
+     "raiz": 6,
+     "nombres": {
+      "roŋo#nui6": 4,
+      "roto_raakau": 1,
+      "roŋo#mauri": 1,
+      "roŋo#mauri#kakere": 1
+     }
+    },
+    {
+     "d": 6,
+     "n": 7,
+     "exactos": 0,
+     "raiz": 4,
+     "nombres": {
+      "roŋo#mauri": 4,
+      "faka3#ʔoti_raakau": 1,
+      "mauri#kero": 1,
+      "taaiva_tahi": 1
+     }
+    },
+    {
+     "d": 7,
+     "n": 6,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {
+      "mauri#kero": 3,
+      "kero": 1,
+      "taaiva_roto": 1,
+      "tika/tikatika": 1
+     }
+    }
+   ],
+   "der": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ],
+   "ciclo": [
+    {
+     "d": 1,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 2,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 3,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 4,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 5,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 6,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    },
+    {
+     "d": 7,
+     "n": 0,
+     "exactos": 0,
+     "raiz": 0,
+     "nombres": {}
+    }
+   ]
+  }
+ },
+ "listas": [
+  {
+   "id": "AUSTR_RAI",
+   "zona": "AUSTR",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    {
+     "n": 23,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri#mate2",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    }
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri#mate2",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri#mate2",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": false
+  },
+  {
+   "id": "HAW1a",
+   "zona": "HAW",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 4
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tuu#tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tuu#rua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 30,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tuu#rua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tuu#tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "kore_pau",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tuu#rua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tuu#tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "kore_pau",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": true,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "HAW1b",
+   "zona": "HAW",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 4
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tuu#tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tuu#rua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 30,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tuu#rua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tuu#tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "kore_pau",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tuu#rua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tuu#tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "kore_pau",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": true,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "MAO1_OTAKI-POROU",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "kore#kore_faka4#piri_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "kore#kore_faka4#piri_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO2_TUHOE",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 22,
+     "n": 2
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO3",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO4_TAKITUMU",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO5",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO6_KAHUNGUNU",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    29
+   ],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_hahani",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_hahani",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO7_TIEKEKAINGA",
+   "zona": "MAO",
+   "longitud": 29,
+   "series": [
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    29
+   ],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#mai",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_faka2#pau",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#mai",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_faka2#pau",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO8",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    29
+   ],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_piri_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_piri_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO_AWA",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MAO_WAI",
+   "zona": "MAO",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MGV",
+   "zona": "MGV",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 4
+    },
+    {
+     "inicio": 21,
+     "n": 4
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 25,
+     "nombre": "vehi_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "vehi_rua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "vehi_toru",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "vehi_riro",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 30,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": false,
+   "igual": null
+  },
+  {
+   "id": "MORI",
+   "zona": "MORI",
+   "longitud": 31,
+   "series": [
+    {
+     "inicio": 22,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    31
+   ],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    {
+     "n": 30,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taŋaroa_kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "kore#kore_faka2#pau",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 30,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taŋaroa_kiokio",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "kore#kore_faka2#pau",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MRQ1_S",
+   "zona": "MRQ",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 6,
+     "n": 2
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_waheŋa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_faka2#pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "puu#hiva",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "roŋo#mate2",
+     "exacto": false,
+     "raiz": true
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MRQ2_S",
+   "zona": "MRQ",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "tuu#hiva",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "atiati",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "vaka",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "vehi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "roŋo#mate2",
+     "exacto": false,
+     "raiz": true
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MRQ3_N",
+   "zona": "MRQ",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MRQ4",
+   "zona": "MRQ",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MRQ5",
+   "zona": "MRQ",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "tuu2#hiva",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "atiati",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "vaka",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "vehi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "roŋo#mate2",
+     "exacto": false,
+     "raiz": true
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MRQ6_HIVAʔOA",
+   "zona": "MRQ",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_waheŋa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_faka2#pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "roŋo#mate2",
+     "exacto": false,
+     "raiz": true
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MRQ7_FATUHIVA",
+   "zona": "MRQ",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "tuu2#hiva",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_waheŋa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taŋaroa_faka2#pau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "roŋo#mate2",
+     "exacto": false,
+     "raiz": true
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "MRQ8_UAHUKA",
+   "zona": "MRQ",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 5,
+     "n": 3
+    },
+    {
+     "inicio": 19,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 22,
+     "nombre": "vehi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "heeheeia",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taukume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "kumea",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "tanahau_vaka",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "tanahau_vehi",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "NCOOK_MANI",
+   "zona": "NCOOK",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 22,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "NCOOK_RAKA",
+   "zona": "NCOOK",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "NCOOK_TGV",
+   "zona": "NCOOK",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "tahi_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "tahi_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "SCOOK_ATIU",
+   "zona": "SCOOK",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 8,
+     "n": 2
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "SCOOK_MGA",
+   "zona": "SCOOK",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 2
+    },
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    29
+   ],
+   "izq": [
+    {
+     "n": 23,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "SCOOK_RARO1",
+   "zona": "SCOOK",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 2
+    },
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    29
+   ],
+   "izq": [
+    {
+     "n": 23,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 28,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "SCOOK_RARO2",
+   "zona": "SCOOK",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 8,
+     "n": 2
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 30,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "mauri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "SCOOK_RARO3",
+   "zona": "SCOOK",
+   "longitud": 29,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    29
+   ],
+   "izq": [
+    {
+     "n": 23,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri#mate2",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 28,
+     "nombre": "mauri#mate2",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 28,
+     "nombre": "mauri#mate2",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "RPN1",
+   "zona": "RPN",
+   "longitud": 29,
+   "series": [
+    {
+     "inicio": 2,
+     "n": 6
+    },
+    {
+     "inicio": 16,
+     "n": 5
+    }
+   ],
+   "seisCinco": true,
+   "mutu": [
+    27
+   ],
+   "izq": [
+    {
+     "n": 21,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 24,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 25,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 26,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 23,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 22,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 21,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 20,
+     "nombre": "ko#kore_rima",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 26,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 23,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 22,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 21,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 20,
+     "nombre": "ko#kore_rima",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [
+    {
+     "n": 23,
+     "par": [
+      "roŋo",
+      "roŋo#taane"
+     ],
+     "exacto": true
+    }
+   ],
+   "tieneR": true,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "RPN2",
+   "zona": "RPN",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 5,
+     "n": 6
+    },
+    {
+     "inicio": 19,
+     "n": 5
+    }
+   ],
+   "seisCinco": true,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 30,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 25,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "ko#kore_rima",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 25,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "ko#kore_rima",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [
+    {
+     "n": 26,
+     "par": [
+      "roŋo",
+      "roŋo#taane"
+     ],
+     "exacto": true
+    }
+   ],
+   "tieneR": true,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "RPN3",
+   "zona": "RPN",
+   "longitud": 29,
+   "series": [
+    {
+     "inicio": 3,
+     "n": 6
+    },
+    {
+     "inicio": 16,
+     "n": 5
+    }
+   ],
+   "seisCinco": true,
+   "mutu": [
+    27
+   ],
+   "izq": [
+    {
+     "n": 21,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 24,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 25,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 26,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 23,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 22,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 21,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 20,
+     "nombre": "ko#kore_rima",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 26,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "mauri#nui5",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "roŋo#taane",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 23,
+     "nombre": "roŋo",
+     "exacto": true,
+     "raiz": true
+    },
+    {
+     "n": 22,
+     "nombre": "matua",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 21,
+     "nombre": "tapume",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 20,
+     "nombre": "ko#kore_rima",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [
+    {
+     "n": 23,
+     "par": [
+      "roŋo",
+      "roŋo#taane"
+     ],
+     "exacto": true
+    }
+   ],
+   "tieneR": true,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "RPN4",
+   "zona": "RPN",
+   "longitud": 29,
+   "series": [
+    {
+     "inicio": 1,
+     "n": 7
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": false,
+   "igual": null
+  },
+  {
+   "id": "TAH1",
+   "zona": "TAH",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 6,
+     "n": 2
+    },
+    {
+     "inicio": 20,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    29
+   ],
+   "izq": [
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_muri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 28,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_muri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_muri",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 28,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 26,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_muri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "kore#kore_muri",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "TAH2_PAPARAA",
+   "zona": "TAH",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 2
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_muri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "mauri#mate2",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TAH3_MAIʔAO",
+   "zona": "TAH",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_muri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "kore#kore_muri",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_muri",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_muʔa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "kore#kore_muri",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TAH4_MOʔOREA-TAHITI",
+   "zona": "TAH",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 2
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [
+    30
+   ],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "mutu",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "ciclo": [
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 27,
+     "nombre": "taane",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "faka3#ʔoti_kore#kore",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": true
+  },
+  {
+   "id": "TUA1_ANAA",
+   "zona": "TUA",
+   "longitud": 29,
+   "series": [
+    {
+     "inicio": 23,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": false,
+   "igual": null
+  },
+  {
+   "id": "TUA2_FAKAHINA",
+   "zona": "TUA",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 2
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "tika/tikatika",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "kero",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TUA3_HAO",
+   "zona": "TUA",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TUA4_HAO",
+   "zona": "TUA",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "maseʔa/samia_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "maseʔa/samia_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "maseʔa/samia_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "tahi_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TUA5_HAO",
+   "zona": "TUA",
+   "longitud": 31,
+   "series": [
+    {
+     "inicio": 6,
+     "n": 3
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "roŋo#mauri#tia",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#mauri#kakere",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "taaiva_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 30,
+     "nombre": "taaiva_roto",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TUA6_HAO",
+   "zona": "TUA",
+   "longitud": 31,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 22,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "tika/tika",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 31,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TUA7_NAPUKA",
+   "zona": "TUA",
+   "longitud": 29,
+   "series": [
+    {
+     "inicio": 5,
+     "n": 3
+    },
+    {
+     "inicio": 16,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 19,
+     "nombre": "tahi_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 20,
+     "nombre": "roto_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 21,
+     "nombre": "faka3#ʔoti_taŋaroa",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 22,
+     "nombre": "tahi_raakau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 23,
+     "nombre": "roto_raakau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 24,
+     "nombre": "faka3#ʔoti_raakau",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "tika/tikatika",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TUA8_MAROKAU",
+   "zona": "TUA",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 7,
+     "n": 3
+    },
+    {
+     "inicio": 22,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 25,
+     "nombre": "taŋaroa_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taŋaroa_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "taŋaroa_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    },
+    null
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  },
+  {
+   "id": "TUA9_RAROIA",
+   "zona": "TUA",
+   "longitud": 30,
+   "series": [
+    {
+     "inicio": 6,
+     "n": 3
+    },
+    {
+     "inicio": 21,
+     "n": 3
+    }
+   ],
+   "seisCinco": false,
+   "mutu": [],
+   "izq": [
+    {
+     "n": 24,
+     "nombre": "taaiva_tahi",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 25,
+     "nombre": "taaiva_roto",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 26,
+     "nombre": "taaiva_faka3#ʔoti",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 27,
+     "nombre": "tika/tikatika",
+     "exacto": false,
+     "raiz": false
+    },
+    {
+     "n": 28,
+     "nombre": "roŋo#nui6",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 29,
+     "nombre": "roŋo#mauri",
+     "exacto": false,
+     "raiz": true
+    },
+    {
+     "n": 30,
+     "nombre": "mauri#kero",
+     "exacto": false,
+     "raiz": false
+    }
+   ],
+   "der": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "ciclo": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "doble": [],
+   "tieneR": false,
+   "tieneRaiz": true,
+   "igual": null
+  }
+ ]
+}
