@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 213 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 217 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -219,3 +219,7 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R211](hitos.md#r211) | Umbral de la prueba de vecinos | ¿Cuánto depende la detección del umbral de comparación? | Control exploratorio |
 | [R212](hitos.md#r212) | Numerales fuera de Mamari | ¿Por qué se contaron nueve coincidencias en un programa y seis en otro? | Discrepancia resuelta |
 | [R213](hitos.md#r213) | Serie de 022 y listas de plantas | ¿Cambia el ajuste al separar 008 y 081 y buscar ambos sentidos a la vez? | Comparación exacta |
+| [R214](hitos.md#r214) | Metoro y Keiti | ¿Qué había establecido Guy sobre la segunda cara? | Cotejo documental |
+| [R215](hitos.md#r215) | Metoro y Keiti | ¿Se reproducen las dos series de 31 configuraciones sin entrenar en E? | 62 de 62 |
+| [R216](hitos.md#r216) | Metoro y Keiti | ¿Qué identifica el modelo al variar corte, destino y orden interno? | Posición localizada |
+| [R217](hitos.md#r217) | Registro de Jaussen | ¿Cuánto se acorta el registro después de Cb1? | Diferencia descriptiva |

@@ -233,6 +233,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R209](../serie022/variantes551.md) | Barthel, 1958, [Formentafeln](https://kohaumotu.org/Rongorongo/Barthel/Barthel_Formentafeln.pdf) 1, 4 y 6, pp. 44 y 62 · Spaelti, s. f., variantes de 551, Aa1 y paralelos P–H–Q 3 y 5 · R199 y R200 |
 | [R210](../mamari/sensibilidadMetoro.md) · [R211](../mamari/calibracionMetoro.md) · [R212](../mamari/diferenciaNumerales.md) | Matrices del proyecto, R205, programas y resultados de referencia identificados por huella en R210. Para el uso de Metoro, Guy (1999) y Valério (2024, p. 197). |
 | [R213](../serie022/listasExactas.md) | Davletshin (2022, p. 204) · Barthel (1978, discusión etnobotánica, apartado 3) · R199 y R209 · posiciones de palabras repetidas de once listas de trabajo. |
+| [R214–R215](../mamari/keitiGuy.md) · [R216](../mamari/controlesKeiti.md) · [R217](../mamari/registroJaussen.md) | Guy (1999, pp. 125–132, especialmente fig. 2 y pp. 128–131) · Barthel (1958, p. 198) · [recitado digital de Ev2](https://www.kohaumotu.org/rongorongo_org/metoro/ev02.html) · matrices D1/D2. Métraux y la nota de Jaussen se citan a través de Guy. |
 
 ## Ediciones digitales y pasajes
 

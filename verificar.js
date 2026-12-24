@@ -71,6 +71,17 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R214–R217. El JSON externo puede cotejarse con transposicionKeiti.js.
+{
+ const k=require('./mamari/transposicionKeiti.js')
+ const x=k.calcular()
+ k.comprobar(x)
+ assert.deepEqual(x,JSON.parse(read('mamari/keitiResultados.json')))
+ const y=require('./mamari/registroJaussen.js').comprobar()
+ assert.deepEqual(y,JSON.parse(read('mamari/longitudRegistro.json')))
+ console.log('R214–R217 · Keiti, 62 configuraciones, posiciones, 360 órdenes y longitud del registro')
+}
+
 // R210–R213. Las corridas originales se cotejan por separado con auditarVecinos.js.
 {
  const auditor=require('./mamari/auditarVecinos.js')

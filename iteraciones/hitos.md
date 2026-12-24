@@ -2346,3 +2346,47 @@ Se comprobaron doce listas en dos codificaciones. El control de mayor correlaci�
 **Decisión.** Mantener abierta la identificación de la serie y verificar las fórmulas en el texto continuo del Manuscrito E.
 
 [listasExactas.md](../serie022/listasExactas.md) · [permutacionExacta.js](../serie022/permutacionExacta.js) · [repeticionesListas.json](../serie022/repeticionesListas.json)
+
+## R214
+
+**Metoro y Keiti · ¿Qué había establecido Guy sobre la segunda cara?**
+2026-12-24 · Cotejo documental
+
+Guy (1999, pp. 127–131) ya vinculaba seis signos del final escrito de Ev1 con siete segmentos del recitado al terminar Ev2 y describía correspondencias entre signos y palabras. D1 conserva cuatro posiciones exactas de la figura 2. D2 desplaza 009 y 004.064 y carece de 005.037 en las seis últimas casillas.
+
+**Decisión.** Atribuir a Guy el traslado y distinguir la descripción histórica de la medición fuera de muestra. Mantener el corte de cada matriz sin restaurar las lagunas.
+
+[keitiGuy.md](../mamari/keitiGuy.md)
+
+## R215
+
+**Metoro y Keiti · ¿Se reproducen las dos series de 31 configuraciones sin entrenar en E?**
+2026-12-24 · 62 de 62
+
+Se recuperan los 62 puntajes y 124 valores locales a la precisión del JSON. El ajuste conjunto de Ev1 y Ev2 pasa de −0,1228 a 0,2441 en D1 y de 0,0168 a 0,1185 en D2 trasladando seis grupos en sentido escrito. Los máximos se dan con ocho y cuatro grupos.
+
+**Decisión.** Separar el acuerdo sobre el traslado de la incertidumbre sobre la longitud y el sentido. Identificar la función auxiliar reconstruida en la réplica Python.
+
+[keitiGuy.md](../mamari/keitiGuy.md) · [transposicionKeiti.js](../mamari/transposicionKeiti.js) · [keitiResultados.json](../mamari/keitiResultados.json)
+
+## R216
+
+**Metoro y Keiti · ¿Qué identifica el modelo al variar corte, destino y orden interno?**
+2026-12-24 · Posición localizada
+
+Con seis grupos en sentido escrito la posición propuesta por Guy queda primera entre 1.140 y 1.015 combinaciones. Ev1–Ev2 es el único de siete pares consecutivos de Ev que mejora al trasladar el final. Los 360 órdenes del bloque y seis casillas vacías también mejoran sobre la base en ambas ediciones.
+
+**Decisión.** Mantener la frontera Ev1–Ev2 como anomalía localizada. El ajuste depende en buena medida de redistribuir las posiciones y deja abierto el orden interno.
+
+[controlesKeiti.md](../mamari/controlesKeiti.md) · [transposicionKeiti.js](../mamari/transposicionKeiti.js) · [keitiResultados.json](../mamari/keitiResultados.json)
+
+## R217
+
+**Registro de Jaussen · ¿Cuánto se acorta el registro después de Cb1?**
+2026-12-24 · Diferencia descriptiva
+
+Entre B+A y el resto de C más E, con Cb1 aparte, las unidades orales por grupo bajan un 30,77 % en D1 y un 31,23 % en D2. Excluyendo grupos inciertos del denominador bajan un 27,39 % y un 26,20 %. La longitud ya cae de B a A y el patrón por tipo persiste al desplazar la voz.
+
+**Decisión.** Referir la prueba de vecinos al registro conservado. El contenido, la secuencia de las tablillas y la intervención de Jaussen no se pueden separar.
+
+[registroJaussen.md](../mamari/registroJaussen.md) · [registroJaussen.js](../mamari/registroJaussen.js) · [longitudRegistro.json](../mamari/longitudRegistro.json)

@@ -4163,5 +4163,54 @@
     "version": null,
     "revision": "Serie 022 · R213",
     "ruta": "serie022/repeticionesListas.json"
+  },
+  {
+    "name": "keitiGuy.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R214",
+    "ruta": "mamari/keitiGuy.md"
+  },
+  {
+    "name": "transposicionKeiti.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R215",
+    "ruta": "mamari/transposicionKeiti.js"
+  },
+  {
+    "name": "keitiResultados.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R215",
+    "ruta": "mamari/keitiResultados.json"
+  },
+  {
+    "name": "controlesKeiti.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R216",
+    "ruta": "mamari/controlesKeiti.md"
+  },
+  {
+    "name": "registroJaussen.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R217",
+    "ruta": "mamari/registroJaussen.md"
+  },
+  {
+    "name": "registroJaussen.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R217",
+    "ruta": "mamari/registroJaussen.js"
+  },
+  {
+    "name": "longitudRegistro.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R217",
+    "ruta": "mamari/longitudRegistro.json"
   }
 ]

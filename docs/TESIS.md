@@ -69,6 +69,8 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R209 | ¿Se puede descomponer 551d? | [Láminas y variantes](../serie022/variantes551.md). Dos correspondencias locales ante 013 y 200. Ante 110 falta el 061 en P. |
 | R210–R212 | ¿Qué cambia entre programas? | [Las dos referencias](../mamari/sensibilidadMetoro.md), [los umbrales de detección](../mamari/calibracionMetoro.md) y [los tres casos de *rua*](../mamari/diferenciaNumerales.md) aclaran la comparación. |
 | R213 | ¿Qué distingue a una lista candidata? | En la [comparación exacta](../serie022/listasExactas.md) la mejor correspondencia depende de agrupar o separar 008 y 081. |
+| R214–R216 | ¿Se recupera el traslado descrito por Guy? | [Keiti](../mamari/keitiGuy.md) y [controles](../mamari/controlesKeiti.md). Se localiza el cambio entre Ev1 y Ev2. Las ediciones discrepan sobre el tamaño y el sentido del bloque. |
+| R217 | ¿Qué efecto pudo tener la toma de notas? | El [registro se acorta](../mamari/registroJaussen.md). No se puede medir qué habría omitido Jaussen. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 
