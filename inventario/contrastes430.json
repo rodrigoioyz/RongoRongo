@@ -1,0 +1,2097 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "D1": {
+    "formula": {
+      "larga": [
+        {
+          "id": "Ab3g29.1",
+          "x": 630,
+          "descubrimiento": true,
+          "coincide": true,
+          "grupos": "10000"
+        },
+        {
+          "id": "Ab5g35.1",
+          "x": 445,
+          "descubrimiento": true,
+          "coincide": true,
+          "grupos": "10000"
+        }
+      ],
+      "corta": [
+        {
+          "id": "Ab3g29.1",
+          "x": 630,
+          "descubrimiento": true,
+          "coincide": true,
+          "grupos": "000"
+        },
+        {
+          "id": "Ab5g35.1",
+          "x": 445,
+          "descubrimiento": true,
+          "coincide": true,
+          "grupos": "000"
+        }
+      ]
+    },
+    "pares": {
+      "serie": {
+        "resumen": {
+          "igual": 21,
+          "cambio": 0,
+          "otro": 8,
+          "hueco": 5
+        },
+        "mismosLimites": {
+          "igual": 19,
+          "cambio": 0,
+          "otro": 8,
+          "hueco": 5
+        },
+        "lista": [
+          {
+            "origen": "Hr9g19.1",
+            "x": 430,
+            "destino": "Br10g17.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  600,
+                  76,
+                  430,
+                  76
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  50,
+                  600,
+                  76,
+                  430
+                ],
+                "origen": "0010",
+                "destino": "0010"
+              }
+            ]
+          },
+          {
+            "origen": "Ab8g73.1",
+            "x": 630,
+            "destino": "Ra2g7.1",
+            "y": 630,
+            "previsto": 430,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  1,
+                  4,
+                  631,
+                  48
+                ],
+                "origen": "0010",
+                "destino": "0001"
+              }
+            ]
+          },
+          {
+            "origen": "Gr3g4.1",
+            "x": 430,
+            "destino": "Ev3g24.1",
+            "y": 670,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  1,
+                  580,
+                  380,
+                  1
+                ],
+                "origen": "0001",
+                "destino": "0001"
+              }
+            ]
+          },
+          {
+            "origen": "Kr3g20.1",
+            "x": 430,
+            "destino": "Ev3g24.1",
+            "y": 670,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  1,
+                  580,
+                  380,
+                  1
+                ],
+                "origen": "0001",
+                "destino": "0001"
+              }
+            ]
+          },
+          {
+            "origen": "Er2g26.2",
+            "x": 430,
+            "destino": "Er3g14.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  203
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er2g26.2",
+            "x": 430,
+            "destino": "Er3g32.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  203
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er3g14.2",
+            "x": 430,
+            "destino": "Er2g12.2",
+            "y": 0,
+            "previsto": 630,
+            "clase": "hueco",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  203
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er3g32.2",
+            "x": 430,
+            "destino": "Er2g12.2",
+            "y": 0,
+            "previsto": 630,
+            "clase": "hueco",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  203
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er6g15.2",
+            "x": 431,
+            "destino": "Er8g15.2",
+            "y": 430,
+            "previsto": 631,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  200
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  206,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              }
+            ]
+          },
+          {
+            "origen": "Er6g33.2",
+            "x": 430,
+            "destino": "Er7g35.2",
+            "y": 431,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  204
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ca10g26.1",
+            "x": 430,
+            "destino": "Ca11g8.1",
+            "y": 400,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  40,
+                  6,
+                  47,
+                  2
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca10g26.1",
+            "x": 430,
+            "destino": "Ca11g19.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  40,
+                  6,
+                  47,
+                  2
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Er2g26.2",
+            "x": 430,
+            "destino": "Er6g33.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er3g14.2",
+            "x": 430,
+            "destino": "Er6g33.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er3g32.2",
+            "x": 430,
+            "destino": "Er6g33.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er6g33.2",
+            "x": 430,
+            "destino": "Er2g12.2",
+            "y": 0,
+            "previsto": 630,
+            "clase": "hueco",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Hr9g20.1",
+            "x": 430,
+            "destino": "Br10g18.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  600,
+                  430,
+                  76,
+                  76
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              }
+            ]
+          },
+          {
+            "origen": "Ab8g74.2",
+            "x": 631,
+            "destino": "Ra2g9.1",
+            "y": 631,
+            "previsto": 431,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  1,
+                  630,
+                  4,
+                  48
+                ],
+                "origen": "0010",
+                "destino": "0001"
+              }
+            ]
+          },
+          {
+            "origen": "Ca10g26.1",
+            "x": 430,
+            "destino": "Ca12g4.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca11g19.1",
+            "x": 430,
+            "destino": "Ca10g11.1",
+            "y": 400,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca11g19.1",
+            "x": 430,
+            "destino": "Ca12g4.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca12g4.1",
+            "x": 430,
+            "destino": "Ca10g11.1",
+            "y": 400,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca12g4.1",
+            "x": 430,
+            "destino": "Ca11g8.1",
+            "y": 400,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Er1g32.2",
+            "x": 430,
+            "destino": "Er2g12.2",
+            "y": 0,
+            "previsto": 630,
+            "clase": "hueco",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er1g32.2",
+            "x": 430,
+            "destino": "Er2g26.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er1g32.2",
+            "x": 430,
+            "destino": "Er3g14.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er1g32.2",
+            "x": 430,
+            "destino": "Er3g32.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er1g32.2",
+            "x": 430,
+            "destino": "Er4g5.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er1g32.2",
+            "x": 430,
+            "destino": "Er6g33.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er2g26.2",
+            "x": 430,
+            "destino": "Er4g5.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er3g14.2",
+            "x": 430,
+            "destino": "Er4g5.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er3g32.2",
+            "x": 430,
+            "destino": "Er4g5.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er4g5.2",
+            "x": 430,
+            "destino": "Er2g12.2",
+            "y": 0,
+            "previsto": 630,
+            "clase": "hueco",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Er4g5.2",
+            "x": 430,
+            "destino": "Er6g33.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          }
+        ]
+      },
+      "tahua": {
+        "resumen": {
+          "igual": 1,
+          "cambio": 0,
+          "otro": 0,
+          "hueco": 0
+        },
+        "mismosLimites": {
+          "igual": 0,
+          "cambio": 0,
+          "otro": 0,
+          "hueco": 0
+        },
+        "lista": [
+          {
+            "origen": "Ab8g73.1",
+            "x": 630,
+            "destino": "Ra2g7.1",
+            "y": 630,
+            "previsto": 445,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  1,
+                  4,
+                  631,
+                  48
+                ],
+                "origen": "0010",
+                "destino": "0001"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "preferenciaP": {
+      "resumen": {
+        "igual": 0,
+        "cambio": 0,
+        "otro": 0,
+        "hueco": 0
+      },
+      "lista": [],
+      "intentos": [
+        {
+          "id": "Qv8g3.1",
+          "max": 0,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Qv8g6.1",
+          "max": 0,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Qv8g9.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hr7g30.2",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hv5g20.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hv5g23.1",
+          "max": 0,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hv5g26.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hv10g13.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        }
+      ]
+    }
+  },
+  "D2": {
+    "formula": {
+      "larga": [
+        {
+          "id": "Ab3g31.1",
+          "x": 630,
+          "descubrimiento": true,
+          "coincide": true,
+          "grupos": "10000"
+        },
+        {
+          "id": "Ab5g34.1",
+          "x": 445,
+          "descubrimiento": true,
+          "coincide": true,
+          "grupos": "10000"
+        }
+      ],
+      "corta": [
+        {
+          "id": "Ab3g31.1",
+          "x": 630,
+          "descubrimiento": true,
+          "coincide": true,
+          "grupos": "000"
+        },
+        {
+          "id": "Ab5g34.1",
+          "x": 445,
+          "descubrimiento": true,
+          "coincide": true,
+          "grupos": "000"
+        }
+      ]
+    },
+    "pares": {
+      "serie": {
+        "resumen": {
+          "igual": 23,
+          "cambio": 0,
+          "otro": 8,
+          "hueco": 0
+        },
+        "mismosLimites": {
+          "igual": 21,
+          "cambio": 0,
+          "otro": 8,
+          "hueco": 0
+        },
+        "lista": [
+          {
+            "origen": "Ab8g76.1",
+            "x": 630,
+            "destino": "Rb3g7.1",
+            "y": 630,
+            "previsto": 430,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  1,
+                  4,
+                  631,
+                  48
+                ],
+                "origen": "0000",
+                "destino": "0001"
+              }
+            ]
+          },
+          {
+            "origen": "Ba10g17.1",
+            "x": 430,
+            "destino": "Ha9g20.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  600,
+                  76,
+                  430,
+                  76
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  50,
+                  600,
+                  76,
+                  430
+                ],
+                "origen": "0010",
+                "destino": "0010"
+              }
+            ]
+          },
+          {
+            "origen": "Ba10g17.1",
+            "x": 430,
+            "destino": "Qa9g17.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  600,
+                  76,
+                  430,
+                  76
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  50,
+                  600,
+                  76,
+                  430
+                ],
+                "origen": "0010",
+                "destino": "0010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea2g25.2",
+            "x": 430,
+            "destino": "Ea3g12.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  203
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea2g25.2",
+            "x": 430,
+            "destino": "Ea3g30.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  203
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea6g15.2",
+            "x": 431,
+            "destino": "Ea8g14.2",
+            "y": 430,
+            "previsto": 631,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  200
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              },
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  206,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              }
+            ]
+          },
+          {
+            "origen": "Ea6g34.2",
+            "x": 430,
+            "destino": "Ea7g34.2",
+            "y": 431,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  4,
+                  22,
+                  380,
+                  204
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ga3g4.1",
+            "x": 430,
+            "destino": "Eb3g25.1",
+            "y": 670,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  1,
+                  580,
+                  380,
+                  1
+                ],
+                "origen": "0001",
+                "destino": "0001"
+              }
+            ]
+          },
+          {
+            "origen": "Ca10g26.1",
+            "x": 430,
+            "destino": "Ca11g8.1",
+            "y": 400,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  40,
+                  6,
+                  47,
+                  2
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca10g26.1",
+            "x": 430,
+            "destino": "Ca11g19.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  40,
+                  6,
+                  47,
+                  2
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Gb3g24.1",
+            "x": 430,
+            "destino": "Tb10g8.1",
+            "y": 48,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  6,
+                  74,
+                  76,
+                  70
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea2g25.2",
+            "x": 430,
+            "destino": "Ea6g34.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea3g12.2",
+            "x": 430,
+            "destino": "Ea6g34.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea3g30.2",
+            "x": 430,
+            "destino": "Ea6g34.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 2,
+                "b": 2,
+                "vecinos": [
+                  28,
+                  4,
+                  22,
+                  380
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              },
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ab8g78.1",
+            "x": 631,
+            "destino": "Rb3g9.1",
+            "y": 631,
+            "previsto": 431,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  1,
+                  630,
+                  4,
+                  48
+                ],
+                "origen": "0000",
+                "destino": "0001"
+              }
+            ]
+          },
+          {
+            "origen": "Ca10g26.1",
+            "x": 430,
+            "destino": "Ca12g4.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca11g19.1",
+            "x": 430,
+            "destino": "Ca10g11.1",
+            "y": 400,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca11g19.1",
+            "x": 430,
+            "destino": "Ca12g4.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca12g4.1",
+            "x": 430,
+            "destino": "Ca10g11.1",
+            "y": 400,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ca12g4.1",
+            "x": 430,
+            "destino": "Ca11g8.1",
+            "y": 400,
+            "previsto": 630,
+            "clase": "otro",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  760,
+                  40,
+                  6,
+                  47
+                ],
+                "origen": "0000",
+                "destino": "0000"
+              }
+            ]
+          },
+          {
+            "origen": "Ba10g18.1",
+            "x": 430,
+            "destino": "Ha9g21.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  600,
+                  430,
+                  76,
+                  76
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              }
+            ]
+          },
+          {
+            "origen": "Ba10g18.1",
+            "x": 430,
+            "destino": "Qa9g18.1",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  600,
+                  430,
+                  76,
+                  76
+                ],
+                "origen": "0101",
+                "destino": "0101"
+              }
+            ]
+          },
+          {
+            "origen": "Ea1g31.2",
+            "x": 430,
+            "destino": "Ea2g25.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea1g31.2",
+            "x": 430,
+            "destino": "Ea3g12.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea1g31.2",
+            "x": 430,
+            "destino": "Ea3g30.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea1g31.2",
+            "x": 430,
+            "destino": "Ea4g5.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea1g31.2",
+            "x": 430,
+            "destino": "Ea6g34.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea2g25.2",
+            "x": 430,
+            "destino": "Ea4g5.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea3g12.2",
+            "x": 430,
+            "destino": "Ea4g5.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea3g30.2",
+            "x": 430,
+            "destino": "Ea4g5.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          },
+          {
+            "origen": "Ea4g5.2",
+            "x": 430,
+            "destino": "Ea6g34.2",
+            "y": 430,
+            "previsto": 630,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 3,
+                "b": 1,
+                "vecinos": [
+                  300,
+                  28,
+                  4,
+                  22
+                ],
+                "origen": "1010",
+                "destino": "1010"
+              }
+            ]
+          }
+        ]
+      },
+      "tahua": {
+        "resumen": {
+          "igual": 1,
+          "cambio": 0,
+          "otro": 0,
+          "hueco": 0
+        },
+        "mismosLimites": {
+          "igual": 0,
+          "cambio": 0,
+          "otro": 0,
+          "hueco": 0
+        },
+        "lista": [
+          {
+            "origen": "Ab8g76.1",
+            "x": 630,
+            "destino": "Rb3g7.1",
+            "y": 630,
+            "previsto": 445,
+            "clase": "igual",
+            "ventanas": [
+              {
+                "a": 1,
+                "b": 3,
+                "vecinos": [
+                  1,
+                  4,
+                  631,
+                  48
+                ],
+                "origen": "0000",
+                "destino": "0001"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "preferenciaP": {
+      "resumen": {
+        "igual": 1,
+        "cambio": 0,
+        "otro": 0,
+        "hueco": 0
+      },
+      "lista": [
+        {
+          "id": "Pb11g24.1",
+          "y": 72,
+          "clase": "igual",
+          "origenes": [
+            {
+              "id": "Hb10g13.1",
+              "ok": [
+                -3,
+                -2,
+                -1,
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "intentos": [
+        {
+          "id": "Ha5g37.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Ha7g31.2",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hb5g20.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hb5g23.1",
+          "max": 0,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hb5g26.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Hb10g13.1",
+          "max": 5,
+          "estado": "unico",
+          "blancos": [
+            "Pb11g24.1"
+          ]
+        },
+        {
+          "id": "Qb8g2.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Qb8g4.1",
+          "max": 0,
+          "estado": "insuficiente",
+          "blancos": []
+        },
+        {
+          "id": "Qb8g7.1",
+          "max": 2,
+          "estado": "insuficiente",
+          "blancos": []
+        }
+      ]
+    }
+  }
+}
