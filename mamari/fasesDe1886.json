@@ -1,0 +1,418 @@
+{
+ "segundosOeste": 26264,
+ "intervalo": 3,
+ "distanciaMutu": 12,
+ "porHora": [
+  {
+   "horaSolarMedia": 0,
+   "casos": [
+    {
+     "llena": "01-20T07:45",
+     "cuarto": "01-27T01:31",
+     "nueva": "02-04T03:15",
+     "aCuarto": 6,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    },
+    {
+     "llena": "02-18T18:15",
+     "cuarto": "02-25T17:12",
+     "nueva": "03-05T22:04",
+     "aCuarto": 7,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "03-20T04:37",
+     "cuarto": "03-27T10:44",
+     "nueva": "04-04T14:31",
+     "aCuarto": 8,
+     "aNueva": 16,
+     "mutu": 13,
+     "arcoSinNoche": 5,
+     "arcoConNoche": 4
+    },
+    {
+     "llena": "04-18T14:59",
+     "cuarto": "04-26T05:16",
+     "nueva": "05-04T03:43",
+     "aCuarto": 7,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "05-18T01:47",
+     "cuarto": "05-25T23:36",
+     "nueva": "06-02T13:55",
+     "aCuarto": 8,
+     "aNueva": 16,
+     "mutu": 13,
+     "arcoSinNoche": 5,
+     "arcoConNoche": 4
+    },
+    {
+     "llena": "06-16T13:39",
+     "cuarto": "06-24T16:35",
+     "nueva": "07-01T22:07",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "07-16T03:09",
+     "cuarto": "07-24T07:21",
+     "nueva": "07-31T05:26",
+     "aCuarto": 9,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "08-14T18:24",
+     "cuarto": "08-22T19:42",
+     "nueva": "08-29T12:54",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "09-13T10:50",
+     "cuarto": "09-21T05:56",
+     "nueva": "09-27T21:19",
+     "aCuarto": 7,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    },
+    {
+     "llena": "10-13T03:24",
+     "cuarto": "10-20T14:41",
+     "nueva": "10-27T07:16",
+     "aCuarto": 8,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    },
+    {
+     "llena": "11-11T19:07",
+     "cuarto": "11-18T22:41",
+     "nueva": "11-25T19:19",
+     "aCuarto": 7,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    },
+    {
+     "llena": "12-11T09:30",
+     "cuarto": "12-18T06:39",
+     "nueva": "12-25T09:55",
+     "aCuarto": 6,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    }
+   ],
+   "aNueva": {
+    "14": 5,
+    "15": 5,
+    "16": 2
+   },
+   "aCuarto": {
+    "6": 2,
+    "7": 4,
+    "8": 5,
+    "9": 1
+   },
+   "intervalosCompatibles": 5,
+   "ademasMatuaEnSiete": 2
+  },
+  {
+   "horaSolarMedia": 12,
+   "casos": [
+    {
+     "llena": "01-20T07:45",
+     "cuarto": "01-27T01:31",
+     "nueva": "02-04T03:15",
+     "aCuarto": 7,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "02-18T18:15",
+     "cuarto": "02-25T17:12",
+     "nueva": "03-05T22:04",
+     "aCuarto": 7,
+     "aNueva": 16,
+     "mutu": 13,
+     "arcoSinNoche": 5,
+     "arcoConNoche": 4
+    },
+    {
+     "llena": "03-20T04:37",
+     "cuarto": "03-27T10:44",
+     "nueva": "04-04T14:31",
+     "aCuarto": 7,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "04-18T14:59",
+     "cuarto": "04-26T05:16",
+     "nueva": "05-04T03:43",
+     "aCuarto": 8,
+     "aNueva": 16,
+     "mutu": 13,
+     "arcoSinNoche": 5,
+     "arcoConNoche": 4
+    },
+    {
+     "llena": "05-18T01:47",
+     "cuarto": "05-25T23:36",
+     "nueva": "06-02T13:55",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "06-16T13:39",
+     "cuarto": "06-24T16:35",
+     "nueva": "07-01T22:07",
+     "aCuarto": 8,
+     "aNueva": 16,
+     "mutu": 13,
+     "arcoSinNoche": 5,
+     "arcoConNoche": 4
+    },
+    {
+     "llena": "07-16T03:09",
+     "cuarto": "07-24T07:21",
+     "nueva": "07-31T05:26",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "08-14T18:24",
+     "cuarto": "08-22T19:42",
+     "nueva": "08-29T12:54",
+     "aCuarto": 9,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "09-13T10:50",
+     "cuarto": "09-21T05:56",
+     "nueva": "09-27T21:19",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "10-13T03:24",
+     "cuarto": "10-20T14:41",
+     "nueva": "10-27T07:16",
+     "aCuarto": 7,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    },
+    {
+     "llena": "11-11T19:07",
+     "cuarto": "11-18T22:41",
+     "nueva": "11-25T19:19",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "12-11T09:30",
+     "cuarto": "12-18T06:39",
+     "nueva": "12-25T09:55",
+     "aCuarto": 7,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    }
+   ],
+   "aNueva": {
+    "14": 2,
+    "15": 7,
+    "16": 3
+   },
+   "aCuarto": {
+    "7": 5,
+    "8": 6,
+    "9": 1
+   },
+   "intervalosCompatibles": 7,
+   "ademasMatuaEnSiete": 2
+  },
+  {
+   "horaSolarMedia": 18,
+   "casos": [
+    {
+     "llena": "01-20T07:45",
+     "cuarto": "01-27T01:31",
+     "nueva": "02-04T03:15",
+     "aCuarto": 7,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "02-18T18:15",
+     "cuarto": "02-25T17:12",
+     "nueva": "03-05T22:04",
+     "aCuarto": 7,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "03-20T04:37",
+     "cuarto": "03-27T10:44",
+     "nueva": "04-04T14:31",
+     "aCuarto": 7,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "04-18T14:59",
+     "cuarto": "04-26T05:16",
+     "nueva": "05-04T03:43",
+     "aCuarto": 8,
+     "aNueva": 16,
+     "mutu": 13,
+     "arcoSinNoche": 5,
+     "arcoConNoche": 4
+    },
+    {
+     "llena": "05-18T01:47",
+     "cuarto": "05-25T23:36",
+     "nueva": "06-02T13:55",
+     "aCuarto": 7,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "06-16T13:39",
+     "cuarto": "06-24T16:35",
+     "nueva": "07-01T22:07",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "07-16T03:09",
+     "cuarto": "07-24T07:21",
+     "nueva": "07-31T05:26",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "08-14T18:24",
+     "cuarto": "08-22T19:42",
+     "nueva": "08-29T12:54",
+     "aCuarto": 8,
+     "aNueva": 15,
+     "mutu": 12,
+     "arcoSinNoche": 4,
+     "arcoConNoche": 3
+    },
+    {
+     "llena": "09-13T10:50",
+     "cuarto": "09-21T05:56",
+     "nueva": "09-27T21:19",
+     "aCuarto": 8,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    },
+    {
+     "llena": "10-13T03:24",
+     "cuarto": "10-20T14:41",
+     "nueva": "10-27T07:16",
+     "aCuarto": 7,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    },
+    {
+     "llena": "11-11T19:07",
+     "cuarto": "11-18T22:41",
+     "nueva": "11-25T19:19",
+     "aCuarto": 7,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    },
+    {
+     "llena": "12-11T09:30",
+     "cuarto": "12-18T06:39",
+     "nueva": "12-25T09:55",
+     "aCuarto": 7,
+     "aNueva": 14,
+     "mutu": 11,
+     "arcoSinNoche": 3,
+     "arcoConNoche": 2
+    }
+   ],
+   "aNueva": {
+    "14": 4,
+    "15": 7,
+    "16": 1
+   },
+   "aCuarto": {
+    "7": 7,
+    "8": 5
+   },
+   "intervalosCompatibles": 7,
+   "ademasMatuaEnSiete": 4
+  }
+ ]
+}
