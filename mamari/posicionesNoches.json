@@ -1,0 +1,212 @@
+{
+ "coordenadas": [
+  {
+   "edicion": "D1",
+   "ave": 13,
+   "crecientes": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "edicion": "D2",
+   "ave": 17,
+   "crecientes": [
+    18,
+    19,
+    20,
+    21,
+    22
+   ]
+  }
+ ],
+ "intervalo": 3,
+ "atras": [
+  {
+   "d": 0,
+   "quintoRespectoAlHito": 0,
+   "mutu": 2,
+   "mauriConIntermedia": 0,
+   "mauriSinIntermedia": 1
+  },
+  {
+   "d": 1,
+   "quintoRespectoAlHito": -1,
+   "mutu": 3,
+   "mauriConIntermedia": 1,
+   "mauriSinIntermedia": 2
+  },
+  {
+   "d": 2,
+   "quintoRespectoAlHito": -2,
+   "mutu": 4,
+   "mauriConIntermedia": 2,
+   "mauriSinIntermedia": 3
+  },
+  {
+   "d": 3,
+   "quintoRespectoAlHito": -3,
+   "mutu": 5,
+   "mauriConIntermedia": 3,
+   "mauriSinIntermedia": 4
+  }
+ ],
+ "modelos": [
+  {
+   "k": 1,
+   "s": 0,
+   "b": 0,
+   "primeraNoche": "Rongo Tane",
+   "nocheDelAve": null,
+   "lunas": [
+    "Rongo Tane",
+    "Mauri Nui",
+    "Mauri Kero",
+    "Mutu",
+    "Tireo"
+   ],
+   "mauri": 2,
+   "mutu": 4,
+   "d": 2
+  },
+  {
+   "k": 1,
+   "s": 0,
+   "b": 1,
+   "primeraNoche": "Rongo Tane",
+   "nocheDelAve": "Rongo Tane",
+   "lunas": [
+    "Mauri Nui",
+    "Mauri Kero",
+    "Mutu",
+    "Tireo",
+    "posterior 1"
+   ],
+   "mauri": 1,
+   "mutu": 3,
+   "d": 1
+  },
+  {
+   "k": 1,
+   "s": 1,
+   "b": 0,
+   "primeraNoche": "Rongo",
+   "nocheDelAve": null,
+   "lunas": [
+    "Rongo",
+    "Rongo Tane",
+    "Mauri Nui",
+    "Mauri Kero",
+    "Mutu"
+   ],
+   "mauri": 3,
+   "mutu": 5,
+   "d": 3
+  },
+  {
+   "k": 1,
+   "s": 1,
+   "b": 1,
+   "primeraNoche": "Rongo",
+   "nocheDelAve": "Rongo",
+   "lunas": [
+    "Rongo Tane",
+    "Mauri Nui",
+    "Mauri Kero",
+    "Mutu",
+    "Tireo"
+   ],
+   "mauri": 2,
+   "mutu": 4,
+   "d": 2
+  },
+  {
+   "k": 0,
+   "s": 0,
+   "b": 0,
+   "primeraNoche": "Rongo Tane",
+   "nocheDelAve": null,
+   "lunas": [
+    "Rongo Tane",
+    "Mauri Nui",
+    "Mutu",
+    "Tireo",
+    "posterior 1"
+   ],
+   "mauri": 2,
+   "mutu": 3,
+   "d": 1
+  },
+  {
+   "k": 0,
+   "s": 0,
+   "b": 1,
+   "primeraNoche": "Rongo Tane",
+   "nocheDelAve": "Rongo Tane",
+   "lunas": [
+    "Mauri Nui",
+    "Mutu",
+    "Tireo",
+    "posterior 1",
+    "posterior 2"
+   ],
+   "mauri": 1,
+   "mutu": 2,
+   "d": 0
+  },
+  {
+   "k": 0,
+   "s": 1,
+   "b": 0,
+   "primeraNoche": "Rongo",
+   "nocheDelAve": null,
+   "lunas": [
+    "Rongo",
+    "Rongo Tane",
+    "Mauri Nui",
+    "Mutu",
+    "Tireo"
+   ],
+   "mauri": 3,
+   "mutu": 4,
+   "d": 2
+  },
+  {
+   "k": 0,
+   "s": 1,
+   "b": 1,
+   "primeraNoche": "Rongo",
+   "nocheDelAve": "Rongo",
+   "lunas": [
+    "Rongo Tane",
+    "Mauri Nui",
+    "Mutu",
+    "Tireo",
+    "posterior 1"
+   ],
+   "mauri": 2,
+   "mutu": 3,
+   "d": 1
+  }
+ ],
+ "nombres": [
+  {
+   "id": "RPN1",
+   "mutuHastaAri": 3,
+   "mutuHastaHiro": null
+  },
+  {
+   "id": "RPN2",
+   "mutuHastaAri": 4,
+   "mutuHastaHiro": 2
+  },
+  {
+   "id": "RPN3",
+   "mutuHastaAri": 3,
+   "mutuHastaHiro": 4
+  }
+ ]
+}
