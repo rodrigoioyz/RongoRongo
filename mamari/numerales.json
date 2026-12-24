@@ -1,0 +1,6935 @@
+[
+  {
+    "edicion": "D1",
+    "principal": {
+      "total": {
+        "lineas": 81,
+        "conNumeral": 36,
+        "menciones": 66,
+        "tres": 8,
+        "rachas": 108,
+        "aciertos": 22,
+        "giros": {
+          "media": 9.709177078,
+          "p": 0.00003460557244,
+          "lineasVariables": [
+            "Bv6",
+            "Bv11",
+            "Ab2",
+            "Ab3",
+            "Ab5",
+            "Ab7",
+            "Aa3",
+            "Aa5",
+            "Aa6",
+            "Cb1",
+            "Cb4",
+            "Cb8",
+            "Cb13",
+            "Ca13",
+            "Ca9",
+            "Ca8",
+            "Ca7",
+            "Ca6",
+            "Ca5",
+            "Ca4",
+            "Ca2",
+            "Er2",
+            "Er4",
+            "Er9",
+            "Ev4",
+            "Ev7",
+            "Ev8"
+          ]
+        },
+        "permutacion": {
+          "media": 18.5,
+          "p": 0.009259259259,
+          "lineasVariables": [
+            "Ca9",
+            "Ca8",
+            "Ca6",
+            "Ca5"
+          ]
+        }
+      },
+      "C": {
+        "lineas": 26,
+        "conNumeral": 15,
+        "menciones": 32,
+        "tres": 5,
+        "rachas": 31,
+        "aciertos": 16,
+        "giros": {
+          "media": 5.631919952,
+          "p": 0.00001047913675,
+          "lineasVariables": [
+            "Cb1",
+            "Cb4",
+            "Cb8",
+            "Cb13",
+            "Ca13",
+            "Ca9",
+            "Ca8",
+            "Ca7",
+            "Ca6",
+            "Ca5",
+            "Ca4",
+            "Ca2"
+          ]
+        },
+        "permutacion": {
+          "media": 12.5,
+          "p": 0.009259259259,
+          "lineasVariables": [
+            "Ca9",
+            "Ca8",
+            "Ca6",
+            "Ca5"
+          ]
+        }
+      },
+      "externas": {
+        "lineas": 55,
+        "conNumeral": 21,
+        "menciones": 34,
+        "tres": 3,
+        "rachas": 77,
+        "aciertos": 6,
+        "giros": {
+          "media": 4.077257126,
+          "p": 0.1938535039,
+          "lineasVariables": [
+            "Bv6",
+            "Bv11",
+            "Ab2",
+            "Ab3",
+            "Ab5",
+            "Ab7",
+            "Aa3",
+            "Aa5",
+            "Aa6",
+            "Er2",
+            "Er4",
+            "Er9",
+            "Ev4",
+            "Ev7",
+            "Ev8"
+          ]
+        },
+        "permutacion": {
+          "media": 6,
+          "p": 1,
+          "lineasVariables": []
+        }
+      },
+      "sinLunar": {
+        "lineas": 23,
+        "conNumeral": 12,
+        "menciones": 24,
+        "tres": 2,
+        "rachas": 26,
+        "aciertos": 12,
+        "giros": {
+          "media": 4.3850234,
+          "p": 0.0002464629669,
+          "lineasVariables": [
+            "Cb1",
+            "Cb4",
+            "Cb8",
+            "Cb13",
+            "Ca13",
+            "Ca9",
+            "Ca5",
+            "Ca4",
+            "Ca2"
+          ]
+        },
+        "permutacion": {
+          "media": 9.833333333,
+          "p": 0.08333333333,
+          "lineasVariables": [
+            "Ca9",
+            "Ca5"
+          ]
+        }
+      },
+      "diferencia": {
+        "fraccionC": 0.5,
+        "fraccionExterna": 0.1764705882,
+        "p": 0.0007276504013
+      }
+    },
+    "subgrupos": {
+      "Ca": {
+        "lineas": 12,
+        "conNumeral": 8,
+        "menciones": 21,
+        "tres": 5,
+        "rachas": 18,
+        "aciertos": 13,
+        "giros": {
+          "media": 4.825802043,
+          "p": 0.0001974474111,
+          "lineasVariables": [
+            "Ca13",
+            "Ca9",
+            "Ca8",
+            "Ca7",
+            "Ca6",
+            "Ca5",
+            "Ca4",
+            "Ca2"
+          ]
+        },
+        "permutacion": {
+          "media": 9.5,
+          "p": 0.009259259259,
+          "lineasVariables": [
+            "Ca9",
+            "Ca8",
+            "Ca6",
+            "Ca5"
+          ]
+        }
+      },
+      "Cb": {
+        "lineas": 14,
+        "conNumeral": 7,
+        "menciones": 11,
+        "tres": 0,
+        "rachas": 13,
+        "aciertos": 3,
+        "giros": {
+          "media": 0.8061179088,
+          "p": 0.02608262054,
+          "lineasVariables": [
+            "Cb1",
+            "Cb4",
+            "Cb8",
+            "Cb13"
+          ]
+        },
+        "permutacion": {
+          "media": 3,
+          "p": 1,
+          "lineasVariables": []
+        }
+      },
+      "A": {
+        "lineas": 16,
+        "conNumeral": 9,
+        "menciones": 19,
+        "tres": 0,
+        "rachas": 36,
+        "aciertos": 3,
+        "giros": {
+          "media": 1.717442319,
+          "p": 0.2226354856,
+          "lineasVariables": [
+            "Ab2",
+            "Ab3",
+            "Ab5",
+            "Ab7",
+            "Aa3",
+            "Aa5",
+            "Aa6"
+          ]
+        },
+        "permutacion": {
+          "media": 3,
+          "p": 1,
+          "lineasVariables": []
+        }
+      },
+      "B": {
+        "lineas": 22,
+        "conNumeral": 4,
+        "menciones": 6,
+        "tres": 1,
+        "rachas": 16,
+        "aciertos": 1,
+        "giros": {
+          "media": 0.9189814815,
+          "p": 0.65625,
+          "lineasVariables": [
+            "Bv6",
+            "Bv11"
+          ]
+        },
+        "permutacion": {
+          "media": 1,
+          "p": 1,
+          "lineasVariables": []
+        }
+      },
+      "E": {
+        "lineas": 17,
+        "conNumeral": 8,
+        "menciones": 9,
+        "tres": 2,
+        "rachas": 25,
+        "aciertos": 2,
+        "giros": {
+          "media": 1.440833326,
+          "p": 0.4478657605,
+          "lineasVariables": [
+            "Er2",
+            "Er4",
+            "Er9",
+            "Ev4",
+            "Ev7",
+            "Ev8"
+          ]
+        },
+        "permutacion": {
+          "media": 2,
+          "p": 1,
+          "lineasVariables": []
+        }
+      }
+    },
+    "detalle": [
+      {
+        "l": "Br1",
+        "grupos": 53,
+        "segmentos": 46,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          46
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br2",
+        "grupos": 40,
+        "segmentos": 46,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          46
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br3",
+        "grupos": 40,
+        "segmentos": 41,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          41
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br4",
+        "grupos": 44,
+        "segmentos": 37,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          37
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br5",
+        "grupos": 44,
+        "segmentos": 33,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          33
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br6",
+        "grupos": 48,
+        "segmentos": 60,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          60
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br7",
+        "grupos": 42,
+        "segmentos": 48,
+        "r": [
+          {
+            "G": 4,
+            "grupo": "22.711",
+            "n": 2,
+            "Wprevista": 5
+          },
+          {
+            "G": 23,
+            "grupo": "4",
+            "n": 2,
+            "Wprevista": 27
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          48
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br8",
+        "grupos": 46,
+        "segmentos": 49,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          49
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br9",
+        "grupos": 49,
+        "segmentos": 56,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          56
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br10",
+        "grupos": 34,
+        "segmentos": 36,
+        "r": [
+          {
+            "G": 17,
+            "grupo": "430.76",
+            "n": 2,
+            "Wprevista": 19
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          36
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv1",
+        "grupos": 31,
+        "segmentos": 35,
+        "r": [
+          {
+            "G": 12,
+            "grupo": "200",
+            "n": 2,
+            "Wprevista": 14
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          35
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv2",
+        "grupos": 47,
+        "segmentos": 59,
+        "r": [
+          {
+            "G": 6,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 8
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          59
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv3",
+        "grupos": 44,
+        "segmentos": 51,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          51
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv4",
+        "grupos": 43,
+        "segmentos": 56,
+        "r": [
+          {
+            "G": 4,
+            "grupo": "5.3",
+            "n": 2,
+            "Wprevista": 6
+          },
+          {
+            "G": 7,
+            "grupo": "59.450",
+            "n": 2,
+            "Wprevista": 10
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          56
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv5",
+        "grupos": 40,
+        "segmentos": 50,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          50
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv6",
+        "grupos": 41,
+        "segmentos": 48,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 12,
+            "grupo": "95",
+            "n": 2,
+            "Wprevista": 15
+          },
+          {
+            "G": 31,
+            "grupo": "92",
+            "n": 2,
+            "Wprevista": 37
+          },
+          {
+            "G": 34,
+            "grupo": "600.32",
+            "n": 2,
+            "Wprevista": 40
+          },
+          {
+            "G": 37,
+            "grupo": "326",
+            "n": 2,
+            "Wprevista": 44
+          }
+        ],
+        "m": [
+          {
+            "W": 18,
+            "n": 2
+          },
+          {
+            "W": 30,
+            "n": 3
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.4375,
+        "distribucion": [
+          27,
+          21
+        ],
+        "permutaciones": [
+          0,
+          0
+        ]
+      },
+      {
+        "l": "Bv7",
+        "grupos": 41,
+        "segmentos": 55,
+        "r": [
+          {
+            "G": 8,
+            "grupo": "326",
+            "n": 2,
+            "Wprevista": 11
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          55
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv8",
+        "grupos": 43,
+        "segmentos": 62,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          62
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv9",
+        "grupos": 53,
+        "segmentos": 63,
+        "r": [],
+        "m": [
+          {
+            "W": 63,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          63
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv10",
+        "grupos": 42,
+        "segmentos": 45,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          45
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv11",
+        "grupos": 44,
+        "segmentos": 54,
+        "r": [
+          {
+            "G": 26,
+            "grupo": "326",
+            "n": 2,
+            "Wprevista": 32
+          },
+          {
+            "G": 28,
+            "grupo": "755",
+            "n": 2,
+            "Wprevista": 35
+          },
+          {
+            "G": 32,
+            "grupo": "79.275",
+            "n": 2,
+            "Wprevista": 40
+          }
+        ],
+        "m": [
+          {
+            "W": 24,
+            "n": 2
+          },
+          {
+            "W": 32,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            26,
+            32
+          ]
+        ],
+        "excluida": false,
+        "media": 0.4814814815,
+        "distribucion": [
+          33,
+          16,
+          5
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Bv12",
+        "grupos": 45,
+        "segmentos": 63,
+        "r": [],
+        "m": [
+          {
+            "W": 33,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          63
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab1",
+        "grupos": 81,
+        "segmentos": 82,
+        "r": [
+          {
+            "G": 44,
+            "grupo": "741",
+            "n": 2,
+            "Wprevista": 45
+          },
+          {
+            "G": 61,
+            "grupo": "660",
+            "n": 2,
+            "Wprevista": 62
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          82
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab2",
+        "grupos": 88,
+        "segmentos": 92,
+        "r": [
+          {
+            "G": 81,
+            "grupo": "1.74",
+            "n": 2,
+            "Wprevista": 85
+          }
+        ],
+        "m": [
+          {
+            "W": 38,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.05434782609,
+        "distribucion": [
+          87,
+          5
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab3",
+        "grupos": 79,
+        "segmentos": 104,
+        "r": [
+          {
+            "G": 25,
+            "grupo": "605.3",
+            "n": 2,
+            "Wprevista": 33
+          },
+          {
+            "G": 64,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 85
+          }
+        ],
+        "m": [
+          {
+            "W": 103,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.09615384615,
+        "distribucion": [
+          94,
+          10
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab4",
+        "grupos": 81,
+        "segmentos": 99,
+        "r": [
+          {
+            "G": 4,
+            "grupo": "91",
+            "n": 2,
+            "Wprevista": 5
+          },
+          {
+            "G": 46,
+            "grupo": "600.65",
+            "n": 2,
+            "Wprevista": 57
+          },
+          {
+            "G": 74,
+            "grupo": "736.3",
+            "n": 2,
+            "Wprevista": 91
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          99
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab5",
+        "grupos": 82,
+        "segmentos": 101,
+        "r": [
+          {
+            "G": 20,
+            "grupo": "95.60.3",
+            "n": 2,
+            "Wprevista": 25
+          },
+          {
+            "G": 68,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 84
+          }
+        ],
+        "m": [
+          {
+            "W": 15,
+            "n": 2
+          },
+          {
+            "W": 90,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.198019802,
+        "distribucion": [
+          81,
+          20
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab6",
+        "grupos": 91,
+        "segmentos": 116,
+        "r": [
+          {
+            "G": 15,
+            "grupo": "741.42",
+            "n": 2,
+            "Wprevista": 20
+          },
+          {
+            "G": 60,
+            "grupo": "70.52",
+            "n": 2,
+            "Wprevista": 77
+          },
+          {
+            "G": 90,
+            "grupo": "50",
+            "n": 2,
+            "Wprevista": 115
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          116
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab7",
+        "grupos": 85,
+        "segmentos": 95,
+        "r": [
+          {
+            "G": 47,
+            "grupo": "742",
+            "n": 2,
+            "Wprevista": 53
+          },
+          {
+            "G": 54,
+            "grupo": "1.58",
+            "n": 2,
+            "Wprevista": 61
+          }
+        ],
+        "m": [
+          {
+            "W": 30,
+            "n": 2
+          },
+          {
+            "W": 32,
+            "n": 2
+          },
+          {
+            "W": 57,
+            "n": 2
+          },
+          {
+            "W": 59,
+            "n": 2
+          },
+          {
+            "W": 68,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            54,
+            59
+          ]
+        ],
+        "excluida": false,
+        "media": 0.4,
+        "distribucion": [
+          61,
+          30,
+          4
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Ab8",
+        "grupos": 79,
+        "segmentos": 93,
+        "r": [],
+        "m": [
+          {
+            "W": 93,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          93
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa1",
+        "grupos": 89,
+        "segmentos": 101,
+        "r": [
+          {
+            "G": 2,
+            "grupo": "320.9",
+            "n": 2,
+            "Wprevista": 3
+          },
+          {
+            "G": 35,
+            "grupo": "65.3",
+            "n": 2,
+            "Wprevista": 40
+          },
+          {
+            "G": 47,
+            "grupo": "4",
+            "n": 3,
+            "Wprevista": 54
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          101
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa2",
+        "grupos": 87,
+        "segmentos": 90,
+        "r": [],
+        "m": [
+          {
+            "W": 3,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          90
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa3",
+        "grupos": 76,
+        "segmentos": 83,
+        "r": [
+          {
+            "G": 30,
+            "grupo": "300.7",
+            "n": 2,
+            "Wprevista": 33
+          },
+          {
+            "G": 61,
+            "grupo": "605",
+            "n": 2,
+            "Wprevista": 67
+          }
+        ],
+        "m": [
+          {
+            "W": 12,
+            "n": 2
+          },
+          {
+            "W": 70,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.2409638554,
+        "distribucion": [
+          63,
+          20
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa4",
+        "grupos": 83,
+        "segmentos": 94,
+        "r": [
+          {
+            "G": 21,
+            "grupo": "579",
+            "n": 2,
+            "Wprevista": 24
+          },
+          {
+            "G": 23,
+            "grupo": "583",
+            "n": 2,
+            "Wprevista": 27
+          },
+          {
+            "G": 76,
+            "grupo": "31",
+            "n": 2,
+            "Wprevista": 87
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          94
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa5",
+        "grupos": 85,
+        "segmentos": 93,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "745",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 55,
+            "grupo": "20",
+            "n": 2,
+            "Wprevista": 61
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          },
+          {
+            "W": 91,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ]
+        ],
+        "excluida": false,
+        "media": 0.1612903226,
+        "distribucion": [
+          78,
+          15
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Aa6",
+        "grupos": 88,
+        "segmentos": 90,
+        "r": [
+          {
+            "G": 5,
+            "grupo": "420",
+            "n": 2,
+            "Wprevista": 6
+          },
+          {
+            "G": 42,
+            "grupo": "387",
+            "n": 2,
+            "Wprevista": 43
+          },
+          {
+            "G": 79,
+            "grupo": "70",
+            "n": 2,
+            "Wprevista": 81
+          }
+        ],
+        "m": [
+          {
+            "W": 8,
+            "n": 2
+          },
+          {
+            "W": 29,
+            "n": 2
+          },
+          {
+            "W": 31,
+            "n": 2
+          },
+          {
+            "W": 38,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            5,
+            8
+          ]
+        ],
+        "excluida": false,
+        "media": 0.5666666667,
+        "distribucion": [
+          39,
+          51
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Aa7",
+        "grupos": 93,
+        "segmentos": 112,
+        "r": [
+          {
+            "G": 9,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 11
+          },
+          {
+            "G": 16,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 20
+          },
+          {
+            "G": 35,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 43
+          },
+          {
+            "G": 47,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 57
+          },
+          {
+            "G": 57,
+            "grupo": "20",
+            "n": 2,
+            "Wprevista": 69
+          },
+          {
+            "G": 69,
+            "grupo": "20",
+            "n": 2,
+            "Wprevista": 84
+          },
+          {
+            "G": 78,
+            "grupo": "20",
+            "n": 2,
+            "Wprevista": 94
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          112
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa8",
+        "grupos": 88,
+        "segmentos": 107,
+        "r": [
+          {
+            "G": 29,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 36
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          107
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb1",
+        "grupos": 30,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 17,
+            "grupo": "95",
+            "n": 2,
+            "Wprevista": 17
+          }
+        ],
+        "m": [
+          {
+            "W": 16,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            17,
+            16
+          ]
+        ],
+        "excluida": false,
+        "media": 0.1724137931,
+        "distribucion": [
+          24,
+          5
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Cb2",
+        "grupos": 27,
+        "segmentos": 34,
+        "r": [
+          {
+            "G": 26,
+            "grupo": "379.13",
+            "n": 2,
+            "Wprevista": 33
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          34
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb3",
+        "grupos": 23,
+        "segmentos": 33,
+        "r": [
+          {
+            "G": 19,
+            "grupo": "1.62",
+            "n": 2,
+            "Wprevista": 28
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          33
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb4",
+        "grupos": 25,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 8,
+            "grupo": "605.-700",
+            "n": 3,
+            "Wprevista": 10
+          },
+          {
+            "G": 19,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 23
+          }
+        ],
+        "m": [
+          {
+            "W": 23,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            19,
+            23
+          ]
+        ],
+        "excluida": false,
+        "media": 0.1724137931,
+        "distribucion": [
+          24,
+          5
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Cb5",
+        "grupos": 22,
+        "segmentos": 24,
+        "r": [],
+        "m": [
+          {
+            "W": 9,
+            "n": 2
+          },
+          {
+            "W": 11,
+            "n": 2
+          },
+          {
+            "W": 22,
+            "n": 2
+          },
+          {
+            "W": 24,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          24
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb6",
+        "grupos": 32,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 3,
+            "grupo": "360",
+            "n": 2,
+            "Wprevista": 3
+          },
+          {
+            "G": 15,
+            "grupo": "281",
+            "n": 2,
+            "Wprevista": 14
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb7",
+        "grupos": 27,
+        "segmentos": 31,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          31
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb8",
+        "grupos": 30,
+        "segmentos": 30,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "8",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 9,
+            "grupo": "4.3",
+            "n": 2,
+            "Wprevista": 10
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ]
+        ],
+        "excluida": false,
+        "media": 0.3,
+        "distribucion": [
+          21,
+          9
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Cb9",
+        "grupos": 31,
+        "segmentos": 33,
+        "r": [],
+        "m": [
+          {
+            "W": 32,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          33
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb10",
+        "grupos": 22,
+        "segmentos": 30,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          30
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb11",
+        "grupos": 28,
+        "segmentos": 30,
+        "r": [
+          {
+            "G": 7,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 8
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          30
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb12",
+        "grupos": 25,
+        "segmentos": 27,
+        "r": [
+          {
+            "G": 19,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 21
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          27
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb13",
+        "grupos": 32,
+        "segmentos": 31,
+        "r": [
+          {
+            "G": 16,
+            "grupo": "40",
+            "n": 3,
+            "Wprevista": 16
+          },
+          {
+            "G": 28,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 28
+          }
+        ],
+        "m": [
+          {
+            "W": 16,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.1612903226,
+        "distribucion": [
+          26,
+          5
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb14",
+        "grupos": 20,
+        "segmentos": 21,
+        "r": [],
+        "m": [
+          {
+            "W": 2,
+            "n": 2
+          },
+          {
+            "W": 16,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          21
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca14",
+        "grupos": 27,
+        "segmentos": 29,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca13",
+        "grupos": 19,
+        "segmentos": 23,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "49.6",
+            "n": 2,
+            "Wprevista": 2
+          }
+        ],
+        "m": [
+          {
+            "W": 13,
+            "n": 2
+          },
+          {
+            "W": 21,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.347826087,
+        "distribucion": [
+          15,
+          8
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca12",
+        "grupos": 28,
+        "segmentos": 29,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca11",
+        "grupos": 33,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 1
+          },
+          {
+            "G": 10,
+            "grupo": "2",
+            "n": 3,
+            "Wprevista": 10
+          },
+          {
+            "G": 24,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 22
+          },
+          {
+            "G": 28,
+            "grupo": "2",
+            "n": 3,
+            "Wprevista": 26
+          }
+        ],
+        "m": [
+          {
+            "W": 10,
+            "n": 3
+          },
+          {
+            "W": 22,
+            "n": 2
+          },
+          {
+            "W": 25,
+            "n": 3
+          }
+        ],
+        "pares": [
+          [
+            10,
+            10
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            28,
+            25
+          ]
+        ],
+        "excluida": true,
+        "media": 0.9655172414,
+        "distribucion": [
+          13,
+          8,
+          4,
+          4
+        ],
+        "permutaciones": [
+          1,
+          3,
+          1
+        ]
+      },
+      {
+        "l": "Ca10",
+        "grupos": 29,
+        "segmentos": 31,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 13,
+            "grupo": "72.2",
+            "n": 2,
+            "Wprevista": 14
+          },
+          {
+            "G": 20,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 22
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          },
+          {
+            "W": 23,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ],
+          [
+            20,
+            23
+          ]
+        ],
+        "excluida": true,
+        "media": 0.9032258065,
+        "distribucion": [
+          11,
+          12,
+          8
+        ],
+        "permutaciones": [
+          2
+        ]
+      },
+      {
+        "l": "Ca9",
+        "grupos": 27,
+        "segmentos": 26,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 1
+          },
+          {
+            "G": 5,
+            "grupo": "670",
+            "n": 2,
+            "Wprevista": 5
+          },
+          {
+            "G": 18,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 18
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          },
+          {
+            "W": 17,
+            "n": 2
+          },
+          {
+            "W": 26,
+            "n": 3
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ],
+          [
+            18,
+            17
+          ]
+        ],
+        "excluida": false,
+        "media": 0.9230769231,
+        "distribucion": [
+          8,
+          12,
+          6
+        ],
+        "permutaciones": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "l": "Ca8",
+        "grupos": 26,
+        "segmentos": 25,
+        "r": [
+          {
+            "G": 5,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 5
+          },
+          {
+            "G": 25,
+            "grupo": "385",
+            "n": 2,
+            "Wprevista": 25
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 3
+          },
+          {
+            "W": 7,
+            "n": 2
+          },
+          {
+            "W": 25,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            5,
+            7
+          ],
+          [
+            25,
+            25
+          ]
+        ],
+        "excluida": false,
+        "media": 0.64,
+        "distribucion": [
+          12,
+          10,
+          3
+        ],
+        "permutaciones": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "l": "Ca7",
+        "grupos": 32,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 31,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 29
+          }
+        ],
+        "m": [
+          {
+            "W": 20,
+            "n": 2
+          },
+          {
+            "W": 29,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            31,
+            29
+          ]
+        ],
+        "excluida": false,
+        "media": 0.2068965517,
+        "distribucion": [
+          23,
+          6
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Ca6",
+        "grupos": 29,
+        "segmentos": 25,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "5",
+            "n": 2,
+            "Wprevista": 1
+          },
+          {
+            "G": 9,
+            "grupo": "381",
+            "n": 3,
+            "Wprevista": 9
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          },
+          {
+            "W": 4,
+            "n": 3
+          },
+          {
+            "W": 6,
+            "n": 3
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ]
+        ],
+        "excluida": false,
+        "media": 0.4,
+        "distribucion": [
+          17,
+          6,
+          2
+        ],
+        "permutaciones": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "l": "Ca5",
+        "grupos": 35,
+        "segmentos": 32,
+        "r": [
+          {
+            "G": 8,
+            "grupo": "730",
+            "n": 2,
+            "Wprevista": 8
+          },
+          {
+            "G": 10,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 10
+          },
+          {
+            "G": 19,
+            "grupo": "385",
+            "n": 2,
+            "Wprevista": 18
+          },
+          {
+            "G": 26,
+            "grupo": "700",
+            "n": 3,
+            "Wprevista": 25
+          },
+          {
+            "G": 33,
+            "grupo": "81",
+            "n": 2,
+            "Wprevista": 31
+          }
+        ],
+        "m": [
+          {
+            "W": 9,
+            "n": 2
+          },
+          {
+            "W": 10,
+            "n": 2
+          },
+          {
+            "W": 25,
+            "n": 3
+          },
+          {
+            "W": 31,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            33,
+            31
+          ]
+        ],
+        "excluida": false,
+        "media": 1.375,
+        "distribucion": [
+          9,
+          10,
+          9,
+          0,
+          4
+        ],
+        "permutaciones": [
+          2,
+          4,
+          2,
+          2
+        ]
+      },
+      {
+        "l": "Ca4",
+        "grupos": 29,
+        "segmentos": 31,
+        "r": [
+          {
+            "G": 21,
+            "grupo": "777",
+            "n": 2,
+            "Wprevista": 23
+          },
+          {
+            "G": 26,
+            "grupo": "91",
+            "n": 2,
+            "Wprevista": 28
+          },
+          {
+            "G": 28,
+            "grupo": "730",
+            "n": 2,
+            "Wprevista": 30
+          }
+        ],
+        "m": [
+          {
+            "W": 30,
+            "n": 2
+          },
+          {
+            "W": 31,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            26,
+            30
+          ],
+          [
+            28,
+            31
+          ]
+        ],
+        "excluida": false,
+        "media": 0.5483870968,
+        "distribucion": [
+          19,
+          7,
+          5
+        ],
+        "permutaciones": [
+          2
+        ]
+      },
+      {
+        "l": "Ca3",
+        "grupos": 26,
+        "segmentos": 29,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca2",
+        "grupos": 26,
+        "segmentos": 26,
+        "r": [
+          {
+            "G": 16,
+            "grupo": "91",
+            "n": 2,
+            "Wprevista": 17
+          }
+        ],
+        "m": [
+          {
+            "W": 2,
+            "n": 2
+          },
+          {
+            "W": 15,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            16,
+            15
+          ]
+        ],
+        "excluida": false,
+        "media": 0.3846153846,
+        "distribucion": [
+          16,
+          10
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Ca1",
+        "grupos": 30,
+        "segmentos": 27,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          27
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er1",
+        "grupos": 33,
+        "segmentos": 39,
+        "r": [
+          {
+            "G": 27,
+            "grupo": "63.61",
+            "n": 2,
+            "Wprevista": 32
+          },
+          {
+            "G": 29,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 35
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          39
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er2",
+        "grupos": 41,
+        "segmentos": 46,
+        "r": [
+          {
+            "G": 37,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 42
+          }
+        ],
+        "m": [
+          {
+            "W": 36,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.1086956522,
+        "distribucion": [
+          41,
+          5
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er3",
+        "grupos": 39,
+        "segmentos": 45,
+        "r": [
+          {
+            "G": 9,
+            "grupo": "63",
+            "n": 2,
+            "Wprevista": 11
+          },
+          {
+            "G": 29,
+            "grupo": "41",
+            "n": 2,
+            "Wprevista": 34
+          },
+          {
+            "G": 35,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 41
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          45
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er4",
+        "grupos": 39,
+        "segmentos": 53,
+        "r": [
+          {
+            "G": 30,
+            "grupo": "520.44",
+            "n": 2,
+            "Wprevista": 41
+          }
+        ],
+        "m": [
+          {
+            "W": 50,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.09433962264,
+        "distribucion": [
+          48,
+          5
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er5",
+        "grupos": 42,
+        "segmentos": 51,
+        "r": [
+          {
+            "G": 16,
+            "grupo": "700",
+            "n": 2,
+            "Wprevista": 20
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          51
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er6",
+        "grupos": 38,
+        "segmentos": 49,
+        "r": [
+          {
+            "G": 30,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 39
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          49
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er7",
+        "grupos": 41,
+        "segmentos": 44,
+        "r": [
+          {
+            "G": 3,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 4
+          },
+          {
+            "G": 6,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 7
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          44
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er8",
+        "grupos": 35,
+        "segmentos": 47,
+        "r": [
+          {
+            "G": 13,
+            "grupo": "206",
+            "n": 2,
+            "Wprevista": 18
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          47
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er9",
+        "grupos": 36,
+        "segmentos": 39,
+        "r": [
+          {
+            "G": 9,
+            "grupo": "770",
+            "n": 2,
+            "Wprevista": 10
+          },
+          {
+            "G": 16,
+            "grupo": "700",
+            "n": 2,
+            "Wprevista": 18
+          }
+        ],
+        "m": [
+          {
+            "W": 15,
+            "n": 2
+          },
+          {
+            "W": 35,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.5128205128,
+        "distribucion": [
+          19,
+          20
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev1",
+        "grupos": 43,
+        "segmentos": 41,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          41
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev2",
+        "grupos": 29,
+        "segmentos": 46,
+        "r": [],
+        "m": [
+          {
+            "W": 5,
+            "n": 3
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          46
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev3",
+        "grupos": 39,
+        "segmentos": 49,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          49
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev4",
+        "grupos": 42,
+        "segmentos": 53,
+        "r": [
+          {
+            "G": 4,
+            "grupo": "430",
+            "n": 2,
+            "Wprevista": 6
+          },
+          {
+            "G": 13,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 17
+          },
+          {
+            "G": 20,
+            "grupo": "607",
+            "n": 2,
+            "Wprevista": 26
+          },
+          {
+            "G": 27,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 35
+          }
+        ],
+        "m": [
+          {
+            "W": 4,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            4,
+            4
+          ]
+        ],
+        "excluida": false,
+        "media": 0.3773584906,
+        "distribucion": [
+          33,
+          20
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Ev5",
+        "grupos": 37,
+        "segmentos": 43,
+        "r": [],
+        "m": [
+          {
+            "W": 11,
+            "n": 3
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          43
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev6",
+        "grupos": 39,
+        "segmentos": 45,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "6.1",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 23,
+            "grupo": "4.4",
+            "n": 2,
+            "Wprevista": 27
+          },
+          {
+            "G": 38,
+            "grupo": "20",
+            "n": 2,
+            "Wprevista": 44
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          45
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev7",
+        "grupos": 43,
+        "segmentos": 45,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 3,
+            "grupo": "79.10",
+            "n": 2,
+            "Wprevista": 4
+          }
+        ],
+        "m": [
+          {
+            "W": 33,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.1333333333,
+        "distribucion": [
+          39,
+          6
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev8",
+        "grupos": 41,
+        "segmentos": 42,
+        "r": [
+          {
+            "G": 30,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 31
+          },
+          {
+            "G": 34,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 35
+          }
+        ],
+        "m": [
+          {
+            "W": 32,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            30,
+            32
+          ]
+        ],
+        "excluida": false,
+        "media": 0.2142857143,
+        "distribucion": [
+          33,
+          9
+        ],
+        "permutaciones": [
+          1
+        ]
+      }
+    ],
+    "sensibilidad": {
+      "radio1": {
+        "total": {
+          "lineas": 81,
+          "conNumeral": 36,
+          "menciones": 66,
+          "tres": 8,
+          "rachas": 108,
+          "aciertos": 16,
+          "giros": {
+            "media": 6.432026453,
+            "p": 0.0003602724438,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2",
+              "Er2",
+              "Er4",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 12.83333333,
+            "p": 0.01851851852,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "C": {
+          "lineas": 26,
+          "conNumeral": 15,
+          "menciones": 32,
+          "tres": 5,
+          "rachas": 31,
+          "aciertos": 13,
+          "giros": {
+            "media": 3.753221965,
+            "p": 0.00002323878812,
+            "lineasVariables": [
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 9.833333333,
+            "p": 0.01851851852,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "externas": {
+          "lineas": 55,
+          "conNumeral": 21,
+          "menciones": 34,
+          "tres": 3,
+          "rachas": 77,
+          "aciertos": 3,
+          "giros": {
+            "media": 2.678804487,
+            "p": 0.5179430452,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Er2",
+              "Er4",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 3,
+            "p": 1,
+            "lineasVariables": []
+          }
+        },
+        "sinLunar": {
+          "lineas": 23,
+          "conNumeral": 12,
+          "menciones": 24,
+          "tres": 2,
+          "rachas": 26,
+          "aciertos": 10,
+          "giros": {
+            "media": 2.935290931,
+            "p": 0.0003958771599,
+            "lineasVariables": [
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 7.833333333,
+            "p": 0.08333333333,
+            "lineasVariables": [
+              "Ca9",
+              "Ca5"
+            ]
+          }
+        },
+        "diferencia": {
+          "fraccionC": 0.40625,
+          "fraccionExterna": 0.08823529412,
+          "p": 0.0000809290553
+        }
+      },
+      "radio3": {
+        "total": {
+          "lineas": 81,
+          "conNumeral": 36,
+          "menciones": 66,
+          "tres": 8,
+          "rachas": 108,
+          "aciertos": 26,
+          "giros": {
+            "media": 12.72617157,
+            "p": 0.000008940272414,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2",
+              "Er2",
+              "Er4",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 22,
+            "p": 0.009259259259,
+            "lineasVariables": [
+              "Bv6",
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "C": {
+          "lineas": 26,
+          "conNumeral": 15,
+          "menciones": 32,
+          "tres": 5,
+          "rachas": 31,
+          "aciertos": 17,
+          "giros": {
+            "media": 7.369178733,
+            "p": 0.00002906834956,
+            "lineasVariables": [
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 13.5,
+            "p": 0.01851851852,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "externas": {
+          "lineas": 55,
+          "conNumeral": 21,
+          "menciones": 34,
+          "tres": 3,
+          "rachas": 77,
+          "aciertos": 9,
+          "giros": {
+            "media": 5.356992834,
+            "p": 0.0428618654,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Er2",
+              "Er4",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 8.5,
+            "p": 0.5,
+            "lineasVariables": [
+              "Bv6"
+            ]
+          }
+        },
+        "sinLunar": {
+          "lineas": 23,
+          "conNumeral": 12,
+          "menciones": 24,
+          "tres": 2,
+          "rachas": 26,
+          "aciertos": 12,
+          "giros": {
+            "media": 5.693316664,
+            "p": 0.001916065394,
+            "lineasVariables": [
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 9.833333333,
+            "p": 0.08333333333,
+            "lineasVariables": [
+              "Ca9",
+              "Ca5"
+            ]
+          }
+        },
+        "diferencia": {
+          "fraccionC": 0.53125,
+          "fraccionExterna": 0.2647058824,
+          "p": 0.01220592149
+        }
+      },
+      "separadas": {
+        "total": {
+          "lineas": 81,
+          "conNumeral": 41,
+          "menciones": 73,
+          "tres": 10,
+          "rachas": 108,
+          "aciertos": 22,
+          "giros": {
+            "media": 9.862534805,
+            "p": 0.00005006437627,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa1",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2",
+              "Er2",
+              "Er4",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 18.5,
+            "p": 0.009259259259,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "C": {
+          "lineas": 26,
+          "conNumeral": 15,
+          "menciones": 33,
+          "tres": 6,
+          "rachas": 31,
+          "aciertos": 16,
+          "giros": {
+            "media": 5.631919952,
+            "p": 0.00001047913675,
+            "lineasVariables": [
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 12.5,
+            "p": 0.009259259259,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "externas": {
+          "lineas": 55,
+          "conNumeral": 26,
+          "menciones": 40,
+          "tres": 4,
+          "rachas": 77,
+          "aciertos": 6,
+          "giros": {
+            "media": 4.230614853,
+            "p": 0.2231394513,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa1",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Er2",
+              "Er4",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 6,
+            "p": 1,
+            "lineasVariables": []
+          }
+        },
+        "sinLunar": {
+          "lineas": 23,
+          "conNumeral": 12,
+          "menciones": 25,
+          "tres": 3,
+          "rachas": 26,
+          "aciertos": 12,
+          "giros": {
+            "media": 4.3850234,
+            "p": 0.0002464629669,
+            "lineasVariables": [
+              "Cb1",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 9.833333333,
+            "p": 0.08333333333,
+            "lineasVariables": [
+              "Ca9",
+              "Ca5"
+            ]
+          }
+        },
+        "diferencia": {
+          "fraccionC": 0.4848484848,
+          "fraccionExterna": 0.15,
+          "p": 0.0005747708813
+        }
+      },
+      "sin002ni040": {
+        "total": {
+          "lineas": 81,
+          "conNumeral": 36,
+          "menciones": 66,
+          "tres": 8,
+          "rachas": 92,
+          "aciertos": 17,
+          "giros": {
+            "media": 8.022409319,
+            "p": 0.0009143195326,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Cb1",
+              "Cb8",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2",
+              "Er4",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 14.5,
+            "p": 0.05555555556,
+            "lineasVariables": [
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "C": {
+          "lineas": 26,
+          "conNumeral": 15,
+          "menciones": 32,
+          "tres": 5,
+          "rachas": 24,
+          "aciertos": 11,
+          "giros": {
+            "media": 4.152857746,
+            "p": 0.001279553991,
+            "lineasVariables": [
+              "Cb1",
+              "Cb8",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 8.5,
+            "p": 0.05555555556,
+            "lineasVariables": [
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "externas": {
+          "lineas": 55,
+          "conNumeral": 21,
+          "menciones": 34,
+          "tres": 3,
+          "rachas": 68,
+          "aciertos": 6,
+          "giros": {
+            "media": 3.869551573,
+            "p": 0.1568229904,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Er4",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 6,
+            "p": 1,
+            "lineasVariables": []
+          }
+        },
+        "sinLunar": {
+          "lineas": 23,
+          "conNumeral": 12,
+          "menciones": 24,
+          "tres": 2,
+          "rachas": 21,
+          "aciertos": 9,
+          "giros": {
+            "media": 3.512857746,
+            "p": 0.005028294452,
+            "lineasVariables": [
+              "Cb1",
+              "Cb8",
+              "Ca13",
+              "Ca9",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 7.5,
+            "p": 0.25,
+            "lineasVariables": [
+              "Ca5"
+            ]
+          }
+        },
+        "diferencia": {
+          "fraccionC": 0.34375,
+          "fraccionExterna": 0.1764705882,
+          "p": 0.02182841576
+        }
+      }
+    }
+  },
+  {
+    "edicion": "D2",
+    "principal": {
+      "total": {
+        "lineas": 81,
+        "conNumeral": 36,
+        "menciones": 66,
+        "tres": 8,
+        "rachas": 103,
+        "aciertos": 23,
+        "giros": {
+          "media": 9.688445168,
+          "p": 0.000009876025767,
+          "lineasVariables": [
+            "Bv6",
+            "Bv11",
+            "Ab2",
+            "Ab3",
+            "Ab5",
+            "Ab7",
+            "Aa3",
+            "Aa5",
+            "Aa6",
+            "Cb4",
+            "Cb8",
+            "Cb13",
+            "Ca13",
+            "Ca9",
+            "Ca8",
+            "Ca7",
+            "Ca6",
+            "Ca5",
+            "Ca4",
+            "Ca2",
+            "Er2",
+            "Er9",
+            "Ev4",
+            "Ev7",
+            "Ev8"
+          ]
+        },
+        "permutacion": {
+          "media": 18.5,
+          "p": 0.009259259259,
+          "lineasVariables": [
+            "Ca9",
+            "Ca8",
+            "Ca6",
+            "Ca5"
+          ]
+        }
+      },
+      "C": {
+        "lineas": 26,
+        "conNumeral": 15,
+        "menciones": 32,
+        "tres": 5,
+        "rachas": 30,
+        "aciertos": 17,
+        "giros": {
+          "media": 5.619506159,
+          "p": 0.000002084962552,
+          "lineasVariables": [
+            "Cb4",
+            "Cb8",
+            "Cb13",
+            "Ca13",
+            "Ca9",
+            "Ca8",
+            "Ca7",
+            "Ca6",
+            "Ca5",
+            "Ca4",
+            "Ca2"
+          ]
+        },
+        "permutacion": {
+          "media": 12.5,
+          "p": 0.009259259259,
+          "lineasVariables": [
+            "Ca9",
+            "Ca8",
+            "Ca6",
+            "Ca5"
+          ]
+        }
+      },
+      "externas": {
+        "lineas": 55,
+        "conNumeral": 21,
+        "menciones": 34,
+        "tres": 3,
+        "rachas": 73,
+        "aciertos": 6,
+        "giros": {
+          "media": 4.068939009,
+          "p": 0.191441393,
+          "lineasVariables": [
+            "Bv6",
+            "Bv11",
+            "Ab2",
+            "Ab3",
+            "Ab5",
+            "Ab7",
+            "Aa3",
+            "Aa5",
+            "Aa6",
+            "Er2",
+            "Er9",
+            "Ev4",
+            "Ev7",
+            "Ev8"
+          ]
+        },
+        "permutacion": {
+          "media": 6,
+          "p": 1,
+          "lineasVariables": []
+        }
+      },
+      "sinLunar": {
+        "lineas": 23,
+        "conNumeral": 12,
+        "menciones": 24,
+        "tres": 2,
+        "rachas": 24,
+        "aciertos": 11,
+        "giros": {
+          "media": 4.212609607,
+          "p": 0.0009258009996,
+          "lineasVariables": [
+            "Cb4",
+            "Cb8",
+            "Cb13",
+            "Ca13",
+            "Ca9",
+            "Ca5",
+            "Ca4",
+            "Ca2"
+          ]
+        },
+        "permutacion": {
+          "media": 8.833333333,
+          "p": 0.08333333333,
+          "lineasVariables": [
+            "Ca9",
+            "Ca5"
+          ]
+        }
+      },
+      "diferencia": {
+        "fraccionC": 0.53125,
+        "fraccionExterna": 0.1764705882,
+        "p": 0.0002429047552
+      }
+    },
+    "subgrupos": {
+      "Ca": {
+        "lineas": 12,
+        "conNumeral": 8,
+        "menciones": 21,
+        "tres": 5,
+        "rachas": 19,
+        "aciertos": 15,
+        "giros": {
+          "media": 4.985802043,
+          "p": 0.00001053395806,
+          "lineasVariables": [
+            "Ca13",
+            "Ca9",
+            "Ca8",
+            "Ca7",
+            "Ca6",
+            "Ca5",
+            "Ca4",
+            "Ca2"
+          ]
+        },
+        "permutacion": {
+          "media": 10.5,
+          "p": 0.009259259259,
+          "lineasVariables": [
+            "Ca9",
+            "Ca8",
+            "Ca6",
+            "Ca5"
+          ]
+        }
+      },
+      "Cb": {
+        "lineas": 14,
+        "conNumeral": 7,
+        "menciones": 11,
+        "tres": 0,
+        "rachas": 11,
+        "aciertos": 2,
+        "giros": {
+          "media": 0.6337041157,
+          "p": 0.1112347052,
+          "lineasVariables": [
+            "Cb4",
+            "Cb8",
+            "Cb13"
+          ]
+        },
+        "permutacion": {
+          "media": 2,
+          "p": 1,
+          "lineasVariables": []
+        }
+      },
+      "A": {
+        "lineas": 16,
+        "conNumeral": 9,
+        "menciones": 19,
+        "tres": 0,
+        "rachas": 37,
+        "aciertos": 3,
+        "giros": {
+          "media": 1.803463824,
+          "p": 0.2499845974,
+          "lineasVariables": [
+            "Ab2",
+            "Ab3",
+            "Ab5",
+            "Ab7",
+            "Aa3",
+            "Aa5",
+            "Aa6"
+          ]
+        },
+        "permutacion": {
+          "media": 3,
+          "p": 1,
+          "lineasVariables": []
+        }
+      },
+      "B": {
+        "lineas": 22,
+        "conNumeral": 4,
+        "menciones": 6,
+        "tres": 1,
+        "rachas": 16,
+        "aciertos": 1,
+        "giros": {
+          "media": 0.9189814815,
+          "p": 0.65625,
+          "lineasVariables": [
+            "Bv6",
+            "Bv11"
+          ]
+        },
+        "permutacion": {
+          "media": 1,
+          "p": 1,
+          "lineasVariables": []
+        }
+      },
+      "E": {
+        "lineas": 17,
+        "conNumeral": 8,
+        "menciones": 9,
+        "tres": 2,
+        "rachas": 20,
+        "aciertos": 2,
+        "giros": {
+          "media": 1.346493703,
+          "p": 0.409529569,
+          "lineasVariables": [
+            "Er2",
+            "Er9",
+            "Ev4",
+            "Ev7",
+            "Ev8"
+          ]
+        },
+        "permutacion": {
+          "media": 2,
+          "p": 1,
+          "lineasVariables": []
+        }
+      }
+    },
+    "detalle": [
+      {
+        "l": "Br1",
+        "grupos": 48,
+        "segmentos": 46,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          46
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br2",
+        "grupos": 41,
+        "segmentos": 46,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          46
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br3",
+        "grupos": 39,
+        "segmentos": 41,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          41
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br4",
+        "grupos": 44,
+        "segmentos": 37,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          37
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br5",
+        "grupos": 44,
+        "segmentos": 33,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          33
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br6",
+        "grupos": 47,
+        "segmentos": 60,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          60
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br7",
+        "grupos": 43,
+        "segmentos": 48,
+        "r": [
+          {
+            "G": 4,
+            "grupo": "22.711",
+            "n": 2,
+            "Wprevista": 5
+          },
+          {
+            "G": 24,
+            "grupo": "4",
+            "n": 2,
+            "Wprevista": 27
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          48
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br8",
+        "grupos": 46,
+        "segmentos": 49,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          49
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br9",
+        "grupos": 49,
+        "segmentos": 56,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          56
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Br10",
+        "grupos": 32,
+        "segmentos": 36,
+        "r": [
+          {
+            "G": 17,
+            "grupo": "430.76",
+            "n": 3,
+            "Wprevista": 20
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          36
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv1",
+        "grupos": 31,
+        "segmentos": 35,
+        "r": [
+          {
+            "G": 12,
+            "grupo": "200",
+            "n": 2,
+            "Wprevista": 14
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          35
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv2",
+        "grupos": 49,
+        "segmentos": 59,
+        "r": [
+          {
+            "G": 6,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 8
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          59
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv3",
+        "grupos": 42,
+        "segmentos": 51,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          51
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv4",
+        "grupos": 42,
+        "segmentos": 56,
+        "r": [
+          {
+            "G": 4,
+            "grupo": "5.3",
+            "n": 2,
+            "Wprevista": 6
+          },
+          {
+            "G": 7,
+            "grupo": "59.450",
+            "n": 2,
+            "Wprevista": 10
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          56
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv5",
+        "grupos": 40,
+        "segmentos": 50,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          50
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv6",
+        "grupos": 41,
+        "segmentos": 48,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 12,
+            "grupo": "95",
+            "n": 2,
+            "Wprevista": 15
+          },
+          {
+            "G": 31,
+            "grupo": "92",
+            "n": 2,
+            "Wprevista": 37
+          },
+          {
+            "G": 34,
+            "grupo": "600.32",
+            "n": 2,
+            "Wprevista": 40
+          },
+          {
+            "G": 37,
+            "grupo": "326",
+            "n": 2,
+            "Wprevista": 44
+          }
+        ],
+        "m": [
+          {
+            "W": 18,
+            "n": 2
+          },
+          {
+            "W": 30,
+            "n": 3
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.4375,
+        "distribucion": [
+          27,
+          21
+        ],
+        "permutaciones": [
+          0,
+          0
+        ]
+      },
+      {
+        "l": "Bv7",
+        "grupos": 41,
+        "segmentos": 55,
+        "r": [
+          {
+            "G": 8,
+            "grupo": "326",
+            "n": 2,
+            "Wprevista": 11
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          55
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv8",
+        "grupos": 42,
+        "segmentos": 62,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          62
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv9",
+        "grupos": 51,
+        "segmentos": 63,
+        "r": [],
+        "m": [
+          {
+            "W": 63,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          63
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv10",
+        "grupos": 42,
+        "segmentos": 45,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          45
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Bv11",
+        "grupos": 44,
+        "segmentos": 54,
+        "r": [
+          {
+            "G": 26,
+            "grupo": "326",
+            "n": 2,
+            "Wprevista": 32
+          },
+          {
+            "G": 28,
+            "grupo": "755",
+            "n": 2,
+            "Wprevista": 35
+          },
+          {
+            "G": 32,
+            "grupo": "79.275",
+            "n": 2,
+            "Wprevista": 40
+          }
+        ],
+        "m": [
+          {
+            "W": 24,
+            "n": 2
+          },
+          {
+            "W": 32,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            26,
+            32
+          ]
+        ],
+        "excluida": false,
+        "media": 0.4814814815,
+        "distribucion": [
+          33,
+          16,
+          5
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Bv12",
+        "grupos": 46,
+        "segmentos": 63,
+        "r": [],
+        "m": [
+          {
+            "W": 33,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          63
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab1",
+        "grupos": 82,
+        "segmentos": 82,
+        "r": [
+          {
+            "G": 47,
+            "grupo": "741",
+            "n": 2,
+            "Wprevista": 48
+          },
+          {
+            "G": 64,
+            "grupo": "660",
+            "n": 2,
+            "Wprevista": 65
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          82
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab2",
+        "grupos": 87,
+        "segmentos": 92,
+        "r": [
+          {
+            "G": 80,
+            "grupo": "1.74",
+            "n": 2,
+            "Wprevista": 85
+          }
+        ],
+        "m": [
+          {
+            "W": 38,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.05434782609,
+        "distribucion": [
+          87,
+          5
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab3",
+        "grupos": 80,
+        "segmentos": 104,
+        "r": [
+          {
+            "G": 27,
+            "grupo": "605.3",
+            "n": 2,
+            "Wprevista": 36
+          },
+          {
+            "G": 66,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 86
+          }
+        ],
+        "m": [
+          {
+            "W": 103,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.09615384615,
+        "distribucion": [
+          94,
+          10
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab4",
+        "grupos": 82,
+        "segmentos": 99,
+        "r": [
+          {
+            "G": 4,
+            "grupo": "91",
+            "n": 2,
+            "Wprevista": 5
+          },
+          {
+            "G": 46,
+            "grupo": "600.65",
+            "n": 2,
+            "Wprevista": 56
+          },
+          {
+            "G": 75,
+            "grupo": "736.3",
+            "n": 2,
+            "Wprevista": 91
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          99
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab5",
+        "grupos": 81,
+        "segmentos": 101,
+        "r": [
+          {
+            "G": 19,
+            "grupo": "60.95.3",
+            "n": 2,
+            "Wprevista": 24
+          },
+          {
+            "G": 67,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 84
+          }
+        ],
+        "m": [
+          {
+            "W": 15,
+            "n": 2
+          },
+          {
+            "W": 90,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.198019802,
+        "distribucion": [
+          81,
+          20
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab6",
+        "grupos": 93,
+        "segmentos": 116,
+        "r": [
+          {
+            "G": 16,
+            "grupo": "42.741",
+            "n": 2,
+            "Wprevista": 20
+          },
+          {
+            "G": 61,
+            "grupo": "70.52",
+            "n": 2,
+            "Wprevista": 77
+          },
+          {
+            "G": 92,
+            "grupo": "50",
+            "n": 2,
+            "Wprevista": 115
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          116
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ab7",
+        "grupos": 84,
+        "segmentos": 95,
+        "r": [
+          {
+            "G": 48,
+            "grupo": "742",
+            "n": 2,
+            "Wprevista": 55
+          },
+          {
+            "G": 55,
+            "grupo": "1.58",
+            "n": 2,
+            "Wprevista": 63
+          }
+        ],
+        "m": [
+          {
+            "W": 30,
+            "n": 2
+          },
+          {
+            "W": 32,
+            "n": 2
+          },
+          {
+            "W": 57,
+            "n": 2
+          },
+          {
+            "W": 59,
+            "n": 2
+          },
+          {
+            "W": 68,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            48,
+            57
+          ]
+        ],
+        "excluida": false,
+        "media": 0.4,
+        "distribucion": [
+          61,
+          30,
+          4
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Ab8",
+        "grupos": 83,
+        "segmentos": 93,
+        "r": [],
+        "m": [
+          {
+            "W": 93,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          93
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa1",
+        "grupos": 90,
+        "segmentos": 101,
+        "r": [
+          {
+            "G": 3,
+            "grupo": "320.9",
+            "n": 2,
+            "Wprevista": 4
+          },
+          {
+            "G": 37,
+            "grupo": "65.3",
+            "n": 2,
+            "Wprevista": 42
+          },
+          {
+            "G": 49,
+            "grupo": "4",
+            "n": 3,
+            "Wprevista": 56
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          101
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa2",
+        "grupos": 87,
+        "segmentos": 90,
+        "r": [],
+        "m": [
+          {
+            "W": 3,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          90
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa3",
+        "grupos": 76,
+        "segmentos": 83,
+        "r": [
+          {
+            "G": 30,
+            "grupo": "300.7",
+            "n": 2,
+            "Wprevista": 33
+          },
+          {
+            "G": 61,
+            "grupo": "605",
+            "n": 2,
+            "Wprevista": 67
+          }
+        ],
+        "m": [
+          {
+            "W": 12,
+            "n": 2
+          },
+          {
+            "W": 70,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.2409638554,
+        "distribucion": [
+          63,
+          20
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa4",
+        "grupos": 83,
+        "segmentos": 94,
+        "r": [
+          {
+            "G": 21,
+            "grupo": "579",
+            "n": 2,
+            "Wprevista": 24
+          },
+          {
+            "G": 23,
+            "grupo": "583",
+            "n": 2,
+            "Wprevista": 27
+          },
+          {
+            "G": 76,
+            "grupo": "31",
+            "n": 2,
+            "Wprevista": 87
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          94
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa5",
+        "grupos": 82,
+        "segmentos": 93,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "745",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 31,
+            "grupo": "1.58",
+            "n": 3,
+            "Wprevista": 36
+          },
+          {
+            "G": 52,
+            "grupo": "20",
+            "n": 2,
+            "Wprevista": 59
+          },
+          {
+            "G": 61,
+            "grupo": "254",
+            "n": 2,
+            "Wprevista": 70
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          },
+          {
+            "W": 91,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ]
+        ],
+        "excluida": false,
+        "media": 0.247311828,
+        "distribucion": [
+          70,
+          23
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Aa6",
+        "grupos": 87,
+        "segmentos": 90,
+        "r": [
+          {
+            "G": 5,
+            "grupo": "420",
+            "n": 2,
+            "Wprevista": 6
+          },
+          {
+            "G": 41,
+            "grupo": "387",
+            "n": 2,
+            "Wprevista": 43
+          },
+          {
+            "G": 78,
+            "grupo": "70",
+            "n": 2,
+            "Wprevista": 81
+          }
+        ],
+        "m": [
+          {
+            "W": 8,
+            "n": 2
+          },
+          {
+            "W": 29,
+            "n": 2
+          },
+          {
+            "W": 31,
+            "n": 2
+          },
+          {
+            "W": 38,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            5,
+            8
+          ]
+        ],
+        "excluida": false,
+        "media": 0.5666666667,
+        "distribucion": [
+          39,
+          51
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Aa7",
+        "grupos": 90,
+        "segmentos": 112,
+        "r": [
+          {
+            "G": 10,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 13
+          },
+          {
+            "G": 17,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 22
+          },
+          {
+            "G": 35,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 44
+          },
+          {
+            "G": 47,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 59
+          },
+          {
+            "G": 57,
+            "grupo": "20",
+            "n": 2,
+            "Wprevista": 71
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          112
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Aa8",
+        "grupos": 86,
+        "segmentos": 107,
+        "r": [
+          {
+            "G": 28,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 35
+          },
+          {
+            "G": 49,
+            "grupo": "2.254",
+            "n": 2,
+            "Wprevista": 61
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          107
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb1",
+        "grupos": 28,
+        "segmentos": 29,
+        "r": [],
+        "m": [
+          {
+            "W": 16,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb2",
+        "grupos": 27,
+        "segmentos": 34,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          34
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb3",
+        "grupos": 24,
+        "segmentos": 33,
+        "r": [
+          {
+            "G": 19,
+            "grupo": "1.62",
+            "n": 2,
+            "Wprevista": 27
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          33
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb4",
+        "grupos": 28,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 8,
+            "grupo": "605.700",
+            "n": 3,
+            "Wprevista": 9
+          },
+          {
+            "G": 22,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 23
+          }
+        ],
+        "m": [
+          {
+            "W": 23,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            22,
+            23
+          ]
+        ],
+        "excluida": false,
+        "media": 0.1724137931,
+        "distribucion": [
+          24,
+          5
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Cb5",
+        "grupos": 22,
+        "segmentos": 24,
+        "r": [],
+        "m": [
+          {
+            "W": 9,
+            "n": 2
+          },
+          {
+            "W": 11,
+            "n": 2
+          },
+          {
+            "W": 22,
+            "n": 2
+          },
+          {
+            "W": 24,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          24
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb6",
+        "grupos": 31,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 3,
+            "grupo": "360",
+            "n": 2,
+            "Wprevista": 3
+          },
+          {
+            "G": 14,
+            "grupo": "281",
+            "n": 2,
+            "Wprevista": 14
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb7",
+        "grupos": 28,
+        "segmentos": 31,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          31
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb8",
+        "grupos": 30,
+        "segmentos": 30,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "8",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 9,
+            "grupo": "4.3",
+            "n": 2,
+            "Wprevista": 10
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ]
+        ],
+        "excluida": false,
+        "media": 0.3,
+        "distribucion": [
+          21,
+          9
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Cb9",
+        "grupos": 31,
+        "segmentos": 33,
+        "r": [],
+        "m": [
+          {
+            "W": 32,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          33
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb10",
+        "grupos": 22,
+        "segmentos": 30,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          30
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb11",
+        "grupos": 28,
+        "segmentos": 30,
+        "r": [
+          {
+            "G": 7,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 8
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          30
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb12",
+        "grupos": 25,
+        "segmentos": 27,
+        "r": [
+          {
+            "G": 19,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 21
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          27
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb13",
+        "grupos": 32,
+        "segmentos": 31,
+        "r": [
+          {
+            "G": 16,
+            "grupo": "40",
+            "n": 3,
+            "Wprevista": 16
+          },
+          {
+            "G": 28,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 28
+          }
+        ],
+        "m": [
+          {
+            "W": 16,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.1612903226,
+        "distribucion": [
+          26,
+          5
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Cb14",
+        "grupos": 19,
+        "segmentos": 21,
+        "r": [],
+        "m": [
+          {
+            "W": 2,
+            "n": 2
+          },
+          {
+            "W": 16,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          21
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca14",
+        "grupos": 29,
+        "segmentos": 29,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca13",
+        "grupos": 20,
+        "segmentos": 23,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "49.6",
+            "n": 2,
+            "Wprevista": 2
+          }
+        ],
+        "m": [
+          {
+            "W": 13,
+            "n": 2
+          },
+          {
+            "W": 21,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.347826087,
+        "distribucion": [
+          15,
+          8
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca12",
+        "grupos": 27,
+        "segmentos": 29,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca11",
+        "grupos": 33,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 1
+          },
+          {
+            "G": 10,
+            "grupo": "2",
+            "n": 3,
+            "Wprevista": 10
+          },
+          {
+            "G": 24,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 22
+          },
+          {
+            "G": 28,
+            "grupo": "2",
+            "n": 3,
+            "Wprevista": 26
+          }
+        ],
+        "m": [
+          {
+            "W": 10,
+            "n": 3
+          },
+          {
+            "W": 22,
+            "n": 2
+          },
+          {
+            "W": 25,
+            "n": 3
+          }
+        ],
+        "pares": [
+          [
+            10,
+            10
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            28,
+            25
+          ]
+        ],
+        "excluida": true,
+        "media": 0.9655172414,
+        "distribucion": [
+          13,
+          8,
+          4,
+          4
+        ],
+        "permutaciones": [
+          1,
+          3,
+          1
+        ]
+      },
+      {
+        "l": "Ca10",
+        "grupos": 29,
+        "segmentos": 31,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 13,
+            "grupo": "72.2",
+            "n": 2,
+            "Wprevista": 14
+          },
+          {
+            "G": 20,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 22
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          },
+          {
+            "W": 23,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ],
+          [
+            20,
+            23
+          ]
+        ],
+        "excluida": true,
+        "media": 0.9032258065,
+        "distribucion": [
+          11,
+          12,
+          8
+        ],
+        "permutaciones": [
+          2
+        ]
+      },
+      {
+        "l": "Ca9",
+        "grupos": 27,
+        "segmentos": 26,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 1
+          },
+          {
+            "G": 5,
+            "grupo": "670",
+            "n": 2,
+            "Wprevista": 5
+          },
+          {
+            "G": 18,
+            "grupo": "2",
+            "n": 2,
+            "Wprevista": 18
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          },
+          {
+            "W": 17,
+            "n": 2
+          },
+          {
+            "W": 26,
+            "n": 3
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ],
+          [
+            18,
+            17
+          ]
+        ],
+        "excluida": false,
+        "media": 0.9230769231,
+        "distribucion": [
+          8,
+          12,
+          6
+        ],
+        "permutaciones": [
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "l": "Ca8",
+        "grupos": 30,
+        "segmentos": 25,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "40",
+            "n": 3,
+            "Wprevista": 2
+          },
+          {
+            "G": 9,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 8
+          },
+          {
+            "G": 29,
+            "grupo": "385",
+            "n": 2,
+            "Wprevista": 25
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 3
+          },
+          {
+            "W": 7,
+            "n": 2
+          },
+          {
+            "W": 25,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            29,
+            25
+          ]
+        ],
+        "excluida": false,
+        "media": 0.8,
+        "distribucion": [
+          11,
+          9,
+          4,
+          1
+        ],
+        "permutaciones": [
+          1,
+          1,
+          3
+        ]
+      },
+      {
+        "l": "Ca7",
+        "grupos": 33,
+        "segmentos": 29,
+        "r": [
+          {
+            "G": 32,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 29
+          }
+        ],
+        "m": [
+          {
+            "W": 20,
+            "n": 2
+          },
+          {
+            "W": 29,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            32,
+            29
+          ]
+        ],
+        "excluida": false,
+        "media": 0.2068965517,
+        "distribucion": [
+          23,
+          6
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Ca6",
+        "grupos": 30,
+        "segmentos": 25,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "5",
+            "n": 2,
+            "Wprevista": 1
+          },
+          {
+            "G": 8,
+            "grupo": "381",
+            "n": 3,
+            "Wprevista": 8
+          }
+        ],
+        "m": [
+          {
+            "W": 1,
+            "n": 2
+          },
+          {
+            "W": 4,
+            "n": 3
+          },
+          {
+            "W": 6,
+            "n": 3
+          }
+        ],
+        "pares": [
+          [
+            1,
+            1
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "excluida": false,
+        "media": 0.4,
+        "distribucion": [
+          18,
+          4,
+          3
+        ],
+        "permutaciones": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "l": "Ca5",
+        "grupos": 35,
+        "segmentos": 32,
+        "r": [
+          {
+            "G": 8,
+            "grupo": "730",
+            "n": 2,
+            "Wprevista": 8
+          },
+          {
+            "G": 10,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 10
+          },
+          {
+            "G": 19,
+            "grupo": "385",
+            "n": 2,
+            "Wprevista": 18
+          },
+          {
+            "G": 26,
+            "grupo": "700",
+            "n": 3,
+            "Wprevista": 25
+          },
+          {
+            "G": 33,
+            "grupo": "81",
+            "n": 2,
+            "Wprevista": 31
+          }
+        ],
+        "m": [
+          {
+            "W": 9,
+            "n": 2
+          },
+          {
+            "W": 10,
+            "n": 2
+          },
+          {
+            "W": 25,
+            "n": 3
+          },
+          {
+            "W": 31,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            33,
+            31
+          ]
+        ],
+        "excluida": false,
+        "media": 1.375,
+        "distribucion": [
+          9,
+          10,
+          9,
+          0,
+          4
+        ],
+        "permutaciones": [
+          2,
+          4,
+          2,
+          2
+        ]
+      },
+      {
+        "l": "Ca4",
+        "grupos": 29,
+        "segmentos": 31,
+        "r": [
+          {
+            "G": 21,
+            "grupo": "777",
+            "n": 2,
+            "Wprevista": 23
+          },
+          {
+            "G": 26,
+            "grupo": "91",
+            "n": 2,
+            "Wprevista": 28
+          },
+          {
+            "G": 28,
+            "grupo": "730",
+            "n": 2,
+            "Wprevista": 30
+          }
+        ],
+        "m": [
+          {
+            "W": 30,
+            "n": 2
+          },
+          {
+            "W": 31,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            26,
+            30
+          ],
+          [
+            28,
+            31
+          ]
+        ],
+        "excluida": false,
+        "media": 0.5483870968,
+        "distribucion": [
+          19,
+          7,
+          5
+        ],
+        "permutaciones": [
+          2
+        ]
+      },
+      {
+        "l": "Ca3",
+        "grupos": 29,
+        "segmentos": 29,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          29
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ca2",
+        "grupos": 27,
+        "segmentos": 26,
+        "r": [
+          {
+            "G": 17,
+            "grupo": "91",
+            "n": 2,
+            "Wprevista": 17
+          }
+        ],
+        "m": [
+          {
+            "W": 2,
+            "n": 2
+          },
+          {
+            "W": 15,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            17,
+            15
+          ]
+        ],
+        "excluida": false,
+        "media": 0.3846153846,
+        "distribucion": [
+          16,
+          10
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Ca1",
+        "grupos": 27,
+        "segmentos": 27,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          27
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er1",
+        "grupos": 32,
+        "segmentos": 39,
+        "r": [
+          {
+            "G": 28,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 35
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          39
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er2",
+        "grupos": 41,
+        "segmentos": 46,
+        "r": [
+          {
+            "G": 37,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 42
+          }
+        ],
+        "m": [
+          {
+            "W": 36,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.1086956522,
+        "distribucion": [
+          41,
+          5
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er3",
+        "grupos": 37,
+        "segmentos": 45,
+        "r": [
+          {
+            "G": 7,
+            "grupo": "63",
+            "n": 2,
+            "Wprevista": 9
+          },
+          {
+            "G": 27,
+            "grupo": "41",
+            "n": 2,
+            "Wprevista": 33
+          },
+          {
+            "G": 33,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 41
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          45
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er4",
+        "grupos": 39,
+        "segmentos": 53,
+        "r": [],
+        "m": [
+          {
+            "W": 50,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          53
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er5",
+        "grupos": 42,
+        "segmentos": 51,
+        "r": [
+          {
+            "G": 16,
+            "grupo": "700",
+            "n": 2,
+            "Wprevista": 20
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          51
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er6",
+        "grupos": 39,
+        "segmentos": 49,
+        "r": [
+          {
+            "G": 31,
+            "grupo": "40",
+            "n": 2,
+            "Wprevista": 39
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          49
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er7",
+        "grupos": 39,
+        "segmentos": 44,
+        "r": [
+          {
+            "G": 2,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 3
+          },
+          {
+            "G": 5,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 6
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          44
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er8",
+        "grupos": 34,
+        "segmentos": 47,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          47
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Er9",
+        "grupos": 35,
+        "segmentos": 39,
+        "r": [
+          {
+            "G": 9,
+            "grupo": "770",
+            "n": 2,
+            "Wprevista": 11
+          },
+          {
+            "G": 16,
+            "grupo": "700",
+            "n": 2,
+            "Wprevista": 18
+          }
+        ],
+        "m": [
+          {
+            "W": 15,
+            "n": 2
+          },
+          {
+            "W": 35,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.5128205128,
+        "distribucion": [
+          19,
+          20
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev1",
+        "grupos": 40,
+        "segmentos": 41,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          41
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev2",
+        "grupos": 28,
+        "segmentos": 46,
+        "r": [],
+        "m": [
+          {
+            "W": 5,
+            "n": 3
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          46
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev3",
+        "grupos": 40,
+        "segmentos": 49,
+        "r": [],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          49
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev4",
+        "grupos": 43,
+        "segmentos": 53,
+        "r": [
+          {
+            "G": 4,
+            "grupo": "430",
+            "n": 2,
+            "Wprevista": 5
+          },
+          {
+            "G": 13,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 17
+          },
+          {
+            "G": 21,
+            "grupo": "607",
+            "n": 2,
+            "Wprevista": 26
+          },
+          {
+            "G": 28,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 35
+          }
+        ],
+        "m": [
+          {
+            "W": 4,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            4,
+            4
+          ]
+        ],
+        "excluida": false,
+        "media": 0.3773584906,
+        "distribucion": [
+          33,
+          20
+        ],
+        "permutaciones": [
+          1
+        ]
+      },
+      {
+        "l": "Ev5",
+        "grupos": 36,
+        "segmentos": 43,
+        "r": [],
+        "m": [
+          {
+            "W": 11,
+            "n": 3
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          43
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev6",
+        "grupos": 38,
+        "segmentos": 45,
+        "r": [
+          {
+            "G": 37,
+            "grupo": "20",
+            "n": 2,
+            "Wprevista": 44
+          }
+        ],
+        "m": [],
+        "pares": [],
+        "excluida": false,
+        "media": 0,
+        "distribucion": [
+          45
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev7",
+        "grupos": 44,
+        "segmentos": 45,
+        "r": [
+          {
+            "G": 1,
+            "grupo": "1",
+            "n": 2,
+            "Wprevista": 2
+          },
+          {
+            "G": 3,
+            "grupo": "79.10",
+            "n": 2,
+            "Wprevista": 4
+          }
+        ],
+        "m": [
+          {
+            "W": 33,
+            "n": 2
+          }
+        ],
+        "pares": [],
+        "excluida": false,
+        "media": 0.1333333333,
+        "distribucion": [
+          39,
+          6
+        ],
+        "permutaciones": [
+          0
+        ]
+      },
+      {
+        "l": "Ev8",
+        "grupos": 40,
+        "segmentos": 42,
+        "r": [
+          {
+            "G": 29,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 31
+          },
+          {
+            "G": 33,
+            "grupo": "22",
+            "n": 2,
+            "Wprevista": 35
+          }
+        ],
+        "m": [
+          {
+            "W": 32,
+            "n": 2
+          }
+        ],
+        "pares": [
+          [
+            29,
+            32
+          ]
+        ],
+        "excluida": false,
+        "media": 0.2142857143,
+        "distribucion": [
+          33,
+          9
+        ],
+        "permutaciones": [
+          1
+        ]
+      }
+    ],
+    "sensibilidad": {
+      "radio1": {
+        "total": {
+          "lineas": 81,
+          "conNumeral": 36,
+          "menciones": 66,
+          "tres": 8,
+          "rachas": 103,
+          "aciertos": 18,
+          "giros": {
+            "media": 6.456490532,
+            "p": 0.0000439080417,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2",
+              "Er2",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 13.83333333,
+            "p": 0.009259259259,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "C": {
+          "lineas": 26,
+          "conNumeral": 15,
+          "menciones": 32,
+          "tres": 5,
+          "rachas": 30,
+          "aciertos": 14,
+          "giros": {
+            "media": 3.769773689,
+            "p": 0.00001277877262,
+            "lineasVariables": [
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 9.833333333,
+            "p": 0.009259259259,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "externas": {
+          "lineas": 55,
+          "conNumeral": 21,
+          "menciones": 34,
+          "tres": 3,
+          "rachas": 73,
+          "aciertos": 4,
+          "giros": {
+            "media": 2.686716843,
+            "p": 0.2732325681,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Er2",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 4,
+            "p": 1,
+            "lineasVariables": []
+          }
+        },
+        "sinLunar": {
+          "lineas": 23,
+          "conNumeral": 12,
+          "menciones": 24,
+          "tres": 2,
+          "rachas": 24,
+          "aciertos": 9,
+          "giros": {
+            "media": 2.831842655,
+            "p": 0.001638147613,
+            "lineasVariables": [
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 6.833333333,
+            "p": 0.08333333333,
+            "lineasVariables": [
+              "Ca9",
+              "Ca5"
+            ]
+          }
+        },
+        "diferencia": {
+          "fraccionC": 0.4375,
+          "fraccionExterna": 0.1176470588,
+          "p": 0.0001652414883
+        }
+      },
+      "radio3": {
+        "total": {
+          "lineas": 81,
+          "conNumeral": 36,
+          "menciones": 66,
+          "tres": 8,
+          "rachas": 103,
+          "aciertos": 26,
+          "giros": {
+            "media": 12.66024367,
+            "p": 0.000007340243692,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2",
+              "Er2",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 21.33333333,
+            "p": 0.009259259259,
+            "lineasVariables": [
+              "Bv6",
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "C": {
+          "lineas": 26,
+          "conNumeral": 15,
+          "menciones": 32,
+          "tres": 5,
+          "rachas": 30,
+          "aciertos": 17,
+          "giros": {
+            "media": 7.327799422,
+            "p": 0.00002878623274,
+            "lineasVariables": [
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 12.83333333,
+            "p": 0.01851851852,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "externas": {
+          "lineas": 55,
+          "conNumeral": 21,
+          "menciones": 34,
+          "tres": 3,
+          "rachas": 73,
+          "aciertos": 9,
+          "giros": {
+            "media": 5.332444244,
+            "p": 0.03998505294,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Er2",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 8.5,
+            "p": 0.5,
+            "lineasVariables": [
+              "Bv6"
+            ]
+          }
+        },
+        "sinLunar": {
+          "lineas": 23,
+          "conNumeral": 12,
+          "menciones": 24,
+          "tres": 2,
+          "rachas": 24,
+          "aciertos": 11,
+          "giros": {
+            "media": 5.451937353,
+            "p": 0.005269774364,
+            "lineasVariables": [
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 8.833333333,
+            "p": 0.08333333333,
+            "lineasVariables": [
+              "Ca9",
+              "Ca5"
+            ]
+          }
+        },
+        "diferencia": {
+          "fraccionC": 0.53125,
+          "fraccionExterna": 0.2647058824,
+          "p": 0.01197705658
+        }
+      },
+      "separadas": {
+        "total": {
+          "lineas": 81,
+          "conNumeral": 41,
+          "menciones": 73,
+          "tres": 10,
+          "rachas": 103,
+          "aciertos": 23,
+          "giros": {
+            "media": 9.841802895,
+            "p": 0.00001483907445,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa1",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2",
+              "Er2",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 18.5,
+            "p": 0.009259259259,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "C": {
+          "lineas": 26,
+          "conNumeral": 15,
+          "menciones": 33,
+          "tres": 6,
+          "rachas": 30,
+          "aciertos": 17,
+          "giros": {
+            "media": 5.619506159,
+            "p": 0.000002084962552,
+            "lineasVariables": [
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca7",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 12.5,
+            "p": 0.009259259259,
+            "lineasVariables": [
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "externas": {
+          "lineas": 55,
+          "conNumeral": 26,
+          "menciones": 40,
+          "tres": 4,
+          "rachas": 73,
+          "aciertos": 6,
+          "giros": {
+            "media": 4.222296736,
+            "p": 0.2208170952,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa1",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Er2",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 6,
+            "p": 1,
+            "lineasVariables": []
+          }
+        },
+        "sinLunar": {
+          "lineas": 23,
+          "conNumeral": 12,
+          "menciones": 25,
+          "tres": 3,
+          "rachas": 24,
+          "aciertos": 11,
+          "giros": {
+            "media": 4.212609607,
+            "p": 0.0009258009996,
+            "lineasVariables": [
+              "Cb4",
+              "Cb8",
+              "Cb13",
+              "Ca13",
+              "Ca9",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 8.833333333,
+            "p": 0.08333333333,
+            "lineasVariables": [
+              "Ca9",
+              "Ca5"
+            ]
+          }
+        },
+        "diferencia": {
+          "fraccionC": 0.5151515152,
+          "fraccionExterna": 0.15,
+          "p": 0.0001855462118
+        }
+      },
+      "sin002ni040": {
+        "total": {
+          "lineas": 81,
+          "conNumeral": 36,
+          "menciones": 66,
+          "tres": 8,
+          "rachas": 85,
+          "aciertos": 17,
+          "giros": {
+            "media": 7.841677409,
+            "p": 0.0006761777997,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Cb8",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 14.16666667,
+            "p": 0.05555555556,
+            "lineasVariables": [
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "C": {
+          "lineas": 26,
+          "conNumeral": 15,
+          "menciones": 32,
+          "tres": 5,
+          "rachas": 22,
+          "aciertos": 11,
+          "giros": {
+            "media": 3.980443953,
+            "p": 0.0009051735728,
+            "lineasVariables": [
+              "Cb8",
+              "Ca13",
+              "Ca9",
+              "Ca8",
+              "Ca6",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 8.166666667,
+            "p": 0.05555555556,
+            "lineasVariables": [
+              "Ca8",
+              "Ca6",
+              "Ca5"
+            ]
+          }
+        },
+        "externas": {
+          "lineas": 55,
+          "conNumeral": 21,
+          "menciones": 34,
+          "tres": 3,
+          "rachas": 63,
+          "aciertos": 6,
+          "giros": {
+            "media": 3.861233456,
+            "p": 0.1543270795,
+            "lineasVariables": [
+              "Bv6",
+              "Bv11",
+              "Ab2",
+              "Ab3",
+              "Ab5",
+              "Ab7",
+              "Aa3",
+              "Aa5",
+              "Aa6",
+              "Er9",
+              "Ev4",
+              "Ev7",
+              "Ev8"
+            ]
+          },
+          "permutacion": {
+            "media": 6,
+            "p": 1,
+            "lineasVariables": []
+          }
+        },
+        "sinLunar": {
+          "lineas": 23,
+          "conNumeral": 12,
+          "menciones": 24,
+          "tres": 2,
+          "rachas": 19,
+          "aciertos": 8,
+          "giros": {
+            "media": 3.340443953,
+            "p": 0.01451229076,
+            "lineasVariables": [
+              "Cb8",
+              "Ca13",
+              "Ca9",
+              "Ca5",
+              "Ca4",
+              "Ca2"
+            ]
+          },
+          "permutacion": {
+            "media": 6.5,
+            "p": 0.25,
+            "lineasVariables": [
+              "Ca5"
+            ]
+          }
+        },
+        "diferencia": {
+          "fraccionC": 0.34375,
+          "fraccionExterna": 0.1764705882,
+          "p": 0.01825766294
+        }
+      }
+    }
+  }
+]
