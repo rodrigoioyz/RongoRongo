@@ -31,6 +31,8 @@ Comisión de Constitución, Legislación, Justicia y Reglamento. (2018). *Inform
 
 Comunidad Indígena Ma’u Henua. (s. f.). *Parque Nacional Rapa Nui*. Recuperado el 23 de diciembre de 2026, de https://www.rapanuinationalpark.com/
 
+Cooke, G. H. (1899). Te Pito te Henua, known as Rapa Nui, commonly called Easter Island, South Pacific Ocean. En *Report of the United States National Museum for 1897* (pp. 689–723). Government Printing Office. https://www.si.edu/object/te-pito-te-henua-known-rapa-nui-commonly-called-easter-island-south-pacific-ocean-latitude-270-10-s%3Asiris_sil_733219
+
 Davletshin, A. (2012a). Name in the Kohau Rongorongo script (Easter Island). *Journal de la Société des Océanistes, 134*, 95–110. https://doi.org/10.4000/jso.6658
 
 Davletshin, A. (2012b). Numerals and phonetic complements in the Kohau Rongorongo script of Easter Island. *The Journal of the Polynesian Society, 121*(3), 243–274. https://doi.org/10.15286/jps.121.3.243-274
@@ -46,6 +48,8 @@ de Laat, M. (2014). Ascension: Proposal for a reconstruction of Ure Vaeiko’s A
 Englert, S. (1993). *La tierra de Hotu Matu’a: Historia y etnología de la Isla de Pascua, gramática y diccionario del antiguo idioma de la isla* (6.ª ed.). Editorial Universitaria.
 
 ERC INSCRIBE Project. (s. f.). *Rongorongo, Easter Island, Pacific* [Visor interactivo de modelos tridimensionales]. Universidad de Bolonia. https://www.inscribercproject.com/Rongorongo.php
+
+Espenak, F. (s. f.). *Phases of the Moon: 1801 to 1900*. NASA Goddard Space Flight Center. https://eclipse.gsfc.nasa.gov/phase/phases1801.html
 
 Fedorova, I. K. (1966). Areoi na ostrove Paskhi (po materialam rapanuiskogo fol’klora) [Los areoi en la isla de Pascua según materiales del folclore rapanui]. *Sovetskaia etnografiia*, (4), 66–82. https://eo.iea.ras.ru/wp-content/uploads/1966/04/eoarchive_1966_4_066_fedorova.pdf
 
@@ -103,6 +107,12 @@ Ministerio de Educación de Chile. (s. f.). *Programa de estudio de cuarto año 
 
 Ministerio de Educación de Chile. (2012). *Programa de estudio de tercer año básico: Sector lengua indígena Rapa Nui*. https://peib.mineduc.cl/wp-content/uploads/2016/04/201210041824330.ProgRapaNui-3web.pdf
 
+Ministerio de Educación de Chile. (2017). *Programa de estudio séptimo año básico: Sector lengua indígena Rapa Nui*. https://aprendoenlinea.mineduc.gob.cl/sites/default/files/adjuntos/recursos/2025-01/rapa%20nui_programa.pdf
+
+Ministerio de Educación de Chile. (2021). *Programa de estudio Lengua y Cultura de los Pueblos Originarios Ancestrales: 1º básico, pueblo Rapa Nui*. https://aprendoenlinea.mineduc.gob.cl/sites/default/files/newtenberg/614/articles-241991_programa.pdf
+
+Ministerio de Educación de Chile. (2022). *Programa de estudio Lengua y Cultura de los Pueblos Originarios Ancestrales: 4º básico, pueblo Rapa Nui*. https://aprendoenlinea.mineduc.gob.cl/sites/default/files/newtenberg/614/articles-287660_recurso_pdf.pdf
+
 *MoeVarua Rapa Nui* (N.º 99). (2016, mayo). https://moevarua.com/wp-content/uploads/2022/09/Revista-moeVarua-Mayo-2016.pdf
 
 Musée du quai Branly – Jacques Chirac. (s. f.). *Trésors de Rapa Nui (l’île de Pâques)* [Historia de las colecciones]. https://www.quaibranly.fr/fr/collections/vie-des-collections/actualites/nouvelles-vitrines/tresors-de-rapa-nui-lile-de-paques-a-decouvrir-au-musee
@@ -124,6 +134,8 @@ Pozdniakov, I., & Pozdniakov, K. (2006). Rapanui writing and the Rapanui languag
 Pozdniakov, K. (2011). Tablet Keiti and calendar-like structures in Rapanui script. *Journal de la Société des Océanistes, 132*, 39–59. https://doi.org/10.4000/jso.6371
 
 Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 1979.206.1527]. The Metropolitan Museum of Art. https://www.metmuseum.org/art/collection/search/313716
+
+Rjabchikov, S. V. (2023). About some signs on a wooden hand from Easter Island. En *Всероссийские научные чтения – 2023* (pp. 152–160). МЦНП «Новая наука». https://sciencen.org/assets/Kontent/Konferencii/Arhiv-konferencij/KOF-935.pdf
 
 *Rongorongo A-b Tahua left* [Fotografía del Musée du Trocadéro reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_A-b_Tahua_left.jpg
 
@@ -249,6 +261,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R236](../inventario/revisionKeiti.md) · [R237–R239](../mamari/rongoCa8.md) | Barthel, 1958, recitación de Keiti IX · Programas de contraste identificados en R236 · *Rongorongo C-a Mamari* · Valério, 2024, fig. 10.4 y apartado sobre 3.40 · Valério, Tamburini y Corazza, 2026a y 2026b |
 | [R240](../mamari/ordenFinalCa8.md) | Ministerio de Educación de Chile, 2012, p. 109, columna derecha y bibliografía sugerida · Valério et al., 2026b |
 | [R241–R244](../mamari/ave600.md) · [R245–R246](../mamari/contraste600.md) · [R247](../mamari/tramos600.md) | Guy, 1990, p. 143 y nota 3 · Horley, 2009 y 2011 · Valério, 2024, fig. 10.4 y apartados sobre 30, 40.10 y 600 · Valério et al., 2026a y 2026b · ERC INSCRIBE Project, s. f. · *Rongorongo C-a Mamari* · [CEIPP, Br10](https://www.kohaumotu.org/rongorongo_org/b/br0910.html) y [Ca7–8](https://kohaumotu.org/rongorongo_org/mamari/ca0708.html) |
+| [R248–R249](../mamari/fechas1886.md) · [R250](../mamari/intervalosEscolares.md) · [R251](../mamari/pasajeSa6.md) | Thomson, 1891, p. 546 · Cooke, 1899, p. 691 · Espenak, s. f. · Ministerio de Educación de Chile, 2017, 2021 y 2022 · Rjabchikov, 2023, pp. 152 y 154 · [Calcos de Sa6](https://kohaumotu.org/Rongorongo/S/comp_Sa.html) |
+| [R252–R253](../mamari/posicionesNoches.md) · [R254–R255](../mamari/desdeMotohi.md) · [R256](../mamari/panelRaai.md) · [R257](../mamari/terceroVI.md) · [R258](../mamari/fasesDe1886.md) | Horley, 2011, fig. 5 y tabla 3 · Valério, 2024, figs. 10.1–10.4 y tabla 10.1 · Valério et al., 2026, datos S1 · Wieczorek, R. M., 2011, fig. 4 · ERC INSCRIBE Project, s. f. · *Rongorongo C-a Mamari* · Thomson, 1891 · Espenak, s. f. · Ministerio de Educación de Chile, 2017, 2021 y 2022 |
 
 ## Ediciones digitales y pasajes
 

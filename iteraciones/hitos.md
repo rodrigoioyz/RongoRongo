@@ -2720,3 +2720,124 @@ D2 conserva dos 040 al final de Ca7 y tres al principio de Ca8, entre los delimi
 **Decisión.** Mantener la cuenta provisional de cinco. El código compartido no demuestra que se haya trasladado un signo, ni resuelve si 600 señala el primer creciente o el conjunto.
 
 [tramos600.md](../mamari/tramos600.md) · [tramos600.js](../mamari/tramos600.js) · [tramos600.json](../mamari/tramos600.json) · [Ca7-finV.png](../mamari/Ca7-finV.png) · [Ca8-inicioV.png](../mamari/Ca8-inicioV.png) · [extraerTramos600.ps1](../mamari/extraerTramos600.ps1)
+
+## R248
+
+**Mauri Nui y Omutu en el impreso · ¿Hubo una noche entre los nombres?**
+2026-12-24 · Testimonio fechado
+
+La página 546 de Thomson da Mauri nui el 20 de diciembre de 1886, Marui Kero el 21 y Omutu el 22. La tabla comienza antes de la llegada del Mohican.
+
+**Decisión.** Conservar las grafías y tratar la lista como antecedente de RPN1. No tomar cada fecha por una observación de campo.
+
+[planMauriMutu.md](../mamari/planMauriMutu.md) · [fechas1886.md](../mamari/fechas1886.md)
+
+## R249
+
+**La fase de Oari · ¿Coincide la fecha de luna nueva con la conjunción?**
+2026-12-24 · Fecha comprobada
+
+La conjunción del 25 de diciembre a las 09:55 UT cayó hacia las 02:37 solares locales. Los otros tres rótulos de fase difieren en cero, menos uno y más un día respecto a las fechas solares.
+
+**Decisión.** Distinguir la fecha de la fase de la identificación de un creciente en C.
+
+[fechas1886.md](../mamari/fechas1886.md) · [fechas1886.js](../mamari/fechas1886.js) · [fechas1886.json](../mamari/fechas1886.json)
+
+## R250
+
+**La cuenta escolar hasta ’Ōhiro · ¿Confirma otra fuente la separación de los dos nombres?**
+2026-12-24 · Intervalo parcial
+
+Tres programas sitúan ’Omutu tres días antes de la luna nueva. En la ilustración compartida por dos de ellos, entre Mauri-nui y ’Omutu no se rotula a Kero.
+
+**Decisión.** No contar dos reproducciones como dos testigos ni una etiqueta omitida como una noche suprimida.
+
+[intervalosEscolares.md](../mamari/intervalosEscolares.md) · [ordenFinalCa8.md](../mamari/ordenFinalCa8.md)
+
+## R251
+
+**Mauri en la Gran Washington · ¿Se traslada literalmente la propuesta de Sa6 a Ca8?**
+2026-12-24 · Correspondencia no establecida
+
+Ni el comienzo 026 048 015, ni su extensión a seis componentes, ni el control aparecen en D1 o D2. Tampoco se recuperan literalmente en Sa6. El autor usa su propia clasificación.
+
+**Decisión.** No refutar una lectura por diferencias de numeración. Queda sin verificar el enlace gráfico de la figura 2 con los calcos de S. La glosa Mauri tampoco distingue Nui de Kero.
+
+[planSa6.md](../mamari/planSa6.md) · [pasajeSa6.md](../mamari/pasajeSa6.md) · [pasajeSa6.js](../mamari/pasajeSa6.js) · [pasajeSa6.json](../mamari/pasajeSa6.json)
+
+## R252
+
+**Desde el quinto creciente · ¿Fija la luna nueva la posición de Mutu?**
+2026-12-24 · Pronóstico condicionado
+
+Si la noche de referencia llega una, dos o tres noches después del quinto arco y Mutu está tres noches antes, le corresponden los arcos 3, 4 o 5. En las columnas de S1, Hiro nunca está exactamente tres noches después de Mutu en RPN1–3.
+
+**Decisión.** No identificar la fase de una lista mediante el nombre de otra. El relieve no mostró un detalle que pueda vincularse de modo independiente con los nombres.
+
+[posicionesNoches.md](../mamari/posicionesNoches.md) · [Ca8-600.png](../mamari/Ca8-600.png) · [intervalosEscolares.md](../mamari/intervalosEscolares.md)
+
+## R253
+
+**El inicio de VII · ¿Bastaría identificar los dos nombres en C?**
+2026-12-24 · Corrección de R246
+
+Con Kero intermedia, las posiciones 2 y 4 se obtienen tanto al empezar en Rongo Tane sin noche del ave como al empezar en Rongo dándole una noche. Los cinco nombres de los arcos coinciden.
+
+**Decisión.** La equivalencia es local. Exigir una restricción anterior a VII para discriminar el par central.
+
+[posicionesNoches.md](../mamari/posicionesNoches.md) · [posicionesNoches.js](../mamari/posicionesNoches.js) · [posicionesNoches.json](../mamari/posicionesNoches.json) · [contraste600.md](../mamari/contraste600.md)
+
+## R254
+
+**Distancias desde Motohi · ¿Cuántas noches separan a los dos nombres de 152 si indica la luna llena?**
+2026-12-24 · Intervalos condicionados
+
+En RPN1–3 hay diez puestos desde Motohi hasta Mauri Nui y doce hasta Mutu. Si V cuenta cinco y VI tres, ambas duraciones se conservan comenzando VII por Rongo Tane, con o sin noche propia del ave.
+
+**Decisión.** Los intervalos fijan el comienzo bajo los supuestos indicados. El desplazamiento de los arcos compensa el cambio de cómputo de 600.
+
+[desdeMotohi.md](../mamari/desdeMotohi.md) · [desdeMotohi.js](../mamari/desdeMotohi.js) · [desdeMotohi.json](../mamari/desdeMotohi.json) · [tramos600.json](../mamari/tramos600.json)
+
+## R255
+
+**Una noche antes o después de VII · ¿Se conserva el total al contar 600 como Rongo?**
+2026-12-24 · Compensación necesaria
+
+Con la estructura de treinta de Horley A, agregar una noche al ave y mantener las dos finales produce 31. Para conservar también los intervalos históricos hay que ceder un puesto antes del ave.
+
+**Decisión.** Distinguir esa modificación de la reconstrucción publicada y de la posibilidad de que el ave ocupe Rongo Tane.
+
+[desdeMotohi.md](../mamari/desdeMotohi.md) · [desdeMotohi.json](../mamari/desdeMotohi.json) · [ave600.md](../mamari/ave600.md)
+
+## R256
+
+**La roca de Ahu Ra’ai · ¿Es independiente la cuenta del panel 31-44?**
+2026-12-24 · Dependencia documental
+
+La numeración de Horley restituye una posición posiblemente erosionada y se apoya en parte en Mamari. El intervalo reconstruido entre las posiciones 15 y 28 es compatible con dos distribuciones de trece pasos.
+
+**Decisión.** No usar la reconstrucción como confirmación independiente ni atribuir nombres a las curvas.
+
+[panelRaai.md](../mamari/panelRaai.md) · [desdeMotohi.md](../mamari/desdeMotohi.md)
+
+## R257
+
+**El tercer grupo de VI · ¿Cierra 003.040 otras series de crecientes simples?**
+2026-12-24 · Sin segundo caso
+
+Fuera de Ca6–Ca9, ninguna de las ocho series con continuación legible conduce al par en ningún orden. Ninguno de los once grupos del par sigue a un 040 simple en la misma línea en cada edición.
+
+**Decisión.** No retirar el tercer grupo de VI ni atribuirle la lectura Rongo a partir de la falta de otro caso.
+
+[terceroVI.md](../mamari/terceroVI.md) · [terceroVI.js](../mamari/terceroVI.js) · [terceroVI.json](../mamari/terceroVI.json)
+
+## R258
+
+**Los doce plenilunios de 1886 · ¿Se puede sustituir una noche nombrada por una fecha astronómica?**
+2026-12-24 · Sensibilidad de un puesto
+
+Con tres límites horarios ensayados, en diciembre hay catorce días entre las fechas de fase y quince entre los rótulos de Thomson. Una diferencia de un día puede llevar Mutu al tercer arco sin añadir una noche al ave.
+
+**Decisión.** Mantener provisionalmente cinco noches. Una identificación independiente debe precisar el inicio de VII, el intervalo usado y el arco. Falta determinar si 600 afecta al primero o al conjunto.
+
+[fasesDe1886.md](../mamari/fasesDe1886.md) · [fasesDe1886.js](../mamari/fasesDe1886.js) · [fasesDe1886.json](../mamari/fasesDe1886.json) · [fechas1886.json](../mamari/fechas1886.json)

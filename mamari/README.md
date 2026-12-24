@@ -2,6 +2,14 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## Mauri Nui y Mutu
+
+**La mejor hipótesis de trabajo sigue siendo contar los cinco arcos.** Si VII empieza por Rongo Tane, eso sitúa a Mauri Nui en el segundo y a Mutu en el cuarto. Si 600 es la primera noche, pasan al primero y al tercero. No se ha podido identificar por otra vía ninguno de los cuatro arcos. Una noche adicional obliga a revisar la cuenta en otro lugar del ciclo.
+
+1. [Plan](planMauriMutu.md) y [R248–R249](fechas1886.md) cotejan el impreso de Thomson con la astronomía. [R250](intervalosEscolares.md) separa el texto escolar de su ilustración. [R251](pasajeSa6.md) evalúa la propuesta de Sa6 con un [control previo](planSa6.md).
+2. [R252–R253](posicionesNoches.md) muestran cuándo las mismas cinco etiquetas dejan ambigua la función del ave. [R254–R255](desdeMotohi.md) calculan el efecto de retroceder el inicio de VII.
+3. [R256](panelRaai.md) revisa la numeración del panel de Ahu Ra’ai. [R257](terceroVI.md) busca una razón para descontar un puesto de VI. [R258](fasesDe1886.md) prueba el efecto de sustituir noches nombradas por fechas de fase.
+
 ## El ave antes de cinco crecientes
 
 [R241–R244](ave600.md) examinan el número de noches, los delimitadores y la separación de los surcos de Ca8. [R245–R246](contraste600.md) muestran qué nombres cambiarían de posición al contar el ave como noche. [R247](tramos600.md) permite comparar las dos series de cinco en la fotografía, incluida la que pasa de Ca7 a Ca8.

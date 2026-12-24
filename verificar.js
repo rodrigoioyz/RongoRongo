@@ -596,3 +596,8 @@ for(const script of ['./inventario/revisionKeiti.js','./mamari/rongoCa8.js']){
 for(const script of ['./mamari/ave600.js','./mamari/contraste600.js','./mamari/tramos600.js']){
   require('node:child_process').execFileSync(process.execPath,[require.resolve(script),'--verificar'],{stdio:'inherit'})
 }
+
+// R248–R258. Las fuentes visuales se documentan aparte. Primero las entradas de los cálculos.
+for(const script of ['fechas1886','pasajeSa6','posicionesNoches','desdeMotohi','terceroVI','fasesDe1886']){
+  require('node:child_process').execFileSync(process.execPath,[require.resolve('./mamari/'+script+'.js'),'--verificar'],{stdio:'inherit'})
+}

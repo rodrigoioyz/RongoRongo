@@ -4632,5 +4632,159 @@
     "version": null,
     "revision": "Mamari · R247",
     "ruta": "mamari/extraerTramos600.ps1"
+  },
+  {
+    "name": "planMauriMutu.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R248",
+    "ruta": "mamari/planMauriMutu.md"
+  },
+  {
+    "name": "fechas1886.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R248",
+    "ruta": "mamari/fechas1886.md"
+  },
+  {
+    "name": "fechas1886.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R249",
+    "ruta": "mamari/fechas1886.js"
+  },
+  {
+    "name": "fechas1886.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R249",
+    "ruta": "mamari/fechas1886.json"
+  },
+  {
+    "name": "intervalosEscolares.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R250",
+    "ruta": "mamari/intervalosEscolares.md"
+  },
+  {
+    "name": "planSa6.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R251",
+    "ruta": "mamari/planSa6.md"
+  },
+  {
+    "name": "pasajeSa6.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R251",
+    "ruta": "mamari/pasajeSa6.md"
+  },
+  {
+    "name": "pasajeSa6.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R251",
+    "ruta": "mamari/pasajeSa6.js"
+  },
+  {
+    "name": "pasajeSa6.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R251",
+    "ruta": "mamari/pasajeSa6.json"
+  },
+  {
+    "name": "posicionesNoches.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R252–R253",
+    "ruta": "mamari/posicionesNoches.md"
+  },
+  {
+    "name": "posicionesNoches.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R252–R253",
+    "ruta": "mamari/posicionesNoches.js"
+  },
+  {
+    "name": "posicionesNoches.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R252–R253",
+    "ruta": "mamari/posicionesNoches.json"
+  },
+  {
+    "name": "desdeMotohi.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R254–R255",
+    "ruta": "mamari/desdeMotohi.md"
+  },
+  {
+    "name": "desdeMotohi.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R254–R255",
+    "ruta": "mamari/desdeMotohi.js"
+  },
+  {
+    "name": "desdeMotohi.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R254–R255",
+    "ruta": "mamari/desdeMotohi.json"
+  },
+  {
+    "name": "panelRaai.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R256",
+    "ruta": "mamari/panelRaai.md"
+  },
+  {
+    "name": "terceroVI.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R257",
+    "ruta": "mamari/terceroVI.md"
+  },
+  {
+    "name": "terceroVI.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R257",
+    "ruta": "mamari/terceroVI.js"
+  },
+  {
+    "name": "terceroVI.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R257",
+    "ruta": "mamari/terceroVI.json"
+  },
+  {
+    "name": "fasesDe1886.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R258",
+    "ruta": "mamari/fasesDe1886.md"
+  },
+  {
+    "name": "fasesDe1886.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R258",
+    "ruta": "mamari/fasesDe1886.js"
+  },
+  {
+    "name": "fasesDe1886.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R258",
+    "ruta": "mamari/fasesDe1886.json"
   }
 ]

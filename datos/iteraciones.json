@@ -4434,6 +4434,161 @@
         "Ca8-inicioV.png",
         "extraerTramos600.ps1"
       ]
+    },
+    {
+      "id": "R248",
+      "fecha": "2026-12-24",
+      "tema": "Mauri Nui y Omutu en el impreso",
+      "pregunta": "¿Hubo una noche entre los nombres?",
+      "estado": "Testimonio fechado",
+      "hallazgo": "La página 546 de Thomson da Mauri nui el 20 de diciembre de 1886, Marui Kero el 21 y Omutu el 22. La tabla comienza antes de la llegada del Mohican.",
+      "decision": "Conservar las grafías y tratar la lista como antecedente de RPN1. No tomar cada fecha por una observación de campo.",
+      "fuentes": [
+        "planMauriMutu.md",
+        "fechas1886.md"
+      ]
+    },
+    {
+      "id": "R249",
+      "fecha": "2026-12-24",
+      "tema": "La fase de Oari",
+      "pregunta": "¿Coincide la fecha de luna nueva con la conjunción?",
+      "estado": "Fecha comprobada",
+      "hallazgo": "La conjunción del 25 de diciembre a las 09:55 UT cayó hacia las 02:37 solares locales. Los otros tres rótulos de fase difieren en cero, menos uno y más un día respecto a las fechas solares.",
+      "decision": "Distinguir la fecha de la fase de la identificación de un creciente en C.",
+      "fuentes": [
+        "fechas1886.md",
+        "fechas1886.js",
+        "fechas1886.json"
+      ]
+    },
+    {
+      "id": "R250",
+      "fecha": "2026-12-24",
+      "tema": "La cuenta escolar hasta ’Ōhiro",
+      "pregunta": "¿Confirma otra fuente la separación de los dos nombres?",
+      "estado": "Intervalo parcial",
+      "hallazgo": "Tres programas sitúan ’Omutu tres días antes de la luna nueva. En la ilustración compartida por dos de ellos, entre Mauri-nui y ’Omutu no se rotula a Kero.",
+      "decision": "No contar dos reproducciones como dos testigos ni una etiqueta omitida como una noche suprimida.",
+      "fuentes": [
+        "intervalosEscolares.md",
+        "ordenFinalCa8.md"
+      ]
+    },
+    {
+      "id": "R251",
+      "fecha": "2026-12-24",
+      "tema": "Mauri en la Gran Washington",
+      "pregunta": "¿Se traslada literalmente la propuesta de Sa6 a Ca8?",
+      "estado": "Correspondencia no establecida",
+      "hallazgo": "Ni el comienzo 026 048 015, ni su extensión a seis componentes, ni el control aparecen en D1 o D2. Tampoco se recuperan literalmente en Sa6. El autor usa su propia clasificación.",
+      "decision": "No refutar una lectura por diferencias de numeración. Queda sin verificar el enlace gráfico de la figura 2 con los calcos de S. La glosa Mauri tampoco distingue Nui de Kero.",
+      "fuentes": [
+        "planSa6.md",
+        "pasajeSa6.md",
+        "pasajeSa6.js",
+        "pasajeSa6.json"
+      ]
+    },
+    {
+      "id": "R252",
+      "fecha": "2026-12-24",
+      "tema": "Desde el quinto creciente",
+      "pregunta": "¿Fija la luna nueva la posición de Mutu?",
+      "estado": "Pronóstico condicionado",
+      "hallazgo": "Si la noche de referencia llega una, dos o tres noches después del quinto arco y Mutu está tres noches antes, le corresponden los arcos 3, 4 o 5. En las columnas de S1, Hiro nunca está exactamente tres noches después de Mutu en RPN1–3.",
+      "decision": "No identificar la fase de una lista mediante el nombre de otra. El relieve no mostró un detalle que pueda vincularse de modo independiente con los nombres.",
+      "fuentes": [
+        "posicionesNoches.md",
+        "Ca8-600.png",
+        "intervalosEscolares.md"
+      ]
+    },
+    {
+      "id": "R253",
+      "fecha": "2026-12-24",
+      "tema": "El inicio de VII",
+      "pregunta": "¿Bastaría identificar los dos nombres en C?",
+      "estado": "Corrección de R246",
+      "hallazgo": "Con Kero intermedia, las posiciones 2 y 4 se obtienen tanto al empezar en Rongo Tane sin noche del ave como al empezar en Rongo dándole una noche. Los cinco nombres de los arcos coinciden.",
+      "decision": "La equivalencia es local. Exigir una restricción anterior a VII para discriminar el par central.",
+      "fuentes": [
+        "posicionesNoches.md",
+        "posicionesNoches.js",
+        "posicionesNoches.json",
+        "contraste600.md"
+      ]
+    },
+    {
+      "id": "R254",
+      "fecha": "2026-12-24",
+      "tema": "Distancias desde Motohi",
+      "pregunta": "¿Cuántas noches separan a los dos nombres de 152 si indica la luna llena?",
+      "estado": "Intervalos condicionados",
+      "hallazgo": "En RPN1–3 hay diez puestos desde Motohi hasta Mauri Nui y doce hasta Mutu. Si V cuenta cinco y VI tres, ambas duraciones se conservan comenzando VII por Rongo Tane, con o sin noche propia del ave.",
+      "decision": "Los intervalos fijan el comienzo bajo los supuestos indicados. El desplazamiento de los arcos compensa el cambio de cómputo de 600.",
+      "fuentes": [
+        "desdeMotohi.md",
+        "desdeMotohi.js",
+        "desdeMotohi.json",
+        "tramos600.json"
+      ]
+    },
+    {
+      "id": "R255",
+      "fecha": "2026-12-24",
+      "tema": "Una noche antes o después de VII",
+      "pregunta": "¿Se conserva el total al contar 600 como Rongo?",
+      "estado": "Compensación necesaria",
+      "hallazgo": "Con la estructura de treinta de Horley A, agregar una noche al ave y mantener las dos finales produce 31. Para conservar también los intervalos históricos hay que ceder un puesto antes del ave.",
+      "decision": "Distinguir esa modificación de la reconstrucción publicada y de la posibilidad de que el ave ocupe Rongo Tane.",
+      "fuentes": [
+        "desdeMotohi.md",
+        "desdeMotohi.json",
+        "ave600.md"
+      ]
+    },
+    {
+      "id": "R256",
+      "fecha": "2026-12-24",
+      "tema": "La roca de Ahu Ra’ai",
+      "pregunta": "¿Es independiente la cuenta del panel 31-44?",
+      "estado": "Dependencia documental",
+      "hallazgo": "La numeración de Horley restituye una posición posiblemente erosionada y se apoya en parte en Mamari. El intervalo reconstruido entre las posiciones 15 y 28 es compatible con dos distribuciones de trece pasos.",
+      "decision": "No usar la reconstrucción como confirmación independiente ni atribuir nombres a las curvas.",
+      "fuentes": [
+        "panelRaai.md",
+        "desdeMotohi.md"
+      ]
+    },
+    {
+      "id": "R257",
+      "fecha": "2026-12-24",
+      "tema": "El tercer grupo de VI",
+      "pregunta": "¿Cierra 003.040 otras series de crecientes simples?",
+      "estado": "Sin segundo caso",
+      "hallazgo": "Fuera de Ca6–Ca9, ninguna de las ocho series con continuación legible conduce al par en ningún orden. Ninguno de los once grupos del par sigue a un 040 simple en la misma línea en cada edición.",
+      "decision": "No retirar el tercer grupo de VI ni atribuirle la lectura Rongo a partir de la falta de otro caso.",
+      "fuentes": [
+        "terceroVI.md",
+        "terceroVI.js",
+        "terceroVI.json"
+      ]
+    },
+    {
+      "id": "R258",
+      "fecha": "2026-12-24",
+      "tema": "Los doce plenilunios de 1886",
+      "pregunta": "¿Se puede sustituir una noche nombrada por una fecha astronómica?",
+      "estado": "Sensibilidad de un puesto",
+      "hallazgo": "Con tres límites horarios ensayados, en diciembre hay catorce días entre las fechas de fase y quince entre los rótulos de Thomson. Una diferencia de un día puede llevar Mutu al tercer arco sin añadir una noche al ave.",
+      "decision": "Mantener provisionalmente cinco noches. Una identificación independiente debe precisar el inicio de VII, el intervalo usado y el arco. Falta determinar si 600 afecta al primero o al conjunto.",
+      "fuentes": [
+        "fasesDe1886.md",
+        "fasesDe1886.js",
+        "fasesDe1886.json",
+        "fechas1886.json"
+      ]
     }
   ]
 }

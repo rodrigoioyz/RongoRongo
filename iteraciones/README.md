@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 247 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 258 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -253,3 +253,14 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R245](hitos.md#r245) | La ventana de 600 | ¿Qué ocupa el mismo sitio entre 078 711 y dos 040? | Analogía interna |
 | [R246](hitos.md#r246) | Las noches que distinguen los modelos | ¿Qué cambiaría si 600 consumiera una noche? | Predicciones divergentes |
 | [R247](hitos.md#r247) | Cinco crecientes a través de dos líneas | ¿Existe un tramo igual de largo que comience sin el ave simple? | Paralelo condicionado |
+| [R248](hitos.md#r248) | Mauri Nui y Omutu en el impreso | ¿Hubo una noche entre los nombres? | Testimonio fechado |
+| [R249](hitos.md#r249) | La fase de Oari | ¿Coincide la fecha de luna nueva con la conjunción? | Fecha comprobada |
+| [R250](hitos.md#r250) | La cuenta escolar hasta ’Ōhiro | ¿Confirma otra fuente la separación de los dos nombres? | Intervalo parcial |
+| [R251](hitos.md#r251) | Mauri en la Gran Washington | ¿Se traslada literalmente la propuesta de Sa6 a Ca8? | Correspondencia no establecida |
+| [R252](hitos.md#r252) | Desde el quinto creciente | ¿Fija la luna nueva la posición de Mutu? | Pronóstico condicionado |
+| [R253](hitos.md#r253) | El inicio de VII | ¿Bastaría identificar los dos nombres en C? | Corrección de R246 |
+| [R254](hitos.md#r254) | Distancias desde Motohi | ¿Cuántas noches separan a los dos nombres de 152 si indica la luna llena? | Intervalos condicionados |
+| [R255](hitos.md#r255) | Una noche antes o después de VII | ¿Se conserva el total al contar 600 como Rongo? | Compensación necesaria |
+| [R256](hitos.md#r256) | La roca de Ahu Ra’ai | ¿Es independiente la cuenta del panel 31-44? | Dependencia documental |
+| [R257](hitos.md#r257) | El tercer grupo de VI | ¿Cierra 003.040 otras series de crecientes simples? | Sin segundo caso |
+| [R258](hitos.md#r258) | Los doce plenilunios de 1886 | ¿Se puede sustituir una noche nombrada por una fecha astronómica? | Sensibilidad de un puesto |
