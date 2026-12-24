@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 218 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 222 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -224,3 +224,7 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R216](hitos.md#r216) | Metoro y Keiti | ¿Qué identifica el modelo al variar corte, destino y orden interno? | Posición localizada |
 | [R217](hitos.md#r217) | Registro de Jaussen | ¿Cuánto se acorta el registro después de Cb1? | Diferencia descriptiva |
 | [R218](hitos.md#r218) | Registro de Jaussen | ¿Qué sucede al repetir el contraste de vecinos por separado antes y después de Cb1? | Análisis exploratorio |
+| [R219](hitos.md#r219) | Serie 022 y las plantas de H | ¿Las dos listas de plantas de Davletshin coinciden con la serie de 022? | Pasajes diferentes |
+| [R220](hitos.md#r220) | Serie 022 y la fórmula de los taros | ¿Cambia el ajuste al introducir cada nombre con una misma palabra? | Invariancia de la prueba |
+| [R221](hitos.md#r221) | Registro de Jaussen | ¿Qué sensibilidad tiene el contraste restringido a los pares internos de A y B? | 96 tasas comprobadas |
+| [R222](hitos.md#r222) | Alineación y procedencia del registro | ¿Qué efectos se pueden reproducir al cambiar el algoritmo y las instrucciones de NumPy? | Control de empates |

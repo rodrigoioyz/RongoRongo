@@ -1,0 +1,1878 @@
+{
+  "firma": "8da9f4207f64ba1585775eecb3f2d73f97efdaed745a4d3e7bfbc9a9d420405e",
+  "config": {
+    "conjuntos": {
+      "todas": "ABCE",
+      "A y B": "AB",
+      "C y E": "CE"
+    },
+    "lambdas": [
+      0,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "modelos": [
+      "anterior",
+      "cualquiera"
+    ],
+    "simulaciones": 40,
+    "semilla": 20,
+    "permutaciones": 200,
+    "procesos": 2,
+    "cola": 0.05
+  },
+  "observado": [
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "pares": 1152,
+      "aumento": 0.038,
+      "esperado": 0.03,
+      "de": 0.016,
+      "p": 0.284
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "pares": 1002,
+      "aumento": 0.031,
+      "esperado": 0.029,
+      "de": 0.017,
+      "p": 0.458
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "pares": 316,
+      "aumento": 0.023,
+      "esperado": 0.026,
+      "de": 0.02,
+      "p": 0.577
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "pares": 298,
+      "aumento": 0.025,
+      "esperado": 0.034,
+      "de": 0.022,
+      "p": 0.642
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "pares": 445,
+      "aumento": -0.004,
+      "esperado": -0.018,
+      "de": 0.028,
+      "p": 0.289
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "pares": 379,
+      "aumento": -0.033,
+      "esperado": -0.044,
+      "de": 0.031,
+      "p": 0.393
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "pares": 1257,
+      "aumento": 0.037,
+      "esperado": 0.033,
+      "de": 0.016,
+      "p": 0.443
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "pares": 1078,
+      "aumento": 0.024,
+      "esperado": 0.027,
+      "de": 0.016,
+      "p": 0.612
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "pares": 346,
+      "aumento": 0.057,
+      "esperado": 0.056,
+      "de": 0.019,
+      "p": 0.498
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "pares": 327,
+      "aumento": 0.065,
+      "esperado": 0.065,
+      "de": 0.022,
+      "p": 0.512
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "pares": 500,
+      "aumento": -0.043,
+      "esperado": -0.029,
+      "de": 0.03,
+      "p": 0.687
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "pares": 416,
+      "aumento": -0.088,
+      "esperado": -0.066,
+      "de": 0.031,
+      "p": 0.736
+    }
+  ],
+  "cotejadas": 640,
+  "filas": [
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": 0.038,
+      "deteccion": 0.07,
+      "tan_bajo": 18,
+      "aciertos": 3,
+      "porRango": null,
+      "posibles": [
+        17,
+        18
+      ],
+      "umbral95": 0.059992828,
+      "cuartoNulo": 0.062762005
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.052,
+      "deteccion": 0.23,
+      "tan_bajo": 9,
+      "aciertos": 9,
+      "porRango": 14,
+      "posibles": [
+        9,
+        9
+      ],
+      "umbral95": 0.066291812,
+      "cuartoNulo": 0.062762005
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.092,
+      "deteccion": 0.93,
+      "tan_bajo": 0,
+      "aciertos": 37,
+      "porRango": 36,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.060183243,
+      "cuartoNulo": 0.062762005
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.17,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.063197517,
+      "cuartoNulo": 0.062762005
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": 0.039,
+      "deteccion": 0.05,
+      "tan_bajo": 20,
+      "aciertos": 2,
+      "porRango": null,
+      "posibles": [
+        19,
+        20
+      ],
+      "umbral95": 0.061774775,
+      "cuartoNulo": 0.062762005
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": 0.041,
+      "deteccion": 0.12,
+      "tan_bajo": 22,
+      "aciertos": 5,
+      "porRango": 5,
+      "posibles": [
+        22,
+        22
+      ],
+      "umbral95": 0.068351474,
+      "cuartoNulo": 0.062762005
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.062,
+      "deteccion": 0.5,
+      "tan_bajo": 1,
+      "aciertos": 20,
+      "porRango": 19,
+      "posibles": [
+        0,
+        1
+      ],
+      "umbral95": 0.058627941,
+      "cuartoNulo": 0.062762005
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.086,
+      "deteccion": 0.95,
+      "tan_bajo": 0,
+      "aciertos": 38,
+      "porRango": 34,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.052175503,
+      "cuartoNulo": 0.062762005
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": 0.041,
+      "deteccion": 0.12,
+      "tan_bajo": 10,
+      "aciertos": 5,
+      "porRango": null,
+      "posibles": [
+        10,
+        11
+      ],
+      "umbral95": 0.06229412,
+      "cuartoNulo": 0.068254254
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.053,
+      "deteccion": 0.3,
+      "tan_bajo": 5,
+      "aciertos": 12,
+      "porRango": 9,
+      "posibles": [
+        5,
+        5
+      ],
+      "umbral95": 0.06150824,
+      "cuartoNulo": 0.068254254
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.102,
+      "deteccion": 0.97,
+      "tan_bajo": 0,
+      "aciertos": 39,
+      "porRango": 37,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.062658886,
+      "cuartoNulo": 0.068254254
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.175,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.064291789,
+      "cuartoNulo": 0.068254254
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": 0.043,
+      "deteccion": 0.1,
+      "tan_bajo": 10,
+      "aciertos": 4,
+      "porRango": null,
+      "posibles": [
+        10,
+        10
+      ],
+      "umbral95": 0.067760742,
+      "cuartoNulo": 0.068254254
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": 0.041,
+      "deteccion": 0.15,
+      "tan_bajo": 11,
+      "aciertos": 6,
+      "porRango": 4,
+      "posibles": [
+        11,
+        12
+      ],
+      "umbral95": 0.058571384,
+      "cuartoNulo": 0.068254254
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.061,
+      "deteccion": 0.47,
+      "tan_bajo": 1,
+      "aciertos": 19,
+      "porRango": 11,
+      "posibles": [
+        1,
+        2
+      ],
+      "umbral95": 0.0625192,
+      "cuartoNulo": 0.068254254
+    },
+    {
+      "edicion": 1,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.096,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 36,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.053373761,
+      "cuartoNulo": 0.068254254
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": 0.035,
+      "deteccion": 0.2,
+      "tan_bajo": 12,
+      "aciertos": 8,
+      "porRango": null,
+      "posibles": [
+        12,
+        12
+      ],
+      "umbral95": 0.058095286,
+      "cuartoNulo": 0.076850192
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.05,
+      "deteccion": 0.33,
+      "tan_bajo": 2,
+      "aciertos": 13,
+      "porRango": 7,
+      "posibles": [
+        2,
+        2
+      ],
+      "umbral95": 0.061032023,
+      "cuartoNulo": 0.076850192
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.098,
+      "deteccion": 0.6,
+      "tan_bajo": 0,
+      "aciertos": 24,
+      "porRango": 32,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.090477117,
+      "cuartoNulo": 0.076850192
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.174,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.084630401,
+      "cuartoNulo": 0.076850192
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": 0.041,
+      "deteccion": 0.05,
+      "tan_bajo": 9,
+      "aciertos": 2,
+      "porRango": null,
+      "posibles": [
+        9,
+        9
+      ],
+      "umbral95": 0.078030727,
+      "cuartoNulo": 0.076850192
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": 0.049,
+      "deteccion": 0.15,
+      "tan_bajo": 7,
+      "aciertos": 6,
+      "porRango": 6,
+      "posibles": [
+        7,
+        7
+      ],
+      "umbral95": 0.072431834,
+      "cuartoNulo": 0.076850192
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.068,
+      "deteccion": 0.33,
+      "tan_bajo": 3,
+      "aciertos": 13,
+      "porRango": 13,
+      "posibles": [
+        3,
+        4
+      ],
+      "umbral95": 0.07753571,
+      "cuartoNulo": 0.076850192
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.101,
+      "deteccion": 0.68,
+      "tan_bajo": 0,
+      "aciertos": 27,
+      "porRango": 33,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.081707494,
+      "cuartoNulo": 0.076850192
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": 0.04,
+      "deteccion": 0.15,
+      "tan_bajo": 13,
+      "aciertos": 6,
+      "porRango": null,
+      "posibles": [
+        13,
+        13
+      ],
+      "umbral95": 0.070329358,
+      "cuartoNulo": 0.08216461
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.055,
+      "deteccion": 0.2,
+      "tan_bajo": 2,
+      "aciertos": 8,
+      "porRango": 7,
+      "posibles": [
+        2,
+        2
+      ],
+      "umbral95": 0.078941638,
+      "cuartoNulo": 0.08216461
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.104,
+      "deteccion": 0.53,
+      "tan_bajo": 0,
+      "aciertos": 21,
+      "porRango": 29,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.10063192,
+      "cuartoNulo": 0.08216461
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.168,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.082712381,
+      "cuartoNulo": 0.08216461
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": 0.051,
+      "deteccion": 0,
+      "tan_bajo": 5,
+      "aciertos": 0,
+      "porRango": null,
+      "posibles": [
+        5,
+        5
+      ],
+      "umbral95": 0.090129904,
+      "cuartoNulo": 0.08216461
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": 0.055,
+      "deteccion": 0.15,
+      "tan_bajo": 5,
+      "aciertos": 6,
+      "porRango": 7,
+      "posibles": [
+        5,
+        5
+      ],
+      "umbral95": 0.08735805,
+      "cuartoNulo": 0.08216461
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.07,
+      "deteccion": 0.17,
+      "tan_bajo": 3,
+      "aciertos": 7,
+      "porRango": 13,
+      "posibles": [
+        3,
+        3
+      ],
+      "umbral95": 0.093145112,
+      "cuartoNulo": 0.08216461
+    },
+    {
+      "edicion": 1,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.106,
+      "deteccion": 0.65,
+      "tan_bajo": 0,
+      "aciertos": 26,
+      "porRango": 30,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.085598037,
+      "cuartoNulo": 0.08216461
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": -0.01,
+      "deteccion": 0.15,
+      "tan_bajo": 25,
+      "aciertos": 6,
+      "porRango": null,
+      "posibles": [
+        25,
+        25
+      ],
+      "umbral95": 0.03642713,
+      "cuartoNulo": 0.048276656
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.01,
+      "deteccion": 0.17,
+      "tan_bajo": 13,
+      "aciertos": 7,
+      "porRango": 7,
+      "posibles": [
+        13,
+        15
+      ],
+      "umbral95": 0.048344259,
+      "cuartoNulo": 0.048276656
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.049,
+      "deteccion": 0.65,
+      "tan_bajo": 3,
+      "aciertos": 26,
+      "porRango": 18,
+      "posibles": [
+        3,
+        3
+      ],
+      "umbral95": 0.028300291,
+      "cuartoNulo": 0.048276656
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.129,
+      "deteccion": 0.95,
+      "tan_bajo": 0,
+      "aciertos": 38,
+      "porRango": 39,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.054356088,
+      "cuartoNulo": 0.048276656
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": -0.008,
+      "deteccion": 0.07,
+      "tan_bajo": 19,
+      "aciertos": 3,
+      "porRango": null,
+      "posibles": [
+        18,
+        19
+      ],
+      "umbral95": 0.033892633,
+      "cuartoNulo": 0.048276656
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": -0.002,
+      "deteccion": 0.05,
+      "tan_bajo": 20,
+      "aciertos": 2,
+      "porRango": 2,
+      "posibles": [
+        19,
+        21
+      ],
+      "umbral95": 0.047688646,
+      "cuartoNulo": 0.048276656
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.022,
+      "deteccion": 0.2,
+      "tan_bajo": 7,
+      "aciertos": 8,
+      "porRango": 6,
+      "posibles": [
+        7,
+        7
+      ],
+      "umbral95": 0.042047287,
+      "cuartoNulo": 0.048276656
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.043,
+      "deteccion": 0.55,
+      "tan_bajo": 4,
+      "aciertos": 22,
+      "porRango": 15,
+      "posibles": [
+        4,
+        4
+      ],
+      "umbral95": 0.03754144,
+      "cuartoNulo": 0.048276656
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": -0.028,
+      "deteccion": 0.17,
+      "tan_bajo": 18,
+      "aciertos": 7,
+      "porRango": null,
+      "posibles": [
+        18,
+        20
+      ],
+      "umbral95": 0.001029517,
+      "cuartoNulo": 0.02751647
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": -0.007,
+      "deteccion": 0.2,
+      "tan_bajo": 7,
+      "aciertos": 8,
+      "porRango": 7,
+      "posibles": [
+        7,
+        7
+      ],
+      "umbral95": 0.022232163,
+      "cuartoNulo": 0.02751647
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.051,
+      "deteccion": 0.7,
+      "tan_bajo": 0,
+      "aciertos": 28,
+      "porRango": 28,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.028588958,
+      "cuartoNulo": 0.02751647
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.136,
+      "deteccion": 0.97,
+      "tan_bajo": 0,
+      "aciertos": 39,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.037007458,
+      "cuartoNulo": 0.02751647
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": -0.029,
+      "deteccion": 0.12,
+      "tan_bajo": 19,
+      "aciertos": 5,
+      "porRango": null,
+      "posibles": [
+        19,
+        19
+      ],
+      "umbral95": 0.016941922,
+      "cuartoNulo": 0.02751647
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": -0.025,
+      "deteccion": 0.1,
+      "tan_bajo": 14,
+      "aciertos": 4,
+      "porRango": 1,
+      "posibles": [
+        13,
+        14
+      ],
+      "umbral95": 0.008817021,
+      "cuartoNulo": 0.02751647
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.008,
+      "deteccion": 0.23,
+      "tan_bajo": 4,
+      "aciertos": 9,
+      "porRango": 10,
+      "posibles": [
+        4,
+        5
+      ],
+      "umbral95": 0.032476717,
+      "cuartoNulo": 0.02751647
+    },
+    {
+      "edicion": 1,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.041,
+      "deteccion": 0.55,
+      "tan_bajo": 0,
+      "aciertos": 22,
+      "porRango": 26,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.039835079,
+      "cuartoNulo": 0.02751647
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": 0.046,
+      "deteccion": 0.17,
+      "tan_bajo": 9,
+      "aciertos": 7,
+      "porRango": null,
+      "posibles": [
+        9,
+        10
+      ],
+      "umbral95": 0.054618868,
+      "cuartoNulo": 0.072935489
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.052,
+      "deteccion": 0.28,
+      "tan_bajo": 7,
+      "aciertos": 11,
+      "porRango": 6,
+      "posibles": [
+        7,
+        7
+      ],
+      "umbral95": 0.065099659,
+      "cuartoNulo": 0.072935489
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.087,
+      "deteccion": 0.9,
+      "tan_bajo": 1,
+      "aciertos": 36,
+      "porRango": 26,
+      "posibles": [
+        1,
+        1
+      ],
+      "umbral95": 0.050416785,
+      "cuartoNulo": 0.072935489
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.163,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.052603081,
+      "cuartoNulo": 0.072935489
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": 0.041,
+      "deteccion": 0.12,
+      "tan_bajo": 15,
+      "aciertos": 5,
+      "porRango": null,
+      "posibles": [
+        15,
+        15
+      ],
+      "umbral95": 0.062634401,
+      "cuartoNulo": 0.072935489
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": 0.037,
+      "deteccion": 0.33,
+      "tan_bajo": 19,
+      "aciertos": 13,
+      "porRango": 1,
+      "posibles": [
+        19,
+        21
+      ],
+      "umbral95": 0.044509501,
+      "cuartoNulo": 0.072935489
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.052,
+      "deteccion": 0.6,
+      "tan_bajo": 8,
+      "aciertos": 24,
+      "porRango": 5,
+      "posibles": [
+        8,
+        8
+      ],
+      "umbral95": 0.041034567,
+      "cuartoNulo": 0.072935489
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.083,
+      "deteccion": 0.88,
+      "tan_bajo": 1,
+      "aciertos": 35,
+      "porRango": 25,
+      "posibles": [
+        1,
+        1
+      ],
+      "umbral95": 0.058945803,
+      "cuartoNulo": 0.072935489
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": 0.049,
+      "deteccion": 0.28,
+      "tan_bajo": 3,
+      "aciertos": 11,
+      "porRango": null,
+      "posibles": [
+        3,
+        3
+      ],
+      "umbral95": 0.062065172,
+      "cuartoNulo": 0.075206409
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.053,
+      "deteccion": 0.38,
+      "tan_bajo": 3,
+      "aciertos": 15,
+      "porRango": 6,
+      "posibles": [
+        3,
+        4
+      ],
+      "umbral95": 0.055091504,
+      "cuartoNulo": 0.075206409
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.088,
+      "deteccion": 0.9,
+      "tan_bajo": 0,
+      "aciertos": 36,
+      "porRango": 26,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.051185608,
+      "cuartoNulo": 0.075206409
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.169,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.067478896,
+      "cuartoNulo": 0.075206409
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": 0.041,
+      "deteccion": 0.3,
+      "tan_bajo": 8,
+      "aciertos": 12,
+      "porRango": null,
+      "posibles": [
+        8,
+        8
+      ],
+      "umbral95": 0.056789042,
+      "cuartoNulo": 0.075206409
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": 0.037,
+      "deteccion": 0.23,
+      "tan_bajo": 8,
+      "aciertos": 9,
+      "porRango": 1,
+      "posibles": [
+        8,
+        8
+      ],
+      "umbral95": 0.053071309,
+      "cuartoNulo": 0.075206409
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.051,
+      "deteccion": 0.72,
+      "tan_bajo": 2,
+      "aciertos": 29,
+      "porRango": 4,
+      "posibles": [
+        2,
+        2
+      ],
+      "umbral95": 0.039718604,
+      "cuartoNulo": 0.075206409
+    },
+    {
+      "edicion": 2,
+      "conjunto": "todas",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.085,
+      "deteccion": 0.88,
+      "tan_bajo": 0,
+      "aciertos": 35,
+      "porRango": 27,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.058011387,
+      "cuartoNulo": 0.075206409
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": 0.071,
+      "deteccion": 0.12,
+      "tan_bajo": 12,
+      "aciertos": 5,
+      "porRango": null,
+      "posibles": [
+        12,
+        12
+      ],
+      "umbral95": 0.097284336,
+      "cuartoNulo": 0.107520111
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.083,
+      "deteccion": 0.2,
+      "tan_bajo": 5,
+      "aciertos": 8,
+      "porRango": 5,
+      "posibles": [
+        5,
+        6
+      ],
+      "umbral95": 0.102752905,
+      "cuartoNulo": 0.107520111
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.112,
+      "deteccion": 0.6,
+      "tan_bajo": 1,
+      "aciertos": 24,
+      "porRango": 24,
+      "posibles": [
+        1,
+        1
+      ],
+      "umbral95": 0.105059461,
+      "cuartoNulo": 0.107520111
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.183,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.134119255,
+      "cuartoNulo": 0.107520111
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": 0.073,
+      "deteccion": 0.03,
+      "tan_bajo": 9,
+      "aciertos": 1,
+      "porRango": null,
+      "posibles": [
+        9,
+        9
+      ],
+      "umbral95": 0.115003918,
+      "cuartoNulo": 0.107520111
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": 0.065,
+      "deteccion": 0.12,
+      "tan_bajo": 13,
+      "aciertos": 5,
+      "porRango": 2,
+      "posibles": [
+        13,
+        13
+      ],
+      "umbral95": 0.092598039,
+      "cuartoNulo": 0.107520111
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.088,
+      "deteccion": 0.28,
+      "tan_bajo": 3,
+      "aciertos": 11,
+      "porRango": 11,
+      "posibles": [
+        2,
+        3
+      ],
+      "umbral95": 0.106845731,
+      "cuartoNulo": 0.107520111
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.11,
+      "deteccion": 0.72,
+      "tan_bajo": 0,
+      "aciertos": 29,
+      "porRango": 20,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.095835555,
+      "cuartoNulo": 0.107520111
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": 0.083,
+      "deteccion": 0.07,
+      "tan_bajo": 12,
+      "aciertos": 3,
+      "porRango": null,
+      "posibles": [
+        12,
+        13
+      ],
+      "umbral95": 0.111369825,
+      "cuartoNulo": 0.116174432
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": 0.092,
+      "deteccion": 0.1,
+      "tan_bajo": 6,
+      "aciertos": 4,
+      "porRango": 6,
+      "posibles": [
+        6,
+        7
+      ],
+      "umbral95": 0.124668107,
+      "cuartoNulo": 0.116174432
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.118,
+      "deteccion": 0.6,
+      "tan_bajo": 3,
+      "aciertos": 24,
+      "porRango": 24,
+      "posibles": [
+        3,
+        4
+      ],
+      "umbral95": 0.118353222,
+      "cuartoNulo": 0.116174432
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.182,
+      "deteccion": 0.85,
+      "tan_bajo": 0,
+      "aciertos": 34,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.146003522,
+      "cuartoNulo": 0.116174432
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": 0.084,
+      "deteccion": 0.05,
+      "tan_bajo": 7,
+      "aciertos": 2,
+      "porRango": null,
+      "posibles": [
+        7,
+        9
+      ],
+      "umbral95": 0.121370307,
+      "cuartoNulo": 0.116174432
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": 0.074,
+      "deteccion": 0.1,
+      "tan_bajo": 13,
+      "aciertos": 4,
+      "porRango": 1,
+      "posibles": [
+        13,
+        13
+      ],
+      "umbral95": 0.107633136,
+      "cuartoNulo": 0.116174432
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": 0.093,
+      "deteccion": 0.23,
+      "tan_bajo": 4,
+      "aciertos": 9,
+      "porRango": 9,
+      "posibles": [
+        4,
+        6
+      ],
+      "umbral95": 0.115058638,
+      "cuartoNulo": 0.116174432
+    },
+    {
+      "edicion": 2,
+      "conjunto": "A y B",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.114,
+      "deteccion": 0.55,
+      "tan_bajo": 2,
+      "aciertos": 22,
+      "porRango": 14,
+      "posibles": [
+        2,
+        2
+      ],
+      "umbral95": 0.108651123,
+      "cuartoNulo": 0.116174432
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": -0.011,
+      "deteccion": 0.25,
+      "tan_bajo": 4,
+      "aciertos": 10,
+      "porRango": null,
+      "posibles": [
+        4,
+        4
+      ],
+      "umbral95": 0.009727156,
+      "cuartoNulo": 0.029826725
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": -0.007,
+      "deteccion": 0.2,
+      "tan_bajo": 7,
+      "aciertos": 8,
+      "porRango": 8,
+      "posibles": [
+        6,
+        7
+      ],
+      "umbral95": 0.027800801,
+      "cuartoNulo": 0.029826725
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.033,
+      "deteccion": 0.75,
+      "tan_bajo": 2,
+      "aciertos": 30,
+      "porRango": 21,
+      "posibles": [
+        2,
+        2
+      ],
+      "umbral95": 0.011982239,
+      "cuartoNulo": 0.029826725
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.124,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.024471476,
+      "cuartoNulo": 0.029826725
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": -0.023,
+      "deteccion": 0.15,
+      "tan_bajo": 9,
+      "aciertos": 6,
+      "porRango": null,
+      "posibles": [
+        9,
+        9
+      ],
+      "umbral95": 0.018297288,
+      "cuartoNulo": 0.029826725
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": -0.021,
+      "deteccion": 0.2,
+      "tan_bajo": 11,
+      "aciertos": 8,
+      "porRango": 1,
+      "posibles": [
+        11,
+        11
+      ],
+      "umbral95": 0.002439813,
+      "cuartoNulo": 0.029826725
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": -0.006,
+      "deteccion": 0.3,
+      "tan_bajo": 3,
+      "aciertos": 12,
+      "porRango": 4,
+      "posibles": [
+        3,
+        3
+      ],
+      "umbral95": 0.009074484,
+      "cuartoNulo": 0.029826725
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "bruto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.038,
+      "deteccion": 0.68,
+      "tan_bajo": 0,
+      "aciertos": 27,
+      "porRango": 26,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.027700447,
+      "cuartoNulo": 0.029826725
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0,
+      "aumento": -0.035,
+      "deteccion": 0.17,
+      "tan_bajo": 2,
+      "aciertos": 7,
+      "porRango": null,
+      "posibles": [
+        2,
+        2
+      ],
+      "umbral95": -0.008099441,
+      "cuartoNulo": 0.024296244
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.25,
+      "aumento": -0.027,
+      "deteccion": 0.3,
+      "tan_bajo": 3,
+      "aciertos": 12,
+      "porRango": 5,
+      "posibles": [
+        3,
+        3
+      ],
+      "umbral95": -0.005505533,
+      "cuartoNulo": 0.024296244
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.5,
+      "aumento": 0.024,
+      "deteccion": 0.6,
+      "tan_bajo": 0,
+      "aciertos": 24,
+      "porRango": 24,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.013846856,
+      "cuartoNulo": 0.024296244
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "anterior",
+      "lambda": 0.75,
+      "aumento": 0.132,
+      "deteccion": 1,
+      "tan_bajo": 0,
+      "aciertos": 40,
+      "porRango": 40,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.01704629,
+      "cuartoNulo": 0.024296244
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0,
+      "aumento": -0.05,
+      "deteccion": 0.17,
+      "tan_bajo": 6,
+      "aciertos": 7,
+      "porRango": null,
+      "posibles": [
+        6,
+        6
+      ],
+      "umbral95": -0.014429033,
+      "cuartoNulo": 0.024296244
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.25,
+      "aumento": -0.042,
+      "deteccion": 0.2,
+      "tan_bajo": 6,
+      "aciertos": 8,
+      "porRango": 2,
+      "posibles": [
+        5,
+        6
+      ],
+      "umbral95": -0.007508816,
+      "cuartoNulo": 0.024296244
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.5,
+      "aumento": -0.024,
+      "deteccion": 0.4,
+      "tan_bajo": 1,
+      "aciertos": 16,
+      "porRango": 0,
+      "posibles": [
+        1,
+        1
+      ],
+      "umbral95": -0.01221987,
+      "cuartoNulo": 0.024296244
+    },
+    {
+      "edicion": 2,
+      "conjunto": "C y E",
+      "version": "estricto",
+      "modelo": "cualquiera",
+      "lambda": 0.75,
+      "aumento": 0.029,
+      "deteccion": 0.72,
+      "tan_bajo": 0,
+      "aciertos": 29,
+      "porRango": 25,
+      "posibles": [
+        0,
+        0
+      ],
+      "umbral95": 0.009195542,
+      "cuartoNulo": 0.024296244
+    }
+  ]
+}

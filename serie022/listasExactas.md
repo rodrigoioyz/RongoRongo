@@ -40,3 +40,5 @@ El [archivo de entrada](repeticionesListas.json) conserva la longitud y las posi
 Al agrupar 008 y 081, las clases de posiciones por sus componentes repetidos tienen tamaños 5, 3 y 1. Al separarlos, los tamaños son 5, 2, 1 y 1. Por ello se pueden recorrer 504 y 1.512 órdenes de clases equiprobables en lugar de 362.880 órdenes de posiciones. Un cálculo independiente en Python enumeró las 9! permutaciones de posiciones para las dos codificaciones y coincidió en los 24 recuentos. En taros obtuvo 293.760 y 195.360 máximos iguales o mayores, respectivamente.
 
 Ejecutar `node serie022/permutacionExacta.js`. El programa lee los intervalos de P de [R199](graficos.js), conserva 553 y comunica los dos coeficientes direccionales, el numerador de la cola conjunta, el total y la probabilidad. La comparación mantiene la hipótesis de nueve intervalos. No demuestra que los nueve sean entradas de la misma clase.
+
+[R219](plantasH.md) localiza la comparación de Davletshin en Hv11. [R220](formulaTaros.md) comprueba que añadir a cada entrada una única palabra común conserva los resultados exactos de los taros.

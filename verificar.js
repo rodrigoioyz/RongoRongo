@@ -71,6 +71,21 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R219–R222. Cálculo directo de H y los taros. Coherencia de los resúmenes de los programas externos.
+{
+ const plantas=require('./serie022/plantasH.js').comprobar()
+ assert.deepEqual(plantas,JSON.parse(read('serie022/cotejoPlantas.json')))
+ const r=require('./mamari/auditarRegistro.js').comprobar()
+ assert.equal(r.filas.filter(f=>f.posibles[0]===f.posibles[1]).length,71)
+ const cpu=JSON.parse(read('mamari/empatesRegistro.json'))
+ assert.deepEqual(cpu.base.filas.map(f=>f.diferenciasEntreMetodos),[8,0,3,0])
+ assert.deepEqual(cpu.base.filas,cpu.reducido.filas)
+ assert.deepEqual(cpu.entreReglas,[12,6])
+ assert(cpu.cambios.every(f=>f.segmentos===4224&&f.distintos===0))
+ for(const v of cpu.base.filas.filter(f=>f.decimales===9))assert.deepEqual(v.todas,v.baseHistorica)
+ console.log('R219–R222 · Plantas de H, fórmula de los taros, 96 tasas y dos reglas de alineación')
+}
+
 // R218. Control de las cuatro salidas redondeadas. El recálculo usa el módulo Python de referencia.
 {
  const x=JSON.parse(read('mamari/vecinosPorPeriodo.json'))

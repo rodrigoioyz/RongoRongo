@@ -4233,5 +4233,75 @@
     "version": null,
     "revision": "Mamari · R218",
     "ruta": "mamari/vecinosPorPeriodo.json"
+  },
+  {
+    "name": "plantasH.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Serie 022 · R219",
+    "ruta": "serie022/plantasH.md"
+  },
+  {
+    "name": "plantasH.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Serie 022 · R219",
+    "ruta": "serie022/plantasH.js"
+  },
+  {
+    "name": "cotejoPlantas.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Serie 022 · R219",
+    "ruta": "serie022/cotejoPlantas.json"
+  },
+  {
+    "name": "formulaTaros.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Serie 022 · R220",
+    "ruta": "serie022/formulaTaros.md"
+  },
+  {
+    "name": "sensibilidadRegistro.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R221",
+    "ruta": "mamari/sensibilidadRegistro.md"
+  },
+  {
+    "name": "auditarRegistro.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R221",
+    "ruta": "mamari/auditarRegistro.js"
+  },
+  {
+    "name": "controlRegistro.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R221",
+    "ruta": "mamari/controlRegistro.json"
+  },
+  {
+    "name": "empatesRegistro.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R222",
+    "ruta": "mamari/empatesRegistro.md"
+  },
+  {
+    "name": "contrastarRegistro.py",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R222",
+    "ruta": "mamari/contrastarRegistro.py"
+  },
+  {
+    "name": "empatesRegistro.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R222",
+    "ruta": "mamari/empatesRegistro.json"
   }
 ]

@@ -77,4 +77,4 @@ function comprobar(){
  return r
 }
 if(require.main===module)console.log(JSON.stringify(comprobar(),null,2))
-module.exports={calcular,comprobar}
+module.exports={calcular,comprobar,plantilla,evaluar,ventanas}

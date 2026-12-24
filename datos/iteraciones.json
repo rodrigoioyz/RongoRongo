@@ -4007,6 +4007,63 @@
         "vecinosPorPeriodo.py",
         "vecinosPorPeriodo.json"
       ]
+    },
+    {
+      "id": "R219",
+      "fecha": "2026-12-24",
+      "tema": "Serie 022 y las plantas de H",
+      "pregunta": "¿Las dos listas de plantas de Davletshin coinciden con la serie de 022?",
+      "estado": "Pasajes diferentes",
+      "hallazgo": "Davletshin (2012b, fig. 1c y p. 251) localiza las dos listas en Hv11. La serie comparada en R199 está en Hr5–Hr6. Las dos matrices contienen cuatro 022 en Hv11 y ningún 015. Los 20 y 22 pares 015 022 del corpus por línea se concentran en los pasajes correspondientes de H, P y Q.",
+      "decision": "Distinguir la comparación con dos listas narrativas del Manuscrito E de la identificación del contenido de 022. Revisar la ventana del 041.074 de Hv11 también en su contexto vegetal propuesto.",
+      "fuentes": [
+        "plantasH.md",
+        "plantasH.js",
+        "cotejoPlantas.json"
+      ]
+    },
+    {
+      "id": "R220",
+      "fecha": "2026-12-24",
+      "tema": "Serie 022 y la fórmula de los taros",
+      "pregunta": "¿Cambia el ajuste al introducir cada nombre con una misma palabra?",
+      "estado": "Invariancia de la prueba",
+      "hallazgo": "Las 36 parejas de cada ventana pasan de compartir cero o una palabra a compartir una o dos. La correlación centrada y las colas exactas se mantienen en 408 de 504 y 814 de 1.512. Con dos palabras fijas el límite de dos satura el vector.",
+      "decision": "Para evaluar un numeral buscar contrastes con cantidades distintas o con una ausencia documentada de la fórmula. Una constante no distingue los órdenes de esta lista.",
+      "fuentes": [
+        "formulaTaros.md",
+        "plantasH.js",
+        "cotejoPlantas.json",
+        "permutacionExacta.js"
+      ]
+    },
+    {
+      "id": "R221",
+      "fecha": "2026-12-24",
+      "tema": "Registro de Jaussen",
+      "pregunta": "¿Qué sensibilidad tiene el contraste restringido a los pares internos de A y B?",
+      "estado": "96 tasas comprobadas",
+      "hallazgo": "Las 640 simulaciones reutilizan 2.560 aumentos globales de las 800 de R210. Con λ del 75 % y lado aleatorio en A y B, el umbral por celda da 22–29 detecciones de 40. La regla por rango de R211 da 14–33. A λ del 50 % obtiene 9–13.",
+      "decision": "Comunicar los enteros y las dos reglas. Los controles de A y B tienen poca sensibilidad a algunos mecanismos y no equivalen al reentrenamiento de R218.",
+      "fuentes": [
+        "sensibilidadRegistro.md",
+        "auditarRegistro.js",
+        "controlRegistro.json"
+      ]
+    },
+    {
+      "id": "R222",
+      "fecha": "2026-12-24",
+      "tema": "Alineación y procedencia del registro",
+      "pregunta": "¿Qué efectos se pueden reproducir al cambiar el algoritmo y las instrucciones de NumPy?",
+      "estado": "Control de empates",
+      "hallazgo": "En el mismo equipo los dos algoritmos difieren en ocho segmentos de D1 y tres de D2. Comparando a nueve decimales coinciden en 4.224 de 4.224 por edición. Desactivar AVX, AVX2, F16C y FMA3 no altera la ruta rápida local. Separar los pares después de entrenar en el corpus recupera las cifras observadas de D2.",
+      "decision": "Mantener los protocolos y sus valores p separados. El control valida una regla de desempate local sin atribuir al procesador toda la divergencia histórica.",
+      "fuentes": [
+        "empatesRegistro.md",
+        "contrastarRegistro.py",
+        "empatesRegistro.json"
+      ]
     }
   ]
 }

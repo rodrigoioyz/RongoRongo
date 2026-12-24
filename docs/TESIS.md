@@ -72,6 +72,8 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R214–R216 | ¿Se recupera el traslado descrito por Guy? | [Keiti](../mamari/keitiGuy.md) y [controles](../mamari/controlesKeiti.md). Se localiza el cambio entre Ev1 y Ev2. Las ediciones discrepan sobre el tamaño y el sentido del bloque. |
 | R217 | ¿Qué efecto pudo tener la toma de notas? | El [registro se acorta](../mamari/registroJaussen.md). No se puede medir qué habría omitido Jaussen. |
 | R218 | ¿Oculta la mezcla de tablillas una dependencia local? | El [contraste por período](../mamari/vecinosPorPeriodo.md) vuelve a entrenar en cada par de tablillas y separa las versiones completa y estricta. |
+| R219–R220 | ¿Hablan de plantas los intervalos de 022? | [Las dos listas](../serie022/plantasH.md) están en la otra cara. [Agregar el numeral](../serie022/formulaTaros.md) a toda la lista de taros no distingue un orden de otro. |
+| R221–R222 | ¿Cómo afectan la selección de pares y los empates? | La [sensibilidad por registro](../mamari/sensibilidadRegistro.md) depende de la regla. La [comparación a nueve decimales](../mamari/empatesRegistro.md) iguala las asignaciones locales de los dos algoritmos. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

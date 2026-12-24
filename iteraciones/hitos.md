@@ -2401,3 +2401,47 @@ Con 100 intercambios por edición y período, los cuatro contrastes unilaterales
 **Decisión.** Examinar por separado el número de pares y el ajuste de cada período. Con dos tablillas por muestra cambia el entrenamiento y la comparación no identifica el efecto causal del registro de Jaussen.
 
 [vecinosPorPeriodo.md](../mamari/vecinosPorPeriodo.md) · [vecinosPorPeriodo.py](../mamari/vecinosPorPeriodo.py) · [vecinosPorPeriodo.json](../mamari/vecinosPorPeriodo.json)
+
+## R219
+
+**Serie 022 y las plantas de H · ¿Las dos listas de plantas de Davletshin coinciden con la serie de 022?**
+2026-12-24 · Pasajes diferentes
+
+Davletshin (2012b, fig. 1c y p. 251) localiza las dos listas en Hv11. La serie comparada en R199 está en Hr5–Hr6. Las dos matrices contienen cuatro 022 en Hv11 y ningún 015. Los 20 y 22 pares 015 022 del corpus por línea se concentran en los pasajes correspondientes de H, P y Q.
+
+**Decisión.** Distinguir la comparación con dos listas narrativas del Manuscrito E de la identificación del contenido de 022. Revisar la ventana del 041.074 de Hv11 también en su contexto vegetal propuesto.
+
+[plantasH.md](../serie022/plantasH.md) · [plantasH.js](../serie022/plantasH.js) · [cotejoPlantas.json](../serie022/cotejoPlantas.json)
+
+## R220
+
+**Serie 022 y la fórmula de los taros · ¿Cambia el ajuste al introducir cada nombre con una misma palabra?**
+2026-12-24 · Invariancia de la prueba
+
+Las 36 parejas de cada ventana pasan de compartir cero o una palabra a compartir una o dos. La correlación centrada y las colas exactas se mantienen en 408 de 504 y 814 de 1.512. Con dos palabras fijas el límite de dos satura el vector.
+
+**Decisión.** Para evaluar un numeral buscar contrastes con cantidades distintas o con una ausencia documentada de la fórmula. Una constante no distingue los órdenes de esta lista.
+
+[formulaTaros.md](../serie022/formulaTaros.md) · [plantasH.js](../serie022/plantasH.js) · [cotejoPlantas.json](../serie022/cotejoPlantas.json) · [permutacionExacta.js](../serie022/permutacionExacta.js)
+
+## R221
+
+**Registro de Jaussen · ¿Qué sensibilidad tiene el contraste restringido a los pares internos de A y B?**
+2026-12-24 · 96 tasas comprobadas
+
+Las 640 simulaciones reutilizan 2.560 aumentos globales de las 800 de R210. Con λ del 75 % y lado aleatorio en A y B, el umbral por celda da 22–29 detecciones de 40. La regla por rango de R211 da 14–33. A λ del 50 % obtiene 9–13.
+
+**Decisión.** Comunicar los enteros y las dos reglas. Los controles de A y B tienen poca sensibilidad a algunos mecanismos y no equivalen al reentrenamiento de R218.
+
+[sensibilidadRegistro.md](../mamari/sensibilidadRegistro.md) · [auditarRegistro.js](../mamari/auditarRegistro.js) · [controlRegistro.json](../mamari/controlRegistro.json)
+
+## R222
+
+**Alineación y procedencia del registro · ¿Qué efectos se pueden reproducir al cambiar el algoritmo y las instrucciones de NumPy?**
+2026-12-24 · Control de empates
+
+En el mismo equipo los dos algoritmos difieren en ocho segmentos de D1 y tres de D2. Comparando a nueve decimales coinciden en 4.224 de 4.224 por edición. Desactivar AVX, AVX2, F16C y FMA3 no altera la ruta rápida local. Separar los pares después de entrenar en el corpus recupera las cifras observadas de D2.
+
+**Decisión.** Mantener los protocolos y sus valores p separados. El control valida una regla de desempate local sin atribuir al procesador toda la divergencia histórica.
+
+[empatesRegistro.md](../mamari/empatesRegistro.md) · [contrastarRegistro.py](../mamari/contrastarRegistro.py) · [empatesRegistro.json](../mamari/empatesRegistro.json)

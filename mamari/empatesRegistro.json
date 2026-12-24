@@ -1,0 +1,510 @@
+{
+  "firmas": {
+    "pruebas_metoro.py": "f8f2382829994ae2166bd0e24a389c3363f6019f8c2eaf03c6d026a2cbfaa3a1",
+    "sensibilidad_vecinos.py": "8c6e85a87b8f87d1f3e5a19d93b433863da27523aa38962487fdb192ac943c23"
+  },
+  "base": {
+    "numpy": "2.3.5",
+    "funciones": [
+      "AVX",
+      "AVX2",
+      "F16C",
+      "FMA3",
+      "MMX",
+      "POPCNT",
+      "SSE",
+      "SSE2",
+      "SSE3",
+      "SSE41",
+      "SSE42",
+      "SSSE3"
+    ],
+    "filas": [
+      {
+        "edicion": 1,
+        "decimales": null,
+        "todas": {
+          "bruto": [
+            1152,
+            0.038084235
+          ],
+          "estricto": [
+            994,
+            0.03265353
+          ]
+        },
+        "baseHistorica": {
+          "bruto": [
+            1158,
+            0.035857366
+          ],
+          "estricto": [
+            996,
+            0.030912016
+          ]
+        },
+        "diferenciasEntreMetodos": 8,
+        "AB": {
+          "bruto": [
+            316,
+            0.022430701
+          ],
+          "estricto": [
+            297,
+            0.025067562
+          ]
+        },
+        "CE": {
+          "bruto": [
+            445,
+            -0.004149926
+          ],
+          "estricto": [
+            379,
+            -0.033138975
+          ]
+        },
+        "CE_sin_Cb1": {
+          "bruto": [
+            422,
+            -0.008653634
+          ],
+          "estricto": [
+            359,
+            -0.044212037
+          ]
+        }
+      },
+      {
+        "edicion": 1,
+        "decimales": 9,
+        "todas": {
+          "bruto": [
+            1157,
+            0.035696499
+          ],
+          "estricto": [
+            1003,
+            0.028251721
+          ]
+        },
+        "baseHistorica": {
+          "bruto": [
+            1157,
+            0.035696499
+          ],
+          "estricto": [
+            1003,
+            0.028251721
+          ]
+        },
+        "diferenciasEntreMetodos": 0,
+        "AB": {
+          "bruto": [
+            316,
+            0.022589372
+          ],
+          "estricto": [
+            298,
+            0.025137566
+          ]
+        },
+        "CE": {
+          "bruto": [
+            449,
+            -0.012227082
+          ],
+          "estricto": [
+            380,
+            -0.039208653
+          ]
+        },
+        "CE_sin_Cb1": {
+          "bruto": [
+            426,
+            -0.017246234
+          ],
+          "estricto": [
+            360,
+            -0.050601026
+          ]
+        }
+      },
+      {
+        "edicion": 2,
+        "decimales": null,
+        "todas": {
+          "bruto": [
+            1257,
+            0.03658022
+          ],
+          "estricto": [
+            1078,
+            0.023605239
+          ]
+        },
+        "baseHistorica": {
+          "bruto": [
+            1256,
+            0.036032393
+          ],
+          "estricto": [
+            1077,
+            0.022959289
+          ]
+        },
+        "diferenciasEntreMetodos": 3,
+        "AB": {
+          "bruto": [
+            346,
+            0.056710108
+          ],
+          "estricto": [
+            327,
+            0.064603737
+          ]
+        },
+        "CE": {
+          "bruto": [
+            500,
+            -0.042656864
+          ],
+          "estricto": [
+            416,
+            -0.087799978
+          ]
+        },
+        "CE_sin_Cb1": {
+          "bruto": [
+            490,
+            -0.045200359
+          ],
+          "estricto": [
+            407,
+            -0.08951563
+          ]
+        }
+      },
+      {
+        "edicion": 2,
+        "decimales": 9,
+        "todas": {
+          "bruto": [
+            1256,
+            0.035935398
+          ],
+          "estricto": [
+            1077,
+            0.022832292
+          ]
+        },
+        "baseHistorica": {
+          "bruto": [
+            1256,
+            0.035935398
+          ],
+          "estricto": [
+            1077,
+            0.022832292
+          ]
+        },
+        "diferenciasEntreMetodos": 0,
+        "AB": {
+          "bruto": [
+            346,
+            0.056534827
+          ],
+          "estricto": [
+            327,
+            0.064342618
+          ]
+        },
+        "CE": {
+          "bruto": [
+            499,
+            -0.043862105
+          ],
+          "estricto": [
+            415,
+            -0.089346136
+          ]
+        },
+        "CE_sin_Cb1": {
+          "bruto": [
+            489,
+            -0.046430108
+          ],
+          "estricto": [
+            406,
+            -0.09110041
+          ]
+        }
+      }
+    ]
+  },
+  "reducido": {
+    "numpy": "2.3.5",
+    "funciones": [
+      "MMX",
+      "POPCNT",
+      "SSE",
+      "SSE2",
+      "SSE3",
+      "SSE41",
+      "SSE42",
+      "SSSE3"
+    ],
+    "filas": [
+      {
+        "edicion": 1,
+        "decimales": null,
+        "todas": {
+          "bruto": [
+            1152,
+            0.038084235
+          ],
+          "estricto": [
+            994,
+            0.03265353
+          ]
+        },
+        "baseHistorica": {
+          "bruto": [
+            1158,
+            0.035857366
+          ],
+          "estricto": [
+            996,
+            0.030912016
+          ]
+        },
+        "diferenciasEntreMetodos": 8,
+        "AB": {
+          "bruto": [
+            316,
+            0.022430701
+          ],
+          "estricto": [
+            297,
+            0.025067562
+          ]
+        },
+        "CE": {
+          "bruto": [
+            445,
+            -0.004149926
+          ],
+          "estricto": [
+            379,
+            -0.033138975
+          ]
+        },
+        "CE_sin_Cb1": {
+          "bruto": [
+            422,
+            -0.008653634
+          ],
+          "estricto": [
+            359,
+            -0.044212037
+          ]
+        }
+      },
+      {
+        "edicion": 1,
+        "decimales": 9,
+        "todas": {
+          "bruto": [
+            1157,
+            0.035696499
+          ],
+          "estricto": [
+            1003,
+            0.028251721
+          ]
+        },
+        "baseHistorica": {
+          "bruto": [
+            1157,
+            0.035696499
+          ],
+          "estricto": [
+            1003,
+            0.028251721
+          ]
+        },
+        "diferenciasEntreMetodos": 0,
+        "AB": {
+          "bruto": [
+            316,
+            0.022589372
+          ],
+          "estricto": [
+            298,
+            0.025137566
+          ]
+        },
+        "CE": {
+          "bruto": [
+            449,
+            -0.012227082
+          ],
+          "estricto": [
+            380,
+            -0.039208653
+          ]
+        },
+        "CE_sin_Cb1": {
+          "bruto": [
+            426,
+            -0.017246234
+          ],
+          "estricto": [
+            360,
+            -0.050601026
+          ]
+        }
+      },
+      {
+        "edicion": 2,
+        "decimales": null,
+        "todas": {
+          "bruto": [
+            1257,
+            0.03658022
+          ],
+          "estricto": [
+            1078,
+            0.023605239
+          ]
+        },
+        "baseHistorica": {
+          "bruto": [
+            1256,
+            0.036032393
+          ],
+          "estricto": [
+            1077,
+            0.022959289
+          ]
+        },
+        "diferenciasEntreMetodos": 3,
+        "AB": {
+          "bruto": [
+            346,
+            0.056710108
+          ],
+          "estricto": [
+            327,
+            0.064603737
+          ]
+        },
+        "CE": {
+          "bruto": [
+            500,
+            -0.042656864
+          ],
+          "estricto": [
+            416,
+            -0.087799978
+          ]
+        },
+        "CE_sin_Cb1": {
+          "bruto": [
+            490,
+            -0.045200359
+          ],
+          "estricto": [
+            407,
+            -0.08951563
+          ]
+        }
+      },
+      {
+        "edicion": 2,
+        "decimales": 9,
+        "todas": {
+          "bruto": [
+            1256,
+            0.035935398
+          ],
+          "estricto": [
+            1077,
+            0.022832292
+          ]
+        },
+        "baseHistorica": {
+          "bruto": [
+            1256,
+            0.035935398
+          ],
+          "estricto": [
+            1077,
+            0.022832292
+          ]
+        },
+        "diferenciasEntreMetodos": 0,
+        "AB": {
+          "bruto": [
+            346,
+            0.056534827
+          ],
+          "estricto": [
+            327,
+            0.064342618
+          ]
+        },
+        "CE": {
+          "bruto": [
+            499,
+            -0.043862105
+          ],
+          "estricto": [
+            415,
+            -0.089346136
+          ]
+        },
+        "CE_sin_Cb1": {
+          "bruto": [
+            489,
+            -0.046430108
+          ],
+          "estricto": [
+            406,
+            -0.09110041
+          ]
+        }
+      }
+    ]
+  },
+  "cambios": [
+    {
+      "edicion": 1,
+      "decimales": null,
+      "segmentos": 4224,
+      "distintos": 0
+    },
+    {
+      "edicion": 1,
+      "decimales": 9,
+      "segmentos": 4224,
+      "distintos": 0
+    },
+    {
+      "edicion": 2,
+      "decimales": null,
+      "segmentos": 4224,
+      "distintos": 0
+    },
+    {
+      "edicion": 2,
+      "decimales": 9,
+      "segmentos": 4224,
+      "distintos": 0
+    }
+  ],
+  "entreReglas": [
+    12,
+    6
+  ]
+}

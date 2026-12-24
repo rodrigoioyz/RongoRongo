@@ -21,6 +21,7 @@
 - [R208 · Los dos extremos](limites022.md) encuentra el pasaje sin buscar 554 ni 553. Se puede repetir con `node serie022/limites022.js`.
 - [R209 · Las catorce apariciones de 551](variantes551.md) coteja las láminas de Barthel y comprueba cuánto cambia el resultado al preservar las letras de los vecinos. Se puede repetir con `node serie022/variantes551.js`.
 - [R213 · Doce listas y dos codificaciones](listasExactas.md) incluye los diez taros y compara todas las permutaciones en ambos sentidos. Ejecutar `node serie022/permutacionExacta.js`.
+- [R219 · Las plantas de H](plantasH.md) ubica los dos pasajes en las dos caras. [R220 · El numeral común](formulaTaros.md) prueba qué cambia al repetir la misma palabra antes de los diez nombres de taros. Ejecutar `node serie022/plantasH.js`.
 
 ## Para repetir el análisis
 
