@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 239 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 240 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -245,3 +245,4 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R237](hitos.md#r237) | Los crecientes de Ca8 | ¿Dónde queda 003.040 si se cuenta desde Kokore y desde Mutu? | Ajuste local condicionado |
 | [R238](hitos.md#r238) | Rongo fuera de Rapa Nui | ¿Se puede predecir el mismo nombre en las otras 44 listas? | Sin transferencia del nombre |
 | [R239](hitos.md#r239) | Dos noches contiguas | ¿Se repite el signo 003 cuando vuelve el componente Rongo? | Repetición gráfica ausente |
+| [R240](hitos.md#r240) | El final del calendario escolar | ¿Se conserva el orden de las dos últimas noches en el programa rapanui de 2012? | Variante documental |

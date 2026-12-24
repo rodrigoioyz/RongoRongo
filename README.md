@@ -23,6 +23,7 @@
 | [Qué recitó Metoro en Keiti](inventario/keiti430.md) | R234–R235 · Las siete repeticiones completas de *hokohuki* y *kiore* coinciden localmente con una fórmula gráfica. Fallan los dos pronósticos de Er1. |
 | [Réplica de la prueba de Keiti](inventario/revisionKeiti.md) | R236 · Diez marcos con doble *hokohuki*, siete con doble *kiore* y seis con el mismo par gráfico exacto. |
 | [El lugar de Rongo en Mamari](mamari/rongoCa8.md) · [Plan previo](mamari/planRongoCa8.md) | R237–R239 · El orden rapanui permite proponer Rongo sin ver el 003. La predicción del nombre falla fuera de la isla. |
+| [Las dos últimas lunas de Ca8](mamari/ordenFinalCa8.md) | R240 · El programa escolar de 2012 conserva el par de nombres con Rongo y ofrece un orden final distinto. |
 | [La serie de 022](serie022/README.md) · [Comparación de los dibujos](serie022/formas.md) · [Metoro y Mamari](serie022/voz022.md) | R198–R203 · Tahua y P coinciden en los últimos cinco intervalos. Las diez marcas de Aa1 superan las siete menciones de *tapamea*. Se contrastó la hipótesis de ocho nombres con 94 tablas distintas del corpus rapanui. |
 | [Mamari, las 28 líneas](mamari/README.md#mamari-línea-por-línea) · [Ca1–Ca14](mamari/lecturaCa.md) · [Cb1–Cb14](mamari/lecturaCb.md) | R192–R197 · Dos transcripciones, 802 segmentos de Metoro y 140 glosas en español. Cada línea distingue lo que se reconoce, lo que se infiere y lo que sigue abierto. |
 | [Las seis vueltas de Ca10 a Ca12](mamari/serieMoko.md) | R194 · En esta serie 400 y 430 coinciden con dos maneras de describir el ave. El contraste no se sostiene como regla general. |
@@ -38,10 +39,10 @@
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
 | [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 78 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 239 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 240 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 644 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 645 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
 ## Contexto

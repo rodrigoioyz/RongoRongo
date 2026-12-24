@@ -2632,3 +2632,14 @@ Rongo y Rongo Tane son consecutivos en tres listas locales y en ninguna externa.
 **Decisión.** Distinguir el control de repetición previsto del examen posterior de los nombres vecinos. No asignar una lectura a 003 ni a 600 por posición.
 
 [planRongoCa8.md](../mamari/planRongoCa8.md) · [rongoCa8.md](../mamari/rongoCa8.md) · [rongoCa8.js](../mamari/rongoCa8.js) · [rongoCa8.json](../mamari/rongoCa8.json)
+
+## R240
+
+**El final del calendario escolar · ¿Se conserva el orden de las dos últimas noches en el programa rapanui de 2012?**
+2026-12-24 · Variante documental
+
+La página 109 del programa de tercer año conserva Oroŋo y Oroŋo ta’ane consecutivos y termina en Tireo y Motu. Solo una serie se rotula con Ko kore. El último nombre impreso difiere de Mutu.
+
+**Decisión.** No añadir la columna como prueba independiente ni normalizar Motu por conjetura. Las dos últimas lunas gráficas no distinguen los órdenes.
+
+[ordenFinalCa8.md](../mamari/ordenFinalCa8.md) · [rongoCa8.md](../mamari/rongoCa8.md) · [planRongoCa8.md](../mamari/planRongoCa8.md)

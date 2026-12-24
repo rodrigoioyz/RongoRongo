@@ -142,3 +142,5 @@ En [R210](../mamari/sensibilidadMetoro.md) y [R211](../mamari/calibracionMetoro.
 [R236](../inventario/revisionKeiti.md) reproduce la prueba externa. El número de pares exactos cambia entre ediciones. En Er9 la última expresión de la ventana es *koia kua moe*. Mantener cerrada esa serie como prueba de lectura individual.
 
 [R237–R239](../mamari/rongoCa8.md) separan la posición de 003.040 de la identificación de un signo. Los dos criterios externos ya se probaron en las 44 listas disponibles. No presentar Tangaroa ni el desplazamiento de Rongo como predicciones previas. Buscar un testimonio rapanui independiente que documente la transición hacia Mutu y permita distinguir si 600 ocupa una noche. Un nuevo ejemplar de una de las mismas listas no resolvería la dependencia.
+
+[R240](../mamari/ordenFinalCa8.md) documenta la variante Tireo y Motu en el programa rapanui de 2012. Antes de contarla como otra lista, esclarecer su procedencia y conservar la distinción entre Motu y Mutu.

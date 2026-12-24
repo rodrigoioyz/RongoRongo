@@ -4311,6 +4311,20 @@
         "rongoCa8.js",
         "rongoCa8.json"
       ]
+    },
+    {
+      "id": "R240",
+      "fecha": "2026-12-24",
+      "tema": "El final del calendario escolar",
+      "pregunta": "¿Se conserva el orden de las dos últimas noches en el programa rapanui de 2012?",
+      "estado": "Variante documental",
+      "hallazgo": "La página 109 del programa de tercer año conserva Oroŋo y Oroŋo ta’ane consecutivos y termina en Tireo y Motu. Solo una serie se rotula con Ko kore. El último nombre impreso difiere de Mutu.",
+      "decision": "No añadir la columna como prueba independiente ni normalizar Motu por conjetura. Las dos últimas lunas gráficas no distinguen los órdenes.",
+      "fuentes": [
+        "ordenFinalCa8.md",
+        "rongoCa8.md",
+        "planRongoCa8.md"
+      ]
     }
   ]
 }

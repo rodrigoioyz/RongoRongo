@@ -6,6 +6,8 @@
 
 [R237–R239](rongoCa8.md) comparan los crecientes de Ca8 con 48 listas de noches sin usar el recitado. El nombre que encaja en tres listas locales cambia al pasar a otros calendarios. El [plan previo](planRongoCa8.md) separa lo previsto de las coincidencias observadas después.
 
+[R240](ordenFinalCa8.md) coteja los dos últimos puestos con la tabla del programa rapanui de 2012.
+
 ## Mamari línea por línea
 
 R192–R197, R204–R206, R210–R212, R214–R218 y R221–R222 · 24 de diciembre de 2026
