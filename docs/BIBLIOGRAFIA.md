@@ -135,6 +135,10 @@ Rapa Nui artist. (Siglo XIX). *Rei miro (gorget)* [Pectoral de madera, pieza 197
 
 *Rongorongo corpus* [Catálogo de piezas y colecciones]. (s. f.). The Rongorongo of Easter Island. Recuperado el 23 de diciembre de 2026, de https://kohaumotu.org/rongorongo_org/corpus/1.html
 
+*Rongorongo E-r Keiti* [Fotografía reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_E-r_Keiti.jpg
+
+*Rongorongo E-r Keiti raw* [Fotografía del recto de Keiti, Universidad Católica de Lovaina]. (s. f.). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_E-r_Keiti_raw.jpg
+
 *Rongorongo G-v Small Santiago* [Fotografía retocada reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_G-v_Small_Santiago.jpg
 
 *Rongorongo H-v Great Santiago (unretouched)* [Fotografía reproducida en S.-C. Chauvet, L’île de Pâques et ses mystères, Éditions Tel]. (1935). Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Rongorongo_H-v_Great_Santiago_%28unretouched%29.jpg
@@ -162,6 +166,8 @@ Valério, M. (2024). The Rongorongo ‘lunar calendar’ of Rapa Nui (Easter Isl
 Valério, M., Tamburini, F., & Corazza, M. (2026a). Computational analysis reveals historical trajectory of East Polynesian lunar calendars. *PLOS ONE, 21*(7), e0353287. https://doi.org/10.1371/journal.pone.0353287
 
 Valério, M., Tamburini, F., & Corazza, M. (2026b). *S1 Dataset. Spreadsheet with the calendrical lists in notational form as used for computational analysis* [Conjunto de datos]. PLOS ONE. https://doi.org/10.1371/journal.pone.0353287.s002
+
+Wieczorek, R. M. (2011). Astronomical content in rongorongo tablet Keiti. *Journal de la Société des Océanistes, 132*, 5–16. https://doi.org/10.4000/jso.6272
 
 Wieczorek, R. (2011). The double-body glyphs and palaeographic chronology in the rongorongo script. *Rapa Nui Journal, 25*(2), 31–40.
 
@@ -238,6 +244,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R219](../serie022/plantasH.md) · [R220](../serie022/formulaTaros.md) | Davletshin (2012b, fig. 1c y p. 251, y 2022, fig. 6b, pp. 203–204 y nota 12) · Barthel (1978, taros) · CEIPP [Hr5](https://kohaumotu.org/rongorongo_org/h/hr05.html), [Hr6](https://kohaumotu.org/rongorongo_org/h/hr06.html) y [Hv11](https://kohaumotu.org/rongorongo_org/h/hv11.html). Barthel (1974) se cita por Davletshin (2022). |
 | [R221](../mamari/sensibilidadRegistro.md) · [R222](../mamari/empatesRegistro.md) | Serie histórica de R210, criterio de R211, control de R218 y archivo por registro identificado por su huella en R221. |
 | [R223–R224](../inventario/cotejo.md) · [R225–R227](../inventario/transferencia.md) | Barthel (1958, pp. 38–42 y [láminas 3–7](https://kohaumotu.org/Rongorongo/Barthel/Barthel_Formentafeln.pdf)) · CEIPP, [sistema de códigos](https://www.kohaumotu.org/rongorongo_org/corpus/codes.html) · Pozdniakov y Pozdniakov (2006) como antecedente estadístico · matrices de Viento_lluvia y archivos identificados en R223. |
+| [R228–R229](../inventario/prueba430.md) · [R230](../inventario/formas430.md) · [R231–R233](../inventario/contrastes430.md) | Spaelti, s. f., paralelos P–H–Q 2 y 3, Ab y Cb · Thomson, 1891 · Fotografías de Tahua, Mamari y P indicadas en R230 · Matrices de R045 |
+| [R234–R235](../inventario/keiti430.md) | R. M. Wieczorek, 2011, tabla 3 · Barthel, 1958, recitación de Keiti · *Rongorongo E-r Keiti* y *Rongorongo E-r Keiti raw* · R035 y R045 |
 
 ## Ediciones digitales y pasajes
 

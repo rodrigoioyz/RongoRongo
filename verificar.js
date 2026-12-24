@@ -568,3 +568,21 @@ for (const nombre of ["lineasCb","cruceCb","ordenCb","bloqueCa8","inicioAve"]) {
   assert.deepStrictEqual(JSON.parse(salida), JSON.parse(read(archivo + '.json')), nombre)
 }
 console.log('R147–R156 · siete archivos gráficos verificados y cinco cálculos reproducidos')
+
+// R228–R235. Verificar centros, descartes, recortes y ventanas orales.
+for(const nombre of ['prueba430','contrastes430','keiti430']) {
+  require('node:child_process').execFileSync(process.execPath,
+    [require.resolve('./inventario/'+nombre+'.js'),'--verificar'],{maxBuffer:4000000})
+}
+for(const [n,sha] of Object.entries({
+  430:'fbe227c3a5c7d4bccf99bf0b352797089990bdb8424cf34ad1031a1f0bbe8fb5',
+  431:'4aec2007482d55cd63a32fc24e946134d003d910f5652c61c395640b3bb6571e',
+  445:'d058bf0989b7dceabac4a125b39aca43b8cd4629848c4046d7977b6f01e19658',
+  630:'66db263bc7e7327979592ae7b56c77ebefecdf73ad01664b4f26cc7c3ae36564',
+  631:'62202fc420e87795b5bda1a3e75a9cc94592843079c67a2da7a1d137340ba55a'
+})) {
+  const png=fs.readFileSync('inventario/Tahua-'+n+'.png')
+  assert.equal(require('node:crypto').createHash('sha256').update(png).digest('hex'),sha,n)
+  assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],[360,166])
+}
+console.log('R228–R235 · Tres cálculos y cinco fotografías parciales de Tahua verificados')

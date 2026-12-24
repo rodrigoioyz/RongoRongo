@@ -4331,5 +4331,138 @@
     "version": null,
     "revision": "Inventario · R225",
     "ruta": "inventario/transferencia.md"
+  },
+  {
+    "name": "protocolo430.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R228",
+    "ruta": "inventario/protocolo430.md"
+  },
+  {
+    "name": "prueba430.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R228",
+    "ruta": "inventario/prueba430.md"
+  },
+  {
+    "name": "prueba430.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R228",
+    "ruta": "inventario/prueba430.js"
+  },
+  {
+    "name": "prueba430.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R228",
+    "ruta": "inventario/prueba430.json"
+  },
+  {
+    "name": "formas430.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R230",
+    "ruta": "inventario/formas430.md"
+  },
+  {
+    "name": "recortes430.ps1",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R230",
+    "ruta": "inventario/recortes430.ps1"
+  },
+  {
+    "name": "Tahua-430.png",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R230",
+    "ruta": "inventario/Tahua-430.png"
+  },
+  {
+    "name": "Tahua-431.png",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R230",
+    "ruta": "inventario/Tahua-431.png"
+  },
+  {
+    "name": "Tahua-630.png",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R230",
+    "ruta": "inventario/Tahua-630.png"
+  },
+  {
+    "name": "Tahua-631.png",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R230",
+    "ruta": "inventario/Tahua-631.png"
+  },
+  {
+    "name": "Tahua-445.png",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R230",
+    "ruta": "inventario/Tahua-445.png"
+  },
+  {
+    "name": "planTahua430.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R231",
+    "ruta": "inventario/planTahua430.md"
+  },
+  {
+    "name": "contrastes430.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R231",
+    "ruta": "inventario/contrastes430.md"
+  },
+  {
+    "name": "contrastes430.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R231",
+    "ruta": "inventario/contrastes430.js"
+  },
+  {
+    "name": "contrastes430.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R231",
+    "ruta": "inventario/contrastes430.json"
+  },
+  {
+    "name": "planKeiti430.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R234",
+    "ruta": "inventario/planKeiti430.md"
+  },
+  {
+    "name": "keiti430.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R234",
+    "ruta": "inventario/keiti430.md"
+  },
+  {
+    "name": "keiti430.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R234",
+    "ruta": "inventario/keiti430.js"
+  },
+  {
+    "name": "keiti430.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Inventario · R234",
+    "ruta": "inventario/keiti430.json"
   }
 ]

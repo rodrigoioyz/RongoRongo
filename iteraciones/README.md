@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 227 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 235 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -233,3 +233,11 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R225](hitos.md#r225) | Contextos entre piezas | ¿Compartir terminación permite anticipar los vecinos? | Sin respaldo general |
 | [R226](hitos.md#r226) | Postura y mano | ¿Se conserva el contexto de una postura con otra cabeza y otra mano? | Sin efecto detectable |
 | [R227](hitos.md#r227) | Validación de sustitutos | ¿Comparten contexto las parejas que sí alternan en las copias? | Muestra limitada |
+| [R228](hitos.md#r228) | Predicción en dos copias | ¿Qué se lee en Pr3 y Qr2 en las posiciones reservadas? | Un fallo y un hueco |
+| [R229](hitos.md#r229) | Tercer pasaje | ¿Se puede anticipar otra sustitución entre las series 43 y 63? | Sin aciertos |
+| [R230](hitos.md#r230) | Fotografías de Tahua | ¿Qué contorno puede distinguirse en los cuatro códigos? | Comparación parcial |
+| [R231](hitos.md#r231) | La posición anterior a 752 | ¿Se repite el marco de 630 y 445 fuera de Ab3 y Ab5? | Sin tercer ejemplo |
+| [R232](hitos.md#r232) | Cuatro vecinos consecutivos | ¿Aparece el cambio de centena en otras parejas de líneas? | Sin generalización |
+| [R233](hitos.md#r233) | El 117 de P | ¿Sustituye 117 a 072 también fuera del recto 3? | Un contraste legible |
+| [R234](hitos.md#r234) | La fórmula oral de Keiti | ¿Se mantiene el doble hokohuki y kiore si 430 ocupa el lugar de 380? | Dos predicciones fallidas |
+| [R235](hitos.md#r235) | Fuera de Keiti | ¿Basta una de las figuras para anticipar kiore en A, B y C? | Sin lectura aislada |

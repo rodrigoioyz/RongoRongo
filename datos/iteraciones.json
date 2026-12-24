@@ -4132,6 +4132,122 @@
         "cotejo.md",
         "transferencia.json"
       ]
+    },
+    {
+      "id": "R228",
+      "fecha": "2026-12-24",
+      "tema": "Predicción en dos copias",
+      "pregunta": "¿Qué se lee en Pr3 y Qr2 en las posiciones reservadas?",
+      "estado": "Un fallo y un hueco",
+      "hallazgo": "Con siete de ocho vecinos, P tiene 420 en vez de 430. En Q no se conservan ambos separadores necesarios para ubicar el centro previsto. Los dos 631 legibles de D2 quedan más adelante.",
+      "decision": "Conservar el pronóstico archivado. No contar repeticiones de la misma línea como prueba independiente.",
+      "fuentes": [
+        "protocolo430.md",
+        "prueba430.md",
+        "prueba430.js",
+        "prueba430.json"
+      ]
+    },
+    {
+      "id": "R229",
+      "fecha": "2026-12-24",
+      "tema": "Tercer pasaje",
+      "pregunta": "¿Se puede anticipar otra sustitución entre las series 43 y 63?",
+      "estado": "Sin aciertos",
+      "hallazgo": "Fuera de los rectos 2 y 3 de H, P y Q hay 13 pares legibles en D1 y 15 en D2. Ninguno cambia de centena como se predijo. Conservar el signo da 9 y 10 aciertos. No hay oportunidad para probar 432 frente a 632.",
+      "decision": "Mantener los códigos separados. La diferencia de centena no basta para pronosticar el centro de otra copia.",
+      "fuentes": [
+        "prueba430.md",
+        "prueba430.json"
+      ]
+    },
+    {
+      "id": "R230",
+      "fecha": "2026-12-24",
+      "tema": "Fotografías de Tahua",
+      "pregunta": "¿Qué contorno puede distinguirse en los cuatro códigos?",
+      "estado": "Comparación parcial",
+      "hallazgo": "En Ab4 los dos extremos inferiores de 431c y 631b se curvan hacia arriba. En Ab3 el desgaste de 430 y la variante 630es impiden aislar un cambio exclusivo de cabeza. Los lugares precisos de H, P y Q solo pudieron cotejarse en los dibujos.",
+      "decision": "Conservar los recortes con sus vecinos y pedir tomas rasantes de los dos pasajes antes de decidir sobre los trazos.",
+      "fuentes": [
+        "formas430.md",
+        "recortes430.ps1",
+        "Tahua-430.png",
+        "Tahua-431.png",
+        "Tahua-630.png",
+        "Tahua-631.png",
+        "Tahua-445.png"
+      ]
+    },
+    {
+      "id": "R231",
+      "fecha": "2026-12-24",
+      "tema": "La posición anterior a 752",
+      "pregunta": "¿Se repite el marco de 630 y 445 fuera de Ab3 y Ab5?",
+      "estado": "Sin tercer ejemplo",
+      "hallazgo": "En 605.003 007 600 X 752 las dos líneas de Tahua tienen 630 y 445. No hay nuevas ocurrencias del marco largo ni del corto 007 600 X 752.",
+      "decision": "Mantener el contraste exploratorio y documentar los cambios antes y después del tramo común.",
+      "fuentes": [
+        "planTahua430.md",
+        "contrastes430.md",
+        "contrastes430.js",
+        "contrastes430.json",
+        "formas430.md"
+      ]
+    },
+    {
+      "id": "R232",
+      "fecha": "2026-12-24",
+      "tema": "Cuatro vecinos consecutivos",
+      "pregunta": "¿Aparece el cambio de centena en otras parejas de líneas?",
+      "estado": "Sin generalización",
+      "hallazgo": "Ninguno de los 29 pares legibles de D1 ni de los 31 de D2 contiene el cambio previsto. Ab8 y R conservan 001 630 004 631 048 en el mismo orden aunque los límites de grupo cambian.",
+      "decision": "Distinguir el orden de los componentes de su agrupación. Examinar por separado los casos de 430 y 431 en Keiti.",
+      "fuentes": [
+        "contrastes430.md",
+        "contrastes430.json"
+      ]
+    },
+    {
+      "id": "R233",
+      "fecha": "2026-12-24",
+      "tema": "El 117 de P",
+      "pregunta": "¿Sustituye 117 a 072 también fuera del recto 3?",
+      "estado": "Un contraste legible",
+      "hallazgo": "En D1 ningún origen alcanza el umbral. En D2 la única comparación elegible, Hb10 frente a Pb11, mantiene 072 con cinco de seis vecinos.",
+      "decision": "No usar la variación de Pr3 para corregir el centro 420 ni para atribuir una preferencia a toda la pieza.",
+      "fuentes": [
+        "contrastes430.md",
+        "contrastes430.json"
+      ]
+    },
+    {
+      "id": "R234",
+      "fecha": "2026-12-24",
+      "tema": "La fórmula oral de Keiti",
+      "pregunta": "¿Se mantiene el doble hokohuki y kiore si 430 ocupa el lugar de 380?",
+      "estado": "Dos predicciones fallidas",
+      "hallazgo": "Las siete repeticiones completas se sitúan cerca de 004.430 o 004.431 seguido de 022.380 en Er3, Er6, Er7 y Er8. En las dos posiciones reservadas de Er1 con 022.430 no aparece la fórmula. El conjunto amplio obtiene 7/15 y 7/14.",
+      "decision": "Tratar la coincidencia como asociación local seleccionada durante la exploración. La distinción entre 430 y 431 en Er6 y Er7 es discutida.",
+      "fuentes": [
+        "planKeiti430.md",
+        "keiti430.md",
+        "keiti430.js",
+        "keiti430.json"
+      ]
+    },
+    {
+      "id": "R235",
+      "fecha": "2026-12-24",
+      "tema": "Fuera de Keiti",
+      "pregunta": "¿Basta una de las figuras para anticipar kiore en A, B y C?",
+      "estado": "Sin lectura aislada",
+      "hallazgo": "En las otras 66 líneas no hay pares de grupos completos. Solo 631 en Cb2 queda cerca de kiore. Para 430 se obtienen 0/35 y 0/37. En Keiti marama queda cerca de 21/25 grupos con 040 o 041 y solo de dos pares de la serie.",
+      "decision": "No asignar kiore a una figura ni una lectura calendárica al par. Exigir un contraste que distinga ambas posibilidades con un testimonio independiente.",
+      "fuentes": [
+        "keiti430.md",
+        "keiti430.json"
+      ]
     }
   ]
 }
