@@ -2291,3 +2291,14 @@ Al rastrear 022 y 015 022 en todas las líneas, Aa1 y P5 son las dos únicas ser
 **Decisión.** Dejar abiertas la hipótesis de ocho entradas enmarcadas y la de 553 como novena. La detección retrospectiva no establece una función gramatical ni solar.
 
 [limites022.md](../serie022/limites022.md) · [limites022.js](../serie022/limites022.js)
+
+## R209
+
+**Variantes de 551 y tablas de Barthel · ¿En qué posiciones alterna 551d con dos componentes de P?**
+2026-12-23 · Correspondencia local
+
+De catorce 551, cinco llevan d en la edición digital. Ante 013 y 200, P y Q comparten los vecinos inmediatos de 081 061 u 008 061 y 551d. Al incluir las letras del 015 precedente se pierden las dos coincidencias. Ante 110, P presenta 386 con 008 y carece de 061 explícito. Las láminas 1 y 6 muestran que 552 comparte con 551 el apéndice parecido a 061.
+
+**Decisión.** Conservar las variantes y comparar las incisiones a ciegas. Quedan abiertas la segmentación, la función y la lectura.
+
+[variantes551.md](../serie022/variantes551.md) · [variantes551.js](../serie022/variantes551.js)

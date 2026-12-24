@@ -71,6 +71,10 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R209. Letras anotadas a mano y comprobación de las dos matrices.
+require('./serie022/variantes551.js').comprobar()
+console.log('R209 · 14 apariciones de 551 por matriz y tres comparaciones de contexto')
+
 // R204–R208. Proximidad, cantidad y cortes de la serie de 022.
 {
   const n=require('./mamari/numerales.js')

@@ -4079,5 +4079,19 @@
     "version": null,
     "revision": "Serie 022 · R208",
     "ruta": "serie022/limites022.js"
+  },
+  {
+    "name": "variantes551.md",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R209",
+    "ruta": "serie022/variantes551.md"
+  },
+  {
+    "name": "variantes551.js",
+    "fecha": "2026-12-23",
+    "version": null,
+    "revision": "Serie 022 · R209",
+    "ruta": "serie022/variantes551.js"
   }
 ]

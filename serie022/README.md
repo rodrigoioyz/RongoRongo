@@ -19,6 +19,7 @@
 
 - [R207 · Mamari y Keiti](pares022.md) distingue los pares de 022 sin sufijo de los 022f de Tahua. Se puede repetir con `node serie022/pares022.js`.
 - [R208 · Los dos extremos](limites022.md) encuentra el pasaje sin buscar 554 ni 553. Se puede repetir con `node serie022/limites022.js`.
+- [R209 · Las catorce apariciones de 551](variantes551.md) coteja las láminas de Barthel y comprueba cuánto cambia el resultado al preservar las letras de los vecinos. Se puede repetir con `node serie022/variantes551.js`.
 
 ## Para repetir el análisis
 

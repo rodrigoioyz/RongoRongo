@@ -4,6 +4,8 @@
 
 **Antes de 200 coinciden los lugares que ocupan ambas grafías. Antes de 013 hay un segundo paralelo con 081 y 061.** La segunda comparación depende de Q. La hipótesis puede probarse por posición, pero generalizar la sustitución fuera de la familia P–H–Q sigue sin apoyo.
 
+**Actualización [R209](variantes551.md).** El cotejo posterior de las láminas impresas y las letras de variante precisa los dos casos comparables de 551d y el límite de la equivalencia.
+
 ## Qué dice la página impresa
 
 En la [página 62 de Barthel, 1958](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf#page=20) se ven dos disposiciones distintas. En Pr5, 81.61–27 cae sobre el 551 de Hr5 y una raya horizontal. En el renglón siguiente, 8.61 cae sobre el 551 de Hr6, justo antes de 200. En cambio, 81.61–13 cae sobre una raya de H.

@@ -3869,6 +3869,19 @@
         "limites022.md",
         "limites022.js"
       ]
+    },
+    {
+      "id": "R209",
+      "fecha": "2026-12-23",
+      "tema": "Variantes de 551 y tablas de Barthel",
+      "pregunta": "¿En qué posiciones alterna 551d con dos componentes de P?",
+      "estado": "Correspondencia local",
+      "hallazgo": "De catorce 551, cinco llevan d en la edición digital. Ante 013 y 200, P y Q comparten los vecinos inmediatos de 081 061 u 008 061 y 551d. Al incluir las letras del 015 precedente se pierden las dos coincidencias. Ante 110, P presenta 386 con 008 y carece de 061 explícito. Las láminas 1 y 6 muestran que 552 comparte con 551 el apéndice parecido a 061.",
+      "decision": "Conservar las variantes y comparar las incisiones a ciegas. Quedan abiertas la segmentación, la función y la lectura.",
+      "fuentes": [
+        "variantes551.md",
+        "variantes551.js"
+      ]
     }
   ]
 }

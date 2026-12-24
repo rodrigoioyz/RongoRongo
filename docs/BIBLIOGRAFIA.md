@@ -226,6 +226,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R201](../serie022/corpus.md) · [R202](../serie022/ejemplos.md) · [R203](../serie022/voz022.md) | Davletshin, Kozmin y Korovina, s. f., ediciones digitales de Vives Solar, Métraux y Englert · *Metoro’s readings*, s. f. · Barthel, 1958 · R039 |
 | [R204](../mamari/planNumerales.md) · [R205](../mamari/numerales.md) · [R206](../mamari/vozYSignos.md) | Resumen de contraste suministrado al proyecto, sin programa adjunto y conservado como antecedente en R204 · Barthel, 1958, pp. 190–195 · R192–R197 · Valério, 2024 · matrices del proyecto |
 | [R207](../serie022/pares022.md) · [R208](../serie022/limites022.md) | Barthel, 1958, pp. 50, 56, 181, 194, 199 y 279, notas 3 y 11 · clasificación de R039 · R199 y R205 · matrices del proyecto |
+| [R209](../serie022/variantes551.md) | Barthel, 1958, [Formentafeln](https://kohaumotu.org/Rongorongo/Barthel/Barthel_Formentafeln.pdf) 1, 4 y 6, pp. 44 y 62 · Spaelti, s. f., variantes de 551, Aa1 y paralelos P–H–Q 3 y 5 · R199 y R200 |
 
 ## Ediciones digitales y pasajes
 
