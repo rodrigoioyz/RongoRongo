@@ -1,0 +1,1189 @@
+{
+ "D1": {
+  "fueraDeCa6a9": {
+   "series": 9,
+   "siguienteSeguro": 8,
+   "siguePar": 0
+  },
+  "fueraDeC": {
+   "series": 7,
+   "siguienteSeguro": 7,
+   "siguePar": 0
+  },
+  "paresFueraDeCa6a9": 11,
+  "trasSimpleFueraDeCa6a9": 0,
+  "tresPrimeroFueraDeCa6a9": [
+   [
+    "Ab5",
+    15
+   ],
+   [
+    "Cb10",
+    20
+   ]
+  ],
+  "series": [
+   {
+    "l": "Hv10",
+    "local": false,
+    "desde": 27,
+    "hasta": 28,
+    "n": 2,
+    "siguiente": [
+     630,
+     76
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      630,
+      76
+     ],
+     [
+      117
+     ],
+     [
+      430
+     ]
+    ]
+   },
+   {
+    "l": "Ca7",
+    "local": true,
+    "desde": 1,
+    "hasta": 6,
+    "n": 6,
+    "siguiente": [
+     390,
+     41
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      390,
+      41
+     ],
+     [
+      378
+     ],
+     [
+      41
+     ]
+    ]
+   },
+   {
+    "l": "Ca7",
+    "local": true,
+    "desde": 31,
+    "hasta": 32,
+    "n": 2,
+    "siguiente": null,
+    "seguro": false,
+    "siguePar": false,
+    "flanco": []
+   },
+   {
+    "l": "Ca8",
+    "local": true,
+    "desde": 5,
+    "hasta": 6,
+    "n": 2,
+    "siguiente": [
+     3,
+     40
+    ],
+    "seguro": true,
+    "siguePar": true,
+    "flanco": [
+     [
+      3,
+      40
+     ],
+     [
+      390,
+      41
+     ],
+     [
+      378
+     ]
+    ]
+   },
+   {
+    "l": "Ca8",
+    "local": true,
+    "desde": 14,
+    "hasta": 18,
+    "n": 5,
+    "siguiente": [
+     390,
+     41
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      390,
+      41
+     ],
+     [
+      378
+     ],
+     [
+      41
+     ]
+    ]
+   },
+   {
+    "l": "Ca9",
+    "local": true,
+    "desde": 1,
+    "hasta": 2,
+    "n": 2,
+    "siguiente": [
+     520
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      520
+     ],
+     [
+      70
+     ],
+     [
+      670
+     ]
+    ]
+   },
+   {
+    "l": "Cb4",
+    "local": false,
+    "desde": 19,
+    "hasta": 20,
+    "n": 2,
+    "siguiente": [
+     95,
+     42
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      95,
+      42
+     ],
+     [
+      56
+     ],
+     [
+      430
+     ]
+    ]
+   },
+   {
+    "l": "Cb13",
+    "local": false,
+    "desde": 16,
+    "hasta": 18,
+    "n": 3,
+    "siguiente": [
+     0,
+     420
+    ],
+    "seguro": false,
+    "siguePar": false,
+    "flanco": [
+     [
+      0,
+      420
+     ],
+     [
+      0
+     ],
+     [
+      22
+     ]
+    ]
+   },
+   {
+    "l": "Bv2",
+    "local": false,
+    "desde": 6,
+    "hasta": 7,
+    "n": 2,
+    "siguiente": [
+     445,
+     41
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      445,
+      41
+     ],
+     [
+      40
+     ],
+     [
+      745,
+      76
+     ]
+    ]
+   },
+   {
+    "l": "Ra2",
+    "local": false,
+    "desde": 1,
+    "hasta": 3,
+    "n": 3,
+    "siguiente": [
+     600,
+     560,
+     600
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      600,
+      560,
+      600
+     ],
+     [
+      4
+     ],
+     [
+      1
+     ]
+    ]
+   },
+   {
+    "l": "Rb2",
+    "local": false,
+    "desde": 9,
+    "hasta": 10,
+    "n": 2,
+    "siguiente": [
+     62,
+     522
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      62,
+      522
+     ],
+     [
+      309,
+      55
+     ],
+     [
+      7
+     ]
+    ]
+   },
+   {
+    "l": "Er1",
+    "local": false,
+    "desde": 29,
+    "hasta": 30,
+    "n": 2,
+    "siguiente": [
+     300,
+     28
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      300,
+      28
+     ],
+     [
+      4,
+      430
+     ],
+     [
+      22
+     ]
+    ]
+   },
+   {
+    "l": "Er2",
+    "local": false,
+    "desde": 37,
+    "hasta": 38,
+    "n": 2,
+    "siguiente": [
+     300,
+     28
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      300,
+      28
+     ],
+     [
+      4
+     ],
+     [
+      22
+     ]
+    ]
+   },
+   {
+    "l": "Er6",
+    "local": false,
+    "desde": 30,
+    "hasta": 31,
+    "n": 2,
+    "siguiente": [
+     300,
+     28
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      300,
+      28
+     ],
+     [
+      4,
+      430
+     ],
+     [
+      22,
+      380
+     ]
+    ]
+   }
+  ],
+  "pares": [
+   {
+    "l": "Qv3",
+    "local": false,
+    "grupo": 48,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     60
+    ],
+    "siguiente": [
+     25
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Pv3",
+    "local": false,
+    "grupo": 14,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     60
+    ],
+    "siguiente": [
+     25,
+     300,
+     9
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab2",
+    "local": false,
+    "grupo": 21,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     60,
+     3
+    ],
+    "siguiente": [
+     600
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab3",
+    "local": false,
+    "grupo": 5,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     600,
+     4,
+     3
+    ],
+    "siguiente": [
+     50,
+     3
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab3",
+    "local": false,
+    "grupo": 20,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     600,
+     3
+    ],
+    "siguiente": [
+     50,
+     3
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab5",
+    "local": false,
+    "grupo": 15,
+    "g": [
+     3,
+     40
+    ],
+    "previo": [
+     600,
+     4
+    ],
+    "siguiente": [
+     3,
+     50
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab5",
+    "local": false,
+    "grupo": 28,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     605,
+     3
+    ],
+    "siguiente": [
+     50,
+     3
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ca8",
+    "local": true,
+    "grupo": 7,
+    "g": [
+     3,
+     40
+    ],
+    "previo": [
+     40
+    ],
+    "siguiente": [
+     390,
+     41
+    ],
+    "trasSimple": true
+   },
+   {
+    "l": "Cb10",
+    "local": false,
+    "grupo": 20,
+    "g": [
+     3,
+     40
+    ],
+    "previo": [
+     4,
+     600
+    ],
+    "siguiente": [
+     3,
+     50
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Cb12",
+    "local": false,
+    "grupo": 13,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     4,
+     400
+    ],
+    "siguiente": [
+     3,
+     50
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Gv3",
+    "local": false,
+    "grupo": 28,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     3,
+     42,
+     76
+    ],
+    "siguiente": [
+     31
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Nb5",
+    "local": false,
+    "grupo": 10,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     4,
+     600
+    ],
+    "siguiente": [
+     0
+    ],
+    "trasSimple": false
+   }
+  ]
+ },
+ "D2": {
+  "fueraDeCa6a9": {
+   "series": 9,
+   "siguienteSeguro": 8,
+   "siguePar": 0
+  },
+  "fueraDeC": {
+   "series": 7,
+   "siguienteSeguro": 7,
+   "siguePar": 0
+  },
+  "paresFueraDeCa6a9": 11,
+  "trasSimpleFueraDeCa6a9": 0,
+  "tresPrimeroFueraDeCa6a9": [
+   [
+    "Ab5",
+    14
+   ],
+   [
+    "Cb10",
+    20
+   ]
+  ],
+  "series": [
+   {
+    "l": "Ca7",
+    "local": true,
+    "desde": 1,
+    "hasta": 6,
+    "n": 6,
+    "siguiente": [
+     390
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      390
+     ],
+     [
+      41,
+      378
+     ],
+     [
+      41
+     ]
+    ]
+   },
+   {
+    "l": "Ca7",
+    "local": true,
+    "desde": 32,
+    "hasta": 33,
+    "n": 2,
+    "siguiente": null,
+    "seguro": false,
+    "siguePar": false,
+    "flanco": []
+   },
+   {
+    "l": "Ca8",
+    "local": true,
+    "desde": 1,
+    "hasta": 3,
+    "n": 3,
+    "siguiente": [
+     390,
+     41
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      390,
+      41
+     ],
+     [
+      378
+     ],
+     [
+      41
+     ]
+    ]
+   },
+   {
+    "l": "Ca8",
+    "local": true,
+    "desde": 9,
+    "hasta": 10,
+    "n": 2,
+    "siguiente": [
+     3,
+     40
+    ],
+    "seguro": true,
+    "siguePar": true,
+    "flanco": [
+     [
+      3,
+      40
+     ],
+     [
+      390,
+      41
+     ],
+     [
+      378
+     ]
+    ]
+   },
+   {
+    "l": "Ca8",
+    "local": true,
+    "desde": 18,
+    "hasta": 22,
+    "n": 5,
+    "siguiente": [
+     390,
+     41
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      390,
+      41
+     ],
+     [
+      378
+     ],
+     [
+      41
+     ]
+    ]
+   },
+   {
+    "l": "Ca9",
+    "local": true,
+    "desde": 1,
+    "hasta": 2,
+    "n": 2,
+    "siguiente": [
+     520
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      520
+     ],
+     [
+      70
+     ],
+     [
+      670
+     ]
+    ]
+   },
+   {
+    "l": "Cb4",
+    "local": false,
+    "desde": 22,
+    "hasta": 23,
+    "n": 2,
+    "siguiente": [
+     42,
+     95
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      42,
+      95
+     ],
+     [
+      56
+     ],
+     [
+      430
+     ]
+    ]
+   },
+   {
+    "l": "Cb13",
+    "local": false,
+    "desde": 16,
+    "hasta": 18,
+    "n": 3,
+    "siguiente": [
+     0,
+     420
+    ],
+    "seguro": false,
+    "siguePar": false,
+    "flanco": [
+     [
+      0,
+      420
+     ],
+     [
+      0
+     ],
+     [
+      22
+     ]
+    ]
+   },
+   {
+    "l": "Bb2",
+    "local": false,
+    "desde": 6,
+    "hasta": 7,
+    "n": 2,
+    "siguiente": [
+     445,
+     41
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      445,
+      41
+     ],
+     [
+      40
+     ],
+     [
+      745,
+      76
+     ]
+    ]
+   },
+   {
+    "l": "Ea1",
+    "local": false,
+    "desde": 28,
+    "hasta": 29,
+    "n": 2,
+    "siguiente": [
+     300,
+     28
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      300,
+      28
+     ],
+     [
+      4,
+      430
+     ],
+     [
+      22
+     ]
+    ]
+   },
+   {
+    "l": "Ea2",
+    "local": false,
+    "desde": 37,
+    "hasta": 38,
+    "n": 2,
+    "siguiente": [
+     300,
+     28
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      300,
+      28
+     ],
+     [
+      4
+     ],
+     [
+      22
+     ]
+    ]
+   },
+   {
+    "l": "Ea6",
+    "local": false,
+    "desde": 31,
+    "hasta": 32,
+    "n": 2,
+    "siguiente": [
+     300,
+     28
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      300,
+      28
+     ],
+     [
+      4,
+      430
+     ],
+     [
+      22,
+      380
+     ]
+    ]
+   },
+   {
+    "l": "Hb10",
+    "local": false,
+    "desde": 27,
+    "hasta": 28,
+    "n": 2,
+    "siguiente": [
+     630,
+     76
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      630,
+      76
+     ],
+     [
+      117
+     ],
+     [
+      430
+     ]
+    ]
+   },
+   {
+    "l": "Ra2",
+    "local": false,
+    "desde": 8,
+    "hasta": 9,
+    "n": 2,
+    "siguiente": [
+     62,
+     522
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      62,
+      522
+     ],
+     [
+      309,
+      55
+     ],
+     [
+      7
+     ]
+    ]
+   },
+   {
+    "l": "Rb3",
+    "local": false,
+    "desde": 1,
+    "hasta": 3,
+    "n": 3,
+    "siguiente": [
+     600,
+     560,
+     600
+    ],
+    "seguro": true,
+    "siguePar": false,
+    "flanco": [
+     [
+      600,
+      560,
+      600
+     ],
+     [
+      4
+     ],
+     [
+      1
+     ]
+    ]
+   }
+  ],
+  "pares": [
+   {
+    "l": "Ab2",
+    "local": false,
+    "grupo": 21,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     60,
+     3
+    ],
+    "siguiente": [
+     600
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab3",
+    "local": false,
+    "grupo": 5,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     600,
+     4,
+     3
+    ],
+    "siguiente": [
+     50,
+     3
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab3",
+    "local": false,
+    "grupo": 21,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     600,
+     3
+    ],
+    "siguiente": [
+     50
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab5",
+    "local": false,
+    "grupo": 14,
+    "g": [
+     3,
+     40
+    ],
+    "previo": [
+     600,
+     4
+    ],
+    "siguiente": [
+     3,
+     50
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ab5",
+    "local": false,
+    "grupo": 27,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     605,
+     3
+    ],
+    "siguiente": [
+     50,
+     3
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Ca8",
+    "local": true,
+    "grupo": 11,
+    "g": [
+     3,
+     40
+    ],
+    "previo": [
+     40
+    ],
+    "siguiente": [
+     390,
+     41
+    ],
+    "trasSimple": true
+   },
+   {
+    "l": "Cb10",
+    "local": false,
+    "grupo": 20,
+    "g": [
+     3,
+     40
+    ],
+    "previo": [
+     4,
+     600
+    ],
+    "siguiente": [
+     3,
+     50
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Cb12",
+    "local": false,
+    "grupo": 13,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     4,
+     400
+    ],
+    "siguiente": [
+     3,
+     50
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Gb3",
+    "local": false,
+    "grupo": 28,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     42,
+     3,
+     76
+    ],
+    "siguiente": [
+     31
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Nb5",
+    "local": false,
+    "grupo": 10,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     4,
+     600
+    ],
+    "siguiente": [
+     0
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Pb3",
+    "local": false,
+    "grupo": 14,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     60
+    ],
+    "siguiente": [
+     25,
+     300,
+     9
+    ],
+    "trasSimple": false
+   },
+   {
+    "l": "Qb3",
+    "local": false,
+    "grupo": 46,
+    "g": [
+     40,
+     3
+    ],
+    "previo": [
+     60
+    ],
+    "siguiente": [
+     25
+    ],
+    "trasSimple": false
+   }
+  ]
+ }
+}
