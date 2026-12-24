@@ -17,6 +17,8 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 Barthel, T. S. (1958). *Grundlagen zur Entzifferung der Osterinselschrift*. Cram, de Gruyter & Co. https://doi.org/10.1515/9783111641256
 
+Barthel, T. S. (1978). *The eighth land: The Polynesian discovery and settlement of Easter Island*. University Press of Hawaii. https://doi.org/10.1515/9780824887186
+
 Biblioteca Nacional de Chile. (s. f.). *Contar en Rapa Nui*. Chile para Niños. https://www.chileparaninos.gob.cl/639/w3-article-321162.html
 
 Centro del Patrimonio Mundial de la UNESCO. (s. f.). *Parque Nacional Rapa Nui*. https://whc.unesco.org/es/list/715/
@@ -34,6 +36,8 @@ Davletshin, A. (2012a). Name in the Kohau Rongorongo script (Easter Island). *Jo
 Davletshin, A. (2012b). Numerals and phonetic complements in the Kohau Rongorongo script of Easter Island. *The Journal of the Polynesian Society, 121*(3), 243–274. https://doi.org/10.15286/jps.121.3.243-274
 
 Davletshin, A. (2017). Allographs, graphic variants and iconic formulae in the Kohau Rongorongo script of Rapa Nui (Easter Island). *The Journal of the Polynesian Society, 126*(1), 61–92. https://doi.org/10.15286/jps.126.1.61-92
+
+Davletshin, A. (2022). The script of Rapa Nui (Easter Island) is logosyllabic, the language is East Polynesian: Evidence from cross-readings. *The Journal of the Polynesian Society, 131*(2), 185–220. https://doi.org/10.15286/jps.131.2.185-220
 
 Davletshin, A., Kozmin, A., & Korovina, E. (s. f.). *Rapa Nui Corpus* [Corpus paralelo]. Recuperado el 23 de diciembre de 2026, de https://rapanui.polycorpora.org/
 
@@ -227,6 +231,8 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R204](../mamari/planNumerales.md) · [R205](../mamari/numerales.md) · [R206](../mamari/vozYSignos.md) | Resumen de contraste suministrado al proyecto, sin programa adjunto y conservado como antecedente en R204 · Barthel, 1958, pp. 190–195 · R192–R197 · Valério, 2024 · matrices del proyecto |
 | [R207](../serie022/pares022.md) · [R208](../serie022/limites022.md) | Barthel, 1958, pp. 50, 56, 181, 194, 199 y 279, notas 3 y 11 · clasificación de R039 · R199 y R205 · matrices del proyecto |
 | [R209](../serie022/variantes551.md) | Barthel, 1958, [Formentafeln](https://kohaumotu.org/Rongorongo/Barthel/Barthel_Formentafeln.pdf) 1, 4 y 6, pp. 44 y 62 · Spaelti, s. f., variantes de 551, Aa1 y paralelos P–H–Q 3 y 5 · R199 y R200 |
+| [R210](../mamari/sensibilidadMetoro.md) · [R211](../mamari/calibracionMetoro.md) · [R212](../mamari/diferenciaNumerales.md) | Matrices del proyecto, R205, programas y resultados de referencia identificados por huella en R210. Para el uso de Metoro, Guy (1999) y Valério (2024, p. 197). |
+| [R213](../serie022/listasExactas.md) | Davletshin (2022, p. 204) · Barthel (1978, discusión etnobotánica, apartado 3) · R199 y R209 · posiciones de palabras repetidas de once listas de trabajo. |
 
 ## Ediciones digitales y pasajes
 

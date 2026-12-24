@@ -121,8 +121,10 @@ La [comparación de 551](../serie022/formas.md) ya agotó los pares contiguos en
 
 ### Numerales y extremos de la serie
 
-En [Ca11](../mamari/numerales.md) ya se cotejaron 81 líneas con radios de uno a tres segmentos. Para replicar literalmente la otra tabla hace falta la regla original de asignación. En [Ev8 y Bv12](../serie022/pares022.md) conviene revisar la anotación de Jaussen y el dibujo independiente de 065.200.065. En [R208](../serie022/limites022.md) ya se ocultaron los extremos y se ensayaron varios tamaños de intervalo. Una prueba nueva debería separar las hipótesis de 553 como cierre y como entrada usando evidencia de otro pasaje.
+En [Ca11](../mamari/numerales.md) ya se cotejaron 81 líneas con radios de uno a tres segmentos. [R212](../mamari/diferenciaNumerales.md) reproduce el criterio anterior y localiza las tres menciones de *rua* que explican el cambio. En [Ev8 y Bv12](../serie022/pares022.md) conviene revisar la anotación de Jaussen y el dibujo independiente de 065.200.065. En [R208](../serie022/limites022.md) ya se ocultaron los extremos y se ensayaron varios tamaños de intervalo. Una prueba nueva debería separar las hipótesis de 553 como cierre y como entrada usando evidencia de otro pasaje.
 
 ### Actualizar este registro
 
 Buscar primero por glifo, pieza y tipo de prueba. Para añadir un resultado, anotar fecha, pregunta, dato nuevo, edición, pasaje excluido, control, aciertos, fallos, decisión y archivo. Evitar repetir la gramática visual, las búsquedas fonéticas generales o los conteos existentes sin evidencia nueva.
+
+En [R210](../mamari/sensibilidadMetoro.md) y [R211](../mamari/calibracionMetoro.md) se separaron las dos ejecuciones y los dos umbrales. Para aislar las diferencias conviene conservar las asignaciones históricas originales y fijar cómo resolver los empates. [R213](../serie022/listasExactas.md) cubre los diez nombres de taros de la lista normalizada. Queda el cotejo de las fórmulas en el [apéndice de Barthel](https://doi.org/10.1515/9780824887186-014).

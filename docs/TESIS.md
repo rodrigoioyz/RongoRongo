@@ -67,6 +67,8 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R204–R206 | ¿Qué se puede atribuir al recitador? | [Dos y tres](../mamari/numerales.md) siguen repeticiones de Mamari. La [síntesis de las 28 líneas](../mamari/vozYSignos.md) distingue voz y transcripción. |
 | R207–R208 | ¿Todos los 022 desempeñan el mismo papel? | Los [pares de 022](../serie022/pares022.md) y las [series con 022f](../serie022/limites022.md) requieren comparaciones separadas. Las series largas de A y P se recuperan sin la voz. |
 | R209 | ¿Se puede descomponer 551d? | [Láminas y variantes](../serie022/variantes551.md). Dos correspondencias locales ante 013 y 200. Ante 110 falta el 061 en P. |
+| R210–R212 | ¿Qué cambia entre programas? | [Las dos referencias](../mamari/sensibilidadMetoro.md), [los umbrales de detección](../mamari/calibracionMetoro.md) y [los tres casos de *rua*](../mamari/diferenciaNumerales.md) aclaran la comparación. |
+| R213 | ¿Qué distingue a una lista candidata? | En la [comparación exacta](../serie022/listasExactas.md) la mejor correspondencia depende de agrupar o separar 008 y 081. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

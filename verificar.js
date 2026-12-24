@@ -71,6 +71,17 @@ for(const m of informes){
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
 
+// R210–R213. Las corridas originales se cotejan por separado con auditarVecinos.js.
+{
+ const auditor=require('./mamari/auditarVecinos.js')
+ const primera=auditor.comprobar()
+ const otra=auditor.comprobar(JSON.parse(read('mamari/sensibilidadReplica.json')))
+ assert.deepEqual([primera[0].bajos,primera[1].bajos,otra[0].bajos,otra[1].bajos],[[3,20],[3,22],[2,19],[4,20]])
+ require('./mamari/criteriosNumerales.js').comprobar()
+ require('./serie022/permutacionExacta.js').comprobar()
+ console.log('R210–R213 · Dos series de 40 resúmenes, tres casos de rua y 24 contrastes exactos')
+}
+
 // R209. Letras anotadas a mano y comprobación de las dos matrices.
 require('./serie022/variantes551.js').comprobar()
 console.log('R209 · 14 apariciones de 551 por matriz y tres comparaciones de contexto')

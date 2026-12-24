@@ -2302,3 +2302,47 @@ De catorce 551, cinco llevan d en la edición digital. Ante 013 y 200, P y Q com
 **Decisión.** Conservar las variantes y comparar las incisiones a ciegas. Quedan abiertas la segmentación, la función y la lectura.
 
 [variantes551.md](../serie022/variantes551.md) · [variantes551.js](../serie022/variantes551.js)
+
+## R210
+
+**Recitado y simulaciones · ¿Cuántos aumentos son tan bajos como el de Metoro?**
+2026-12-24 · Corrección de referencia
+
+Las 800 corridas de referencia reproducen los 40 resúmenes recibidos. Con la alineación rápida local, los rangos para 0 % y 25 % pasan a 3–20 y 3–22 sobre 40. Otra ejecución completa produce 2–19 y 4–20.
+
+**Decisión.** Separar el recálculo sobre el archivo recibido de la regeneración. Guardar los aumentos históricos sin redondear y las asignaciones de los segmentos.
+
+[sensibilidadMetoro.md](../mamari/sensibilidadMetoro.md) · [auditarVecinos.js](../mamari/auditarVecinos.js) · [sensibilidadMetoro.json](../mamari/sensibilidadMetoro.json) · [sensibilidadReplica.json](../mamari/sensibilidadReplica.json)
+
+## R211
+
+**Umbral de la prueba de vecinos · ¿Cuánto depende la detección del umbral de comparación?**
+2026-12-24 · Control exploratorio
+
+Al sortear el lado y fijar la probabilidad contextual en 75 %, el intervalo de detecciones cambia de 35–40 a 25–36 sobre 40 al calibrar con los 80 recitados de dependencia nula de cada edición y versión.
+
+**Decisión.** Distinguir la sensibilidad de los modelos simulados de cualquier estimación sobre la lectura histórica.
+
+[calibracionMetoro.md](../mamari/calibracionMetoro.md) · [auditarVecinos.js](../mamari/auditarVecinos.js) · [sensibilidadMetoro.json](../mamari/sensibilidadMetoro.json)
+
+## R212
+
+**Numerales fuera de Mamari · ¿Por qué se contaron nueve coincidencias en un programa y seis en otro?**
+2026-12-24 · Discrepancia resuelta
+
+El programa anterior incluía rua. Restringir la selección a erua y etoru retira los casos de Bv2 W6, Ab6 W115 y Er6 W38 en ambas ediciones. Las cuentas de Mamari quedan en 16 y 17.
+
+**Decisión.** Conservar R205 para el análisis principal y documentar la diferencia de criterio.
+
+[diferenciaNumerales.md](../mamari/diferenciaNumerales.md) · [criteriosNumerales.js](../mamari/criteriosNumerales.js) · [numerales.md](../mamari/numerales.md)
+
+## R213
+
+**Serie de 022 y listas de plantas · ¿Cambia el ajuste al separar 008 y 081 y buscar ambos sentidos a la vez?**
+2026-12-24 · Comparación exacta
+
+Se comprobaron doce listas en dos codificaciones. El control de mayor correlación cambia de Hawái al maorí. Los diez nombres de taros atribuidos al Manuscrito E dan p = 0,810 y 0,538. Davletshin atribuye el ejemplo de los cinco plátanos al manuscrito de Estevan Atan.
+
+**Decisión.** Mantener abierta la identificación de la serie y verificar las fórmulas en el texto continuo del Manuscrito E.
+
+[listasExactas.md](../serie022/listasExactas.md) · [permutacionExacta.js](../serie022/permutacionExacta.js) · [repeticionesListas.json](../serie022/repeticionesListas.json)

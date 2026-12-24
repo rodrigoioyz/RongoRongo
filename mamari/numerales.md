@@ -19,6 +19,8 @@ La última fila es un subconjunto. De las 81 líneas, 36 contienen alguno de los
 
 Los **16 y 17 aciertos de C** coinciden con el informe recibido. Las otras cuentas, las medias y las probabilidades difieren. El programa de ese informe no acompañaba al resumen. El resultado anterior se conserva como antecedente en R204, separado del recálculo.
 
+**Actualización del 24 de diciembre.** El programa anterior se recuperó con posterioridad. [R212](diferenciaNumerales.md) resuelve la diferencia entre nueve y seis casos externos. Se conserva aquí el cálculo definido en R204.
+
 ## Qué distingue las ediciones
 
 En C, 27 menciones son de dos y cinco de tres. Hay 15 parejas correctas de dos en D1 y 14 en D2. De las cinco menciones de tres se emparejan una y tres, respectivamente. Las coincidencias abarcan 11 tipos de grupo en cada edición.

@@ -12,7 +12,7 @@ const fotos={
 function escapar(s){return s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')}
 function apa(){
  const lista=leer('../docs/BIBLIOGRAFIA.md').split('## Referencias\n\n')[1].split('\n\n## Fuentes por informe')[0].split('\n\n')
- const claves=['Barthel, T.','Guy, J. B. M. (1990)','Guy, J. B. M. (1999)','Horley, P. (2009)','Horley, P. (2011)','*Metoro’s readings*','Ministerio de Desarrollo Social y Familia.','*Rongorongo C-a','*Rongorongo C-b','Spaelti, P.','Valério, M. (2024)']
+ const claves=['Barthel, T. S. (1958)','Guy, J. B. M. (1990)','Guy, J. B. M. (1999)','Horley, P. (2009)','Horley, P. (2011)','*Metoro’s readings*','Ministerio de Desarrollo Social y Familia.','*Rongorongo C-a','*Rongorongo C-b','Spaelti, P.','Valério, M. (2024)']
  const filas=lista.filter(s=>claves.some(k=>s.startsWith(k)))
  assert.equal(filas.length,claves.length)
  return filas.map(s=>'<p style="text-indent:-1.2em;padding-left:1.2em">'+escapar(s).replace(/\*([^*]+)\*/g,'<em>$1</em>')+'</p>').join('\n')

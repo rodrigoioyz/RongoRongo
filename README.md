@@ -1,6 +1,6 @@
 # Rongorongo · Estructura, recitación y lectura
 
-**Investigación en curso · Corte documental del 23 de diciembre de 2026**
+**Investigación en curso · Corte documental del 24 de diciembre de 2026**
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
@@ -13,6 +13,8 @@
 | [Qué recitó Metoro en cada línea](mamari/vozYSignos.md) · [Dos y tres en 81 líneas](mamari/numerales.md) | R204–R206 · Las cantidades se corresponden con repeticiones en Mamari. El resultado externo depende del margen. El vínculo entre 400 y el vuelo se restringe a una serie. |
 | [Pares de 022](serie022/pares022.md) · [Límites sin usar la voz](serie022/limites022.md) | R207–R208 · Dos casos de *hokohuki erua* cerca de pares simples. Tahua y P conservan los mismos extremos al ocultar 554 y 553. |
 | [Variantes de 551 y tablas de Barthel](serie022/variantes551.md) | R209 · P y Q conservan los vecinos de 551d en dos posiciones. La coincidencia se pierde al exigir la misma variante de 015. |
+| [Metoro y 800 simulaciones](mamari/sensibilidadMetoro.md) · [Calibración](mamari/calibracionMetoro.md) · [Numerales](mamari/diferenciaNumerales.md) | R210–R212 · Qué depende de la alineación, del umbral y de contar *rua* por separado. |
+| [Doce listas y 022](serie022/listasExactas.md) | R213 · El mejor control cambia al separar 008 y 081. Los diez nombres de taros no identifican la serie. |
 | [La serie de 022](serie022/README.md) · [Comparación de los dibujos](serie022/formas.md) · [Metoro y Mamari](serie022/voz022.md) | R198–R203 · Tahua y P coinciden en los últimos cinco intervalos. Las diez marcas de Aa1 superan las siete menciones de *tapamea*. Se contrastó la hipótesis de ocho nombres con 94 tablas distintas del corpus rapanui. |
 | [Mamari, las 28 líneas](mamari/README.md#mamari-línea-por-línea) · [Ca1–Ca14](mamari/lecturaCa.md) · [Cb1–Cb14](mamari/lecturaCb.md) | R192–R197 · Dos transcripciones, 802 segmentos de Metoro y 140 glosas en español. Cada línea distingue lo que se reconoce, lo que se infiere y lo que sigue abierto. |
 | [Las seis vueltas de Ca10 a Ca12](mamari/serieMoko.md) | R194 · En esta serie 400 y 430 coinciden con dos maneras de describir el ave. El contraste no se sostiene como regla general. |
@@ -26,12 +28,12 @@
 | [Qué falta para descifrar el rongorongo](docs/METAANALISIS.md) | R157 · Qué puede predecirse fuera de Mamari y [R158 · qué habría que comprobar en Santiago](docs/contrasteHua.md) |
 | [Mamari glifo por glifo](mamari/README.md) | Línea Ca7 completa, 43 componentes y [contraste en otras tres tablillas](mamari/especificidad.md) |
 | [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
-| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 73 referencias, fuentes por informe y procedencia de los datos |
+| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 75 referencias, fuentes por informe y procedencia de los datos |
 | [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 209 hitos con evidencia y decisiones |
+| [Bitácora posterior](iteraciones/README.md) | 213 hitos con evidencia y decisiones |
 | [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
 | [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 585 referencias de archivo |
+| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 595 referencias de archivo |
 | [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
 
 ## Contexto

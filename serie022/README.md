@@ -1,6 +1,6 @@
 # La serie de 022
 
-23 de diciembre de 2026 · [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Mamari línea por línea](../mamari/README.md#mamari-línea-por-línea)
+24 de diciembre de 2026 · [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Mamari línea por línea](../mamari/README.md#mamari-línea-por-línea)
 
 **P y Tahua coinciden en los últimos cinco intervalos del tramo comparable.** Los cuatro primeros difieren. En el recitado de Tahua, siete menciones de *tapamea* son insuficientes para leer así cada una de las diez marcas. Se puede reconstruir parte del orden de la enumeración sin asignar todavía un nombre a cada elemento.
 
@@ -20,6 +20,7 @@
 - [R207 · Mamari y Keiti](pares022.md) distingue los pares de 022 sin sufijo de los 022f de Tahua. Se puede repetir con `node serie022/pares022.js`.
 - [R208 · Los dos extremos](limites022.md) encuentra el pasaje sin buscar 554 ni 553. Se puede repetir con `node serie022/limites022.js`.
 - [R209 · Las catorce apariciones de 551](variantes551.md) coteja las láminas de Barthel y comprueba cuánto cambia el resultado al preservar las letras de los vecinos. Se puede repetir con `node serie022/variantes551.js`.
+- [R213 · Doce listas y dos codificaciones](listasExactas.md) incluye los diez taros y compara todas las permutaciones en ambos sentidos. Ejecutar `node serie022/permutacionExacta.js`.
 
 ## Para repetir el análisis
 

@@ -4,11 +4,13 @@
 
 ## Mamari línea por línea
 
-R192–R197 y R204–R206 · 23 de diciembre de 2026
+R192–R197, R204–R206 y R210–R212 · 24 de diciembre de 2026
 
 **[Qué recitó Metoro en cada línea](vozYSignos.md)** separa la síntesis de la voz, las observaciones gráficas y el respaldo independiente del tramo lunar. La edición cubre los testimonios de las dos caras. El contenido continuo sigue sin traducción.
 
 La [prueba de los numerales](numerales.md) excluye Ca10 y Ca11 y compara 81 líneas. En Ca11, «uno» describe la presencia de un solo 002. La voz explicita «dos» y «tres». La relación de 400 con *rere* es [local y sin confirmar fuera de la serie](serieMoko.md).
+
+[R210](sensibilidadMetoro.md) compara el recitado con 800 simulaciones. [R211](calibracionMetoro.md) muestra el efecto de cambiar el umbral. [R212](diferenciaNumerales.md) identifica los tres casos que cambian al contar *rua*.
 
 La lectura más segura del contenido es el **pasaje lunar de parte de Ca6 a parte de Ca8**. Fuera de él se pueden seguir enumeraciones y cambios de fórmula. El recitado de Metoro aporta otras asociaciones, aunque su relación con lo que quiso comunicar el escriba sigue abierta.
 

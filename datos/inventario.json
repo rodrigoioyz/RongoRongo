@@ -4093,5 +4093,75 @@
     "version": null,
     "revision": "Serie 022 · R209",
     "ruta": "serie022/variantes551.js"
+  },
+  {
+    "name": "sensibilidadMetoro.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R210",
+    "ruta": "mamari/sensibilidadMetoro.md"
+  },
+  {
+    "name": "auditarVecinos.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R210",
+    "ruta": "mamari/auditarVecinos.js"
+  },
+  {
+    "name": "sensibilidadMetoro.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R210",
+    "ruta": "mamari/sensibilidadMetoro.json"
+  },
+  {
+    "name": "sensibilidadReplica.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R210",
+    "ruta": "mamari/sensibilidadReplica.json"
+  },
+  {
+    "name": "calibracionMetoro.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R211",
+    "ruta": "mamari/calibracionMetoro.md"
+  },
+  {
+    "name": "diferenciaNumerales.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R212",
+    "ruta": "mamari/diferenciaNumerales.md"
+  },
+  {
+    "name": "criteriosNumerales.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R212",
+    "ruta": "mamari/criteriosNumerales.js"
+  },
+  {
+    "name": "listasExactas.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Serie 022 · R213",
+    "ruta": "serie022/listasExactas.md"
+  },
+  {
+    "name": "permutacionExacta.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Serie 022 · R213",
+    "ruta": "serie022/permutacionExacta.js"
+  },
+  {
+    "name": "repeticionesListas.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Serie 022 · R213",
+    "ruta": "serie022/repeticionesListas.json"
   }
 ]
