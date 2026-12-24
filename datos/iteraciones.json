@@ -4325,6 +4325,115 @@
         "rongoCa8.md",
         "planRongoCa8.md"
       ]
+    },
+    {
+      "id": "R241",
+      "fecha": "2026-12-24",
+      "tema": "La vuelta del ciclo lunar",
+      "pregunta": "¿Caben a la vez 030 y 600 como noches adicionales?",
+      "estado": "Un puesto como máximo",
+      "hallazgo": "Entre la segunda serie Kokore y el retorno de la primera, RPN1 deja diez lugares y RPN2 y RPN3 dejan once. VI, los cinco crecientes de VII y los dos de I ya ocupan diez. Si 600 añade una noche hay que dejar sin puesto extra a 030 y a las extensiones de Ca8–Ca9.",
+      "decision": "Mantener las soluciones condicionales. No asignar igual probabilidad a todas las segmentaciones ni fijar el comienzo del mes.",
+      "fuentes": [
+        "plan600Ca8.md",
+        "ave600.md",
+        "ave600.js",
+        "ave600.json",
+        "journal.pone.0353287.s002.csv"
+      ]
+    },
+    {
+      "id": "R242",
+      "fecha": "2026-12-24",
+      "tema": "El límite de VII",
+      "pregunta": "¿Se puede reconocer el cierre sin mirar 600?",
+      "estado": "Límite reconocible",
+      "hallazgo": "El sufijo 041 670 008 078 711 de los otros seis cierres conservados en la matriz recupera el séptimo sin usar 600. Solo VII lleva el ave simple a continuación. El canto II requiere tratamiento aparte.",
+      "decision": "Descartar que 600 sustituya al delimitador o sea un requisito general. Mantener abierta una señal particular para todo el tramo.",
+      "fuentes": [
+        "ave600.md",
+        "ave600.js",
+        "ave600.json",
+        "canto.md"
+      ]
+    },
+    {
+      "id": "R243",
+      "fecha": "2026-12-24",
+      "tema": "Los surcos del ave",
+      "pregunta": "¿Se distingue una unión física entre 600 y alguno de los vecinos?",
+      "estado": "Contornos diferenciables",
+      "hallazgo": "El relieve de INSCRIBE no muestra un enlace inequívoco a la escala consultada. En la lámina histórica la mediana del hueco hacia el primer 040 es de 11 píxeles al umbral 140 frente a 16 hacia 711. Entre crecientes oscila entre 10,5 y 14.",
+      "decision": "No convertir una distancia en una frontera de palabra. Conservar por separado el relieve consultado y las muestras de la reproducción realzada.",
+      "fuentes": [
+        "ave600.md",
+        "ave600.json",
+        "Ca8-600.png",
+        "extraer600.ps1",
+        "perfiles600.csv",
+        "Rongorongo_C-a_Mamari.jpg"
+      ]
+    },
+    {
+      "id": "R244",
+      "fecha": "2026-12-24",
+      "tema": "600 ante las series",
+      "pregunta": "¿Abre el ave regularmente las repeticiones fuera de Mamari?",
+      "estado": "Sin regla general",
+      "hallazgo": "En 159 y 166 series de al menos dos grupos simples iguales fuera de C, 600 aparece antes en tres y dos ocasiones. Con tres o más repeticiones no precede a ninguna. Br10 conserva 600 y 040 en grupos simples consecutivos.",
+      "decision": "No generalizar la función de apertura. Examinar qué cambia con los vecinos completos.",
+      "fuentes": [
+        "ave600.md",
+        "ave600.js",
+        "ave600.json"
+      ]
+    },
+    {
+      "id": "R245",
+      "fecha": "2026-12-24",
+      "tema": "La ventana de 600",
+      "pregunta": "¿Qué ocupa el mismo sitio entre 078 711 y dos 040?",
+      "estado": "Analogía interna",
+      "hallazgo": "En IV aparece 044 dentro de 044.040. En V y VI no interviene ningún componente adicional. El control de tres vecinos por lado no recupera las alternativas dentro de una sola línea. En los cuatro contactos externos 004 precede al ave.",
+      "decision": "Tratar el paralelismo con 044 como una pista de posición, sin deducir su valor ni borrar la diferencia entre las agrupaciones.",
+      "fuentes": [
+        "control600.md",
+        "contraste600.md",
+        "contraste600.js",
+        "contraste600.json"
+      ]
+    },
+    {
+      "id": "R246",
+      "fecha": "2026-12-24",
+      "tema": "Las noches que distinguen los modelos",
+      "pregunta": "¿Qué cambiaría si 600 consumiera una noche?",
+      "estado": "Predicciones divergentes",
+      "hallazgo": "El primer puesto del tramo sigue siendo Rongo Tane en las dos particiones de las listas comparables. Si 600 añade una noche, Mauri Nui y Mutu caen en los crecientes primero y tercero. En el modelo de cinco, caen en el segundo y cuarto.",
+      "decision": "Exigir un testimonio que distinga estos puestos. Ninguna lista concilia a la vez Ata y Ari en los dos primeros grupos de I, Hiro en 030 y ocho noches interiores.",
+      "fuentes": [
+        "contraste600.md",
+        "contraste600.js",
+        "contraste600.json",
+        "ave600.json"
+      ]
+    },
+    {
+      "id": "R247",
+      "fecha": "2026-12-24",
+      "tema": "Cinco crecientes a través de dos líneas",
+      "pregunta": "¿Existe un tramo igual de largo que comience sin el ave simple?",
+      "estado": "Paralelo condicionado",
+      "hallazgo": "D2 conserva dos 040 al final de Ca7 y tres al principio de Ca8, entre los delimitadores V y VI. En VII se repiten cinco 040, esta vez después de 600. En V el código 600 forma parte del grupo inicial del delimitador. D1 omite cuatro grupos al comienzo de Ca8.",
+      "decision": "Mantener la cuenta provisional de cinco. El código compartido no demuestra que se haya trasladado un signo, ni resuelve si 600 señala el primer creciente o el conjunto.",
+      "fuentes": [
+        "tramos600.md",
+        "tramos600.js",
+        "tramos600.json",
+        "Ca7-finV.png",
+        "Ca8-inicioV.png",
+        "extraerTramos600.ps1"
+      ]
     }
   ]
 }

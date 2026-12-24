@@ -2,6 +2,10 @@
 
 [Inicio](../README.md) · [Bitácora](../iteraciones/README.md) · [Bibliografía APA 7](../docs/BIBLIOGRAFIA.md) · [Dibujo y listas de noches en Valério (2024), figura 10.1 y tabla 10.1](https://academic.oup.com/book/58672/chapter/485388496)
 
+## El ave antes de cinco crecientes
+
+[R241–R244](ave600.md) examinan el número de noches, los delimitadores y la separación de los surcos de Ca8. [R245–R246](contraste600.md) muestran qué nombres cambiarían de posición al contar el ave como noche. [R247](tramos600.md) permite comparar las dos series de cinco en la fotografía, incluida la que pasa de Ca7 a Ca8.
+
 ## La posición de Rongo en Ca8
 
 [R237–R239](rongoCa8.md) comparan los crecientes de Ca8 con 48 listas de noches sin usar el recitado. El nombre que encaja en tres listas locales cambia al pasar a otros calendarios. El [plan previo](planRongoCa8.md) separa lo previsto de las coincidencias observadas después.

@@ -4513,5 +4513,124 @@
     "version": null,
     "revision": "Mamari · R240",
     "ruta": "mamari/ordenFinalCa8.md"
+  },
+  {
+    "name": "plan600Ca8.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R241",
+    "ruta": "mamari/plan600Ca8.md"
+  },
+  {
+    "name": "ave600.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R241",
+    "ruta": "mamari/ave600.md"
+  },
+  {
+    "name": "ave600.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R241",
+    "ruta": "mamari/ave600.js"
+  },
+  {
+    "name": "ave600.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R241",
+    "ruta": "mamari/ave600.json"
+  },
+  {
+    "name": "Ca8-600.png",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R243",
+    "ruta": "mamari/Ca8-600.png"
+  },
+  {
+    "name": "extraer600.ps1",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R243",
+    "ruta": "mamari/extraer600.ps1"
+  },
+  {
+    "name": "perfiles600.csv",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R243",
+    "ruta": "mamari/perfiles600.csv"
+  },
+  {
+    "name": "control600.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R245",
+    "ruta": "mamari/control600.md"
+  },
+  {
+    "name": "contraste600.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R245",
+    "ruta": "mamari/contraste600.md"
+  },
+  {
+    "name": "contraste600.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R245",
+    "ruta": "mamari/contraste600.js"
+  },
+  {
+    "name": "contraste600.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R245",
+    "ruta": "mamari/contraste600.json"
+  },
+  {
+    "name": "tramos600.md",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R247",
+    "ruta": "mamari/tramos600.md"
+  },
+  {
+    "name": "tramos600.js",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R247",
+    "ruta": "mamari/tramos600.js"
+  },
+  {
+    "name": "tramos600.json",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R247",
+    "ruta": "mamari/tramos600.json"
+  },
+  {
+    "name": "Ca7-finV.png",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R247",
+    "ruta": "mamari/Ca7-finV.png"
+  },
+  {
+    "name": "Ca8-inicioV.png",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R247",
+    "ruta": "mamari/Ca8-inicioV.png"
+  },
+  {
+    "name": "extraerTramos600.ps1",
+    "fecha": "2026-12-24",
+    "version": null,
+    "revision": "Mamari · R247",
+    "ruta": "mamari/extraerTramos600.ps1"
   }
 ]

@@ -248,6 +248,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R234–R235](../inventario/keiti430.md) | R. M. Wieczorek, 2011, tabla 3 · Barthel, 1958, recitación de Keiti · *Rongorongo E-r Keiti* y *Rongorongo E-r Keiti raw* · R035 y R045 |
 | [R236](../inventario/revisionKeiti.md) · [R237–R239](../mamari/rongoCa8.md) | Barthel, 1958, recitación de Keiti IX · Programas de contraste identificados en R236 · *Rongorongo C-a Mamari* · Valério, 2024, fig. 10.4 y apartado sobre 3.40 · Valério, Tamburini y Corazza, 2026a y 2026b |
 | [R240](../mamari/ordenFinalCa8.md) | Ministerio de Educación de Chile, 2012, p. 109, columna derecha y bibliografía sugerida · Valério et al., 2026b |
+| [R241–R244](../mamari/ave600.md) · [R245–R246](../mamari/contraste600.md) · [R247](../mamari/tramos600.md) | Guy, 1990, p. 143 y nota 3 · Horley, 2009 y 2011 · Valério, 2024, fig. 10.4 y apartados sobre 30, 40.10 y 600 · Valério et al., 2026a y 2026b · ERC INSCRIBE Project, s. f. · *Rongorongo C-a Mamari* · [CEIPP, Br10](https://www.kohaumotu.org/rongorongo_org/b/br0910.html) y [Ca7–8](https://kohaumotu.org/rongorongo_org/mamari/ca0708.html) |
 
 ## Ediciones digitales y pasajes
 

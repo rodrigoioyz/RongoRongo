@@ -2643,3 +2643,80 @@ La página 109 del programa de tercer año conserva Oroŋo y Oroŋo ta’ane con
 **Decisión.** No añadir la columna como prueba independiente ni normalizar Motu por conjetura. Las dos últimas lunas gráficas no distinguen los órdenes.
 
 [ordenFinalCa8.md](../mamari/ordenFinalCa8.md) · [rongoCa8.md](../mamari/rongoCa8.md) · [planRongoCa8.md](../mamari/planRongoCa8.md)
+
+## R241
+
+**La vuelta del ciclo lunar · ¿Caben a la vez 030 y 600 como noches adicionales?**
+2026-12-24 · Un puesto como máximo
+
+Entre la segunda serie Kokore y el retorno de la primera, RPN1 deja diez lugares y RPN2 y RPN3 dejan once. VI, los cinco crecientes de VII y los dos de I ya ocupan diez. Si 600 añade una noche hay que dejar sin puesto extra a 030 y a las extensiones de Ca8–Ca9.
+
+**Decisión.** Mantener las soluciones condicionales. No asignar igual probabilidad a todas las segmentaciones ni fijar el comienzo del mes.
+
+[plan600Ca8.md](../mamari/plan600Ca8.md) · [ave600.md](../mamari/ave600.md) · [ave600.js](../mamari/ave600.js) · [ave600.json](../mamari/ave600.json) · [journal.pone.0353287.s002.csv](../mamari/journal.pone.0353287.s002.csv)
+
+## R242
+
+**El límite de VII · ¿Se puede reconocer el cierre sin mirar 600?**
+2026-12-24 · Límite reconocible
+
+El sufijo 041 670 008 078 711 de los otros seis cierres conservados en la matriz recupera el séptimo sin usar 600. Solo VII lleva el ave simple a continuación. El canto II requiere tratamiento aparte.
+
+**Decisión.** Descartar que 600 sustituya al delimitador o sea un requisito general. Mantener abierta una señal particular para todo el tramo.
+
+[ave600.md](../mamari/ave600.md) · [ave600.js](../mamari/ave600.js) · [ave600.json](../mamari/ave600.json) · [canto.md](../mamari/canto.md)
+
+## R243
+
+**Los surcos del ave · ¿Se distingue una unión física entre 600 y alguno de los vecinos?**
+2026-12-24 · Contornos diferenciables
+
+El relieve de INSCRIBE no muestra un enlace inequívoco a la escala consultada. En la lámina histórica la mediana del hueco hacia el primer 040 es de 11 píxeles al umbral 140 frente a 16 hacia 711. Entre crecientes oscila entre 10,5 y 14.
+
+**Decisión.** No convertir una distancia en una frontera de palabra. Conservar por separado el relieve consultado y las muestras de la reproducción realzada.
+
+[ave600.md](../mamari/ave600.md) · [ave600.json](../mamari/ave600.json) · [Ca8-600.png](../mamari/Ca8-600.png) · [extraer600.ps1](../mamari/extraer600.ps1) · [perfiles600.csv](../mamari/perfiles600.csv) · [Rongorongo_C-a_Mamari.jpg](../mamari/Rongorongo_C-a_Mamari.jpg)
+
+## R244
+
+**600 ante las series · ¿Abre el ave regularmente las repeticiones fuera de Mamari?**
+2026-12-24 · Sin regla general
+
+En 159 y 166 series de al menos dos grupos simples iguales fuera de C, 600 aparece antes en tres y dos ocasiones. Con tres o más repeticiones no precede a ninguna. Br10 conserva 600 y 040 en grupos simples consecutivos.
+
+**Decisión.** No generalizar la función de apertura. Examinar qué cambia con los vecinos completos.
+
+[ave600.md](../mamari/ave600.md) · [ave600.js](../mamari/ave600.js) · [ave600.json](../mamari/ave600.json)
+
+## R245
+
+**La ventana de 600 · ¿Qué ocupa el mismo sitio entre 078 711 y dos 040?**
+2026-12-24 · Analogía interna
+
+En IV aparece 044 dentro de 044.040. En V y VI no interviene ningún componente adicional. El control de tres vecinos por lado no recupera las alternativas dentro de una sola línea. En los cuatro contactos externos 004 precede al ave.
+
+**Decisión.** Tratar el paralelismo con 044 como una pista de posición, sin deducir su valor ni borrar la diferencia entre las agrupaciones.
+
+[control600.md](../mamari/control600.md) · [contraste600.md](../mamari/contraste600.md) · [contraste600.js](../mamari/contraste600.js) · [contraste600.json](../mamari/contraste600.json)
+
+## R246
+
+**Las noches que distinguen los modelos · ¿Qué cambiaría si 600 consumiera una noche?**
+2026-12-24 · Predicciones divergentes
+
+El primer puesto del tramo sigue siendo Rongo Tane en las dos particiones de las listas comparables. Si 600 añade una noche, Mauri Nui y Mutu caen en los crecientes primero y tercero. En el modelo de cinco, caen en el segundo y cuarto.
+
+**Decisión.** Exigir un testimonio que distinga estos puestos. Ninguna lista concilia a la vez Ata y Ari en los dos primeros grupos de I, Hiro en 030 y ocho noches interiores.
+
+[contraste600.md](../mamari/contraste600.md) · [contraste600.js](../mamari/contraste600.js) · [contraste600.json](../mamari/contraste600.json) · [ave600.json](../mamari/ave600.json)
+
+## R247
+
+**Cinco crecientes a través de dos líneas · ¿Existe un tramo igual de largo que comience sin el ave simple?**
+2026-12-24 · Paralelo condicionado
+
+D2 conserva dos 040 al final de Ca7 y tres al principio de Ca8, entre los delimitadores V y VI. En VII se repiten cinco 040, esta vez después de 600. En V el código 600 forma parte del grupo inicial del delimitador. D1 omite cuatro grupos al comienzo de Ca8.
+
+**Decisión.** Mantener la cuenta provisional de cinco. El código compartido no demuestra que se haya trasladado un signo, ni resuelve si 600 señala el primer creciente o el conjunto.
+
+[tramos600.md](../mamari/tramos600.md) · [tramos600.js](../mamari/tramos600.js) · [tramos600.json](../mamari/tramos600.json) · [Ca7-finV.png](../mamari/Ca7-finV.png) · [Ca8-inicioV.png](../mamari/Ca8-inicioV.png) · [extraerTramos600.ps1](../mamari/extraerTramos600.ps1)

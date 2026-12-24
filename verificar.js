@@ -591,3 +591,8 @@ console.log('R228–R235 · Tres cálculos y cinco fotografías parciales de Tah
 for(const script of ['./inventario/revisionKeiti.js','./mamari/rongoCa8.js']){
   require('node:child_process').execFileSync(process.execPath,[require.resolve(script),'--verificar'],{stdio:'inherit'})
 }
+
+// R241–R247. Verificar primero la cuenta que se usa en contraste600.
+for(const script of ['./mamari/ave600.js','./mamari/contraste600.js','./mamari/tramos600.js']){
+  require('node:child_process').execFileSync(process.execPath,[require.resolve(script),'--verificar'],{stdio:'inherit'})
+}
