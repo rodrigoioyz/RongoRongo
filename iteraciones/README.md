@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [V1–V90 por versión](historico.md) · [Correcciones y pendientes](../docs/CONTINUIDAD.md) · [Plantilla](plantilla.md)
 
-El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 222 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
+El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se identifican expresamente. V61 se conoce por una mención a una imagen. La serie R organiza 227 hitos posteriores, incluidos controles y correcciones. Las dos series comparten datos y procedimientos.
 
 | Hito | Tema | Pregunta o contraste | Alcance |
 |---|---|---|---|
@@ -228,3 +228,8 @@ El histórico conserva 90 versiones en 19 etapas. Las 16 filas sin desglose se i
 | [R220](hitos.md#r220) | Serie 022 y la fórmula de los taros | ¿Cambia el ajuste al introducir cada nombre con una misma palabra? | Invariancia de la prueba |
 | [R221](hitos.md#r221) | Registro de Jaussen | ¿Qué sensibilidad tiene el contraste restringido a los pares internos de A y B? | 96 tasas comprobadas |
 | [R222](hitos.md#r222) | Alineación y procedencia del registro | ¿Qué efectos se pueden reproducir al cambiar el algoritmo y las instrucciones de NumPy? | Control de empates |
+| [R223](hitos.md#r223) | Inventario de signos | ¿Cuántos códigos se pueden cotejar entre paralelos? | Corrección de cobertura |
+| [R224](hitos.md#r224) | Variantes entre copias | ¿Se mantiene el final al cambiar la centena? | Regularidad en paralelos |
+| [R225](hitos.md#r225) | Contextos entre piezas | ¿Compartir terminación permite anticipar los vecinos? | Sin respaldo general |
+| [R226](hitos.md#r226) | Postura y mano | ¿Se conserva el contexto de una postura con otra cabeza y otra mano? | Sin efecto detectable |
+| [R227](hitos.md#r227) | Validación de sustitutos | ¿Comparten contexto las parejas que sí alternan en las copias? | Muestra limitada |

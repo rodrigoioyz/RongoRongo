@@ -2445,3 +2445,58 @@ En el mismo equipo los dos algoritmos difieren en ocho segmentos de D1 y tres de
 **Decisión.** Mantener los protocolos y sus valores p separados. El control valida una regla de desempate local sin atribuir al procesador toda la divergencia histórica.
 
 [empatesRegistro.md](../mamari/empatesRegistro.md) · [contrastarRegistro.py](../mamari/contrastarRegistro.py) · [empatesRegistro.json](../mamari/empatesRegistro.json)
+
+## R223
+
+**Inventario de signos · ¿Cuántos códigos se pueden cotejar entre paralelos?**
+2026-12-24 · Corrección de cobertura
+
+Una coincidencia inicial de un hueco en G y K producía un extremo negativo de lista. Con dos componentes de margen, quedan 381 y 517 centros iguales y 151 y 176 códigos cubiertos en D1 y D2. La réplica de la versión recibida coincide en todos los campos. La corrección mantiene las 48 y 69 parejas.
+
+**Decisión.** Conservar la corrección separada del original. Los 357 y 355 tipos al partir los códigos describen una recodificación que aumenta la cantidad de unidades.
+
+[cotejo.md](../inventario/cotejo.md) · [transferencia.py](../inventario/transferencia.py) · [transferencia.json](../inventario/transferencia.json)
+
+## R224
+
+**Variantes entre copias · ¿Se mantiene el final al cambiar la centena?**
+2026-12-24 · Regularidad en paralelos
+
+Cuatro de diez y ocho de diecinueve parejas entre centenas preservan el final. Al permutar exactamente los extremos por par de series se esperan 1,80 y 3,63. En D1 la variación del recuento procede de 4xx y 6xx. No aparece ninguna sustitución directa entre 2xx y 6xx con estos márgenes.
+
+**Decisión.** Localizar los lugares de cada sustitución y separar la semejanza gráfica de las lecturas.
+
+[cotejo.md](../inventario/cotejo.md) · [transferencia.json](../inventario/transferencia.json)
+
+## R225
+
+**Contextos entre piezas · ¿Compartir terminación permite anticipar los vecinos?**
+2026-12-24 · Sin respaldo general
+
+Entre 198 códigos elegibles por edición el control de identidad da p = 0,0001 en ambas. Las 17 parejas de 2xx y 6xx con final común dan p = 0,8353 y 0,7353. En el conjunto de 205 y 208 parejas entre centenas, p = 0,5135 y 0,5324.
+
+**Decisión.** Mantener la identidad de cada código. Los perfiles se calculan por pieza y solo se comparan piezas distintas.
+
+[transferencia.md](../inventario/transferencia.md) · [transferencia.py](../inventario/transferencia.py) · [transferencia.json](../inventario/transferencia.json)
+
+## R226
+
+**Postura y mano · ¿Se conserva el contexto de una postura con otra cabeza y otra mano?**
+2026-12-24 · Sin efecto detectable
+
+Al restringir las series 2xx y 3xx a las posturas 0–6 y manos 1–6 de la tabla, las 62 parejas con la misma postura y distinta mano dan p = 0,7293 y 0,9741. Ninguna comparación de rasgos supera Holm dentro de su diseño.
+
+**Decisión.** Distinguir el vecino externo de los componentes de una misma figura. Evitar extender la interpretación anatómica a todas las centenas.
+
+[transferencia.md](../inventario/transferencia.md) · [transferencia.json](../inventario/transferencia.json)
+
+## R227
+
+**Validación de sustitutos · ¿Comparten contexto las parejas que sí alternan en las copias?**
+2026-12-24 · Muestra limitada
+
+Seleccionando las sustituciones solo en H, P, Q, G y K, quedan tres y cinco parejas de final común con contexto en otras piezas. Los dos códigos de 400–600 quedan fijos por frecuencia. Los valores p sin ajuste son 0,2364 y 0,8823.
+
+**Decisión.** Priorizar el cotejo gráfico de 430–630 y 431–631 en los lugares documentados. No inferir homofonía ni fusionar códigos a partir de estos datos.
+
+[transferencia.md](../inventario/transferencia.md) · [cotejo.md](../inventario/cotejo.md) · [transferencia.json](../inventario/transferencia.json)

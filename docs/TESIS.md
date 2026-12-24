@@ -74,6 +74,8 @@ El proyecto digitalizó y comparó listas, examinó qué cambia al conservar las
 | R218 | ¿Oculta la mezcla de tablillas una dependencia local? | El [contraste por período](../mamari/vecinosPorPeriodo.md) vuelve a entrenar en cada par de tablillas y separa las versiones completa y estricta. |
 | R219–R220 | ¿Hablan de plantas los intervalos de 022? | [Las dos listas](../serie022/plantasH.md) están en la otra cara. [Agregar el numeral](../serie022/formulaTaros.md) a toda la lista de taros no distingue un orden de otro. |
 | R221–R222 | ¿Cómo afectan la selección de pares y los empates? | La [sensibilidad por registro](../mamari/sensibilidadRegistro.md) depende de la regla. La [comparación a nueve decimales](../mamari/empatesRegistro.md) iguala las asignaciones locales de los dos algoritmos. |
+| R223–R224 | ¿Qué conservan las figuras que alternan en textos paralelos? | La [auditoría del inventario](../inventario/cotejo.md) corrige el alcance de G y K. Las sustituciones conservan a veces las dos cifras finales, sobre todo en 4xx y 6xx. |
+| R225–R227 | ¿Qué se puede inferir si cambia la cabeza? | Los [perfiles entre piezas](../inventario/transferencia.md) distinguen códigos completos. No hay respaldo general para asignar valor independiente a la postura ni para fundir los códigos. |
 
 El [histórico por versión](../iteraciones/historico.md) y las [fichas de cada hito](../iteraciones/hitos.md) documentan la transición. Varias versiones heredan los mismos datos. Los resultados de una familia de textos se cuentan como evidencia relacionada.
 

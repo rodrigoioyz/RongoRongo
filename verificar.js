@@ -36,7 +36,7 @@ for (const m of inv.filter(m=>m.ruta)){
     matrices++
   }
 }
-for(const f of ['README.md',...['docs','iteraciones','experimentos','mamari','serie022'].flatMap(d=>fs.readdirSync(d).filter(n=>n.endsWith('.md')).map(n=>d+'/'+n))]){
+for(const f of ['README.md',...['docs','iteraciones','experimentos','mamari','serie022','inventario'].flatMap(d=>fs.readdirSync(d).filter(n=>n.endsWith('.md')).map(n=>d+'/'+n))]){
   for(const [,url] of read(f).matchAll(/\]\(([^)\s]+)\)/g)){
     if(/^https?:/.test(url)) continue
     const [file,id]=url.split('#')
@@ -70,6 +70,45 @@ for(const m of informes){
   }
 }
 console.log({referenciasAPA:entradas.length,informesConCitas:informes.length})
+
+// R223–R227. Fuente, recuentos, ubicaciones y resultados archivados. Recalcular con Python.
+{
+ const t=JSON.parse(read('inventario/transferencia.json'))
+ const fuente=read('experimentos/Viento_lluvia.js').replace(/\r\n/g,'\n')
+ assert.equal(require('node:crypto').createHash('sha256').update(fuente).digest('hex'),t.sha256_matrices)
+ const [M]=JSON.parse(inflateSync(Buffer.from(fuente.match(/[a-zA-Z0-9+/=]{500,}/)[0],'base64')))
+ for (const [i,d] of [t.D1,t.D2].entries()){
+  const p=d.paralelos, r=p.resumen, ed=new Map(M[i])
+  const v=M[i].filter(([l])=>!'HQK'.includes(l[0])).flatMap(([,g])=>g.flat().map(Math.abs)).filter(x=>x&&x!==999)
+  const extra=v.filter(x=>x>=200&&x<700)
+  const tipos=new Set(v.flatMap(x=>x>=200&&x<700 ? ['h'+Math.floor(x/100),'t'+(x%100)] : [x]))
+  assert.deepEqual([r.codigos,r.apariciones,r.tipos_al_partir,r.unidades_al_partir],[new Set(v).size,v.length,tipos.size,v.length+extra.length])
+  assert.deepEqual([r.con_paralelo,p.posiciones_iguales,r.pares,r.lugares],[[151,381,48,54],[176,517,69,88]][i])
+  assert.equal(p.pares_y_lugares.length,r.pares)
+  assert.equal(p.pares_y_lugares.reduce((s,q)=>s+q[2],0),r.lugares)
+  const finales=p.pares_y_lugares.filter(([a,b])=>a>=200&&b<=699&&a%100===b%100)
+  assert.equal(finales.length,p.misma_terminacion.length)
+  for (const [j,sitios] of p.misma_terminacion.entries()){
+   assert.equal(sitios.length,finales[j][2])
+   for (const extremos of sitios){
+    assert.deepEqual(extremos.map(q=>q[2]).sort((a,b)=>a-b),finales[j].slice(0,2))
+    for (const [l,g,x] of extremos)assert.ok(ed.get(l)[g-1].map(Math.abs).includes(x),l)
+   }
+  }
+  const ex=p.prueba_condicional
+  assert.equal(ex.observado,finales.length)
+  assert(Math.abs(ex.p-ex.favorables/ex.total)<1e-8)
+  const m=d.contextos.un_testigo
+  assert.deepEqual([m.elegibles,m.control.p,m.pruebas[3].pares,m.pruebas[6].pares],[198,0.0001,17,205+3*i])
+  assert.equal(m.finales.length,m.pruebas[6].pares)
+  assert.equal(d.contextos.rasgos_descritos.pruebas[1].pares,62)
+  assert.equal(d.sustituciones.fuera.pruebas[2].pares,3+2*i)
+  for(const c of [...Object.values(d.contextos),...Object.values(d.sustituciones)]){
+   for(const f of c.pruebas)assert(f.p>0&&f.p<=f.p_holm&&f.p_holm<=1&&f.p_holm>0.05&&f.fijos<=f.pares)
+  }
+ }
+ console.log('R223–R227 · Inventario, sustituciones y contexto entre piezas')
+}
 
 // R219–R222. Cálculo directo de H y los taros. Coherencia de los resúmenes de los programas externos.
 {

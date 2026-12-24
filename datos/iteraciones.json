@@ -4064,6 +4064,74 @@
         "contrastarRegistro.py",
         "empatesRegistro.json"
       ]
+    },
+    {
+      "id": "R223",
+      "fecha": "2026-12-24",
+      "tema": "Inventario de signos",
+      "pregunta": "¿Cuántos códigos se pueden cotejar entre paralelos?",
+      "estado": "Corrección de cobertura",
+      "hallazgo": "Una coincidencia inicial de un hueco en G y K producía un extremo negativo de lista. Con dos componentes de margen, quedan 381 y 517 centros iguales y 151 y 176 códigos cubiertos en D1 y D2. La réplica de la versión recibida coincide en todos los campos. La corrección mantiene las 48 y 69 parejas.",
+      "decision": "Conservar la corrección separada del original. Los 357 y 355 tipos al partir los códigos describen una recodificación que aumenta la cantidad de unidades.",
+      "fuentes": [
+        "cotejo.md",
+        "transferencia.py",
+        "transferencia.json"
+      ]
+    },
+    {
+      "id": "R224",
+      "fecha": "2026-12-24",
+      "tema": "Variantes entre copias",
+      "pregunta": "¿Se mantiene el final al cambiar la centena?",
+      "estado": "Regularidad en paralelos",
+      "hallazgo": "Cuatro de diez y ocho de diecinueve parejas entre centenas preservan el final. Al permutar exactamente los extremos por par de series se esperan 1,80 y 3,63. En D1 la variación del recuento procede de 4xx y 6xx. No aparece ninguna sustitución directa entre 2xx y 6xx con estos márgenes.",
+      "decision": "Localizar los lugares de cada sustitución y separar la semejanza gráfica de las lecturas.",
+      "fuentes": [
+        "cotejo.md",
+        "transferencia.json"
+      ]
+    },
+    {
+      "id": "R225",
+      "fecha": "2026-12-24",
+      "tema": "Contextos entre piezas",
+      "pregunta": "¿Compartir terminación permite anticipar los vecinos?",
+      "estado": "Sin respaldo general",
+      "hallazgo": "Entre 198 códigos elegibles por edición el control de identidad da p = 0,0001 en ambas. Las 17 parejas de 2xx y 6xx con final común dan p = 0,8353 y 0,7353. En el conjunto de 205 y 208 parejas entre centenas, p = 0,5135 y 0,5324.",
+      "decision": "Mantener la identidad de cada código. Los perfiles se calculan por pieza y solo se comparan piezas distintas.",
+      "fuentes": [
+        "transferencia.md",
+        "transferencia.py",
+        "transferencia.json"
+      ]
+    },
+    {
+      "id": "R226",
+      "fecha": "2026-12-24",
+      "tema": "Postura y mano",
+      "pregunta": "¿Se conserva el contexto de una postura con otra cabeza y otra mano?",
+      "estado": "Sin efecto detectable",
+      "hallazgo": "Al restringir las series 2xx y 3xx a las posturas 0–6 y manos 1–6 de la tabla, las 62 parejas con la misma postura y distinta mano dan p = 0,7293 y 0,9741. Ninguna comparación de rasgos supera Holm dentro de su diseño.",
+      "decision": "Distinguir el vecino externo de los componentes de una misma figura. Evitar extender la interpretación anatómica a todas las centenas.",
+      "fuentes": [
+        "transferencia.md",
+        "transferencia.json"
+      ]
+    },
+    {
+      "id": "R227",
+      "fecha": "2026-12-24",
+      "tema": "Validación de sustitutos",
+      "pregunta": "¿Comparten contexto las parejas que sí alternan en las copias?",
+      "estado": "Muestra limitada",
+      "hallazgo": "Seleccionando las sustituciones solo en H, P, Q, G y K, quedan tres y cinco parejas de final común con contexto en otras piezas. Los dos códigos de 400–600 quedan fijos por frecuencia. Los valores p sin ajuste son 0,2364 y 0,8823.",
+      "decision": "Priorizar el cotejo gráfico de 430–630 y 431–631 en los lugares documentados. No inferir homofonía ni fusionar códigos a partir de estos datos.",
+      "fuentes": [
+        "transferencia.md",
+        "cotejo.md",
+        "transferencia.json"
+      ]
     }
   ]
 }

@@ -237,6 +237,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 | [R218](../mamari/vecinosPorPeriodo.md) | Guy (1999, pp. 128–129) · R210 y R217 · módulo de referencia identificado por SHA-256 en R215. |
 | [R219](../serie022/plantasH.md) · [R220](../serie022/formulaTaros.md) | Davletshin (2012b, fig. 1c y p. 251, y 2022, fig. 6b, pp. 203–204 y nota 12) · Barthel (1978, taros) · CEIPP [Hr5](https://kohaumotu.org/rongorongo_org/h/hr05.html), [Hr6](https://kohaumotu.org/rongorongo_org/h/hr06.html) y [Hv11](https://kohaumotu.org/rongorongo_org/h/hv11.html). Barthel (1974) se cita por Davletshin (2022). |
 | [R221](../mamari/sensibilidadRegistro.md) · [R222](../mamari/empatesRegistro.md) | Serie histórica de R210, criterio de R211, control de R218 y archivo por registro identificado por su huella en R221. |
+| [R223–R224](../inventario/cotejo.md) · [R225–R227](../inventario/transferencia.md) | Barthel (1958, pp. 38–42 y [láminas 3–7](https://kohaumotu.org/Rongorongo/Barthel/Barthel_Formentafeln.pdf)) · CEIPP, [sistema de códigos](https://www.kohaumotu.org/rongorongo_org/corpus/codes.html) · Pozdniakov y Pozdniakov (2006) como antecedente estadístico · matrices de Viento_lluvia y archivos identificados en R223. |
 
 ## Ediciones digitales y pasajes
 
