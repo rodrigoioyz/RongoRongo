@@ -22,6 +22,8 @@ Detalle del modelo de [MNHNcl, inventario 5499](https://doi.org/10.5281/zenodo.1
 
 ## Qué cambió con las comprobaciones posteriores
 
+**Dos coincidencias a nivel de base.** En los dos inicios que comparten el Bastón y T en el informe inicial cambia al menos una marca del impreso. En uno cambia D530 frente a 530, en el otro V048.076 frente a 048.076. [B29](paralelosIT.md) separa esos dos casos del contraste interno entre I3 e I5 y documenta el marco compartido de Gv3 y T2.
+
 **Un contraste dentro de T.** En T6 se lee **002 – 535.076 – 430 – 700**. En T8 se lee **002 – 430.076 – 530 – 020**. El 076 conserva la posición, mientras que 430 se escribe unido o suelto. El intercambio requiere aceptar el parentesco entre 535 y 530. De ocho ventanas de T cotejadas al nivel de base, estas dos forman la única pareja con el mismo primer signo. [Cotejo de las once ventanas digitales](oportunidadesT.md).
 
 **Las terminaciones.** La comparación de I3 con T8 fue publicada por [Paul Horley](horleyIT.md) en 2010. Propuso que 451 y 079 se corresponden por reflexión vertical en el tramo de 023.076. Para el de 430.076, fuera de I y T encontramos **298 y 020 en posiciones contiguas** en Keiti, y 020 en el grupo anterior a 298 en Tahua. Los dos signos se distinguen en los [controles gráficos](fotos298.md). El examen de contextos externos no corroboró una sustitución de uno por el otro.
@@ -70,6 +72,7 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B26 · Superficie de I3](relieveIT.md) | Delimitación de los encuadres del Bastón y localización del sector de 298 en el modelo de MNHNcl. |
 | [B27 · Bettocchi y T5](bettocchiIT.md) | Seis vistas adicionales de la pieza 5499 y un segundo control sobre la foto de Honolulu. |
 | [B28 · Contacto](contactoIT.md) | La malla no distingue la discontinuidad dentro de 076 de la separación entre signos. |
+| [B29 · Variantes y Gv3](paralelosIT.md) | Las dos coincidencias I–T del informe dependen de la normalización. Gv3 y T2 conservan 006.074 y 070 alrededor de dos portadores de 076. |
 
 ## Comprobación y evidencia pendiente
 
