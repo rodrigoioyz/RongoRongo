@@ -4,7 +4,7 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B07](baston/README.md) · 25 de diciembre de 2026
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B24](baston/README.md) · 26 de diciembre de 2026 · [Cotejo de Tahua y Keiti](baston/fotos298.md)
 
 ¿Hasta dónde se puede anticipar lo que contiene una inscripción sin conocer de antemano su recitado? Este proyecto compara inscripciones de Rapa Nui, transcripciones numéricas, paralelos entre tablillas y las recitaciones atribuidas a Metoro.
 

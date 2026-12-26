@@ -1,6 +1,6 @@
 # Bastón de Santiago y tablilla de Honolulu B.3629
 
-**25 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
+**26 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
 
@@ -11,6 +11,16 @@
 | T8, también Ta08 y Tb4 en D2 | 430.076 – 530 – **020** | V023.076 – 530 – 079 | [Barthel](https://kohaumotu.org/Rongorongo/images/ba/T/Ta0801.png) · [Fischer](https://kohaumotu.org/Rongorongo/images/fi/T/Ta0801.png) |
 
 El punto une componentes de un grupo. D indica una identificación parcial en la clasificación de Barthel y V una variante. Las fotografías públicas y el modelo 3D consultados no permiten verificar con seguridad los tres lugares precisos. La fotografía de T permite localizar otro 530 en T3, seguido de 069. Véanse el [detalle del cotejo](grafia530.md#auditoría-de-las-fotografías) y el [impreso, pp. 71 y 80](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf).
+
+## Qué cambió con las comprobaciones posteriores
+
+**Un contraste dentro de T.** En T6 se lee **002 – 535.076 – 430 – 700**. En T8 se lee **002 – 430.076 – 530 – 020**. El 076 conserva la posición, mientras que 430 se escribe unido o suelto. El intercambio requiere aceptar el parentesco entre 535 y 530. De ocho ventanas de T cotejadas al nivel de base, estas dos forman la única pareja con el mismo primer signo. [Cotejo de las once ventanas digitales](oportunidadesT.md).
+
+**Las terminaciones.** La comparación de I3 con T8 fue publicada por [Paul Horley](horleyIT.md) en 2010. Propuso que 451 y 079 se corresponden por reflexión vertical en el tramo de 023.076. Para el de 430.076, fuera de I y T encontramos **298 y 020 en posiciones contiguas** en Keiti, y 020 en el grupo anterior a 298 en Tahua. Los dos signos se distinguen en los [controles gráficos](fotos298.md). El examen de contextos externos no corroboró una sustitución de uno por el otro.
+
+**La voz de Metoro.** La única palabra compartida en las dos ventanas de 298 es *te*, también próxima a 020. La lectura de 530 como *ariki* tampoco queda establecida. Al contar cada mención una sola vez, la familia 530–539 alcanza tres segmentos orales y todos pertenecen a Tahua. [Control de las menciones](controlAriki.md).
+
+**Para inspeccionar los originales digitales**, descarga [tahua.html](tahua.html) y ábrelo en el navegador. El visor compara cinco pasajes de A y E con sus respectivos calcos, con opción de usar los archivos originales sin conexión. Las tres ubicaciones exactas del Bastón y Honolulu siguen pendientes de una fotografía identificable.
 
 ## Qué añade el contexto
 
@@ -31,9 +41,26 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B05 · Recitación](voz530.md) | ¿Se anticipa una palabra en Mamari? El criterio obtiene un acierto en las 17 ventanas posibles. |
 | [B06 · Variantes](variantes530.md) | ¿Qué queda al distinguir D530? Solo un control adicional estable, 606.076 – D530 – 072. |
 | [B07 · Inicios](inicios530.md) | ¿Se conserva el paralelo al omitir el filtro por 530? Sí. Se identifica también el caso I8 y Gv4. |
+| [B08 · Plan](plan430.md) | Criterios de orden, predicción, longitud y recitado. |
+| [B09 · Orden](orden430.md) | Si se conservan los vecinos, el 62,5 % de las configuraciones de D2 alcanza dos inversiones. |
+| [B10 · Vecinos](vecinos430.md) | En líneas apartadas, la predicción del vecino derecho da 2 de 17 en D1 y 0 de 17 en D2. |
+| [B11 · Longitud](longitud530.md) | Descontar un 530 como una inserción fija no iguala las longitudes comparadas. |
+| [B12 · Ariki](ariki530.md) | El 530 estricto alcanza una de cuatro ventanas. La serie amplia cuenta una palabra dos veces. |
+| [B13 · Retorno](vuelta726.md) | I4 conserva V726.076 a ambos extremos de una serie de cinco grupos. |
+| [B14 · Menciones](controlAriki.md) | Con tres menciones distintas, todas en Tahua, la coincidencia pierde fuerza. |
+| [B15 · Tahua](tahua.md) | Tres lugares cotejados con el calco y con la fotografía de la derecha de Tahua. |
+| [B16 · I12](anterior076.md) | 055a y 006:700 reaparecen con una distribución diferente de 076. |
+| [B17 · T6 y T8](orden522.md) | Después de 002, el grupo con 076 cambia de compañero. |
+| [B18 · Predicción](regreso076.md) | Fuera de I4 e I12, la familia no predice el retorno en 20 y 18 casos, respectivamente en D1 y D2. |
+| [B19 · Intercambio](intercambio002.md) | Ningún intercambio exacto. Al reunir 530–539 solo queda el caso de T. |
+| [B20 · Control editorial](oportunidadesT.md) | Ocho de las once ventanas digitales de T mantienen los tres grupos básicos impresos. |
+| [B21 · Antecedente](horleyIT.md) | Horley y la diferencia entre el tramo de 023.076 y el de 430.076. |
+| [B22 · Contextos](contextosIT.md) | 002 y 020 comparten dos entornos de grupos completos. 298 y 020 no comparten ninguno. |
+| [B23 · Voz de 298](voz298.md) | Ninguna palabra compartida que distinga 298 de 020 en las dos líneas. |
+| [B24 · Contornos](fotos298.md) | Localización de 298 en las láminas de Tahua y Keiti con coordenadas y calcos. |
 
 ## Comprobación y evidencia pendiente
 
-Desde la raíz del repositorio, con Node.js moderno, ejecutar `node baston/verificar530.js`. El programa compara cinco análisis con los archivos JSON y verifica la matriz de partida. La inspección de imágenes es manual. El [programa de inspección de la superficie](superficie530.js) requiere el GLB con la huella indicada en B04.
+Desde la raíz del repositorio, con Node.js moderno, ejecutar `node baston/verificar530.js`. El programa compara 18 análisis con los archivos JSON y verifica la matriz de partida. La inspección de imágenes es manual. El [programa de inspección de la superficie](superficie530.js) requiere el GLB con la huella indicada en B04.
 
-**Próxima observación decisiva.** En I3, comprobar si el 076 contiguo a 298 comparte surco con él, queda separado o se une al siguiente grupo. Para evitar reconocer un glifo fuera de contexto se necesita una toma que abarque desde 023.076 hasta 071, preferentemente con luz desde dos direcciones. En I5 deben entrar ambas barras y en T8 los dos 530, desde 002 hasta 079. Sin esos vecinos, ninguna figura aislada resuelve el límite.
+**Próxima observación decisiva.** En I3, comprobar si el 076 contiguo a 298 comparte surco con él, queda separado o se une al siguiente grupo. Para evitar reconocer un glifo fuera de contexto se necesita una toma que abarque desde 023.076 hasta 071, preferentemente con luz desde dos direcciones. En I5 deben entrar ambas barras y en T8 los dos 530, desde 002 hasta 079. Para el contraste con T6 interesa desde 470b hasta 700. Sin esos vecinos, ninguna figura aislada resuelve el límite.

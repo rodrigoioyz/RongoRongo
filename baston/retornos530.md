@@ -2,6 +2,8 @@
 
 **B03 · 25 de diciembre de 2026** · [Pregunta anterior](ventanas530.md#siguiente-control) · [Programa](retornos530.js) · [Datos de control](retornos530.json)
 
+**Actualización del 26 de diciembre.** [B21](horleyIT.md) documenta el antecedente de Paul Horley (2010, p. 219, fig. 3), que ya señaló esta reordenación. Su propuesta de reflexión vertical concierne a 451 y 079. [B22](contextosIT.md) examina por separado las otras terminaciones.
+
 ## Dos pares, con los inicios en orden inverso
 
 Se buscó cada 530 de las dos matrices sin imponer tríos. Al mirar a ambos lados de los objetivos apareció este contraste exploratorio. Cada fila conserva el orden en que se transcribe el renglón. Los guiones de separación de grupo se han sustituido por espacios.
