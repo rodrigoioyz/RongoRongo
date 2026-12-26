@@ -1,0 +1,753 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "D1": {
+    "lineas": 166,
+    "simple": {
+      "inventario": {
+        "2": {
+          "n": 224,
+          "aptos": 199,
+          "contextos": 179
+        },
+        "20": {
+          "n": 44,
+          "aptos": 39,
+          "contextos": 36
+        },
+        "21": {
+          "n": 11,
+          "aptos": 11,
+          "contextos": 11
+        },
+        "79": {
+          "n": 18,
+          "aptos": 14,
+          "contextos": 14
+        },
+        "298": {
+          "n": 2,
+          "aptos": 2,
+          "contextos": 2
+        },
+        "381": {
+          "n": 27,
+          "aptos": 26,
+          "contextos": 26
+        },
+        "451": {
+          "n": 9,
+          "aptos": 9,
+          "contextos": 8
+        }
+      },
+      "resultados": [
+        {
+          "a": 298,
+          "b": 20,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 381,
+          "b": 20,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 298,
+          "b": 381,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 451,
+          "b": 79,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 2,
+          "b": 20,
+          "comunes": 2,
+          "entrePiezas": 2,
+          "hallazgos": [
+            {
+              "entorno": "002 / X / 080",
+              "x": [
+                {
+                  "l": "Aa7",
+                  "g": 17,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Aa7",
+                  "g": 36,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Aa7",
+                  "g": 48,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Aa7",
+                  "g": 24,
+                  "k": 1,
+                  "grupo": "020"
+                },
+                {
+                  "l": "Ra7",
+                  "g": 16,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "700 / X / 001",
+              "x": [
+                {
+                  "l": "Sb4",
+                  "g": 32,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Sb4",
+                  "g": 47,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Cb13",
+                  "g": 4,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            }
+          ]
+        },
+        {
+          "a": 2,
+          "b": 21,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        }
+      ]
+    },
+    "componente": {
+      "inventario": {
+        "2": {
+          "n": 287,
+          "aptos": 255,
+          "contextos": 219
+        },
+        "20": {
+          "n": 65,
+          "aptos": 60,
+          "contextos": 54
+        },
+        "21": {
+          "n": 16,
+          "aptos": 16,
+          "contextos": 16
+        },
+        "79": {
+          "n": 29,
+          "aptos": 24,
+          "contextos": 24
+        },
+        "298": {
+          "n": 2,
+          "aptos": 2,
+          "contextos": 2
+        },
+        "381": {
+          "n": 31,
+          "aptos": 30,
+          "contextos": 30
+        },
+        "451": {
+          "n": 10,
+          "aptos": 10,
+          "contextos": 9
+        }
+      },
+      "resultados": [
+        {
+          "a": 298,
+          "b": 20,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 381,
+          "b": 20,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 298,
+          "b": 381,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 451,
+          "b": 79,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 2,
+          "b": 20,
+          "comunes": 5,
+          "entrePiezas": 5,
+          "hallazgos": [
+            {
+              "entorno": "002 / X / 080",
+              "x": [
+                {
+                  "l": "Aa7",
+                  "g": 17,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Aa7",
+                  "g": 36,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Aa7",
+                  "g": 48,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Aa7",
+                  "g": 24,
+                  "k": 1,
+                  "grupo": "020"
+                },
+                {
+                  "l": "Ra7",
+                  "g": 16,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "006 / X / 002",
+              "x": [
+                {
+                  "l": "Ab6",
+                  "g": 39,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Ev8",
+                  "g": 30,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "020 / X / 001",
+              "x": [
+                {
+                  "l": "Da5",
+                  "g": 17,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Ab7",
+                  "g": 75,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "003 / X.003",
+              "x": [
+                {
+                  "l": "Sa3",
+                  "g": 21,
+                  "k": 1,
+                  "grupo": "002.003"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Cb1",
+                  "g": 11,
+                  "k": 1,
+                  "grupo": "020.003"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "700 / X / 001",
+              "x": [
+                {
+                  "l": "Sb4",
+                  "g": 32,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Sb4",
+                  "g": 37,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Sb4",
+                  "g": 41,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Sb4",
+                  "g": 47,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Cb13",
+                  "g": 4,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            }
+          ]
+        },
+        {
+          "a": 2,
+          "b": 21,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        }
+      ]
+    }
+  },
+  "D2": {
+    "lineas": 249,
+    "simple": {
+      "inventario": {
+        "2": {
+          "n": 224,
+          "aptos": 193,
+          "contextos": 176
+        },
+        "20": {
+          "n": 39,
+          "aptos": 33,
+          "contextos": 30
+        },
+        "21": {
+          "n": 6,
+          "aptos": 6,
+          "contextos": 6
+        },
+        "79": {
+          "n": 18,
+          "aptos": 14,
+          "contextos": 14
+        },
+        "298": {
+          "n": 2,
+          "aptos": 2,
+          "contextos": 2
+        },
+        "381": {
+          "n": 27,
+          "aptos": 22,
+          "contextos": 22
+        },
+        "451": {
+          "n": 9,
+          "aptos": 9,
+          "contextos": 9
+        }
+      },
+      "resultados": [
+        {
+          "a": 298,
+          "b": 20,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 381,
+          "b": 20,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 298,
+          "b": 381,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 451,
+          "b": 79,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 2,
+          "b": 20,
+          "comunes": 2,
+          "entrePiezas": 2,
+          "hallazgos": [
+            {
+              "entorno": "002 / X / 080",
+              "x": [
+                {
+                  "l": "Aa7",
+                  "g": 18,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Aa7",
+                  "g": 36,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Aa7",
+                  "g": 48,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Aa7",
+                  "g": 25,
+                  "k": 1,
+                  "grupo": "020"
+                },
+                {
+                  "l": "Rb8",
+                  "g": 14,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "700 / X / 001",
+              "x": [
+                {
+                  "l": "Sa4",
+                  "g": 45,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Cb13",
+                  "g": 4,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            }
+          ]
+        },
+        {
+          "a": 2,
+          "b": 21,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        }
+      ]
+    },
+    "componente": {
+      "inventario": {
+        "2": {
+          "n": 292,
+          "aptos": 255,
+          "contextos": 222
+        },
+        "20": {
+          "n": 67,
+          "aptos": 59,
+          "contextos": 55
+        },
+        "21": {
+          "n": 16,
+          "aptos": 16,
+          "contextos": 16
+        },
+        "79": {
+          "n": 31,
+          "aptos": 26,
+          "contextos": 26
+        },
+        "298": {
+          "n": 2,
+          "aptos": 2,
+          "contextos": 2
+        },
+        "381": {
+          "n": 32,
+          "aptos": 27,
+          "contextos": 27
+        },
+        "451": {
+          "n": 11,
+          "aptos": 10,
+          "contextos": 9
+        }
+      },
+      "resultados": [
+        {
+          "a": 298,
+          "b": 20,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 381,
+          "b": 20,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 298,
+          "b": 381,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 451,
+          "b": 79,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        },
+        {
+          "a": 2,
+          "b": 20,
+          "comunes": 6,
+          "entrePiezas": 6,
+          "hallazgos": [
+            {
+              "entorno": "002 / X / 080",
+              "x": [
+                {
+                  "l": "Aa7",
+                  "g": 18,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Aa7",
+                  "g": 36,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Aa7",
+                  "g": 48,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Aa7",
+                  "g": 25,
+                  "k": 1,
+                  "grupo": "020"
+                },
+                {
+                  "l": "Rb8",
+                  "g": 14,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "006 / X / 002",
+              "x": [
+                {
+                  "l": "Ab6",
+                  "g": 40,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Eb8",
+                  "g": 29,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "053 / X / 700",
+              "x": [
+                {
+                  "l": "Bb10",
+                  "g": 30,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Rb8",
+                  "g": 24,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "020 / X / 001",
+              "x": [
+                {
+                  "l": "Da5",
+                  "g": 17,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Ab7",
+                  "g": 76,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "700 / X / 001",
+              "x": [
+                {
+                  "l": "Sa4",
+                  "g": 35,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Sa4",
+                  "g": 39,
+                  "k": 1,
+                  "grupo": "002"
+                },
+                {
+                  "l": "Sa4",
+                  "g": 45,
+                  "k": 1,
+                  "grupo": "002"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Cb13",
+                  "g": 4,
+                  "k": 1,
+                  "grupo": "020"
+                }
+              ],
+              "entrePiezas": true
+            },
+            {
+              "entorno": "003 / X.003",
+              "x": [
+                {
+                  "l": "Sb4",
+                  "g": 21,
+                  "k": 1,
+                  "grupo": "002.003"
+                }
+              ],
+              "y": [
+                {
+                  "l": "Cb1",
+                  "g": 10,
+                  "k": 1,
+                  "grupo": "020.003"
+                }
+              ],
+              "entrePiezas": true
+            }
+          ]
+        },
+        {
+          "a": 2,
+          "b": 21,
+          "comunes": 0,
+          "entrePiezas": 0,
+          "hallazgos": []
+        }
+      ]
+    }
+  }
+}
