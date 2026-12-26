@@ -1,7 +1,7 @@
 // B04. Inspección del modelo de MNHNcl (2021), https://doi.org/10.5281/zenodo.10291413
 // node baston/superficie530.js archivo.glb carpeta_nueva
 // Sin dependencias externas. La imagen PGM solo visualiza la componente z de las normales.
-// La textura y la proyección derivan del modelo bajo CC BY-NC-SA 2.0.
+// La textura y la proyección derivan del modelo bajo CC BY-NC-SA 4.0.
 // No hay reconstrucción de píxeles perdidos ni identificación automática de signos.
 'use strict'
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
