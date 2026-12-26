@@ -10,7 +10,15 @@
 | Bastón I3 | 430.076 – D530 – **298** | 076 separado en el impreso. La segmentación es incierta. | [Barthel](https://kohaumotu.org/Rongorongo/images/ba/I/Ia0306.png) · [Fischer](https://kohaumotu.org/Rongorongo/images/fi/I/Ia0306.png) |
 | T8, también Ta08 y Tb4 en D2 | 430.076 – 530 – **020** | V023.076 – 530 – 079 | [Barthel](https://kohaumotu.org/Rongorongo/images/ba/T/Ta0801.png) · [Fischer](https://kohaumotu.org/Rongorongo/images/fi/T/Ta0801.png) |
 
-El punto une componentes de un grupo. D indica una identificación parcial en la clasificación de Barthel y V una variante. Las fotografías públicas y el modelo 3D consultados no permiten verificar con seguridad los tres lugares precisos. La fotografía de T permite localizar otro 530 en T3, seguido de 069. Véanse el [detalle del cotejo](grafia530.md#auditoría-de-las-fotografías) y el [impreso, pp. 71 y 80](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf).
+El punto une componentes de un grupo. D indica una identificación parcial en la clasificación de Barthel y V una variante. Se localizó el sector de I3 en el modelo 3D. Las fotografías consultadas todavía no permiten verificar los tres lugares precisos. La fotografía de T permite localizar otro 530 en T3, seguido de 069. Véanse el [detalle del cotejo](grafia530.md#auditoría-de-las-fotografías) y el [impreso, pp. 71 y 80](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf).
+
+## Fotografías y relieve de I3
+
+[Cuatro JPG y dibujos de referencia](fotosIT.md) · [Seis vistas publicadas por Bettocchi](bettocchiIT.md) · [Malla del MNHN y recortes](relieveIT.md) · [Prueba de contacto](contactoIT.md)
+
+[![Detalle del relieve de I3. De izquierda a derecha, parte de D530, 298, 076 y V071](relieve/I3-final-r4.png)](relieveIT.md)
+
+Detalle del modelo de [MNHNcl, inventario 5499](https://doi.org/10.5281/zenodo.10291413), adaptado en B26 bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). El candidato a 298 está en el centro, a la izquierda del trazo curvo 076. La malla pierde partes de los surcos incluso dentro de una misma figura. En ninguna de las 12 configuraciones de B28 se pudo distinguir de manera fiable un espacio entre signos de una interrupción dentro de un signo. Las dos posibilidades de segmentar 298 y 076 siguen abiertas.
 
 ## Qué cambió con las comprobaciones posteriores
 
@@ -58,9 +66,13 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B22 · Contextos](contextosIT.md) | 002 y 020 comparten dos entornos de grupos completos. 298 y 020 no comparten ninguno. |
 | [B23 · Voz de 298](voz298.md) | Ninguna palabra compartida que distinga 298 de 020 en las dos líneas. |
 | [B24 · Contornos](fotos298.md) | Localización de 298 en las láminas de Tahua y Keiti con coordenadas y calcos. |
+| [B25 · Archivos públicos](fotosIT.md) | Cuatro fotografías y cuatro dibujos con URL directa, tamaño y huella digital. |
+| [B26 · Superficie de I3](relieveIT.md) | Delimitación de los encuadres del Bastón y localización del sector de 298 en el modelo de MNHNcl. |
+| [B27 · Bettocchi y T5](bettocchiIT.md) | Seis vistas adicionales de la pieza 5499 y un segundo control sobre la foto de Honolulu. |
+| [B28 · Contacto](contactoIT.md) | La malla no distingue la discontinuidad dentro de 076 de la separación entre signos. |
 
 ## Comprobación y evidencia pendiente
 
-Desde la raíz del repositorio, con Node.js moderno, ejecutar `node baston/verificar530.js`. El programa compara 18 análisis con los archivos JSON y verifica la matriz de partida. La inspección de imágenes es manual. El [programa de inspección de la superficie](superficie530.js) requiere el GLB con la huella indicada en B04.
+Desde la raíz del repositorio, con Node.js moderno, ejecutar `node baston/verificar530.js`. El programa compara 18 análisis con los archivos JSON y verifica la matriz de partida. La inspección de imágenes es manual. El [programa de inspección de la superficie](superficie530.js) requiere el GLB con la huella indicada en B04. Los controles posteriores son independientes de ese verificador. Para B25, B26 y B28 véanse las instrucciones de [descarga](fotosIT.md), [proyección de relieve](relieveIT.md) y [medición](contactoIT.md).
 
 **Próxima observación decisiva.** En I3, comprobar si el 076 contiguo a 298 comparte surco con él, queda separado o se une al siguiente grupo. Para evitar reconocer un glifo fuera de contexto se necesita una toma que abarque desde 023.076 hasta 071, preferentemente con luz desde dos direcciones. En I5 deben entrar ambas barras y en T8 los dos 530, desde 002 hasta 079. Para el contraste con T6 interesa desde 470b hasta 700. Sin esos vecinos, ninguna figura aislada resuelve el límite.
