@@ -1,0 +1,1916 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "D1": {
+    "quitar": [
+      "Ia03",
+      "Ia05",
+      "Ia08"
+    ],
+    "n": 230,
+    "pruebas": 17,
+    "cubiertos": 17,
+    "renglones": [
+      "Ia10",
+      "Ia09",
+      "Ia07",
+      "Ia06",
+      "Ia04",
+      "Ia01",
+      "Ia14",
+      "Ia13"
+    ],
+    "izq": {
+      "general": {
+        "aciertos": 0,
+        "empates": 0,
+        "enMaximos": 0,
+        "unicos": 0
+      },
+      "condicional": {
+        "aciertos": 0,
+        "empates": 5,
+        "enMaximos": 2,
+        "unicos": 0
+      }
+    },
+    "der": {
+      "general": {
+        "aciertos": 0,
+        "empates": 0,
+        "enMaximos": 0,
+        "unicos": 0
+      },
+      "condicional": {
+        "aciertos": 2,
+        "empates": 2,
+        "enMaximos": 4,
+        "unicos": 2
+      }
+    },
+    "ensayos": [
+      {
+        "l": "Ia10",
+        "g": 2,
+        "x": "430.076",
+        "izq": "006.048.010",
+        "der": "769",
+        "n": 205,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia10",
+        "g": 24,
+        "x": "430.076",
+        "izq": "130",
+        "der": "774",
+        "n": 205,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia10",
+        "g": 61,
+        "x": "430.076",
+        "izq": "598",
+        "der": "005",
+        "n": 205,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia10",
+        "g": 73,
+        "x": "430.076",
+        "izq": "208",
+        "der": "001",
+        "n": 205,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia10",
+        "g": 84,
+        "x": "430.076",
+        "izq": "503",
+        "der": "005",
+        "n": 205,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia09",
+        "g": 32,
+        "x": "430.076",
+        "izq": "741",
+        "der": "532",
+        "n": 215,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia09",
+        "g": 90,
+        "x": "430.076",
+        "izq": "091",
+        "der": "053",
+        "n": 215,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia07",
+        "g": 28,
+        "x": "430.076",
+        "izq": "071.183",
+        "der": "001.061",
+        "n": 214,
+        "nX": 16,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 14,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia06",
+        "g": 108,
+        "x": "430.076",
+        "izq": "400",
+        "der": "055",
+        "n": 213,
+        "nX": 16,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 15,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia04",
+        "g": 2,
+        "x": "430.076",
+        "izq": "003.001",
+        "der": "006",
+        "n": 214,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 14,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "005",
+            "n": 2,
+            "empates": [
+              "005",
+              "006",
+              "055"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        }
+      },
+      {
+        "l": "Ia04",
+        "g": 98,
+        "x": "430.076",
+        "izq": "048",
+        "der": "006",
+        "n": 214,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 14,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 17,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "005",
+            "n": 2,
+            "empates": [
+              "005",
+              "006",
+              "055"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        }
+      },
+      {
+        "l": "Ia01",
+        "g": 98,
+        "x": "430.076",
+        "izq": "090",
+        "der": "006",
+        "n": 208,
+        "nX": 16,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 14,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 12,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": true,
+            "enMaximos": true
+          }
+        }
+      },
+      {
+        "l": "Ia14",
+        "g": 103,
+        "x": "430.076",
+        "izq": "205",
+        "der": "010.007",
+        "n": 204,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 11,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "006.048.010",
+              "048",
+              "071.183",
+              "090",
+              "091",
+              "130",
+              "208",
+              "400",
+              "498",
+              "503",
+              "598",
+              "619",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 12,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia14",
+        "g": 116,
+        "x": "430.076",
+        "izq": "700",
+        "der": "006",
+        "n": 204,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 11,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "006.048.010",
+              "048",
+              "071.183",
+              "090",
+              "091",
+              "130",
+              "208",
+              "400",
+              "498",
+              "503",
+              "598",
+              "619",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 12,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": true,
+            "enMaximos": true
+          }
+        }
+      },
+      {
+        "l": "Ia13",
+        "g": 21,
+        "x": "430.076",
+        "izq": "619",
+        "der": "055",
+        "n": 206,
+        "nX": 14,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 14,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "006.048.010",
+              "048",
+              "071.183",
+              "090",
+              "091",
+              "130",
+              "205",
+              "208",
+              "400",
+              "503",
+              "598",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 14,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia13",
+        "g": 40,
+        "x": "430.076",
+        "izq": "700",
+        "der": "022",
+        "n": 206,
+        "nX": 14,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 14,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "006.048.010",
+              "048",
+              "071.183",
+              "090",
+              "091",
+              "130",
+              "205",
+              "208",
+              "400",
+              "503",
+              "598",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 14,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia13",
+        "g": 122,
+        "x": "430.076",
+        "izq": "498",
+        "der": "049",
+        "n": 206,
+        "nX": 14,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 14,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "006.048.010",
+              "048",
+              "071.183",
+              "090",
+              "091",
+              "130",
+              "205",
+              "208",
+              "400",
+              "503",
+              "598",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 14,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 4,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      }
+    ]
+  },
+  "D2": {
+    "quitar": [
+      "Ia9",
+      "Ia7",
+      "Ia4"
+    ],
+    "n": 213,
+    "pruebas": 17,
+    "cubiertos": 17,
+    "renglones": [
+      "Ia2",
+      "Ia3",
+      "Ia5",
+      "Ia6",
+      "Ia8",
+      "Ia10",
+      "Ia11",
+      "Ia12",
+      "Ia13"
+    ],
+    "izq": {
+      "general": {
+        "aciertos": 0,
+        "empates": 0,
+        "enMaximos": 0,
+        "unicos": 0
+      },
+      "condicional": {
+        "aciertos": 0,
+        "empates": 5,
+        "enMaximos": 2,
+        "unicos": 0
+      }
+    },
+    "der": {
+      "general": {
+        "aciertos": 0,
+        "empates": 0,
+        "enMaximos": 0,
+        "unicos": 0
+      },
+      "condicional": {
+        "aciertos": 0,
+        "empates": 4,
+        "enMaximos": 3,
+        "unicos": 0
+      }
+    },
+    "ensayos": [
+      {
+        "l": "Ia2",
+        "g": 2,
+        "x": "430.076",
+        "izq": "006.048.010",
+        "der": "769",
+        "n": 189,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 12,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia2",
+        "g": 24,
+        "x": "430.076",
+        "izq": "130",
+        "der": "774",
+        "n": 189,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 12,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia2",
+        "g": 62,
+        "x": "430.076",
+        "izq": "598",
+        "der": "005",
+        "n": 189,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 12,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia2",
+        "g": 74,
+        "x": "430.076",
+        "izq": "208",
+        "der": "001",
+        "n": 189,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 12,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia2",
+        "g": 86,
+        "x": "430.076",
+        "izq": "503",
+        "der": "005",
+        "n": 189,
+        "nX": 12,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 12,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia3",
+        "g": 31,
+        "x": "430.076",
+        "izq": "741",
+        "der": "532",
+        "n": 198,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 12,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia3",
+        "g": 89,
+        "x": "430.076",
+        "izq": "091",
+        "der": "053",
+        "n": 198,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 12,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia5",
+        "g": 29,
+        "x": "430.076",
+        "izq": "183",
+        "der": "001.061",
+        "n": 198,
+        "nX": 16,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia6",
+        "g": 101,
+        "x": "430.076",
+        "izq": "400",
+        "der": "055",
+        "n": 198,
+        "nX": 16,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 14,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia8",
+        "g": 2,
+        "x": "430.076",
+        "izq": "003.001",
+        "der": "006",
+        "n": 199,
+        "nX": 16,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 16,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "005",
+            "n": 2,
+            "empates": [
+              "005",
+              "006",
+              "055"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        }
+      },
+      {
+        "l": "Ia10",
+        "g": 28,
+        "x": "430.076",
+        "izq": "011.678",
+        "der": "071",
+        "n": 196,
+        "nX": 16,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 12,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 14,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia11",
+        "g": 98,
+        "x": "430.076",
+        "izq": "090",
+        "der": "006",
+        "n": 192,
+        "nX": 16,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "700",
+            "n": 2,
+            "empates": [
+              "700"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 11,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "005",
+            "n": 2,
+            "empates": [
+              "005",
+              "006",
+              "055"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        }
+      },
+      {
+        "l": "Ia12",
+        "g": 102,
+        "x": "430.076",
+        "izq": "205",
+        "der": "010.007",
+        "n": 190,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 10,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "005.619",
+              "006.048.010",
+              "011.678",
+              "090",
+              "091",
+              "130",
+              "183",
+              "208",
+              "400",
+              "498",
+              "503",
+              "598",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 11,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "005",
+            "n": 2,
+            "empates": [
+              "005",
+              "006",
+              "055"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia12",
+        "g": 114,
+        "x": "430.076",
+        "izq": "700",
+        "der": "006",
+        "n": 190,
+        "nX": 15,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 10,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "005.619",
+              "006.048.010",
+              "011.678",
+              "090",
+              "091",
+              "130",
+              "183",
+              "208",
+              "400",
+              "498",
+              "503",
+              "598",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 11,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "005",
+            "n": 2,
+            "empates": [
+              "005",
+              "006",
+              "055"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        }
+      },
+      {
+        "l": "Ia13",
+        "g": 20,
+        "x": "430.076",
+        "izq": "005.619",
+        "der": "055",
+        "n": 188,
+        "nX": 14,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "006.048.010",
+              "011.678",
+              "090",
+              "091",
+              "130",
+              "183",
+              "205",
+              "208",
+              "400",
+              "503",
+              "598",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 13,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia13",
+        "g": 39,
+        "x": "430.076",
+        "izq": "700",
+        "der": "022",
+        "n": 188,
+        "nX": 14,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "006.048.010",
+              "011.678",
+              "090",
+              "091",
+              "130",
+              "183",
+              "205",
+              "208",
+              "400",
+              "503",
+              "598",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": true
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 13,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      },
+      {
+        "l": "Ia13",
+        "g": 121,
+        "x": "430.076",
+        "izq": "498",
+        "der": "049",
+        "n": 188,
+        "nX": 14,
+        "izqPrueba": {
+          "general": {
+            "pred": "600",
+            "n": 13,
+            "empates": [
+              "600"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "003.001",
+            "n": 1,
+            "empates": [
+              "003.001",
+              "006.048.010",
+              "011.678",
+              "090",
+              "091",
+              "130",
+              "183",
+              "205",
+              "208",
+              "400",
+              "503",
+              "598",
+              "700",
+              "741"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        },
+        "derPrueba": {
+          "general": {
+            "pred": "011",
+            "n": 13,
+            "empates": [
+              "011"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          },
+          "condicional": {
+            "pred": "006",
+            "n": 3,
+            "empates": [
+              "006"
+            ],
+            "acierto": false,
+            "enMaximos": false
+          }
+        }
+      }
+    ]
+  }
+}
