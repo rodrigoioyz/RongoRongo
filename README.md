@@ -4,6 +4,8 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B07](baston/README.md) · 25 de diciembre de 2026
+
 ¿Hasta dónde se puede anticipar lo que contiene una inscripción sin conocer de antemano su recitado? Este proyecto compara inscripciones de Rapa Nui, transcripciones numéricas, paralelos entre tablillas y las recitaciones atribuidas a Metoro.
 
 **Resultado central.** En [R004](iteraciones/hitos.md#r004) se identificó el recitado entre alternativas en 81 de 83 líneas. El modelo de [R210](mamari/sensibilidadMetoro.md) obtuvo 78 en D1 y 77 en D2. Al intentar producir siete segmentos completos sin recibir las alternativas, se obtuvieron 0 coincidencias exactas en 172 ventanas. Los resultados documentan una relación entre el texto y la recitación. Sigue pendiente demostrar una traducción independiente.
