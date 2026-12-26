@@ -1,0 +1,785 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "D1": {
+    "porPieza": {
+      "A": {
+        "ventanas": 2,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 1,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "B": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "C": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "D": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "E": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "G": {
+        "ventanas": 16,
+        "Pigual": {
+          "n": 2,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 118,
+          "una": 2,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "H": {
+        "ventanas": 1,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "I": {
+        "ventanas": 187,
+        "Pigual": {
+          "n": 230,
+          "una": 5,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": [
+            {
+              "x": "Ia07:21",
+              "y": "Ia07:40",
+              "a": false,
+              "b": true,
+              "amplia": false
+            },
+            {
+              "x": "Ia07:126",
+              "y": "Ia06:80",
+              "a": true,
+              "b": false,
+              "amplia": false
+            },
+            {
+              "x": "Ia03:14",
+              "y": "Ia14:115",
+              "a": false,
+              "b": true,
+              "amplia": false
+            },
+            {
+              "x": "Ia03:14",
+              "y": "Ia13:39",
+              "a": false,
+              "b": true,
+              "amplia": false
+            },
+            {
+              "x": "Ia01:97",
+              "y": "Ia01:115",
+              "a": true,
+              "b": false,
+              "amplia": false
+            }
+          ]
+        },
+        "Pdistinta": {
+          "n": 17161,
+          "una": 368,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "K": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "N": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "P": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "Q": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "R": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "S": {
+        "ventanas": 1,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      }
+    },
+    "controles": null
+  },
+  "D2": {
+    "porPieza": {
+      "A": {
+        "ventanas": 2,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 1,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "B": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "C": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "D": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "E": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "F": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "G": {
+        "ventanas": 16,
+        "Pigual": {
+          "n": 2,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 118,
+          "una": 3,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "H": {
+        "ventanas": 1,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "I": {
+        "ventanas": 164,
+        "Pigual": {
+          "n": 179,
+          "una": 2,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": [
+            {
+              "x": "Ia5:21",
+              "y": "Ia5:41",
+              "a": false,
+              "b": true,
+              "amplia": false
+            },
+            {
+              "x": "Ia11:97",
+              "y": "Ia11:115",
+              "a": true,
+              "b": false,
+              "amplia": false
+            }
+          ]
+        },
+        "Pdistinta": {
+          "n": 13187,
+          "una": 271,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "J": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "K": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "L": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "M": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "N": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "O": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "P": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "Q": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "R": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "S": {
+        "ventanas": 1,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "T": {
+        "ventanas": 11,
+        "Pigual": {
+          "n": 2,
+          "una": 1,
+          "ambas": 0,
+          "amplias": 1,
+          "detalle": [
+            {
+              "x": "Tb4:2",
+              "y": "Tb6:11",
+              "a": true,
+              "b": false,
+              "amplia": true
+            }
+          ]
+        },
+        "Pdistinta": {
+          "n": 53,
+          "una": 2,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "U": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "V": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "W": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "X": {
+        "ventanas": 0,
+        "Pigual": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        },
+        "Pdistinta": {
+          "n": 0,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      }
+    },
+    "controles": {
+      "tSeguras": [
+        "Tb2:5",
+        "Tb3:3",
+        "Tb4:2",
+        "Tb4:5",
+        "Tb6:11",
+        "Tb6:14",
+        "Tb9:5",
+        "Tb9:11"
+      ],
+      "tSinMarcas": [
+        "Tb4:2",
+        "Tb6:11",
+        "Tb6:14",
+        "Tb9:5"
+      ],
+      "seguras": {
+        "ventanas": 8,
+        "Pigual": {
+          "n": 1,
+          "una": 1,
+          "ambas": 0,
+          "amplias": 1,
+          "detalle": [
+            {
+              "x": "Tb4:2",
+              "y": "Tb6:11",
+              "a": true,
+              "b": false,
+              "amplia": true
+            }
+          ]
+        },
+        "Pdistinta": {
+          "n": 27,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      },
+      "sinMarcas": {
+        "ventanas": 4,
+        "Pigual": {
+          "n": 1,
+          "una": 1,
+          "ambas": 0,
+          "amplias": 1,
+          "detalle": [
+            {
+              "x": "Tb4:2",
+              "y": "Tb6:11",
+              "a": true,
+              "b": false,
+              "amplia": true
+            }
+          ]
+        },
+        "Pdistinta": {
+          "n": 5,
+          "una": 0,
+          "ambas": 0,
+          "amplias": 0,
+          "detalle": []
+        }
+      }
+    }
+  }
+}
