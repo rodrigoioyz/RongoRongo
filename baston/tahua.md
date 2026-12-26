@@ -1,10 +1,10 @@
 # Tahua en la fotografía y el calco
 
-**B15 · 26 de diciembre de 2026** · [Visor de los tres pasajes](tahua.html) · [Análisis oral](controlAriki.md) · [Impreso, pp. 44 y 71](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf)
+**B15 · 26 de diciembre de 2026** · [Visor de los tres pasajes y los dos controles de B24](tahua.html) · [Análisis oral](controlAriki.md) · [Impreso, pp. 44 y 71](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf)
 
 **Lo que se puede comprobar.** Aa3 y Aa4 comparten la forma ovalada transcrita como 025 y una figura con un apéndice que sube hacia la derecha. En Aa3 se interpone una columna de aros, 002. En Aa4 esa columna falta. En Aa2, en cambio, hay dos figuras candidatas a los lados de 022.678. No se debe convertir el parecido de los contornos en una única equivalencia oral.
 
-**Cómo abrir el visor.** Descargar [tahua.html](tahua.html) con el botón de descarga de GitHub y abrirlo en el navegador. Muestra ventanas de los archivos originales sin retocar los trazos. Para trabajar sin conexión se pueden seleccionar ambos originales descargados de sus fichas. El visor contrasta las huellas de los archivos locales. Las dimensiones de las vistas remotas se comprueban al cargar. La ampliación es solo de pantalla.
+**Cómo abrir el visor.** Las tres ventanas de esta ficha se encuentran después de [los controles de 298](fotos298.md). Descargar [tahua.html](tahua.html) con el botón de descarga de GitHub y abrirlo en el navegador. Muestra ventanas de los archivos originales sin retocar los trazos. Para trabajar sin conexión se pueden seleccionar los originales descargados de sus fichas. El visor contrasta las huellas de los archivos locales. Las dimensiones de las vistas remotas se comprueban al cargar. La ampliación es solo de pantalla.
 
 ### Tres localizaciones comprobables
 
