@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B52](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B68](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[¿Qué se puede leer sin Metoro?](baston/README.md#lecturas-sin-depender-de-metoro) · [070, 430 y 048 en las siete entradas de H y P](baston/listaHP.md) · [Calcos cotejados](baston/calcosHPV.md) · [Los pulpos de Papa Vaka](baston/motivosExternos.md)
 
 [Tres preguntas sobre 076, 016/017 y 430/048](baston/README.md#tres-preguntas-sobre-el-bastón-y-las-demás-tablillas) · [Competencia entre lecturas](baston/competencia.md) · [El límite de la fotografía y el relieve de Cb1](baston/fotoCb1.md)
 

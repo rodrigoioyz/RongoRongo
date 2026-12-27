@@ -14,6 +14,18 @@
 
 Las referencias G y W cuentan respectivamente grupos de signos y segmentos del recitado desde uno. Los números de los glifos y los códigos de palabras pertenecen a inventarios diferentes. Dos ediciones de un pasaje no duplican el número de testimonios.
 
+## Lecturas sin depender de Metoro
+
+**Ninguna de las cinco palabras ha quedado localizada por un testigo independiente.** La observación más útil para avanzar está en la Gran Santiago y la Gran San Petersburgo. [Los calcos](calcosHPV.md) permiten comparar las mismas posiciones de una enumeración sin utilizar la voz de Metoro. [La tabla](listaHP.md) muestra las siete entradas y dónde discrepan los dos textos. Es un único pasaje transmitido en dos objetos.
+
+| Signo | Qué puede sostenerse | Qué impide leer la palabra |
+|---|---|---|
+| 070 · *vai* | La primera entrada conserva 070 y 670. En P se ve un óvalo interior que falta en H. | La serie no proporciona el nombre de los motivos. Reconocer una concha por el óvalo interno tampoco explica ambas grafías por sí solo. |
+| 430 · *manu* o *moa* | El vocabulario de 1777 distingue las dos categorías. Los cuatro aciertos entre las dos series de aves dependían del 001 anterior. | La pista falla en compuestos. El canto de Ure Vaʻe Iko no fija dónde colocar su *moa*. La hipótesis silábica carece de un segundo ejemplo comparable. |
+| 048 · *mauga* o *heke* | En la cuarta entrada H repite 048 delante de 017 y 019. P conserva 017 y 019 sin esos dos 048. En la sexta los dos textos presentan 048 y cambia lo que sigue. | Podría ser un elemento común de una construcción. Ni el aspecto de los petroglifos de pulpo ni la posible temática marina localizan la palabra. Tampoco se identifica un cerro por descarte. |
+
+**Qué falta para avanzar.** Un testimonio que empareje una forma y una palabra sin copiar a Jaussen, o una secuencia oral con posiciones fijadas por otros elementos antes de buscar esas palabras. Las fotos de detalle pueden resolver problemas de forma y unión, pero por sí solas no identifican la pronunciación. Para comprobar una tercera versión de la lista, reservar los objetos no incluidos en [B63](fueraHP.md) o una transcripción materialmente revisada, sin volver a contar H y P como dos pruebas.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -110,8 +122,26 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B50 · Competencia](planCompetencia.md) | Se fijan las cuatro palabras y los competidores para distinguir 430, 048 y 047. |
 | [B51 · Signos simples](competencia.md#competencia-por-un-mismo-segmento) | 21 asignaciones de 430 a *manu* o *moa*. 048 obtiene 12–13 asignaciones a *mauga* o *heke*. |
 | [B52 · De 019 a 017](mama019.md) | Seis casos de 019 simple y 126 maneras de repartir el tramo de Bv7. La posición de *pito* depende de los supuestos. |
+| [B53 · Criterios de independencia](planExterno.md) | Separar una palabra localizada, el referente del dibujo y la estructura de los textos. |
+| [B54 · Ure Vaʻe Iko y los cuadernos](testigosExternos.md) | El título impreso de una tablilla no permite situar *moa* en ella. |
+| [B55 · Vocabulario de 1777](lexicoExterno.md) | Se distinguen los nombres de ave y ave de corral. También se comprueban usos de *vai*, *ma’uŋa* y *heke*. |
+| [B56 · Criterio entre familias](planFamilias.md) | Comparar las series de aves y los pares 070/280 y 048/047 fuera de A, B, C y E. |
+| [B57 · Predicción entre series](familiasExternas.md) | Los cuatro aciertos de 430 y 630 dependen de pocos pasajes. |
+| [B58 · Reserva de compuestos](plan001.md) | Se fija el control del vecino 001 y del paralelo de R con Ab8. |
+| [B59 · Límites de 001](prueba001.md) | Sin el voto de 001 desaparecen los aciertos minoritarios. En los compuestos falla la predicción para la serie 4. |
+| [B60 · Nueve formas](figurasExternas.md) | El dibujo de una publicación y su código deben cotejarse. Se fija la lista de H y P. |
+| [B61 · Siete entradas](listaHP.md) | Se conservan 070 y 048 en dos posiciones. La quinta introducción difiere en P. |
+| [B62 · Límites y trazos](limitesHP.md) | El lugar donde se agrupa 010 cambia según la representación. |
+| [B63 · Fuera de H/P/Q](fueraHP.md) | Ninguna de las continuaciones previstas de 048 aparece sin intermediario. |
+| [B64 · Calcos de H, P y V](calcosHPV.md) | Se comprueban el interior de 070 y los perfiles de 048. El remo de Honolulu no replica el orden. |
+| [B65 · Referentes arqueológicos](motivosExternos.md) | Se contrastan tres motivos de pulpo, las descripciones de gallos y un estanque con petroglifos. |
+| [B66 · Dos modos de escribir un nombre](plan769.md) | Comprobar la atribución original de la hipótesis sobre 430 y 432. |
+| [B67 · El 769 del Bastón](externo769.md) | Sin otra pareja 430 y 432 en el conjunto externo. El índice de Barthel distingue 769a de 769b. |
+| [B68 · Balance y comprobación](#lecturas-sin-depender-de-metoro) | Índice de fuentes y cinco análisis reproducibles. |
 
 ## Comprobación y evidencia pendiente
+
+Para B53–B68 ejecutar `node baston/verificarExternos.js` desde la raíz. El [verificador](verificarExternos.js) compara cinco resultados guardados, incluidos los casos negativos. El examen de fuentes y dibujos es manual. Las predicciones, las observaciones posteriores y sus controles tienen entradas separadas.
 
 Para los trabajos B30–B52 ejecutar `node baston/verificarTres.js` desde la raíz. El [verificador](verificarTres.js) contrasta los 19 análisis reproducibles con los JSON publicados. Repetir el cálculo comprueba el registro y no constituye evidencia nueva. Las observaciones de fotografías, calcos y modelos 3D se documentan por separado.
 
