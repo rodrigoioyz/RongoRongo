@@ -1,6 +1,6 @@
 # ¿430 y 048 reciben las mismas palabras?
 
-**B51 · 27 de diciembre de 2026** · [Criterio y antecedentes](competencia.md) · [Programa](competencia.js) · [Recuento por línea](competencia.json) · [Comparación de los marcos](relevo430.md)
+**B51 · 27 de diciembre de 2026** · [Criterio y antecedentes](planCompetencia.md) · [Programa](competencia.js) · [Recuento por línea](competencia.json) · [Comparación de los marcos](relevo430.md)
 
 **Los signos simples se distinguen en el recitado de Metoro.** Si se deja competir a 430, 048 y 047 por las mismas cuatro palabras, 430 obtiene 21 correspondencias con *manu* o *moa* y ninguna con *mauga* o *heke*. Para 048 el resultado se invierte en buena parte, con 12–13 correspondencias con *mauga* o *heke* y hasta dos con *manu* o *moa*. Las líneas sin correspondencia cuentan en los denominadores.
 

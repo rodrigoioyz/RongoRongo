@@ -1,6 +1,20 @@
 # Bastón de Santiago y tablilla de Honolulu B.3629
 
-**26 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
+**27 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
+
+## Tres preguntas sobre el Bastón y las demás tablillas
+
+| Pregunta | Lo que ya se sostiene | Qué falta distinguir |
+|---|---|---|
+| ¿Qué aporta 076? | En el Bastón, las mismas trece bases llevan la terminación en 31 de 33 posiciones después de barra y en ninguna de las 23 previas. [B36](funcion076B.md) | Es una señal de posición inicial. Se desconoce la función lingüística y hay un tramo entero sin 076 en [I7](desfase076.md). |
+| ¿016 y 017 distinguen *koti* de *kotia*? | 016 se encuentra sistemáticamente cerca de *henua*. 017 coincide con *kotia* en tres puestos proyectados desde *marama* en Mamari, dos estrictos en D2. [B38](lenguaKoti.md) · [B46](vozLunas.md) | Los cruces de [Br1 y Br2](anclasBr.md) y [Bv8](anclasBv8.md) impiden deducir una terminación fija. [Bv7](mama019.md) depende de cómo se divida el recitado. |
+| ¿Por qué cambia 430 por 048? | En Gv3 y T2 se conserva 006.074 – X.076 – 070. En otra construcción ambos pueden rodear 017. Cuando compiten en el recitado, las formas simples atraen palabras distintas. [B37](relevo430.md) · [B51](competencia.md) | Es compatible con una fórmula con un puesto variable. No hay voz registrada del marco ni de 048.076. Se ignora cuál de los dos textos sería anterior. |
+
+**Una predicción que sigue abierta.** El 070 vecino aparece junto a *vai* fuera de Mamari. Al contar los componentes de las ligaduras de Ab6, los cinco 070 y los cinco *vai* se espacian del mismo modo. En Cb1 la predicción del signo penúltimo no se pudo verificar en la fotografía ni en el relieve. [Serie de Tahua](extremoCb1.md) · [Inspección de Mamari](fotoCb1.md)
+
+Las referencias G y W cuentan respectivamente grupos de signos y segmentos del recitado desde uno. Los números de los glifos y los códigos de palabras pertenecen a inventarios diferentes. Dos ediciones de un pasaje no duplican el número de testimonios.
+
+## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
 
@@ -73,8 +87,33 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B27 · Bettocchi y T5](bettocchiIT.md) | Seis vistas adicionales de la pieza 5499 y un segundo control sobre la foto de Honolulu. |
 | [B28 · Contacto](contactoIT.md) | La malla no distingue la discontinuidad dentro de 076 de la separación entre signos. |
 | [B29 · Variantes y Gv3](paralelosIT.md) | Las dos coincidencias I–T del informe dependen de la normalización. Gv3 y T2 conservan 006.074 y 070 alrededor de dos portadores de 076. |
+| [B30 · Plan](planTres.md) | Criterios de orientación, asignación oral y sustitución. |
+| [B31 · Barras](funcion076.md) | De 84 barras con dos lados legibles, 74 tienen un compuesto terminado en 076 a continuación. |
+| [B32 · Dos formas](koti.md) | A dos segmentos, 017 coincide 7/14 con *kotia* y 016 coincide 3/6 o 2/6 con *koti*. |
+| [B33 · Gv3 y T2](lados070.md) | No aparece otro intercambio exacto con los dos vecinos iguales. |
+| [B34 · Br1 y Br2](anclasBr.md) | El mismo trío 017 – 022 – 430 admite *kokoti* y *kotia* en su primer lugar. |
+| [B35 · Br6](pasajeBr6.md) | [Criterios B35–B41](continuacion.md). Con las referencias de R092 el paralelo de Er2 termina antes de los signos dudosos. |
+| [B36 · Mismas bases](funcion076B.md) | El contraste persiste sin I3 ni I5 y al retirar 090. |
+| [B37 · 017 en el centro](relevo430.md) | Br1 y Hv9 comparten la construcción X – 017 – X con 430 y 048 respectivamente. |
+| [B38 · Henua](lenguaKoti.md) | 6/6 grupos con 016 quedan a dos segmentos o menos de *henua*. Son cuatro líneas. |
+| [B39 · I7](desfase076.md) | Las barras 11 y 12 encierran tres grupos sin 076. |
+| [B40 · Tachadura](anclasBv8.md) | En Bv8 es posible colocar 016 frente a *kotia* si se respeta la tachadura de W42. |
+| [B41 · Orden](ordenExterno.md) | Los vecinos del Bastón permiten orientar mejor los ejemplos de T que los de G. |
+| [B42 · Foto de Bv8](fotoBv8.md) | Dos grupos con 016 en el verso de Aruku Kurenga y un control con 017. |
+| [B43 · Aa6](marcoAa6.md) | Entre 007 y 209 se separan 001 con *henua* y 016 con *koti*. |
+| [B44 · Foto del recto](fotoBr.md) | Se distingue mejor el primer 017 de Br2. Sigue la incertidumbre en Br10. |
+| [B45 · Dos posiciones](dosLunas.md) | Tres parejas entre 017 y los crecientes 040 y 041 en Mamari. |
+| [B46 · Desde marama](vozLunas.md) | *Kotia* es la única palabra común de los tres puestos. Cb6 requiere una salvedad en D2. |
+| [B47 · Vai](voz070.md) | Fuera de Mamari y Bv11, 14/16 y 17/17 de los 070 simples quedan cerca de *vai*. |
+| [B48 · Cinco posiciones](extremoCb1.md) | En Ab6 solo el recuento por componentes recupera los cinco intervalos desde *ua*. |
+| [B49 · Foto y relieve](fotoCb1.md) | Un desconchado impide identificar 070 en el extremo de Cb1. |
+| [B50 · Competencia](planCompetencia.md) | Se fijan las cuatro palabras y los competidores para distinguir 430, 048 y 047. |
+| [B51 · Signos simples](competencia.md#competencia-por-un-mismo-segmento) | 21 asignaciones de 430 a *manu* o *moa*. 048 obtiene 12–13 asignaciones a *mauga* o *heke*. |
+| [B52 · De 019 a 017](mama019.md) | Seis casos de 019 simple y 126 maneras de repartir el tramo de Bv7. La posición de *pito* depende de los supuestos. |
 
 ## Comprobación y evidencia pendiente
+
+Para los trabajos B30–B52 ejecutar `node baston/verificarTres.js` desde la raíz. El [verificador](verificarTres.js) contrasta los 19 análisis reproducibles con los JSON publicados. Repetir el cálculo comprueba el registro y no constituye evidencia nueva. Las observaciones de fotografías, calcos y modelos 3D se documentan por separado.
 
 Desde la raíz del repositorio, con Node.js moderno, ejecutar `node baston/verificar530.js`. El programa compara 18 análisis con los archivos JSON y verifica la matriz de partida. La inspección de imágenes es manual. El [programa de inspección de la superficie](superficie530.js) requiere el GLB con la huella indicada en B04. Los controles posteriores son independientes de ese verificador. Para B25, B26 y B28 véanse las instrucciones de [descarga](fotosIT.md), [proyección de relieve](relieveIT.md) y [medición](contactoIT.md).
 
