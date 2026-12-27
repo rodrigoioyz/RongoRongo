@@ -1,0 +1,11 @@
+# ¿Cambia el cierre si se mantiene el mismo inicio completo?
+
+**B101 · 27 de diciembre de 2026** · [La diferencia por longitud](longitudMarca.md) · [Casos de una o más copias](puestoZ.md)
+
+La comparación de [B87](puestoZ.md) exigía al menos dos campos interiores. B99 y B100 permiten ahora incluir los casos con uno solo. En vez de preguntar si X e Y se asocian, si se concentran en una línea o si son nombres, se mantendrá fija la pareja **X.076 – Y**. Así se puede comprobar si la baja proporción de barras se debe a que los inicios de las entradas de dos grupos son fórmulas distintas.
+
+1. Partir de los límites de B99. Contrastar dos grupos frente a tres o más, exigiendo la misma pareja literal de los dos primeros campos. No saltar marcas. Excluir los intervalos con una barra interior. Conservar por separado la versión estricta de B100 y el control que suprime letras. Todos los datos proceden de una sola pieza.
+2. Registrar la cantidad de parejas compartidas entre longitudes, cuántas tienen alguna barra y en qué dirección cambia su frecuencia. Usar las marcas comunes del impreso y del CSV, con un segundo cálculo que incluye todas las marcas. Aplicar la prueba condicional de B100 dentro de cada pareja. Los estratos sin variación no establecen un contraste. El condicionamiento por pareja sustituye al de renglón en este análisis.
+3. Para los seis pares de B85 localizar la versión sin Z, si la hubiera, bajo el mismo X e Y. Buscar además un inicio compartido con las tres extensiones, sin Z, Z único y Z repetido. Separar una posible coincidencia numérica de la identidad literal y las que solo existen si se cambia la transcripción. La extensión gráfica no mide por sí sola la longitud de una palabra.
+
+En paralelo se recuperará sobre la proyección de B26 la ubicación de los dos cortes breves de I3. Son los únicos dos de esa línea en B99. Se comprobará la identificación por los grupos vecinos y se distinguirá que no se vea una raya de que se pueda excluir un trazo. No se sumarán esos cortes a los cuatro lugares sin direcciones del informe anterior.
