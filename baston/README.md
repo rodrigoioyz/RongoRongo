@@ -54,6 +54,24 @@ En tres pasajes del Bastón la pareja ocupa el tramo final de una entrada propue
 
 Para distinguir dos referentes, una palabra reduplicada, una expresión repetida y una convención gráfica haría falta aislar el número de copias con la misma base y vecinos constantes, y vincular ese cambio con una lectura externa. Las dos ediciones de una pieza o dos copias de un pasaje no resuelven por sí solas la pregunta.
 
+## Entradas cortas y barras del Bastón
+
+**B98–B104 · 27 de diciembre de 2026** · [Las 70 entradas breves](cortesBreves.tsv) · [Calcos, fotografía y relieve](cortasI3I5.md) · [Código de control](verificarCortas.js)
+
+**La mayor diferencia aparece después de dos grupos.** Entre 499 fronteras candidatas del Bastón, las barras comunes a las dos transcripciones se distribuyen así. El último comienzo de cada renglón queda aparte porque falta la siguiente frontera en la misma línea.
+
+| Longitud propuesta | Con barra | Proporción |
+|---|---:|---:|
+| Un grupo | 2/20 | 10,0 % |
+| Dos grupos | 1/50 | 2,0 % |
+| Tres o más | 85/429 | 19,8 % |
+
+[La reconstrucción](fronteras513.md) da 513 comienzos, 499 límites, 67 entradas cortas sin barra y tres con ella. Hay dos selecciones de 88 marcas que reproducen estos totales y comparten 87 lugares. El contraste de las entradas de dos grupos [se conserva al controlar por línea](longitudMarca.md). Al exigir además para la comparación descriptiva que el comienzo completo se documente en una entrada corta y en otra larga, solo siete fórmulas literales reúnen las dos longitudes. Solo dos de ellas ofrecen alguna barra. El [análisis por fórmula](mismoInicio.md) no permite atribuir la diferencia general a la longitud en sí.
+
+**Un caso para las duplicaciones.** Después de 090.076 – 071 puede seguir directamente otro comienzo en I4, una figura adicional en I5 e I14 o dos perfiles dentados seguidos de barra en I5. La [fotografía de I5](cortasI3I5.md) apoya que los perfiles sean dos. Se conservan las dudas de identificación de ambos 004f. Entre las seis parejas claras de B85, incluidas las de 048 y 280, ninguna tiene una versión sin final bajo el mismo comienzo de dos campos.
+
+Para usar [la tabla](cortesBreves.tsv), los campos se cuentan desde uno por línea de I.csv. La marca vacía indica ausencia de marca en ese punto del archivo. La última columna vacía indica que B103 no asignó un juicio gráfico a ese caso. No es una comprobación visual negativa. Al no disponer de todas las coordenadas del examen previo de 25 lugares, no se suman los recortes a ese total.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -195,8 +213,17 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B95 · Sustituir la segunda figura por 002](abreviatura.md) | Ningún entorno completo recuperado. |
 | [B96 · Centro de Br8](br8Centro.md) | Falla la predicción de maitaki. El antecedente estaba en R170–R173. |
 | [B97 · Síntesis y verificación](#qué-hacen-las-parejas-de-048-y-280) | Doce análisis y cinco recortes. |
+| [B98 · Criterio para las entradas cortas](planCortas.md) | Reconstruir los límites sin saltar entre líneas. |
+| [B99 · Inventario de fronteras](fronteras513.md) | Dos maneras de recuperar los totales previos. Tres excepciones localizadas. |
+| [B100 · Longitud y marcas](longitudMarca.md) | La mayor diferencia corresponde a entradas de dos grupos. |
+| [B101 · Criterio por comienzo](planMismoInicio.md) | Mantener fijos los dos primeros campos. |
+| [B102 · Una misma fórmula](mismoInicio.md) | 090.076 – 071 admite tres extensiones en el análisis amplio. |
+| [B103 · La imagen de I5 y los cortes de I3](cortasI3I5.md) | Dos perfiles dentados en I5. En I3 una ausencia compatible y un corte indeterminado. |
+| [B104 · Índice de casos breves](cortesBreves.tsv) | Setenta direcciones y verificación de once imágenes y tres cálculos. |
 
 ## Comprobación y evidencia pendiente
+
+Para B98–B104 descargar [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y ejecutar desde la raíz `node baston/verificarCortas.js I.csv` con Node.js 20 o posterior. Se comprueban las tres tablas de resultados, las 70 coordenadas y las huellas de 11 imágenes. [Reproducción de los recortes](cortasI3I5.md#procedencia-y-reproducción).
 
 Para B80–B97 descargar la versión fijada de [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). Con Node.js 20 o posterior ejecutar desde la raíz `node baston/verificarPares.js I.csv`. El [programa](verificarPares.js) compara los doce resultados JSON y las huellas de cinco imágenes. El cotejo de impresos, la elección entre grafías y la interpretación lingüística requieren revisión manual.
 

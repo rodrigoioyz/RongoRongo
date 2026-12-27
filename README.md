@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B97](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B104](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Entradas cortas y barras del Bastón](baston/README.md#entradas-cortas-y-barras-del-bastón) · [Reconstrucción de los 499 límites](baston/fronteras513.md) · [El control por fórmula](baston/mismoInicio.md) · [Fotografía de I5 y relieves de I3](baston/cortasI3I5.md)
 
 [¿Qué hacen las parejas de 048 y 280?](baston/README.md#qué-hacen-las-parejas-de-048-y-280) · [El final variable de I4 e I7](baston/puestoZ.md) · [El papel de 076](baston/basePares.md) · [El par en P y Q](baston/anclasPr11.md) · [Keiti y Viena](baston/ev4Viena.md)
 
