@@ -34,6 +34,26 @@ Las referencias G y W cuentan respectivamente grupos de signos y segmentos del r
 
 **Las palabras siguen abiertas.** En la hoja atribuida a Tomenika las frases de las posiciones 8 y 9 mencionan *vai* y *manu* junto a un ave bicéfala y un pez. La glosa puntual de un ave publicada por Barthel no identifica la clase 430. Los dos pares de 048 simples del Bastón carecen de réplica externa. [Fuentes de la hoja](tomenika.md) · [Contraste de los pares con 280](doble048.md)
 
+## Qué hacen las parejas de 048 y 280
+
+**B80–B97 · 27 de diciembre de 2026** · [Criterios antes del análisis](planFuncionDoble.md) · [Verificación](#comprobación-y-evidencia-pendiente)
+
+En tres pasajes del Bastón la pareja ocupa el tramo final de una entrada propuesta. El esquema de trabajo es **X.076 – Y – [Z Z]**, seguido por **D.076**. Los corchetes agrupan figuras para comparar su posición. No indican que constituyan una sola palabra. No se ha fijado su función lingüística.
+
+| Línea | Arranque | Interior | Final propuesto | Comienzo siguiente |
+|---|---|---|---|---|
+| [I4](puestoZ.md) | 090.076 | 001V | 048 – 048 | 430.076 |
+| [I14](limitesPares.md) | 376.076 | 211s | 048 – 048 | 633.076 |
+| [I8](limitesPares.md) | 029y.076 | 022f | 280 – 280 | 326.076 |
+
+**El contraste más informativo.** En I7, tras el mismo 090.076 – 001V de I4, se lee 071 y hay barra. En I8 otro comienzo idéntico admite una pareja de 631 o un 501, con barra después de ambas versiones. En I6 hay un contraste análogo con cuatro 090. En los tres casos cambia también la figura final. Ninguno aísla el efecto de repetir exactamente la misma base. [Calcos de I4, I7 e I8](puestoZ.md) · [Control por barra](cierresBarra.md)
+
+**El papel de 076.** En las tres series está unido a una base diferente en cada extremo. Ninguna de las seis copias de 048 o 280 lo lleva. No hay barra interpuesta ni al final de esos pares. En otros lugares, 048 se encuentra simple justo antes de una barra y con 076 justo después de otras dos. Para 280 el caso de la derecha depende de [un trazo discutido en I10](basePares.md). En [Pr11 y Qv2](anclasPr11.md) la pareja de figuras se conserva con una variante y sin ese marco. Que haya dos figuras no requiere 076.
+
+**Hasta dónde llega la voz.** De las 83 líneas con recitado, ninguna contiene uno de los dos pares simples adyacentes. En Ab6 el segundo de los dos 048 contiguos por componentes forma parte de un compuesto dudoso. En otras líneas las repeticiones de *honu* o *mauga* pueden estar separadas por palabras y signos. La hipótesis de [abreviación por 002](ev4Viena.md) no recuperó un par abreviado en el mismo entorno. El intento de trasladar *maitaki* de Ev4 a [Br8](br8Centro.md) falla y utiliza un pasaje ya conocido.
+
+Para distinguir dos referentes, una palabra reduplicada, una expresión repetida y una convención gráfica haría falta aislar el número de copias con la misma base y vecinos constantes, y vincular ese cambio con una lectura externa. Las dos ediciones de una pieza o dos copias de un pasaje no resuelven por sí solas la pregunta.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -157,8 +177,28 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B77 · Predicción de 048](planDoble048.md) | Reservar las otras piezas para evaluar los pares de 048. |
 | [B78 · Duplicación](doble048.md) | Sin oportunidad fuera del Bastón. I8 tiene el mismo marco con dos 280. |
 | [B79 · Balance y reproducción](#qué-se-conserva-al-cambiar-de-fuente) | Seis análisis y 16 imágenes comprobables. |
+| [B80 · Hipótesis](planFuncionDoble.md) | Fijar criterios para cantidad, reduplicación y límites. |
+| [B81 · Copias](copias.md) | Pr11 contiene 280 – 280 fuera del marco con 076. |
+| [B82 · Reserva de líneas](posicionesDobles.md) | Probar posiciones sin I4, I8 ni I14. Las barras alteran el recuento, véase B85. |
+| [B83 · Control de variantes](planVariantesDoble.md) | Localizar Pr11 y Qv2 por los vecinos. |
+| [B84 · Dos tablillas](anclasPr11.md) | La segunda figura de Qv2 está clasificada como 290b. |
+| [B85 · Límites del CSV](limitesPares.md) | Dos de los seis finales dobles quedaban ocultos por los ceros. |
+| [B86 · Prueba del final](planPuestoZ.md) | Fijar el criterio de comparación y los controles de Ab6. |
+| [B87 · Comparación del calco](puestoZ.md) | Tras 090.076 y 001V hay dos 048 en I4 y un 071 en I7. |
+| [B88 · Las 97 barras](cierresBarra.md) | En I6 el mismo comienzo admite cuatro 090 o un 593. |
+| [B89 · Ab6](vozPares.md) | Cuatro menciones de mauga y tres posibles 048. |
+| [B90 · Prueba inversa](planInverso.md) | Buscar desde las palabras y desde las bases de las parejas. |
+| [B91 · Ab4, Bv12 y Aa8](desdeVoz.md) | En Bv12 un posible segundo 048 está separado del primero por dos grupos. |
+| [B92 · Las posiciones de 076](basePares.md) | El contraste de 048 se conserva. El de 280 depende del trazo de I10. |
+| [B93 · Posible abreviación](planAbreviatura.md) | Probar la transferencia de la propuesta de Wieczorek. |
+| [B94 · Keiti y Viena](ev4Viena.md) | Dos figuras de Ev4 bastan para dos menciones. Los tres 280 de Na3 son dudosos. |
+| [B95 · Sustituir la segunda figura por 002](abreviatura.md) | Ningún entorno completo recuperado. |
+| [B96 · Centro de Br8](br8Centro.md) | Falla la predicción de maitaki. El antecedente estaba en R170–R173. |
+| [B97 · Síntesis y verificación](#qué-hacen-las-parejas-de-048-y-280) | Doce análisis y cinco recortes. |
 
 ## Comprobación y evidencia pendiente
+
+Para B80–B97 descargar la versión fijada de [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). Con Node.js 20 o posterior ejecutar desde la raíz `node baston/verificarPares.js I.csv`. El [programa](verificarPares.js) compara los doce resultados JSON y las huellas de cinco imágenes. El cotejo de impresos, la elección entre grafías y la interpretación lingüística requieren revisión manual.
 
 Para B69–B79 descargar [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv), [I_stanzas.txt](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I_stanzas.txt) y [Barthel_I.png](https://upload.wikimedia.org/wikipedia/commons/5/54/Barthel_I.png). Con Node 18 o posterior ejecutar desde la raíz `node baston/verificarMarcas.js I.csv I_stanzas.txt Barthel_I.png`. Se verifican seis resultados y siete imágenes. Para comprobar las 16 imágenes, añadir al final la ruta de la carpeta con los dos PGM generados en [B26](relieveIT.md). El [programa](verificarMarcas.js) compara dimensiones y píxeles. Los juicios sobre forma, posición en la malla y fuentes históricas se revisan manualmente.
 

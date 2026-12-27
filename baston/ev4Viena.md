@@ -2,6 +2,8 @@
 
 **B94 · 27 de diciembre de 2026** · [Plan B93](planAbreviatura.md) · [Programa](ev4Viena.js) · [Resultados y alternativas](ev4Viena.json)
 
+El emparejamiento central de Ev4 ya figuraba en [R171](../mamari/huri002.md). Aquí se contrasta el intervalo ampliado con la propuesta de abreviación y la transcripción de Viena.
+
 **Ev4 ya contiene dos 280 distintos para las dos menciones orales de *honu*.** Queda abierta una cuestión diferente, si 002 reemplaza una tercera figura en otra versión de la tradición. No hay que añadir una tercera palabra al registro de Metoro para explicar las dos que están documentadas.
 
 ## Qué comparó Wieczorek
@@ -10,8 +12,8 @@ La [figura 4 y la discusión de Wieczorek, 2017, pp. 60–61](https://www.academ
 
 | Fuente | Introducción | Tramo de interés en el orden del impreso | Continuación |
 |---|---|---|---|
-| [Keiti, Ev4](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=65) | 380.001 | 280 – 001 – 280 – 002 – 001 | 380.001 – 001f |
-| [Pequeña Viena, Na3](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=86) | 380.001.052 | 280? – 001 – 280? – 001? – 280? – 001? | Laguna, luego 001.006 |
+| [Keiti, Ev4](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=66) | 380.001 | 280 – 001 – 280 – 002 – 001 | 380.001 – 001f |
+| [Pequeña Viena, Na3](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=85) | 380.001.052 | 280? – 001 – 280? – 001? – 280? – 001? | Laguna, luego 001.006 |
 
 En D1 solo Ev4 G6 presenta el marco 380.001, cinco grupos, 380.001 y 001 numérico. D2 tiene 000.001 en el primer extremo. En Na3 los tres presuntos 280 están marcados con duda en el libro y no se conservan como 280 en ninguna de las dos matrices. El comienzo también difiere y hay una laguna a la derecha. El texto de Viena se localiza por la cita, el inicio y la continuación, pero no se recupera un marco exacto común por ambos flancos. La relación propuesta sigue siendo posible. Estas fuentes no bastan para demostrarla independientemente.
 

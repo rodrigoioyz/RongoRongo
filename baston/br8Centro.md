@@ -8,7 +8,7 @@
 |---|---|---|---|
 | [Impreso de Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=58) | 280 | 002 | V280 |
 | Ambas matrices | 280 | 002 | 280 |
-| [Registro oral, VIII, indicación manuscrita p. 112](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=10) | W1 incluye *honu* | W2 incluye *huri* | W3 incluye *honu* |
+| [Registro oral, VIII, indicación manuscrita p. 112](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=8) | W1 incluye *honu* | W2 incluye *huri* | W3 incluye *honu* |
 
 Es el único 280 – 002 – 280 de grupos simples en el conjunto con recitado. El impreso distingue la variante V en la última figura. En Ev4 el grupo inmediatamente entre los dos 280 es **001**. Su 002 está al lado, por lo que B95 sometía a prueba una **extensión** de la correspondencia con *maitaki* a otra posición. El resultado descarta una asignación fija que deba funcionar en los dos contextos. No decide si un tipo gráfico de 002 puede abreviar una repetición en otro lugar.
 
