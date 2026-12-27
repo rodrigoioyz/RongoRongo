@@ -24,7 +24,7 @@ Se cuentan apariciones de un grupo como destino de una referencia. Un lugar pued
 |---|---:|---:|---:|---|
 | D1 | 151 / 8 | 73 | 10 | 017 con *kotia*, 070 con *vai*, 430 con *manu* |
 | D2 estricta | 159 / 5 | 76 | 10 | 430 con *manu* |
-| D2 admitiendo Cb6 G7 | 160 / 5 | 77 | 11 | 017 con *kotia*, 430 con *manu* |
+| D2 admitiendo Cb6 G7 | 160 / 5 | 76 | 11 | 017 con *kotia*, 430 con *manu* |
 
 Las tres posiciones de 430 corresponden a la serie de Ca10–12 ya descrita en [Círculos de Mamari](../informes/Circulos_Mamari.html). No constituyen un nuevo descubrimiento ni una lectura de 430.076. No se obtuvo un 048 simple comparable. El caso de 070, vecino de interés en [Gv3 y T2](lados070.md), merece tratarse aparte. Cb11, Ca10 y Ca9 devuelven *vai*. En Er2, D2 incluye un caso más que da *toki*. [B32](koti.md) recuerda que *toki* no es *koti*.
 
