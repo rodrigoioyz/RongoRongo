@@ -72,6 +72,22 @@ Para distinguir dos referentes, una palabra reduplicada, una expresión repetida
 
 Para usar [la tabla](cortesBreves.tsv), los campos se cuentan desde uno por línea de I.csv. La marca vacía indica ausencia de marca en ese punto del archivo. La última columna vacía indica que B103 no asignó un juicio gráfico a ese caso. No es una comprobación visual negativa. Al no disponer de todas las coordenadas del examen previo de 25 lugares, no se suman los recortes a ese total.
 
+## Gramática, nacimiento y duplicación
+
+**B105–B122 · 27 de diciembre de 2026** · [Pasajes rapanui con uno y varios nacimientos](dosNacidos.md) · [Marquesano y māori](comparacionPolinesica.md) · [Controles sin segmentar por 076](entreBarras.md) · [Recorte de Gv7](fotoGv7.md)
+
+**La distinción que cambia la interpretación es entre dos participantes y varios acontecimientos.** En un ejemplo rapanui, un solo *poreko* introduce dos nombres coordinados. En relatos históricos, *porekoreko* distribuye los nacimientos y la palabra para «niño» queda simple. En el Bastón se duplican las figuras finales y queda una sola terminación 076 en la primera posición de cada uno de esos bloques. Para explicar las parejas por repetición del verbo habría que justificar que el puesto final expresa el predicado. La comparación no proporciona esa identificación.
+
+| Pregunta | Qué se observó | Límite |
+|---|---|---|
+| ¿Dónde aparece 076 si no se usa para cortar? | Es el único código común a 33 intervalos legibles entre barras consecutivas concordantes. En once hay una sola aparición y ningún código repetido. | El filtro aparta 47 intervalos con dudas y tres con desacuerdo sobre una barra intermedia. En los 80 concordantes hay 77 con un 076 en un campo firme. |
+| ¿Encaja la fórmula de procreación? | En 41 de 48 versos de [la reconstrucción](formulasCanto.md) se distinguen dos relaciones. En los 218 tríos, el mejor candidato a segundo enlace fijo dentro de Y o Z cubre solo 24. | La escritura abreviada y otros tipos de fórmula siguen abiertos. El canto no está alineado con la pieza. |
+| ¿Qué hacen 048–048 y 280–280? | Se amplía el final después de Y. En I8, reducir 280–280 y 631–631 lleva de 4, 3, 4 campos a 3, 3, 3 entre dos barras. | Las dos parejas de 048 carecen de ese mismo control de doble barra. En I4 una suma correcta esconde cinco bloques localmente irregulares. |
+| ¿Es siempre el final lo que se amplía? | En 8 de 18 cuartetos de final distinto aparece 021h, 021t o 022h en el segundo puesto. La otra edición reúne dos de ellos con el siguiente signo. | Son grafías reducidas. El 022f anterior a 280–280 es otra variante. I4 #65 refuta una longitud fija. |
+| ¿Se reconoce una coordinación? | En [Gv7](dosNombres.md) se ajusta 430.076 – 730 – 005 – 700 – 730 – 022. | [Fuera de G](transferirGv7.md) no se ha encontrado el doble 730 a la distancia requerida. Un solo caso no permite asignar lecturas. |
+
+En el orden habitual de las cláusulas transitivas de [la muestra histórica](nacimientos.md), un predicado inicial seguido por dos argumentos es viable. Un comienzo de lista o una fórmula con partes omitidas también producen una secuencia así. Escribir X.076 – Y – Z expresa el análisis gráfico. **No se ha identificado una traducción única.** La prueba más discriminante sería un paralelo que conserve X, Y y la identidad de Z al variar la cantidad de copias, con una señal independiente de número o de repetición verbal. Los cambios de agrupación entre ediciones y las dos copias del mismo pasaje en matrices diferentes no reúnen esas condiciones.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -220,8 +236,28 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B102 · Una misma fórmula](mismoInicio.md) | 090.076 – 071 admite tres extensiones en el análisis amplio. |
 | [B103 · La imagen de I5 y los cortes de I3](cortasI3I5.md) | Dos perfiles dentados en I5. En I3 una ausencia compatible y un corte indeterminado. |
 | [B104 · Índice de casos breves](cortesBreves.tsv) | Setenta direcciones y verificación de once imágenes y tres cálculos. |
+| [B105 · Criterios gramaticales](planGramatica.md) | Separar orden, relaciones, número y copia parcial. |
+| [B106 · Segundo enlace](segundoEnlace.md) | 165 de 218 tríos tienen Y y Z simples. |
+| [B107 · Canto](formulasCanto.md) | Cotejo de los 48 versos, con tres variantes impresas en el segundo enlace. [Control previsto](planSin076.md). |
+| [B108 · Copia interna](copiasInternas.md) | Un AA literal en Y y un AAB en Z, ambos en I9. |
+| [B109 · Entre barras](entreBarras.md) | 076 como única intersección numérica en 33 intervalos. [Criterio de tamaño](planLongitudFormula.md). |
+| [B110 · Longitud](longitudFormula.md) | La reducción de rachas recupera el total en tres intervalos más. [Control local](planPuestoLocal.md). |
+| [B111 · Puesto local](puestoLocal.md) | Se conserva el efecto en I8 e I6 y se pierde en I4. |
+| [B112 · Nacimientos](nacimientos.md) | Predicado, argumentos y parentesco en los testimonios históricos. |
+| [B113 · Comparación polinésica](comparacionPolinesica.md) | Reduplicación, coordinación y cognados. [Pronóstico para listas](planEnumerar.md). |
+| [B114 · Enumeraciones](enumeraciones.md) | Dos de dieciocho finales distintos tienen control con el mismo X e Y. [Puesto adicional](planCampoExtra.md). |
+| [B115 · Campo adicional](campoExtra.md) | D2 agrupa 021 con 530 o 460. [Predicción sobre la escala](planEscala.md). |
+| [B116 · Tamaño de las figuras](escala.md) | El único caso adicional con X.076 tiene cinco campos posteriores. [Transferencia](planUnion.md). |
+| [B117 · Otras piezas](unionExterna.md) | No hay ocasión exacta con los tres vecinos. Hay 25 controles con otros vecinos. |
+| [B118 · Dos nombres](dosNacidos.md) | El verbo simple admite dos participantes. [Predicción](planDosNombres.md). |
+| [B119 · Sujeto coordinado](dosNombres.md) | Un solo ajuste completo en Gv7. [Códigos fijos](planGv7.md). |
+| [B120 · Fuera de G](transferirGv7.md) | El esquema no tiene otra aparición con los códigos fijados. |
+| [B121 · Fotografía retocada](fotoGv7.md) | Las figuras 730 están separadas por dos figuras diferentes. |
+| [B122 · Síntesis y verificación](#gramática-nacimiento-y-duplicación) | Doce cálculos, comprobaciones entre tablas y control de la fuente gráfica. |
 
 ## Comprobación y evidencia pendiente
+
+Para B105–B122, desde la raíz con Node.js 20 o posterior, ejecutar `node baston/verificarGramatica.js I.csv` con el mismo [CSV de De Souza](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). El [verificador](verificarGramatica.js) compara los doce resultados guardados, contrasta los totales que comparten, comprueba la huella de la imagen fuente y las dimensiones del recorte. Se verificó con Node.js 24.14.0. Las lecturas del impreso, las anotaciones de las fuentes lingüísticas y la inspección de los contornos siguen siendo manuales.
 
 Para B98–B104 descargar [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y ejecutar desde la raíz `node baston/verificarCortas.js I.csv` con Node.js 20 o posterior. Se comprueban las tres tablas de resultados, las 70 coordenadas y las huellas de 11 imágenes. [Reproducción de los recortes](cortasI3I5.md#procedencia-y-reproducción).
 
