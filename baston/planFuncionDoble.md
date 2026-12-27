@@ -1,0 +1,20 @@
+# ¿Qué cambia al escribir dos veces 048 o 280?
+
+**B80 · 27 de diciembre de 2026** · [Punto de partida B78](doble048.md) · [R205](../mamari/numerales.md) · [R212](../mamari/diferenciaNumerales.md) · [Estado inicial](https://github.com/rodrigoioyz/RongoRongo/tree/19625476f20ca18af3ec0ca6bf46dc052121db5a)
+
+## Qué se conoce
+
+I4 e I14 tienen dos 048 simples y en I8 hay dos 280. En los tres pasajes se observa A.076 – B – C – C – D.076. En I8 hay una barra antes del primer compuesto. La otra pareja, 724 en I14, cambia de agrupación entre ediciones. Los pasajes se eligieron por su forma. No se volverá a contar su ajuste como un descubrimiento. B78 ya inventarió los demás pares simples en ese marco de cinco grupos. R205 y R212 ya contrastaron proximidad de números y repeticiones en general. El registro de R002 también menciona estudios de duplicación.
+
+## Preguntas que sí pueden discriminar las hipótesis
+
+1. **Contraste de una y dos copias.** Buscar A.076 – B – C – D.076 para cada pasaje, con ambos vecinos exteriores idénticos. Buscar también, por separado, B – C – D.076 y A.076 – B – C. Excluir que el C pertenezca a una racha más larga. Conservar los componentes sin agrupar como control del cambio de segmentación. Buscar en especial pasajes paralelos de dos tablillas con exactamente una copia de diferencia y al menos dos grupos idénticos a cada lado. Recoger también las parejas de 280 del resto del corpus, sin exigir 076, para distinguir una restricción del signo de una del Bastón.
+2. **¿Una posición final o dos entradas?** Retirar I4, I8 e I14 completas. Aprender de los demás intervalos legibles entre dos inicios estrictos de I. Comprobar por separado si los grupos B y C de los tres ejemplos prefieren la primera o la segunda posición interna de las entradas de tres grupos. Contrastar la lectura A.076 – B – [C C] con A.076 – B – C seguida de C – D.076. Para esta última buscar una barra interpuesta, un 076 asociado a la segunda copia o el mismo arranque independiente. Examinar los límites reales en I.csv antes de eliminar marcas. No tomar la frontera que se quiere probar como etiqueta lingüística.
+3. **¿La duplicación altera la longitud habitual?** Contar todos los intervalos de I entre dos inicios estrictos que no tengan lagunas ni 076 intermedio. En los de cuatro grupos contar si se repiten los dos primeros o los dos últimos grupos interiores. En los de tres, comprobar si ambos interiores coinciden. Retirar las tres líneas y separar los resultados. Distinguir la falta de controles de una preferencia confirmada. No se probará estadísticamente lo que se usó para seleccionar los ejemplos.
+4. **Numeral, repetición de palabra o forma reduplicada.** Examinar las líneas con recitado que contengan dos 280 o dos 048 seguidos, simples o por componentes. Separar estrictamente las categorías. Buscar la palabra base en un segmento con un numeral explícito, en dos segmentos sucesivos o en una forma reduplicada. Conservar como control la misma palabra fuera de las líneas candidatas. No se ampliará el margen para conseguir coincidencias. Buscar referencias lingüísticas rapanui fuera de Metoro. Ni una etimología ni una figura reconocible demuestran el uso del signo en el Bastón.
+
+## Reglas comunes
+
+Usar las dos matrices de B78, que son representaciones de las mismas piezas. Las líneas de D2 repetidas se tratarán como advertían R048 y los registros anteriores. Trabajar dentro del renglón, con posiciones desde uno. Grupo legible significa una secuencia de números positivos sin 999. Inicio estricto significa un grupo legible de al menos dos componentes terminado en 076. En el CSV una marca de separación se conservará para evaluar el límite. No cruzar una laguna para fabricar un paralelo.
+
+El valor de «dos» requerirá un contraste explícito de cantidad, la reduplicación una correspondencia de forma lingüística, y la repetición de entradas dos inicios identificables. Un patrón distributivo solo justifica una descripción estructural. Un nuevo criterio surgido tras mirar los resultados deberá identificarse como exploratorio.
