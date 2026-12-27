@@ -10,3 +10,8 @@ B34 ya fijó la búsqueda de *henua* entre repeticiones. Se conocían Er2, Br3 y
 - **B38.** Contrastar las segmentaciones de *koti*, *kotia* y *kokoti* con fuentes lingüísticas. Distinguir transcripción, análisis morfológico posible y lectura del signo.
 
 Dos ediciones de una pieza no duplican el tamaño de muestra. Un contexto gráfico de apertura no implica una palabra, una orientación en el orden de lectura no establece cuál inscripción es anterior y una asociación con la voz de Metoro no traduce el texto.
+
+## Controles adicionales
+
+- **B38.** En la voz apareció *henua* cerca de 016. Para separar la influencia de los signos próximos, se apartan A, B, C y E en M. Se contrasta 016 frente a 017 con alguna de las nueve bases de la lista de *henua* (001, 011, 013, 015, 050, 101, 105, 164, 165) en otro grupo a dos posiciones o menos, dentro de cada línea. Centro y cuatro vecinos legibles, una vez por grupo objetivo. Controles con 001 solo, sin H/P/Q y por familias. En O se separan las coincidencias que comparten segmento con *koti*, *kotia* o *kokoti* y se evita reutilizar menciones.
+- **B39.** El caso 129 de I6 motivó comprobar si, al faltar X.076 tras una barra, la marca aparece en segundo lugar. Separar 076 aislado, interno, variante y ausente. Retirar I6 y contrastar con el interior de la misma línea y base donde se pueda. [Davletshin](https://doi.org/10.4000/jso.6658) ya señaló la corta separación. La pregunta afecta a las excepciones.
