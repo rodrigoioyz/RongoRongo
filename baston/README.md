@@ -6,7 +6,7 @@
 
 | Pregunta | Lo que ya se sostiene | Qué falta distinguir |
 |---|---|---|
-| ¿Qué aporta 076? | En el Bastón, las mismas trece bases llevan la terminación en 31 de 33 posiciones después de barra y en ninguna de las 23 previas. [B36](funcion076B.md) | Es una señal de posición inicial. Se desconoce la función lingüística y hay un tramo entero sin 076 en [I7](desfase076.md). |
+| ¿Qué aporta 076? | En el Bastón, las mismas trece bases llevan la terminación en 31 de 33 posiciones después de barra y en ninguna de las 23 previas. [B36](funcion076B.md) | Es una señal de posición inicial. Se desconoce la función lingüística. El límite de [I7](desfase076.md) cambia [según la edición](conciliarBarras.md). |
 | ¿016 y 017 distinguen *koti* de *kotia*? | 016 se encuentra sistemáticamente cerca de *henua*. 017 coincide con *kotia* en tres puestos proyectados desde *marama* en Mamari, dos estrictos en D2. [B38](lenguaKoti.md) · [B46](vozLunas.md) | Los cruces de [Br1 y Br2](anclasBr.md) y [Bv8](anclasBv8.md) impiden deducir una terminación fija. [Bv7](mama019.md) depende de cómo se divida el recitado. |
 | ¿Por qué cambia 430 por 048? | En Gv3 y T2 se conserva 006.074 – X.076 – 070. En otra construcción ambos pueden rodear 017. Cuando compiten en el recitado, las formas simples atraen palabras distintas. [B37](relevo430.md) · [B51](competencia.md) | Es compatible con una fórmula con un puesto variable. No hay voz registrada del marco ni de 048.076. Se ignora cuál de los dos textos sería anterior. |
 
@@ -25,6 +25,14 @@ Las referencias G y W cuentan respectivamente grupos de signos y segmentos del r
 | 048 · *mauga* o *heke* | En la cuarta entrada H repite 048 delante de 017 y 019. P conserva 017 y 019 sin esos dos 048. En la sexta los dos textos presentan 048 y cambia lo que sigue. | Podría ser un elemento común de una construcción. Ni el aspecto de los petroglifos de pulpo ni la posible temática marina localizan la palabra. Tampoco se identifica un cerro por descarte. |
 
 **Qué falta para avanzar.** Un testimonio que empareje una forma y una palabra sin copiar a Jaussen, o una secuencia oral con posiciones fijadas por otros elementos antes de buscar esas palabras. Las fotos de detalle pueden resolver problemas de forma y unión, pero por sí solas no identifican la pronunciación. Para comprobar una tercera versión de la lista, reservar los objetos no incluidos en [B63](fueraHP.md) o una transcripción materialmente revisada, sin volver a contar H y P como dos pruebas.
+
+## Qué se conserva al cambiar de fuente
+
+**La posición inicial de 076 se sostiene.** Entre las 96 barras que comparten las dos transcripciones del Bastón hay 82 con ambos lados legibles según B31. En 73 se ve el compuesto terminado en 076 a la derecha y en una a la izquierda, incluida una con ambos lados. El primer límite del trío de I7 sin 076 depende de la edición. [Tres diferencias](conciliarBarras.md) · [Calcos y relieve](controlBarrasI.md)
+
+**Los archivos de estrofas pierden ejemplos.** En la selección de estrofas faltan cuatro 430 y un 070 de la transcripción por líneas. Tres omisiones afectan al mismo inicio 430.076 – 006 con una continuación incierta. Seis secuencias de componentes en D1 y seis en D2 corresponden a solo cinco lugares compartidos. [Correspondencia de las marcas](concordarEntradas.md) · [Comparación sin usar los signos buscados](pasajeI.md) · [Las cinco imágenes](controles006.md)
+
+**Las palabras siguen abiertas.** En la hoja atribuida a Tomenika las frases de las posiciones 8 y 9 mencionan *vai* y *manu* junto a un ave bicéfala y un pez. La glosa puntual de un ave publicada por Barthel no identifica la clase 430. Los dos pares de 048 simples del Bastón carecen de réplica externa. [Fuentes de la hoja](tomenika.md) · [Contraste de los pares con 280](doble048.md)
 
 ## El punto de partida
 
@@ -108,7 +116,7 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B36 · Mismas bases](funcion076B.md) | El contraste persiste sin I3 ni I5 y al retirar 090. |
 | [B37 · 017 en el centro](relevo430.md) | Br1 y Hv9 comparten la construcción X – 017 – X con 430 y 048 respectivamente. |
 | [B38 · Henua](lenguaKoti.md) | 6/6 grupos con 016 quedan a dos segmentos o menos de *henua*. Son cuatro líneas. |
-| [B39 · I7](desfase076.md) | Las barras 11 y 12 encierran tres grupos sin 076. |
+| [B39 · I7](desfase076.md) | En el impreso, las barras 11 y 12 encierran tres grupos sin 076. Véase B70 para la primera. |
 | [B40 · Tachadura](anclasBv8.md) | En Bv8 es posible colocar 016 frente a *kotia* si se respeta la tachadura de W42. |
 | [B41 · Orden](ordenExterno.md) | Los vecinos del Bastón permiten orientar mejor los ejemplos de T que los de G. |
 | [B42 · Foto de Bv8](fotoBv8.md) | Dos grupos con 016 en el verso de Aruku Kurenga y un control con 017. |
@@ -138,8 +146,21 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B66 · Dos modos de escribir un nombre](plan769.md) | Comprobar la atribución original de la hipótesis sobre 430 y 432. |
 | [B67 · El 769 del Bastón](externo769.md) | Sin otra pareja 430 y 432 en el conjunto externo. El índice de Barthel distingue 769a de 769b. |
 | [B68 · Balance y comprobación](#lecturas-sin-depender-de-metoro) | Índice de fuentes y cinco análisis reproducibles. |
+| [B69 · Criterios de control](planBarrasI.md) | Localizar los desacuerdos antes de evaluar el relieve. |
+| [B70 · Concordancia](conciliarBarras.md) | 96 posiciones comunes y tres discrepancias entre las 98 y 97 marcas. |
+| [B71 · Dibujo y madera](controlBarrasI.md) | En I7 hay una raya en el calco, en I8 apenas un punto. La malla no decide los tres casos. |
+| [B72 · Paso a estrofas](concordarEntradas.md) | El TXT conserva 89 marcas. Dos filtros seleccionan 88 diferentes. |
+| [B73 · Criterio de alineación](planPasajeI.md) | Ocultar simultáneamente los tres candidatos. |
+| [B74 · Las cinco ausencias](pasajeI.md) | Cuatro 430 y un 070 carecen de correspondencia en el TXT. |
+| [B75 · Dos matrices](controles006.md) | La serie 430, 076, 006 difiere en I6 e I12. |
+| [B76 · Tomenika y Keremuti](tomenika.md) | Separar la glosa de una figura, el canto y la numeración del cuaderno. |
+| [B77 · Predicción de 048](planDoble048.md) | Reservar las otras piezas para evaluar los pares de 048. |
+| [B78 · Duplicación](doble048.md) | Sin oportunidad fuera del Bastón. I8 tiene el mismo marco con dos 280. |
+| [B79 · Balance y reproducción](#qué-se-conserva-al-cambiar-de-fuente) | Seis análisis y 16 imágenes comprobables. |
 
 ## Comprobación y evidencia pendiente
+
+Para B69–B79 descargar [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv), [I_stanzas.txt](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I_stanzas.txt) y [Barthel_I.png](https://upload.wikimedia.org/wikipedia/commons/5/54/Barthel_I.png). Con Node 18 o posterior ejecutar desde la raíz `node baston/verificarMarcas.js I.csv I_stanzas.txt Barthel_I.png`. Se verifican seis resultados y siete imágenes. Para comprobar las 16 imágenes, añadir al final la ruta de la carpeta con los dos PGM generados en [B26](relieveIT.md). El [programa](verificarMarcas.js) compara dimensiones y píxeles. Los juicios sobre forma, posición en la malla y fuentes históricas se revisan manualmente.
 
 Para B53–B68 ejecutar `node baston/verificarExternos.js` desde la raíz. El [verificador](verificarExternos.js) compara cinco resultados guardados, incluidos los casos negativos. El examen de fuentes y dibujos es manual. Las predicciones, las observaciones posteriores y sus controles tienen entradas separadas.
 

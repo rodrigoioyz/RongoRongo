@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B68](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B79](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Barras y estrofas del Bastón](baston/README.md#qué-se-conserva-al-cambiar-de-fuente) · [Glosas de la hoja atribuida a Tomenika](baston/tomenika.md) · [Los cinco lugares compartidos de 430, 076 y 006](baston/controles006.md) · [Parejas de 048 y 280](baston/doble048.md)
 
 [¿Qué se puede leer sin Metoro?](baston/README.md#lecturas-sin-depender-de-metoro) · [070, 430 y 048 en las siete entradas de H y P](baston/listaHP.md) · [Calcos cotejados](baston/calcosHPV.md) · [Los pulpos de Papa Vaka](baston/motivosExternos.md)
 
