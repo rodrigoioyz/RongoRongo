@@ -10,11 +10,11 @@ En las tres comparaciones adicionales de [B89](vozPares.md) ninguna matriz ofrec
 | Bv12 | *mauga* en W59 y W60 | 048 en G41 → W57 | G42 → W57 |
 | Aa8 | Dos *honu* en W77 | 280 en G66, 69 → W80, 84 | G61, 66 → W76, 82 |
 
-La proyección es proporcional, con margen individual de dos segmentos. Cada palabra requiere un grupo distinto, en orden. Incluir compuestos legibles o las clases alternativas 047 y 290 no recupera otro par. El recitado vuelve a mencionar el referente dentro de expresiones más largas. En Ab4 la segunda mención forma parte de otra expresión con *maro*. En Bv12 cruza una página del libro. En Aa8 media *e kau te* entre las dos voces *honu*. Ninguna de estas expresiones es la reduplicación inmediata de una raíz.
+La proyección es proporcional, con margen individual de dos segmentos. Cada palabra requiere un grupo distinto, en orden. Incluir compuestos legibles o las clases alternativas 047 y 290 no recupera otro par. El recitado vuelve a mencionar el referente dentro de expresiones más largas. En Ab4 la segunda mención forma parte de otra expresión con *maro*. En Bv12 cruza la indicación de página 152 del manuscrito. En Aa8 media *e kau te* entre las dos voces *honu*. Ninguna de estas expresiones es la reduplicación inmediata de una raíz.
 
 ## Bv12 y el cero que oculta una alternativa
 
-El [final impreso de Bv12](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=61) registra **048 – 099 – 207 – 046?/048? – 050**. Las dos matrices sitúan un 000 en el penúltimo grupo. La siguiente sensibilidad se añadió después de leer el pasaje. Se retuvo todo lo demás, incluidos la longitud y el margen de la proyección.
+El [final impreso de Bv12](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=60) registra **048 – 099 – 207 – 046?/048? – 050**. Las dos matrices sitúan un 000 en el penúltimo grupo. La siguiente sensibilidad se añadió después de leer el pasaje. Se retuvo todo lo demás, incluidos la longitud y el margen de la proyección.
 
 | Lectura del grupo dudoso | Resultado para W59 y W60 |
 |---|---|
@@ -25,6 +25,6 @@ El segundo supuesto admite una asignación a distancia, pero los 048 quedarían 
 
 ## Otra diferencia de edición
 
-En [Aa8, Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=55) imprime **280 – 093f – 050? – 280 – 020f – 280**. D1 termina el tramo tras el segundo 280 antes de pasar al 606.711. D2 registra 000 en el lugar del segundo y conserva 020 y el tercero. El impreso tiene más figuras de esta clase que cada matriz, siempre separadas por otros campos. Así, la falta de alineación en las matrices no es evidencia para descartar *honu* en Aa8. Los datos sí muestran que dos menciones dentro de un segmento no obligan a escribir dos figuras seguidas.
+En [Aa8, Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=56) imprime **280 – 093f – 050? – 280 – 020f – 280**. D1 termina el tramo tras el segundo 280 antes de pasar al 606.711. D2 registra 000 en el lugar del segundo y conserva 020 y el tercero. El impreso tiene más figuras de esta clase que cada matriz, siempre separadas por otros campos. Así, la falta de alineación en las matrices no es evidencia para descartar *honu* en Aa8. Los datos sí muestran que dos menciones dentro de un segmento no obligan a escribir dos figuras seguidas.
 
-[Recitado de Bv12, pp. 151–152](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=161) · [Ab4, en la sección de Tahua](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=190) · [Aa8, final de Tahua](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=201). Para verificar los cálculos ejecutar `node baston/desdeVoz.js --verificar`. No se han cambiado los datos de las matrices.
+[Recitado de Bv12, antes y después de la indicación manuscrita p. 152](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=191) · [Ab4, sección IV, indicación manuscrita p. 170](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=193) · [Aa8, sección XVI, indicación manuscrita p. 224](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=199). Para verificar los cálculos ejecutar `node baston/desdeVoz.js --verificar`. No se han cambiado los datos de las matrices.

@@ -13,7 +13,7 @@ En las dos matrices hay 600 – 048.062 – 048 – 048.144 – 004.064 – 056.
 | D1 | G32–33 | 91 | 116 | W41, *te hito* | *mauga* en W40 |
 | D2 | G33–34 | 93 | 116 | W42, *o te ragi* | *mauga* en W40 |
 
-El [recitado de Ab6](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=191) contiene *mauga* en W35, W37, W38 y W40. Las dos menciones consecutivas quedan fuera del margen. No hay *heke* en esa línea. *Honu* está en W101. No hay numeral de los buscados. Dos mediciones sobre la misma transcripción oral no duplican la evidencia.
+El [recitado de Ab6, sección VI, antes de la indicación manuscrita p. 182](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=194) contiene *mauga* en W35, W37, W38 y W40. Las dos menciones consecutivas quedan fuera del margen. No hay *heke* en esa línea. *Honu* está en W101. No hay numeral de los buscados. Dos mediciones sobre la misma transcripción oral no duplican la evidencia.
 
 ## Alineación exploratoria sin seleccionar por mauga
 
