@@ -1,0 +1,7 @@
+# ¿Está el campo adicional en el segundo puesto?
+
+**Extensión exploratoria de B114.** Se vieron seis formas 021 y dos 022h en Y entre los dieciocho finales distintos. No se formulará una prueba de significación para estos casos seleccionados. La hipótesis concreta es que una parte de los finales AB procede de la inserción de un campo entre X.076 y A, dejando el par A–B en los puestos habituales.
+
+1. Comparar la distribución de todos los valores de Y entre los 218 tríos y los 18 finales distintos de B114, con los seis finales iguales aparte. Dar las tasas de 021h, 021t y 022h por separado. No equiparar 022f con 022h. Informar si las grafías son adiciones editoriales, cuando se pueda comprobar. Excluir por separado I3 e I13, que ya ofrecen los ejemplos con 022h.
+2. Para cada cuarteto con final distinto buscar un trío en **otro renglón** con el mismo X y los dos campos que quedarían al retirar uno, alternativamente el segundo, tercero o cuarto. Hacerlo para todos, sin excluir las formas que no interesan. Separar concordancia literal y numérica. Conservar como diagnóstico parcial los dos últimos campos juntos aunque cambie X y la pareja X.076 – A aunque cambie B.
+3. Comprobar la segmentación en la otra matriz para cada Y de interés. Comparar agrupación y conservación de componentes, sin fabricar una segunda observación independiente. Si las diferencias están en la propia agrupación editorial, no inferir partículas a partir del espacio añadido.
