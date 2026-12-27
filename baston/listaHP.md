@@ -6,7 +6,7 @@
 
 ## Cómo se limita el intervalo
 
-[Davletshin, 2022, pp. 211–212, fig. 10](https://doi.org/10.15286/jps.131.2.185-220) delimita Hv9:17–53 y Pv10:29–Pv11:1. El mismo autor ya describía el patrón en [2017, fig. 10 y discusión posterior de los colores](https://thepolynesiansociety.org/jps/index.php/JPS/article/download/522/385#page=34), hasta las últimas introducciones. Cuenta como una propuesta. La repetición de dos signos alternantes en la segunda entrada y el salto de línea final permiten situar el pasaje sin escoger por 070 o 048.
+[Davletshin, 2022, pp. 211–212, fig. 10](https://doi.org/10.15286/jps.131.2.185-220) delimita Hv9:17–53 y Pv10:29–Pv11:1. El mismo autor ya describía el patrón en [2021, discusión sobre las tramas y los colores](https://thepolynesiansociety.org/jps/index.php/JPS/article/download/522/385#page=34), hasta las últimas introducciones. Cuenta como una propuesta. La repetición de dos signos alternantes en la segunda entrada y el salto de línea final permiten situar el pasaje sin escoger por 070 o 048.
 
 Hay siete comienzos **011.010** en H y solo seis exactos en P. En P g46 se conserva **001.010**, justo después de 019 y antes de 309, también presente en H. Su posición como quinta introducción es una inferencia. Incluso si se la descarta, las posiciones primera y penúltima se reconocen por los extremos de la serie. Se informa el contenido tras cada marca en D2. Los números de grupo se cuentan desde 1.
 
