@@ -1,0 +1,2559 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "H": [
+    1,
+    11,
+    13,
+    15,
+    50,
+    101,
+    105,
+    164,
+    165
+  ],
+  "K": [
+    45,
+    86,
+    73
+  ],
+  "frases": [
+    {
+      "k": 45,
+      "n": 5,
+      "henua": 3,
+      "hia": 1,
+      "filas": [
+        {
+          "l": "Br1",
+          "j": 35,
+          "a": [
+            16,
+            45,
+            2
+          ]
+        },
+        {
+          "l": "Br10",
+          "j": 32,
+          "a": [
+            2,
+            36,
+            227,
+            7,
+            16,
+            45,
+            33,
+            3,
+            6
+          ]
+        },
+        {
+          "l": "Bv8",
+          "j": 39,
+          "a": [
+            2,
+            3,
+            6,
+            45,
+            72
+          ]
+        },
+        {
+          "l": "Aa6",
+          "j": 28,
+          "a": [
+            9,
+            3,
+            45,
+            368
+          ]
+        },
+        {
+          "l": "Er2",
+          "j": 21,
+          "a": [
+            5,
+            3,
+            6,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "k": 86,
+      "n": 12,
+      "henua": 1,
+      "hia": 3,
+      "filas": [
+        {
+          "l": "Br2",
+          "j": 42,
+          "a": [
+            5,
+            3,
+            86,
+            49
+          ]
+        },
+        {
+          "l": "Bv8",
+          "j": 44,
+          "a": [
+            74,
+            86,
+            33,
+            3,
+            6
+          ]
+        },
+        {
+          "l": "Ab2",
+          "j": 39,
+          "a": [
+            86,
+            86
+          ]
+        },
+        {
+          "l": "Cb6",
+          "j": 7,
+          "a": [
+            86
+          ]
+        },
+        {
+          "l": "Cb6",
+          "j": 22,
+          "a": [
+            86,
+            72
+          ]
+        },
+        {
+          "l": "Cb14",
+          "j": 9,
+          "a": [
+            86,
+            72
+          ]
+        },
+        {
+          "l": "Ca9",
+          "j": 8,
+          "a": [
+            86
+          ]
+        },
+        {
+          "l": "Er5",
+          "j": 47,
+          "a": [
+            3,
+            86
+          ]
+        },
+        {
+          "l": "Er5",
+          "j": 49,
+          "a": [
+            86
+          ]
+        },
+        {
+          "l": "Er9",
+          "j": 21,
+          "a": [
+            86,
+            72
+          ]
+        },
+        {
+          "l": "Ev3",
+          "j": 22,
+          "a": [
+            86
+          ]
+        },
+        {
+          "l": "Ev6",
+          "j": 21,
+          "a": [
+            3,
+            228,
+            83,
+            3,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "k": 73,
+      "n": 2,
+      "henua": 1,
+      "hia": 1,
+      "filas": [
+        {
+          "l": "Br2",
+          "j": 25,
+          "a": [
+            0,
+            73,
+            30
+          ]
+        },
+        {
+          "l": "Cb14",
+          "j": 19,
+          "a": [
+            73,
+            72,
+            3,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "oral": [
+    [
+      {
+        "t": 16,
+        "r": 2,
+        "sinK": false,
+        "n": 6,
+        "cobertura": {
+          "observado": 6,
+          "media": 2.6826968760571197,
+          "cola": "46200",
+          "total": "10523880",
+          "fraccion": 0.004390015849667613
+        },
+        "adicionales": {
+          "observado": 4,
+          "media": 1.6803460320718213,
+          "cola": "622790",
+          "total": "10523880",
+          "fraccion": 0.059178743961352656
+        },
+        "filas": [
+          {
+            "l": "Br3",
+            "detalle": [
+              {
+                "i": 12,
+                "p": 12,
+                "grupo": "016",
+                "segmentos": [
+                  13
+                ],
+                "vecinos": []
+              },
+              {
+                "i": 38,
+                "p": 39,
+                "grupo": "016",
+                "segmentos": [
+                  38
+                ],
+                "vecinos": [
+                  [
+                    36,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 2,
+            "adicionales": 1
+          },
+          {
+            "l": "Bv8",
+            "detalle": [
+              {
+                "i": 24,
+                "p": 34,
+                "grupo": "208.016",
+                "segmentos": [
+                  35,
+                  36
+                ],
+                "vecinos": [
+                  [
+                    22,
+                    "006.001"
+                  ],
+                  [
+                    25,
+                    "001"
+                  ]
+                ]
+              },
+              {
+                "i": 28,
+                "p": 40,
+                "grupo": "016",
+                "segmentos": [
+                  39,
+                  40
+                ],
+                "vecinos": [
+                  [
+                    30,
+                    "165"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 2,
+            "adicionales": 2
+          },
+          {
+            "l": "Aa6",
+            "detalle": [
+              {
+                "i": 25,
+                "p": 26,
+                "grupo": "016",
+                "segmentos": [
+                  27
+                ],
+                "vecinos": [
+                  [
+                    24,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          },
+          {
+            "l": "Er2",
+            "detalle": [
+              {
+                "i": 17,
+                "p": 19,
+                "grupo": "016",
+                "segmentos": [
+                  19,
+                  21
+                ],
+                "vecinos": [
+                  [
+                    15,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 1
+          }
+        ]
+      },
+      {
+        "t": 17,
+        "r": 2,
+        "sinK": false,
+        "n": 14,
+        "cobertura": {
+          "observado": 2,
+          "media": 4.283361061824771,
+          "cola": "935786053607605200",
+          "total": "947064327302293200",
+          "fraccion": 0.9880913330071104
+        },
+        "adicionales": {
+          "observado": 0,
+          "media": 3.346726814845696,
+          "cola": "947064327302293200",
+          "total": "947064327302293200",
+          "fraccion": 1
+        },
+        "filas": [
+          {
+            "l": "Br1",
+            "detalle": [
+              {
+                "i": 41,
+                "p": 36,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Br2",
+            "detalle": [
+              {
+                "i": 22,
+                "p": 25,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 37,
+                "p": 42,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Bv7",
+            "detalle": [
+              {
+                "i": 26,
+                "p": 35,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ab4",
+            "detalle": [
+              {
+                "i": 37,
+                "p": 45,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Aa6",
+            "detalle": [
+              {
+                "i": 16,
+                "p": 16,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": [
+                  [
+                    17,
+                    "074.050.010"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Cb6",
+            "detalle": [
+              {
+                "i": 7,
+                "p": 6,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 24,
+                "p": 22,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Cb14",
+            "detalle": [
+              {
+                "i": 8,
+                "p": 8,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ca9",
+            "detalle": [
+              {
+                "i": 9,
+                "p": 9,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ca3",
+            "detalle": [
+              {
+                "i": 14,
+                "p": 16,
+                "grupo": "017",
+                "segmentos": [
+                  15
+                ],
+                "vecinos": [
+                  [
+                    15,
+                    "380.001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          },
+          {
+            "l": "Er5",
+            "detalle": [
+              {
+                "i": 39,
+                "p": 47,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 41,
+                "p": 50,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Er9",
+            "detalle": [
+              {
+                "i": 22,
+                "p": 24,
+                "grupo": "380.017",
+                "segmentos": [
+                  26
+                ],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          }
+        ]
+      },
+      {
+        "t": 16,
+        "r": 2,
+        "sinK": true,
+        "n": 6,
+        "cobertura": {
+          "observado": 6,
+          "media": 2.6069605506714253,
+          "cola": "39000",
+          "total": "10523880",
+          "fraccion": 0.0037058575354336994
+        },
+        "adicionales": {
+          "observado": 4,
+          "media": 1.3191959619455944,
+          "cola": "107730",
+          "total": "10523880",
+          "fraccion": 0.010236718776724935
+        },
+        "filas": [
+          {
+            "l": "Br3",
+            "detalle": [
+              {
+                "i": 12,
+                "p": 12,
+                "grupo": "016",
+                "segmentos": [
+                  13
+                ],
+                "vecinos": []
+              },
+              {
+                "i": 38,
+                "p": 39,
+                "grupo": "016",
+                "segmentos": [
+                  38
+                ],
+                "vecinos": [
+                  [
+                    36,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 2,
+            "adicionales": 1
+          },
+          {
+            "l": "Bv8",
+            "detalle": [
+              {
+                "i": 24,
+                "p": 34,
+                "grupo": "208.016",
+                "segmentos": [
+                  35,
+                  36
+                ],
+                "vecinos": [
+                  [
+                    22,
+                    "006.001"
+                  ],
+                  [
+                    25,
+                    "001"
+                  ]
+                ]
+              },
+              {
+                "i": 28,
+                "p": 40,
+                "grupo": "016",
+                "segmentos": [
+                  40
+                ],
+                "vecinos": [
+                  [
+                    30,
+                    "165"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 2,
+            "adicionales": 2
+          },
+          {
+            "l": "Aa6",
+            "detalle": [
+              {
+                "i": 25,
+                "p": 26,
+                "grupo": "016",
+                "segmentos": [
+                  27
+                ],
+                "vecinos": [
+                  [
+                    24,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          },
+          {
+            "l": "Er2",
+            "detalle": [
+              {
+                "i": 17,
+                "p": 19,
+                "grupo": "016",
+                "segmentos": [
+                  19
+                ],
+                "vecinos": [
+                  [
+                    15,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 1
+          }
+        ]
+      },
+      {
+        "t": 17,
+        "r": 2,
+        "sinK": true,
+        "n": 14,
+        "cobertura": {
+          "observado": 2,
+          "media": 4.188122966586676,
+          "cola": "934174871651221200",
+          "total": "947064327302293200",
+          "fraccion": 0.9863900948652691
+        },
+        "adicionales": {
+          "observado": 0,
+          "media": 3.251488719607601,
+          "cola": "947064327302293200",
+          "total": "947064327302293200",
+          "fraccion": 1
+        },
+        "filas": [
+          {
+            "l": "Br1",
+            "detalle": [
+              {
+                "i": 41,
+                "p": 36,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Br2",
+            "detalle": [
+              {
+                "i": 22,
+                "p": 25,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 37,
+                "p": 42,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Bv7",
+            "detalle": [
+              {
+                "i": 26,
+                "p": 35,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ab4",
+            "detalle": [
+              {
+                "i": 37,
+                "p": 45,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Aa6",
+            "detalle": [
+              {
+                "i": 16,
+                "p": 16,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": [
+                  [
+                    17,
+                    "074.050.010"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Cb6",
+            "detalle": [
+              {
+                "i": 7,
+                "p": 6,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 24,
+                "p": 22,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Cb14",
+            "detalle": [
+              {
+                "i": 8,
+                "p": 8,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ca9",
+            "detalle": [
+              {
+                "i": 9,
+                "p": 9,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ca3",
+            "detalle": [
+              {
+                "i": 14,
+                "p": 16,
+                "grupo": "017",
+                "segmentos": [
+                  15
+                ],
+                "vecinos": [
+                  [
+                    15,
+                    "380.001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          },
+          {
+            "l": "Er5",
+            "detalle": [
+              {
+                "i": 39,
+                "p": 47,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 41,
+                "p": 50,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Er9",
+            "detalle": [
+              {
+                "i": 22,
+                "p": 24,
+                "grupo": "380.017",
+                "segmentos": [
+                  26
+                ],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          }
+        ]
+      },
+      {
+        "t": 16,
+        "r": 1,
+        "sinK": false,
+        "n": 6,
+        "cobertura": {
+          "observado": 6,
+          "media": 1.9444862541192032,
+          "cola": "3600",
+          "total": "10523880",
+          "fraccion": 0.0003420791571169569
+        },
+        "adicionales": {
+          "observado": 5,
+          "media": 1.5146086804486556,
+          "cola": "15000",
+          "total": "10523880",
+          "fraccion": 0.0014253298213206536
+        }
+      },
+      {
+        "t": 17,
+        "r": 1,
+        "sinK": false,
+        "n": 14,
+        "cobertura": {
+          "observado": 1,
+          "media": 3.151618649158115,
+          "cola": "937932039909493200",
+          "total": "947064327302293200",
+          "fraccion": 0.9903572681078452
+        },
+        "adicionales": {
+          "observado": 1,
+          "media": 2.6267144345987274,
+          "cola": "911874579882037200",
+          "total": "947064327302293200",
+          "fraccion": 0.9628433397755634
+        }
+      },
+      {
+        "t": 16,
+        "r": 1,
+        "sinK": true,
+        "n": 6,
+        "cobertura": {
+          "observado": 6,
+          "media": 1.804233799701251,
+          "cola": "2160",
+          "total": "10523880",
+          "fraccion": 0.00020524749427017411
+        },
+        "adicionales": {
+          "observado": 5,
+          "media": 1.320359031079792,
+          "cola": "4800",
+          "total": "10523880",
+          "fraccion": 0.0004561055428226091
+        }
+      },
+      {
+        "t": 17,
+        "r": 1,
+        "sinK": true,
+        "n": 14,
+        "cobertura": {
+          "observado": 1,
+          "media": 3.05638055392002,
+          "cola": "936790503985393200",
+          "total": "947064327302293200",
+          "fraccion": 0.9891519266213257
+        },
+        "adicionales": {
+          "observado": 1,
+          "media": 2.5314763393606325,
+          "cola": "907475861454505200",
+          "total": "947064327302293200",
+          "fraccion": 0.9581987572475087
+        }
+      },
+      {
+        "t": 16,
+        "r": 0,
+        "sinK": false,
+        "n": 6,
+        "cobertura": {
+          "observado": 2,
+          "media": 0.7254320649798364,
+          "cola": "1589415",
+          "total": "10523880",
+          "fraccion": 0.15102937319695778
+        },
+        "adicionales": {
+          "observado": 2,
+          "media": 0.7254320649798364,
+          "cola": "1589415",
+          "total": "10523880",
+          "fraccion": 0.15102937319695778
+        }
+      },
+      {
+        "t": 17,
+        "r": 0,
+        "sinK": false,
+        "n": 14,
+        "cobertura": {
+          "observado": 0,
+          "media": 1.1544745951836526,
+          "cola": "947064327302293200",
+          "total": "947064327302293200",
+          "fraccion": 1
+        },
+        "adicionales": {
+          "observado": 0,
+          "media": 1.1544745951836526,
+          "cola": "947064327302293200",
+          "total": "947064327302293200",
+          "fraccion": 1
+        }
+      },
+      {
+        "t": 16,
+        "r": 0,
+        "sinK": true,
+        "n": 6,
+        "cobertura": {
+          "observado": 2,
+          "media": 0.6391768055127957,
+          "cola": "1300070",
+          "total": "10523880",
+          "fraccion": 0.12353523605362281
+        },
+        "adicionales": {
+          "observado": 2,
+          "media": 0.6391768055127957,
+          "cola": "1300070",
+          "total": "10523880",
+          "fraccion": 0.12353523605362281
+        }
+      },
+      {
+        "t": 17,
+        "r": 0,
+        "sinK": true,
+        "n": 14,
+        "cobertura": {
+          "observado": 0,
+          "media": 1.1068555475646051,
+          "cola": "947064327302293200",
+          "total": "947064327302293200",
+          "fraccion": 1
+        },
+        "adicionales": {
+          "observado": 0,
+          "media": 1.1068555475646051,
+          "cola": "947064327302293200",
+          "total": "947064327302293200",
+          "fraccion": 1
+        }
+      }
+    ],
+    [
+      {
+        "t": 16,
+        "r": 2,
+        "sinK": false,
+        "n": 6,
+        "cobertura": {
+          "observado": 6,
+          "media": 2.6339163882522416,
+          "cola": "46200",
+          "total": "10523880",
+          "fraccion": 0.004390015849667613
+        },
+        "adicionales": {
+          "observado": 5,
+          "media": 1.6638236087830722,
+          "cola": "51290",
+          "total": "10523880",
+          "fraccion": 0.004873677769035755
+        },
+        "filas": [
+          {
+            "l": "Br3",
+            "detalle": [
+              {
+                "i": 12,
+                "p": 13,
+                "grupo": "016",
+                "segmentos": [
+                  13,
+                  15
+                ],
+                "vecinos": []
+              },
+              {
+                "i": 38,
+                "p": 40,
+                "grupo": "016",
+                "segmentos": [
+                  38
+                ],
+                "vecinos": [
+                  [
+                    36,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 2,
+            "adicionales": 1
+          },
+          {
+            "l": "Bv8",
+            "detalle": [
+              {
+                "i": 24,
+                "p": 35,
+                "grupo": "208.016",
+                "segmentos": [
+                  35,
+                  36
+                ],
+                "vecinos": [
+                  [
+                    22,
+                    "006.001"
+                  ],
+                  [
+                    25,
+                    "001"
+                  ]
+                ]
+              },
+              {
+                "i": 28,
+                "p": 41,
+                "grupo": "016",
+                "segmentos": [
+                  39,
+                  40
+                ],
+                "vecinos": [
+                  [
+                    30,
+                    "165"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 2,
+            "adicionales": 2
+          },
+          {
+            "l": "Aa6",
+            "detalle": [
+              {
+                "i": 24,
+                "p": 25,
+                "grupo": "016",
+                "segmentos": [
+                  27
+                ],
+                "vecinos": [
+                  [
+                    23,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 1
+          },
+          {
+            "l": "Er2",
+            "detalle": [
+              {
+                "i": 17,
+                "p": 19,
+                "grupo": "016",
+                "segmentos": [
+                  19,
+                  21
+                ],
+                "vecinos": [
+                  [
+                    15,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 1
+          }
+        ]
+      },
+      {
+        "t": 17,
+        "r": 2,
+        "sinK": false,
+        "n": 14,
+        "cobertura": {
+          "observado": 3,
+          "media": 4.283361061824771,
+          "cola": "862903256394992400",
+          "total": "947064327302293200",
+          "fraccion": 0.911134789389615
+        },
+        "adicionales": {
+          "observado": 1,
+          "media": 3.7838031484737544,
+          "cola": "941548933269781200",
+          "total": "947064327302293200",
+          "fraccion": 0.9941763258592765
+        },
+        "filas": [
+          {
+            "l": "Br1",
+            "detalle": [
+              {
+                "i": 37,
+                "p": 35,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Br2",
+            "detalle": [
+              {
+                "i": 22,
+                "p": 25,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 38,
+                "p": 43,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Bv7",
+            "detalle": [
+              {
+                "i": 26,
+                "p": 35,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ab4",
+            "detalle": [
+              {
+                "i": 37,
+                "p": 45,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Aa6",
+            "detalle": [
+              {
+                "i": 16,
+                "p": 17,
+                "grupo": "017.017.074.050.010",
+                "segmentos": [
+                  19
+                ],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 1
+          },
+          {
+            "l": "Cb6",
+            "detalle": [
+              {
+                "i": 7,
+                "p": 7,
+                "grupo": "017.000",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 23,
+                "p": 22,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Cb14",
+            "detalle": [
+              {
+                "i": 8,
+                "p": 9,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ca9",
+            "detalle": [
+              {
+                "i": 9,
+                "p": 9,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ca3",
+            "detalle": [
+              {
+                "i": 15,
+                "p": 15,
+                "grupo": "017",
+                "segmentos": [
+                  15
+                ],
+                "vecinos": [
+                  [
+                    16,
+                    "380.001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          },
+          {
+            "l": "Er5",
+            "detalle": [
+              {
+                "i": 39,
+                "p": 47,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 41,
+                "p": 50,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Er9",
+            "detalle": [
+              {
+                "i": 22,
+                "p": 24,
+                "grupo": "380.017",
+                "segmentos": [
+                  26
+                ],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          }
+        ]
+      },
+      {
+        "t": 16,
+        "r": 2,
+        "sinK": true,
+        "n": 6,
+        "cobertura": {
+          "observado": 6,
+          "media": 2.558180062866547,
+          "cola": "39000",
+          "total": "10523880",
+          "fraccion": 0.0037058575354336994
+        },
+        "adicionales": {
+          "observado": 5,
+          "media": 1.3349316031729743,
+          "cola": "10930",
+          "total": "10523880",
+          "fraccion": 0.0010385903298023164
+        },
+        "filas": [
+          {
+            "l": "Br3",
+            "detalle": [
+              {
+                "i": 12,
+                "p": 13,
+                "grupo": "016",
+                "segmentos": [
+                  13,
+                  15
+                ],
+                "vecinos": []
+              },
+              {
+                "i": 38,
+                "p": 40,
+                "grupo": "016",
+                "segmentos": [
+                  38
+                ],
+                "vecinos": [
+                  [
+                    36,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 2,
+            "adicionales": 1
+          },
+          {
+            "l": "Bv8",
+            "detalle": [
+              {
+                "i": 24,
+                "p": 35,
+                "grupo": "208.016",
+                "segmentos": [
+                  35,
+                  36
+                ],
+                "vecinos": [
+                  [
+                    22,
+                    "006.001"
+                  ],
+                  [
+                    25,
+                    "001"
+                  ]
+                ]
+              },
+              {
+                "i": 28,
+                "p": 41,
+                "grupo": "016",
+                "segmentos": [
+                  40
+                ],
+                "vecinos": [
+                  [
+                    30,
+                    "165"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 2,
+            "adicionales": 2
+          },
+          {
+            "l": "Aa6",
+            "detalle": [
+              {
+                "i": 24,
+                "p": 25,
+                "grupo": "016",
+                "segmentos": [
+                  27
+                ],
+                "vecinos": [
+                  [
+                    23,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 1
+          },
+          {
+            "l": "Er2",
+            "detalle": [
+              {
+                "i": 17,
+                "p": 19,
+                "grupo": "016",
+                "segmentos": [
+                  19
+                ],
+                "vecinos": [
+                  [
+                    15,
+                    "001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 1
+          }
+        ]
+      },
+      {
+        "t": 17,
+        "r": 2,
+        "sinK": true,
+        "n": 14,
+        "cobertura": {
+          "observado": 3,
+          "media": 4.188122966586676,
+          "cola": "853297019199954000",
+          "total": "947064327302293200",
+          "fraccion": 0.9009916165151793
+        },
+        "adicionales": {
+          "observado": 1,
+          "media": 3.6885650532356586,
+          "cola": "940761019836565200",
+          "total": "947064327302293200",
+          "fraccion": 0.9933443724106018
+        },
+        "filas": [
+          {
+            "l": "Br1",
+            "detalle": [
+              {
+                "i": 37,
+                "p": 35,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Br2",
+            "detalle": [
+              {
+                "i": 22,
+                "p": 25,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 38,
+                "p": 43,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Bv7",
+            "detalle": [
+              {
+                "i": 26,
+                "p": 35,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ab4",
+            "detalle": [
+              {
+                "i": 37,
+                "p": 45,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Aa6",
+            "detalle": [
+              {
+                "i": 16,
+                "p": 17,
+                "grupo": "017.017.074.050.010",
+                "segmentos": [
+                  19
+                ],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 1
+          },
+          {
+            "l": "Cb6",
+            "detalle": [
+              {
+                "i": 7,
+                "p": 7,
+                "grupo": "017.000",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 23,
+                "p": 22,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Cb14",
+            "detalle": [
+              {
+                "i": 8,
+                "p": 9,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ca9",
+            "detalle": [
+              {
+                "i": 9,
+                "p": 9,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Ca3",
+            "detalle": [
+              {
+                "i": 15,
+                "p": 15,
+                "grupo": "017",
+                "segmentos": [
+                  15
+                ],
+                "vecinos": [
+                  [
+                    16,
+                    "380.001"
+                  ]
+                ]
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          },
+          {
+            "l": "Er5",
+            "detalle": [
+              {
+                "i": 39,
+                "p": 47,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              },
+              {
+                "i": 41,
+                "p": 50,
+                "grupo": "017",
+                "segmentos": [],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 0,
+            "adicionales": 0
+          },
+          {
+            "l": "Er9",
+            "detalle": [
+              {
+                "i": 22,
+                "p": 24,
+                "grupo": "380.017",
+                "segmentos": [
+                  26
+                ],
+                "vecinos": []
+              }
+            ],
+            "cubiertos": 1,
+            "adicionales": 0
+          }
+        ]
+      },
+      {
+        "t": 16,
+        "r": 1,
+        "sinK": false,
+        "n": 6,
+        "cobertura": {
+          "observado": 4,
+          "media": 1.9444862541192032,
+          "cola": "867420",
+          "total": "10523880",
+          "fraccion": 0.08242397290733075
+        },
+        "adicionales": {
+          "observado": 4,
+          "media": 1.611382873997043,
+          "cola": "355750",
+          "total": "10523880",
+          "fraccion": 0.0338040722623215
+        }
+      },
+      {
+        "t": 17,
+        "r": 1,
+        "sinK": false,
+        "n": 14,
+        "cobertura": {
+          "observado": 1,
+          "media": 3.151618649158115,
+          "cola": "937932039909493200",
+          "total": "947064327302293200",
+          "fraccion": 0.9903572681078452
+        },
+        "adicionales": {
+          "observado": 0,
+          "media": 2.737825545709839,
+          "cola": "947064327302293200",
+          "total": "947064327302293200",
+          "fraccion": 1
+        }
+      },
+      {
+        "t": 16,
+        "r": 1,
+        "sinK": true,
+        "n": 6,
+        "cobertura": {
+          "observado": 4,
+          "media": 1.804233799701251,
+          "cola": "618060",
+          "total": "10523880",
+          "fraccion": 0.05872928995769621
+        },
+        "adicionales": {
+          "observado": 4,
+          "media": 1.417133224628179,
+          "cola": "164900",
+          "total": "10523880",
+          "fraccion": 0.015669125835718386
+        }
+      },
+      {
+        "t": 17,
+        "r": 1,
+        "sinK": true,
+        "n": 14,
+        "cobertura": {
+          "observado": 1,
+          "media": 3.05638055392002,
+          "cola": "936790503985393200",
+          "total": "947064327302293200",
+          "fraccion": 0.9891519266213257
+        },
+        "adicionales": {
+          "observado": 0,
+          "media": 2.6425874504717433,
+          "cola": "947064327302293200",
+          "total": "947064327302293200",
+          "fraccion": 1
+        }
+      },
+      {
+        "t": 16,
+        "r": 0,
+        "sinK": false,
+        "n": 6,
+        "cobertura": {
+          "observado": 3,
+          "media": 0.7254320649798364,
+          "cola": "211975",
+          "total": "10523880",
+          "fraccion": 0.020142285924963036
+        },
+        "adicionales": {
+          "observado": 3,
+          "media": 0.7254320649798364,
+          "cola": "211975",
+          "total": "10523880",
+          "fraccion": 0.020142285924963036
+        }
+      },
+      {
+        "t": 17,
+        "r": 0,
+        "sinK": false,
+        "n": 14,
+        "cobertura": {
+          "observado": 1,
+          "media": 1.1544745951836526,
+          "cola": "682981964660293200",
+          "total": "947064327302293200",
+          "fraccion": 0.7211568897392251
+        },
+        "adicionales": {
+          "observado": 1,
+          "media": 1.1544745951836526,
+          "cola": "682981964660293200",
+          "total": "947064327302293200",
+          "fraccion": 0.7211568897392251
+        }
+      },
+      {
+        "t": 16,
+        "r": 0,
+        "sinK": true,
+        "n": 6,
+        "cobertura": {
+          "observado": 3,
+          "media": 0.6391768055127957,
+          "cola": "165560",
+          "total": "10523880",
+          "fraccion": 0.015731840347856494
+        },
+        "adicionales": {
+          "observado": 3,
+          "media": 0.6391768055127957,
+          "cola": "165560",
+          "total": "10523880",
+          "fraccion": 0.015731840347856494
+        }
+      },
+      {
+        "t": 17,
+        "r": 0,
+        "sinK": true,
+        "n": 14,
+        "cobertura": {
+          "observado": 1,
+          "media": 1.1068555475646051,
+          "cola": "669082892942293200",
+          "total": "947064327302293200",
+          "fraccion": 0.7064809365676054
+        },
+        "adicionales": {
+          "observado": 1,
+          "media": 1.1068555475646051,
+          "cola": "669082892942293200",
+          "total": "947064327302293200",
+          "fraccion": 0.7064809365676054
+        }
+      }
+    ]
+  ],
+  "externo": [
+    {
+      "total": [
+        {
+          "t": 16,
+          "n": 5,
+          "conFamilia": 1,
+          "conUno": 1
+        },
+        {
+          "t": 17,
+          "n": 6,
+          "conFamilia": 2,
+          "conUno": 2
+        }
+      ],
+      "sinHPQ": [
+        {
+          "t": 16,
+          "n": 2,
+          "conFamilia": 1,
+          "conUno": 1
+        },
+        {
+          "t": 17,
+          "n": 2,
+          "conFamilia": 1,
+          "conUno": 1
+        }
+      ],
+      "porFamilia": {
+        "HPQ": [
+          {
+            "t": 16,
+            "n": 3,
+            "conFamilia": 0,
+            "conUno": 0
+          },
+          {
+            "t": 17,
+            "n": 4,
+            "conFamilia": 1,
+            "conUno": 1
+          }
+        ],
+        "I": [
+          {
+            "t": 16,
+            "n": 0,
+            "conFamilia": 0,
+            "conUno": 0
+          },
+          {
+            "t": 17,
+            "n": 0,
+            "conFamilia": 0,
+            "conUno": 0
+          }
+        ],
+        "S": [
+          {
+            "t": 16,
+            "n": 2,
+            "conFamilia": 1,
+            "conUno": 1
+          },
+          {
+            "t": 17,
+            "n": 2,
+            "conFamilia": 1,
+            "conUno": 1
+          }
+        ]
+      },
+      "filas": [
+        {
+          "l": "Pr7",
+          "i": 35,
+          "t": 16,
+          "familia": "HPQ",
+          "ventana": [
+            "077",
+            "206.090",
+            "016",
+            "070",
+            "407"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Pv8",
+          "i": 21,
+          "t": 16,
+          "familia": "HPQ",
+          "ventana": [
+            "381",
+            "053",
+            "016",
+            "260.060",
+            "450"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Pv10",
+          "i": 44,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "011.010",
+            "356.076",
+            "017",
+            "019",
+            "001.010"
+          ],
+          "ok": true,
+          "H": true,
+          "uno": true
+        },
+        {
+          "l": "Pv10",
+          "i": 54,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "011.010",
+            "048",
+            "017",
+            "011.010",
+            "000"
+          ],
+          "ok": false,
+          "H": null,
+          "uno": null
+        },
+        {
+          "l": "Hr8",
+          "i": 16,
+          "t": 16,
+          "familia": "HPQ",
+          "ventana": [
+            "077",
+            "214.090",
+            "016",
+            "070",
+            "607.062"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Hv6",
+          "i": 40,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "200.053",
+            "200.053",
+            "017",
+            "365",
+            "060"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Hv9",
+          "i": 36,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "301",
+            "048",
+            "017",
+            "048",
+            "019"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Hv12",
+          "i": 20,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "000",
+            "000",
+            "017",
+            "073.064",
+            "017.009"
+          ],
+          "ok": false,
+          "H": null,
+          "uno": null
+        },
+        {
+          "l": "Hv12",
+          "i": 22,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "017",
+            "073.064",
+            "017.009",
+            "670",
+            "053"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Sa3",
+          "i": 15,
+          "t": 16,
+          "familia": "S",
+          "ventana": [
+            "400",
+            "522",
+            "016",
+            "070",
+            "046"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Sa4",
+          "i": 20,
+          "t": 17,
+          "familia": "S",
+          "ventana": [
+            "522",
+            "590",
+            "017",
+            "070",
+            "017"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Sa4",
+          "i": 22,
+          "t": 17,
+          "familia": "S",
+          "ventana": [
+            "017",
+            "070",
+            "017",
+            "001",
+            "510"
+          ],
+          "ok": true,
+          "H": true,
+          "uno": true
+        },
+        {
+          "l": "Sa4",
+          "i": 31,
+          "t": 16,
+          "familia": "S",
+          "ventana": [
+            "062.001.062",
+            "100.062",
+            "016.062",
+            "202",
+            "001"
+          ],
+          "ok": true,
+          "H": true,
+          "uno": true
+        },
+        {
+          "l": "Ia02",
+          "i": 2,
+          "t": 17,
+          "familia": "I",
+          "ventana": [
+            "_",
+            "000.076",
+            "017",
+            "076",
+            "073.064.076"
+          ],
+          "ok": false,
+          "H": null,
+          "uno": null
+        },
+        {
+          "l": "Ia14",
+          "i": 35,
+          "t": 17,
+          "familia": "I",
+          "ventana": [
+            "700.490",
+            "000.000",
+            "017",
+            "600",
+            "071.076"
+          ],
+          "ok": false,
+          "H": null,
+          "uno": null
+        }
+      ]
+    },
+    {
+      "total": [
+        {
+          "t": 16,
+          "n": 5,
+          "conFamilia": 1,
+          "conUno": 1
+        },
+        {
+          "t": 17,
+          "n": 9,
+          "conFamilia": 3,
+          "conUno": 2
+        }
+      ],
+      "sinHPQ": [
+        {
+          "t": 16,
+          "n": 2,
+          "conFamilia": 1,
+          "conUno": 1
+        },
+        {
+          "t": 17,
+          "n": 3,
+          "conFamilia": 1,
+          "conUno": 1
+        }
+      ],
+      "porFamilia": {
+        "HPQ": [
+          {
+            "t": 16,
+            "n": 3,
+            "conFamilia": 0,
+            "conUno": 0
+          },
+          {
+            "t": 17,
+            "n": 6,
+            "conFamilia": 2,
+            "conUno": 1
+          }
+        ],
+        "I": [
+          {
+            "t": 16,
+            "n": 0,
+            "conFamilia": 0,
+            "conUno": 0
+          },
+          {
+            "t": 17,
+            "n": 1,
+            "conFamilia": 0,
+            "conUno": 0
+          }
+        ],
+        "S": [
+          {
+            "t": 16,
+            "n": 2,
+            "conFamilia": 1,
+            "conUno": 1
+          },
+          {
+            "t": 17,
+            "n": 2,
+            "conFamilia": 1,
+            "conUno": 1
+          }
+        ]
+      },
+      "filas": [
+        {
+          "l": "Ia10",
+          "i": 2,
+          "t": 17,
+          "familia": "I",
+          "ventana": [
+            "_",
+            "000.076",
+            "017",
+            "076",
+            "073.064.076"
+          ],
+          "ok": false,
+          "H": null,
+          "uno": null
+        },
+        {
+          "l": "Ia12",
+          "i": 34,
+          "t": 17,
+          "familia": "I",
+          "ventana": [
+            "700.490",
+            "076",
+            "017",
+            "600",
+            "071.076"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Ha8",
+          "i": 16,
+          "t": 16,
+          "familia": "HPQ",
+          "ventana": [
+            "077",
+            "214.090",
+            "016",
+            "070",
+            "607.062"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Hb6",
+          "i": 41,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "200.053",
+            "200.053",
+            "017",
+            "365",
+            "060"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Hb9",
+          "i": 36,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "301",
+            "048",
+            "017",
+            "048",
+            "019"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Hb12",
+          "i": 18,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "020.003",
+            "020.003",
+            "017",
+            "073.064",
+            "017.009"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Hb12",
+          "i": 20,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "017",
+            "073.064",
+            "017.009",
+            "670",
+            "053"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Pa7",
+          "i": 35,
+          "t": 16,
+          "familia": "HPQ",
+          "ventana": [
+            "077",
+            "206.090",
+            "016",
+            "070",
+            "407.021"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Pb8",
+          "i": 21,
+          "t": 16,
+          "familia": "HPQ",
+          "ventana": [
+            "381",
+            "053",
+            "016",
+            "260.060",
+            "450"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Pb10",
+          "i": 44,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "011.010",
+            "356.076",
+            "017",
+            "019",
+            "001.010"
+          ],
+          "ok": true,
+          "H": true,
+          "uno": true
+        },
+        {
+          "l": "Pb10",
+          "i": 54,
+          "t": 17,
+          "familia": "HPQ",
+          "ventana": [
+            "011.010",
+            "048",
+            "017",
+            "011.010",
+            "230"
+          ],
+          "ok": true,
+          "H": true,
+          "uno": false
+        },
+        {
+          "l": "Sb4",
+          "i": 15,
+          "t": 16,
+          "familia": "S",
+          "ventana": [
+            "400",
+            "522",
+            "016",
+            "070",
+            "046"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Sb5",
+          "i": 19,
+          "t": 17,
+          "familia": "S",
+          "ventana": [
+            "522",
+            "590",
+            "017",
+            "070",
+            "017"
+          ],
+          "ok": true,
+          "H": false,
+          "uno": false
+        },
+        {
+          "l": "Sb5",
+          "i": 21,
+          "t": 17,
+          "familia": "S",
+          "ventana": [
+            "017",
+            "070",
+            "017",
+            "001",
+            "510.039"
+          ],
+          "ok": true,
+          "H": true,
+          "uno": true
+        },
+        {
+          "l": "Sb5",
+          "i": 29,
+          "t": 16,
+          "familia": "S",
+          "ventana": [
+            "062.001.062",
+            "100.062",
+            "016.062",
+            "202.015",
+            "001"
+          ],
+          "ok": true,
+          "H": true,
+          "uno": true
+        }
+      ]
+    }
+  ]
+}
