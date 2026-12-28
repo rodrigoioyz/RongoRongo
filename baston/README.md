@@ -88,6 +88,28 @@ Para usar [la tabla](cortesBreves.tsv), los campos se cuentan desde uno por lín
 
 En el orden habitual de las cláusulas transitivas de [la muestra histórica](nacimientos.md), un predicado inicial seguido por dos argumentos es viable. Un comienzo de lista o una fórmula con partes omitidas también producen una secuencia así. Escribir X.076 – Y – Z expresa el análisis gráfico. **No se ha identificado una traducción única.** La prueba más discriminante sería un paralelo que conserve X, Y y la identidad de Z al variar la cantidad de copias, con una señal independiente de número o de repetición verbal. Los cambios de agrupación entre ediciones y las dos copias del mismo pasaje en matrices diferentes no reúnen esas condiciones.
 
+## Verbo, nacido y nombre propio
+
+**B123–B145 · 27 de diciembre de 2026** · [Gramática independiente](ordenIntransitivo.md) · [071 en tres posiciones](tresPuestos.md) · [Corrección de Aa2](anclasAa2.md) · [Verificador](verificarPapeles.js)
+
+**¿Qué puesto contiene el verbo y en cuál se nombra el resultado?** Para una sola cláusula que expresara un nacimiento y un complemento, la primera hipótesis que se debe contrastar es **X.076 como predicado, Y como el nacido y Z como un complemento**. Esta preferencia es condicional. No se identificó el verbo de la inscripción ni se estableció que los tríos registren nacimientos. Tampoco se puede atribuir la raíz verbal a X o a 076 por separado.
+
+### Tres análisis que producen el mismo orden visible
+
+| Supuesto lingüístico | Posible predicado | Posible nacido | Condición que falta verificar |
+|---|---|---|---|
+| Nacimiento con sujeto y un complemento posterior | X.076 | Y | Que Z funcione como complemento. |
+| Expresión introductoria seguida de verbo y sujeto | Y | Z | Que X.076 sea una introducción separable. |
+| Dos predicaciones, una de ellas abreviada | Primera relación en el inicio, segunda sin localizar | Z en una fórmula de creación, o el mismo individuo que Y en una de nombramiento | Una señal independiente de la segunda relación. |
+
+**La preferencia de orden solo discrimina parte de las alternativas.** En las tablas de Kieviet se deduce que, de 703 sujetos expresos de intransitivas antiguas, entre 654 y 693 van después del verbo. Es un límite para cláusulas habladas de esa muestra. Si se conserva el orden, tres parejas de puestos admiten verbo antes del sujeto. La preferencia del sujeto por preceder a un complemento oblicuo solo favorece Y una vez que se reconoce la función del tercer puesto. El [análisis de los ejemplos de nacimiento y nombramiento](ordenIntransitivo.md) documenta que mencionar al nacido y darle un nombre pueden ser dos predicaciones.
+
+**Prueba gráfica sin el recitado.** Se conservan en ambas matrices **090.076 – 071**, **090.076 – 071 – 600** y **090.076 – 001V – 071** por sus códigos numéricos. El mismo 071 puede estar solo tras el inicio, ocupar Y u ocupar Z. La serie paralela de 070 pierde en D2 la unidad del inicio breve. Las [dos coincidencias con una entrada acortada](omitirY.md) no destacan frente a los desplazamientos de línea. En 115 transiciones de tríos, Z pasa a X tres veces y X a Z dos. Tampoco se recuperó la [alternancia histórica de repeticiones en tres versos](versosSeguidos.md).
+
+**Control con voz.** Ninguno de los 190 inicios distintos X.076 – Y de los 218 tríos reaparece en las 83 líneas recitadas, ni al admitir una nueva agrupación de componentes. En Aa2 los signos vecinos favorecen situar un 076 suelto frente a *kua tuu*. En las otras cinco apariciones completas, la única línea con 076 lo coloca lejos del segmento. La hipótesis verbal sigue abierta. No se ha validado una lectura común para la terminación de I.
+
+**Qué separaría las hipótesis.** Un paralelo externo con el mismo inicio, un predicado identificado por otra vía y una expresión cuya función de sujeto o de complemento se conserve al cambiar de posición. Para el modelo de dos predicaciones sería decisivo atestiguar el segundo enlace en una variante más explícita. Un recuento adicional de voces cercanas a un signo solo, sin recuperar la construcción, no resolvería esa identificación.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -254,8 +276,33 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B120 · Fuera de G](transferirGv7.md) | El esquema no tiene otra aparición con los códigos fijados. |
 | [B121 · Fotografía retocada](fotoGv7.md) | Las figuras 730 están separadas por dos figuras diferentes. |
 | [B122 · Síntesis y verificación](#gramática-nacimiento-y-duplicación) | Doce cálculos, comprobaciones entre tablas y control de la fuente gráfica. |
+| [B123 · Criterios de independencia](planPapeles.md) | Separar posición verbal, participante y resultado. |
+| [B124 · Segmentos orales](marcosVoz.md) | 4.224 segmentos y asignación única por centros. |
+| [B125 · Tablilla reservada](calibrarVoz.md) | La comparación principal da 55,6 % y 48,9 % en D1 y D2. |
+| [B126 · Cobertura de posiciones](coberturaPapeles.md) | Tres tríos comparables al quitar 076, ninguno con la forma íntegra. [Extensión](planPuenteVoz.md). |
+| [B127 · Puente con el recitado](puenteVoz.md) | Falta el inicio X.076 – Y completo. |
+| [B128 · Sucesión](sucesion.md) | Dos controles históricos y 115 transiciones de I. |
+| [B129 · Alternativas de segmentación](planCorteAlterno.md) | Mover el inicio y controlar dos finales en otras piezas. |
+| [B130 · Corte antes de 076](corteAlterno.md) | Sin cadena entre las 73 transiciones principales. |
+| [B131 · Finales de dos grupos](finalesVoz.md) | 430 – 002 conserva la alineación, pero cambian las palabras. |
+| [B132 · Predicción por identidades](planTresNombres.md) | Fijar las tres bases y el orden de las repeticiones del canto. |
+| [B133 · Movilidad](movilidad.md) | Cuatro tríos con ambas parejas atestiguadas por separado. |
+| [B134 · Versos consecutivos](versosSeguidos.md) | I12 no supera el control de identidades diferentes. |
+| [B135 · Criterios para Aa2](planAa2.md) | Dos anclas y una repetición. |
+| [B136 · Alineación de Aa2](anclasAa2.md) | G39 frente a W41 al alinear los vecinos. |
+| [B137 · Fuera de Aa2](transferirAa2.md) | Cuatro de cinco segmentos completos en líneas sin 076. |
+| [B138 · Después de la expresión](despuesTuu.md) | Seis segmentos cotejados con Barthel. |
+| [B139 · Prueba de nombre](planHauResultado.md) | Separar el contraste léxico de la posición del sujeto. |
+| [B140 · 002 frente a 005](competenciaHau.md) | 005 gana en otras líneas y aparece en los tres puestos de I. |
+| [B141 · Restricción intransitiva](ordenIntransitivo.md) | El verbo precede al sujeto en al menos 654 de 703 casos antiguos. |
+| [B142 · Designación y nombre](planOmitirY.md) | Buscar formas breves que conserven el extremo. |
+| [B143 · Omitir Y](omitirY.md) | Dos casos tras 090.076 y control exacto por línea. |
+| [B144 · Los tres puestos](tresPuestos.md) | Contraste de 071 y 070 en doce entradas. |
+| [B145 · Síntesis y verificación](#verbo-nacido-y-nombre-propio) | Dieciséis cálculos reproducibles y controles cruzados. |
 
 ## Comprobación y evidencia pendiente
+
+Para B123–B145 ejecutar `node baston/verificarPapeles.js I.csv` desde la raíz con Node.js 20 o posterior y [el CSV de la versión fijada](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). El [verificador](verificarPapeles.js) recalcula los dieciséis resultados, comprueba las huellas de las entradas y las relaciones entre tablas. Los textos históricos, las identificaciones manuales y el cotejo con los facsímiles se auditan en los enlaces de cada estudio.
 
 Para B105–B122, desde la raíz con Node.js 20 o posterior, ejecutar `node baston/verificarGramatica.js I.csv` con el mismo [CSV de De Souza](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). El [verificador](verificarGramatica.js) compara los doce resultados guardados, contrasta los totales que comparten, comprueba la huella de la imagen fuente y las dimensiones del recorte. Se verificó con Node.js 24.14.0. Las lecturas del impreso, las anotaciones de las fuentes lingüísticas y la inspección de los contornos siguen siendo manuales.
 

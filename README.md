@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B122](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B145](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Verbo, nacido y nombre propio en el Bastón](baston/README.md#verbo-nacido-y-nombre-propio) · [Orden en rapanui antiguo](baston/ordenIntransitivo.md) · [071 solo, en Y y en Z](baston/tresPuestos.md) · [Revisión de Aa2](baston/anclasAa2.md)
 
 [Gramática del Bastón y duplicaciones](baston/README.md#gramática-nacimiento-y-duplicación) · [Nacimientos en rapanui](baston/dosNacidos.md) · [Marquesano y māori](baston/comparacionPolinesica.md) · [076 entre dos barras](baston/entreBarras.md) · [Gv7 en la foto](baston/fotoGv7.md) y [prueba fuera de G](baston/transferirGv7.md)
 
