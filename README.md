@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B287](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B319](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[013, 001V y 087 ante la filiación materna y paterna](baston/README.md#los-tres-centros-y-la-filiación) · [El contraste de I3](baston/dosProgenitores.md) · [Henua en Keiti y los recitados](baston/margenHenua.md) · [Qué queda al retirar los tres pares](baston/reglaCompleta.md)
 
 [Referentes y parentesco · 021, 087, 088 y 078](baston/README.md#referentes-y-parentesco-en-el-bastón) · [Los tres finales compartidos](baston/extremos090.md) · [Dos fotos de detalle de Keiti](baston/detalle088.md) · [Posesión en rapanui](baston/reciprocos.md)
 

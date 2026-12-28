@@ -233,6 +233,26 @@ La [transcripción en línea de I6](https://kohaumotu.org/rongorongo_org/i/i006.
 
 El contraste más útil para una futura verificación material es el de I6 #51–56 e I13 #46–50, incluyendo ambos extremos. Si se pierde el círculo de I6 ya no queda un par que satisfaga simultáneamente la conservación de grupos en D1 y D2 y el límite inmediato de ambos terceros. Si se conserva, un solo par todavía admite varias lecturas. Una nueva lectura necesita identificar a una de las personas o relaciones mediante una fuente distinta de la forma que intenta explicar.
 
+## Los tres centros y la filiación
+
+**28 de diciembre de 2026 · B288–B319** · [Preguntas iniciales](planDosLados.md) · [Inventario](formasTresCentros.md) · [Comprobación](verificarDosLados.js)
+
+**No se puede identificar una rama materna y otra paterna.** En [I3](dosProgenitores.md) el mismo comienzo sin círculo, 090.076, precede a V13 y a 87 en dos entradas cerradas por barra. Eso impide asignar a esos centros sexos opuestos si 090 siempre identifica al mismo progenitor. En el [texto de Métraux](dosLadosRapanui.md) una misma hija se vincula con la madre y el padre mediante dos modificadores de *matua*. No se han identificado esos modificadores en la inscripción.
+
+| Grafía del inventario | Qué la distingue en el Bastón | Qué se puede contrastar con Metoro |
+|---|---|---|
+| 013 | Los cinco sueltos seguros siguen a 090.076. Barthel imprime cuatro V13 y un 13. | Tres V13 próximos a *henua*. El 13 sin V de I13 antes de 755 carece de paralelo oral simple seguro. |
+| 001V | Seis usos centrales, tres tras otras bases. También entra en 001V.076. | Los cuatro V1 sueltos con voz quedan a un segmento o menos de *henua* en las dos ediciones. |
+| 087 | Tres de sus cinco usos centrales siguen a 021:090.076. En I3 sigue a 090.076. | Los tres 087 numéricos de Tahua se imprimen como 88. La transferencia al 87 del Bastón queda abierta. |
+
+**Si cada forma fuera un nombre estable**, ninguna de las [16 reglas de sexo por centro](costeNombres.md) se sostiene. Permitir homónimos exige como mínimo una persona adicional con el progenitor a la izquierda y siete a la derecha en las trece ventanas sin 076 autónomo final. Es una asimetría del modelo. No prueba que las entradas sean genealogías.
+
+**Si también cuenta 021**, las [256 reglas para la construcción completa](reglaCompleta.md) dejan una sola división en las cinco combinaciones observadas. Se puede intercambiar madre y padre sin cambiar nada. Al retirar los casos con 291, 224 y 755 ninguna otra pareja exige lados diferentes. Retirando solo la pareja de 755, las restantes tampoco permiten predecir el lado del único 13 sin V.
+
+**La pista léxica que se conserva** es la [asociación con *henua*](henuaTresCentros.md) ya propuesta en la bibliografía para varios signos. En [Ev6, fotografía y dos repeticiones](margenHenua.md), se recupera una frase completa alrededor de V13. El [contraste con *matua*, *poki*, *tamaiti* y *hanau*](henuaFamilia.md) no permite escoger una acepción de parentesco. [Otras piezas](otrosMarcos.md) muestran fórmulas con 001V y 013 fuera de 090.076.
+
+Para avanzar haría falta identificar al menos a un adulto por una referencia externa, o hallar un nuevo par con los mismos centro y tercer grupo donde solo varíe 021. Esto último aislaría el efecto gráfico del círculo y dejaría aún por establecer el sexo.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -564,8 +584,21 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B285 · Mamari](detalle088.md) | Comparar los dos candidatos de la voz fuera de Keiti. |
 | [B286 · I6 revisado](#b286--revisión-de-i6-y-el-único-par-que-supera-los-dos-filtros) | Separar la presencia de 021 y su agrupación. |
 | [B287 · Síntesis](#referentes-y-parentesco-en-el-bastón) | [Verificación conjunta de ocho análisis](verificarParentesco.js). |
+| [B288 · Dos lados](planDosLados.md) | Distinguir el contraste del centro, el círculo y el sentido de la filiación. |
+| [B289–B291 · Distribución](formasTresCentros.md) | 013, 001V y 087 en todas sus posiciones y control por línea. |
+| [B292–B295 · Progenitores](dosProgenitores.md) | Ocho reglas por sentido, contraejemplo de I3 y sensibilidad a las identidades. |
+| [B296–B298 · Lengua](dosLadosRapanui.md) | La misma hija y sus padres, el manuscrito E y los términos de las dos ramas. |
+| [B299–B302 · Henua](henuaTresCentros.md) | Separar V1 de 1 y contrastar siete líneas con otras 47 o 48. |
+| [B303–B306 · Keiti](margenHenua.md) | Fotografías de Ev4 y Ev6, doble repetición y controles de Br5, Cb2 y Bv3. |
+| [B307–B309 · Homónimos](costeNombres.md) | Separar V13 y 13. Calcular cuántas identidades adicionales exige cada sentido. |
+| [B310–B312 · S, H, P y Q](otrosMarcos.md) | Orden de 280 y 306 y comparación de las filas entre 554 y 200. |
+| [B313–B315 · Vocabulario](henuaFamilia.md) | Tierra, útero y placenta. Control con cuatro palabras del recitado. |
+| [B316–B318 · Construcción completa](reglaCompleta.md) | 256 reglas y retirada por parejas. El caso de 755 queda sin predicción. |
+| [B319 · Balance](#los-tres-centros-y-la-filiación) | [Comprobación cruzada de los ocho análisis](verificarDosLados.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B288–B319 ejecutar `node baston/verificarDosLados.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Con Node.js 24.14.0 se comprobaron los ocho JSON y los controles cruzados. Las variantes recuperadas del impreso, el léxico y las [fotografías de Keiti](margenHenua.md) requieren además cotejo documental. Las referencias de cada estudio distinguen esas decisiones de los recuentos.
 
 Para B261–B287 ejecutar `node baston/verificarParentesco.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Con Node.js 24.14.0 se comprobaron ocho resultados y sus correspondencias. La lectura de las fuentes históricas, la transcripción de las listas genealógicas y la inspección de la fotografía se documentan aparte. [Créditos y coordenadas de los dos recortes](detalle088.md).
 
