@@ -1,6 +1,6 @@
 # Aa2 cambia de alineación al fijar los signos vecinos
 
-**B136 · 27 de diciembre de 2026** · [Reglas B135](planAa2.md) · [Cálculo](anclasAa2.js) · [Datos](anclasAa2.json) · [Recitado en Barthel, p. 198](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=23)
+**B136 · 27 de diciembre de 2026** · [Reglas B135](planAa2.md) · [Cálculo](anclasAa2.js) · [Datos](anclasAa2.json) · [Recitado en Barthel, p. 186, margen 198](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=18)
 
 En las dos matrices hay 87 grupos G y 90 segmentos W. La comparación por centros deja W un puesto por delante de G en este tramo. La repetición de 090, con un grupo interpuesto, solo tiene una pareja oral admisible en el margen previsto. También hay una sola pareja a la distancia precisa para las asociaciones 070 con *vai* y 007 con *rei*. Ambos criterios dan **W = G + 2**. Ninguno emplea las palabras de W40 o W41 como criterio de selección. Los criterios exploran el mismo pasaje ya visto y no son dos observaciones independientes.
 

@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B160](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B182](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[090 y la voz de Metoro](baston/README.md#090-y-la-voz-de-metoro) · [Los cinco lugares de hakaua](baston/dosHakaua.md) · [Hanau y ariki](baston/separarHanau.md) · [Las dos oportunidades de comprobar 076](baston/oportunidad076.md)
 
 [¿Y y Z designan al mismo individuo? ¿Dónde se expresa el nacimiento?](baston/README.md#identidad-y-nacimiento) · [Relatos rapanui](baston/dosRelatos.md) · [Aves, pez y sol en I12](baston/avesYSol.md) · [Cotejo de las uniones](baston/cortesIdentidad.md)
 

@@ -126,6 +126,23 @@ En el orden habitual de las cláusulas transitivas de [la muestra histórica](na
 
 **Qué falta para decidir.** Se necesita una lectura localizada en otra fuente que permita reconocer a un individuo con una sola designación y con dos, o distinguir a ambos participantes por lo que ocurre después. Para el verbo hace falta conservar a esos participantes en dos acciones independientemente identificadas, como ocurre en los relatos con el parto y el tratamiento del cordón. Sigue abierta la posibilidad de una expresión nominal de filiación sin verbo escrito.
 
+## 090 y la voz de Metoro
+
+**Una corrección sobre Y y Z.** En los [218 tríos estrictos](puestosNoventa.md), 090.076 abre 30 entradas. El 090 simple ocupa doce veces Z y ninguna Y. En las 168 entradas cotejadas hasta el inicio siguiente quedan 23, siete y cero respectivamente. La excepción de I8 lleva [090f](calcoNoventa.md). La pareja de 090 de I9 sigue a un grupo acabado en 075. Que un modelo permita usar un signo de dos maneras no implica que ese signo se haya observado en ambos puestos. [El desequilibrio cambia si se reúnen las variantes](asimetriaNoventa.md).
+
+Las [84 barras legibles](bordesNoventa.md) permiten comprobar el corte por separado. En catorce de ellas hay 090.076 inmediatamente después y en ninguna inmediatamente antes. El compuesto es un buen indicador de inicio en esos casos. La distribución deja abierta la posibilidad de que Y y Z sean dos designaciones de un individuo o aludan a personas distintas.
+
+**El control independiente.** El [relato rapanui de Nga-ara](tresAcciones.md) distingue unión, gestación y parto. Permite seguir a un niño hasta una ceremonia antes de que se mencione otro nacimiento. La palabra para niño se repite tanto al mantener como al cambiar la referencia. [Ninguna de 61 ventanas](retornoAccion.md) reproduce la pauta completa del relato con las seis asignaciones ensayadas. Es un límite de ese modelo. No excluye una genealogía abreviada.
+
+| Pregunta | Resultado |
+|---|---|
+| ¿Qué pronuncia Metoro cerca de 090? | Los vecinos sitúan cuatro de cinco [menciones de *hakaua*](dosHakaua.md) ante 090. Dos son el mismo retorno de Aa2. En Bv3 queda 095. En [Mamari](distinguirUa.md) *te ua* queda frente a 053. No hay otro informante. |
+| ¿Se localiza *hanau* en 090? | En Aa8 los [dos límites de la parte media](centroAa8.md) separan W50 de 090.061. [El 090 simple](vecinosHanau.md) se sitúa en W92 con la división de las matrices. W96 contiene la segunda mención. El impreso marca ambos 90 con duda. |
+| ¿Y en 522? | W50 también incluye *ariki*. [Fuera de Aa8](separarHanau.md) el único acierto de *hanau* sin *ariki* en el mismo segmento comparte el signo con la mención siguiente de *ariki*. [Bv8 y Bv9](paraleloBv9.md) no resuelven esa competencia. |
+| ¿Y en X.076? | Solo [Bv5 y Er8](oportunidad076.md) permiten el contraste directo en una misma línea fuera de Aa8. No hay coincidencias próximas. Con margen de un grupo, el cero ocurre en el 77,7 % y el 84,3 % de los giros de referencia. El contraste tiene pocas oportunidades. |
+
+**Qué permitiría decidir.** Se necesita un testimonio que sitúe una acción identificable respecto del compuesto y muestre qué sucede con los participantes. Para 090 importa distinguir la figura con y sin f en un pasaje que conserve los mismos vecinos. Las ediciones de la voz de Metoro proceden del mismo informante.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -330,8 +347,32 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B158 · Funciones variables](clasesFlexibles.md) | Mínimo de tipos que pueden cambiar de clase. |
 | [B159 · Control de frecuencia](controlFlexibles.md) | Cálculo independiente de los mínimos y de los signos imprescindibles. |
 | [B160 · Síntesis](#identidad-y-nacimiento) | Diez cálculos, doce detalles y [comprobación conjunta](verificarIdentidad.js). |
+| [B161 · Plan de 090](planNoventa.md) | Alcance de la corrección y pruebas reservadas. |
+| [B162 · Puestos](puestosNoventa.md) | 090, 090f y los tríos de I8 e I9. |
+| [B163 · Asimetría](asimetriaNoventa.md) | Inversiones por línea y control del inventario. |
+| [B164 · Calcos](calcoNoventa.md) | Comparación de los bordes de las figuras. |
+| [B165 · Barras](bordesNoventa.md) | Límites sin cortar primero por 076. |
+| [B166 · Fotografías](fotosNoventa.md) | Gv3, T5 y cotejo de doce finales del Bastón en el impreso. |
+| [B167 · Tres acciones](tresAcciones.md) | Unión, embarazo, parto y cambio de referente en Nga-ara. |
+| [B168 · Episodio](retornoAccion.md) | Seis órdenes en 61 ventanas de tres entradas. |
+| [B169 · Regreso con 070](retornoSetenta.md) | La predicción falla en los pasajes sin material compartido. |
+| [B170 · Trazos](trazosNoventa.md) | Inventario de 090 y 090f independientes en I. |
+| [B171 · Ab5](puenteNoventa.md) | Una tercera mención de *ihe hakaua* por los grupos anteriores. |
+| [B172 · Mamari y Aruku Kurenga](dosHakaua.md) | Cuatro asignaciones a 090 y una a 095. |
+| [B173 · Otros contextos](contextosNoventa.md) | Contraste retirando las cinco líneas de origen. |
+| [B174 · Dos voces](distinguirUa.md) | *Hakaua* y *ua* en Cb4 y la nota de Er4. |
+| [B175 · Final de Aa8](vecinosHanau.md) | *Akau ua* y *hanau* bajo dos divisiones del texto. |
+| [B176 · Límites](planCentroAa8.md) | Condiciones para el interior de Aa8 y la muestra externa. |
+| [B177 · Centro de Aa8](centroAa8.md) | 138 repartos y la posición de 090.061. |
+| [B178 · Dos palabras](separarHanau.md) | Distinguir *hanau* y *ariki* sin que una figura cuente dos veces. |
+| [B179 · Oportunidades](oportunidad076.md) | Giros por línea y límites en Bv5 y Er8. |
+| [B180 · Frase repetida](bordesBv8.md) | Bordes de Bv8 y comparación de Bv5 con Aa8. |
+| [B181 · Paralelo parcial](paraleloBv9.md) | La cuarta referencia de Bv8 no se conserva en Bv9. |
+| [B182 · Síntesis](#090-y-la-voz-de-metoro) | [Verificación conjunta](verificarNoventa.js) y corrección de la página de Aa2 en B136. |
 
 ## Comprobación y evidencia pendiente
+
+Para B161–B182 ejecutar `node baston/verificarNoventa.js I.csv Barthel_I.png` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [Barthel_I.png](https://upload.wikimedia.org/wikipedia/commons/5/54/Barthel_I.png). Con Node.js 24.14.0 se verificaron 16 salidas, ocho recortes y la coherencia entre las tablas. Los otros tres recortes se comprobaron píxel a píxel con [el programa de B166](fotosNoventa.ps1) y [sus fuentes e instrucciones](fotosNoventa.md). La lectura de los impresos, las letras de variante y la interpretación lingüística se cotejaron manualmente.
 
 Para B146–B160 ejecutar `node baston/verificarIdentidad.js I.csv Barthel_I.png` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [Barthel_I.png](https://upload.wikimedia.org/wikipedia/commons/5/54/Barthel_I.png). En la comprobación con Node.js 24.14.0 se verificaron diez salidas completas, los doce PNG y las relaciones entre resultados. La comparación de PNG es byte a byte y puede depender de la versión de compresión. El cotejo de los relatos y la inspección de los trazos son manuales.
 
