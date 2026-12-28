@@ -1,6 +1,6 @@
 # Bastón de Santiago y tablilla de Honolulu B.3629
 
-**27 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
+**28 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -142,6 +142,26 @@ Las [84 barras legibles](bordesNoventa.md) permiten comprobar el corte por separ
 | ¿Y en X.076? | Solo [Bv5 y Er8](oportunidad076.md) permiten el contraste directo en una misma línea fuera de Aa8. No hay coincidencias próximas. Con margen de un grupo, el cero ocurre en el 77,7 % y el 84,3 % de los giros de referencia. El contraste tiene pocas oportunidades. |
 
 **Qué permitiría decidir.** Se necesita un testimonio que sitúe una acción identificable respecto del compuesto y muestre qué sucede con los participantes. Para 090 importa distinguir la figura con y sin f en un pasaje que conserve los mismos vecinos. Las ediciones de la voz de Metoro proceden del mismo informante.
+
+## Hakaua, makere y las variantes de 090
+
+**28 de diciembre de 2026 · B183–B209.** En la séptima línea del verso de Keiti se puede situar *te makere* frente a 090f entre dos 092 **sin dar al buscador una lista de nombres**. En las 83 líneas se buscaron segmentos completos repetidos al menos cuatro veces. En Ev7 solo *te takaure* cumple esa condición. De los tres grupos gráficos candidatos, solo 092 reproduce sus cuatro posiciones con un desfase acumulado máximo de un puesto. [Cálculo y controles](copiasEv7.md) · [Posición en la fotografía](cotejoFlancos.md) · [Visor para descargar](cotejoFlancos.html).
+
+| En la dirección del recitado de Keiti | G9 | G10 | G11 |
+|---|---|---|---|
+| Transcripción | 092 | **090f** | 092 |
+| Segmento si se conserva el espaciado de D2 | W10 · *te takaure* | **W11 · *te makere*** | W12 · *kua rere te veveke* |
+
+En D1, si se deja un segmento sin pareja en el primer intervalo, diez de once repartos dan W11 y uno da W12. La diferencia de longitud se explica por la separación editorial de 244 y 003 varios grupos después. Hay más alternativas si se permiten pérdidas en ambos lados. La [lista histórica y los antecedentes](vozFlancos.md) ya asocian *makere* con estos números. La contribución de este análisis es localizar el puesto y explicitar de qué decisiones depende. No añade otra voz a la de Metoro.
+
+| Pregunta | Resultado y límite |
+|---|---|
+| ¿Qué significa *hakaua*? | [Ua Pou](marquesasHakaua.md) ofrece una expresión de repetición con restricciones incompatibles con *te hakaua* en esa variedad. La propuesta de [hacer llover](lluviaHakaua.md) de Barthel se refiere a otras grafías. Falta una glosa rapanui independiente. |
+| ¿Se pueden reunir 090, 090f y 095? | Los cuatro emparejamientos de *hakaua* con 090 se reparten entre 090j y 090 sin letra. El quinto mantiene 095 en Bv3. [El contexto inmediato](vecinosHakaua.md) no permite generalizar y [los controles de Bv6](dosParesB.md) impiden leer siempre *makere* en 092f. |
+| ¿Qué hace 095x? | En Br9 y Bv3 se sitúa junto a *nuku* en un pasaje repetido. En [Br2](controlBr2.md) falla la proyección desde la luna y la referencia alternativa de la mano solo permite *nuku* en el primero de dos puestos. El segundo no demuestra una lectura de nacimiento. |
+| ¿Hay dos intercambios entre H, P y Q? | [La línea 5](continuacionHPQ.md) conserva un paralelo aunque se oculte el grupo disputado. En [la línea 6](dosMarcosHPQ.md) las fuentes difieren en cómo dividir la figura de H. Los [calcos](cotejoFlancos.md) no resuelven la discrepancia. |
+
+**Para avanzar.** Una comprobación independiente debe separar lo que Metoro nombra al mirar una figura de lo que el escriba codificó. Interesa un segundo pasaje donde las mismas referencias sitúen un 090 con y sin f, o un testimonio rapanui de *hakaua* en una frase que permita distinguir su sentido. Los resultados de Keiti no autorizan a trasladar *makere* a los tríos del Bastón ni a interpretar 076 como nacimiento.
 
 ## El punto de partida
 
@@ -369,8 +389,37 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B180 · Frase repetida](bordesBv8.md) | Bordes de Bv8 y comparación de Bv5 con Aa8. |
 | [B181 · Paralelo parcial](paraleloBv9.md) | La cuarta referencia de Bv8 no se conserva en Bv9. |
 | [B182 · Síntesis](#090-y-la-voz-de-metoro) | [Verificación conjunta](verificarNoventa.js) y corrección de la página de Aa2 en B136. |
+| [B183 · Hipótesis](planHakaua.md) | Separar la etimología, las repeticiones y la predicción por objeto. |
+| [B184 · Ua Pou](marquesasHakaua.md) | La restricción sobre *te hakaua* y las formas documentadas en rapanui. |
+| [B185 · Lluvia](lluviaHakaua.md) | La propuesta de Barthel sobre 053 y su alcance. |
+| [B186 · Copia inmediata](repetirHakaua.md) | Ninguna de las cinco menciones obliga a duplicar el grupo. |
+| [B187 · Cuatro 095](cuatroBv3.md) | Solo tres de cuatro admiten *nuku* si se fijan las referencias. |
+| [B188 · Omisiones](saltosBv3.md) | Qué salto desplaza la mención de Bv3. |
+| [B189 · Fotografías](fotosHakaua.md) | Los contornos de Bv3 y Cb4. |
+| [B190 · Uniones](unionesHakaua.md) | Grupos que admiten 090 y 095 con los demás componentes fijos. |
+| [B191 · Línea 5 de HPQ](continuacionHPQ.md) | Localización sin conocer el número del centro. |
+| [B192 · Fuera de muestra](vecinosHakaua.md) | Al separar juntas H, P y Q el vecino derecho no recupera ningún 090 fuera de I. |
+| [B193 · Criterios](planFlancos.md) | Qué información recuperar de las letras de variante. |
+| [B194 · Letras en I](flancos.md) | El centro con f no exige esa letra en un vecino. |
+| [B195 · Grupos iguales](flancos.md) | Cinco de nueve 090 con f en el contraste principal. Cuatro pertenecen a HPQ. |
+| [B196 · Línea 6 de HPQ](dosMarcosHPQ.md) | Discrepancia de Hr6 y segundo marco en Hr10 y Qv1. |
+| [B197 · Dos apariciones](vozFlancos.md) | *Makere* en Ev7 y Br7 bajo referencias locales. |
+| [B198 · Nueve posiciones](vozFlancos.md) | Solo G10 completa la serie de Keiti con coste mínimo. |
+| [B199 · Dos soles](vozFlancos.md) | El 095f de Br7 se sitúa lejos de *makere*. |
+| [B200 · Duplicaciones](dosParesB.md) | 095f y 092f se repiten en Bv6 con distinta cobertura oral. |
+| [B201 · 095x](dosParesB.md) | La misma referencia predice *nuku* en Br9 y Bv3. |
+| [B202 · Excepciones](dosParesB.md) | Un 095 sin letra también admite *nuku*. Prueba reservada para Br2. |
+| [B203 · Predicción fallida](controlBr2.md) | La referencia de *marama* falla también con la mano. |
+| [B204 · Segundo marco](controlBr2.md) | El último *rima* separa los dos 095x de Br2. |
+| [B205 · Cotejo visual](cotejoFlancos.md) | Foto de Keiti y calcos de H, P y Q en el [visor](cotejoFlancos.html). |
+| [B206 · Criterios sin léxico](planCopiasEv7.md) | Buscar solo segmentos idénticos y medir las alternativas. |
+| [B207 · Cuatro repeticiones](copiasEv7.md) | *Te takaure* permite situar G10 sin utilizar *makere*. |
+| [B208 · Controles](copiasEv7.md) | Tres repeticiones, exclusiones, giros y 148 995 conjuntos de posiciones. |
+| [B209 · Síntesis](#hakaua-makere-y-las-variantes-de-090) | [Verificación conjunta de las doce salidas](verificarFlancos.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B183–B209 ejecutar `node baston/verificarFlancos.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Se reprodujeron las doce salidas numéricas con Node.js 24.14.0 y se comprobaron las condiciones principales en las dos matrices. El programa no coteja la gramática, las páginas impresas ni las imágenes. Para ellas véanse [las fotografías de B189](fotosHakaua.md) y [las coordenadas de B205](cotejoFlancos.md).
 
 Para B161–B182 ejecutar `node baston/verificarNoventa.js I.csv Barthel_I.png` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [Barthel_I.png](https://upload.wikimedia.org/wikipedia/commons/5/54/Barthel_I.png). Con Node.js 24.14.0 se verificaron 16 salidas, ocho recortes y la coherencia entre las tablas. Los otros tres recortes se comprobaron píxel a píxel con [el programa de B166](fotosNoventa.ps1) y [sus fuentes e instrucciones](fotosNoventa.md). La lectura de los impresos, las letras de variante y la interpretación lingüística se cotejaron manualmente.
 

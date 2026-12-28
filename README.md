@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B182](baston/README.md) · 27 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B209](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Hakaua, makere y las variantes de 090](baston/README.md#hakaua-makere-y-las-variantes-de-090) · [Cuatro repeticiones en Keiti](baston/copiasEv7.md) · [Fotografía y calcos](baston/cotejoFlancos.md) · [El control de Br2](baston/controlBr2.md)
 
 [090 y la voz de Metoro](baston/README.md#090-y-la-voz-de-metoro) · [Los cinco lugares de hakaua](baston/dosHakaua.md) · [Hanau y ariki](baston/separarHanau.md) · [Las dos oportunidades de comprobar 076](baston/oportunidad076.md)
 
