@@ -1,0 +1,19 @@
+# Dos maneras de cortar una entrada y dos controles de voz
+
+**B129 · 27 de diciembre de 2026** · [Sucesión](sucesion.md) · [Cobertura](puenteVoz.md) · [Prueba antigua de 076 y 200](../informes/Particula_076.html)
+
+## Corte antes de 076
+
+[Davletshin](https://journals.openedition.org/jso/pdf/6658) considera una función inicial de 076. [Horley, Davletshin y Wieczorek, pp. 396–397](https://www.academia.edu/43898597/How_Many_Scripts_Were_There_On_Easter_Island) discuten para la Pequeña de Santiago el problema de un signo de apertura físicamente unido al anterior. En Gv6 ya se conocía X – 076 – 200 – X y se buscó la misma secuencia en I. No volver a probar ese bigrama ni atribuirle una lectura. Aquí se examina el cambio de límites que supone asignar X a la entrada anterior en toda la muestra de tríos y permitir distintos títulos.
+
+Modelo de prueba. En una serie de tres tríos consecutivos i, j y k, escribir después del corte **076 – Yᵢ – Zᵢ – Xⱼ**. La interpretación nominal probaría Y como título, Z como individuo y el último X como ascendiente, sin concederle todavía esos valores. Si el padre reaparece en la siguiente posición de individuo, se requiere Xⱼ = Zⱼ. Si el orden histórico de E y H se conserva y el individuo reaparece como padre, se requiere Zᵢ = Xₖ. El primero mide una igualdad en el mismo grupo de tres antes de desplazar el corte. El segundo salta un inicio. No equivalen a Zᵢ = Xⱼ de B128.
+
+* Exigir dos entradas desplazadas consecutivas y cerradas. El tercer X se puede obtener del siguiente comienzo certificado por B99, aunque lo que le sigue no sea otro trío. Separar el control más restrictivo que exige también el tercer trío. Excluir en el análisis primario una barra interpuesta entre Z y el X usado para cerrar la entrada, pues el nuevo corte la atravesaría. Registrar lo que vuelve al admitirla.
+* Buscar los dos sentidos, con y sin letras, y una versión que deja intercambiar Y y Z para no favorecer un supuesto título. Contar enlaces seguidos y concentración por renglón y por base. Registrar si el título supuesto se mantiene. No sumar controles anidados como material nuevo. Para una cadena exigir por lo menos dos transiciones contiguas que enlacen tres entradas en el mismo sentido y con nombres que cambien. Es una condición de búsqueda, no una prueba de parentesco.
+* Usar las dos series históricas de B128 para mostrar qué detecta la definición de cadena. Una ausencia de cadenas en I no excluye nombres escritos de varias maneras, listas sin parentesco o textos de género mixto.
+
+## Qué se puede recuperar en los dos finales de B127
+
+Entre los fines Y – Z completos y repetidos en dos tablillas con voz, 430 – 002 y 400 – 002 tienen en común el segundo signo. Se conocen las proyecciones de B127 pero no se eligió el par según una traducción. Ensayar una correspondencia más estrecha exigiendo que (i) las ediciones asignen los mismos dos segmentos orales consecutivos en cada pasaje, (ii) las dos piezas compartan en el mismo puesto una unidad de contenido y (iii) cambie su contexto en el sentido esperado. Si cambian los segmentos entre ediciones, consignar la discrepancia. No ampliar el margen. Retirar al comparar palabras los artículos y partículas numéricas del léxico del proyecto (*ka, i, te, ki, e, o, kua, ko, ma*). Un índice no identificado no se tratará como traducción. Informar identificación y límites de la voz, sin asignar la función de resultado por el puesto final.
+
+La repetición de Y – Z fuera del Bastón solo serviría para atribuir una función en I con una prueba de que se conserva la construcción de X.076. La ausencia de todos los inicios X.076 – Y en la voz, documentada en B127, limita esa inferencia incluso si se recupera una palabra.
