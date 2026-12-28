@@ -1,0 +1,12 @@
+# ¿Se puede recuperar un puesto de Keiti sin la lista léxica de Barthel?
+
+**B206 · 28 de diciembre de 2026** · [Serie ya conocida](vozFlancos.md) · [Localización en la fotografía](cotejoFlancos.md)
+
+En B198 la lista de cinco voces procede del propio cotejo histórico con Metoro. Hay riesgo de seleccionar de antemano los términos que mejor coinciden. Se conoce ya el resultado y se ve que *te takaure* se repite cuatro veces. Este control posterior pregunta cuánto se recupera con la repetición literal, sin pasarle al buscador esa expresión ni los números candidatos. No es una predicción ciega.
+
+1. En cada una de las 83 líneas con recitado reunir los segmentos orales **completos** idénticos presentes al menos cuatro veces. Compararlos con cada grupo gráfico idéntico de la misma línea que ocurra como mínimo tantas veces. No admitir códigos de laguna 0 o 999 en los tipos candidatos. Se incluyen los grupos compuestos. No relacionar los números internos de los dos inventarios.
+2. Para cada pareja emparejar todas las copias orales en orden con un subconjunto de copias gráficas. Registrar todos los ajustes de distancia exacta y los que requieren en total una sola unidad de diferencia en las separaciones sucesivas. No se exige alineación de los extremos de la línea. Indicar cuántas parejas y cuántos ajustes alternativos aparecen en Ev7 y en las demás líneas.
+3. Situar G10 sin usar su figura ni su segmento oral. Informar por separado todos los lugares que puede ocupar el único salto **dentro** de un intervalo de referencias, incluida la posibilidad de que un grupo o una voz quede sin pareja. Si G10 no queda encerrado, no proyectar desde fuera. Repetir con tres copias como control de sensibilidad al umbral. En Ev7 distinguir entre imponer el uso de todas las copias de un tipo y quitar una aparición de la forma de cuatro.
+4. Para medir la dependencia del orden local, girar de manera circular el patrón oral de cada tipo que se repita como mínimo cuatro veces en Ev7. Conservar todos sus espaciados circulares y probar todos los grupos posibles, con los mismos dos costes. La primera y la última posición del renglón siguen separadas al puntuar. Es un control descriptivo, no una probabilidad histórica ni una prueba de significación sobre un pasaje descubierto a posteriori.
+
+Si se consigue situar W11 en G10, seguirá faltando una validación externa de la lectura. Las matrices y la voz son las mismas. La pregunta nueva es si hace falta introducir la clasificación semántica antes de que el lugar aparezca.
