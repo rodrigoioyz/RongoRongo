@@ -163,6 +163,24 @@ En D1, si se deja un segmento sin pareja en el primer intervalo, diez de once re
 
 **Para avanzar.** Una comprobación independiente debe separar lo que Metoro nombra al mirar una figura de lo que el escriba codificó. Interesa un segundo pasaje donde las mismas referencias sitúen un 090 con y sin f, o un testimonio rapanui de *hakaua* en una frase que permita distinguir su sentido. Los resultados de Keiti no autorizan a trasladar *makere* a los tríos del Bastón ni a interpretar 076 como nacimiento.
 
+## Qué veía y qué decía Metoro
+
+**28 de diciembre de 2026 · B210–B236.** La prueba más informativa es el cambio de sentido en Keiti. [Barthel ya lo señaló en 1958, p. 202](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=34). Lo comprobamos usando veinte referencias distintas de los signos y palabras en disputa. En el recto, ocho líneas del recitado encajan mejor en el orden del catálogo y una empata. En el reverso, **siete encajan mejor al revés y una empata**. Incluso sin la línea de los insectos quedan 52 coincidencias en sentido inverso frente a 33 en sentido de catálogo. [Método y resultados por línea](sentidoKeiti.md).
+
+La escritura de ese reverso encaja mejor en el sentido de catálogo con las otras piezas. En D1 hay 33 tipos de pareja a favor y 11 en contra. En D2 hay 29 y 15. Solo 44 tipos por edición permiten decidir. El resultado se mantiene al retirar H, P y Q juntas y también al quitar por turno las demás familias. [Control sin usar la voz](ordenEscrito.md). Las dos medidas cuentan cosas diferentes. Un emparejamiento oral y una pareja escrita no se pueden sumar.
+
+**Conclusión.** En esa cara Metoro parece reconocer figuras y asociarles nombres o fórmulas al recorrerlas. Esta explicación da cuenta de que se conserven los vecinos y se invierta la sucesión. Los datos debilitan una lectura continua en el orden ordinario. No permiten decidir cuánto sabía leer en otras circunstancias ni qué valor lingüístico tenía cada dibujo para el escriba.
+
+| Signo | Qué puede representar | Qué impide darlo por traducido |
+|---|---|---|
+| **090** | Un candidato histórico es el *ua*, bastón con dos caras en un extremo. [Barthel, p. 203, n.º 145 de Jaussen](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=35) lo atribuye a Metoro. El [Tesauro del Patrimonio Cultural de España](https://tesauros.cultura.gob.es/tesauros/bienesculturales/1191757.html) documenta el objeto. | El objeto existe independientemente del recitado. La asignación del número al nombre procede de la tradición de Jaussen. En [Cb4](distinguirUa.md) *te hakaua* se alinea con 090 y *te ua* con 053. Cuatro de los [cinco hakaua](dosHakaua.md) se asocian a 090 o 090j y el de Bv3 a 095. Falta una glosa independiente de *hakaua*. La acepción de pez de *ihe* no identifica la figura. |
+| **090f** | En [Ev7](cotejoFlancos.md) destaca por los trazos laterales entre dos 092. Le corresponde *te makere* en la reconstrucción. Las glosas discrepan entre cucaracha negra, escarabajo y ciempiés. El término amplio que comparten es artrópodo. | Solo un caso de esa forma en ese reparto. La otra mención se aproxima a 092f en [Br7](vozFlancos.md). La forma con f también aparece en [grupos repetidos de Washington](washington090.md), sin voz conocida. No hay fundamento para darle una especie, un sonido ni el valor de 090 en todo el corpus. |
+| **092** | En [Ev7](faunaEv7.md) ocho posiciones se reparten entre cuatro *takaure*, dos *veveke*, un *koka* y un *pepe*. Hay apoyo histórico para *takaure* como mosca. El conjunto sugiere figuras que Metoro relacionaba con varios insectos. | La [semejanza de los cuatro](calcoSerie.md) pierde su ventaja en el calco. En [Ca6](moscasCa6.md) se oye dos veces *takaure* sin ningún 092. No se ha demostrado una palabra fija ni un clasificador escrito. |
+
+**En el Bastón** el [grupo 021:090.076](vecino087.md) va seguido de 087 en sus tres apariciones interiores de I4 a I6. En esas mismas líneas ocurre cero veces tras los diez 090.076 simples con los dos vecinos legibles, una vez si se incluye 087.078. Las otras dos apariciones del triple vienen tras barra en otras líneas. Posición y tramo cambian juntos. El [candidato oral de 087 en Tahua](voz087.md) tampoco supera el contraste. No se cambia la interpretación lingüística de 076 ni se trasladan palabras de Keiti a I.
+
+**Qué resolvería la duda.** Sería especialmente informativo localizar una frase rapanui de procedencia independiente en que *hakaua* lleve atributos reconocibles, o un segundo reparto de 090f que se pueda situar por ambos lados sin usar la voz del centro. Hasta entonces se mantienen separados el objeto representado, lo que dijo Metoro y lo que quiso escribir el tallador.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -416,8 +434,37 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B207 · Cuatro repeticiones](copiasEv7.md) | *Te takaure* permite situar G10 sin utilizar *makere*. |
 | [B208 · Controles](copiasEv7.md) | Tres repeticiones, exclusiones, giros y 148 995 conjuntos de posiciones. |
 | [B209 · Síntesis](#hakaua-makere-y-las-variantes-de-090) | [Verificación conjunta de las doce salidas](verificarFlancos.js). |
+| [B210 · Criterios](planVoces.md) | Pruebas nuevas y casos ya estudiados. |
+| [B211 · Nombres de animales](faunaEv7.md) | Testimonios históricos y glosas discrepantes de *makere*. |
+| [B212 · Ihe](faunaEv7.md) | Nombres rapanui de peces y límites de la comparación. |
+| [B213 · Otras líneas](otroNoventaDos.md) | La ubicación por los mismos dos vecinos no se transfiere a Er7 ni a Bv1. |
+| [B214 · Repetición](otroNoventaDos.md) | Tres fórmulas gráficas frente a dos menciones de *pepe* en Er7. |
+| [B215 · Er9](otroNoventaDos.md) | *Tak aure* y 092 dudoso entre límites identificados. |
+| [B216 · Diseño visual](planSiluetas.md) | Ventanas y condiciones de la medición. |
+| [B217 · Foto](siluetasEv7.md) | Comparación de las 70 selecciones de cuatro figuras. |
+| [B218 · Sensibilidad](siluetasEv7.md) | Retirar los dos extremos elimina la ventaja. |
+| [B219 · Calco](calcoSerie.md) | La misma medida sitúa a las cuatro figuras en el puesto 66 de 70. |
+| [B220 · Ca6](moscasCa6.md) | Dos *takaure* entre el ave y la mano sin 092. |
+| [B221 · Control de Ca6](moscasCa6.md) | 773 y 280 fuera de la fórmula. |
+| [B222 · Excluir hakaua](iheSinHakaua.md) | 95 segmentos con *ihe* en 41 de las 79 líneas restantes. |
+| [B223 · Competidores](iheSinHakaua.md) | 011 y 029 ilustran las limitaciones del recuento por línea. |
+| [B224 · Criterios de alineación](planInteriores.md) | Fijar los extremos para contrastar el interior. |
+| [B225 · Voz interior](interioresMetoro.md) | Dos fórmulas conservan las letras de variante en cinco ubicaciones. |
+| [B226 · Dirección](planSentido.md) | Comprobar el recitado con un catálogo sin invertir. |
+| [B227 · Las dos caras](sentidoKeiti.md) | El reverso de Keiti destaca entre ocho caras. |
+| [B228 · Cuatro menciones](sentidoKeiti.md) | El sentido inverso reduce el coste de los intervalos. |
+| [B229 · Diseño sin voz](planOrdenEscrito.md) | Separar Keiti de las demás piezas. |
+| [B230 · Orden de la escritura](ordenEscrito.md) | Las dos matrices favorecen el catálogo aun sin Ev7. |
+| [B231 · Washington](washington090.md) | Dos centros apilados. Difiere el índice digitalizado. |
+| [B232 · Otro contexto](washington090.md) | Propuesta de control de 021 y 090 en el Bastón. |
+| [B233 · Seguidores](vecino087.md) | 087 tras 021:090.076 en tres de cinco lugares. |
+| [B234 · Barras y sección](vecino087.md) | Los tres lugares interiores quedan en el mismo tramo. |
+| [B235 · Tahua](voz087.md) | La proyección de *i ui* falla en dos de las tres líneas con 087. |
+| [B236 · Síntesis](#qué-veía-y-qué-decía-metoro) | [Verificación de las diez salidas y de las celdas de imagen](verificarVoces.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B210–B236 ejecutar `node baston/verificarVoces.js I.csv tablets.json` desde la raíz con los dos archivos de la sección siguiente. Se comprobó con Node.js 24.14.0. Las diez salidas usan las medidas guardadas en el repositorio. En Windows con PowerShell 7 se pueden verificar también las dos extracciones mediante `node baston/verificarVoces.js I.csv tablets.json keur.jpg dibujoEv.png` con las copias exactas indicadas en [B216](planSiluetas.md) y [B219](calcoSerie.md). Las copias de consulta se verificaron localmente. El repositorio conserva los recuentos, las huellas y las fuentes. Las descargas a distinta escala o compresión no reproducen necesariamente los mismos píxeles. Los programas no validan traducciones ni restituciones de trazos.
 
 Para B183–B209 ejecutar `node baston/verificarFlancos.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Se reprodujeron las doce salidas numéricas con Node.js 24.14.0 y se comprobaron las condiciones principales en las dos matrices. El programa no coteja la gramática, las páginas impresas ni las imágenes. Para ellas véanse [las fotografías de B189](fotosHakaua.md) y [las coordenadas de B205](cotejoFlancos.md).
 

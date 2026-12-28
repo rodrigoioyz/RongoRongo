@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B209](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B236](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Qué veía y qué decía Metoro · 090, 090f y 092](baston/README.md#qué-veía-y-qué-decía-metoro) · [El recitado de Keiti](baston/sentidoKeiti.md) · [La escritura sin el recitado](baston/ordenEscrito.md) · [021:090.076 en el Bastón](baston/vecino087.md)
 
 [Hakaua, makere y las variantes de 090](baston/README.md#hakaua-makere-y-las-variantes-de-090) · [Cuatro repeticiones en Keiti](baston/copiasEv7.md) · [Fotografía y calcos](baston/cotejoFlancos.md) · [El control de Br2](baston/controlBr2.md)
 
