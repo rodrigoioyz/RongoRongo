@@ -1,0 +1,5 @@
+# Qué falta en los testimonios con voz
+
+**Extensión de B126.** Una ausencia de puntuación del compuesto X.076 puede deberse a baja frecuencia, pérdida por geometría o falta de etiqueta. Auditar antes de ensayar otra lectura. Sin usar la partícula, inventariar en las 83 líneas orales todos los grupos íntegros idénticos a un X.076 de los 218 tríos y, por separado, cada inicio que conserve Y o el trío completo en la misma línea. Conservar la posición oral, el número de proyecciones y la presencia de las etiquetas de B124. No dar por desaparecido el signo si el problema es un filtro.
+
+Como control permisivo buscar el mismo orden exacto de todos los componentes del trío, contiguos y sin ceros, aunque cambien los grupos. Dar los recuentos de X.076, X.076 – Y, Y – Z y los tres completos en ambos niveles. No igualar dos tradiciones de transcripción a dos recitadores y no asignar una palabra entera a cada componente de una ligadura. Un caso aislado necesita cotejo contextual antes de interpretarlo.
