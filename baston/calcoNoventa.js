@@ -1,4 +1,4 @@
-// B164. node baston/calcoNoventa.js Barthel_I.png [carpeta] [--verificar]
+// B170. node baston/calcoNoventa.js Barthel_I.png [carpeta] [--verificar]
 // Fuente y recuperación de píxeles de B75. Sin interpolación.
 'use strict'
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
@@ -61,6 +61,6 @@ function muestra(nombre,x0,y0,w,h,z){
  if(process.argv.includes('--verificar'))assert(fs.readFileSync(file).equals(png),nombre)
  else fs.writeFileSync(file,png)
 }
-const recortes=[["I8-090f",2149,308,151,43,6],["I9-dos-090",1550,352,147,43,6],["I6-cuatro-090",2320,220,165,43,5],["I5-090f",1797,177,142,43,5],["I11-090f",2576,440,129,43,6]]
+const recortes=[["I8-090f",2149,308,151,43,6],["I9-dos-090",1550,352,147,43,6],["I6-cuatro-090",2320,220,165,43,5],["I5-090f",1797,177,142,43,5],["I11-090f",2576,440,129,43,6],["I8-090",1106,308,134,43,5],["I10-076-090",1803,397,158,43,5],["I1-076-090",1505,1,136,43,5]]
 for(const t of recortes)muestra(...t)
-console.log('OK. Cinco detalles de Barthel_I.png')
+console.log('OK. Ocho detalles de Barthel_I.png')
