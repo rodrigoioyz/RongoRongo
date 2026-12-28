@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B260](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B287](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Referentes y parentesco · 021, 087, 088 y 078](baston/README.md#referentes-y-parentesco-en-el-bastón) · [Los tres finales compartidos](baston/extremos090.md) · [Dos fotos de detalle de Keiti](baston/detalle088.md) · [Posesión en rapanui](baston/reciprocos.md)
 
 [El círculo 021 y la posición de 087](baston/README.md#el-círculo-021-y-la-posición-de-087) · [Control de las dos secciones](baston/seccion087.md) · [Longitud tras barra](baston/barrasPares.md) · [Corrección de Tahua](baston/tahuaDosCodigos.md)
 

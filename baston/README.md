@@ -211,6 +211,28 @@ Se utiliza el orden de renglones adoptado en el [informe inicial](Informe_Baston
 
 **Qué falta para distinguir las explicaciones.** Un pasaje con los mismos vecinos y una diferencia aislada en el círculo permitiría comprobar si cambia la fórmula. Para la barra hace falta un control de la misma serie a ambos lados de la posición inicial. Fuera de I4 a I6 no queda ningún ejemplo interior del triple. No hay traducción segura para 021 ni para 087.
 
+## Referentes y parentesco en el Bastón
+
+**28 de diciembre de 2026 · B261–B287** · [Preguntas y pruebas anteriores](planParentesco.md) · [Control de la voz](planVozParentesco.md) · [Verificación](verificarParentesco.js)
+
+**Los tres finales reaparecen con 090 sin círculo.** En las tres apariciones interiores de 021:090.076 – 087, se conservan la base 090 y el tercer grupo en otra línea mientras cambian el círculo y el grupo central. El [cotejo simultáneo de los dos extremos](extremos090.md) permite ver el patrón y sus excepciones.
+
+| Con 021 | Sin 021 | Límite de la evidencia |
+|---|---|---|
+| I4 #82 · 021:090.076 – 087 – 291 | I5 #6 · 090.076 – 013 – 291 | La segunda secuencia continúa con dos 755. |
+| I5 #23 · 021:090.076 – 087 – 224 | I6 #94 · 090.076 – 001V – 224 | D2 agrupa de otro modo ambos lados. |
+| I6 #53 · 021:090.076 – 087 – 755 | I13 #47 · 090.076 – 013 – 755 | Se conservan los límites. Hay una duda editorial en el 021 de I6. |
+
+**¿Son dos personas?** Los dos procedimientos de [segunda mención](segundaMencion.md) y [filiación](ramas087.md) no identifican dos personas. Si se supone un único padre por hijo, nombres constantes y la misma relación en las dos columnas, separar dos personas bajo 090 hace que cada uno de tres hijos tenga dos padres o que cada uno de dos hijos tenga tres padres, según el sentido. Cambiar el tipo de relación permite otras explicaciones. Tampoco se ha probado que los dos comienzos indiquen a la misma persona.
+
+**¿Posesión o parentesco?** El [control con el rapanui documentado](reciprocos.md) muestra que una misma filiación admite varias formas según el poseedor y que una cadena de nombres puede referirse a enemigos. No hay una asignación independiente de *‘a* y *o* a 087 y 088. La [recitación de Keiti](anclasKeiti.md), [dos detalles fotográficos](detalle088.md) y el [contraste con 086](vozRelaciones.md) separan coincidencia visual, descripción y lectura. [078](enlace078.md) aparece también dentro de un pasaje lunar sin enlace posesivo estable en siete ventanas.
+
+### B286 · Revisión de I6 y el único par que supera los dos filtros
+
+La [transcripción en línea de I6](https://kohaumotu.org/rongorongo_org/i/i006.html) conserva 21:90.76 entre 150 y 87. El [visor con otra segmentación de la misma línea](https://rongorongo.top/line/I/a/6) reparte la secuencia en los campos 48–52, 755, 076.075.150, 090, 021.076.087 y 755. El visor conserva el componente 021 y lo agrupa con 076 y 087. La conclusión mínima es que **la presencia del componente y la decisión de unirlo a un grupo concreto son cuestiones distintas**. La [extracción de Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=82) permite leer 21?90.76. No se resuelve la marca interrogativa con una segunda transcripción del mismo objeto. Tampoco se atribuye a la talla una división tomada del [procesamiento de los SVG](https://rongorongo.top/about).
+
+El contraste más útil para una futura verificación material es el de I6 #51–56 e I13 #46–50, incluyendo ambos extremos. Si se pierde el círculo de I6 ya no queda un par que satisfaga simultáneamente la conservación de grupos en D1 y D2 y el límite inmediato de ambos terceros. Si se conserva, un solo par todavía admite varias lecturas. Una nueva lectura necesita identificar a una de las personas o relaciones mediante una fuente distinta de la forma que intenta explicar.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -515,8 +537,37 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B258 · Primer cierre](cierres087.md) | Falla en cinco de cinco lugares. |
 | [B259 · Último cierre](cierres087.md) | Cuatro coincidencias retrospectivas dependen de dos lugares. |
 | [B260 · Síntesis](#el-círculo-021-y-la-posición-de-087) | [Verificación conjunta de diez análisis](verificarPuesto087.js). |
+| [B261 · Criterios](planParentesco.md) | Distinguir segunda mención, identidad personal y filiación. |
+| [B262 · Segunda aparición](segundaMencion.md) | Dos de ocho repeticiones de 090 tras la forma simple llevan 021. |
+| [B263 · Distancia igual](segundaMencion.md) | Comparaciones con 070 y 071 en I2, I4 e I5. |
+| [B264 · Hermanos](ramas087.md) | Ramas en cuatro extractos históricos. |
+| [B265 · Los dos extremos](ramas087.md) | Cinco centros 087, con una división discutida en I5. |
+| [B266 · Homonimia](ramas087.md) | Separar 090 de 021:090 deja tres finales para la forma marcada. |
+| [B267 · Gramática](reciprocos.md) | Posesión, nombres propios, referentes y enemigos. |
+| [B268 · Reciprocidad](reciprocos.md) | Ningún par invertido entre 087, 088 y 078. |
+| [B269 · Tamaño del control](reciprocos.md) | El cero aporta poca información. Comparaciones de R y E. |
+| [B270 · Voz y dibujo](planVozParentesco.md) | Declarar qué lugares de Keiti y Mamari ya se han visto. |
+| [B271 · Anclas](anclasKeiti.md) | Emparejar las menciones de kiore en Ev4 y Ev5. |
+| [B272 · Omisiones](anclasKeiti.md) | Ev5 resiste la retirada de bordes mejor que Ev4. |
+| [B273 · Partículas](vozRelaciones.md) | Comparar los centros de las frases en 83 líneas. |
+| [B274 · Rotaciones](vozRelaciones.md) | La proximidad de vero a 086 depende de Mamari. |
+| [B275 · Clasificación](vozRelaciones.md) | Los cuatro candidatos en torno a vero para 087 y 088 son 088 en Barthel. |
+| [B276 · El compuesto 078](enlace078.md) | Dos entradas breves y dos controles sin 078. |
+| [B277 · Fuego y pez](enlace078.md) | Siete parejas de anclas, con discrepancia entre te y to en Ca8. |
+| [B278 · Numeración](enlace078.md) | Da2 y Pr2 coinciden solo bajo determinadas ediciones. |
+| [B279 · Terceros compartidos](extremos090.md) | 291, 224 y 755 también se encuentran con 090.076 sin círculo. |
+| [B280 · Intersección](extremos090.md) | Una sola base sobrevive en las tres ventanas amplias. |
+| [B281 · Dos filtros](extremos090.md) | Solo 755 conserva límites y agrupación. |
+| [B282 · Rivales](extremos090.md) | Contrastar otras series, comienzos y frecuencias por línea. |
+| [B283 · Dos personas](extremos090.md) | La hipótesis fuerte de una misma filiación genera conflictos. |
+| [B284 · Fotos de Keiti](detalle088.md) | Localización de dos 088 sin usar el centro ni la voz. |
+| [B285 · Mamari](detalle088.md) | Comparar los dos candidatos de la voz fuera de Keiti. |
+| [B286 · I6 revisado](#b286--revisión-de-i6-y-el-único-par-que-supera-los-dos-filtros) | Separar la presencia de 021 y su agrupación. |
+| [B287 · Síntesis](#referentes-y-parentesco-en-el-bastón) | [Verificación conjunta de ocho análisis](verificarParentesco.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B261–B287 ejecutar `node baston/verificarParentesco.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Con Node.js 24.14.0 se comprobaron ocho resultados y sus correspondencias. La lectura de las fuentes históricas, la transcripción de las listas genealógicas y la inspección de la fotografía se documentan aparte. [Créditos y coordenadas de los dos recortes](detalle088.md).
 
 Para B237–B260 ejecutar `node baston/verificarPuesto087.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Con Node.js 24.14.0 se reprodujeron las diez salidas con los archivos de la rama, incluida la conciliación B70. Las referencias a la transcripción histórica, en particular las tres de [B243](tahuaDosCodigos.md), requieren cotejo documental.
 
