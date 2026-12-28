@@ -8,8 +8,8 @@ function salida(nombre,datos){
  }else console.log(JSON.stringify(datos))
 }
 
-const datos=require('./medidasEv7.json')
-assert.equal(datos.huella,'ccc6c1bdc63203a947b09d989388aa4520e518057476bee200f64b98cfb7db33')
+function resultados(datos){
+
 const suma=a=>a.reduce((t,x)=>t+x,0)
 const media=a=>suma(a)/a.length
 const dot=(a,b)=>suma(a.map((x,i)=>x*b[i]))
@@ -52,4 +52,11 @@ const rejillas=[0,-1,1].flatMap(x=>['b','a','c'].map(y=>test(x,y)))
 const quitar=rejillas[0].vecinos.filter(x=>x.g!==10).map(x=>test(0,'b',x.g))
 // Control posterior. Se retiran a la vez los dos extremos que son vecinos mutuos.
 const sinExtremos=test(0,'b',-1)
-salida('siluetasEv7',{huella:datos.huella,rejillas,quitar,sinExtremos})
+return {huella:datos.huella,rejillas,quitar,sinExtremos}
+}
+module.exports=resultados
+if(require.main===module){
+ const d=require('./medidasEv7.json')
+ assert.equal(d.huella,'ccc6c1bdc63203a947b09d989388aa4520e518057476bee200f64b98cfb7db33')
+ salida('siluetasEv7',resultados(d))
+}
