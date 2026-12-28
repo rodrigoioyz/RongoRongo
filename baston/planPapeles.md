@@ -1,0 +1,26 @@
+# Cómo distinguir posición verbal, participante y resultado sin suponer una lectura
+
+**B123 · 27 de diciembre de 2026** · [Estado inicial](https://github.com/rodrigoioyz/RongoRongo/tree/3afada432672237f7b38ce6a2075fb62661c96f8) · [B112](nacimientos.md) · [B118](dosNacidos.md)
+
+Un resultado de una procreación puede ser el sujeto de «nacer». Un objeto de un verbo transitivo no es por definición un resultado. También puede haber dos predicados, o una lista sin verbo escrito. Separaremos tres preguntas. Qué posición se asocia a una construcción predicativa en otro material, de dónde se retoma una figura y qué permite llamar resultado a un participante.
+
+Quedan fuera los recuentos anteriores de orden Y/Z, dependencia X–Y, diversidad de nombres, longitudes, duplicaciones, paralelos con 530, asignaciones individuales a palabras de Metoro y búsquedas de enlaces invariantes. El estudio previo [Gramática del recitado](../informes/Gramatica_rongorongo.html) compara orden y partículas con una palabra léxica seleccionada. Aquí la variable que debe predecirse es **la clase de construcción en otra tablilla**, sin conocer su raíz léxica. No se usará la supuesta clase de X para entrenar el clasificador.
+
+## Contraste A. Un criterio externo a la distribución del Bastón
+
+Se inspeccionó el inventario de comienzos orales de las 83 líneas y los códigos de las partículas. A, B, C y E son piezas ajenas al Bastón, pero todas sus recitaciones proceden de Metoro. No son cuatro informantes. El Bastón no tiene voz alineada.
+
+1. Comparación principal, segmentos que empiezan por *kua* y material posterior frente a *i te*, *ki te* u *o te* con material posterior. Comparación ampliada, admitir además *ka* con material posterior frente a *te* o *ko te* con material posterior. Son indicios de una construcción, no categorías invariables de la raíz. No usar *he* ni *e* solos como etiqueta.
+2. Proyectar cada segmento al centro proporcional de un único grupo gráfico. Descartar empates geométricos y, si dos segmentos recaen sobre el mismo grupo, no asignarlo. Solo grupos íntegros por número, sin descomponer compuestos. Para cada código entrenar con las demás tablillas la diferencia entre la fracción de contextos predicativos del código y la de su propia línea, acumulada por ocasiones, exigiendo al menos tres casos en dos líneas. No ajustar desplazamientos usando las partículas objetivo.
+3. Reservar una tablilla entera por turno y comparar dentro de cada línea los pares evaluables de las dos clases. Un empate vale medio punto. Promediar líneas y luego tablillas a partes iguales. Fijar un control desplazando en círculo las etiquetas de cada renglón, entrenar de nuevo y computar la proporción de réplicas que igualan o exceden la observada. Se informará la cobertura por tablilla y por edición. Solo usar como orientativo el criterio que supere 0,5 en las cuatro piezas y quede por encima del percentil 95 del control en ambas matrices. El ampliado es sensibilidad, no sustituto de un fallo del principal.
+4. Aplicar luego el mismo cálculo, sin entrenar en I, a los [218 tríos](segundoEnlace.md). Comparar X.076 completo con Y y Z **en los mismos tríos**, y por separado X sin 076. Dar cobertura antes de interpretar, coincidencia de las dos ediciones y sensibilidad al peso de cada código. Comparar también con los 40 tríos con barra común. No usar la base X como si ya se hubiera validado el compuesto. La preferencia de voz por un signo no identifica una palabra de los escribas.
+
+## Contraste B. Dirección de una posible sucesión sin usar a Metoro
+
+Tomar solo tríos consecutivos estrictos de la misma línea, exigiendo que el final del primero conduzca exactamente al inicio del segundo. Retirar exclusivamente la terminación 076 para poder comprobar el retorno de una base en otro puesto. No saltar entradas ni rellenar ceros. Para cada par de posiciones diferentes u y v, contrastar u de la entrada anterior igual a v de la siguiente, frente al sentido recíproco. Registrar también coincidencias diagonales, cambios de barra y correspondencias que dependan de borrar letras. Repetir con grupos completos.
+
+Una cadena de filiación en que un hijo pasa a progenitor necesita un retorno orientado, salvo cambio de nombre o de grafía. No imponer Z como origen. Evaluar las tres diferencias a la vez, con inversión exacta del sentido por línea y máximo absoluto como control de las tres elecciones. Comprobar que el resultado no dependa de una sola línea. Una enumeración cosmogónica sin cadena no exige el retorno. Comparar con al menos un relato histórico de filiación antes de interpretar qué permitiría detectar esta prueba.
+
+## Criterio de lectura
+
+Para hablar de un verbo **identificado** se necesitará una asociación independiente con un predicado, diferenciada del nombre que lo acompaña, y una predicción de su uso en otro lugar. Para identificar al resultado se necesitará una dirección de filiación o un papel semántico asegurado por otra vía. Una coincidencia con el orden frecuente, la posición de una barra o una predicción de la voz por sí sola no bastan. Se registrarán también los fallos y las comparaciones sin oportunidad.
