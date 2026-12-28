@@ -1,0 +1,14 @@
+# Qué puede distinguir 021 y qué posición ocupa 087
+
+**B237 · 28 de diciembre de 2026** · [Corte anterior B236](https://github.com/rodrigoioyz/RongoRongo/tree/224974afee0a396cd2d045624e7ced0809f4b7f5) · [Los cinco lugares](vecino087.md) · [Intento oral ya descartado](voz087.md)
+
+## Observaciones conocidas y pruebas nuevas
+
+B233 y B234 ya mostraron la concentración de 087 en I4 a I6. La combinación se eligió después de ver los datos. B235 probó la transferencia de *ui*. No se repetirá ese recuento como descubrimiento ni se interpretará una coincidencia de palabra por línea como traducción. B115 examinó las formas cortas 021h y 021t en el segundo campo. B165 trató las barras vecinas a 090.076. Las barras y las lagunas pueden quedar representadas por el mismo cero en las matrices numéricas. Se necesita conservar el registro literal.
+
+1. **Posición de la entrada.** Usar las barras explícitas de I.csv sin deducirlas de 076. Situar cada triple entre la barra anterior y la posterior, verificar límites, vecinos, distancia y número de inicios interpuestos. Contrastar el posible segundo miembro de una serie con cualquier posición interior. Separar las dudas gráficas y de división. Repetir las conclusiones con otra transcripción donde sea posible.
+2. **Qué aporta 021.** Buscar en todo el corpus un par de pasajes que solo se distingan por añadir 021 a una base, en particular a 090.076. Retirar primero 021 y comprobar si sobreviven el orden de los demás componentes y los vecinos. Separar ligadura, apilamiento y forma suelta en los registros literales. Identificar los demás componentes que ocupan la misma posición. Si no hay pares mínimos no se inferirá un morfema a partir de una diferencia de frecuencias.
+3. **Función de 087.** Determinar en qué lugares de una entrada aparece 087, si tiene continuación o cierre propio y si puede llevar 076. Distinguir el caso simple del compuesto. Buscar predicciones desde el otro lado del hueco, ocultando el signo anterior a cada posible continuación. Evaluar la transferencia por línea y fuera del Bastón. La acumulación en renglones contiguos puede ser una sola fórmula repetida.
+4. **Barra frente a sección.** Examinar otras bases que estén a ambos lados del contraste en una misma línea, separando el primer inicio tras barra de los siguientes. Dejar fuera los cinco casos al construir el control. Comparar qué cambia en el signo siguiente, en la extensión del grupo y en las repeticiones. Una tendencia global no sustituye el caso que falta. Si la posición y el tramo siguen confundidos se dejará explícito.
+
+Los métodos adicionales que surjan al inspeccionar los datos se marcarán como exploratorios. Toda nueva identificación gráfica o lectura publicada se comprobará en su fuente y se distinguirá de las inferencias estadísticas. Las dos ediciones del mismo soporte no cuentan como dos testimonios.
