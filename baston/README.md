@@ -177,9 +177,39 @@ La escritura de ese reverso encaja mejor en el sentido de catálogo con las otra
 | **090f** | En [Ev7](cotejoFlancos.md) destaca por los trazos laterales entre dos 092. Le corresponde *te makere* en la reconstrucción. Las glosas discrepan entre cucaracha negra, escarabajo y ciempiés. El término amplio que comparten es artrópodo. | Solo un caso de esa forma en ese reparto. La otra mención se aproxima a 092f en [Br7](vozFlancos.md). La forma con f también aparece en [grupos repetidos de Washington](washington090.md), sin voz conocida. No hay fundamento para darle una especie, un sonido ni el valor de 090 en todo el corpus. |
 | **092** | En [Ev7](faunaEv7.md) ocho posiciones se reparten entre cuatro *takaure*, dos *veveke*, un *koka* y un *pepe*. Hay apoyo histórico para *takaure* como mosca. El conjunto sugiere figuras que Metoro relacionaba con varios insectos. | La [semejanza de los cuatro](calcoSerie.md) pierde su ventaja en el calco. En [Ca6](moscasCa6.md) se oye dos veces *takaure* sin ningún 092. No se ha demostrado una palabra fija ni un clasificador escrito. |
 
-**En el Bastón** el [grupo 021:090.076](vecino087.md) va seguido de 087 en sus tres apariciones interiores de I4 a I6. En esas mismas líneas ocurre cero veces tras los diez 090.076 simples con los dos vecinos legibles, una vez si se incluye 087.078. Las otras dos apariciones del triple vienen tras barra en otras líneas. Posición y tramo cambian juntos. El [candidato oral de 087 en Tahua](voz087.md) tampoco supera el contraste. No se cambia la interpretación lingüística de 076 ni se trasladan palabras de Keiti a I.
+**En el Bastón** el [grupo 021:090.076](vecino087.md) va seguido de 087 en sus tres apariciones interiores de I4 a I6. En esas mismas líneas ocurre cero veces tras los diez 090.076 simples con los dos vecinos legibles, una vez si se incluye 087.078. Las otras dos apariciones del triple vienen tras barra en otras líneas. Posición y tramo cambian juntos. La [prueba de Tahua](voz087.md) depende de una numeración que difiere en Barthel, como se verificó en [B243](tahuaDosCodigos.md). No se cambia la interpretación lingüística de 076 ni se trasladan palabras de Keiti a I.
 
 **Qué resolvería la duda.** Sería especialmente informativo localizar una frase rapanui de procedencia independiente en que *hakaua* lleve atributos reconocibles, o un segundo reparto de 090f que se pueda situar por ambos lados sin usar la voz del centro. Hasta entonces se mantienen separados el objeto representado, lo que dijo Metoro y lo que quiso escribir el tallador.
+
+## El círculo 021 y la posición de 087
+
+**28 de diciembre de 2026 · B237–B260.** La diferencia más reproducible al pasar una barra es la **longitud de la entrada**. Cuando se compara el mismo comienzo escrito en la misma línea y se dejan fuera los cinco lugares que motivaron la pregunta, 25 de 26 entradas tras barra tienen tres grupos frente a 28 de 44 interiores. La medida se refiere a entradas completas y con controles. Entre los 57 sitios que se pueden medir en las dos ediciones, una da 19/20 frente a 22/37 y la otra 18/20 frente a 21/37. [Selección y controles](barrasPares.md) · [Cotejo entre ediciones](medirOtraEdicion.md).
+
+### Qué distingue cada componente
+
+| Pregunta | Evidencia y alcance |
+|---|---|
+| ¿Qué añade 021? | [Barthel, p. 162, nota 2](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=172) describe un pequeño círculo. En I4 e I5 se repite un comienzo basado en 090.076 y la segunda vez se añade el círculo. En I6 lo precede otra forma. No hay un [par con los dos vecinos idénticos](quitar021.md) que aísle su aportación lingüística a 090.076. En I hay otras bases apiladas con 090, entre ellas 600. El círculo distingue una configuración gráfica. Su valor oral queda abierto. |
+| ¿Qué hace 087? | En I4, I5 e I6 ocupa el **segundo grupo** de 021:090.076 – 087 – X. El tercero varía entre 291, 224 y 755 en el CSV. Ninguno de los tres finales [recupera 087 al excluir su línea](ocultar087.md). El par inicial es más estable que el final en esa serie local. En el Bastón hay siete 087 autónomos, cinco en segundo puesto y dos en tercero, y existe [087.076 en I1](puesto087.md). No se puede identificar como un verbo, una persona o un separador exclusivo. |
+| ¿Por qué cambia tras barra? | La distribución es compatible con dos construcciones diferentes. En I8 se repite 607 después de dos comienzos posibles y en I13 sigue un 021h reducido. La [diferencia se observa dentro de las dos secciones grandes](seccion087.md). En cada una hay al menos un caso interior con 087 y un caso tras barra sin él. Los tres interiores proceden de líneas contiguas. Entre las seis asignaciones que mantienen las cantidades por sección solo una reproduce el reparto, con una muestra muy pequeña. La posición no se puede separar todavía de la repetición de una fórmula local. |
+
+### Los cinco lugares leídos en contexto
+
+Se utiliza el orden de renglones adoptado en el [informe inicial](Informe_Baston_Y.md). Se conservan los campos de [I.csv](https://github.com/jgregoriods/santiago-staff/blob/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). Los dos puntos señalan superposición. Las letras y los signos de interrogación importan.
+
+| Sección | Campo | Entre la barra y el grupo | Grupo | Continuación inmediata |
+|---|---|---|---|---|
+| Primera | I8 #76 | Ninguno | 021:090.076 | 607 – 755.076.075 – 607 |
+| Primera | I6 #53 | 755.076.075 – 150 | 021:090.076 | 087 – 755 |
+| Segunda | I5 #23 | 090.076 – 071 – 007 | 021:090.076 | 087 – 224 |
+| Segunda | I4 #82 | 090.076 – 070 – 600 | 021:090.076 | 087 – 291 |
+| Segunda | I13 #11 | Ninguno | 021:090V.076 | 021h – 020.010 – 069 |
+
+**Qué puede cambiar el resultado.** En I6 la extracción del impreso deja una duda entre 021 y 090. Si se toma el 076 dentro de 150 como comienzo aparte, [I6 cambia de puesto](inicio150.md). La [inversión de los dos comienzos de I6 e I8](cruce755.md) depende de cómo se corten los grupos. La marca después del segundo 607 de I8 es discutida y está separada de la barra anterior, que sí es común. En I5 la segunda matriz reúne 224 y 222. La [vista digital de la línea equivalente](https://rongorongo.top/line/I/a/7) muestra 090 y 021.076.087 en campos adyacentes. [El sitio explica que procesa los SVG de Kohaumotu](https://rongorongo.top/about). La separación del visor no constituye un tercer testimonio tallado.
+
+**Corrección al uso de Metoro.** [En las tres posiciones de Tahua](tahuaDosCodigos.md) que la prueba B235 tomaba como 087, Barthel imprime 088. En dos pasajes paralelos de H, P y Q [las matrices digitales alternan 087 y 088](ocultar087.md). La lectura *ui* del signo del Bastón sigue sin fundamento independiente. Tampoco se recupera una [regla fiable de repetición entre renglones](cierres087.md).
+
+**Qué falta para distinguir las explicaciones.** Un pasaje con los mismos vecinos y una diferencia aislada en el círculo permitiría comprobar si cambia la fórmula. Para la barra hace falta un control de la misma serie a ambos lados de la posición inicial. Fuera de I4 a I6 no queda ningún ejemplo interior del triple. No hay traducción segura para 021 ni para 087.
 
 ## El punto de partida
 
@@ -459,10 +489,36 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B232 · Otro contexto](washington090.md) | Propuesta de control de 021 y 090 en el Bastón. |
 | [B233 · Seguidores](vecino087.md) | 087 tras 021:090.076 en tres de cinco lugares. |
 | [B234 · Barras y sección](vecino087.md) | Los tres lugares interiores quedan en el mismo tramo. |
-| [B235 · Tahua](voz087.md) | La proyección de *i ui* falla en dos de las tres líneas con 087. |
+| [B235 · Tahua](voz087.md) | La proyección de *i ui* falla en dos líneas. Véase la [corrección de numeración](tahuaDosCodigos.md). |
 | [B236 · Síntesis](#qué-veía-y-qué-decía-metoro) | [Verificación de las diez salidas y de las celdas de imagen](verificarVoces.js). |
+| [B237 · Preguntas](planPuesto087.md) | Separar el orden, la barra y la sección sin volver a puntuar los cinco casos como nuevos. |
+| [B238 · Desde la barra](puesto087.md) | Qué comienzos preceden al compuesto de 021 y 090. |
+| [B239 · Puestos de 087](puesto087.md) | Cinco posiciones Y, dos Z y dos compuestos. |
+| [B240 · Discordancia](planDosOchenta.md) | Revisar la numeración de 087 y 088 en Tahua y en las copias. |
+| [B241 · Quitar 021](quitar021.md) | Dos seguidores comunes con y sin el círculo, sin un par mínimo. |
+| [B242 · Dos pares de D2](quitar021.md) | La letra t reaparece al volver a H y P. |
+| [B243 · Corrección de Tahua](tahuaDosCodigos.md) | 088 en los tres lugares de Barthel y confirmación del 087 de I8. |
+| [B244 · Dos continuaciones](ocultar087.md) | Los paralelos de H, P y Q se recuperan ocultando el centro. |
+| [B245 · I4 y T5](ocultar087.md) | Retirar los dos centros y controlar la figura intermedia y la repetición de 005. |
+| [B246 · Desde el final](ocultar087.md) | Los tres finales no recuperan 087 fuera de su línea. |
+| [B247 · Control de posición](planBarra087.md) | Comparar el mismo inicio en la misma línea sin los cinco triples. |
+| [B248 · Seguidor](barrasPares.md) | Seis coincidencias en posiciones iguales y cuatro en posiciones distintas. |
+| [B249 · Longitud](barrasPares.md) | Mayor regularidad de tres grupos tras barra en 21 bloques emparejados. |
+| [B250 · Orden invertido](cruce755.md) | I6 e I8 y el cierre dudoso de I8 #80. |
+| [B251 · Otra división](medirOtraEdicion.md) | Recuento en 57 entradas comunes a las dos matrices. |
+| [B252 · Forma de 021](formas021.md) | Doce apilamientos y doce códigos reducidos autónomos en I.csv. |
+| [B253 · Los otros vecinos de 090](formas021.md) | Se apila también con 600, 009 y 050. |
+| [B254 · El signo 150](inicio150.md) | Qué cambia si su elemento interno se cuenta como inicio. |
+| [B255 · I4 e I6](inicio150.md) | 150 antes, cambios en 021 y 078 en dos grupos contiguos. |
+| [B256 · Enmascarar la familia](seccion087.md) | El corte después de seis líneas permanece con siete exclusiones por matriz. |
+| [B257 · Dentro de cada sección](seccion087.md) | Las dos tienen posiciones iniciales e interiores del compuesto. |
+| [B258 · Primer cierre](cierres087.md) | Falla en cinco de cinco lugares. |
+| [B259 · Último cierre](cierres087.md) | Cuatro coincidencias retrospectivas dependen de dos lugares. |
+| [B260 · Síntesis](#el-círculo-021-y-la-posición-de-087) | [Verificación conjunta de diez análisis](verificarPuesto087.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B237–B260 ejecutar `node baston/verificarPuesto087.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Con Node.js 24.14.0 se reprodujeron las diez salidas con los archivos de la rama, incluida la conciliación B70. Las referencias a la transcripción histórica, en particular las tres de [B243](tahuaDosCodigos.md), requieren cotejo documental.
 
 Para B210–B236 ejecutar `node baston/verificarVoces.js I.csv tablets.json` desde la raíz con los dos archivos de la sección siguiente. Se comprobó con Node.js 24.14.0. Las diez salidas usan las medidas guardadas en el repositorio. En Windows con PowerShell 7 se pueden verificar también las dos extracciones mediante `node baston/verificarVoces.js I.csv tablets.json keur.jpg dibujoEv.png` con las copias exactas indicadas en [B216](planSiluetas.md) y [B219](calcoSerie.md). Las copias de consulta se verificaron localmente. El repositorio conserva los recuentos, las huellas y las fuentes. Las descargas a distinta escala o compresión no reproducen necesariamente los mismos píxeles. Los programas no validan traducciones ni restituciones de trazos.
 

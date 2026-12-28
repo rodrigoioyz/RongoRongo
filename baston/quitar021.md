@@ -33,6 +33,6 @@ En ambos casos el centro tiene **dos vecinos iguales a cada lado** tras reducirl
 
 Al volver a las letras de Rongopy, Hr2 #16–17 tiene **202 – 021t** frente a Pr2 #10, 202s. Pr9 #6–7 tiene **372 – 021t** frente a Hr9 #35, 372. En Pr9 la figura anterior lleva interrogante en el archivo y en Hr2 hay una diferencia adicional de forma en 202s. Son dos ejemplos de la grafía reducida baja 021t, representada separadamente en esa edición. No son los apilamientos 021:090 del Bastón. Es posible que una edición agrupe lo que otra registra en un campo independiente. Véase [B115](campoExtra.md) sobre las variantes reducidas.
 
-Solo se propone un contraste gráfico entre conservar y omitir un elemento en traducciones editoriales del mismo pasaje. Los candidatos de H y P no certifican el significado lingüístico de 021 ni su presencia en todas las copias. Deben cotejarse las versiones de Q y el dibujo antes de trasladar una regla.
+Solo se propone un contraste gráfico entre conservar y omitir un elemento en transcripciones editoriales del mismo pasaje. Los candidatos de H y P no certifican el significado lingüístico de 021 ni su presencia en todas las copias. Deben cotejarse las versiones de Q y el dibujo antes de trasladar una regla.
 
 Ejecutar `node baston/quitar021.js I.csv tablets.json --verificar`. El resultado conserva los pares de un solo lado y distingue las dos distancias. El algoritmo elimina cada ocurrencia de 021 de una en una, junto al separador anterior si lo tiene o al posterior si es inicial.
