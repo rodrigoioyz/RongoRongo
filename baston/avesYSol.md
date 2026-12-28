@@ -16,7 +16,7 @@ En D1 y D2 se localiza el ejemplo una sola vez, aun buscando las cifras en grupo
 
 [Heide-Margaret Esen-Baur, 2011, *Towards an Understanding of Rongorongo*, Anthropos 106, figs. 2 y 3](https://www.inlibra.com/document/download/pdf/uuid/a209763f-7800-303a-833b-83fff4457df2#page=3) remite a Fischer (1995a, p. 102) y localiza el ejemplo en la tercera línea del extracto, figuras segunda a cuarta. Señala asimismo la falta de coincidencias de contenido con los cantos. Su figura reproduce una propuesta de lectura, no otra recitación del Bastón.
 
-En esa hipótesis 606 es el primer participante y **076 aporta la relación con el segundo**. La expresión *ka pu*, que introduce lo nacido, se **restituye** antes del tercer participante, como explica [Russell, pp. 292–293](https://www.academia.edu/42109904/Weitenberg_Mem_Vol). No hay un cuarto grupo independiente entre 700 y 008. Aceptar provisionalmente la interpretación de Fischer situaría en Y al segundo participante y en Z al producto, no a una sola persona con dos nombres. No se ha demostrado que las glosas sean correctas.
+En esa hipótesis 606 es el primer participante y **076 aporta la relación con el segundo**. La expresión *ka pū*, que introduce lo nacido, se **restituye** antes del tercer participante, como explica [Russell, pp. 292–293](https://www.academia.edu/42109904/Weitenberg_Mem_Vol). No hay un cuarto grupo independiente entre 700 y 008. Aceptar provisionalmente la interpretación de Fischer situaría en Y al segundo participante y en Z al producto, no a una sola persona con dos nombres. No se ha demostrado que las glosas sean correctas.
 
 ## Control con el canto
 

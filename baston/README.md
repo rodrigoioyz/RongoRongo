@@ -110,6 +110,22 @@ En el orden habitual de las cláusulas transitivas de [la muestra histórica](na
 
 **Qué separaría las hipótesis.** Un paralelo externo con el mismo inicio, un predicado identificado por otra vía y una expresión cuya función de sujeto o de complemento se conserve al cambiar de posición. Para el modelo de dos predicaciones sería decisivo atestiguar el segundo enlace en una variante más explícita. Un recuento adicional de voces cercanas a un signo solo, sin recuperar la construcción, no resolvería esa identificación.
 
+## Identidad y nacimiento
+
+**La pregunta sobre Y y Z tiene una respuesta lingüística y otra epigráfica.** En los [dos relatos rapanui](dosRelatos.md), *te poki ko Tuu-ma-heke* y *ko Tuu-ma-heke te poki* nombran al mismo niño al nacer. Después se puede seguir al mismo personaje en un episodio distinto, con el título de jefe. Esto demuestra que dos expresiones en orden variable pueden designar a un solo individuo. Carecemos de una correspondencia entre ese niño y un pasaje de la inscripción.
+
+| Hipótesis | Resultado en el Bastón |
+|---|---|
+| Y y Z son dos nombres exclusivos de la misma persona. | El mejor diccionario uno a uno [cubre 88 de 218 tríos](nombresExclusivos.md). Ningún tipo recurrente en un puesto tiene siempre el mismo compañero. |
+| Cada forma es siempre título o siempre nombre, en cualquier orden. | Hacen falta [al menos nueve excepciones](clasesYZ.md). Entre los 168 tríos con grupos e inicio siguiente cotejados siguen haciendo falta cuatro. |
+| Una misma forma puede cumplir las dos funciones. | [Seis soluciones](clasesFlexibles.md) explican el conjunto al permitir cuatro tipos flexibles. 070 y 090 figuran en las seis. En [148 de 999 controles](controlFlexibles.md) bastan cuatro o menos. Este ajuste deja abierta la identidad. |
+| El mismo episodio se reconoce por dos personas que reaparecen en el rito. | En [31 ventanas consecutivas de cuatro entradas](dosEpisodios.md) no hay tal retorno. Ninguna empieza con dos X.076 idénticos. Por ello el contraste que requería ese inicio no llegó a ser evaluable. |
+| X.076 dice que alguien nace. | [I12#56–58](avesYSol.md) contiene 606.076 – 700 – 008. En la lectura atribuida a Fischer, la primera relación es sexual y *ka pū* se sobreentiende entre 700 y 008. El ejemplo no localiza un verbo de nacimiento en X.076. |
+
+**Qué aporta la escritura.** [Doce detalles reproducibles del calco](calcosIdentidad.md) permiten revisar las [inversiones](invertirYZ.md) y las [divisiones dudosas](cortesIdentidad.md). Entre 174 entradas cotejables por componentes, ambas matrices unen 076 con X en 171. Solo una discrepa en la unión de Y con Z, I4#106. La disposición de los trazos orienta la segmentación. No revela por sí sola si dos grupos remiten a dos personas o a una.
+
+**Qué falta para decidir.** Se necesita una lectura localizada en otra fuente que permita reconocer a un individuo con una sola designación y con dos, o distinguir a ambos participantes por lo que ocurre después. Para el verbo hace falta conservar a esos participantes en dos acciones independientemente identificadas, como ocurre en los relatos con el parto y el tratamiento del cordón. Sigue abierta la posibilidad de una expresión nominal de filiación sin verbo escrito.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -299,8 +315,25 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B143 · Omitir Y](omitirY.md) | Dos casos tras 090.076 y control exacto por línea. |
 | [B144 · Los tres puestos](tresPuestos.md) | Contraste de 071 y 070 en doce entradas. |
 | [B145 · Síntesis y verificación](#verbo-nacido-y-nombre-propio) | Dieciséis cálculos reproducibles y controles cruzados. |
+| [B146 · Criterios](planIdentidad.md) | Separar identidad, clases gramaticales y acontecimiento. |
+| [B147 · Dos clases fijas](clasesYZ.md) | Mínimo de excepciones en los 218 tríos. |
+| [B148 · Dos relatos](dosRelatos.md) | Una persona con dos órdenes y dos acciones. |
+| [B149 · Cotejo gráfico](cotejoClases.md) | 071, 090 y 600 en tres líneas. |
+| [B150 · Control de las clases](calibrarClases.md) | Calibración con las frecuencias de cada línea. |
+| [B151 · Dos episodios](dosEpisodios.md) | Retorno de dos identificadores en el mismo orden o en el inverso. |
+| [B152 · Dos códigos de ave](dosCodigosAve.md) | Diferenciar 631 y 606 antes de buscar el pasaje. |
+| [B153 · I12#56–58](avesYSol.md) | Distinguir la primera relación del nacimiento sobreentendido. |
+| [B154 · Calco](calcosIdentidad.md) | Variantes de 071 y localización del ejemplo de las aves. |
+| [B155 · Dos nombres exclusivos](nombresExclusivos.md) | Capacidad del mejor diccionario uno a uno. |
+| [B156 · Inversión](invertirYZ.md) | 071 con 600 y 700, con dos detalles de I10 e I13. |
+| [B157 · Agrupación](cortesIdentidad.md) | Cuatro cortes discrepantes y sus recortes en el dibujo. |
+| [B158 · Funciones variables](clasesFlexibles.md) | Mínimo de tipos que pueden cambiar de clase. |
+| [B159 · Control de frecuencia](controlFlexibles.md) | Cálculo independiente de los mínimos y de los signos imprescindibles. |
+| [B160 · Síntesis](#identidad-y-nacimiento) | Diez cálculos, doce detalles y [comprobación conjunta](verificarIdentidad.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B146–B160 ejecutar `node baston/verificarIdentidad.js I.csv Barthel_I.png` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [Barthel_I.png](https://upload.wikimedia.org/wikipedia/commons/5/54/Barthel_I.png). En la comprobación con Node.js 24.14.0 se verificaron diez salidas completas, los doce PNG y las relaciones entre resultados. La comparación de PNG es byte a byte y puede depender de la versión de compresión. El cotejo de los relatos y la inspección de los trazos son manuales.
 
 Para B123–B145 ejecutar `node baston/verificarPapeles.js I.csv` desde la raíz con Node.js 20 o posterior y [el CSV de la versión fijada](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). El [verificador](verificarPapeles.js) recalcula los dieciséis resultados, comprueba las huellas de las entradas y las relaciones entre tablas. Los textos históricos, las identificaciones manuales y el cotejo con los facsímiles se auditan en los enlaces de cada estudio.
 
