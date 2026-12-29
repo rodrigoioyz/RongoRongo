@@ -1,0 +1,319 @@
+{
+  "porLinea": {
+    "n": 1297,
+    "b": 73,
+    "auc": 0.6094849288,
+    "lineas": 13,
+    "cupo": 138,
+    "halladas": 12,
+    "esperadas": 7.7987476203,
+    "precision": 0.0869565217,
+    "cobertura": 0.1643835616
+  },
+  "izquierda": {
+    "n": 1297,
+    "b": 73,
+    "auc": 0.5655424762,
+    "lineas": 13,
+    "cupo": 138,
+    "halladas": 14,
+    "esperadas": 7.7987476203,
+    "precision": 0.1014492754,
+    "cobertura": 0.1917808219
+  },
+  "derecha": {
+    "n": 1297,
+    "b": 73,
+    "auc": 0.5675235966,
+    "lineas": 13,
+    "cupo": 138,
+    "halladas": 8.7916666667,
+    "esperadas": 7.7987476203,
+    "precision": 0.0637077295,
+    "cobertura": 0.12043379
+  },
+  "rareza": {
+    "n": 1297,
+    "b": 73,
+    "auc": 0.5554646291,
+    "lineas": 13,
+    "cupo": 138,
+    "halladas": 13.3666666667,
+    "esperadas": 7.7987476203,
+    "precision": 0.0968599034,
+    "cobertura": 0.1831050228
+  },
+  "secciones": {
+    "global": {
+      "n": 1297,
+      "b": 73,
+      "auc": 0.6145528648,
+      "lineas": 13,
+      "cupo": 138,
+      "halladas": 15,
+      "esperadas": 7.7987476203,
+      "precision": 0.1086956522,
+      "cobertura": 0.2054794521
+    },
+    "evaluarInicio": {
+      "n": 564,
+      "b": 41,
+      "auc": 0.5869477618,
+      "lineas": 5,
+      "cupo": 61,
+      "halladas": 8,
+      "esperadas": 4.4214088383,
+      "precision": 0.131147541,
+      "cobertura": 0.1951219512
+    },
+    "evaluarFinal": {
+      "n": 733,
+      "b": 32,
+      "auc": 0.6318060542,
+      "lineas": 8,
+      "cupo": 77,
+      "halladas": 7,
+      "esperadas": 3.377338782,
+      "precision": 0.0909090909,
+      "cobertura": 0.21875
+    },
+    "por": [
+      {
+        "id": "I11",
+        "n": 101,
+        "b": 0,
+        "auc": null,
+        "cupo": 11,
+        "halladas": 0,
+        "esperadas": 0
+      },
+      {
+        "id": "I10",
+        "n": 101,
+        "b": 5,
+        "auc": 0.6291666667,
+        "cupo": 11,
+        "halladas": 1,
+        "esperadas": 0.5445544554
+      },
+      {
+        "id": "I9",
+        "n": 95,
+        "b": 10,
+        "auc": 0.4888235294,
+        "cupo": 10,
+        "halladas": 3,
+        "esperadas": 1.0526315789
+      },
+      {
+        "id": "I8",
+        "n": 93,
+        "b": 9,
+        "auc": 0.4755291005,
+        "cupo": 10,
+        "halladas": 1,
+        "esperadas": 0.9677419355
+      },
+      {
+        "id": "I7",
+        "n": 83,
+        "b": 8,
+        "auc": 0.64,
+        "cupo": 9,
+        "halladas": 2,
+        "esperadas": 0.8674698795
+      },
+      {
+        "id": "I6",
+        "n": 91,
+        "b": 9,
+        "auc": 0.7012195122,
+        "cupo": 10,
+        "halladas": 1,
+        "esperadas": 0.989010989
+      },
+      {
+        "id": "I5",
+        "n": 74,
+        "b": 9,
+        "auc": 0.5042735043,
+        "cupo": 8,
+        "halladas": 0,
+        "esperadas": 0.972972973
+      },
+      {
+        "id": "I4",
+        "n": 98,
+        "b": 5,
+        "auc": 0.5913978495,
+        "cupo": 10,
+        "halladas": 1,
+        "esperadas": 0.5102040816
+      },
+      {
+        "id": "I3",
+        "n": 87,
+        "b": 6,
+        "auc": 0.5853909465,
+        "cupo": 9,
+        "halladas": 2,
+        "esperadas": 0.6206896552
+      },
+      {
+        "id": "I2",
+        "n": 91,
+        "b": 3,
+        "auc": 0.6231060606,
+        "cupo": 10,
+        "halladas": 1,
+        "esperadas": 0.3296703297
+      },
+      {
+        "id": "I1",
+        "n": 94,
+        "b": 3,
+        "auc": 0.6355311355,
+        "cupo": 10,
+        "halladas": 0,
+        "esperadas": 0.3191489362
+      },
+      {
+        "id": "I14",
+        "n": 98,
+        "b": 2,
+        "auc": 0.6484375,
+        "cupo": 10,
+        "halladas": 1,
+        "esperadas": 0.2040816327
+      },
+      {
+        "id": "I13",
+        "n": 108,
+        "b": 2,
+        "auc": 0.8891509434,
+        "cupo": 11,
+        "halladas": 1,
+        "esperadas": 0.2037037037
+      },
+      {
+        "id": "I12",
+        "n": 83,
+        "b": 2,
+        "auc": 0.5771604938,
+        "cupo": 9,
+        "halladas": 1,
+        "esperadas": 0.2168674699
+      }
+    ]
+  },
+  "porLineaEnInicio": {
+    "n": 564,
+    "b": 41,
+    "auc": 0.5205259616,
+    "lineas": 5,
+    "cupo": 61,
+    "halladas": 5,
+    "esperadas": 4.4214088383,
+    "precision": 0.0819672131,
+    "cobertura": 0.1219512195
+  },
+  "porLineaEnFinal": {
+    "n": 733,
+    "b": 32,
+    "auc": 0.6650842833,
+    "lineas": 8,
+    "cupo": 77,
+    "halladas": 7,
+    "esperadas": 3.377338782,
+    "precision": 0.0909090909,
+    "cobertura": 0.21875
+  },
+  "nuevos": {
+    "n": 1029,
+    "b": 65,
+    "auc": 0.5560643697,
+    "lineas": 13,
+    "cupo": 109,
+    "halladas": 9,
+    "esperadas": 6.9188454902,
+    "precision": 0.0825688073,
+    "cobertura": 0.1384615385
+  },
+  "literales": {
+    "n": 1297,
+    "b": 73,
+    "auc": 0.6028459331,
+    "lineas": 13,
+    "cupo": 138,
+    "halladas": 15,
+    "esperadas": 7.7987476203,
+    "precision": 0.1086956522,
+    "cobertura": 0.2054794521
+  },
+  "sinElevados": {
+    "n": 1267,
+    "b": 73,
+    "auc": 0.6049827047,
+    "lineas": 13,
+    "cupo": 134,
+    "halladas": 11,
+    "esperadas": 7.7641573096,
+    "precision": 0.0820895522,
+    "cobertura": 0.1506849315
+  },
+  "con076": {
+    "n": 410,
+    "b": 70,
+    "auc": 0.525086551,
+    "lineas": 13,
+    "cupo": 46,
+    "halladas": 9,
+    "esperadas": 8.0243144397,
+    "precision": 0.1956521739,
+    "cobertura": 0.1285714286
+  },
+  "sin076": {
+    "n": 887,
+    "b": 3,
+    "auc": 0.6444444444,
+    "lineas": 1,
+    "cupo": 96,
+    "halladas": 1,
+    "esperadas": 0.3333333333,
+    "precision": 0.0104166667,
+    "cobertura": 0.3333333333
+  },
+  "componentes": {
+    "n": 1530,
+    "b": 77,
+    "auc": 0.6371610164,
+    "lineas": 13,
+    "cupo": 159,
+    "halladas": 14,
+    "esperadas": 8.0478806867,
+    "precision": 0.0880503145,
+    "cobertura": 0.1818181818,
+    "fusion": 31,
+    "interiores": 202,
+    "barrasEnFusion": 4,
+    "maxMarcas": 1
+  },
+  "ponderacion": [
+    {
+      "criterio": "por barra",
+      "auc": 0.5680183194,
+      "ge": 432,
+      "cola": 0.0866
+    },
+    {
+      "criterio": "por par",
+      "auc": 0.5721589972,
+      "ge": 372,
+      "cola": 0.0746
+    }
+  ],
+  "revision": {
+    "ge": 627,
+    "cola": 0.1256
+  }
+}
