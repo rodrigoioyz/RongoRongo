@@ -1,0 +1,10 @@
+# B429 · Control de la elección de referencias de B428
+
+29 de diciembre de 2026 · [Resultado anterior](dosReferencias.md)
+
+Las referencias de B428 se eligieron tras observar los ejemplos. Para comprobar cuánto depende el resultado de esa decisión, el programa elegirá referencias en tres tablillas y las aplicará a la cuarta por turno. Ya se conocen los datos y se han explorado manualmente algunas parejas. Se evalúa la selección automática dentro de este corpus y no una muestra inédita.
+
+1. Se usan las dos ediciones por separado. Para cada número gráfico excepto 0, 999, 001, 013, 110 y 200, contar por línea los grupos legibles que lo contienen. Para cada código oral salvo 3 (*te*) y 6 (*henua*), contar los segmentos que lo contienen. Una repetición dentro del grupo o segmento cuenta una vez.
+2. En las tres piezas de entrenamiento, admitir un signo de referencia si aparece en al menos ocho líneas. Elegir la palabra que maximice el doble de la suma por línea de los mínimos de los dos conteos dividido por el total de ambos conteos. Descartar empates en el primer lugar. Umbral principal 0,60. Informar también 0,50 y 0,70.
+3. En la pieza reservada, exigir la misma cantidad positiva de marcas y expresiones en la línea. Emparejar por orden y predecir el segmento inmediatamente contiguo en el lado del grupo examinado, sin cambiar distancias. Excluir grupos ilegibles. Examinar 001 simple, 013, 110 y 200. Para los tres últimos admitir también los compuestos, informando el tipo completo. No trasladar la excepción de Ab8 de B427.
+4. Contar una vez las predicciones que coincidan en lugar gráfico y oral. Apartar los desacuerdos y las asignaciones que reclamen una misma posición oral para varios centros de un mismo objetivo. Informar posiciones y cobertura, aciertos con *henua*, expresión exacta y presencia de la palabra del lado opuesto. Si un centro tiene dos referencias coincidentes, comparar con el promedio de sus lados opuestos disponibles. Conservar el desglose por tablilla y los fallos. No seleccionar el umbral según el resultado.
