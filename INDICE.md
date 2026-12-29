@@ -4,6 +4,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Las manos y las cabezas en el recitado](#las-manos-y-las-cabezas-en-el-recitado)
 - [Espacio y dirección de la mano](#espacio-y-dirección-de-la-mano)
 - [Las manos de 384 y 386](#las-manos-de-384-y-386)
 - [386 y las expresiones de pesca](#386-y-las-expresiones-de-pesca)
@@ -18,6 +19,30 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Las manos y las cabezas en el recitado
+
+[Conclusión B573](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/cuerpos.md) · [Las dos caras de Mamari](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/espacio/inversion069.png) · [Cómo verificar los resultados](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/cuerpos.md#reproducción) · [Versión completa de la investigación](https://github.com/rodrigoioyz/RongoRongo/tree/6921dc162abf6ba30ec1f431aa5d87fa8a960966)
+
+| Estudio | Qué aporta |
+|---|---|
+| [B557 · Cuatro familias](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/planCuerpos.md) | Cuándo puede aislarse una mano y qué letras hay que conservar. |
+| [B558 · Dieciocho parejas](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/coberturaCuerpos.md) | Qué cuerpos permiten cambiar la mano dentro de un mismo renglón con voz. |
+| [B559 · Aruku Kurenga y la Gran Washington](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/marcoBS.md) | El entorno recupera solo Bv4 y Sa5 aun después de ocultar las figuras centrales. |
+| [B560 · Mano separada o incorporada](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/separarMano.md) | Dos ediciones discrepan entre 380.061 y 380.064. Ninguna imprime allí 384. |
+| [B561 · El adorno del codo](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/grupoCuerpos.md) | El gesto y la letra s varían por separado. Control conservando la unión de los grupos. |
+| [B562 · Calcos y fotos de B y S](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/laminaBS.md) | 574s y 576s conservan 003. En B se intercalan dos componentes antes del 306s.003 común. |
+| [B563 · Inversión de 005 y 069](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/inversion069.md) | Los cuatro 002 y las cuatro menciones de inoino sitúan el intercambio en Ca9 y Cb9. |
+| [B564 · Contraprueba de 069](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/control069.md) | Fuera de las dos líneas, los demás 069 no anticipan la expresión kua puo. |
+| [B565 · Seis segmentos con puo y pouo](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/cabezasPuo.md) | Todos caen cerca de la serie 500, pero la mayoría de esas figuras carece de la pareja oral. |
+| [B566 · Las dos caras de Mamari](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/lamina069.md) | Fotografías, calcos y coordenadas de los dos signos que intercambian posiciones. |
+| [B567 · Qué dicen los vecinos](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/anclasPuo.md) | La expresión vae oho precede a 574. Comparación con otros cinco pasajes. |
+| [B568 · Control de selección](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/planParesPuo.md) | Fijar 572 parejas y siete centenas tras reconocer el primer resultado. |
+| [B569 · Comparación de 4004 cruces](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/paresPuo.md) | Los dos cruces completos contienen puo y comparten cuatro segmentos. |
+| [B570 · Las doce menciones de puo](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/manoPuo.md) | Qué queda al retirar la centena 500 o las manos estudiadas. El caso de 045 en Aa6. |
+| [B571 · Ponerse un tocado](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/lexicoPuo.md) | Distinguir el verbo posible, el nombre del objeto, el peinado y la lectura del signo. |
+| [B572 · Tres 522f en Mamari](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/rotulosPuo.md) | Metoro repite ariki en Cb13 y añade puo haú solo en la segunda posición. |
+| [B573 · Balance y reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/cotejo/cuerpos.md) | Qué puede atribuirse a la mano, a la cabeza y al orden de las frases. |
 
 ## Espacio y dirección de la mano
 
@@ -201,7 +226,7 @@
 
 Los enlaces de esta serie apuntan a la [versión de B498](https://github.com/rodrigoioyz/RongoRongo/tree/a5e3c16f03b8904c1a7645d27dc825a758e1689c). Las fichas indican qué resultados proceden de la transcripción, del dibujo o de una fotografía.
 
-- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B556](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
+- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B573](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
 
 ### Sustituciones y nombres
 
