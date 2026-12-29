@@ -6,19 +6,20 @@ Estudiamos las inscripciones de Rapa Nui comparando el trazo de cada figura, los
 
 ## Estado de la investigación
 
-**29 de diciembre de 2026 · [B445 · ¿Qué cambia entre 001 y 011?](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/cotejo/once.md)**
+**29 de diciembre de 2026 · [B458 · ¿Por qué lleva 011 la pareja de Aa5 y Gr8?](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/cotejo/doble.md)**
 
-En un pasaje de las dos tablillas de San Petersburgo, una barra lisa ocupa el lugar de una rayada. En otra pieza, Aruku Kurenga, la expresión *ki te henua* puede acompañar a las dos formas bajo una alineación que depende de otras palabras. No se ha demostrado que las rayas añadan un significado fijo ni que *henua* fuera la lectura de ambos signos.
+Tahua y la Pequeña Santiago conservan dos figuras con una barra rayada ante un grupo que empieza por 002. En Tahua hay además una barra lisa inmediatamente antes de la pareja. La expresión *ka piripiri* pudo describir el contacto entre las figuras. La recitación no permite determinar si el rayado indica una propiedad ni si el conjunto nombra una tierra o una persona.
 
 | Para explorar | Empezar aquí |
 |---|---|
-| El dibujo y la voz de Metoro | [Veinte barras en los calcos](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/cotejo/trazosOnce.md) · [Bv6 paso a paso](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/cotejo/ordenBv6.md) · [Prueba de vocabulario](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/cotejo/vocabularioOnce.md) |
-| El Bastón de Santiago y la tablilla de Honolulu | [Registro B01–B445](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/README.md) · [El signo 076](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/funcion076B.md) · [021 y 090](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/rango021.md) |
-| Nombres, atributos y repeticiones | [013, 027, 110 y 200](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/README.md#qué-distingue-a-013-027-110-y-200) · [13 y V13](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/README.md#títulos-y-repeticiones) |
+| La pareja de Aa5 y Gr8 | [Dibujos y posiciones](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/cotejo/figuraDoble.md) · [Qué pudo decir Metoro](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/cotejo/predicadoDoble.md) · [Territorio, nombre o atributo](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/cotejo/doble.md) |
+| El dibujo y la voz de Metoro | [B445 · 001 y 011](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/cotejo/once.md) · [Veinte barras en los calcos](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/cotejo/trazosOnce.md) · [Bv6 paso a paso](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/cotejo/ordenBv6.md) · [Prueba de vocabulario](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/cotejo/vocabularioOnce.md) |
+| El Bastón de Santiago y la tablilla de Honolulu | [Registro B01–B458](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/baston/README.md) · [El signo 076](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/baston/funcion076B.md) · [021 y 090](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/baston/rango021.md) |
+| Nombres, atributos y repeticiones | [013, 027, 110 y 200](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/baston/README.md#qué-distingue-a-013-027-110-y-200) · [13 y V13](https://github.com/rodrigoioyz/RongoRongo/blob/ddfb22401d8578672d4a44c0489dcabf708323ad/baston/README.md#títulos-y-repeticiones) |
 | Mamari y otras tablillas | [Las 28 líneas de Mamari](mamari/README.md#mamari-línea-por-línea) · [Serie 022](serie022/README.md) · [Inventario de signos](inventario/cotejo.md) |
 | Historia del proyecto | [Catorce puntos de entrada](#catorce-puntos-de-entrada) · [Bitácora](iteraciones/README.md) · [Correcciones](docs/CONTINUIDAD.md) |
 
-Los informes B y sus programas se enlazan a la [versión de investigación del 29 de diciembre](https://github.com/rodrigoioyz/RongoRongo/tree/25276e0237b2e3bb5713f8aa1abfa7726eee1d20). El [índice temático](INDICE.md) reúne las series anteriores y los controles que conviene consultar antes de ensayar otra lectura.
+Los informes B y sus programas se enlazan a la [versión de investigación del 29 de diciembre](https://github.com/rodrigoioyz/RongoRongo/tree/ddfb22401d8578672d4a44c0489dcabf708323ad). El [índice temático](INDICE.md) reúne las series anteriores y los controles que conviene consultar antes de ensayar otra lectura.
 
 ## Contexto
 
