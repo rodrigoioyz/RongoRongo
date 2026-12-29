@@ -276,6 +276,18 @@ La [serie de Londres](serieK.md) favorece leer 73.6 en el grupo discutido, con 1
 
 **Qué observación distinguiría las hipótesis.** Para 021 se necesita una pareja con centro y tercero constantes y un referente fijado independientemente, o el mismo cambio de función repetido con otras bases. Para 13 hace falta un 13 sin V suelto con voz localizable, comparable a un V13 suelto en una posición equivalente. Una foto puede dirimir la forma de un trazo. Para establecer una palabra hará falta además un contraste lingüístico.
 
+## Títulos y repeticiones
+
+**28 de diciembre de 2026 · B348–B365** · [Preguntas y pruebas anteriores](planRango.md) · [Comprobación conjunta](verificarRango.js)
+
+**¿Marca 021 un título de 090?** En I13 se encuentran los dos usos juntos, `21:V90.76 – 21h – 20.10`. La propuesta de títulos que siguen a 076 se aplica al lado del segundo 21. No explica por sí sola el círculo sobre 090. El [cotejo de la figura de Davletshin con el impreso de Barthel](rango021.md) revela otra dificultad en I13, donde la transcripción da 22h ante V530. En [relatos con los portadores identificados](rangoHistorico.md) se ve cambiar el título o su titular. No se recuperó ese traslado de la marca en las parejas de bases del Bastón. En las [83 líneas con recitado](rangoVoz.md), 77 segmentos contienen *ariki*. En ninguno de los dos sentidos de la proyección se encuentra un grupo con 021 a cuatro posiciones o menos de esas menciones. Esas líneas no incluyen el Bastón. Quedan sin establecer el rango y la lectura de 021.
+
+**¿Qué aporta 13?** En la [lista de las tablillas de San Petersburgo](bordes13.md) ocupa el último lugar del contenido variable antes de 15–22. En P, 81.61 puede ir seguido por 13 o por 27. En Q, 551d puede llevar 13, 110 o 200 antes del par, con variantes del cierre. Entre los dos márgenes de P caben diez entradas completas si el par cierra y nueve si abre. La [distancia en el calco](espaciosPQ.md) favorece la unión con lo anterior solo en Q. Al predecir a partir de P y Q el signo que precede a la entrada con 200, se esperaría 13 en H. En ese sitio hay 110. No se puede trasladar el valor de un testimonio a otro automáticamente.
+
+**¿Qué aporta V13?** En [Ev6](rangoVoz.md), la fórmula *te manu – kua huki* tiene dos continuaciones diferentes. La primera, *te mea ke no te henua*, admite un análisis nominal. V13 podría corresponder a una especificación que sigue a la primera fórmula. En Br5 cambia el predicado y en Er4 faltan los flancos iguales. En los [dos paralelos históricos de igual longitud](marcosHistoricos.md) el centro contiene una palabra que depende de la continuación. Los límites gráficos no fijan por sí solos los de la frase. Ninguna de las dos grafías tiene una traducción demostrada.
+
+**El control de Tahua.** Se [fijó la pregunta](planPuestoA.md) y se [enumeraron los alineamientos posibles](puestoA.md). La asociación previa de tres lugares con *hetu*, *hetuu* y *hetu* depende de los supuestos de división. [En las otras 82 líneas](controlHetu.md) faltan ejemplos de 551 y 552 con voz. Falta una comparación que conserve la misma base y el cierre, añada 13 y permita identificar independientemente qué cambia en el recitado. Para el supuesto título haría falta distinguir en la madera las formas de I13 y reconocer al mismo portador en dos situaciones de rango conocido.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -633,8 +645,21 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B344 · Diseño de repeticiones](planRepeticiones13.md) | Fijar controles de uno a tres grupos alrededor de un signo simple. |
 | [B345–B346 · Repeticiones](repeticiones13.md) | Comparar contextos con y sin letras y controlar el número de ocasiones. |
 | [B347 · Balance](#el-alcance-de-021-y-las-dos-grafías-de-13) | [Ocho comprobaciones y cruces entre archivos](verificarAlcance.js). |
+| [B348 · Diseño](planRango.md) | Pruebas nuevas para títulos, centros y márgenes. |
+| [B349–B350 · Títulos y portadores](rangoHistorico.md) | Cinco nombres que se repiten, un título que cambia de titular y un caso de atribución dudosa. |
+| [B351–B353 · Dos posiciones de 021](rango021.md) | La figura 6b, el doble 21 de I13 y las parejas que conservan el orden. |
+| [B354–B356 · Rango y recitado](rangoVoz.md) | *Ariki*, *honui* y las continuaciones de Ev6 y Br5. |
+| [B357 · Límites de las frases](marcosHistoricos.md) | Dos casos históricos no escolares con cuatro palabras repetidas y seis intermedias. |
+| [B358–B360 · Límites de la lista](bordes13.md) | Márgenes, dirección del cierre y prueba de omisión de 13. |
+| [B361 · Espacio a cada lado de 13](espaciosPQ.md) | Siete tríos del calco de Barthel en P y Q bajo tres umbrales. |
+| [B362 · Diseño en Aa1](planPuestoA.md) | Condiciones para ubicar la cuarta entrada del recitado. |
+| [B363 · Alineamientos de Tahua](puestoA.md) | Seis modelos y los segmentos que quedan fijos en cada uno. |
+| [B364 · Control de *hetu*](controlHetu.md) | Localización de los otros 551 y búsqueda de un testigo oral. |
+| [B365 · Balance](#títulos-y-repeticiones) | [Verificador y cruces entre las fuentes](verificarRango.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B348–B365 ejecutar `node baston/verificarRango.js I.csv tablets.json` con los dos archivos públicos enlazados debajo. Se regeneran seis pruebas y se revisan los resultados históricos guardados. Para regenerar las siete se añade la ruta a la copia de investigación de [R198](../serie022/plan.md) como tercer argumento, `corpus_rapanui.csv`. El verificador usa los perfiles de los calcos ya extraídos. [B361](espaciosPQ.md) explica cómo volver a medir los dibujos originales de la comparación.
 
 Para B320–B347 ejecutar `node baston/verificarAlcance.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Se usó Node.js 24.14.0. Se verifican los datos numéricos, las ventanas de píxeles de I6 y Sb7, y sus correspondencias. Las lecturas del impreso, la inspección de los contornos de K y el análisis de los relatos se documentan por separado.
 
