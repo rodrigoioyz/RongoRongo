@@ -1,6 +1,6 @@
 # Bastón de Santiago y tablilla de Honolulu B.3629
 
-**28 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
+**29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -715,6 +715,18 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B404 · Variante del impreso](otraMano.md) | Buscar el cambio de disposición con cualquier acompañante, incluida la pista de Berlín. |
 | [B405 · Balance](#013-110-y-200-en-los-calcos-tahua-y-el-reverso-de-g) | [Cruzar los seis conjuntos de resultados](verificarInformeG.js). |
 | [B406 · Un 013, dos alineaciones](crucesCopias.md) | Verificar qué posiciones se cuentan varias veces al comparar H, P y Q. |
+| [B407 · Plan de cotejo](../cotejo/plan.md) | Distinguir las pruebas del proyecto de las 29 secciones de rochal. |
+| [B408 · Sustituciones](../cotejo/testigos.md) | Separar comparaciones que reutilizan una misma posición. |
+| [B409 · Vecinos](../cotejo/recuperacion.md) | Medir la recuperación de un signo conocido en otra pieza. |
+| [B410 · Listas](../cotejo/listas.md) | Diferenciar igualdad de entradas y pertenencia a una familia de 380.001. |
+| [B411 · Ev6](../cotejo/ev6.md) | Localizar 200.022, 010.110 y V13 bajo las dos numeraciones. |
+| [B412 · Mamari](../cotejo/kokore.md) | Mantener los tamaños de los siete tramos y variar su orden. |
+| [B413 · Dos recitadores](../cotejo/voces.md) | Evaluar las doce asociaciones posibles con dos piezas distintas. |
+| [B414 · El sexto 013](../cotejo/baston.md) | Localizar los segmentos y el desacuerdo de I11 en 200.076 ante 021. |
+| [B415 · Metoro](../cotejo/metoro.md) | Igualar las iteraciones del ajuste y reservar cada tablilla. |
+| [B416 · Posición](../cotejo/posicion.md) | Contrastar 200 con koia, 027 con ki te henua y 001 con te henua. |
+| [B417 · Líneas mixtas](../cotejo/mixtas.md) | Separar 001 suelto y compuesto conservando el renglón. |
+| [B418 · Balance de 29 secciones](../cotejo/README.md) | Antecedentes, discrepancias, pruebas y preguntas abiertas. |
 
 ## Comprobación y evidencia pendiente
 

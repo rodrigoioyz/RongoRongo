@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B405](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Cotejo de las 29 secciones de rochal · B407–B418](cotejo/README.md) · 29 de diciembre de 2026 · [Los seis 013 del Bastón](cotejo/baston.md) · [V13 en Ev6](cotejo/ev6.md) · [200 y la voz de Metoro](cotejo/posicion.md)
+
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B418](baston/README.md) · 29 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
 
 [013, 110 y 200 en los calcos, Tahua y el reverso de G](baston/README.md#013-110-y-200-en-los-calcos-tahua-y-el-reverso-de-g) · [Los diez controles gráficos](baston/controlesHQ.md) · [Qué cambia al corregir G](baston/capaG.md) · [El recitado de Keiti](baston/vozCuerpo.md) · [La variante de Tahua y el caso de Berlín](baston/otraMano.md)
 
