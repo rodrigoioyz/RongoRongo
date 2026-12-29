@@ -2,7 +2,7 @@
 
 29 de diciembre de 2026 · [Criterios](contrastes386.md) · [Programa](copias386.js) · [Sitios, pares y controles](copias386.json)
 
-**En dos versiones de un pasaje se conservan dos posiciones de pez a pesar del cambio de 700 a 710.** Es un ejemplo sin voz de Metoro. La copia conserva la pareja. Se ignora si el lector debía decir «dos», un nombre colectivo o una fórmula entera.
+**En dos versiones de un pasaje se conservan dos posiciones de pez.** La edición digital cambia de 700 a 710. [El impreso distingue 700f de V700f](variantes386.md#precisión-documental-para-la-pareja-de-peces). Es un ejemplo sin voz de Metoro. La copia conserva la pareja. Se ignora si el lector debía decir «dos», un nombre colectivo o una fórmula entera.
 
 | Línea y grupos en D1 | Antes | Dos grupos independientes | Después |
 |---|---|---|---|
