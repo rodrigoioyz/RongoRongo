@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -833,6 +833,39 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B498 · Balance de 710 y 711](../cotejo/ika.md) | Qué relación guardan con *ika* y cómo reproducir los nueve cálculos. |
 
 [Verificar B485–B498](../cotejo/ika.md#reproducción)
+
+## B499–B524 · La figura 386 y las expresiones de pesca
+
+| Estudio | Qué aporta |
+|---|---|
+| [B499 · Separar voz y figura](../cotejo/plan386.md) | Se reservan los lugares sin la escena de pesca. |
+| [B500 · Inventario crítico](../cotejo/catalogo386.md) | Los casos dudosos de Aa6 y Aa8 y la propuesta de recitar. |
+| [B501 · Siete sitios sin los peces de Aa7 y Er9](../cotejo/voz386.md) | Qué queda de cinco coincidencias si se retira Aa6. |
+| [B502 · Cuatro intervalos](../cotejo/marcos386.md) | Aa8 y Aa6 dan apoyo. Er4 y Aa2 limitan su alcance. |
+| [B503 · El orden de Ev7](../cotejo/ev7386.md) | Una mención de *tara* separa *tagata* de 386. |
+| [B504 · Forma y número](../cotejo/disposicion386.md) | Qué predicciones quedan después de excluir los pasajes conocidos. |
+| [B505 · Plan para las copias y Bv9](../cotejo/contrastes386.md) | Cómo evitar completar un dibujo con el recitado. |
+| [B506 · Peces en textos paralelos](../cotejo/copias386.md) | Qué se conserva en las parejas de H y P. |
+| [B507 · 384 en el lugar de 386](../cotejo/variantes386.md) | El paralelo Hv6 y Pv7 y el caso más corto con 381. |
+| [B508 · Dos colas y un pez](../cotejo/colas386.md) | El alcance de *erua* en Aa6 y los cortes de *tui* en Ab1. |
+| [B509 · El borde de Bv9](../cotejo/borde386.md) | El calco y la imagen no confirman dos cuerpos. |
+| [B510 · Pruebas de cantidad](../cotejo/planCantidad386.md) | Cómo separar la serie del nombre de la especie. |
+| [B511 · Tres peces, un ave y otro pez](../cotejo/manos386.md) | Delimitación de Ca5 por dos figuras de brazos levantados. |
+| [B512 · Distancias entre series](../cotejo/distancia386.md) | Ev2 y los falsos emparejamientos de Aa7 y Ab4. |
+| [B513 · Niños y tiburones](../cotejo/vecinos386.md) | Qué se cuenta en Ca4 y Ca5 incluso si se deja una laguna. |
+| [B514 · La persona de Br7](../cotejo/relevo386.md) | 384 entre las referencias a tierra y sol. El primer 386 de Aa6. |
+| [B515 · La esquina del calco](../cotejo/mano386.md) | Sensibilidad de la clasificación de 386 y 746 a un píxel. |
+| [B516 · El pez de Aa3](../cotejo/insercion386.md) | Tres referencias a aves dejan una acción junto a 700. |
+| [B517 · Los sufijos de Aa3](../cotejo/letras386.md) | Cambian también dos variantes a la izquierda del pez. |
+| [B518 · Acción y objeto](../cotejo/alcance386.md) | Diferencia entre las nueve construcciones de *tui* con *ika*. |
+| [B519 · Persona y pez](../cotejo/orden386.md) | Dos órdenes posibles en Er9 y Cb11. El sentido histórico de *tangata ika*. |
+| [B520 · Hipótesis de la mano bifurcada](../cotejo/planManos386.md) | Prueba de la propuesta de Barthel sin usar la familia de 386. |
+| [B521 · Otras tres figuras de H](../cotejo/alternar386.md) | Dónde se repite el cambio de mano y cuánto depende de las copias. |
+| [B522 · Las letras de los vecinos](../cotejo/detalle386.md) | Hr6 y Qr6 coinciden en detalle, pero discrepan las ediciones de H. |
+| [B523 · Los cuatro calcos](../cotejo/trazos386.md) | Dónde mirar la orientación de las dos personas de Pv7. |
+| [B524 · Balance y reproducción](../cotejo/tagata386.md) | Qué puede leerse con apoyo de la voz de Metoro y qué sigue abierto. |
+
+[Verificar B499–B524](../cotejo/tagata386.md#reproducción)
 
 ## Comprobación y evidencia pendiente
 
