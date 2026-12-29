@@ -2,6 +2,8 @@
 
 [Portada](README.md) · [Contexto](README.md#contexto) · [Referencias](docs/BIBLIOGRAFIA.md#referencias) · [Protocolo para una prueba nueva](iteraciones/plantilla.md)
 
+[Auditoría hasta B618](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/README.md) · [Agenda para evitar repeticiones](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/agenda.md) · [Rastro de fuentes](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/rastro.tsv) · [Controles reproducibles](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/metodo.md)
+
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
 - [La elección de 099 y el orden de 605](#la-elección-de-099-y-el-orden-de-605)
