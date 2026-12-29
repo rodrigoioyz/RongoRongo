@@ -23,6 +23,8 @@ Una columna libre excluye una línea de tinta continua que cruce esa columna den
 
 ## Cómo repetirlo
 
-Descargar las versiones originales de [Barthel Aa](https://commons.wikimedia.org/wiki/File:Barthel_Aa.png), [Barthel Gr](https://commons.wikimedia.org/wiki/File:Barthel_Gr.png) y [Fischer Va](https://commons.wikimedia.org/wiki/File:Fischer_Va.png). En un directorio DATOS guardarlas como `figuraDobleAa.png`, `figuraDobleGr.png` y `figuraDoblefva.png`. El JSON conserva dimensiones y huella SHA-256. Con PowerShell para Windows desde la raíz usar `./cotejo/trazoCierre.ps1 -Directorio DATOS -Verificar`.
+Los archivos proceden de [Barthel Aa](https://commons.wikimedia.org/wiki/File:Barthel_Aa.png), [Barthel Gr](https://commons.wikimedia.org/wiki/File:Barthel_Gr.png) y [Fischer Va](https://commons.wikimedia.org/wiki/File:Fischer_Va.png). Para el cotejo completo en un directorio DATOS se usaron copias de **1000 × 161**, 553 × 298 y 812 × 113 píxeles respectivamente, guardadas como `figuraDobleAa.png`, `figuraDobleGr.png` y `figuraDoblefva.png`. El PNG de Aa alojado en Commons es mayor. No deben aplicarse las coordenadas de esta reducción directamente al original. Otra muestra o método de reducción puede cambiar los píxeles y la huella. El JSON conserva dimensiones y huella SHA-256. Con PowerShell para Windows desde la raíz usar `./cotejo/trazoCierre.ps1 -Directorio DATOS -Verificar`.
+
+Para reproducir las 40 mediciones sin depender de las copias PNG usar `node cotejo/verificarCierre.js --perfiles`. [El verificador](verificarCierre.js) vuelve a calcular las distancias desde los mínimos de columna guardados en el JSON. La elección de los ejes es visual.
 
 La [transcripción de Aa5](https://kohaumotu.org/rongorongo_org/a/aa05.html) distingue 002a en ambos lugares. Esa identificación más específica no está asegurada en G o V. **Que 002 se dibuje por separado no establece si termina la misma oración.** Para eso hay que comparar las unidades orales.

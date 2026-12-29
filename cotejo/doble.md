@@ -4,6 +4,8 @@
 
 **El rayado se conserva en una combinación concreta, 200.200.011 seguida de 002.** La hipótesis de trabajo más económica es una convención para dibujar esa combinación. El significado del rayado sigue abierto. En el recitado de Tahua hay un indicio de que Metoro pudo describir a las figuras como juntas. No podemos trasladar esas palabras a Gr8 ni atribuirlas al escriba.
 
+[Continuación B459–B470 · El lugar de 002 y la lectura de 011.010](cierre.md)
+
 ## Qué cambia y qué se conserva
 
 En el [dibujo de Tahua](https://www.helulf.se/Rongorongo/Glyphs/A/Aa5-37F.jpg) la figura derecha alcanza una barra con divisiones. En el [calco de la línea completa y sus paralelos](figuraDoble.md) se aprecia otro detalle. Hay una barra lisa justo antes de la pareja, separada del brazo izquierdo. **El mismo pasaje usa los dos dibujos en posiciones diferentes.**

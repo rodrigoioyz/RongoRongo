@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B446–B458 · Las dos figuras y la barra rayada](../cotejo/doble.md)
+[Última serie B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -774,6 +774,23 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B456 · El orden de 011 y 010](../cotejo/segundoDoble.md) | Dos repartos conservan la enumeración de plantas. Solo uno atribuye henua a 011.010. |
 | [B457 · Acción o estado](../cotejo/predicadoDoble.md) | La construcción de Bv10 y la alternancia de pronombres en Er7 ayudan a interpretar piripiri. |
 | [B458 · Balance de 200.200.011](../cotejo/doble.md) | Se conserva la construcción gráfica. Sigue abierta la lectura antigua. |
+
+## El lugar de 002 y la lectura de 011.010
+
+| Estudio | Qué aporta |
+|---|---|
+| [B459 · Diseño de la investigación](../cotejo/planCierre.md) | Separar la continuidad de trazos, el final de una fórmula y el cierre gramatical. |
+| [B460 · Los límites en el dibujo](../cotejo/trazoCierre.md) | Hay espacio ante 002 en A, G y V. En Aa6 también hay un 200 unido a 002a. |
+| [B461 · La continuación de piripiri](../cotejo/vozCierre.md) | Solo Aa5 presenta la secuencia con henua y maitaki en ese orden. |
+| [B462 · Posiciones de 002a](../cotejo/variantesCierre.md) | Al ocultar Aa5 se recuperan los dos lugares. La regla no generaliza a toda Tahua. |
+| [B463 · El artículo en te maitaki](../cotejo/articuloCierre.md) | La repetición de te favorece otro sintagma. Puede pertenecer a la misma cláusula. |
+| [B464 · El orden inverso en Ab8](../cotejo/espejoCierre.md) | Dos menciones de nuku sitúan una frase con henua junto a 001.010. |
+| [B465 · Qué aporta 010](../cotejo/diezCierre.md) | Contraste de la proximidad de hokohuki a 010, 004 y 022 sin Aa5. |
+| [B466 · Las cuatro frases no te henua](../cotejo/fraseCierre.md) | Tres controles apuntan a la familia 001. En Aa5 la referencia de niu apunta a 011.010. |
+| [B467 · La quinta barra de la lista](../cotejo/barrasCierre.md) | En Pv10 #46 el calco y el inventario de rayados discrepan. |
+| [B468 · Las variantes y el orden de los componentes](../cotejo/niuCierre.md) | Los controles llevan 001t, 001V y 001a. En Cb13 hay una diferencia de edición. |
+| [B469 · La hipótesis de Barthel](../cotejo/papaCierre.md) | Haka-papa es una interpretación de la ligadura. Falta confirmación de una genealogía. |
+| [B470 · Balance y verificación](../cotejo/cierre.md) | 002a se puede separar de la pareja. Henua es una glosa plausible en Aa5. |
 
 ## Comprobación y evidencia pendiente
 
