@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -912,6 +912,30 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B556 · Balance y reproducción](../cotejo/espacio.md) | Qué se sabe de la postura, el espacio de la mano y las posibles variantes de escritura. |
 
 [Verificar B543–B556](../cotejo/espacio.md#reproducción)
+
+## B557–B573 · Las manos, la cabeza y la voz de Metoro
+
+| Estudio | Qué aporta |
+|---|---|
+| [B557 · Cuatro familias](../cotejo/planCuerpos.md) | Cuándo puede aislarse una mano y qué letras hay que conservar. |
+| [B558 · Dieciocho parejas](../cotejo/coberturaCuerpos.md) | Qué cuerpos permiten cambiar la mano dentro de un mismo renglón con voz. |
+| [B559 · Aruku Kurenga y la Gran Washington](../cotejo/marcoBS.md) | El entorno recupera solo Bv4 y Sa5 aun después de ocultar las figuras centrales. |
+| [B560 · Mano separada o incorporada](../cotejo/separarMano.md) | Dos ediciones discrepan entre 380.061 y 380.064. Ninguna imprime allí 384. |
+| [B561 · El adorno del codo](../cotejo/grupoCuerpos.md) | El gesto y la letra s varían por separado. Control conservando la unión de los grupos. |
+| [B562 · Calcos y fotos de B y S](../cotejo/laminaBS.md) | 574s y 576s conservan 003. En B se intercalan dos componentes antes del 306s.003 común. |
+| [B563 · Inversión de 005 y 069](../cotejo/inversion069.md) | Los cuatro 002 y las cuatro menciones de inoino sitúan el intercambio en Ca9 y Cb9. |
+| [B564 · Contraprueba de 069](../cotejo/control069.md) | Fuera de las dos líneas, los demás 069 no anticipan la expresión kua puo. |
+| [B565 · Seis segmentos con puo y pouo](../cotejo/cabezasPuo.md) | Todos caen cerca de la serie 500, pero la mayoría de esas figuras carece de la pareja oral. |
+| [B566 · Las dos caras de Mamari](../cotejo/lamina069.md) | Fotografías, calcos y coordenadas de los dos signos que intercambian posiciones. |
+| [B567 · Qué dicen los vecinos](../cotejo/anclasPuo.md) | La expresión vae oho precede a 574. Comparación con otros cinco pasajes. |
+| [B568 · Control de selección](../cotejo/planParesPuo.md) | Fijar 572 parejas y siete centenas tras reconocer el primer resultado. |
+| [B569 · Comparación de 4004 cruces](../cotejo/paresPuo.md) | Los dos cruces completos contienen puo y comparten cuatro segmentos. |
+| [B570 · Las doce menciones de puo](../cotejo/manoPuo.md) | Qué queda al retirar la centena 500 o las manos estudiadas. El caso de 045 en Aa6. |
+| [B571 · Ponerse un tocado](../cotejo/lexicoPuo.md) | Distinguir el verbo posible, el nombre del objeto, el peinado y la lectura del signo. |
+| [B572 · Tres 522f en Mamari](../cotejo/rotulosPuo.md) | Metoro repite ariki en Cb13 y añade puo haú solo en la segunda posición. |
+| [B573 · Balance y reproducción](../cotejo/cuerpos.md) | Qué puede atribuirse a la mano, a la cabeza y al orden de las frases. |
+
+[Verificar B557–B573](../cotejo/cuerpos.md#reproducción)
 
 ## Comprobación y evidencia pendiente
 
