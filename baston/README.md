@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -866,6 +866,31 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B524 · Balance y reproducción](../cotejo/tagata386.md) | Qué puede leerse con apoyo de la voz de Metoro y qué sigue abierto. |
 
 [Verificar B499–B524](../cotejo/tagata386.md#reproducción)
+
+## B525–B542 · Las manos de 384 y 386
+
+| Estudio | Qué aporta |
+|---|---|
+| [B525 · Hipótesis y antecedentes](../cotejo/planGesto.md) | Qué propuso Pozdniakov en 1996 y cómo separar una acción de una variante del trazo. |
+| [B526 · Predicción por pieza](../cotejo/piezaGesto.md) | La preferencia de H frente a P persiste. La predicción falla en los siete 384 de Aruku Kurenga. |
+| [B527 · Otras tres familias](../cotejo/reservaGesto.md) | 254 y 256 se sustituyen en dos pasajes con dos vecinos coincidentes a cada lado. |
+| [B528 · Letras y dudas](../cotejo/dudaGesto.md) | Dos cambios en sentido inverso dependen de identificar como 254 una figura dudosa. |
+| [B529 · Las manos en el Bastón](../cotejo/bastonGesto.md) | I2 e I10 admiten 006 y 064 entre 073 y 076 en orden inverso. |
+| [B530 · La Échancrée](../cotejo/da4Gesto.md) | El cambio en 073 se ve aun dejando abierta la laguna que el estudio 3D atribuye a 206s. |
+| [B531 · Movimiento en Br4](../cotejo/br4Gesto.md) | Una secuencia de cinco referencias permite situar dos menciones de *oho* cerca de 384. |
+| [B532 · Los límites en Aa1 y Br3](../cotejo/limitesGesto.md) | Dos 384 en Tahua coinciden con dos menciones de persona en un intervalo sin *oho*. |
+| [B533 · La figura siguiente de Ca10](../cotejo/kioreGesto.md) | El orden de 002 y *inoino* separa a 384 de la mención de una mano en movimiento. |
+| [B534 · La comparación de Keiti](../cotejo/keitiGesto.md) | Ante *henua* se conserva *oho* y se añade *rima* en el paso de 204s a 206s. |
+| [B535 · Otras tres menciones de mano](../cotejo/rimaGesto.md) | La proximidad de una forma extendida depende del margen y de incluir 006. |
+| [B536 · Mismo cuerpo en la misma línea](../cotejo/verbosGesto.md) | En 76 líneas quedan cinco comparaciones. Solo Bv9 diferencia las manos para *rima* y *mau*. |
+| [B537 · La excepción de Bv9](../cotejo/vueloGesto.md) | Dos 304s cerca de *rere* y un 306s cerca de *mau rima* dependen del reparto de las frases. |
+| [B538 · Los límites de las tres menciones](../cotejo/tresGesto.md) | Br8 y Cb7 dan candidatos. En Bv2 dos menciones de mano compiten por el mismo dibujo. |
+| [B539 · Qué viene después](../cotejo/vecindadGesto.md) | Cinco continuaciones compartidas. Ante peces, fuera de Aa7 y Er9 solo queda el Bastón. |
+| [B540 · El tambor](../cotejo/pahuGesto.md) | La combinación de 073 y mano solo coincide con *pahu* en una de las tres líneas que mencionan el tambor. |
+| [B541 · La propuesta de «dar»](../cotejo/avaiGesto.md) | En Hr10 y Pr9 cambia 070 por 206s. La figura 386 precedente se conserva. |
+| [B542 · Balance y reproducción](../cotejo/gesto.md) | Qué se puede atribuir a la mano de la figura sentada y qué dato permitiría distinguir dos acciones. |
+
+[Verificar B525–B542](../cotejo/gesto.md#reproducción)
 
 ## Comprobación y evidencia pendiente
 
