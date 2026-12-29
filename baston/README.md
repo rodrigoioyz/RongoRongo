@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B574–B589 · 522f y el título ariki](../cotejo/ariki522f.md) · [B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B590–B605 · Entre 099 y 522](../cotejo/entre.md) · [B574–B589 · 522f y el título ariki](../cotejo/ariki522f.md) · [B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -912,6 +912,29 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B556 · Balance y reproducción](../cotejo/espacio.md) | Qué se sabe de la postura, el espacio de la mano y las posibles variantes de escritura. |
 
 [Verificar B543–B556](../cotejo/espacio.md#reproducción)
+
+## B590–B605 · Entre 099 y 522
+
+[Cuatro contactos con 007](../cotejo/ladoHPQ.md) · [Tres figuras de Mamari](../cotejo/vageEntre.md) · [Verificar la serie](../cotejo/entre.md#reproducción)
+
+| Estudio | Resultado |
+|---|---|
+| [B590 · ¿Qué hay entre 099 y 522 en H, P y Q?](../cotejo/planEntre.md) | Alcance, antecedentes y criterios. |
+| [B591 · Una cuarta aparición en Tahua cambia los dos extremos](../cotejo/cadenaEntre.md) | Aa2 repite los cuatro componentes con 522fy y 741 en los extremos. |
+| [B592 · Aa2 conserva el orden henua, Rei, ihe y manu](../cotejo/vozEntre.md) | El segundo 007 y el segundo Rei sitúan el recitado. |
+| [B593 · La segunda mención de Rei es decisiva para situar el pasaje](../cotejo/anclasEntre.md) | Sin las palabras del tramo, los vecinos no eligen W84. |
+| [B594 · Los cuatro signos se conservan juntos, los extremos cambian](../cotejo/cortesEntre.md) | Seis componentes y seis grupos dan conjuntos diferentes. |
+| [B595 · Al mover 007 cambia la posición de Rei en Tahua](../cotejo/giroEntre.md) | Seis órdenes comprobados. Ab5 impide reconstruir el dibujo desde la voz. |
+| [B596 · El final de Aa4 repite dos veces la misma secuencia](../cotejo/dobleEntre.md) | Dos repeticiones al final de Aa4 y una discrepancia en D2. |
+| [B597 · La figura que precede a 011 cambia de cabeza y de contexto](../cotejo/marcoEntre.md) | Sa2 cambia la continuación. En I5 hay una barra después de 011. |
+| [B598 · A ambos lados de 007, las dos cabezas evocan ariki](../cotejo/ladoEntre.md) | Cuatro coincidencias de lado, ninguna en los otros 99 lados disponibles. |
+| [B599 · Qué palabra se recupera sin pedir ariki](../cotejo/ciegoEntre.md) | El título reaparece por separado en cada pieza. La diferencia con kua falla. |
+| [B600 · Qué se pierde si se reducen cuatro signos a cuatro palabras](../cotejo/palabrasEntre.md) | Dos menciones de ma to y una división tentativa de ihe tau. |
+| [B601 · Las cabezas, las bases y el espacio entre 522 y 606](../cotejo/laminaHPQ.md) | En los calcos se distingue una separación entre 522 y 606. |
+| [B602 · La barra y el ave se unen en el calco de Tahua](../cotejo/aa2HPQ.md) | El calco une 004 y 600. La fotografía no resuelve el contacto. |
+| [B603 · Las cuatro posiciones de ariki y Rei en los calcos](../cotejo/ladoHPQ.md) | Comparación visual de Tahua y Mamari. |
+| [B604 · La línea anterior de Mamari conserva vage Rei y cambia ariki por tagata](../cotejo/vageEntre.md) | 254, 099 y 522f seguidos de 007 en tres líneas consecutivas. |
+| [B605 · Qué distingue Metoro entre 099 y 522](../cotejo/entre.md) | Balance de las inferencias y verificación de los once programas. |
 
 ## B574–B589 · 522f, 099 y el título ariki
 
