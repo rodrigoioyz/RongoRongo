@@ -20,7 +20,7 @@ Los números resumen la serie de *katahi* a *karima*. En la última ronda se añ
 
 ## B350 · Cambio de portador y error de alcance
 
-- En [Métraux, 1937, pp. 44–45, §§13–18](https://rapanui.polycorpora.org/ariki01) intervienen Nga-ara y Rokoroko-he-tau. En §14 se identifica al segundo como el único *ariki* que recibe una ofrenda. En §15 el título se da al primero y el segundo figura como objeto de la acción. En §18 *te ariki* va detrás del nombre del segundo. El relato fija sus identidades aunque cambie la forma de presentarlos. También cambian sus funciones sintácticas. No es un par mínimo.
+- En [Métraux, 1937, pp. 44–45, §§13–18](https://rapanui.polycorpora.org/ariki01) intervienen Nga-ara y Rokoroko-he-tau. En §14 se identifica al segundo como el único *ariki* que recibe guirnaldas. En §15 el título se da al primero y el segundo figura como objeto de la acción. En §18 *te ariki* va detrás del nombre del segundo. El relato fija sus identidades aunque cambie la forma de presentarlos. También cambian sus funciones sintácticas. No es un par mínimo.
 - En el [Manuscrito E, pp. 71–72](https://forschungskontor.hier-im-netz.de/8-Alt-Rapanui%20V8-1.4.pdf#page=71), el pasaje de Teke e Iko contiene *kia iko*, *te ariki ko iko* y *ko iko te ariki*. La acción narrada permite reconocer una investidura. El orden por sí solo no bastaría.
 - [En las pp. 72–73](https://forschungskontor.hier-im-netz.de/8-Alt-Rapanui%20V8-1.4.pdf#page=73), la secuencia corta *ariki ko rovi* podría hacer pasar a Rovi por el titular. La expresión completa empieza por *te tuura* y otra mención especifica a Tuu Maheke. Rovi es el servidor. Es un ejemplo directo de cómo una relación posesiva cambia el análisis del vecino inmediato.
 

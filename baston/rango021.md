@@ -6,14 +6,16 @@
 
 [Davletshin, 2012, fig. 6b, pp. 100–101](https://journals.openedition.org/jso/pdf/6658#page=7) propone varios posibles títulos por su posición **después de 076**. Inicialmente trata 530 y 021–530 como dos escrituras relacionadas y considera un complemento fonético. En la [adenda 4, p. 107](https://journals.openedition.org/jso/pdf/6658#page=14) distingue el dibujo de 021 en el Bastón del de las otras piezas y propone que pudiera representar otro título. Ni la primera hipótesis ni su revisión establecen que 021 signifique *ariki* o que califique a 090.
 
-La figura 6b identifica **021–530 en la línea 13** y se basa en dibujos de Horley. En la [página 74 de Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=84) se inspeccionaron los cuatro lugares que llevan 530 o un número próximo de esa familia. Se usa la coordenada central de [I.csv](https://github.com/jgregoriods/santiago-staff/blob/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y la ortografía del impreso.
+La figura 6b identifica **021–530 en la línea 13** y se basa en dibujos de Horley. En la [página 74 de Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=84) se inspeccionaron los seis lugares que llevan 530 o un número próximo de esa familia. Se usa la coordenada central de [I.csv](https://github.com/jgregoriods/santiago-staff/blob/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y la ortografía del impreso.
 
 | I13 | Entorno impreso |
 |---|---|
+| #34 | 2 – V536.76 – 20.10.76 |
 | #42 | V430.76 – **22h – V530** – 62.50 |
 | #68 | V71 – D530 – 700:42 |
 | #89 | D670.76 – 532b – 40f |
 | #129 | 99.76 – V530 – 600.V71 |
+| #133 | 6.74.76 – 537 – V1 |
 
 El único 530 precedido por una forma alta en esa fila lleva **22h**. D1 da 22 – 530 y D2 también, con una posición menos. Las transcripciones documentan una discrepancia. No sabemos si la causa es una diferencia de identificación, de coordenadas o de criterio gráfico. No se ha atribuido un error de dibujo a ninguno de los dos autores. No se sustituye 22 por 21 para generar una coincidencia.
 
