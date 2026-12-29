@@ -8,7 +8,7 @@ Se compararon todos los casos de los seis pares posibles entre los signos 13, 27
 
 | Lugar | Anterior | Centro | Dos grupos siguientes | Interpretación |
 |---|---|---|---|---|
-| Pr5 #40 | 81.61 | 27 | 15 – 22cf | Primera entrada de P |
+| Pr5 #40 | 81.61 | 27 | 15 – 22cf | Primera de las dos con 81.61 en P |
 | Pr5 #44 | 81.61 | 13 | 15 – 22cf | Entrada siguiente de P |
 | Qr5 #47 | 551d | 13 | 15b – 22cf | En Q, después de la entrada con 110a |
 | Hr5 #56 | 551d | 110y | 15b – 22cf | En H, después de la entrada con 141h:59x |
