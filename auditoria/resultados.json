@@ -1,0 +1,1611 @@
+{
+  "Barras": {
+    "sha256Icsv": "d7f90f96b34a4c10c53195837b3789cba8b41f4ce31ee41c0d530c5dd8760ce0",
+    "inversa": {
+      "inicios": 448,
+      "conBarraComun": 81
+    },
+    "bordes": {
+      "ambas": 9,
+      "soloAntes": 39,
+      "soloDespues": 31,
+      "ninguna": 139
+    },
+    "ambas": [
+      {
+        "ref": "I10#99",
+        "antes": true,
+        "despues": true,
+        "x": "029y.076",
+        "y": "048",
+        "z": "700"
+      },
+      {
+        "ref": "I10#103",
+        "antes": true,
+        "despues": true,
+        "x": "073.064.076",
+        "y": "075",
+        "z": "720"
+      },
+      {
+        "ref": "I10#107",
+        "antes": true,
+        "despues": true,
+        "x": "059f.076",
+        "y": "400V",
+        "z": "280"
+      },
+      {
+        "ref": "I9#19",
+        "antes": true,
+        "despues": true,
+        "x": "208.076",
+        "y": "532a",
+        "z": "244"
+      },
+      {
+        "ref": "I8#4",
+        "antes": true,
+        "despues": true,
+        "x": "069.076",
+        "y": "280",
+        "z": "050:042"
+      },
+      {
+        "ref": "I8#36",
+        "antes": true,
+        "despues": true,
+        "x": "499.076",
+        "y": "532a",
+        "z": "501"
+      },
+      {
+        "ref": "I6#64",
+        "antes": true,
+        "despues": true,
+        "x": "090.076",
+        "y": "013",
+        "z": "070"
+      },
+      {
+        "ref": "I5#16",
+        "antes": true,
+        "despues": true,
+        "x": "430.076",
+        "y": "530",
+        "z": "381"
+      },
+      {
+        "ref": "I3#29",
+        "antes": true,
+        "despues": true,
+        "x": "090.076",
+        "y": "013",
+        "z": "073.006"
+      }
+    ],
+    "enZ": [
+      {
+        "ref": "I10#13",
+        "antes": false,
+        "despues": false,
+        "x": "005.076",
+        "y": "600",
+        "z": "090"
+      },
+      {
+        "ref": "I8#57",
+        "antes": false,
+        "despues": false,
+        "x": "430.076",
+        "y": "168",
+        "z": "090"
+      },
+      {
+        "ref": "I6#23",
+        "antes": false,
+        "despues": false,
+        "x": "002.076",
+        "y": "430",
+        "z": "090"
+      },
+      {
+        "ref": "I5#43",
+        "antes": true,
+        "despues": false,
+        "x": "208.076",
+        "y": "020.010",
+        "z": "090"
+      },
+      {
+        "ref": "I5#80",
+        "antes": true,
+        "despues": false,
+        "x": "071.076",
+        "y": "010.079",
+        "z": "090"
+      },
+      {
+        "ref": "I5#98",
+        "antes": true,
+        "despues": false,
+        "x": "072.076",
+        "y": "010.079f",
+        "z": "090"
+      },
+      {
+        "ref": "I2#18",
+        "antes": false,
+        "despues": false,
+        "x": "382.076",
+        "y": "049f",
+        "z": "090"
+      },
+      {
+        "ref": "I2#95",
+        "antes": true,
+        "despues": false,
+        "x": "604.076",
+        "y": "012",
+        "z": "090"
+      },
+      {
+        "ref": "I1#95",
+        "antes": false,
+        "despues": false,
+        "x": "027V.076",
+        "y": "093",
+        "z": "090"
+      },
+      {
+        "ref": "I14#71",
+        "antes": false,
+        "despues": false,
+        "x": "073.006.076",
+        "y": "011",
+        "z": "090"
+      },
+      {
+        "ref": "I12#13",
+        "antes": false,
+        "despues": false,
+        "x": "440.076",
+        "y": "071",
+        "z": "090"
+      },
+      {
+        "ref": "I12#26",
+        "antes": false,
+        "despues": false,
+        "x": "633.076",
+        "y": "011",
+        "z": "090"
+      }
+    ],
+    "redes": {
+      "trios": {
+        "literal": {
+          "pares": 218,
+          "tipos": 208,
+          "componentes": 22,
+          "ciclosIndependientes": 32,
+          "bipartita": false
+        },
+        "numerica": {
+          "pares": 218,
+          "tipos": 185,
+          "componentes": 15,
+          "ciclosIndependientes": 48,
+          "bipartita": false
+        }
+      },
+      "ambas": {
+        "literal": {
+          "pares": 9,
+          "tipos": 15,
+          "componentes": 6,
+          "ciclosIndependientes": 0,
+          "bipartita": true
+        },
+        "numerica": {
+          "pares": 9,
+          "tipos": 15,
+          "componentes": 6,
+          "ciclosIndependientes": 0,
+          "bipartita": true
+        }
+      },
+      "alguna": {
+        "literal": {
+          "pares": 79,
+          "tipos": 100,
+          "componentes": 21,
+          "ciclosIndependientes": 0,
+          "bipartita": true
+        },
+        "numerica": {
+          "pares": 79,
+          "tipos": 92,
+          "componentes": 16,
+          "ciclosIndependientes": 3,
+          "bipartita": false
+        }
+      },
+      "ninguna": {
+        "literal": {
+          "pares": 139,
+          "tipos": 157,
+          "componentes": 29,
+          "ciclosIndependientes": 11,
+          "bipartita": false
+        },
+        "numerica": {
+          "pares": 139,
+          "tipos": 142,
+          "componentes": 22,
+          "ciclosIndependientes": 19,
+          "bipartita": false
+        }
+      }
+    },
+    "ejemplo": [
+      {
+        "ref": "I4#2",
+        "antes": false,
+        "despues": true,
+        "x": "430.076",
+        "y": "006",
+        "z": "700"
+      },
+      {
+        "ref": "I13#73",
+        "antes": false,
+        "despues": true,
+        "x": "073.076",
+        "y": "381",
+        "z": "700f"
+      },
+      {
+        "ref": "I2#4",
+        "antes": false,
+        "despues": true,
+        "x": "073.064.076",
+        "y": "381",
+        "z": "070"
+      },
+      {
+        "ref": "I2#8",
+        "antes": true,
+        "despues": false,
+        "x": "090.076",
+        "y": "070",
+        "z": "499"
+      },
+      {
+        "ref": "I14#62",
+        "antes": false,
+        "despues": true,
+        "x": "002V.076",
+        "y": "006V",
+        "z": "499"
+      }
+    ]
+  },
+  "Adornos": [
+    {
+      "edicion": "D1",
+      "detalle": [
+        {
+          "id": "J",
+          "disponibles": 2,
+          "usados": 1,
+          "excluidos": [
+            "088"
+          ]
+        },
+        {
+          "id": "L",
+          "disponibles": 42,
+          "usados": 37,
+          "excluidos": [
+            "780",
+            "124",
+            "545",
+            "115",
+            "115"
+          ]
+        },
+        {
+          "id": "X",
+          "disponibles": 25,
+          "usados": 24,
+          "excluidos": [
+            "077"
+          ]
+        }
+      ],
+      "cortes": [
+        {
+          "quitar": "ninguno",
+          "disponibles": 69,
+          "usados": 62,
+          "media": 0.1648901299264151
+        },
+        {
+          "quitar": "L",
+          "disponibles": 27,
+          "usados": 25,
+          "media": -0.20746037174733092
+        },
+        {
+          "quitar": "051",
+          "disponibles": 61,
+          "usados": 54,
+          "media": -0.06051858468748321
+        }
+      ]
+    },
+    {
+      "edicion": "D2",
+      "detalle": [
+        {
+          "id": "J",
+          "disponibles": 2,
+          "usados": 1,
+          "excluidos": [
+            "088"
+          ]
+        },
+        {
+          "id": "L",
+          "disponibles": 42,
+          "usados": 37,
+          "excluidos": [
+            "780",
+            "124",
+            "545",
+            "115",
+            "115"
+          ]
+        },
+        {
+          "id": "X",
+          "disponibles": 25,
+          "usados": 24,
+          "excluidos": [
+            "077"
+          ]
+        }
+      ],
+      "cortes": [
+        {
+          "quitar": "ninguno",
+          "disponibles": 69,
+          "usados": 62,
+          "media": 0.1353683505110178
+        },
+        {
+          "quitar": "L",
+          "disponibles": 27,
+          "usados": 25,
+          "media": -0.19824928106549716
+        },
+        {
+          "quitar": "051",
+          "disponibles": 61,
+          "usados": 54,
+          "media": -0.09288712889150531
+        }
+      ]
+    }
+  ],
+  "Calendario": {
+    "limites": [
+      {
+        "cierre": false,
+        "girosObservados": [
+          1
+        ],
+        "todos": {
+          "n": 630,
+          "libre": 29,
+          "fijo1": 4
+        },
+        "extremos": {
+          "n": 60,
+          "libre": 5,
+          "fijo1": 1
+        }
+      },
+      {
+        "cierre": true,
+        "girosObservados": [
+          1
+        ],
+        "todos": {
+          "n": 630,
+          "libre": 63,
+          "fijo1": 4
+        },
+        "extremos": {
+          "n": 60,
+          "libre": 9,
+          "fijo1": 1
+        }
+      }
+    ],
+    "distancias": [
+      {
+        "id": "MGV",
+        "menos6": "fua",
+        "menos5": "atua"
+      },
+      {
+        "id": "MRQ1_S",
+        "menos6": "fua",
+        "menos5": "atua"
+      },
+      {
+        "id": "MRQ2_S",
+        "menos6": "atua",
+        "menos5": "fotu/fotu#nui3"
+      },
+      {
+        "id": "MRQ3_N",
+        "menos6": "aivaku",
+        "menos5": "atua"
+      },
+      {
+        "id": "MRQ4",
+        "menos6": "fua",
+        "menos5": "atua"
+      },
+      {
+        "id": "MRQ6_HIVAʔOA",
+        "menos6": "fua",
+        "menos5": "atua"
+      },
+      {
+        "id": "MRQ7_FATUHIVA",
+        "menos6": "fua",
+        "menos5": "atua"
+      },
+      {
+        "id": "MRQ8_UAHUKA",
+        "menos6": "fua",
+        "menos5": "atua"
+      },
+      {
+        "id": "RPN1",
+        "menos6": "fua",
+        "menos5": "atua"
+      },
+      {
+        "id": "RPN2",
+        "menos6": "fua",
+        "menos5": "atua"
+      },
+      {
+        "id": "RPN3",
+        "menos6": "maharu",
+        "menos5": "fua"
+      },
+      {
+        "id": "RPN4",
+        "menos6": "haru_tea1",
+        "menos5": "popo_tea1"
+      }
+    ]
+  },
+  "Listas": {
+    "orientaciones": {
+      "cortes": [
+        5,
+        6,
+        5,
+        6,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      "ordenes": 56,
+      "igualOMejorBuscando": 8,
+      "igualOMejorTrasIV": 4
+    },
+    "listas": [
+      {
+        "lista": "Noches de Rapa Nui",
+        "unidos": {
+          "nueve": {
+            "r": 0.5353143,
+            "favor": 186,
+            "total": 504,
+            "p": 0.3690476
+          },
+          "cierreFijo": {
+            "r": 0.5353143,
+            "favor": 40,
+            "total": 56,
+            "p": 0.7142857
+          },
+          "ocho": {
+            "r": 0.663325,
+            "favor": 8,
+            "total": 56,
+            "p": 0.1428571
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.5304735,
+            "favor": 300,
+            "total": 1512,
+            "p": 0.1984127
+          },
+          "cierreFijo": {
+            "r": 0.5304735,
+            "favor": 54,
+            "total": 168,
+            "p": 0.3214286
+          },
+          "ocho": {
+            "r": 0.4452391,
+            "favor": 54,
+            "total": 168,
+            "p": 0.3214286
+          }
+        }
+      },
+      {
+        "lista": "Meses (Thomson)",
+        "unidos": {
+          "nueve": {
+            "r": 0.3598014,
+            "favor": 186,
+            "total": 504,
+            "p": 0.3690476
+          },
+          "cierreFijo": {
+            "r": 0.3598014,
+            "favor": 17,
+            "total": 56,
+            "p": 0.3035714
+          },
+          "ocho": {
+            "r": 0.5555556,
+            "favor": 22,
+            "total": 56,
+            "p": 0.3928571
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.4507579,
+            "favor": 210,
+            "total": 1512,
+            "p": 0.1388889
+          },
+          "cierreFijo": {
+            "r": 0.4507579,
+            "favor": 18,
+            "total": 168,
+            "p": 0.1071429
+          },
+          "ocho": {
+            "r": 0.4726144,
+            "favor": 24,
+            "total": 168,
+            "p": 0.1428571
+          }
+        }
+      },
+      {
+        "lista": "Reyes (Thomson)",
+        "unidos": {
+          "nueve": {
+            "r": 0,
+            "favor": 504,
+            "total": 504,
+            "p": 1
+          },
+          "cierreFijo": {
+            "r": 0,
+            "favor": 56,
+            "total": 56,
+            "p": 1
+          },
+          "ocho": {
+            "r": 0,
+            "favor": 56,
+            "total": 56,
+            "p": 1
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0,
+            "favor": 1512,
+            "total": 1512,
+            "p": 1
+          },
+          "cierreFijo": {
+            "r": 0,
+            "favor": 168,
+            "total": 168,
+            "p": 1
+          },
+          "ocho": {
+            "r": 0,
+            "favor": 168,
+            "total": 168,
+            "p": 1
+          }
+        }
+      },
+      {
+        "lista": "Atua Matariri, primer progenitor",
+        "unidos": {
+          "nueve": {
+            "r": 0.6418013,
+            "favor": 42,
+            "total": 504,
+            "p": 0.0833333
+          },
+          "cierreFijo": {
+            "r": 0.6418013,
+            "favor": 6,
+            "total": 56,
+            "p": 0.1071429
+          },
+          "ocho": {
+            "r": 1,
+            "favor": 6,
+            "total": 56,
+            "p": 0.1071429
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.4399498,
+            "favor": 322,
+            "total": 1512,
+            "p": 0.212963
+          },
+          "cierreFijo": {
+            "r": 0.4399498,
+            "favor": 40,
+            "total": 168,
+            "p": 0.2380952
+          },
+          "ocho": {
+            "r": 0.4335423,
+            "favor": 44,
+            "total": 168,
+            "p": 0.2619048
+          }
+        }
+      },
+      {
+        "lista": "Lugares (Englert)",
+        "unidos": {
+          "nueve": {
+            "r": 0.4221783,
+            "favor": 158,
+            "total": 504,
+            "p": 0.3134921
+          },
+          "cierreFijo": {
+            "r": 0.4221783,
+            "favor": 24,
+            "total": 56,
+            "p": 0.4285714
+          },
+          "ocho": {
+            "r": 0.518545,
+            "favor": 44,
+            "total": 56,
+            "p": 0.7857143
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.3024164,
+            "favor": 1242,
+            "total": 1512,
+            "p": 0.8214286
+          },
+          "cierreFijo": {
+            "r": 0.3024164,
+            "favor": 147,
+            "total": 168,
+            "p": 0.875
+          },
+          "ocho": {
+            "r": 0.4518154,
+            "favor": 46,
+            "total": 168,
+            "p": 0.2738095
+          }
+        }
+      },
+      {
+        "lista": "Reyes (Manuscrito A, tramo)",
+        "unidos": {
+          "nueve": {
+            "r": 0.5162647,
+            "favor": 42,
+            "total": 504,
+            "p": 0.0833333
+          },
+          "cierreFijo": {
+            "r": 0.5162647,
+            "favor": 6,
+            "total": 56,
+            "p": 0.1071429
+          },
+          "ocho": {
+            "r": 0.8006408,
+            "favor": 6,
+            "total": 56,
+            "p": 0.1071429
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.4399498,
+            "favor": 376,
+            "total": 1512,
+            "p": 0.2486772
+          },
+          "cierreFijo": {
+            "r": 0.4399498,
+            "favor": 45,
+            "total": 168,
+            "p": 0.2678571
+          },
+          "ocho": {
+            "r": 0.4215209,
+            "favor": 88,
+            "total": 168,
+            "p": 0.5238095
+          }
+        }
+      },
+      {
+        "lista": "Reyes de Hiva (Manuscrito E)",
+        "unidos": {
+          "nueve": {
+            "r": 0,
+            "favor": 504,
+            "total": 504,
+            "p": 1
+          },
+          "cierreFijo": {
+            "r": 0,
+            "favor": 56,
+            "total": 56,
+            "p": 1
+          },
+          "ocho": {
+            "r": 0,
+            "favor": 56,
+            "total": 56,
+            "p": 1
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0,
+            "favor": 1512,
+            "total": 1512,
+            "p": 1
+          },
+          "cierreFijo": {
+            "r": 0,
+            "favor": 168,
+            "total": 168,
+            "p": 1
+          },
+          "ocho": {
+            "r": 0,
+            "favor": 168,
+            "total": 168,
+            "p": 1
+          }
+        }
+      },
+      {
+        "lista": "Ñames de Ma'eha (Englert)",
+        "unidos": {
+          "nueve": {
+            "r": 0.4045004,
+            "favor": 88,
+            "total": 504,
+            "p": 0.1746032
+          },
+          "cierreFijo": {
+            "r": 0.4045004,
+            "favor": 15,
+            "total": 56,
+            "p": 0.2678571
+          },
+          "ocho": {
+            "r": 0.5555556,
+            "favor": 24,
+            "total": 56,
+            "p": 0.4285714
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.4890136,
+            "favor": 72,
+            "total": 1512,
+            "p": 0.047619
+          },
+          "cierreFijo": {
+            "r": 0.4890136,
+            "favor": 18,
+            "total": 168,
+            "p": 0.1071429
+          },
+          "ocho": {
+            "r": 0.4726144,
+            "favor": 24,
+            "total": 168,
+            "p": 0.1428571
+          }
+        }
+      },
+      {
+        "lista": "CONTROL noches de Hawái",
+        "unidos": {
+          "nueve": {
+            "r": 0.8306081,
+            "favor": 16,
+            "total": 504,
+            "p": 0.031746
+          },
+          "cierreFijo": {
+            "r": 0.8306081,
+            "favor": 8,
+            "total": 56,
+            "p": 0.1428571
+          },
+          "ocho": {
+            "r": 0.7927893,
+            "favor": 4,
+            "total": 56,
+            "p": 0.0714286
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.4956767,
+            "favor": 428,
+            "total": 1512,
+            "p": 0.2830688
+          },
+          "cierreFijo": {
+            "r": 0.4956767,
+            "favor": 135,
+            "total": 168,
+            "p": 0.8035714
+          },
+          "ocho": {
+            "r": 0.422026,
+            "favor": 38,
+            "total": 168,
+            "p": 0.2261905
+          }
+        }
+      },
+      {
+        "lista": "CONTROL noches maoríes",
+        "unidos": {
+          "nueve": {
+            "r": 0.5546242,
+            "favor": 18,
+            "total": 504,
+            "p": 0.0357143
+          },
+          "cierreFijo": {
+            "r": 0.5546242,
+            "favor": 2,
+            "total": 56,
+            "p": 0.0357143
+          },
+          "ocho": {
+            "r": 0.742967,
+            "favor": 4,
+            "total": 56,
+            "p": 0.0714286
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.6100425,
+            "favor": 24,
+            "total": 1512,
+            "p": 0.015873
+          },
+          "cierreFijo": {
+            "r": 0.6100425,
+            "favor": 6,
+            "total": 168,
+            "p": 0.0357143
+          },
+          "ocho": {
+            "r": 0.5532425,
+            "favor": 6,
+            "total": 168,
+            "p": 0.0357143
+          }
+        }
+      },
+      {
+        "lista": "CONTROL noches de Tahití",
+        "unidos": {
+          "nueve": {
+            "r": 0.5873785,
+            "favor": 22,
+            "total": 504,
+            "p": 0.0436508
+          },
+          "cierreFijo": {
+            "r": 0.5873785,
+            "favor": 2,
+            "total": 56,
+            "p": 0.0357143
+          },
+          "ocho": {
+            "r": 0.8485281,
+            "favor": 4,
+            "total": 56,
+            "p": 0.0714286
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.4625192,
+            "favor": 118,
+            "total": 1512,
+            "p": 0.0780423
+          },
+          "cierreFijo": {
+            "r": 0.4625192,
+            "favor": 31,
+            "total": 168,
+            "p": 0.1845238
+          },
+          "ocho": {
+            "r": 0.4518154,
+            "favor": 24,
+            "total": 168,
+            "p": 0.1428571
+          }
+        }
+      },
+      {
+        "lista": "Taros (Barthel, apartado 3)",
+        "unidos": {
+          "nueve": {
+            "r": 0.0782684,
+            "favor": 408,
+            "total": 504,
+            "p": 0.8095238
+          },
+          "cierreFijo": {
+            "r": 0.0782684,
+            "favor": 56,
+            "total": 56,
+            "p": 1
+          },
+          "ocho": {
+            "r": 0.5555556,
+            "favor": 14,
+            "total": 56,
+            "p": 0.25
+          }
+        },
+        "separados": {
+          "nueve": {
+            "r": 0.207456,
+            "favor": 814,
+            "total": 1512,
+            "p": 0.5383598
+          },
+          "cierreFijo": {
+            "r": 0.207456,
+            "favor": 98,
+            "total": 168,
+            "p": 0.5833333
+          },
+          "ocho": {
+            "r": 0.2069284,
+            "favor": 86,
+            "total": 168,
+            "p": 0.5119048
+          }
+        }
+      }
+    ]
+  },
+  "R022": [
+    "posiciones grupos con cambios / total 895 3736",
+    "Filas con cambios / total 1 20 [{\"id\":\"Ab3\",\"voz\":10,\"posibles\":[],\"nuevos\":[[5,[40,3],false],[6,[50,3],false]]}]",
+    "Sin cambios entre candidatos 144 y 059",
+    "posiciones2 grupos con cambios / total 893 3734",
+    "Filas con cambios / total 1 20 [{\"id\":\"Ab3\",\"voz\":10,\"posibles\":[],\"nuevos\":[[5,[40,3],false],[6,[50,3],false]]}]",
+    "Sin cambios entre candidatos 144 y 059",
+    "seis grupos con cambios / total 430 3736",
+    "Filas con cambios / total 1 20 [{\"id\":\"Ab3\",\"voz\":10,\"posibles\":[],\"nuevos\":[[5,[40,3],false],[6,[50,3],false]]}]",
+    "Sin cambios entre candidatos 144 y 059"
+  ],
+  "Vecinos": {
+    "D1": [
+      {
+        "copia": "H",
+        "tipos": 86,
+        "casos": 549,
+        "sorteos": 45693,
+        "contiguos": 915,
+        "repetidos": 7494,
+        "azar": 0.035107,
+        "original": {
+          "top3": 0.098424,
+          "p200": 0.198182
+        },
+        "sinOtrosCentros": {
+          "top3": 0.086652,
+          "p200": 0.196364
+        },
+        "sinRepetir": {
+          "top3": 0.060313,
+          "p200": 0.117273
+        }
+      },
+      {
+        "copia": "P",
+        "tipos": 81,
+        "casos": 530,
+        "sorteos": 44585,
+        "contiguos": 931,
+        "repetidos": 7145,
+        "azar": 0.036385,
+        "original": {
+          "top3": 0.105527,
+          "p200": 0.149091
+        },
+        "sinOtrosCentros": {
+          "top3": 0.086767,
+          "p200": 0.144545
+        },
+        "sinRepetir": {
+          "top3": 0.061578,
+          "p200": 0.063636
+        }
+      }
+    ],
+    "D2": [
+      {
+        "copia": "H",
+        "tipos": 86,
+        "casos": 605,
+        "sorteos": 49214,
+        "contiguos": 1192,
+        "repetidos": 8670,
+        "azar": 0.034161,
+        "original": {
+          "top3": 0.09283,
+          "p200": 0.201667
+        },
+        "sinOtrosCentros": {
+          "top3": 0.080022,
+          "p200": 0.196667
+        },
+        "sinRepetir": {
+          "top3": 0.051076,
+          "p200": 0.098363
+        }
+      },
+      {
+        "copia": "P",
+        "tipos": 83,
+        "casos": 589,
+        "sorteos": 48307,
+        "contiguos": 1199,
+        "repetidos": 7951,
+        "azar": 0.034525,
+        "original": {
+          "top3": 0.087658,
+          "p200": 0.173333
+        },
+        "sinOtrosCentros": {
+          "top3": 0.070919,
+          "p200": 0.165833
+        },
+        "sinRepetir": {
+          "top3": 0.044611,
+          "p200": 0.069197
+        }
+      }
+    ]
+  },
+  "Parejas": [
+    {
+      "base": {
+        "quitar": null,
+        "recibido": 11,
+        "mejor": 11,
+        "maximos": [
+          "1234567"
+        ]
+      },
+      "tipos": [
+        1,
+        5,
+        17,
+        19,
+        21,
+        22,
+        40,
+        48,
+        54,
+        66,
+        68,
+        70,
+        76,
+        98,
+        230,
+        301,
+        309,
+        324,
+        356,
+        381,
+        600,
+        670,
+        711,
+        730,
+        790
+      ],
+      "empatesOCambios": [
+        {
+          "quitar": 19,
+          "recibido": 10,
+          "mejor": 10,
+          "maximos": [
+            "1234567",
+            "1236547",
+            "1236574"
+          ]
+        },
+        {
+          "quitar": 22,
+          "recibido": 9,
+          "mejor": 9,
+          "maximos": [
+            "1234567",
+            "1274563"
+          ]
+        },
+        {
+          "quitar": 48,
+          "recibido": 10,
+          "mejor": 10,
+          "maximos": [
+            "1234567",
+            "1234576"
+          ]
+        },
+        {
+          "quitar": 309,
+          "recibido": 10,
+          "mejor": 10,
+          "maximos": [
+            "1234567",
+            "1234765"
+          ]
+        }
+      ]
+    },
+    {
+      "base": {
+        "quitar": null,
+        "recibido": 15,
+        "mejor": 15,
+        "maximos": [
+          "1234567"
+        ]
+      },
+      "tipos": [
+        1,
+        5,
+        17,
+        19,
+        21,
+        22,
+        40,
+        48,
+        54,
+        66,
+        68,
+        70,
+        76,
+        98,
+        230,
+        301,
+        309,
+        324,
+        356,
+        380,
+        381,
+        401,
+        600,
+        670,
+        711,
+        730,
+        790
+      ],
+      "empatesOCambios": [
+        {
+          "quitar": 19,
+          "recibido": 14,
+          "mejor": 14,
+          "maximos": [
+            "1234567",
+            "1236547"
+          ]
+        }
+      ]
+    }
+  ],
+  "Corpus": {
+    "cruces": [
+      {
+        "lineas": 230,
+        "piezas": 13,
+        "comunes": 230,
+        "exactas": 230,
+        "absolutas": 230,
+        "diferencias": []
+      },
+      {
+        "lineas": 244,
+        "piezas": 14,
+        "comunes": 230,
+        "exactas": 209,
+        "absolutas": 228,
+        "diferencias": [
+          "Qr9",
+          "Sa3"
+        ]
+      },
+      {
+        "lineas": 338,
+        "piezas": 24,
+        "comunes": 101,
+        "exactas": 5,
+        "absolutas": 5,
+        "diferencias": [
+          "Aa1",
+          "Aa2",
+          "Aa3",
+          "Aa4",
+          "Aa5",
+          "Aa6",
+          "Aa7",
+          "Aa8",
+          "Ab1",
+          "Ab2",
+          "Ab3",
+          "Ab4",
+          "Ab5",
+          "Ab6",
+          "Ab7",
+          "Ab8",
+          "Ca1",
+          "Ca2",
+          "Ca3",
+          "Ca5",
+          "Ca6",
+          "Ca7",
+          "Ca8",
+          "Ca9",
+          "Ca10",
+          "Ca11",
+          "Ca12",
+          "Ca13",
+          "Ca14",
+          "Cb1",
+          "Cb2",
+          "Cb3",
+          "Cb4",
+          "Cb5",
+          "Cb6",
+          "Cb7",
+          "Cb9",
+          "Cb12",
+          "Cb13",
+          "Cb14",
+          "Ra1",
+          "Ra2",
+          "Ra3",
+          "Ra4",
+          "Ra5",
+          "Ra6",
+          "Ra7",
+          "Ra8",
+          "Rb1",
+          "Rb2",
+          "Rb3",
+          "Rb4",
+          "Rb5",
+          "Rb6",
+          "Rb7",
+          "Rb8",
+          "Rb9",
+          "Da1",
+          "Da2",
+          "Da3",
+          "Da4",
+          "Da5",
+          "Da6",
+          "Da7",
+          "Da8",
+          "Db1",
+          "Db2",
+          "Db3",
+          "Db4",
+          "Db5",
+          "Db6",
+          "Sa1",
+          "Sa2",
+          "Sa3",
+          "Sa4",
+          "Sa5",
+          "Sa6",
+          "Sa7",
+          "Sa8",
+          "Sb1",
+          "Sb2",
+          "Sb3",
+          "Sb4",
+          "Sb5",
+          "Sb6",
+          "Sb7",
+          "Sb8",
+          "Na1",
+          "Na2",
+          "Na3",
+          "Na4",
+          "Na5",
+          "Nb1",
+          "Nb3",
+          "Nb4",
+          "Nb5"
+        ]
+      }
+    ],
+    "peces": [
+      {
+        "numeros": [
+          37,
+          61,
+          241
+        ],
+        "familias": [
+          37,
+          61,
+          263
+        ],
+        "pares": [
+          {
+            "signos": [
+              710,
+              711
+            ],
+            "antes": 4,
+            "despues": 4,
+            "nuevosPorComponente": []
+          },
+          {
+            "signos": [
+              710,
+              700
+            ],
+            "antes": 9,
+            "despues": 9,
+            "nuevosPorComponente": []
+          },
+          {
+            "signos": [
+              711,
+              700
+            ],
+            "antes": 0,
+            "despues": 0,
+            "nuevosPorComponente": []
+          }
+        ]
+      },
+      {
+        "numeros": [
+          36,
+          62,
+          278
+        ],
+        "familias": [
+          36,
+          62,
+          278
+        ],
+        "pares": [
+          {
+            "signos": [
+              710,
+              711
+            ],
+            "antes": 4,
+            "despues": 4,
+            "nuevosPorComponente": []
+          },
+          {
+            "signos": [
+              710,
+              700
+            ],
+            "antes": 14,
+            "despues": 14,
+            "nuevosPorComponente": []
+          },
+          {
+            "signos": [
+              711,
+              700
+            ],
+            "antes": 0,
+            "despues": 0,
+            "nuevosPorComponente": []
+          }
+        ]
+      }
+    ],
+    "cabezas": [
+      {
+        "criterio": "familia",
+        "n": 87,
+        "unos": 25,
+        "medidas": {
+          "base": {
+            "aciertos": 62,
+            "empates": 0,
+            "sinEjemplo": 0,
+            "riesgo": 0.21398534950299428
+          },
+          "A": {
+            "aciertos": 68,
+            "empates": 0,
+            "sinEjemplo": 0,
+            "riesgo": 0.17707425301829777
+          },
+          "B": {
+            "aciertos": 69,
+            "empates": 0,
+            "sinEjemplo": 0,
+            "riesgo": 0.16780129253825898
+          }
+        }
+      },
+      {
+        "criterio": "solo522f",
+        "n": 52,
+        "unos": 25,
+        "medidas": {
+          "base": {
+            "aciertos": 12,
+            "empates": 6,
+            "sinEjemplo": 0,
+            "riesgo": 0.29501887369711766
+          },
+          "A": {
+            "aciertos": 33,
+            "empates": 0,
+            "sinEjemplo": 0,
+            "riesgo": 0.2619703686734856
+          },
+          "B": {
+            "aciertos": 34,
+            "empates": 0,
+            "sinEjemplo": 0,
+            "riesgo": 0.24759432372742562
+          }
+        }
+      },
+      {
+        "criterio": "solo522",
+        "n": 38,
+        "unos": 25,
+        "medidas": {
+          "base": {
+            "aciertos": 25,
+            "empates": 0,
+            "sinEjemplo": 0,
+            "riesgo": 0.27061101134869076
+          },
+          "A": {
+            "aciertos": 17,
+            "empates": 0,
+            "sinEjemplo": 0,
+            "riesgo": 0.2547269984958434
+          },
+          "B": {
+            "aciertos": 18,
+            "empates": 0,
+            "sinEjemplo": 0,
+            "riesgo": 0.24405868411839138
+          }
+        }
+      }
+    ],
+    "pares": [
+      [
+        "Ab3",
+        "099a"
+      ],
+      [
+        "Ab5",
+        "099"
+      ],
+      [
+        "Cb8",
+        "99"
+      ],
+      [
+        "Cb12",
+        "99"
+      ],
+      [
+        "Qr3",
+        "99b"
+      ]
+    ]
+  },
+  "Alineacion": [
+    "D1 centros iguales, codigos cubiertos, inventario, pares, lugares",
+    "Base [381, 151, 610, 48, 54]",
+    "Intercambiar argumentos [404, 156, 610, 50, 57]",
+    "  Codigos que salen / entran [670] [71, 87, 117, 214, 276, 470]",
+    "  Pares que salen / entran [(421, 430)] [(48, 117), (57, 470), (71, 72)]",
+    "Flancos legibles [380, 150, 610, 48, 54]",
+    "  Codigos que salen / entran [78] []",
+    "  Pares que salen / entran [] []",
+    "Flancos legibles sin cruzar linea [358, 148, 610, 47, 53]",
+    "  Codigos que salen / entran [78, 545, 720] []",
+    "  Pares que salen / entran [(1, 4)] []",
+    "D2 centros iguales, codigos cubiertos, inventario, pares, lugares",
+    "Base [517, 176, 616, 69, 88]",
+    "Intercambiar argumentos [517, 176, 616, 68, 85]",
+    "  Codigos que salen / entran [26] [117]",
+    "  Pares que salen / entran [(370, 430), (421, 430)] [(48, 117)]",
+    "Flancos legibles [517, 176, 616, 69, 88]",
+    "  Codigos que salen / entran [] []",
+    "  Pares que salen / entran [] []",
+    "Flancos legibles sin cruzar linea [505, 175, 616, 68, 86]",
+    "  Codigos que salen / entran [545] []",
+    "  Pares que salen / entran [(381, 451)] []",
+    "Piezas comunes ['A', 'B', 'C', 'D', 'E', 'G', 'I', 'N', 'P', 'R', 'S']",
+    "D1 piezas, codigos, apariciones",
+    "  Completa 11 610 10816",
+    "  Comunes 11 610 10816",
+    "  Exclusivos de piezas adicionales []",
+    "D2 piezas, codigos, apariciones",
+    "  Completa 21 616 11167",
+    "  Comunes 11 610 10768",
+    "  Exclusivos de piezas adicionales [115, 322, 542, 677, 685, 691]",
+    "Codigos compartidos 606 solo D1 [113, 155, 188, 284] solo D2 [264, 397, 402, 614]"
+  ]
+}
