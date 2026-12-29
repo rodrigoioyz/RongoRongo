@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -791,6 +791,27 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B468 · Las variantes y el orden de los componentes](../cotejo/niuCierre.md) | Los controles llevan 001t, 001V y 001a. En Cb13 hay una diferencia de edición. |
 | [B469 · La hipótesis de Barthel](../cotejo/papaCierre.md) | Haka-papa es una interpretación de la ligadura. Falta confirmación de una genealogía. |
 | [B470 · Balance y verificación](../cotejo/cierre.md) | 002a se puede separar de la pareja. Henua es una glosa plausible en Aa5. |
+
+## Qué representa 010 en las siete entradas de H y P
+
+| Estudio | Qué aporta |
+|---|---|
+| [B471 · Preguntas y controles](../cotejo/planSerieHP.md) | Qué se sabía antes de comparar las entradas. |
+| [B472 · Orden sin las marcas](../cotejo/ordenSerieHP.md) | Un solo orden maximiza las coincidencias entre H y P. |
+| [B473 · Enlaces entre vecinos](../cotejo/cadenaSerieHP.md) | Cero de seis transiciones comparten algún componente. |
+| [B474 · Genealogías y deslindes](../cotejo/modelosSerieHP.md) | Dos genealogías y un deslinde documentado, además de caladeros y roquedos. |
+| [B475 · Quitar solo 010](../cotejo/quitarSerieHP.md) | Dos pares estrictos en D1, ninguno con base 011. |
+| [B476 · Control con la misma base](../cotejo/vozSerieHP.md) | La ventaja de la familia de huki se concentra en 002. |
+| [B477 · Tuꞌu y las lunas](../cotejo/tuuSerieHP.md) | La asociación se debilita fuera de las nueve líneas citadas por Valério. |
+| [B478 · Las entradas segunda y quinta](../cotejo/nombresSerieHP.md) | La alternancia de 790 y 730 y el final atribuido a karakama carecen de réplica externa exacta. |
+| [B479 · El doble 711](../cotejo/pecesSerieHP.md) | La comparación de Hv9 con Cb14 y la frase sobre ensartar pescado. |
+| [B480 · Seis bloques de Tahua](../cotejo/anclasSerieHP.md) | Cinco menciones de ika y una ausencia, con controles de posición. |
+| [B481 · La posición de 010](../cotejo/ordenDiezHP.md) | Orden invertido a ambos lados de 050 en H y P. |
+| [B482 · La fórmula de abundancia](../cotejo/meaSerieHP.md) | Qué permite la gramática y qué se oye en las 83 líneas. |
+| [B483 · La tercera entrada](../cotejo/terceraSerieHP.md) | El doble 022bfy y el contraste tai y uta en Ab3. |
+| [B484 · Balance de las siete entradas](../cotejo/serieHP.md) | Comparación por posición y verificación de los doce cálculos. |
+
+[Verificar B471–B484](../cotejo/serieHP.md#reproducción)
 
 ## Comprobación y evidencia pendiente
 

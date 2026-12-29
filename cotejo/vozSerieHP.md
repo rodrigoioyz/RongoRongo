@@ -24,4 +24,4 @@ Los cinco aciertos estrictos proceden de Bv7 dos veces, Ab8, Cb8 y Cb10. En Cb10
 
 El cero en los binomios solo describe las líneas y bases emparejables. No hay en este control ninguna pareja de base 011 y **no hay recitado de H ni de P**. La comparación no decide si Metoro nombraba el dibujo, leía un término o usaba otra expresión cercana. Una coincidencia en una ventana no identifica la palabra de cada componente.
 
-Reproducción desde la raíz con `node cotejo/vozSerieHP.js --verificar`.
+Reproducción desde la raíz con `node cotejo/vozSerieHP.js DATOS --verificar`. Véanse los [datos necesarios](serieHP.md#reproducción).

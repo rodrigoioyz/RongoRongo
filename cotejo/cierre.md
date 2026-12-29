@@ -1,6 +1,6 @@
 # B470 · ¿Cierra 002 la expresión de unión? ¿Conserva 011 la glosa *henua*?
 
-29 de diciembre de 2026 · [Portada](../README.md) · [Índice](../INDICE.md) · [Estudio anterior de la pareja](doble.md) · [Verificador](verificarCierre.js)
+29 de diciembre de 2026 · [Portada](../README.md) · [Índice](../INDICE.md) · [Estudio anterior de la pareja](doble.md) · [Verificador](verificarCierre.js) · [Siguiente estudio de 010 en H y P](serieHP.md)
 
 **La pareja se dibuja separada de 002.** En Aa5, 002a parece tener una expresión propia, *te maitaki*. Podría terminar la misma oración, pero la comparación no exige que forme parte de la idea de «juntarse». **En 011.010 es plausible que Metoro empleara *henua* para la barra.** Es una hipótesis sobre su recitación, con una alternativa que sigue abierta. No se ha recuperado la lectura antigua de los escribas.
 

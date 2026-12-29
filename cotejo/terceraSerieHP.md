@@ -1,6 +1,6 @@
 # B483 · La tercera entrada y la oposición *tai* / *uta*
 
-29 de diciembre de 2026 · [Programa](terceraSerieHP.js) · [Resultados](terceraSerieHP.json) · [Transcripción con letras](tablets.json)
+29 de diciembre de 2026 · [Programa](terceraSerieHP.js) · [Resultados](terceraSerieHP.json) · [Transcripción con letras](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json)
 
 La tercera entrada es idéntica en las dos copias incluso si se exigen las letras del catálogo. **El par 022bfy – 022bfy reaparece en Ab3, donde Metoro pronunció tanto *tai* como *uta*. La posición de esas palabras no permite atribuirlas al par.**
 
@@ -29,4 +29,4 @@ En el extremo derecho hay dos 070 simples y entre ellos un grupo con 600. Al com
 
 **Conclusión.** La repetición gráfica está comprobada. Su parecido con la estructura de W83 no da una identificación sólida. No se propone leer 022bfy como *moku*, *tai*, *uta* ni como especie marina. La combinación de dos signos idénticos tampoco codifica de forma visible la distinción entre esos dos términos.
 
-Ejecutar `node cotejo/terceraSerieHP.js --verificar`.
+Ejecutar `node cotejo/terceraSerieHP.js DATOS --verificar`. Véanse los [datos necesarios](serieHP.md#reproducción).

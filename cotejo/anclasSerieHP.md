@@ -21,7 +21,7 @@ La [prueba anterior sobre seis grupos](../experimentos/Prueba_seis_grupos.js) ex
 | 5 | 59 / 59 | 254c.060a.711 | 72 | 70 | Sí | Sí |
 | 6 | 71 / 70 | 049f tras 256b | 84 | 82 | No | No |
 
-[Recitado de Aa7, Barthel, pp. 188–189, referencias marginales 218–220](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=20) y [transcripción con letras](tablets.json). Los dos casos más informativos son el 2 y el 3. Comparten 386 y *tui* con *ika* pese a cambiar el número final. En el cuarto se oye *hanau* con *ika*. En el sexto también aparece *hanau* un segmento antes del examinado. La alusión a peces puede coexistir con otras expresiones.
+[Recitado de Aa7, Barthel, pp. 188–189, referencias marginales 218–220](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=20) y [transcripción con letras](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Los dos casos más informativos son el 2 y el 3. Comparten 386 y *tui* con *ika* pese a cambiar el número final. En el cuarto se oye *hanau* con *ika*. En el sexto también aparece *hanau* un segmento antes del examinado. La alusión a peces puede coexistir con otras expresiones.
 
 ## Robustez y límites
 

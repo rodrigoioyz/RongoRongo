@@ -1,6 +1,6 @@
 # B481 · Dos copias de 010.001 – 050 – 001.010
 
-29 de diciembre de 2026 · [Código](ordenDiezHP.js) · [Inventario y excepciones](ordenDiezHP.json) · [Las trece tablillas](tablets.json)
+29 de diciembre de 2026 · [Código](ordenDiezHP.js) · [Inventario y excepciones](ordenDiezHP.json) · [Las trece tablillas](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json)
 
 **010 tiende a ocupar la segunda posición en los pares gráficos, pero puede aparecer en ambas con la misma base.** Un pasaje fuera de la lista de siete conserva una inversión a ambos lados de 050. Las dos copias la reproducen en el mismo sentido. Esto no es una alternancia libre entre manuscritos.
 
@@ -24,4 +24,4 @@ Al pedir la misma base, la misma forma de 010, un único grupo en medio y el ord
 - **Función local.** El miembro que acompaña a la barra en las siete posiciones contribuye a reconocer la fórmula completa. No hay en el contraste de [B475](quitarSerieHP.md) una pareja equivalente que conserve 011 y pierda solo 010. No sabemos si 010 marca por sí solo la enumeración.
 - **Lectura.** La propuesta [*haka-papa* de Barthel](papaCierre.md) y la de [*mea-ꞌā* de Davletshin](https://doi.org/10.15286/jps.131.2.185-220) requieren interpretar la relación entre los dos componentes. La posición gráfica final por sí sola no permite elegir una partícula pospuesta frente a la lectura de un conjunto.
 
-Ejecutar `node cotejo/ordenDiezHP.js --verificar`.
+Ejecutar `node cotejo/ordenDiezHP.js DATOS --verificar`. Véanse los [datos necesarios](serieHP.md#reproducción).

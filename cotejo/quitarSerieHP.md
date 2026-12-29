@@ -15,7 +15,7 @@ Las columnas de parejas son recuentos de posiciones con 010 que tienen al menos 
 
 ## Control de grafía
 
-Se volvieron a leer las siete parejas estrictas de D1 en [tablets.json](tablets.json). Solo se eliminan ceros iniciales y la marca final de línea. Se conservan letras y puntuación de los grupos.
+Se volvieron a leer las siete parejas estrictas de D1 en [tablets.json](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Solo se eliminan ceros iniciales y la marca final de línea. Se conservan letras y puntuación de los grupos.
 
 | Con 010 en D1 | Sin 010 | Por qué se acepta o se aparta |
 |---|---|---|
@@ -31,4 +31,4 @@ La coincidencia de los números de la última fila **no** sirve para extender a 
 
 **Consecuencia.** Hay lugares en que la presencia de 010 se puede aislar. No se encontró ese contraste con 011, ni siquiera al relajar los vecinos. Esto impide atribuir al componente una traducción por resta de dos fórmulas conocidas. Ni siquiera un trío coincidente garantiza que las frases tengan el mismo significado.
 
-Ejecutar `node cotejo/quitarSerieHP.js --verificar`. El JSON enumera los controles que encontraron pareja y además conserva los casos elegibles de 001.010 y 011.010 sin pareja.
+Ejecutar `node cotejo/quitarSerieHP.js DATOS --verificar`. Véanse los [datos necesarios](serieHP.md#reproducción). El JSON enumera los controles que encontraron pareja y además conserva los casos elegibles de 001.010 y 011.010 sin pareja.
