@@ -6,6 +6,10 @@ Estudiamos las inscripciones de Rapa Nui comparando el trazo de cada figura, los
 
 ## Estado de la investigación
 
+**[Auditoría de V1 a B618](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/README.md)** · [Preguntas ya investigadas y pruebas pendientes](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/agenda.md) · [Trazabilidad de los 966 registros](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/rastro.tsv)
+
+De los 218 tríos seleccionados en el Bastón, nueve tienen una barra concordante en ambos extremos según los dos registros comparados. La segmentación sigue siendo una hipótesis. La auditoría también documenta la corrección de las posiciones de R022, la dependencia entre transcripciones y los resultados que resisten cambios de método. [Alcance y reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/metodo.md).
+
 **29 de diciembre de 2026 · [B608–B618 · La elección de 099 y el orden de 605](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/balanceCabeza.md)**
 
 [Mamari](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/colaCuatro.md) conserva cinco grupos seguidos, **099 – 004 – 002 – 004 – 002**, tanto después de 671.003 como de 003.670. En [H, P y Q](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/lamina003.md) también cambia el grupo anterior mientras se mantiene 099 seguido de 007. Los signos previos ayudan a localizar la secuencia, pero ninguno por sí solo explica la elección de 099 en vez de 522.
