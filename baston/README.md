@@ -714,6 +714,7 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B401–B403 · Voz y perfil](vozCuerpo.md) | Conservar el resto del grupo y comprobar las atribuciones de Keiti. |
 | [B404 · Variante del impreso](otraMano.md) | Buscar el cambio de disposición con cualquier acompañante, incluida la pista de Berlín. |
 | [B405 · Balance](#013-110-y-200-en-los-calcos-tahua-y-el-reverso-de-g) | [Cruzar los seis conjuntos de resultados](verificarInformeG.js). |
+| [B406 · Un 013, dos alineaciones](crucesCopias.md) | Verificar qué posiciones se cuentan varias veces al comparar H, P y Q. |
 
 ## Comprobación y evidencia pendiente
 
