@@ -4,6 +4,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Las manos de 384 y 386](#las-manos-de-384-y-386)
 - [386 y las expresiones de pesca](#386-y-las-expresiones-de-pesca)
 - [710 y 711 en el recitado de Metoro](#710-y-711-en-el-recitado-de-metoro)
 - [010 y las siete entradas de H y P](#010-y-las-siete-entradas-de-h-y-p)
@@ -16,6 +17,31 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Las manos de 384 y 386
+
+[Conclusión B542](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/gesto.md) · [Cómo verificar los resultados](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/gesto.md#reproducción) · [Versión completa de la investigación](https://github.com/rodrigoioyz/RongoRongo/tree/6eebc223541c6da4143797fbe83264ba3bb9fa2e)
+
+| Estudio | Qué aporta |
+|---|---|
+| [B525 · Hipótesis y antecedentes](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/planGesto.md) | Qué propuso Pozdniakov en 1996 y cómo separar una acción de una variante del trazo. |
+| [B526 · Predicción por pieza](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/piezaGesto.md) | La preferencia de H frente a P persiste. La predicción falla en los siete 384 de Aruku Kurenga. |
+| [B527 · Otras tres familias](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/reservaGesto.md) | 254 y 256 se sustituyen en dos pasajes con dos vecinos coincidentes a cada lado. |
+| [B528 · Letras y dudas](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/dudaGesto.md) | Dos cambios en sentido inverso dependen de identificar como 254 una figura dudosa. |
+| [B529 · Las manos en el Bastón](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/bastonGesto.md) | I2 e I10 admiten 006 y 064 entre 073 y 076 en orden inverso. |
+| [B530 · La Échancrée](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/da4Gesto.md) | El cambio en 073 se ve aun dejando abierta la laguna que el estudio 3D atribuye a 206s. |
+| [B531 · Movimiento en Br4](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/br4Gesto.md) | Una secuencia de cinco referencias permite situar dos menciones de *oho* cerca de 384. |
+| [B532 · Los límites en Aa1 y Br3](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/limitesGesto.md) | Dos 384 en Tahua coinciden con dos menciones de persona en un intervalo sin *oho*. |
+| [B533 · La figura siguiente de Ca10](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/kioreGesto.md) | El orden de 002 y *inoino* separa a 384 de la mención de una mano en movimiento. |
+| [B534 · La comparación de Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/keitiGesto.md) | Ante *henua* se conserva *oho* y se añade *rima* en el paso de 204s a 206s. |
+| [B535 · Otras tres menciones de mano](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/rimaGesto.md) | La proximidad de una forma extendida depende del margen y de incluir 006. |
+| [B536 · Mismo cuerpo en la misma línea](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/verbosGesto.md) | En 76 líneas quedan cinco comparaciones. Solo Bv9 diferencia las manos para *rima* y *mau*. |
+| [B537 · La excepción de Bv9](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/vueloGesto.md) | Dos 304s cerca de *rere* y un 306s cerca de *mau rima* dependen del reparto de las frases. |
+| [B538 · Los límites de las tres menciones](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/tresGesto.md) | Br8 y Cb7 dan candidatos. En Bv2 dos menciones de mano compiten por el mismo dibujo. |
+| [B539 · Qué viene después](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/vecindadGesto.md) | Cinco continuaciones compartidas. Ante peces, fuera de Aa7 y Er9 solo queda el Bastón. |
+| [B540 · El tambor](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/pahuGesto.md) | La combinación de 073 y mano solo coincide con *pahu* en una de las tres líneas que mencionan el tambor. |
+| [B541 · La propuesta de «dar»](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/avaiGesto.md) | En Hr10 y Pr9 cambia 070 por 206s. La figura 386 precedente se conserva. |
+| [B542 · Balance y reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/cotejo/gesto.md) | Qué se puede atribuir a la mano de la figura sentada y qué dato permitiría distinguir dos acciones. |
 
 ## 386 y las expresiones de pesca
 
@@ -153,7 +179,7 @@
 
 Los enlaces de esta serie apuntan a la [versión de B498](https://github.com/rodrigoioyz/RongoRongo/tree/a5e3c16f03b8904c1a7645d27dc825a758e1689c). Las fichas indican qué resultados proceden de la transcripción, del dibujo o de una fotografía.
 
-- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B524](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
+- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B542](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
 
 ### Sustituciones y nombres
 
