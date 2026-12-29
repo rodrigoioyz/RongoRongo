@@ -39,7 +39,7 @@ Representar la figura 301 como un cuerpo de perfil 300 más el rasgo de mano 61 
 | Equiparar solo 82 con 8 | 300 61 8 | 8 61 200 | no | no |
 | Admitir ambas equivalencias | 200 61 8 | 8 61 200 | sí | no |
 
-Incluso el último renglón exige además ignorar la división de grupos. En el resto de la matriz no se encuentra otra combinación exacta de una figura 200 o 300, la mano 61 y 8 u 82 en uno o dos grupos contiguos, admitiendo 201 y 301 como figuras con esa mano. El único caso adicional más amplio es Qb4 #27 de D2, `94.301.48.8`. Sobran 94 y 48. Las ventanas que ya contienen una coincidencia menor se cuentan solo una vez. Se exige que todos los componentes sean conocidos.
+Incluso el último renglón exige además ignorar la división de grupos. **El impreso de A da 301.8.** En esa fuente ya no hace falta equiparar 82 con 8. [B404 comprueba ambos escenarios y busca una repetición con cualquier otro acompañante](otraMano.md). En el resto de la matriz no se encuentra otra combinación exacta de una figura 200 o 300, la mano 61 y 8 u 82 en uno o dos grupos contiguos, admitiendo 201 y 301 como figuras con esa mano. El único caso adicional más amplio es Qb4 #27 de D2, `94.301.48.8`. Sobran 94 y 48. Las ventanas que ya contienen una coincidencia menor se cuentan solo una vez. Se exige que todos los componentes sean conocidos.
 
 ## B400 · Comprobar las dos equivalencias por separado
 
