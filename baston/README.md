@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B574–B589 · 522f y el título ariki](../cotejo/ariki522f.md) · [B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -912,6 +912,29 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B556 · Balance y reproducción](../cotejo/espacio.md) | Qué se sabe de la postura, el espacio de la mano y las posibles variantes de escritura. |
 
 [Verificar B543–B556](../cotejo/espacio.md#reproducción)
+
+## B574–B589 · 522f, 099 y el título ariki
+
+[Comparación de Keiti](../cotejo/keiti522.md) · [Dos figuras en Mamari](../cotejo/dosAriki.md) · [Balance y reproducción](../cotejo/ariki522f.md)
+
+| Estudio | Resultado |
+|---|---|
+| [B574 · Criterios y antecedentes](../cotejo/plan522f.md) | Distinguir una lectura de Metoro, una jerarquía y una identidad. |
+| [B575 · La grafía exacta](../cotejo/exacto522f.md) | Siete de los nueve 522f de la edición digital fuera de Cb13 quedan cerca de ariki. |
+| [B576 · La cabeza y el cuerpo](../cotejo/aspa522.md) | El 099 sin letras también alcanza siete menciones en ocho lugares. |
+| [B577 · Reglas para los vecinos](../cotejo/planVecinos522.md) | Excluir el título y aprender las correspondencias en otras tablillas. |
+| [B578 · Predicción de la posición](../cotejo/vecinos522.md) | Once aciertos, un error y cinco casos sin posición única. |
+| [B579 · Dos huecos de Keiti](../cotejo/flancos522.md) | Entre 405s y entre 755, el segmento central es e ariki. |
+| [B580 · El catálogo y la edición digital](../cotejo/ediciones522.md) | Siete rótulos coinciden. Aa6, Cb12 y Ca3 requieren cautela. |
+| [B581 · Los dos ariki de Cb5](../cotejo/dosAriki.md) | 523f y 522f quedan al final donde Metoro usa un numeral. |
+| [B582 · Primogénito y títulos](../cotejo/titulos522.md) | Atariki, paka, mau y henua frente a las propuestas de Barthel. |
+| [B583 · Los pasajes de H, P y Q](../cotejo/entornos522.md) | 099 y 522 mantienen posiciones distintas en un mismo pasaje. |
+| [B584 · Tres figuras en Cb13](../cotejo/lamina522.md) | La punta del arco baja más en la figura central del calco. |
+| [B585 · Fotografías de Ca3 y Cb5](../cotejo/cotejoCa3.md) | El aspa de Ca3 y los límites de la imagen de Cb5. |
+| [B586 · Nombres y atributos](../cotejo/persona522.md) | Qué permiten distinguir los testimonios históricos y la gramática. |
+| [B587 · Controles del emparejamiento](../cotejo/control522f.md) | Resultados al retirar la pareja de Cb5 y los rótulos discutidos. |
+| [B588 · Los dibujos de Keiti](../cotejo/keiti522.md) | La mención del tocado también aparece con un arco corto. |
+| [B589 · Balance y reproducción](../cotejo/ariki522f.md) | Qué permite afirmar la voz y qué sigue abierto en la escritura. |
 
 ## B557–B573 · Las manos, la cabeza y la voz de Metoro
 
