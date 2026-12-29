@@ -1,0 +1,111 @@
+{
+ "_nota": "Lecturas a ojo sobre el modelo 3D del MNHN (inv. 5497). 9001 = flecha dentada con púas, sin código en D1 ni D2. seguridad: alta | probable. 9002 = signo apilado de dos triángulos; De Souza lo da como 33 con duda. Gv8, 17-19: D1 y D2 tienen los mismos signos (700, 700.021, 086.091.076) con distinto orden y agrupación. D2 parte el final de Gv8 de otro modo; la pieza apoya la división de D1",
+ "correcciones": [
+  {
+   "edicion": 1,
+   "linea": "Gv2",
+   "grupo": 9,
+   "nuevo": [
+    9001,
+    76
+   ],
+   "seguridad": "alta"
+  },
+  {
+   "edicion": 1,
+   "linea": "Gv2",
+   "grupo": 11,
+   "nuevo": [
+    9001
+   ],
+   "seguridad": "alta"
+  },
+  {
+   "edicion": 1,
+   "linea": "Gv2",
+   "grupo": 29,
+   "nuevo": [
+    471,
+    76
+   ],
+   "seguridad": "probable"
+  },
+  {
+   "edicion": 2,
+   "linea": "Gb2",
+   "grupo": 6,
+   "nuevo": [
+    1,
+    76
+   ],
+   "seguridad": "alta"
+  },
+  {
+   "edicion": 2,
+   "linea": "Gb2",
+   "grupo": 9,
+   "nuevo": [
+    9001,
+    76
+   ],
+   "seguridad": "alta"
+  },
+  {
+   "edicion": 2,
+   "linea": "Gb2",
+   "grupo": 11,
+   "nuevo": [
+    9001
+   ],
+   "seguridad": "alta"
+  },
+  {
+   "edicion": 2,
+   "linea": "Gb2",
+   "grupo": 13,
+   "nuevo": [
+    674,
+    76
+   ],
+   "seguridad": "probable"
+  },
+  {
+   "edicion": 1,
+   "linea": "Gv8",
+   "grupo": 32,
+   "nuevo": [
+    9002
+   ],
+   "seguridad": "alta"
+  },
+  {
+   "edicion": 1,
+   "linea": "Gv8",
+   "grupo": 34,
+   "nuevo": [
+    9002
+   ],
+   "seguridad": "probable"
+  }
+ ],
+ "observaciones": [
+  {
+   "linea": "Gv4",
+   "grupo": 6,
+   "lectura": "dos signos 008, como en D2",
+   "seguridad": "probable"
+  },
+  {
+   "linea": "Gv4",
+   "grupo": 30,
+   "lectura": "040 con un colgante a la derecha, quizá 074",
+   "seguridad": "abierta"
+  },
+  {
+   "linea": "Gv2",
+   "grupo": 12,
+   "lectura": "lleva 076",
+   "seguridad": "probable"
+  }
+ ]
+}
