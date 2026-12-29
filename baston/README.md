@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B433–B445 · El rayado de 011 y la glosa *henua*](../cotejo/once.md)
+[Última serie B446–B458 · Las dos figuras y la barra rayada](../cotejo/doble.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -756,6 +756,24 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B443 · Criterio léxico previo](../cotejo/planVocabulario.md) | Comparar todas las palabras controlando la búsqueda simultánea. |
 | [B444 · Vocabulario en los pasajes mixtos](../cotejo/vocabularioOnce.md) | No se detecta un acompañante de 011 que supere los controles. |
 | [B445 · Balance de 001 y 011](../cotejo/once.md) | Alternancia local. Se conserva la diferencia de trazo. Lectura antigua pendiente. |
+
+## Las dos figuras y la barra rayada
+
+| Estudio | Qué aporta |
+|---|---|
+| [B446 · Preguntas y controles](../cotejo/planDoble.md) | Separar la pareja, la barra y el signo que sigue. |
+| [B447 · Una o dos figuras 200](../cotejo/inventarioDoble.md) | Catorce uniones de 001 con un 200 sin repetir. Los dos pares con barra llevan 011 en la selección estricta. |
+| [B448 · El alcance de la comparación](../cotejo/paraleloDoble.md) | K no llega al pasaje. El remo V también presenta el grupo ante 002. |
+| [B449 · Posición de los trazos](../cotejo/figuraDoble.md) | La barra lisa de Aa5 queda fuera de la pareja. Hay daños en G. |
+| [B450 · Los nombres y las plantas](../cotejo/vozDoble.md) | La variedad Rúa papa está documentada en Rapa Nui. Falta identificarla en la inscripción. |
+| [B451 · ¿Quién recibe W38?](../cotejo/ordenDoble.md) | La asignación de la segunda frase con henua depende de la división del recitado. |
+| [B452 · ¿Se dice rua?](../cotejo/personasDoble.md) | El número de figuras no predice por sí solo el numeral. |
+| [B453 · Tierra y nombres propios](../cotejo/gramaticaDoble.md) | Los ejemplos de la gramática permiten separar nombre, cantidad y función de la frase. |
+| [B454 · El 002 siguiente](../cotejo/fronteraDoble.md) | Otras bases admiten tanto 001 como 011 delante de 002. |
+| [B455 · La unión de las figuras](../cotejo/piriDoble.md) | Aa1 y Ev7 acercan pipiri a henua sin un solo 011 en la línea. |
+| [B456 · El orden de 011 y 010](../cotejo/segundoDoble.md) | Dos repartos conservan la enumeración de plantas. Solo uno atribuye henua a 011.010. |
+| [B457 · Acción o estado](../cotejo/predicadoDoble.md) | La construcción de Bv10 y la alternancia de pronombres en Er7 ayudan a interpretar piripiri. |
+| [B458 · Balance de 200.200.011](../cotejo/doble.md) | Se conserva la construcción gráfica. Sigue abierta la lectura antigua. |
 
 ## Comprobación y evidencia pendiente
 

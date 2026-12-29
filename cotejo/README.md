@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Investigación de rochal](https://github.com/rochal/rongorongo/tree/e0e0385e6241e7f6438b21f0758e0a33e4e731e6) · [Nuestro registro hasta B406](https://github.com/rodrigoioyz/RongoRongo/tree/3ec83af19c63eec7eb90838956286c2b64964803) · [Plan de contraste](plan.md) · [Volver al Bastón](../baston/README.md)
 
-[Última serie B433–B445 · ¿Qué cambia entre 001 y 011?](once.md)
+[Última serie B446–B458 · Las dos figuras y la barra rayada](doble.md) · [B433–B445 · ¿Qué cambia entre 001 y 011?](once.md)
 
 [Continuación B419–B432 · ¿001 se leía *te henua*?](henua.md) · [Control de la selección automática de referencias](referencias.md)
 

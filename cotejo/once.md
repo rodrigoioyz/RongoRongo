@@ -4,6 +4,8 @@
 
 **La hipótesis que mejor se sostiene es que la figura lisa y la rayada pueden alternar en algunos pasajes.** En las palabras conservadas de Metoro no encontramos un significado adicional constante atribuible al rayado. Tampoco hay motivo suficiente para sustituir todos los 011 por 001. El rasgo puede abarcar más de un dibujo y se mantiene en algunas series.
 
+[Continuación B446–B458 · Las dos figuras y la barra rayada de Aa5 y Gr8](doble.md)
+
 ## Tres niveles de evidencia
 
 | Pregunta | Qué se puede sostener | Límite |
