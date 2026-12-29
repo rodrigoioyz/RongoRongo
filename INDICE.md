@@ -4,6 +4,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [La elección de 099 y el orden de 605](#la-elección-de-099-y-el-orden-de-605)
 - [Posición de las figuras en las inscripciones](#posición-de-las-figuras-en-las-inscripciones)
 - [Entre 099 y 522](#entre-099-y-522)
 - [Las cabezas de 522f y 099](#las-cabezas-de-522f-y-099)
@@ -22,6 +23,20 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## La elección de 099 y el orden de 605
+
+- [B608 · Separar el efecto de 003 del de 670 y 671 en la escritura](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/planCabeza.md)
+- [B609 · Qué aporta 003 cuando ya está presente 670 o 671](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/cruceCabeza.md)
+- [B610 · Qué permite anticipar una tablilla a partir de las demás](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/reservaCabeza.md)
+- [B611 · H y Q cambian la barra contigua y conservan la familia 099](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/lamina003.md)
+- [B612 · La ventaja de 670 desaparece al retirar juntas las versiones de la lista](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/familiaCabeza.md)
+- [B613 · Mamari conserva cinco grupos cuando 671.003 pasa a 003.670](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/colaCuatro.md)
+- [B614 · El cambio de lado se ve en el calco y también cambia la unión con 003](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/orden605.md)
+- [B615 · Otros lugares donde alternan 600 y 605](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/sitio605.md)
+- [B616 · La posición después de 007 y la hipótesis de desplazamiento](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/permuta605.md)
+- [B617 · Fa2 podría contener 522 después de 670, pero ambos rótulos están en disputa](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/fragmentoF.md)
+- [B618 · Qué distingue a 099 y qué cambia alrededor de 007](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/cotejo/balanceCabeza.md)
 
 ## Posición de las figuras en las inscripciones
 
@@ -280,7 +295,7 @@
 
 Los enlaces de esta serie apuntan a la [versión de B498](https://github.com/rodrigoioyz/RongoRongo/tree/a5e3c16f03b8904c1a7645d27dc825a758e1689c). Las fichas indican qué resultados proceden de la transcripción, del dibujo o de una fotografía.
 
-- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B607](https://github.com/rodrigoioyz/RongoRongo/blob/1cef07c1ecfc0170f09290889102c8233f87769d/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
+- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B618](https://github.com/rodrigoioyz/RongoRongo/blob/12514fa54578ed62346112c63e684d20d63fbec6/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
 
 ### Sustituciones y nombres
 
