@@ -288,6 +288,26 @@ La [serie de Londres](serieK.md) favorece leer 73.6 en el grupo discutido, con 1
 
 **El control de Tahua.** Se [fijó la pregunta](planPuestoA.md) y se [enumeraron los alineamientos posibles](puestoA.md). La asociación previa de tres lugares con *hetu*, *hetuu* y *hetu* depende de los supuestos de división. [En las otras 82 líneas](controlHetu.md) faltan ejemplos de 551 y 552 con voz. Falta una comparación que conserve la misma base y el cierre, añada 13 y permita identificar independientemente qué cambia en el recitado. Para el supuesto título haría falta distinguir en la madera las formas de I13 y reconocer al mismo portador en dos situaciones de rango conocido.
 
+## Qué distingue a 013, 027, 110 y 200
+
+**28 de diciembre de 2026 · B366–B390** · [Preguntas y criterios](planFinales.md) · [Verificación conjunta](verificarFinales.js)
+
+La pregunta tiene tres respuestas distintas. En la [comparación con letras](vecinosFinales.md) se conservan los vecinos de 13 con 27 en P y con 110y entre Q y H. En el contraste con 200 cambia también el entorno. Los números son códigos de transcripción, no valores de diccionario.
+
+| Contraste | Observación comprobable | Alcance |
+|---|---|---|
+| 013 y 027 | P tiene dos entradas consecutivas, 81.61 – **27** – 15 – 22cf y 81.61 – **13** – 15 – 22cf. | Distinguen dos entradas con una misma base. No sabemos si designan dos individuos o dos propiedades. |
+| 013 y 110 | Entre Q y H, **13 y 110y comparten ocho grupos contiguos** al ocultar el centro, dos antes y seis después. Cuatro de los seis posteriores pertenecen a la siguiente entrada de H. | [Mejor correspondencia de posición](tramosFinales.md). Q contiene además 110a en la entrada anterior. No se puede sustituir globalmente 110 por 13. |
+| 013 y 200 | P y Q contienen 13 y después 200. Cambia 81.61 por 8.61 en P y 15b por 15 en Q. Las tres versiones conservan la entrada de 200 inmediatamente antes del grupo 8 solo, con su variante 8a. | 200 permite ubicar las versiones. No se ha aislado la diferencia de significado que aporta por sí mismo. |
+
+**Una alternativa al intercambio.** Al comparar solo el final numérico, hay un único [orden mínimo de cinco lugares](ordenFinales.md) que conserva las tres secuencias sin enfrentar signos distintos. En ese orden, H carece de la entrada con 13. Al conservar las bases numéricas hay 70 alineaciones mínimas sin sustituciones. [En S](salidaFinales.md) la variante V110 viene después de 27 y el 15 no lleva 22. El orden de la lista no se puede imponer a toda la escritura.
+
+**La mejor pista oral es 027.** Entre las expresiones de Metoro con *haga* seguido de *tere* o *rave*, con o sin *o* intermedio, hay un 27 a un grupo o menos en nueve de diez segmentos en D1 y ocho en D2. [Comparado con todos los componentes](buscarFinal.md), 27 ocupa el primer lugar en ambas matrices. En [dos frases de Mamari](paresHaga.md) que solo cambian *tere* por *rave*, el 27 permanece cerca de ambas. En Er2 la fórmula aparece sin ningún 27. Es una asociación con una manera de recitar. Ninguna de las tres tablillas de la lista tiene recitado en esta muestra.
+
+**Qué clase de diferencia se puede defender.** La posición de especificación dentro de una enumeración tiene respaldo. No hay un segundo contraste con 13 que permita predecir la misma oposición gramatical tras otra base. En los [ejemplos de rapanui histórico](hagaHistorica.md), el último elemento distingue personajes, variedades de un cultivo o la perspectiva desde la que se habla de un mismo referente. Un atributo puede integrar un nombre propio. Leer *haga* como «bahía», 13 como «tierra», 110 como *huki* o 200 como nombre de un individuo excede los datos. [Controles de las tres palabras](vozFinales.md) · [El compuesto 10.110 de Keiti](formulasFinales.md).
+
+La evidencia que discriminaría los análisis es una nueva versión con la entrada de 200 y los dos lugares anteriores conservados, o un pasaje con recitado independiente que mantenga la misma base, el mismo cierre y un referente identificable. Ampliar la ventana sobre la misma lista no resolvería por sí solo esta limitación.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -656,8 +676,22 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B363 · Alineamientos de Tahua](puestoA.md) | Seis modelos y los segmentos que quedan fijos en cada uno. |
 | [B364 · Control de *hetu*](controlHetu.md) | Localización de los otros 551 y búsqueda de un testigo oral. |
 | [B365 · Balance](#títulos-y-repeticiones) | [Verificador y cruces entre las fuentes](verificarRango.js). |
+| [B366 · Diseño](planFinales.md) | Separar entradas de una sola tablilla y alternativas de copia. |
+| [B367–B369 · Orden](ordenFinales.md) | 50 191 alineaciones, sensibilidad al coste y 864 ternas de órdenes. |
+| [B370–B372 · Vecinos](vecinosFinales.md) | Los seis pares fuera y dentro de compuestos. |
+| [B373–B374 · El entorno de Q y H](tramosFinales.md) | Ocho grupos coincidentes y el papel de 15b. |
+| [B375 · Diseño de voz](planVozFinales.md) | Palabras, posiciones y contraste fuera de Ev6. |
+| [B376–B378 · Metoro](vozFinales.md) | Desplazamientos del recitado, variantes de 13, controles de 27 y 200. |
+| [B379–B381 · Fórmulas](formulasFinales.md) | *Haga* con *tere* o *rave*, excepción en Er2 y el compuesto 10.110. |
+| [B382–B383 · Selección del signo](buscarFinal.md) | Competencia entre todos los componentes y contraste por pieza. |
+| [B384–B385 · Corpus y Manuscrito E](hagaHistorica.md) | Qué distingue un nombre, una calificación o un cambio de perspectiva. |
+| [B386–B388 · Pares orales](paresHaga.md) | Búsqueda inversa y tres pares en los que cambia solo una palabra. |
+| [B389 · Otro 27 ante 15](salidaFinales.md) | Control de Sa6 y alcance del orden de la lista. |
+| [B390 · Balance](#qué-distingue-a-013-027-110-y-200) | [Verificación y cruces de los diez resultados](verificarFinales.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B366–B390 ejecutar `node baston/verificarFinales.js I.csv tablets.json` desde la raíz. Regenera nueve cálculos públicos y revisa el JSON de B384. Añadir la ruta al archivo de [R198](../serie022/plan.md) como tercer argumento para regenerar los diez. Se comprobó con Node.js 24.14.0, sin dependencias externas. Las comprobaciones cubren cifras y posiciones, no validan una traducción.
 
 Para B348–B365 ejecutar `node baston/verificarRango.js I.csv tablets.json` con los dos archivos públicos enlazados debajo. Se regeneran seis pruebas y se revisan los resultados históricos guardados. Para regenerar las siete se añade la ruta a la copia de investigación de [R198](../serie022/plan.md) como tercer argumento, `corpus_rapanui.csv`. El verificador usa los perfiles de los calcos ya extraídos. [B361](espaciosPQ.md) explica cómo volver a medir los dibujos originales de la comparación.
 

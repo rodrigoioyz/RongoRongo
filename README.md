@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B365](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B390](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Qué distingue a 013, 027, 110 y 200](baston/README.md#qué-distingue-a-013-027-110-y-200) · [Los ocho vecinos de 013 y 110y](baston/tramosFinales.md) · [027 y el recitado de Metoro](baston/formulasFinales.md) · [Nombres y atributos en rapanui](baston/hagaHistorica.md)
 
 [Título o rango de 090 y función de 13 y V13 entre repeticiones](baston/README.md#títulos-y-repeticiones) · [Dos posiciones de 021](baston/rango021.md) · [Límites de las entradas de P y Q](baston/bordes13.md) · [Las dos continuaciones en Keiti](baston/rangoVoz.md)
 
