@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B319](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B347](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Qué cambia al añadir 021 a 090 y qué distingue 13 de V13](baston/README.md#el-alcance-de-021-y-las-dos-grafías-de-13) · [El desfase del visor](baston/cortesVisor.md) · [Los dos pasajes de Sb7](baston/sustituir021.md) · [El vocabulario de Metoro](baston/palabras13.md) · [Las repeticiones](baston/repeticiones13.md)
 
 [013, 001V y 087 ante la filiación materna y paterna](baston/README.md#los-tres-centros-y-la-filiación) · [El contraste de I3](baston/dosProgenitores.md) · [Henua en Keiti y los recitados](baston/margenHenua.md) · [Qué queda al retirar los tres pares](baston/reglaCompleta.md)
 

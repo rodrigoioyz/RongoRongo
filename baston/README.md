@@ -205,7 +205,7 @@ Se utiliza el orden de renglones adoptado en el [informe inicial](Informe_Baston
 | Segunda | I4 #82 | 090.076 – 070 – 600 | 021:090.076 | 087 – 291 |
 | Segunda | I13 #11 | Ninguno | 021:090V.076 | 021h – 020.010 – 069 |
 
-**Qué puede cambiar el resultado.** En I6 la extracción del impreso deja una duda entre 021 y 090. Si se toma el 076 dentro de 150 como comienzo aparte, [I6 cambia de puesto](inicio150.md). La [inversión de los dos comienzos de I6 e I8](cruce755.md) depende de cómo se corten los grupos. La marca después del segundo 607 de I8 es discutida y está separada de la barra anterior, que sí es común. En I5 la segunda matriz reúne 224 y 222. La [vista digital de la línea equivalente](https://rongorongo.top/line/I/a/7) muestra 090 y 021.076.087 en campos adyacentes. [El sitio explica que procesa los SVG de Kohaumotu](https://rongorongo.top/about). La separación del visor no constituye un tercer testimonio tallado.
+**Qué puede cambiar el resultado.** En I6 el [escaneo confirma 021:090](puntosI6.md) y el [desfase del visor](cortesVisor.md) explica la agrupación alternativa. Si se toma el 076 dentro de 150 como comienzo aparte, [I6 cambia de puesto](inicio150.md). La [inversión de los dos comienzos de I6 e I8](cruce755.md) depende de cómo se corten los grupos. La marca después del segundo 607 de I8 es discutida y está separada de la barra anterior, que sí es común. En I5 la segunda matriz reúne 224 y 222. La [vista digital de la línea equivalente](https://rongorongo.top/line/I/a/7) muestra 090 y 021.076.087 en campos adyacentes. [El sitio explica que procesa los SVG de Kohaumotu](https://rongorongo.top/about). La separación del visor no constituye un tercer testimonio tallado.
 
 **Corrección al uso de Metoro.** [En las tres posiciones de Tahua](tahuaDosCodigos.md) que la prueba B235 tomaba como 087, Barthel imprime 088. En dos pasajes paralelos de H, P y Q [las matrices digitales alternan 087 y 088](ocultar087.md). La lectura *ui* del signo del Bastón sigue sin fundamento independiente. Tampoco se recupera una [regla fiable de repetición entre renglones](cierres087.md).
 
@@ -221,13 +221,15 @@ Se utiliza el orden de renglones adoptado en el [informe inicial](Informe_Baston
 |---|---|---|
 | I4 #82 · 021:090.076 – 087 – 291 | I5 #6 · 090.076 – 013 – 291 | La segunda secuencia continúa con dos 755. |
 | I5 #23 · 021:090.076 – 087 – 224 | I6 #94 · 090.076 – 001V – 224 | D2 agrupa de otro modo ambos lados. |
-| I6 #53 · 021:090.076 – 087 – 755 | I13 #47 · 090.076 – 013 – 755 | Se conservan los límites. Hay una duda editorial en el 021 de I6. |
+| I6 #53 · 021:090.076 – 087 – 755 | I13 #47 · 090.076 – 013 – 755 | Se conservan los límites. [El impreso confirma los dos puntos en I6](puntosI6.md). |
 
 **¿Son dos personas?** Los dos procedimientos de [segunda mención](segundaMencion.md) y [filiación](ramas087.md) no identifican dos personas. Si se supone un único padre por hijo, nombres constantes y la misma relación en las dos columnas, separar dos personas bajo 090 hace que cada uno de tres hijos tenga dos padres o que cada uno de dos hijos tenga tres padres, según el sentido. Cambiar el tipo de relación permite otras explicaciones. Tampoco se ha probado que los dos comienzos indiquen a la misma persona.
 
 **¿Posesión o parentesco?** El [control con el rapanui documentado](reciprocos.md) muestra que una misma filiación admite varias formas según el poseedor y que una cadena de nombres puede referirse a enemigos. No hay una asignación independiente de *‘a* y *o* a 087 y 088. La [recitación de Keiti](anclasKeiti.md), [dos detalles fotográficos](detalle088.md) y el [contraste con 086](vozRelaciones.md) separan coincidencia visual, descripción y lectura. [078](enlace078.md) aparece también dentro de un pasaje lunar sin enlace posesivo estable en siete ventanas.
 
 ### B286 · Revisión de I6 y el único par que supera los dos filtros
+
+**Actualización B325–B327.** La [auditoría de los cortes](cortesVisor.md) explica la agrupación del visor. La [imagen de la página 72](puntosI6.md) permite resolver la duda de puntuación que se describe en el registro original de abajo.
 
 La [transcripción en línea de I6](https://kohaumotu.org/rongorongo_org/i/i006.html) conserva 21:90.76 entre 150 y 87. El [visor con otra segmentación de la misma línea](https://rongorongo.top/line/I/a/6) reparte la secuencia en los campos 48–52, 755, 076.075.150, 090, 021.076.087 y 755. El visor conserva el componente 021 y lo agrupa con 076 y 087. La conclusión mínima es que **la presencia del componente y la decisión de unirlo a un grupo concreto son cuestiones distintas**. La [extracción de Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=82) permite leer 21?90.76. No se resuelve la marca interrogativa con una segunda transcripción del mismo objeto. Tampoco se atribuye a la talla una división tomada del [procesamiento de los SVG](https://rongorongo.top/about).
 
@@ -252,6 +254,27 @@ El contraste más útil para una futura verificación material es el de I6 #51�
 **La pista léxica que se conserva** es la [asociación con *henua*](henuaTresCentros.md) ya propuesta en la bibliografía para varios signos. En [Ev6, fotografía y dos repeticiones](margenHenua.md), se recupera una frase completa alrededor de V13. El [contraste con *matua*, *poki*, *tamaiti* y *hanau*](henuaFamilia.md) no permite escoger una acepción de parentesco. [Otras piezas](otrosMarcos.md) muestran fórmulas con 001V y 013 fuera de 090.076.
 
 Para avanzar haría falta identificar al menos a un adulto por una referencia externa, o hallar un nuevo par con los mismos centro y tercer grupo donde solo varíe 021. Esto último aislaría el efecto gráfico del círculo y dejaría aún por establecer el sexo.
+
+## El alcance de 021 y las dos grafías de 13
+
+**28 de diciembre de 2026 · B320–B347** · [Diseño de los contrastes](planAlcance.md) · [Verificación](verificarAlcance.js)
+
+**En el Bastón, 021 va con 090 en la transcripción de I4–I6.** El [desfase del visor](cortesVisor.md) explica por qué este parecía unirlo a 087. Tras desplazar un componente se recuperan 2444 decisiones de corte en I y 602 en once líneas de control, sin discrepancias. El [escaneo de la página 72](puntosI6.md) confirma los dos puntos en I6. La extracción automática había introducido una interrogación. En el par más claro se mantiene 755 y cambian dos elementos.
+
+| Lugar | Inicio | Centro | Tercer grupo |
+|---|---|---|---|
+| I6 #53 | 021:090.076 | 087 | 755 |
+| I13 #47 | 090.076 | 13 | 755 |
+
+**La asociación es local.** En I, 087 sigue a tres de cuatro comienzos 021:090.076 y a uno de 61 comienzos 090.076. Estos tres casos proceden de líneas contiguas. Se cuentan aparte 090V y las formas de 021 con letras. [La única otra base comparable, 700](alcance021.md), nunca da 087 en un caso marcado y 16 simples. Tampoco se encontró el mismo par literal 021:090 fuera del comienzo con 076. Sigue abierta otra posibilidad documentada en la lengua, [presentar de dos maneras un mismo referente](presentacion090.md). No se puede elegir entre esa posibilidad, un referente diferente y un cambio gramatical.
+
+**El intercambio de la Gran Washington** afecta a la figura inferior de un par. [En Sb7](sustituir021.md), 090f – 090f:021f – 070 alterna con 090f – 090f:090f – 070. El [calco](perfilesS.md) permite medir una diferencia pequeña. En I el círculo está arriba. No hay fundamento para trasladar una lectura de un caso al otro.
+
+**13 y V13.** Los cinco ejemplos seguros del Bastón siguen a 090.076, cuatro con V y uno sin ella. En [las únicas cinco líneas pertinentes con voz](variantes13.md), los tres V13 están sueltos y en la primera mitad. Los tres 13 de D1 están en compuestos al final, y D2 conserva dos. Tras [separar las notas](notasRecitado.md), la única diferencia oral local común a ambas ediciones a uno o dos segmentos es [*ki* en dos finales](palabras13.md). Las dos apariciones de Cb2 en D1 comparten el mismo segmento. No hay una oposición de palabras identificada.
+
+La [serie de Londres](serieK.md) favorece leer 73.6 en el grupo discutido, con 13.6 retenido como alternativa. El [contraste entre repeticiones](repeticiones13.md) permite comparar la posición de 13 en Q con las de V13 en B y E solo al perder las letras de los vecinos. Conservando las letras, la única repetición exacta es la de Ev6. Ninguna de las dos vías decide el significado.
+
+**Qué observación distinguiría las hipótesis.** Para 021 se necesita una pareja con centro y tercero constantes y un referente fijado independientemente, o el mismo cambio de función repetido con otras bases. Para 13 hace falta un 13 sin V suelto con voz localizable, comparable a un V13 suelto en una posición equivalente. Una foto puede dirimir la forma de un trazo. Para establecer una palabra hará falta además un contraste lingüístico.
 
 ## El punto de partida
 
@@ -595,8 +618,25 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B313–B315 · Vocabulario](henuaFamilia.md) | Tierra, útero y placenta. Control con cuatro palabras del recitado. |
 | [B316–B318 · Construcción completa](reglaCompleta.md) | 256 reglas y retirada por parejas. El caso de 755 queda sin predicción. |
 | [B319 · Balance](#los-tres-centros-y-la-filiación) | [Comprobación cruzada de los ocho análisis](verificarDosLados.js). |
+| [B320 · Diseño](planAlcance.md) | Separar identidad, función y grafía. |
+| [B321 · Control externo](planDesfase.md) | Fijar la comparación del visor antes de consultar otras piezas. |
+| [B322–B325 · Desfase](cortesVisor.md) | Cotejar los cortes del visor y D2 en 25 líneas. |
+| [B326–B327 · Dos puntos](puntosI6.md) | Distinguir la puntuación de I6 e I7 del error de extracción. |
+| [B328–B329 · Alcance](alcance021.md) | Mantener el par cuando cambia 076 y comprobar el traslado a 700. |
+| [B330–B331 · Intercambio](sustituir021.md) | Sustituir 021 sin acortar el grupo y localizar dos copias en Sb7. |
+| [B332–B333 · Recitado](notasRecitado.md) | Distinguir las notas y pasajes tachados de la lectura principal. |
+| [B334 · Referente](presentacion090.md) | Comparar títulos, nombres y usos sintácticos en relatos rapanui. |
+| [B335–B337 · Variantes](variantes13.md) | Recuperar dos V13 omitidos del índice y comprobar la procedencia de *henua puku*. |
+| [B338–B340 · Vocabulario](palabras13.md) | Probar la distancia y la reutilización de *ki*. Localizar 1.63 junto a 13 y 6. |
+| [B341–B342 · Londres](serieK.md) | Comparar 13.6 y 73.6 en la serie y las imágenes de K. |
+| [B343 · Gran Washington](perfilesS.md) | Medir 021f y 090f en la posición inferior. |
+| [B344 · Diseño de repeticiones](planRepeticiones13.md) | Fijar controles de uno a tres grupos alrededor de un signo simple. |
+| [B345–B346 · Repeticiones](repeticiones13.md) | Comparar contextos con y sin letras y controlar el número de ocasiones. |
+| [B347 · Balance](#el-alcance-de-021-y-las-dos-grafías-de-13) | [Ocho comprobaciones y cruces entre archivos](verificarAlcance.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B320–B347 ejecutar `node baston/verificarAlcance.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Se usó Node.js 24.14.0. Se verifican los datos numéricos, las ventanas de píxeles de I6 y Sb7, y sus correspondencias. Las lecturas del impreso, la inspección de los contornos de K y el análisis de los relatos se documentan por separado.
 
 Para B288–B319 ejecutar `node baston/verificarDosLados.js I.csv tablets.json` desde la raíz con [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Con Node.js 24.14.0 se comprobaron los ocho JSON y los controles cruzados. Las variantes recuperadas del impreso, el léxico y las [fotografías de Keiti](margenHenua.md) requieren además cotejo documental. Las referencias de cada estudio distinguen esas decisiones de los recuentos.
 
