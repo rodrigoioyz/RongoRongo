@@ -4,6 +4,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Espacio y dirección de la mano](#espacio-y-dirección-de-la-mano)
 - [Las manos de 384 y 386](#las-manos-de-384-y-386)
 - [386 y las expresiones de pesca](#386-y-las-expresiones-de-pesca)
 - [710 y 711 en el recitado de Metoro](#710-y-711-en-el-recitado-de-metoro)
@@ -17,6 +18,27 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Espacio y dirección de la mano
+
+[Conclusión B556](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/espacio.md) · [Lámina del Bastón](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/espacio/dosI.png) · [Cómo verificar los resultados](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/espacio.md#reproducción) · [Versión completa de la investigación](https://github.com/rodrigoioyz/RongoRongo/tree/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0)
+
+| Estudio | Qué aporta |
+|---|---|
+| [B543 · Espacio, dirección y postura](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/planEspacio.md) | Qué debería observarse si la mano bifurcada sirve para ahorrar sitio. |
+| [B544 · Localización por los vecinos](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/sitiosEspacio.md) | Dieciocho búsquedas en dos ediciones con el grupo de interés oculto. |
+| [B545 · La foto de Gran Santiago](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/registroHv6.md) | El punto de referencia de Hv6 se desplaza 23 píxeles al variar la franja o el filtro. |
+| [B546 · La foto de Gran San Petersburgo](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/fotoEspacioP.md) | Qué se puede medir en los calcos de H y P y qué se pierde en la reproducción impresa. |
+| [B547 · Dos figuras en una fotografía](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/brazoI.md) | En el Bastón ambas levantan el brazo a la derecha. Las inclinaciones aparentes son compatibles. |
+| [B548 · El modelo del museo](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/cilindroI.md) | Cuatro vistas del relieve de la pieza 5499 y límites para medir las muñecas. |
+| [B549 · Seis figuras de Tahua](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/brazoA.md) | Ocho recortes de las fotografías, una vista repetida y dos exclusiones. |
+| [B550 · La escala cambia el resultado](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/escalaA.md) | Las cuatro comparaciones de Aa1 con Aa6 se invierten al usar el ancho de cabeza. |
+| [B551 · Los tres renglones mixtos](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/mismaLineaI.md) | En I4 el calco deja el mismo espacio a dos manos distintas. Lámina con los puntos de medida. |
+| [B552 · El contorno junto a la mano](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/contornoI.md) | Una regla ajustada al dibujo del Bastón y su predicción para otras tres piezas. |
+| [B553 · Prueba en A, H y P](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/contornoAHP.md) | Seis aciertos en diez posiciones. Tres ventanas limitan la predicción a un único código. |
+| [B554 · Ocultar la zona de la mano](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/planFranja.md) | Cómo medir el trazo más abajo sin seguir las líneas que llevan a los dedos. |
+| [B555 · Predicción por línea y pieza](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/franja.md) | La relación se invierte al retirar I2. El cambio del paralelo de H y P queda sin explicar. |
+| [B556 · Balance y reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/cotejo/espacio.md) | Qué se sabe de la postura, el espacio de la mano y las posibles variantes de escritura. |
 
 ## Las manos de 384 y 386
 
@@ -179,7 +201,7 @@
 
 Los enlaces de esta serie apuntan a la [versión de B498](https://github.com/rodrigoioyz/RongoRongo/tree/a5e3c16f03b8904c1a7645d27dc825a758e1689c). Las fichas indican qué resultados proceden de la transcripción, del dibujo o de una fotografía.
 
-- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B542](https://github.com/rodrigoioyz/RongoRongo/blob/6eebc223541c6da4143797fbe83264ba3bb9fa2e/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
+- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B556](https://github.com/rodrigoioyz/RongoRongo/blob/0763690e0bd5a93f4bb9bf53ab64a02293c1c4c0/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
 
 ### Sustituciones y nombres
 
