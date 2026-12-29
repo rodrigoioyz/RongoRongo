@@ -42,4 +42,6 @@ El calco conserva trazos parciales después del ave. En la foto hay una figura c
 
 **Decisión.** Mantener Bv9 como candidato y no sumarlo a Er9. Tampoco convertir las incógnitas digitales en una prueba de que faltan peces. En el [visor de INSCRIBE](https://www.inscribercproject.com/Aruku_Kurenga_-_Tablet_B.php) interesa el perfil de los dos contornos, en particular si el extremo exterior se separa de la rotura del soporte.
 
+Se consultó la ficha pública de INSCRIBE. El acceso al visor no permitió examinar el relieve en 3D. La decisión se basa en la foto y el calco, y queda abierta a otra observación de la madera.
+
 Ejecutar `node cotejo/borde386.js --verificar`.
