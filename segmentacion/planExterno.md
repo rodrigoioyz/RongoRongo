@@ -1,0 +1,16 @@
+# B625 · Transferencia a otras inscripciones antes de calcularla
+
+29 de diciembre de 2026 · [Auditoría](../auditoria/README.md) · [Protocolo](plan.md)
+
+B623 muestra que la puntuación aprendida para localizar barras del Bastón separa, incluso donde no hay barras, grupos con y sin 076. Se propone una **predicción gráfica distinta**, posterior a ese hallazgo. ¿Distingue también grupos que terminan en 076 en otras piezas? Se conocen los textos, los problemas de edición y la existencia de ejemplos en Gv y T. Se fija antes del cálculo la regla de aplicación. No se usará el resultado para validar barras, fronteras lingüísticas ni traducciones.
+
+## Regla congelada
+
+- Entrenar una vez con los 1.297 sitios del Bastón y sus 73 marcas, exactamente como en B619, sin reservar una línea de I porque se aplicará exclusivamente fuera de I. El objetivo de entrenamiento sigue siendo la barra. No aprender de etiquetas de 076.
+- Usar como prueba principal la segunda matriz D2 guardada en [Viento_lluvia.js](../experimentos/Viento_lluvia.js), con todas las líneas salvo I. Mantener las separaciones conservadas y la orientación dada. Para cada par de grupos seguidos del mismo renglón exigir en ambos solo enteros positivos distintos de 999 y 128. Eliminar 076 sin tender puentes sobre grupos vacíos. No sustituir lagunas. Conservar el último componente izquierdo y el primero derecho que queden.
+- Respuesta positiva si el grupo de la derecha acaba en un único 076 con base. Negativa si no contiene 076. Descartar los demás casos de la derecha. No se entregan posición, tamaño, edición ni rótulo al modelo. Los grupos sin lectura suficiente en la matriz quedan fuera. La limpieza de ceros no detecta por sí sola todas las dudas del impreso.
+- Calcular AUC por línea con las dos clases. Promediar primero dentro de cada objeto, luego por familia y por último entre familias. Tratar H/P/Q como una sola familia y G/K como otra por prudencia. Para el resto usar la letra inicial. Es un control parcial de copias y no una genealogía de manuscritos. Conservar los objetos sin contraste en el inventario. Describir por separado Gv (Gb en D2) y T.
+- Comparar con 4.999 rotaciones circulares independientes de respuestas dentro de las listas elegibles de cada línea, semilla 625 y el mismo generador de B621. Las puntuaciones se conservan porque las respuestas externas no intervienen en el entrenamiento. AUC superior a 0,5 y cola corregida ≤ 0,05 contarán como señal gráfica en esta matriz bajo esa referencia. Los textos emparentados pueden seguir compartiendo material.
+- Informar además las dos contribuciones por separado, el resultado sin G/K ni T, el de pares numéricos ausentes de I, el de los grupos derechos que dejan una sola base al ocultar 076 y el de D1 con los mismos filtros. D1 no constituye una réplica independiente. Mostrar la sensibilidad de Gb y Tb retirando las ventanas que tocan Gb2 G29, Gb3 G18–19, Tb8 G8–17, Tb4 G9 y Tb3 G9 por discrepancias o dudas conocidas. Estas exclusiones no agotan la crítica de las ediciones. No elegir la mejor variante.
+
+Las series de estrofas ya seleccionadas por 076 no pueden comprobar esta predicción. Las discrepancias entre transcripciones se documentarán separadas de las comparaciones estadísticas.
