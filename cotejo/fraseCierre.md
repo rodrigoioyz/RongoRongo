@@ -4,6 +4,8 @@
 
 **En los tres pasajes de control de Tahua la posición calculada para el segmento completo *no te henua* coincide con un 001 simple. En Aa5 apunta a 011.010.** Esto inclina la comparación hacia el reparto A de B456 bajo un supuesto local de orden. La presencia de *henua* en el valor antiguo del signo sigue sin demostrarse.
 
+Aquí «simple» significa un grupo de un solo componente en las matrices numéricas. [B468](niuCierre.md) comprueba los sufijos de los tres controles, 001t, 001V y 001a.
+
 ## Partir de las palabras
 
 Se selecciona la secuencia oral **9, 3, 6** como segmento entero, sin buscar primero ninguna barra. Hay cuatro casos. Los tres controles se localizan en [la transcripción de Metoro editada por Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf), Tahua IV, X y XVI. El objetivo pertenece a XIII. Se conservan también las tres apariciones dentro de segmentos más largos en el JSON.
