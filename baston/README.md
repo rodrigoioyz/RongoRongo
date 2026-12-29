@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B606–B607 · La posición de 099 y 522](../cotejo/antesDeAspa.md) · [B590–B605 · Entre 099 y 522](../cotejo/entre.md) · [B574–B589 · 522f y el título ariki](../cotejo/ariki522f.md) · [B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B608–B618 · 003, 670, 671 y el orden de 605](../cotejo/balanceCabeza.md) · [B606–B607 · La posición de 099 y 522](../cotejo/antesDeAspa.md) · [B590–B605 · Entre 099 y 522](../cotejo/entre.md) · [B574–B589 · 522f y el título ariki](../cotejo/ariki522f.md) · [B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -912,6 +912,20 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B556 · Balance y reproducción](../cotejo/espacio.md) | Qué se sabe de la postura, el espacio de la mano y las posibles variantes de escritura. |
 
 [Verificar B543–B556](../cotejo/espacio.md#reproducción)
+
+## B608–B618 · 099 y el lugar de 605 respecto de 007
+
+- [B608 · Separar el efecto de 003 del de 670 y 671 en la escritura](../cotejo/planCabeza.md)
+- [B609 · Qué aporta 003 cuando ya está presente 670 o 671](../cotejo/cruceCabeza.md)
+- [B610 · Qué permite anticipar una tablilla a partir de las demás](../cotejo/reservaCabeza.md)
+- [B611 · H y Q cambian la barra contigua y conservan la familia 099](../cotejo/lamina003.md)
+- [B612 · La ventaja de 670 desaparece al retirar juntas las versiones de la lista](../cotejo/familiaCabeza.md)
+- [B613 · Mamari conserva cinco grupos cuando 671.003 pasa a 003.670](../cotejo/colaCuatro.md)
+- [B614 · El cambio de lado se ve en el calco y también cambia la unión con 003](../cotejo/orden605.md)
+- [B615 · Otros lugares donde alternan 600 y 605](../cotejo/sitio605.md)
+- [B616 · La posición después de 007 y la hipótesis de desplazamiento](../cotejo/permuta605.md)
+- [B617 · Fa2 podría contener 522 después de 670, pero ambos rótulos están en disputa](../cotejo/fragmentoF.md)
+- [B618 · Qué distingue a 099 y qué cambia alrededor de 007](../cotejo/balanceCabeza.md)
 
 ## B606–B607 · Contrastes gráficos entre 099 y 522
 
