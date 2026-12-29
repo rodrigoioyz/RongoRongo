@@ -17,7 +17,7 @@ Se buscan primero todos los grupos con dos componentes 711 en la misma unidad. S
 | Entre ellos, también con *tagata* | Solo Cb14 W15 | Solo Cb14 W15 |
 | Centro de G14 en Cb14 y regreso desde W15 | W15 y G14 | W15 y G14 |
 
-El segmento es *tagata tui i tona ika*, aproximadamente «persona que ensarta su pescado». Véase el [recitado impreso por Barthel, Mamari XIV, p. 193](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=25). La asociación general de 711 con capturar o ensartar pescado ya aparece en [Valério, tabla 10.2](https://doi.org/10.1093/oso/9780198908746.003.0011). Lo que se comprueba aquí es la coincidencia específica de los dos 711 dentro de un grupo y de los tres términos dentro de un segmento, cruzando el texto con voz y la séptima posición de H.
+El segmento es *tagata tui i tona ika*, aproximadamente «persona que ensarta su pescado». Véase el [recitado impreso por Barthel, Mamari XIV, p. 192](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=24). La asociación general de 711 con capturar o ensartar pescado ya aparece en [Valério, tabla 10.2](https://doi.org/10.1093/oso/9780198908746.003.0011). Lo que se comprueba aquí es la coincidencia específica de los dos 711 dentro de un grupo y de los tres términos dentro de un segmento, cruzando el texto con voz y la séptima posición de H.
 
 ## Dónde falla una equivalencia literal
 
