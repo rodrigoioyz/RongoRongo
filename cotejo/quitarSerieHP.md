@@ -13,6 +13,10 @@ Se buscaron en cada matriz todos los grupos de al menos dos componentes que cont
 
 Las columnas de parejas son recuentos de posiciones con 010 que tienen al menos una alternativa. En el JSON se registran las dos coordenadas y su relación, dentro de línea, entre líneas del mismo objeto o entre objetos. Las cantidades aquí elegibles no son el inventario completo de la fórmula. El filtrado elimina bordes y daños de ambos lados.
 
+## El caso exterior de Ua2
+
+El inventario sin exigir vecinos figura en `onceConBordes`. D1 conserva 14 grupos 011.010. Caen del contraste Hv9 G39 y Pv10 G52 y G55 por un vecino dañado. D2 conserva 15 y pierde uno por estar en el primer grupo de Ua2. **En U, D2 comienza esa línea con 011.010 – 600.000 – 001.** No hay vecino anterior dentro de la línea y la continuación está parcialmente perdida. D1 no incluye U. No hay fundamento para restaurar el componente ausente ni para sumar U como copia de la lista. La primera figura de la continuación tampoco coincide con ninguna de las siete entradas de H.
+
 ## Control de grafía
 
 Se volvieron a leer las siete parejas estrictas de D1 en [tablets.json](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Solo se eliminan ceros iniciales y la marca final de línea. Se conservan letras y puntuación de los grupos.

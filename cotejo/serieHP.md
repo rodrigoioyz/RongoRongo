@@ -38,6 +38,8 @@ Son **siete posiciones en dos versiones de una serie**. En el inventario con let
 | *ꞌā* en *mea-ꞌā* | Hipótesis gramatical de Davletshin. La construcción de abundancia existe, pero falta un ejemplo oral que la vincule al signo. |
 | *henua* | [Aa5](cierre.md) permite considerar esta glosa para la barra en la voz de Metoro. No se puede trasladar automáticamente a H y P ni atribuir a 010. |
 
+La matriz D2 incluye también un [011.010 en Ua2](quitarSerieHP.md#el-caso-exterior-de-ua2). Está en el primer grupo de la línea y el grupo que sigue tiene un componente desconocido. No se puede contar como réplica de la lista ni cotejar por ambos lados.
+
 Una prueba que sí discriminaría entre las propuestas sería otro pasaje con 011 solo y 011.010 entre los mismos vecinos, con una indicación independiente de qué cambia en la frase. Para el tema de la lista serviría un tercer paralelo con nombres de referente conocido. Ninguno quedó identificado aquí. Repetir los cálculos con la misma transcripción no produciría esa evidencia.
 
 ## Registro de resultados

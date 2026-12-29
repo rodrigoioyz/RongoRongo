@@ -31,7 +31,10 @@ function medir(mat){
  const pares=casos.map(t=>({...t,exactos:rivales(t,grupos,t.sin),cortos:rivales(t,componentes,t.breve)}))
  const resumen=a=>[a.length,a.filter(t=>t.sin).length,...['exactos','cortos'].map(k=>a.filter(t=>t[k].length).length)]
  const reportar=p=>({total:resumen(p),once:resumen(p.filter(t=>t.grupo==='11.10')),uno:resumen(p.filter(t=>t.grupo==='1.10'))})
- return {lineas:mat.length,...reportar(pares),pares:pares.filter(t=>t.cortos.length||t.grupo==='11.10'||t.grupo==='1.10')}
+ // Auditoría de cobertura, incluidas las líneas truncadas en un extremo.
+ const once=mat.flatMap(([id,g])=>g.flatMap((a,i)=>txt(a)==='11.10'?
+  [{id,G:i+1,izq:g[i-1]??null,der:g[i+1]??null,elegible:pares.some(t=>t.id===id&&t.num===i+1)}]:[]))
+ return {lineas:mat.length,onceConBordes:once,...reportar(pares),pares:pares.filter(t=>t.cortos.length||t.grupo==='11.10'||t.grupo==='1.10')}
 }
 
 const T=Object.assign({},...Object.values(JSON.parse(require('./base.js').leer('tablets.json'))))
