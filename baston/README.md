@@ -727,6 +727,20 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B416 · Posición](../cotejo/posicion.md) | Contrastar 200 con koia, 027 con ki te henua y 001 con te henua. |
 | [B417 · Líneas mixtas](../cotejo/mixtas.md) | Separar 001 suelto y compuesto conservando el renglón. |
 | [B418 · Balance de 29 secciones](../cotejo/README.md) | Antecedentes, discrepancias, pruebas y preguntas abiertas. |
+| [B419 · Criterios y antecedentes](../cotejo/planHenua.md) | Fijar qué podría distinguir la glosa de la pronunciación. |
+| [B420 · Artículo, palabra y corte](../cotejo/articulo.md) | Separar el artículo de la palabra y la abreviación de Jaussen. |
+| [B421 · Otras figuras en Keiti](../cotejo/anclasHenua.md) | Localizar tres fragmentos sin puntuar henua. |
+| [B422 · Competencia por una expresión](../cotejo/competidores.md) | Impedir que dos candidatos se adjudiquen la misma mención. |
+| [B423 · Flancos de 001 y 011](../cotejo/parientes.md) | Comparar 503 alternativas simples en trece piezas. |
+| [B424 · Contraste con y sin artículo](../cotejo/serieNueva.md) | Examinar 380.001 en Mamari y Keiti y 001 junto a 200 en las copias. |
+| [B425 · 001 y 191.048 entre dos marcas](../cotejo/reiHenua.md) | Comparar Bv11 con Er4 sin asignar por proporción. |
+| [B426 · El lado de 007](../cotejo/ladosRei.md) | Predecir la posición a ambos lados de Rei. |
+| [B427 · El ave de Ab8](../cotejo/aveRei.md) | Contrastar el fallo con cinco casos y la excepción de Ab1. |
+| [B428 · Dos referencias locales](../cotejo/dosReferencias.md) | Descontar tres posiciones comunes a 002 y 007. |
+| [B429 · Plan del control automático](../cotejo/planReferencia.md) | Retirar una pieza antes de elegir las referencias. |
+| [B430 · Tablilla reservada](../cotejo/referencias.md) | Medir la cobertura y los fallos además de los aciertos. |
+| [B431 · Orden de las palabras](../cotejo/rangoHenua.md) | Comparar el exceso de henua y te en la posición prevista. |
+| [B432 · ¿001 se leía *te henua*?](../cotejo/henua.md) | Balance del recitado, el artículo y la relación con 013, 110 y 200. |
 
 ## Comprobación y evidencia pendiente
 

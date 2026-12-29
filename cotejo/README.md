@@ -2,6 +2,8 @@
 
 **29 de diciembre de 2026** · [Investigación de rochal](https://github.com/rochal/rongorongo/tree/e0e0385e6241e7f6438b21f0758e0a33e4e731e6) · [Nuestro registro hasta B406](https://github.com/rodrigoioyz/RongoRongo/tree/3ec83af19c63eec7eb90838956286c2b64964803) · [Plan de contraste](plan.md) · [Volver al Bastón](../baston/README.md)
 
+[Continuación B419–B432 · ¿001 se leía *te henua*?](henua.md) · [Control de la selección automática de referencias](referencias.md)
+
 ## Qué cambia para la lectura
 
 **El testimonio más claro para 013 en el Bastón sigue siendo la apertura 090.076.** Al identificar uno por uno los seis casos de la tabla externa, cinco tienen esa apertura y el sexto lleva una duda en el impreso. Los cinco incluyen cuatro V13 y un 13. Por tanto, la variante V no es obligatoria en esa posición. Tampoco se puede hacer de 021 un título por el mero hecho de acompañar a 090.
