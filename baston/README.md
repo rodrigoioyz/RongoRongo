@@ -308,6 +308,24 @@ La pregunta tiene tres respuestas distintas. En la [comparación con letras](vec
 
 La evidencia que discriminaría los análisis es una nueva versión con la entrada de 200 y los dos lugares anteriores conservados, o un pasaje con recitado independiente que mantenga la misma base, el mismo cierre y un referente identificable. Ampliar la ventana sobre la misma lista no resolvería por sí solo esta limitación.
 
+## 013, 110 y 200 en los calcos, Tahua y el reverso de G
+
+**28 de diciembre de 2026 · B391–B405** · [Informe de partida y correcciones](planInformeG.md) · [Comprobación de resultados](verificarInformeG.js)
+
+**La distinción más clara es de posición y de composición.** Hay dos entradas diferentes en P y Q, una con 110 o 110a y otra con 13. Atribuir un significado distinto al 110y de H en el lugar del 13 es más difícil. En el calco, su trazo central se aparta del eje de manera parecida a los 13 de P y Q. Fuera de esa lista la medida falla incluso en el 13 sin V del Bastón. Se mantienen los códigos publicados.
+
+| Pregunta | Resultado que permite discriminar |
+|---|---|
+| ¿Dos palabras distintas detrás de 13 y V13? | [I3 #30 e I5 #115](controlesHQ.md) comparten con I13 #48 dos salientes a la derecha. Los primeros llevan V y el último no. En la misma línea I5 hay otro V13 con salientes a ambos lados. La etiqueta no define una oposición gráfica única. |
+| ¿Qué comparten las entradas de P? | Al alinear por los cinco intervalos finales con Tahua, [las tres entradas de 27, 13 y 200](anclaAP.md) conservan la mano 61 de forma explícita en P e integrada en 552, 551 y 301 en A según el inventario de Barthel. En la entrada de 110 aparece otra mano en P. El rasgo común no explica por sí solo qué distingue a los tres finales. |
+| ¿Es el 301 de Tahua otra forma de 200? | [Con la lectura impresa 301.8](otraMano.md) coincide también 8, pero cambian la cabeza, el orden descriptivo y la agrupación. Con 301.82 en ambas matrices cambia otro elemento. No se recuperó otro par con un acompañante distinto. |
+| ¿Qué se mantiene en G? | [Gv6 #8–19](capaG.md) repite 280, 730 y 517 alrededor de 200. Con 222 aparece 62.73. En Gv2 la flecha dentada vuelve con 722 y una posible parte desconocida. El centro 200 puede ser una designación común en esa sección. Leerlo como título sigue dependiendo de la identificación de la cabeza y de dónde se divida la lista. |
+| ¿Qué aporta el recitado? | En [Er5](vozCuerpo.md) la oposición *te garu* frente a *o te garu* admite más de una asignación al par 300.53 y 200.53. En Ev6, fijar *tagata* a 200.22 para deducir por descarte el contenido de 10.110 carece de confirmación en las otras cuatro apariciones de 200.22. |
+
+**Límite de la conclusión.** No hay un contraste que identifique a la vez un signo que cambia solo, dos referentes conocidos y una diferencia lingüística que se repita fuera de ese pasaje. Una expresión común puede entrar en un nombre o describir a varias personas. Quedan sin decidir el valor fonético, el título concreto y la clase de palabra. Las lecturas añadidas en G no cambian el [resultado sobre 021 y 090](#el-alcance-de-021-y-las-dos-grafías-de-13) del Bastón.
+
+**Dónde comprobarlo.** Para el contraste gráfico, Hr5 #56 frente a Pr5 #44 y Qr5 #47 y la forma de las cabezas en Gv6 frente a la lista de H, P y Q. Para la hipótesis de composición, el comienzo de Oa5 y los dos acompañantes discutidos de Qv5 y Qv7. Una nueva lectura material resolvería la forma en esos puntos. Para establecer el significado haría falta además un contraste independiente en una fuente lingüística.
+
 ## El punto de partida
 
 **Qué comparten las terminaciones de 430.076 – 530.** En los tres pasajes se transcribe un signo suelto inmediatamente después de la familia 530. El signo cambia. Solo en I5 hay una barra explícita inmediatamente después. La evidencia permite reconocer una posición compartida. No permite identificar un mismo sufijo ni traducir la secuencia.
@@ -688,8 +706,18 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B386–B388 · Pares orales](paresHaga.md) | Búsqueda inversa y tres pares en los que cambia solo una palabra. |
 | [B389 · Otro 27 ante 15](salidaFinales.md) | Control de Sa6 y alcance del orden de la lista. |
 | [B390 · Balance](#qué-distingue-a-013-027-110-y-200) | [Verificación y cruces de los diez resultados](verificarFinales.js). |
+| [B391 · Antecedentes](planInformeG.md) | Distinguir el recitado, las correcciones y los resultados previos. |
+| [B392–B394 · Reverso de G](capaG.md) | Separar el retorno de un componente de la repetición completa y controlar el centro 200. |
+| [B395–B396 · Calcos de H, P y Q](trazosHQ.md) | Medir la posición del trazo y su dependencia de la ventana elegida. |
+| [B397 · Diez controles](controlesHQ.md) | Contrastar las grafías en el Bastón, B, E y S. |
+| [B398–B400 · Serie de Tahua](anclaAP.md) | Buscar el final compartido y aislar los cambios de cuerpo, mano y signo acompañante. |
+| [B401–B403 · Voz y perfil](vozCuerpo.md) | Conservar el resto del grupo y comprobar las atribuciones de Keiti. |
+| [B404 · Variante del impreso](otraMano.md) | Buscar el cambio de disposición con cualquier acompañante, incluida la pista de Berlín. |
+| [B405 · Balance](#013-110-y-200-en-los-calcos-tahua-y-el-reverso-de-g) | [Cruzar los seis conjuntos de resultados](verificarInformeG.js). |
 
 ## Comprobación y evidencia pendiente
+
+Para B391–B405, `node baston/verificarInformeG.js` contrasta seis conjuntos de resultados depositados y calcula de nuevo las distancias del cuarto central. Las instrucciones para verificar cada análisis desde sus fuentes están en [G](capaG.md), [H, P y Q](trazosHQ.md), [los controles](controlesHQ.md), [A y P](anclaAP.md), [la voz](vozCuerpo.md) y [la variante impresa](otraMano.md). Se utilizan los mismos [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json) de las series anteriores. El control gráfico desde los perfiles solo requiere Python 3. La extracción opcional de los calcos requiere Pillow. Las identificaciones visuales y la interpretación lingüística se revisan por separado.
 
 Para B366–B390 ejecutar `node baston/verificarFinales.js I.csv tablets.json` desde la raíz. Regenera nueve cálculos públicos y revisa el JSON de B384. Añadir la ruta al archivo de [R198](../serie022/plan.md) como tercer argumento para regenerar los diez. Se comprobó con Node.js 24.14.0, sin dependencias externas. Las comprobaciones cubren cifras y posiciones, no validan una traducción.
 

@@ -4,7 +4,9 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B390](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B405](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[013, 110 y 200 en los calcos, Tahua y el reverso de G](baston/README.md#013-110-y-200-en-los-calcos-tahua-y-el-reverso-de-g) · [Los diez controles gráficos](baston/controlesHQ.md) · [Qué cambia al corregir G](baston/capaG.md) · [El recitado de Keiti](baston/vozCuerpo.md) · [La variante de Tahua y el caso de Berlín](baston/otraMano.md)
 
 [Qué distingue a 013, 027, 110 y 200](baston/README.md#qué-distingue-a-013-027-110-y-200) · [Los ocho vecinos de 013 y 110y](baston/tramosFinales.md) · [027 y el recitado de Metoro](baston/formulasFinales.md) · [Nombres y atributos en rapanui](baston/hagaHistorica.md)
 
