@@ -4,7 +4,7 @@
 
 [Programa](dosAriki.js) · [Resultados](dosAriki.json) · Ejecutar `node cotejo/dosAriki.js --verificar`
 
-**El final de Cb5 admite la glosa oral «dos ariki».** Es el pasaje que mejor distingue reconocer una clase de personajes de leer dos cargos distintos. [Barthel, pp. 267–268, n. 1](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=10) propuso para las dos figuras *ariki paka*, *ariki*. En la [recitación de Metoro, V](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=23) aparece un solo *ariki* seguido del numeral. No aparece *paka*. [Kieviet, §5.4.2](https://refubium.fu-berlin.de/bitstream/handle/fub188/21959/124-3-581-1-10-20170124.pdf?isAllowed=y&save=y&sequence=1) documenta la posibilidad de un numeral tras el sustantivo. El texto posterior sirve para contrastar la sintaxis.
+**El final de Cb5 admite la glosa oral «dos ariki».** Es el pasaje que mejor distingue reconocer una clase de personajes de leer dos cargos distintos. [Barthel, pp. 267–268, n. 1](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=10) propuso para las dos figuras *ariki paka*, *ariki*. En la [recitación de Metoro, V](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=23) aparece un solo *ariki* seguido del numeral. No aparece *paka*. [Kieviet, §§5.4.2–3, ej. 68](https://refubium.fu-berlin.de/bitstream/handle/fub188/21959/124-3-581-1-10-20170124.pdf?isAllowed=y&save=y&sequence=1) documenta la posibilidad de un numeral tras el sustantivo. El texto posterior sirve para contrastar la sintaxis.
 
 | Mamari Cb5 | Figuras según la [transcripción](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf#page=10) | Segmento compatible |
 |---|---|---|
