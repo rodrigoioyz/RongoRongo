@@ -1,0 +1,1225 @@
+{
+  "total": {
+    "final": 80,
+    "duda derecha": 11,
+    "ausente": 3,
+    "otro": 1,
+    "sin base": 1
+  },
+  "admitidos": {
+    "final": 69,
+    "ausente": 3,
+    "otro": 1
+  },
+  "casos": [
+    {
+      "ref": "I6#30",
+      "impreso": 2,
+      "par": "V726/430",
+      "izquierda": "726",
+      "derecha": "430",
+      "clase": "ausente",
+      "admitido": true,
+      "score": -0.606102261,
+      "cuota": 0,
+      "D1": {
+        "linea": "Ia06",
+        "g": 30,
+        "izq1": [
+          726
+        ],
+        "d1": [
+          [
+            430
+          ],
+          [
+            6,
+            22,
+            76
+          ]
+        ]
+      },
+      "D2": {
+        "linea": "Ia6",
+        "g": 28,
+        "izq2": [
+          726
+        ],
+        "d2": [
+          430,
+          76,
+          6,
+          22,
+          76
+        ]
+      },
+      "parVisible": [
+        726,
+        430
+      ],
+      "mismosGrupos": false,
+      "mismoOrdenSin076": true,
+      "extra076D2": 1
+    },
+    {
+      "ref": "I6#41",
+      "impreso": 3,
+      "par": "300.32/606",
+      "izquierda": "300.032",
+      "derecha": "606",
+      "clase": "ausente",
+      "admitido": true,
+      "score": 0.9593737002,
+      "cuota": 1,
+      "D1": {
+        "linea": "Ia06",
+        "g": 41,
+        "izq1": [
+          300,
+          32
+        ],
+        "d1": [
+          [
+            606
+          ]
+        ]
+      },
+      "D2": {
+        "linea": "Ia6",
+        "g": 38,
+        "izq2": [
+          300,
+          32
+        ],
+        "d2": [
+          606,
+          76
+        ]
+      },
+      "parVisible": [
+        32,
+        606
+      ],
+      "mismosGrupos": true,
+      "mismoOrdenSin076": true,
+      "extra076D2": 1
+    },
+    {
+      "ref": "I6#51",
+      "impreso": 4,
+      "par": "593/755.76.75",
+      "izquierda": "593",
+      "derecha": "755.076.075",
+      "clase": "otro",
+      "admitido": true,
+      "score": -0.5833499057,
+      "cuota": 0,
+      "D1": {
+        "linea": "Ia06",
+        "g": 51,
+        "izq1": [
+          593
+        ],
+        "d1": [
+          [
+            755,
+            76,
+            75
+          ]
+        ]
+      },
+      "D2": {
+        "linea": "Ia6",
+        "g": 48,
+        "izq2": [
+          593
+        ],
+        "d2": [
+          755,
+          76,
+          75
+        ]
+      },
+      "parVisible": [
+        593,
+        755
+      ],
+      "mismosGrupos": true,
+      "mismoOrdenSin076": true,
+      "extra076D2": 0
+    },
+    {
+      "ref": "I6#75",
+      "impreso": 7,
+      "par": "146.10/129",
+      "izquierda": "146.010",
+      "derecha": "129",
+      "clase": "ausente",
+      "admitido": true,
+      "score": -0.3781053479,
+      "cuota": 0,
+      "D1": {
+        "linea": "Ia06",
+        "g": 75,
+        "izq1": [
+          146,
+          10
+        ],
+        "d1": [
+          [
+            129
+          ],
+          [
+            129,
+            76
+          ]
+        ]
+      },
+      "D2": {
+        "linea": "Ia6",
+        "g": 72,
+        "izq2": [
+          146,
+          10
+        ],
+        "d2": [
+          129,
+          129,
+          76
+        ]
+      },
+      "parVisible": [
+        10,
+        129
+      ],
+      "mismosGrupos": false,
+      "mismoOrdenSin076": true,
+      "extra076D2": 0
+    }
+  ],
+  "marcas999": {
+    "D1": 0,
+    "D2": 0
+  },
+  "T4": {
+    "id": "Tb8",
+    "g8": [
+      76
+    ],
+    "g9": [
+      55
+    ]
+  },
+  "registros": [
+    {
+      "ref": "I1#3",
+      "impreso": 1,
+      "par": "602?s/90.76",
+      "izquierda": "602s?",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I1#50",
+      "impreso": 2,
+      "par": "V71/604.76",
+      "izquierda": "071",
+      "derecha": "604.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.1117291654,
+      "cuota": 0
+    },
+    {
+      "ref": "I1#86",
+      "impreso": 3,
+      "par": "2/390.76",
+      "izquierda": "002",
+      "derecha": "390.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.6758730014,
+      "cuota": 0
+    },
+    {
+      "ref": "I1#132",
+      "impreso": 4,
+      "par": "28/571.76",
+      "izquierda": "028",
+      "derecha": "571.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.5762477689,
+      "cuota": 0
+    },
+    {
+      "ref": "I2#8",
+      "impreso": 1,
+      "par": "70/90.76",
+      "izquierda": "070",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.8081504677,
+      "cuota": 0
+    },
+    {
+      "ref": "I2#37",
+      "impreso": 2,
+      "par": "V2/700.76",
+      "izquierda": "002V",
+      "derecha": "700.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.176319657,
+      "cuota": 0
+    },
+    {
+      "ref": "I2#70",
+      "impreso": 3,
+      "par": "74/99.76",
+      "izquierda": "074",
+      "derecha": "099.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.2984482923,
+      "cuota": 0
+    },
+    {
+      "ref": "I2#95",
+      "impreso": 4,
+      "par": "76/604.76",
+      "izquierda": "076",
+      "derecha": "604.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I3#19",
+      "impreso": 1,
+      "par": "2/606.76",
+      "izquierda": "002",
+      "derecha": "606.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 1.5443840248,
+      "cuota": 1
+    },
+    {
+      "ref": "I3#29",
+      "impreso": 2,
+      "par": ".../90.76",
+      "izquierda": "000!",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I3#33",
+      "impreso": 3,
+      "par": "73.6/27.76",
+      "izquierda": "073.006",
+      "derecha": "027.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.2497778461,
+      "cuota": 0
+    },
+    {
+      "ref": "I3#40",
+      "impreso": 4,
+      "par": "38/205.76",
+      "izquierda": "038",
+      "derecha": "205.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.7220347249,
+      "cuota": 0
+    },
+    {
+      "ref": "I3#52",
+      "impreso": 5,
+      "par": "499/90.76",
+      "izquierda": "499",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 1.4403150605,
+      "cuota": 1
+    },
+    {
+      "ref": "I3#59",
+      "impreso": 6,
+      "par": "49/205.76",
+      "izquierda": "049!",
+      "derecha": "205.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I3#68",
+      "impreso": 7,
+      "par": "499/23.76",
+      "izquierda": "499",
+      "derecha": "023.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.4919431291,
+      "cuota": 0
+    },
+    {
+      "ref": "I3#94",
+      "impreso": 8,
+      "par": "430.61/200.76",
+      "izquierda": "430.061",
+      "derecha": "200.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 1.2870350384,
+      "cuota": 1
+    },
+    {
+      "ref": "I4#6",
+      "impreso": 1,
+      "par": "700/V71.76",
+      "izquierda": "700",
+      "derecha": "071.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.6073733156,
+      "cuota": 0
+    },
+    {
+      "ref": "I4#19",
+      "impreso": 2,
+      "par": "27/V71.76",
+      "izquierda": "027",
+      "derecha": "071.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.8859724948,
+      "cuota": 0
+    },
+    {
+      "ref": "I4#36",
+      "impreso": 3,
+      "par": "381.52xh/200.76",
+      "izquierda": "381.052hx",
+      "derecha": "200.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 1.5483634102,
+      "cuota": 1
+    },
+    {
+      "ref": "I4#79",
+      "impreso": 4,
+      "par": "60/90.76",
+      "izquierda": "060",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.8273073649,
+      "cuota": 0
+    },
+    {
+      "ref": "I4#110",
+      "impreso": 5,
+      "par": "254/90.76",
+      "izquierda": "254",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.8273073649,
+      "cuota": 0
+    },
+    {
+      "ref": "I5#3",
+      "impreso": 1,
+      "par": ".../90.76",
+      "izquierda": "000!",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I5#12",
+      "impreso": 2,
+      "par": "755/606.76",
+      "izquierda": "755",
+      "derecha": "606.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.5476528282,
+      "cuota": 0
+    },
+    {
+      "ref": "I5#16",
+      "impreso": 3,
+      "par": "185/430.76",
+      "izquierda": "185",
+      "derecha": "430.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.0519843421,
+      "cuota": 0
+    },
+    {
+      "ref": "I5#20",
+      "impreso": 4,
+      "par": "381/90.76",
+      "izquierda": "381",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.5479146255,
+      "cuota": 0
+    },
+    {
+      "ref": "I5#30",
+      "impreso": 5,
+      "par": "532c/606.76...",
+      "izquierda": "532",
+      "derecha": "606.076.000!",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I5#39",
+      "impreso": 6,
+      "par": "11/440.76",
+      "izquierda": "011",
+      "derecha": "440.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -2.0098805565,
+      "cuota": 0
+    },
+    {
+      "ref": "I5#43",
+      "impreso": 7,
+      "par": "28/208.76",
+      "izquierda": "028",
+      "derecha": "208.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 1.7740732151,
+      "cuota": 1
+    },
+    {
+      "ref": "I5#54",
+      "impreso": 8,
+      "par": "4?f/21:V290.76",
+      "izquierda": "004f?",
+      "derecha": "021:290.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I5#58",
+      "impreso": 9,
+      "par": "2/406.76?",
+      "izquierda": "002",
+      "derecha": "406.076?",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I5#61",
+      "impreso": 10,
+      "par": "V71.78/604.76",
+      "izquierda": "071.078",
+      "derecha": "604.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.5135324025,
+      "cuota": 0
+    },
+    {
+      "ref": "I5#70",
+      "impreso": 11,
+      "par": "7/4.76",
+      "izquierda": "007",
+      "derecha": "004.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.9874530272,
+      "cuota": 0
+    },
+    {
+      "ref": "I5#80",
+      "impreso": 12,
+      "par": "V298/V71.76",
+      "izquierda": "298",
+      "derecha": "071.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.4901703025,
+      "cuota": 0
+    },
+    {
+      "ref": "I5#98",
+      "impreso": 13,
+      "par": "496/D72.76",
+      "izquierda": "496",
+      "derecha": "072.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.7825867618,
+      "cuota": 0
+    },
+    {
+      "ref": "I6#8",
+      "impreso": 1,
+      "par": "61.48.61/48.76",
+      "izquierda": "061.048.061",
+      "derecha": "048.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.9251676561,
+      "cuota": 1
+    },
+    {
+      "ref": "I6#30",
+      "impreso": 2,
+      "par": "V726/430",
+      "izquierda": "726",
+      "derecha": "430",
+      "clase": "ausente",
+      "admitido": true,
+      "score": -0.606102261,
+      "cuota": 0
+    },
+    {
+      "ref": "I6#41",
+      "impreso": 3,
+      "par": "300.32/606",
+      "izquierda": "300.032",
+      "derecha": "606",
+      "clase": "ausente",
+      "admitido": true,
+      "score": 0.9593737002,
+      "cuota": 1
+    },
+    {
+      "ref": "I6#51",
+      "impreso": 4,
+      "par": "593/755.76.75",
+      "izquierda": "593",
+      "derecha": "755.076.075",
+      "clase": "otro",
+      "admitido": true,
+      "score": -0.5833499057,
+      "cuota": 0
+    },
+    {
+      "ref": "I6#64",
+      "impreso": 5,
+      "par": "23/90.76",
+      "izquierda": "023",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.3554128079,
+      "cuota": 0
+    },
+    {
+      "ref": "I6#68",
+      "impreso": 6,
+      "par": "70/202.76",
+      "izquierda": "070",
+      "derecha": "202.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.7680424709,
+      "cuota": 0
+    },
+    {
+      "ref": "I6#75",
+      "impreso": 7,
+      "par": "146.10/129",
+      "izquierda": "146.010",
+      "derecha": "129",
+      "clase": "ausente",
+      "admitido": true,
+      "score": -0.3781053479,
+      "cuota": 0
+    },
+    {
+      "ref": "I6#98",
+      "impreso": 8,
+      "par": "224/607...",
+      "izquierda": "224",
+      "derecha": "607.000!",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I6#105",
+      "impreso": 9,
+      "par": "305/404.76",
+      "izquierda": "305",
+      "derecha": "404.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.2342896089,
+      "cuota": 0
+    },
+    {
+      "ref": "I6#118",
+      "impreso": 10,
+      "par": "90/9.76",
+      "izquierda": "090",
+      "derecha": "009.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.866230937,
+      "cuota": 0
+    },
+    {
+      "ref": "I7#7",
+      "impreso": 1,
+      "par": "139/V49.76",
+      "izquierda": "139",
+      "derecha": "049.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.8972241261,
+      "cuota": 0
+    },
+    {
+      "ref": "I7#26",
+      "impreso": 2,
+      "par": "76/76",
+      "izquierda": "076",
+      "derecha": "(076.)076",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I7#39",
+      "impreso": 3,
+      "par": "76.73?/69.76",
+      "izquierda": "076.073?",
+      "derecha": "069.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I7#48",
+      "impreso": 4,
+      "par": "73.64/90.76",
+      "izquierda": "073.064",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.3865575786,
+      "cuota": 0
+    },
+    {
+      "ref": "I7#55",
+      "impreso": 5,
+      "par": "21:95/604.76?.75",
+      "izquierda": "021:095",
+      "derecha": "604.076?.075",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I7#64",
+      "impreso": 6,
+      "par": "V71/99.76",
+      "izquierda": "071",
+      "derecha": "099.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.013845067,
+      "cuota": 0
+    },
+    {
+      "ref": "I7#74",
+      "impreso": 7,
+      "par": "538b/8.76",
+      "izquierda": "538",
+      "derecha": "008.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.5070325383,
+      "cuota": 0
+    },
+    {
+      "ref": "I7#84",
+      "impreso": 8,
+      "par": "67/194.76",
+      "izquierda": "067",
+      "derecha": "194.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.3337643588,
+      "cuota": 0
+    },
+    {
+      "ref": "I7#93",
+      "impreso": 9,
+      "par": "518/90.76",
+      "izquierda": "518",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.9701288147,
+      "cuota": 1
+    },
+    {
+      "ref": "I7#103",
+      "impreso": 10,
+      "par": "73f:490/240.76",
+      "izquierda": "073f:490",
+      "derecha": "240.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.4687884218,
+      "cuota": 0
+    },
+    {
+      "ref": "I7#117",
+      "impreso": 12,
+      "par": "10.700/76.76t",
+      "izquierda": "010.700",
+      "derecha": "076.076t",
+      "clase": "sin base",
+      "admitido": false
+    },
+    {
+      "ref": "I7#124",
+      "impreso": 13,
+      "par": "90/451.76",
+      "izquierda": "090",
+      "derecha": "451.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.5540675628,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#4",
+      "impreso": 1,
+      "par": "430/69.76",
+      "izquierda": "430",
+      "derecha": "069.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -2.3327956944,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#8",
+      "impreso": 2,
+      "par": "50:42/V445.76",
+      "izquierda": "050:042",
+      "derecha": "445.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.6583146706,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#24",
+      "impreso": 3,
+      "par": "76f/29y.76",
+      "izquierda": "076f",
+      "derecha": "029y.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I8#36",
+      "impreso": 4,
+      "par": "631/499.76",
+      "izquierda": "631",
+      "derecha": "499.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.1312917737,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#40",
+      "impreso": 5,
+      "par": "501/499.62.76",
+      "izquierda": "501",
+      "derecha": "499.062.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.8969827191,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#51",
+      "impreso": 6,
+      "par": "73.6/48.76",
+      "izquierda": "073.006",
+      "derecha": "048.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.3604253952,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#67",
+      "impreso": 7,
+      "par": "V282/630.76?",
+      "izquierda": "282",
+      "derecha": "630.076?",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I8#76",
+      "impreso": 8,
+      "par": "720/21:90.76",
+      "izquierda": "720",
+      "derecha": "021:090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.3793631412,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#94",
+      "impreso": 10,
+      "par": "52/69.76",
+      "izquierda": "052",
+      "derecha": "069.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.430954998,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#110",
+      "impreso": 11,
+      "par": "700/472.76",
+      "izquierda": "700",
+      "derecha": "472.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.0261645979,
+      "cuota": 0
+    },
+    {
+      "ref": "I8#117",
+      "impreso": 12,
+      "par": "50/45.76",
+      "izquierda": "050",
+      "derecha": "045.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.0173691005,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#4",
+      "impreso": 1,
+      "par": "V71.65.V71/604?.76?",
+      "izquierda": "071.065.071",
+      "derecha": "604?.076?",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I9#11",
+      "impreso": 2,
+      "par": "600/50.76",
+      "izquierda": "600",
+      "derecha": "050.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.4998620248,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#15",
+      "impreso": 3,
+      "par": "V2/76",
+      "izquierda": "002V",
+      "derecha": "(076.)076",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I9#19",
+      "impreso": 4,
+      "par": "535s/208.76",
+      "izquierda": "535s",
+      "derecha": "208.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.5888620795,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#23",
+      "impreso": 5,
+      "par": "244/90.76",
+      "izquierda": "244",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.8293946894,
+      "cuota": 1
+    },
+    {
+      "ref": "I9#45",
+      "impreso": 6,
+      "par": "V71.65.V71/700.76",
+      "izquierda": "071:065.071",
+      "derecha": "700.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.1447395283,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#52",
+      "impreso": 7,
+      "par": "519/6.76",
+      "izquierda": "519",
+      "derecha": "006.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.4883460725,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#58",
+      "impreso": 8,
+      "par": "40/2.76",
+      "izquierda": "040",
+      "derecha": "002.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.6122560419,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#62",
+      "impreso": 9,
+      "par": "382/76",
+      "izquierda": "382",
+      "derecha": "(076.)076",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I9#81",
+      "impreso": 10,
+      "par": "6:700/406.76?",
+      "izquierda": "006:700",
+      "derecha": "406.076?",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I9#87",
+      "impreso": 11,
+      "par": "90/V720.76",
+      "izquierda": "090",
+      "derecha": "720V.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.8231449233,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#94",
+      "impreso": 12,
+      "par": "600.75/90.76",
+      "izquierda": "600.075",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.1706707508,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#112",
+      "impreso": 13,
+      "par": "440/741.76",
+      "izquierda": "440",
+      "derecha": "741.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.506558411,
+      "cuota": 0
+    },
+    {
+      "ref": "I9#122",
+      "impreso": 14,
+      "par": "48/690.76",
+      "izquierda": "048",
+      "derecha": "690.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.4030763659,
+      "cuota": 0
+    },
+    {
+      "ref": "I10#99",
+      "impreso": 1,
+      "par": "90.76:...76/29y.76",
+      "izquierda": "090.076:000!.076",
+      "derecha": "029y.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I10#103",
+      "impreso": 2,
+      "par": "700/73.64.76",
+      "izquierda": "700",
+      "derecha": "073.064.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.4741532711,
+      "cuota": 0
+    },
+    {
+      "ref": "I10#107",
+      "impreso": 3,
+      "par": "720/59f.76",
+      "izquierda": "720",
+      "derecha": "059f.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.592801913,
+      "cuota": 0
+    },
+    {
+      "ref": "I10#111",
+      "impreso": 4,
+      "par": "280/D379.76",
+      "izquierda": "280",
+      "derecha": "379.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.3771825998,
+      "cuota": 0
+    },
+    {
+      "ref": "I10#119",
+      "impreso": 5,
+      "par": "2/V200.76",
+      "izquierda": "002",
+      "derecha": "200.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 1.2336611794,
+      "cuota": 1
+    },
+    {
+      "ref": "I10#126",
+      "impreso": 6,
+      "par": "600f/430.76",
+      "izquierda": "600f",
+      "derecha": "430.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.5698729259,
+      "cuota": 0
+    },
+    {
+      "ref": "I12#33",
+      "impreso": 1,
+      "par": "90f/90.76",
+      "izquierda": "090f",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.7068389274,
+      "cuota": 0
+    },
+    {
+      "ref": "I12#79",
+      "impreso": 2,
+      "par": "V600.9/633.76",
+      "izquierda": "600V.009",
+      "derecha": "633.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -1.511931639,
+      "cuota": 0
+    },
+    {
+      "ref": "I13#11",
+      "impreso": 1,
+      "par": "V76?/21:V90.76",
+      "izquierda": "076?",
+      "derecha": "021:090V.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I13#37",
+      "impreso": 2,
+      "par": "20.10.76/7.76",
+      "izquierda": "020.010.076",
+      "derecha": "007.076",
+      "clase": "final",
+      "admitido": true,
+      "score": -0.4664987952,
+      "cuota": 0
+    },
+    {
+      "ref": "I13#77",
+      "impreso": 3,
+      "par": "700f/90.76",
+      "izquierda": "700f",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 1.2441181312,
+      "cuota": 1
+    },
+    {
+      "ref": "I13#119",
+      "impreso": 4,
+      "par": "V72.6/161",
+      "izquierda": "072.006",
+      "derecha": "161(.076)",
+      "clase": "duda derecha",
+      "admitido": false
+    },
+    {
+      "ref": "I14#47",
+      "impreso": 1,
+      "par": "76/V430.76",
+      "izquierda": "076",
+      "derecha": "430.076",
+      "clase": "final",
+      "admitido": false
+    },
+    {
+      "ref": "I14#66",
+      "impreso": 2,
+      "par": "499/107a.76",
+      "izquierda": "499",
+      "derecha": "107a.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.995289058,
+      "cuota": 1
+    },
+    {
+      "ref": "I14#99",
+      "impreso": 3,
+      "par": "90/90.76",
+      "izquierda": "090",
+      "derecha": "090.076",
+      "clase": "final",
+      "admitido": true,
+      "score": 0.6719229555,
+      "cuota": 0
+    }
+  ]
+}
