@@ -4,6 +4,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Posición de las figuras en las inscripciones](#posición-de-las-figuras-en-las-inscripciones)
 - [Entre 099 y 522](#entre-099-y-522)
 - [Las cabezas de 522f y 099](#las-cabezas-de-522f-y-099)
 - [Las manos y las cabezas en el recitado](#las-manos-y-las-cabezas-en-el-recitado)
@@ -21,6 +22,11 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Posición de las figuras en las inscripciones
+
+- [B606 · Orden de 605 y 007 entre 450.052 y 752](https://github.com/rodrigoioyz/RongoRongo/blob/1cef07c1ecfc0170f09290889102c8233f87769d/cotejo/tramo450.md). Comparación de los tramos completos y las líneas truncadas.
+- [B607 · Seis lugares de 099 después de dos grupos con 003](https://github.com/rodrigoioyz/RongoRongo/blob/1cef07c1ecfc0170f09290889102c8233f87769d/cotejo/antesDeAspa.md). Grupos compuestos, sentido de la comparación y control sin 670 ni 671.
 
 ## Entre 099 y 522
 
@@ -274,7 +280,7 @@
 
 Los enlaces de esta serie apuntan a la [versión de B498](https://github.com/rodrigoioyz/RongoRongo/tree/a5e3c16f03b8904c1a7645d27dc825a758e1689c). Las fichas indican qué resultados proceden de la transcripción, del dibujo o de una fotografía.
 
-- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B605](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
+- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B607](https://github.com/rodrigoioyz/RongoRongo/blob/1cef07c1ecfc0170f09290889102c8233f87769d/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
 
 ### Sustituciones y nombres
 
