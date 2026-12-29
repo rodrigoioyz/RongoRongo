@@ -1,0 +1,20 @@
+# Qué puede discriminar la gramática y qué no
+
+**B105 · 27 de diciembre de 2026** · [Estado de partida](https://github.com/rodrigoioyz/RongoRongo/tree/68f2453e0932ce4e78900962bd4c3b77b070cc6d) · [B87](puestoZ.md) · [B89](vozPares.md) · [B102](mismoInicio.md)
+
+El punto de partida es una segmentación de transcripciones. X.076 es un grupo que termina en 076, Y es el campo siguiente y Z el posterior cuando lo hay. El signo de puntuación de los códigos representa una decisión editorial de agrupación. Ni esa decisión ni la posición en el renglón asignan un orden de pronunciación.
+
+### Qué ya se hizo
+
+No volver a calcular la dependencia X–Y, la dispersión de los nombres, la relación de frecuencias entre los dos primeros puestos del canto, la escasez de barras tras entradas cortas, la proximidad de numerales a copias, la búsqueda de versiones con una copia menos, ni la hipótesis de que 076 equivalga a *ko* a partir de Gv6. El contraste de género entre nombres y versos del informe previo no prueba cómo funciona la gramática de un verso.
+
+### Pruebas nuevas
+
+1. **Dos relaciones expresas.** En las primeras fórmulas de *Atua Mata Riri* ya se conocen una construcción con *ki ‘ai* y otra con *ka pu*. Distinguir los tres referentes de las palabras que los relacionan. Comparar la transcripción histórica con una edición normalizada y separar los primeros ocho versos, ya vistos, del resto disponible. Registrar excepciones y deterioros. Para una versión fuerte que escriba **cada uno** de los dos enlaces mediante un signo fijo y distinto, buscar si hay un segundo componente invariable en la frontera entre Y y Z. Medir el último componente de Y, el primero de Z, solo añadidos en campos complejos y la unión de ambas posiciones, sin fijar un candidato después de verlo. Registrar el máximo, los empates y las excepciones. Reservar por separado las seis parejas finales ya halladas en B85 y admitir en control la existencia de un mismo código en cualquier lugar de Y y Z. Se considerará exclusivamente la hipótesis de representación explícita y uniforme de los dos enlaces.
+2. **Cantidad o forma de la palabra.** Separar en las fuentes históricas el numeral dos, la cuantificación plural, dos palabras sintácticas y la repetición de material dentro de una raíz. Buscar ejemplos específicos de los candidatos *mauga*, *heke* y *honu*, con sus grafías alternativas en la lengua correspondiente, y de raíces con repetición después del segundo enlace. No asignar el significado de una glosa moderna a una entrada antigua. Un nombre de especie con forma repetida no demuestra una operación productiva.
+3. **Posibilidad de una copia parcial.** Dentro de los finales de tríos legibles de B99–B100 buscar otro tipo de repetición, la contigua dentro de un solo grupo complejo. Comparar Z con X sin el 076 terminal y con Y. Dar denominadores de grupos con oportunidad de albergarla. Enumerar secuencias ABAB, AAB y ABB separadas de AA, sin borrar signos intermedios. Mantener letras y después solo números. Controlar si los componentes candidatos se documentan en otros renglones sin repetición en ese mismo puesto. No contar dos veces una misma racha. Este contraste no supone que cada componente sea una sílaba.
+4. **Comparación externa.** Exigir ejemplos gramaticales verificables de al menos dos lenguas emparentadas, separando la morfología de la sintaxis y las distintas épocas. Examinar el orden verbal, las construcciones de posesión o filiación y el número. Registrar por qué un análisis queda contradicho, admite el patrón con supuestos adicionales o resulta indistinguible de otro.
+
+### Datos y alcance
+
+Tomar los intervalos de [B99](fronteras513.md) sin fusionar entradas cuando hay una duda. Aplicar el filtro estricto de [B100](longitudMarca.md). Distinguir entradas con barra común a las dos transcripciones y el resto. Los pasajes de Keiti y Metoro son antecedentes, no validación nueva. Ningún candidato se dará por leído sin una predicción externa sobre una palabra o construcción que diferencie alternativas.

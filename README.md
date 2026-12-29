@@ -4,6 +4,42 @@
 
 [Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
 
+[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B390](baston/README.md) · 28 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+
+[Qué distingue a 013, 027, 110 y 200](baston/README.md#qué-distingue-a-013-027-110-y-200) · [Los ocho vecinos de 013 y 110y](baston/tramosFinales.md) · [027 y el recitado de Metoro](baston/formulasFinales.md) · [Nombres y atributos en rapanui](baston/hagaHistorica.md)
+
+[Título o rango de 090 y función de 13 y V13 entre repeticiones](baston/README.md#títulos-y-repeticiones) · [Dos posiciones de 021](baston/rango021.md) · [Límites de las entradas de P y Q](baston/bordes13.md) · [Las dos continuaciones en Keiti](baston/rangoVoz.md)
+
+[Qué cambia al añadir 021 a 090 y qué distingue 13 de V13](baston/README.md#el-alcance-de-021-y-las-dos-grafías-de-13) · [El desfase del visor](baston/cortesVisor.md) · [Los dos pasajes de Sb7](baston/sustituir021.md) · [El vocabulario de Metoro](baston/palabras13.md) · [Las repeticiones](baston/repeticiones13.md)
+
+[013, 001V y 087 ante la filiación materna y paterna](baston/README.md#los-tres-centros-y-la-filiación) · [El contraste de I3](baston/dosProgenitores.md) · [Henua en Keiti y los recitados](baston/margenHenua.md) · [Qué queda al retirar los tres pares](baston/reglaCompleta.md)
+
+[Referentes y parentesco · 021, 087, 088 y 078](baston/README.md#referentes-y-parentesco-en-el-bastón) · [Los tres finales compartidos](baston/extremos090.md) · [Dos fotos de detalle de Keiti](baston/detalle088.md) · [Posesión en rapanui](baston/reciprocos.md)
+
+[El círculo 021 y la posición de 087](baston/README.md#el-círculo-021-y-la-posición-de-087) · [Control de las dos secciones](baston/seccion087.md) · [Longitud tras barra](baston/barrasPares.md) · [Corrección de Tahua](baston/tahuaDosCodigos.md)
+
+[Qué veía y qué decía Metoro · 090, 090f y 092](baston/README.md#qué-veía-y-qué-decía-metoro) · [El recitado de Keiti](baston/sentidoKeiti.md) · [La escritura sin el recitado](baston/ordenEscrito.md) · [021:090.076 en el Bastón](baston/vecino087.md)
+
+[Hakaua, makere y las variantes de 090](baston/README.md#hakaua-makere-y-las-variantes-de-090) · [Cuatro repeticiones en Keiti](baston/copiasEv7.md) · [Fotografía y calcos](baston/cotejoFlancos.md) · [El control de Br2](baston/controlBr2.md)
+
+[090 y la voz de Metoro](baston/README.md#090-y-la-voz-de-metoro) · [Los cinco lugares de hakaua](baston/dosHakaua.md) · [Hanau y ariki](baston/separarHanau.md) · [Las dos oportunidades de comprobar 076](baston/oportunidad076.md)
+
+[¿Y y Z designan al mismo individuo? ¿Dónde se expresa el nacimiento?](baston/README.md#identidad-y-nacimiento) · [Relatos rapanui](baston/dosRelatos.md) · [Aves, pez y sol en I12](baston/avesYSol.md) · [Cotejo de las uniones](baston/cortesIdentidad.md)
+
+[Verbo, nacido y nombre propio en el Bastón](baston/README.md#verbo-nacido-y-nombre-propio) · [Orden en rapanui antiguo](baston/ordenIntransitivo.md) · [071 solo, en Y y en Z](baston/tresPuestos.md) · [Revisión de Aa2](baston/anclasAa2.md)
+
+[Gramática del Bastón y duplicaciones](baston/README.md#gramática-nacimiento-y-duplicación) · [Nacimientos en rapanui](baston/dosNacidos.md) · [Marquesano y māori](baston/comparacionPolinesica.md) · [076 entre dos barras](baston/entreBarras.md) · [Gv7 en la foto](baston/fotoGv7.md) y [prueba fuera de G](baston/transferirGv7.md)
+
+[Entradas cortas y barras del Bastón](baston/README.md#entradas-cortas-y-barras-del-bastón) · [Reconstrucción de los 499 límites](baston/fronteras513.md) · [El control por fórmula](baston/mismoInicio.md) · [Fotografía de I5 y relieves de I3](baston/cortasI3I5.md)
+
+[¿Qué hacen las parejas de 048 y 280?](baston/README.md#qué-hacen-las-parejas-de-048-y-280) · [El final variable de I4 e I7](baston/puestoZ.md) · [El papel de 076](baston/basePares.md) · [El par en P y Q](baston/anclasPr11.md) · [Keiti y Viena](baston/ev4Viena.md)
+
+[Barras y estrofas del Bastón](baston/README.md#qué-se-conserva-al-cambiar-de-fuente) · [Glosas de la hoja atribuida a Tomenika](baston/tomenika.md) · [Los cinco lugares compartidos de 430, 076 y 006](baston/controles006.md) · [Parejas de 048 y 280](baston/doble048.md)
+
+[¿Qué se puede leer sin Metoro?](baston/README.md#lecturas-sin-depender-de-metoro) · [070, 430 y 048 en las siete entradas de H y P](baston/listaHP.md) · [Calcos cotejados](baston/calcosHPV.md) · [Los pulpos de Papa Vaka](baston/motivosExternos.md)
+
+[Tres preguntas sobre 076, 016/017 y 430/048](baston/README.md#tres-preguntas-sobre-el-bastón-y-las-demás-tablillas) · [Competencia entre lecturas](baston/competencia.md) · [El límite de la fotografía y el relieve de Cb1](baston/fotoCb1.md)
+
 ¿Hasta dónde se puede anticipar lo que contiene una inscripción sin conocer de antemano su recitado? Este proyecto compara inscripciones de Rapa Nui, transcripciones numéricas, paralelos entre tablillas y las recitaciones atribuidas a Metoro.
 
 **Resultado central.** En [R004](iteraciones/hitos.md#r004) se identificó el recitado entre alternativas en 81 de 83 líneas. El modelo de [R210](mamari/sensibilidadMetoro.md) obtuvo 78 en D1 y 77 en D2. Al intentar producir siete segmentos completos sin recibir las alternativas, se obtuvieron 0 coincidencias exactas en 172 ventanas. Los resultados documentan una relación entre el texto y la recitación. Sigue pendiente demostrar una traducción independiente.

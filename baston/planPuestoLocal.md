@@ -1,0 +1,7 @@
+# Prueba local de la posición de la copia
+
+**Extensión motivada por B110.** Un total de nueve campos puede ocultar una secuencia de longitudes 2, 3 y 4. Comprobar la distribución local en los 33 intervalos de B109 sin identificar un 076 suelto con X.076. Separar, antes de asignar puestos, aquellos donde 1) el primer grupo termina en 076 unido a una base, 2) cada otro 076 es también terminal y único en su grupo con base. Apartar los once casos de un solo 076 para informar por separado.
+
+En cada intervalo admisible deben quedar bloques de longitud tres después de la reducción para que valga el modelo de un solo puesto ampliable. Clasificar las rachas como X, Y, Z o posterior según el campo en que empiezan antes de reducir. Dar el resultado de exigir tres campos en **cada** bloque, antes y después. Mostrar cada excepción. Contar los pares o series tomados en los puestos dos y tres, tres y cuatro, o fuera de esos lugares. Conservar los grupos compuestos sin cambios. Ninguna nueva evidencia independiente se sumará a B87, B88 o B110 por reutilizar una secuencia.
+
+El contraste lingüístico es condicional. En una lectura en la que Z sea un nombre de resultado y 076 escriba el único predicado, el verbo escrito debería cambiar si se propone que la repetición es la del verbo. Si Z es predicativo, hay que argumentar cómo cambia la lectura de X e Y. La forma gráfica por sí sola no demuestra cuál de las dos clases de palabra se repite.

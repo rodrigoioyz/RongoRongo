@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tahua y Keiti · Cinco pasajes</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f4ef;color:#1e302f;font:17px/1.48 system-ui,sans-serif;max-width:1120px;margin:0 auto;padding:2rem 4vw}
+h1,h2{font-family:Georgia,serif;line-height:1.15;font-weight:normal}
+h1{font-size:clamp(2rem,5vw,3.6rem);margin:.35em 0}
+h2{font-size:1.8em;margin:0}
+a{color:#006058}
+small,figcaption,summary,button{font:600 .85rem/1.45 system-ui,sans-serif}
+button,details{border:1px solid #b9c3bd;background:white;border-radius:.45rem;padding:.8rem}
+button,summary{cursor:pointer}
+button[aria-pressed=true]{color:white;background:#165a51}
+section{border-top:1px solid #b9c3bd;padding:1.6rem 0}
+figure{margin:.65rem 0}figcaption{margin:.4rem 0;color:#364f4c}
+.pair{overflow-x:auto}.pair.zoom figure{min-width:1500px}
+.frame{overflow:hidden;position:relative;background:#dedcd6}
+.frame img{position:absolute;height:auto;max-width:none}
+.turn{transform:rotate(180deg)}.turn img{transform:none}
+p{max-width:83ch}label,output{display:block}output{color:#744535;font-size:.9em}
+input{max-width:100%;margin:.5rem 0}
+</style>
+<header>
+<small>RONGORONGO · B15 Y B24</small>
+<h1>Tahua y Keiti en detalle</h1>
+<p>Compara primero los vecinos de cada signo. Las ventanas tienen escalas distintas y se leen de izquierda a derecha. El calco no reproduce exactamente las distancias de la madera.</p>
+<details open><summary>Fuentes y archivos locales</summary>
+<p>Fotografías publicadas por Chauvet en 1935. Tahua procede del Museo del Trocadéro. La lámina de Keiti tiene los signos resaltados en blanco. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> según las fichas. Se muestran ventanas con cambio de escala y giro en Aa2 y Aa4. Calcos de Barthel, 1958. Se cargan desde Wikimedia Commons. Si una fuente falla, descarga el original desde su ficha y selecciónalo aquí. Los archivos que elijas se leen en tu navegador.</p>
+<div id="files"></div>
+</details>
+<p><button type="button" aria-pressed="false" id="zoom">Ampliar las dos vistas</button></p>
+</header>
+<main></main>
+<footer>Los números identifican grupos en las ediciones. Las vistas de 298 son de otros objetos que permiten comprobar el contorno. Los originales del Bastón y de T no aparecen aquí. <a href="https://github.com/rodrigoioyz/RongoRongo/blob/investigacion/baston-y/baston/fotos298.md">Lectura visual de 298</a> · <a href="https://github.com/rodrigoioyz/RongoRongo/blob/investigacion/baston-y/baston/tahua.md">Criterios y coordenadas</a></footer>
+<script>
+'use strict'
+const sources=[
+  ['Tahua, derecha',3239,1139,'c/c4/Rongorongo_A-a_Tahua_right.jpg','0796157e271ea6fad96ef6361a8844e9f22d2fc4cc22f12dd9df8fbc7fc449c1'],
+  ['Calco de Tahua',2466,397,'f/f1/Barthel_Aa.png','c2ead84201b63b04a62c0a2d2ee490d52c28db360426f5a78e4a7f8a1c602c02'],
+  ['Tahua, centro',3060,1276,'5/54/Rongorongo_A-a_Tahua_center.jpg','f0265a30650a7c6bb969d5e52da567895b96f4f1cf6dc41059f344830cd3514f'],
+  ['Keiti, verso',1988,712,'b/b4/Rongorongo_E-v_Keiti.jpg','8ec9a8ce5dc6cb2cd5c17cd73d225bc329981191f2a2260a119e6c802adb3701'],
+  ['Calco de Keiti',936,298,'5/57/Barthel_Ev.png','258680fc7ac95e0fc47247bad9e980924b593ef2ae6246afcd00d39347df15df']
+]
+const areas=[
+  ['Ev7 · 298 y 020 en dos posiciones','Al final de la segunda línea desde arriba, mira justo a la izquierda del par de figuras dobladas. De izquierda a derecha se distinguen 298 con dos arcos hacia abajo y una figura más estrecha, 020. Cada uno ocupa su propio sitio en el calco. El relleno blanco limita la precisión del límite.',[1488,154,462,118,false,3],[749,224,187,38,false,4]],
+  ['Aa7 · 020 en el grupo previo a 298','Las dos columnas de aros marcan el inicio del tramo. Después de 080 y 004 viene la figura con brazo elevado de 305.020. En 298 se ven el tallo, las dos expansiones superiores y los dos arcos descendentes con remates pequeños. Sigue 290.025 con un óvalo.',[1560,225,904,174,false,2],[1180,296,243,51,false,1]],
+  ['Aa2 · 530, 022.678 y 539','Busca la figura con dos ramas curvas hacia abajo. A su derecha queda una barra estrecha junto a otra figura y después una figura con prolongación curva hacia arriba. Una sola mención de ariki queda entre los dos candidatos.',[1070,846,950,138,true],[312,46,248,55,false]],
+  ['Aa3 · 025 y 002 antes de 535','El óvalo estrecho y la columna de aros permiten ubicar el pasaje. La figura a la izquierda del óvalo es la que se cataloga como 522y o 197. La erosión y las sombras impiden resolver todos los trazos.',[2110,725,1005,138,false],[2145,97,315,46,false]],
+  ['Aa4 · 025 antes de 535','Busca los dos arcos de 025. Sigue la figura con la prolongación elevada, después dos figuras de cuerpo ancho. Aquí falta el 002 intermedio de Aa3.',[1940,593,915,155,true],[80,144,259,49,false]]
+]
+function add(p,tag,t){
+  const e=document.createElement(tag)
+  if(t)e.textContent=t
+  p.append(e)
+  return e
+}
+const refs=sources.map(([name,w,h,file,hash])=>{
+  const wrap=add(document.getElementById('files'),'div')
+  const link=add(wrap,'a',name+' · '+w+' × '+h)
+  link.href='https://commons.wikimedia.org/wiki/File:'+file.split('/').pop()
+  const label=add(wrap,'label','Archivo local opcional ')
+  const input=add(label,'input')
+  input.type='file'
+  input.accept='image/png,image/jpeg'
+  const note=add(wrap,'output')
+  const entry={w,h,name,url:'https://upload.wikimedia.org/wikipedia/commons/'+file,note,imgs:[]}
+  input.onchange=async()=>{
+    const f=input.files[0]
+    if(!f)return
+    try{
+      const data=await f.arrayBuffer()
+      const digest=await crypto.subtle.digest('SHA-256',data)
+      if(Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')!==hash){
+        note.textContent='El archivo difiere del que se usó en el cotejo. Se conserva la vista previa.'
+        return
+      }
+      const url=URL.createObjectURL(f)
+      entry.imgs.forEach(img=>img.src=url)
+      note.textContent='Archivo local verificado con SHA-256.'
+      if(entry.blob)URL.revokeObjectURL(entry.blob)
+      entry.blob=url
+    }catch{note.textContent='El navegador no pudo verificar el archivo local.'}
+  }
+  return entry
+})
+for(const [name,desc,...windows] of areas){
+  const panel=add(document.querySelector('main'),'section')
+  add(panel,'h2',name)
+  add(panel,'p',desc)
+  const pair=add(panel,'div')
+  pair.className='pair'
+  windows.forEach(([x,y,w,h,turn,id],i)=>{
+    const ref=refs[id??i]
+    const fig=add(pair,'figure')
+    add(fig,'figcaption',ref.name+' · x '+x+' · y '+y+' · '+w+' × '+h+(turn?' · giro de 180°':''))
+    const view=add(fig,'div')
+    view.className=turn?'frame turn':'frame'
+    view.style.aspectRatio=w+'/'+h
+    const img=add(view,'img')
+    img.alt=ref.name+' de '+name
+    img.referrerPolicy='no-referrer'
+    img.style.width=100*ref.w/w+'%'
+    img.style.left=-100*x/w+'%'
+    img.style.top=-100*y/h+'%'
+    img.onerror=()=>{ref.note.textContent='No se pudo cargar la imagen. Usa el original local de la ficha.'}
+    img.onload=()=>{
+      if(img.naturalWidth!==ref.w||img.naturalHeight!==ref.h){
+        ref.note.textContent='Las dimensiones han cambiado. Vista desactivada.'
+        img.hidden=true
+      }else img.hidden=false
+    }
+    ref.imgs.push(img)
+    img.src=ref.url
+  })
+}
+const button=document.getElementById('zoom')
+button.onclick=()=>{
+  const zoom=button.getAttribute('aria-pressed')==='false'
+  document.querySelectorAll('.pair').forEach(p=>p.classList.toggle('zoom',zoom))
+  button.setAttribute('aria-pressed',String(zoom))
+  button.textContent=zoom?'Ajustar al ancho':'Ampliar las dos vistas'
+}
+</script>
+</html>

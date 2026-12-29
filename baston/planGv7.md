@@ -1,0 +1,7 @@
+# Transferencia de la construcción de Gv7
+
+**Extensión de B119.** Se han visto Gv7, la secuencia de Gv6 que contiene 730 y los intervalos de B119. Excluir G completa del recuento de transferencia. No se vuelve a exigir un marco de 076 a los dos lados. Es una condición más amplia necesaria si dos elementos funcionan regularmente como introductor y coordinador en otras expresiones.
+
+1. En ambas matrices buscar cinco grupos consecutivos legibles 730 – A – 700 – 730 – B, con A y B distintos entre sí y de los marcadores. Pedir al menos un lugar con términos nuevos, fuera de G. Registrar cualquier 700 – 730 por separado como condición necesaria. Controlar letras perdidas en la edición y agrupaciones por un barrido separado de componentes numéricos sin saltar ceros ni cruzar líneas.
+2. Si la fórmula no se transfiere, informar si se debe a falta de doble 730 a distancia tres o a falta de 700 antes del segundo. Comprobar también si 700 aparece entre otros dos introductores iguales en la misma estructura. Permitir como control C variable y L fijo o C fijo y L variable, manteniendo los cuatro tipos distintos.
+3. Describir los lugares de G separadamente sin usarlos como réplicas. Distinguir piezas de líneas paralelas y simples componentes de grupos enteros. La presencia en ambas ediciones del mismo lugar es un control editorial, no un segundo ensayo.

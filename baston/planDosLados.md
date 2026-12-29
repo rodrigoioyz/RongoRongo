@@ -1,0 +1,12 @@
+# ¿Expresan los centros dos lados de una filiación?
+
+**B288 · 28 de diciembre de 2026** · [Estado anterior B287](https://github.com/rodrigoioyz/RongoRongo/tree/83e2dc35de87c13fcbfacb8fc6401da9b7299fea)
+
+[Los tres pares de B279–B283](extremos090.md) ya son conocidos. En particular, 291 puede ser interior, 224 cambia de agrupación y el 021 que precede a 755 tiene una duda de transcripción. Ninguno se usará como confirmación independiente de la regla que sugirió. [B87](puestoZ.md) comparó 001V en I4 e I7 y [B267](reciprocos.md) comparó clases posesivas. No se recalcularán como descubrimientos.
+
+## Preguntas y posibles resultados
+
+1. **¿Se conserva la diferencia fuera de 090?** Separar los campos exactos 013, 001V y 087 del Bastón. Medir su posición en una entrada, su independencia de 090 y la presencia de 021 en otras bases. Examinar las formas con letras antes de usar inventarios que normalizan los números. Un solo grupo en la transcripción no implica una sola palabra.
+2. **¿Qué predice cada asignación a madre y padre?** Mantener separadas dos formulaciones. Si la primera persona es el progenitor, los tres finales candidato pueden ser hermanos. Si es el descendiente, un mismo nombre de hijo no debe recibir dos etiquetas distintas de madre o dos de padre, manteniendo constantes las identidades y el tipo de filiación. Enumerar todas las asignaciones de las tres formas a dos roles en ambos sentidos. Examinar conflictos de identidad, autocorrespondencias y qué pasa al retirar las seis filas conocidas o exigir límite inmediato. No se presume que un mismo nombre sea siempre una persona, ni que el parentesco social se reduzca a dos progenitores.
+3. **Buscar una predicción nueva.** Fuera de los ejemplos de partida, comprobar qué otros finales reúnen al menos dos centros con distinto inicio y si vuelven a distinguirlos por el círculo. Evaluar también el caso de una sola construcción que cambia de escritura. La presencia de una pareja externa y la identificación de su sexo son pruebas diferentes.
+4. **Exigir control independiente de la dirección.** Buscar en relatos rapanui nombres de madres y padres, designaciones de ambos lados y alusiones al mismo niño. Ver qué distingue el sexo en el texto y si el marcador por sí solo lo permite. Buscar controles externos de las figuras y de Metoro sin transferir sin más 001 a 001V ni 088 a 087. Si al permutar los nombres de los roles los resultados son idénticos, el corpus interno no permite etiquetarlos.

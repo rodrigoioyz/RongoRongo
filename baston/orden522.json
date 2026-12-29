@@ -1,0 +1,5700 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "D1": {
+    "lineas": 214,
+    "piezas": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "G",
+      "H",
+      "K",
+      "N",
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "ordenes": {
+      "X": {
+        "n": 61,
+        "casos": [
+          {
+            "l": "Qr7",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pr7",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pr7",
+            "indices": [
+              42
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pr8",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pv3",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pv5",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hr7",
+            "indices": [
+              43
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hr8",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hr10",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hr10",
+            "indices": [
+              29
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hv3",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hv10",
+            "indices": [
+              57
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hv12",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb1",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb5",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb11",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb12",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Br8",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Br9",
+            "indices": [
+              46
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Bv8",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Bv9",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Bv12",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Gr1",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Gr1",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Gr2",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Gr6",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Gr7",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Gv7",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ra5",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Rb2",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Rb5",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Er7",
+            "indices": [
+              32
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ev2",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ev4",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ev4",
+            "indices": [
+              33
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ev6",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ev8",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Da1",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Da1",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Db2",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa2",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa3",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa3",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa5",
+            "indices": [
+              46
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa6",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa6",
+            "indices": [
+              41
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa7",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              43
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Kr1",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Kr3",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Kv2",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Kv4",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Na3",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Na3",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "522"
+            ]
+          }
+        ]
+      },
+      "Y": {
+        "n": 219,
+        "casos": [
+          {
+            "l": "Qr5",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qr6",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qr6",
+            "indices": [
+              37
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qr7",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qr7",
+            "indices": [
+              38
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qv4",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qv4",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qv8",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qv8",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qv8",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr2",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr2",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr3",
+            "indices": [
+              62
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr5",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr5",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr5",
+            "indices": [
+              73
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr6",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr6",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr7",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr7",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr7",
+            "indices": [
+              61
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr8",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr9",
+            "indices": [
+              34
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pr11",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pv3",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pv3",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pv8",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pv9",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr1",
+            "indices": [
+              35
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr2",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr2",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr2",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr2",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr4",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr5",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr6",
+            "indices": [
+              59
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr7",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr8",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr8",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr8",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr8",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr8",
+            "indices": [
+              45
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr9",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hr11",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv1",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv1",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv1",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv5",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv5",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv5",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv5",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv6",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv7",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv7",
+            "indices": [
+              47
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv8",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv10",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv10",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv10",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hv12",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca1",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca1",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca5",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca9",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca9",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca9",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca9",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              29
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              32
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca12",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca12",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb1",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb5",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb7",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb8",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb8",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb8",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb10",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb10",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb11",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb11",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              29
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br1",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br1",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br1",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br1",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br1",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br1",
+            "indices": [
+              35
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br1",
+            "indices": [
+              44
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br1",
+            "indices": [
+              47
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br5",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br6",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br6",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br7",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br8",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br8",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br9",
+            "indices": [
+              35
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Br10",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv1",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv2",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv3",
+            "indices": [
+              41
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv4",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv5",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv5",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv6",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv6",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv6",
+            "indices": [
+              33
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv7",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv7",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv10",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv10",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv10",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv10",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv10",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bv12",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gr3",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gr4",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gr5",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gr7",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gr7",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gr8",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gr8",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gr8",
+            "indices": [
+              34
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gv4",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra1",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra1",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra2",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra3",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra3",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra4",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra4",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra6",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra7",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra8",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb3",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb3",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb5",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb5",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb8",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Er3",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Er5",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Er5",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Er5",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Er7",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Er7",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Er7",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Er7",
+            "indices": [
+              33
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev1",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev1",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev1",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev3",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev3",
+            "indices": [
+              33
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev3",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev3",
+            "indices": [
+              39
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev4",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev5",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev6",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ev8",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da3",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da3",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da4",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da5",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da5",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da5",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da5",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Db1",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Db1",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Db3",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Db3",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa1",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa1",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa1",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa3",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa5",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa5",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa6",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa6",
+            "indices": [
+              37
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa7",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa7",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa8",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb2",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              32
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              37
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              41
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              47
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb7",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb7",
+            "indices": [
+              39
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb7",
+            "indices": [
+              41
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb8",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Kr1",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Kr4",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Na5",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Na5",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Na5",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Na5",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          }
+        ]
+      },
+      "Z": {
+        "n": 12,
+        "casos": [
+          {
+            "l": "Qr7",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Qr9",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "534"
+            ]
+          },
+          {
+            "l": "Pr6",
+            "indices": [
+              55
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Pr8",
+            "indices": [
+              43
+            ],
+            "grupos": [
+              "534"
+            ]
+          },
+          {
+            "l": "Pv9",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "534.280"
+            ]
+          },
+          {
+            "l": "Hr7",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "530.009"
+            ]
+          },
+          {
+            "l": "Hr7",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Hr7",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "535.071"
+            ]
+          },
+          {
+            "l": "Hr9",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "534"
+            ]
+          },
+          {
+            "l": "Hv7",
+            "indices": [
+              40
+            ],
+            "grupos": [
+              "537.280"
+            ]
+          },
+          {
+            "l": "Cb14",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "530.070"
+            ]
+          },
+          {
+            "l": "Sb5",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "530"
+            ]
+          }
+        ]
+      },
+      "XY": {
+        "n": 5,
+        "casos": [
+          {
+            "l": "Hr8",
+            "indices": [
+              20,
+              21
+            ],
+            "grupos": [
+              "522",
+              "002"
+            ]
+          },
+          {
+            "l": "Gr7",
+            "indices": [
+              6,
+              8
+            ],
+            "grupos": [
+              "522",
+              "050",
+              "002"
+            ]
+          },
+          {
+            "l": "Er7",
+            "indices": [
+              32,
+              33
+            ],
+            "grupos": [
+              "522",
+              "002"
+            ]
+          },
+          {
+            "l": "Sa3",
+            "indices": [
+              18,
+              19
+            ],
+            "grupos": [
+              "522",
+              "002"
+            ]
+          },
+          {
+            "l": "Sa7",
+            "indices": [
+              25,
+              26
+            ],
+            "grupos": [
+              "522",
+              "002"
+            ]
+          }
+        ]
+      },
+      "YX": {
+        "n": 1,
+        "casos": [
+          {
+            "l": "Sb4",
+            "indices": [
+              41,
+              43
+            ],
+            "grupos": [
+              "002",
+              "001.635",
+              "522"
+            ]
+          }
+        ]
+      },
+      "YZ": {
+        "n": 0,
+        "casos": []
+      },
+      "ZY": {
+        "n": 0,
+        "casos": []
+      },
+      "XYZ": {
+        "n": 0,
+        "casos": []
+      },
+      "ZYX": {
+        "n": 0,
+        "casos": []
+      }
+    }
+  },
+  "D2": {
+    "lineas": 308,
+    "piezas": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X"
+    ],
+    "ordenes": {
+      "X": {
+        "n": 61,
+        "casos": [
+          {
+            "l": "Ca3",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb5",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb11",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb12",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ba8",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ba9",
+            "indices": [
+              46
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Bb8",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Bb9",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Bb12",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Da1",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Da1",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Db5",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ea7",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Eb2",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Eb4",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Eb4",
+            "indices": [
+              34
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Eb6",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Eb8",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ga1",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ga1",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ga2",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ga6",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ga7",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Gb7",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ha7",
+            "indices": [
+              44
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ha8",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ha10",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ha10",
+            "indices": [
+              29
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hb3",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hb10",
+            "indices": [
+              57
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Hb12",
+            "indices": [
+              34
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Jb1",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ka1",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ka3",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Kb2",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Kb4",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Na3",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Na3",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pa7",
+            "indices": [
+              40
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pa8",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pb3",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Pb5",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Qa7",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ra2",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Ra5",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Rb6",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              41
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb3",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb5",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb5",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb6",
+            "indices": [
+              49
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb7",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb7",
+            "indices": [
+              45
+            ],
+            "grupos": [
+              "522"
+            ]
+          },
+          {
+            "l": "Sb8",
+            "indices": [
+              29
+            ],
+            "grupos": [
+              "522"
+            ]
+          }
+        ]
+      },
+      "Y": {
+        "n": 232,
+        "casos": [
+          {
+            "l": "Ca3",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca5",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca9",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca9",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca9",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca9",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca10",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              29
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca11",
+            "indices": [
+              32
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ca12",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb1",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb5",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb7",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb8",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb8",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb8",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb9",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb10",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb10",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb11",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb11",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Cb13",
+            "indices": [
+              29
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Tb3",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Tb4",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Tb6",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ua3",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ua3",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Va1",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba1",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba1",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba1",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba1",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba1",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba1",
+            "indices": [
+              40
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba1",
+            "indices": [
+              43
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba5",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba6",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba7",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba8",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba8",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba9",
+            "indices": [
+              35
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ba10",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb1",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb2",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb3",
+            "indices": [
+              39
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb4",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb5",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb5",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb6",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb6",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb6",
+            "indices": [
+              33
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb7",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb7",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb10",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb10",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb10",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb10",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb10",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Bb12",
+            "indices": [
+              9
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da3",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da3",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da4",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da5",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da5",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Da5",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Db4",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Db6",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Db6",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ea5",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ea5",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ea5",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ea7",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ea7",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ea7",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ea7",
+            "indices": [
+              32
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb1",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb1",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb1",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb3",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb3",
+            "indices": [
+              34
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb3",
+            "indices": [
+              37
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb3",
+            "indices": [
+              40
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb4",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb5",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb6",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Eb8",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ga3",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ga4",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ga5",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ga7",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ga7",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ga8",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ga8",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ga8",
+            "indices": [
+              28
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Gb4",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha1",
+            "indices": [
+              33
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha2",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha2",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha2",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha2",
+            "indices": [
+              33
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha4",
+            "indices": [
+              18
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha5",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha6",
+            "indices": [
+              58
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha7",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha8",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha8",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha8",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha8",
+            "indices": [
+              43
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha9",
+            "indices": [
+              32
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ha11",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb1",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb1",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb1",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb5",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb5",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb5",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb5",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb6",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb7",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb7",
+            "indices": [
+              48
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb8",
+            "indices": [
+              21
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb10",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb10",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb10",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb12",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Hb12",
+            "indices": [
+              46
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ka1",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ka4",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Lb1",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Lb1",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ma2",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ma4",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Na5",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Na5",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Na5",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Na5",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Oa5",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Oa6",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa2",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa2",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa2",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa3",
+            "indices": [
+              60
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa5",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa5",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa5",
+            "indices": [
+              75
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa6",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa6",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa7",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa7",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa7",
+            "indices": [
+              59
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa8",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa9",
+            "indices": [
+              2
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa9",
+            "indices": [
+              32
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa9",
+            "indices": [
+              38
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pa11",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pb3",
+            "indices": [
+              16
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pb3",
+            "indices": [
+              22
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pb8",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pb9",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pb11",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pb11",
+            "indices": [
+              25
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pb11",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Pb11",
+            "indices": [
+              40
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qa2",
+            "indices": [
+              6
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qa5",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qa6",
+            "indices": [
+              27
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qa6",
+            "indices": [
+              37
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qa7",
+            "indices": [
+              34
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qa7",
+            "indices": [
+              36
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qb4",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qb4",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qb8",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qb8",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qb9",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Qb9",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra3",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra3",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra5",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra5",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Ra8",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb2",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb2",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb3",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb4",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb4",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb5",
+            "indices": [
+              11
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb5",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb7",
+            "indices": [
+              29
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb8",
+            "indices": [
+              13
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Rb9",
+            "indices": [
+              1
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa2",
+            "indices": [
+              14
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa2",
+            "indices": [
+              39
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              31
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              35
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              39
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa4",
+            "indices": [
+              45
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa7",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa7",
+            "indices": [
+              39
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa7",
+            "indices": [
+              41
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sa8",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb2",
+            "indices": [
+              8
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb2",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb2",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              19
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb6",
+            "indices": [
+              23
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb6",
+            "indices": [
+              26
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb7",
+            "indices": [
+              41
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb8",
+            "indices": [
+              30
+            ],
+            "grupos": [
+              "002"
+            ]
+          },
+          {
+            "l": "Sb8",
+            "indices": [
+              33
+            ],
+            "grupos": [
+              "002"
+            ]
+          }
+        ]
+      },
+      "Z": {
+        "n": 17,
+        "casos": [
+          {
+            "l": "Cb14",
+            "indices": [
+              5
+            ],
+            "grupos": [
+              "530.070"
+            ]
+          },
+          {
+            "l": "Tb4",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Tb4",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Tb6",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "533"
+            ]
+          },
+          {
+            "l": "Tb6",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "535.076"
+            ]
+          },
+          {
+            "l": "Tb8",
+            "indices": [
+              4
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Tb9",
+            "indices": [
+              7
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Ha7",
+            "indices": [
+              17
+            ],
+            "grupos": [
+              "530.009"
+            ]
+          },
+          {
+            "l": "Ha7",
+            "indices": [
+              20
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Ha7",
+            "indices": [
+              24
+            ],
+            "grupos": [
+              "535.071"
+            ]
+          },
+          {
+            "l": "Ha9",
+            "indices": [
+              15
+            ],
+            "grupos": [
+              "534"
+            ]
+          },
+          {
+            "l": "Hb7",
+            "indices": [
+              40
+            ],
+            "grupos": [
+              "537.280"
+            ]
+          },
+          {
+            "l": "Pa6",
+            "indices": [
+              53
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Pa8",
+            "indices": [
+              42
+            ],
+            "grupos": [
+              "534"
+            ]
+          },
+          {
+            "l": "Pb9",
+            "indices": [
+              10
+            ],
+            "grupos": [
+              "534.280"
+            ]
+          },
+          {
+            "l": "Qa7",
+            "indices": [
+              3
+            ],
+            "grupos": [
+              "530"
+            ]
+          },
+          {
+            "l": "Qa9",
+            "indices": [
+              12
+            ],
+            "grupos": [
+              "534"
+            ]
+          }
+        ]
+      },
+      "XY": {
+        "n": 4,
+        "casos": [
+          {
+            "l": "Ea7",
+            "indices": [
+              31,
+              32
+            ],
+            "grupos": [
+              "522",
+              "002"
+            ]
+          },
+          {
+            "l": "Ga7",
+            "indices": [
+              6,
+              8
+            ],
+            "grupos": [
+              "522",
+              "050",
+              "002"
+            ]
+          },
+          {
+            "l": "Sb4",
+            "indices": [
+              18,
+              19
+            ],
+            "grupos": [
+              "522",
+              "002"
+            ]
+          },
+          {
+            "l": "Sb8",
+            "indices": [
+              29,
+              30
+            ],
+            "grupos": [
+              "522",
+              "002"
+            ]
+          }
+        ]
+      },
+      "YX": {
+        "n": 1,
+        "casos": [
+          {
+            "l": "Sa4",
+            "indices": [
+              39,
+              41
+            ],
+            "grupos": [
+              "002",
+              "001.635",
+              "522"
+            ]
+          }
+        ]
+      },
+      "YZ": {
+        "n": 2,
+        "casos": [
+          {
+            "l": "Tb4",
+            "indices": [
+              2,
+              4
+            ],
+            "grupos": [
+              "002",
+              "430.076",
+              "530"
+            ]
+          },
+          {
+            "l": "Tb6",
+            "indices": [
+              11,
+              12
+            ],
+            "grupos": [
+              "002",
+              "535.076"
+            ]
+          }
+        ]
+      },
+      "ZY": {
+        "n": 0,
+        "casos": []
+      },
+      "XYZ": {
+        "n": 0,
+        "casos": []
+      },
+      "ZYX": {
+        "n": 0,
+        "casos": []
+      }
+    }
+  }
+}

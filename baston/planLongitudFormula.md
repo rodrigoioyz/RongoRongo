@@ -1,0 +1,7 @@
+# Cómo examinar el tamaño de las fórmulas sin imponer sus límites internos
+
+**Extensión de B109.** Los 11 intervalos de un solo 076 tienen tres campos y carecen de copias. Para contrastar si esta regularidad se extiende a los intervalos con varios 076, usar los otros 22 sin recortar su contenido. La elección de esta prueba es posterior al recuento de 076.
+
+Sea G el número de campos sin barras y N el número de componentes 076 en cualquier posición. La versión de tres campos por 076 exige G = 3N. Si cada racha exacta contigua de grupos completos idénticos sin 076 ocupa un solo puesto de contenido, colapsar cada racha a una copia debería recuperar esa igualdad donde se pierda. Comprobar por separado pares, series más largas y repeticiones sin letras. Conservar grupos internamente dobles como un campo. Dar los residuos antes y después, incluidos déficits y excesos. Identificar por separado los casos 048 y 280. No reconstruir un grupo ausente para hacer coincidir el total.
+
+Comprobar además cuántos de los 47 intervalos dudosos contienen un 076 al menos en la codificación, distinguiendo lectura firme del mero número. Dar los casos ausentes o inseguros. Esta sensibilidad no convierte un tramo dañado en legible. El control histórico de I7 se mantiene separado.

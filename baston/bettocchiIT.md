@@ -1,0 +1,22 @@
+# Otras fotografías del Bastón publicadas por Lorena Bettocchi
+
+**B27 · 26 de diciembre de 2026** · [Índice](README.md) · [B25, descargas](fotosIT.md) · [B26, localización de I3](relieveIT.md)
+
+Se pudo **abrir y cotejar material fotográfico adicional** de la pieza del MNHN, inventario 5499, en la edición de 35 páginas de Lorena Bettocchi, [*Antigua escritura rongorongo de la Isla de Pascua. Los prestigiosos objetos del Museo Nacional de Historia Natural de Santiago de Chile*](https://www.academia.edu/6666706/ANTIGUA_ESCRITURA_RONGORONGO_DE_LA_ISLA_DE_PASCUA_LOS_PRESTIGIOSOS_OBJETOS_DEL_MUSEO_NACIONAL_DE_HISTORIA_NATURAL_DE_SANTIAGO_DE_CHILE). La autora fecha el trabajo en el museo del 11 al 13 de noviembre de 2008. Se consultaron las imágenes del visor público de StudyLib, no solo el texto extraído. Si el visor se abre en la portada, introducir el número de la página en el contador inferior y pulsar Intro. Las figuras se enlazan sin redistribuir la publicación. No se consiguió descargar el PDF desde ese visor.
+
+| Página y figura | Qué se observa en la imagen | Valor para I3 e I5 |
+|---|---|---|
+| [3 · fig. 1](https://studylib.es/doc/8151675/%C3%BAltimos-estudios-de-lorena-bettocchi-en-chile?p=3) | Vista de conjunto con tres objetos planos y el Bastón. | Escala insuficiente para distinguir surcos. |
+| [5 · fig. 2](https://studylib.es/doc/8151675/%C3%BAltimos-estudios-de-lorena-bettocchi-en-chile?p=5) | Parte media en color. Figuras de brazos extendidos, forma de espiga y un conjunto de trazos altos al lado derecho. | No se reconoce la sucesión de vecinos de 298. Una posición media por sí sola no identifica el pasaje. |
+| [6 · fig. 3](https://studylib.es/doc/8151675/%C3%BAltimos-estudios-de-lorena-bettocchi-en-chile?p=6) | Extremo 2 de perfil, con el remate redondo a la derecha y desgaste en la franja central. | No se identifican las dos barras con la terna en medio. |
+| [13 · fig. 6](https://studylib.es/doc/8151675/%C3%BAltimos-estudios-de-lorena-bettocchi-en-chile?p=13) | Varias hileras, figuras abiertas y motivos en serie. Se aprecian cambios de color y trazos finos de la superficie. | Hay figuras que por sí solas recuerdan a 530. No se alinean los dos entornos completos de referencia. |
+| [14 · fig. 7](https://studylib.es/doc/8151675/%C3%BAltimos-estudios-de-lorena-bettocchi-en-chile?p=14) | Extremo 1 a la izquierda. Grieta longitudinal y una cavidad próxima a la derecha. El centro está muy iluminado y las líneas altas se acortan por la curvatura. | Es una referencia para orientar el objeto. No se logró comprobar 185, ambas barras y 090.076 en la misma franja. |
+| [15 · fig. 8](https://studylib.es/doc/8151675/%C3%BAltimos-estudios-de-lorena-bettocchi-en-chile?p=15) | Otro ángulo del extremo 2 con indicaciones de las secciones Is1 e Is15 de la autora. | Documenta el cambio de disposición en el extremo. No se trasladó su numeración a la de Barthel sin cotejar los signos. |
+
+La [figura 9 de la página 16](https://studylib.es/doc/8151675/%C3%BAltimos-estudios-de-lorena-bettocchi-en-chile?p=16) es un dibujo de una barra en la sección Is13. Sería incorrecto sumarla como foto de I5. Estas seis vistas ilustran distintas porciones del mismo objeto. No aumentan el número de casos de 430.076.
+
+## Control de la tablilla de Honolulu
+
+En la [foto de T de christopherhu](https://upload.wikimedia.org/wikipedia/commons/4/4d/Rongorongo_tablet_%284275771908%29.jpg), el motivo en forma de reloj de arena y los dos contornos altos consecutivos de T5 sirven de segundo control de posición además de T3. Examinar x = 1130–1810, y = 790–1100 del JPEG a 3456 × 2304 y comparar con x = 335–454, y = 295–347 del [mapa de T](https://upload.wikimedia.org/wikipedia/commons/a/a6/Barthel_Ta.png). El arco de la pieza y el enfoque varían con la altura. Hacia el borde superior, la zona alrededor de los orificios pierde nitidez. Se inspeccionó también a media vuelta la franja x = 660–3100, y = 0–980. No se identificaron 002, los dos 530 y 079 en una sola secuencia legible. No se puede afirmar que 020 esté fuera de campo, solo que no se verificó.
+
+Se mantienen como referencias pendientes la lámina de Métraux y los encuadres bibliográficos de [B25](fotosIT.md). Una foto de Keiti conservada en Honolulu tampoco es la tablilla T. Por ejemplo, la [copia del Hocken](https://blogs.otago.ac.nz/thehockenblog/pacific-island-treasure-and-mystery-at-the-hocken/) corresponde a Keiti.

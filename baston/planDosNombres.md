@@ -1,0 +1,7 @@
+# Predicción específica del sujeto coordinado rapanui
+
+**Extensión de B118.** En el ejemplo 152 el predicado de nacimiento va seguido por dos nombres introducidos individualmente y unidos. Contrastar un esquema nuevo, C – A – L – C – B como **los últimos cinco campos** de un bloque. C sería el introductor repetido, L el nexo y A y B nombres diferentes. A diferencia de B114, el introductor ocupa la primera y cuarta posición de la cola y hay un nexo intermedio.
+
+Tomar los intervalos estrictos de B100 con al menos seis grupos y después los tramos externos de D1 y D2 entre dos inicios X.076 estrictos en el mismo renglón, excluyendo I, lagunas, barras o 076 interiores. Informar la cobertura por longitud y los casos con barra común en I. Distinguir coincidencia bruta de C, A distinto de B y la versión en que C y L son también distintos entre sí y de ambos nombres. Mantener las letras en I y repetir el contraste numérico como sensibilidad.
+
+Para saber si hay repeticiones a otras distancias dentro de las mismas cinco posiciones, tabular las diez parejas de posiciones sin proponer lecturas nuevas. Los materiales se han visto en otros análisis. Solo el criterio del patrón es nuevo. Un ajuste aislado no autoriza asignar C a *ko* ni L a una conjunción. Sin otros ejemplos con la misma estructura y otras bases, no habrá lectura validada.

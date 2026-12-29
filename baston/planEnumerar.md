@@ -1,0 +1,9 @@
+# Prueba de dos resultados distintos
+
+**Extensión de B113.** B87 exigía que todo lo que sigue a Y fuera una misma figura. Ahora se examina la alternativa excluida por aquella condición. Se emplean los intervalos estrictos de B100. La clase de pares iguales de B85 ya se conoce y se retira de la búsqueda de dos términos diferentes.
+
+1. En secuencias de cuatro grupos, dadas X.076 e Y, distinguir un final AB con A y B diferentes de una racha. Buscar si **cada uno** puede aparecer solo tras los mismos X.076 e Y en un trío de otro renglón. Registrar también el control más permisivo que solo pide cada uno como Z en otro renglón, sin importar X ni Y. Conservar los casos en que Y coincide con A o B, señalándolos aparte.
+2. Buscar dos fórmulas explícitas de enumeración, sin asignar valor a los códigos. Para el esquema A – C – B de cinco campos totales, C debe ser idéntico en alguna otra línea entre dos términos distintos. Para el esquema C – A – C – B, exigir la misma C en ambos lugares y A distinto de B. Controlar también C unido a cada término como primer componente, con resto distinto, en los intervalos de cuatro grupos. Informar denominadores incluso si no hay una oportunidad.
+3. Mantener primero las letras y después retirarlas. Para la copia de introductor dentro del grupo, no borrar componentes adicionales. Informar cuántas entradas terminan en barra compartida. No asignar una conjunción a una coincidencia aislada. Tampoco deducir parentesco por el mero hecho de enumerar.
+
+Estas pruebas son exploratorias. Son consecuencias de dos formas observadas de enumeración en māori. No se supone que el rapanui deba usar las mismas partículas ni que sus escribas deban transcribirlas.

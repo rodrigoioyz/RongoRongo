@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Keiti y los tres paralelos · B205</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ed;color:#182e2e;font:17px/1.5 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:24px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.14;text-wrap:balance}
+h1{font-size:clamp(29px,4vw,48px);margin:8px 0 19px}
+h2{font-size:28px;margin:32px 0 9px}
+p{max-width:78ch}
+a{color:#155751;text-underline-offset:.2em}
+small{color:#536358;font-size:14px}
+nav{display:flex;gap:20px;flex-wrap:wrap;align-items:center;border-block:1px solid #abbab4;padding:12px 0}
+button{color:inherit;background:white;border:1px solid #637f75;border-radius:5px;padding:8px 14px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#154d49;color:#fff}
+article{background:white;padding:16px;box-shadow:0 1px 4px #0001;border-radius:6px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+aside{overflow:hidden;position:relative;background:#eff1ee;margin:13px 0}
+img{position:absolute;display:block;max-width:none;height:auto}
+.pixel img{image-rendering:pixelated}
+header{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;align-items:baseline}
+footer{margin:28px 0;color:#47574d;font-size:14px}
+input[type=file]{width:100%;max-width:285px;margin-top:9px}
+#keiti article{max-width:850px}
+small.status{display:block}
+@media(max-width:730px){.grid{grid-template-columns:1fr}main{padding:16px}.grid article{max-width:450px}}
+</style>
+<main>
+<small>RONGORONGO &nbsp; / &nbsp; B205 &nbsp; / &nbsp; 28 DIC 2026</small>
+<h1>Una figura entre dos formas parecidas</h1>
+<p>La fotografía de Keiti y los tres calcos de Barthel se muestran en su orientación publicada. El botón de contexto amplía el campo visible. Al comparar, recuerda que cada pieza tiene su propia escala.</p>
+<nav><button id="ver" aria-pressed="false">Mostrar contexto</button><label><input id="modo" type="checkbox"> Ver píxeles sin suavizar</label></nav>
+<h2>Keiti · Ev7</h2>
+<p>Lee de derecha a izquierda. El cuerpo estrecho con pequeños trazos en el costado izquierdo es 090f. Sus dos vecinos 092 tienen prolongaciones diagonales. En la vista amplia, a la izquierda del trío, se ve una barra estrecha y otro 092.</p>
+<section id="keiti"></section>
+<h2>H, P y Q · línea 6</h2>
+<p>El centro está entre dos figuras de brazo levantado. Compara la parte inferior en H y las expansiones superiores en P y Q. Las letras y los números son decisiones editoriales. El contorno por sí solo no establece una lectura.</p>
+<section class="grid" id="tres"></section>
+<footer>Se cargan los originales de Wikimedia Commons. Si una imagen no aparece, usa el enlace de cada ficha y selecciona la copia local del mismo archivo. El visor comprueba la proporción, sin transmitir el archivo. Las ventanas cambian con el ancho de la pantalla.<br><br>
+Keiti, reproducción de Chauvet (1935), <a href="https://commons.wikimedia.org/wiki/File:Rongorongo_E-v_Keiti.jpg">ficha y licencia CC BY-SA 3.0</a>. Calcos de Thomas S. Barthel (1958). <a href="https://github.com/rodrigoioyz/RongoRongo/blob/investigacion/baston-y/baston/cotejoFlancos.md">Informe y coordenadas</a>.</footer>
+</main>
+<script>
+'use strict'
+const datos=[
+ ['Ev7 · fotografía','092 · 090f · 092','b/b4/Rongorongo_E-v_Keiti.jpg',1988,712,[1458,154,117,97],[1397,145,507,115]],
+ ['Hr6','V90f en Barthel','7/72/Barthel_Hr.png',1000,316,[614,134,50,24],[455,133,280,25]],
+ ['Pr6','090af en Rongopy','e/ed/Barthel_Pr.png',1000,262,[127,119,48,24],[0,120,243,22]],
+ ['Qr6','090f en Rongopy','8/85/Barthel_Qr.png',1000,301,[209,170,57,31],[87,168,274,33]]
+]
+let amplio=false
+const ajustes=datos.map(([id,etiqueta,ruta,w,h,cerca,lejos],i)=>{
+ const a=document.createElement('article'),url='https://upload.wikimedia.org/wikipedia/commons/'+ruta
+ a.innerHTML='<header><b></b><small></small></header><aside><img></aside><small class="status" role="status"></small><a>Abrir original</a><br><input type="file" accept="image/jpeg,image/png">'
+ const sel=t=>a.querySelector(t),img=sel('img'),panel=sel('aside'),estado=sel('.status'),local=sel('input')
+ sel('b').textContent=id
+ sel('small').textContent=etiqueta
+ sel('a').href=url
+ local.setAttribute('aria-label','Archivo local de '+id)
+ img.alt=id+' · '+etiqueta
+ img.onload=()=>{
+  const ok=Math.abs(img.naturalWidth/img.naturalHeight*h/w-1)<.005
+  img.hidden=!ok
+  img.style.visibility=ok?'visible':'hidden'
+  estado.textContent=ok?img.naturalWidth+' × '+img.naturalHeight+' px':'Proporción distinta. Selecciona el original indicado.'
+ }
+ img.onerror=()=>{estado.textContent='Sin imagen. Prueba con una copia local.'}
+ let objeto=null
+ local.onchange=()=>{
+  if(!local.files.length)return
+  if(objeto)URL.revokeObjectURL(objeto)
+  objeto=URL.createObjectURL(local.files[0])
+  img.src=objeto
+ }
+ img.src=url
+ document.getElementById(i?'tres':'keiti').append(a)
+ return ()=>{
+  const [x,y,b,l]=amplio?lejos:cerca
+  panel.style.aspectRatio=b+' / '+l
+  img.style.width=(100*w/b)+'%'
+  img.style.left=(-100*x/b)+'%'
+  img.style.top=(-100*y/l)+'%'
+ }
+})
+function actualizar(){ajustes.forEach(f=>f())}
+const ver=document.getElementById('ver')
+ver.onclick=()=>{amplio=!amplio;ver.setAttribute('aria-pressed',String(amplio));ver.textContent=amplio?'Volver al detalle':'Mostrar contexto';actualizar()}
+document.getElementById('modo').onchange=e=>document.body.classList.toggle('pixel',e.target.checked)
+actualizar()
+</script>
+</html>

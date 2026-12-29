@@ -1,0 +1,58 @@
+[
+  {
+    "id": "Calco I",
+    "tipo": "dibujo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Barthel_I.png",
+    "bytes": 681816,
+    "sha256": "e5d118765309d84c2b35b69d0cc93fa35bc8ce88b41770db6199ce2968d9c90a"
+  },
+  {
+    "id": "Calco T",
+    "tipo": "dibujo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Barthel_Ta.png",
+    "bytes": 305968,
+    "sha256": "7a7b39f7f7cea09dcda81d2f1a2af2010a4141384fb97a597504df03781f8f53"
+  },
+  {
+    "id": "Referencia I3",
+    "tipo": "dibujo",
+    "url": "https://garshin.ru/linguistics/scripts/rongo/corpus/_images/i-santiago-staff/i0306.gif",
+    "bytes": 2963,
+    "sha256": "b5ea0042b270f033972169876547fd668559c7ad3db44e690c13d520cb8d6dfa"
+  },
+  {
+    "id": "Referencia I5",
+    "tipo": "dibujo",
+    "url": "https://garshin.ru/linguistics/scripts/rongo/corpus/_images/i-santiago-staff/i0502.gif",
+    "bytes": 3095,
+    "sha256": "a4ea365a2d72e6d7c084b188b8d0956a5cf701d0b3f1bc078f6c8e23a890e688"
+  },
+  {
+    "id": "Bastón en color",
+    "tipo": "fotografía",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Rongorongo_I_Santiago_Staff_%28color%29.jpg",
+    "bytes": 67999,
+    "sha256": "d2bb988b4805a19a68418b7de3a675c4bab39744694f52f08b9437fcfecb57a5"
+  },
+  {
+    "id": "Bastón I4 e I5",
+    "tipo": "fotografía",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Rongorongo_I_Santiago_Staff_%28section%29.jpg",
+    "bytes": 33467,
+    "sha256": "60d4c5d2b8e19fba12f9a44aebeb4d46b8c529564976b8fa40003eafa00fd0c5"
+  },
+  {
+    "id": "Bastón I1 a I3",
+    "tipo": "fotografía",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rongorongo_I_Santiago_Staff_section.jpg",
+    "bytes": 32431,
+    "sha256": "0ba0ef58e37a2cf93f331246a0830f9d3c96130876b9d11e693881c64b475e97"
+  },
+  {
+    "id": "Honolulu T",
+    "tipo": "fotografía",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Rongorongo_tablet_%284275771908%29.jpg",
+    "bytes": 3430449,
+    "sha256": "971916283f85e0667b2719d1eed0124bad7b765f4ef2efddac8eca5aa62499e3"
+  }
+]

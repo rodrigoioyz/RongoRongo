@@ -1,0 +1,318 @@
+{
+  "pares": [
+    [
+      "interior",
+      "298 base",
+      [
+        60,
+        55
+      ],
+      [
+        73,
+        56
+      ]
+    ],
+    [
+      "interior",
+      "298 rama derecha",
+      [
+        79,
+        33
+      ],
+      [
+        84,
+        57
+      ]
+    ],
+    [
+      "interior",
+      "076",
+      [
+        102,
+        13
+      ],
+      [
+        108,
+        58
+      ]
+    ],
+    [
+      "interior",
+      "V071",
+      [
+        127,
+        10
+      ],
+      [
+        145,
+        20
+      ]
+    ],
+    [
+      "vecinos",
+      "D530 a 298",
+      [
+        38,
+        42
+      ],
+      [
+        57,
+        37
+      ]
+    ],
+    [
+      "vecinos",
+      "076 a V071",
+      [
+        108,
+        58
+      ],
+      [
+        129,
+        56
+      ]
+    ],
+    [
+      "objetivo",
+      "298 a 076",
+      [
+        84,
+        57
+      ],
+      [
+        108,
+        58
+      ]
+    ]
+  ],
+  "datos": [
+    {
+      "relieve": 4,
+      "modo": 4,
+      "radio": 2,
+      "niveles": {
+        "298 base": 103,
+        "298 rama derecha": 142,
+        "076": 174,
+        "V071": 136,
+        "D530 a 298": 152,
+        "076 a V071": 172,
+        "298 a 076": 135
+      },
+      "maxInterior": 174,
+      "minVecinos": 152,
+      "objetivo": 135,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 4,
+      "modo": 4,
+      "radio": 3,
+      "niveles": {
+        "298 base": 103,
+        "298 rama derecha": 142,
+        "076": 174,
+        "V071": 133,
+        "D530 a 298": 151,
+        "076 a V071": 172,
+        "298 a 076": 135
+      },
+      "maxInterior": 174,
+      "minVecinos": 151,
+      "objetivo": 135,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 4,
+      "modo": 4,
+      "radio": 4,
+      "niveles": {
+        "298 base": 103,
+        "298 rama derecha": 142,
+        "076": 174,
+        "V071": 133,
+        "D530 a 298": 151,
+        "076 a V071": 172,
+        "298 a 076": 135
+      },
+      "maxInterior": 174,
+      "minVecinos": 151,
+      "objetivo": 135,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 4,
+      "modo": 8,
+      "radio": 2,
+      "niveles": {
+        "298 base": 103,
+        "298 rama derecha": 142,
+        "076": 172,
+        "V071": 130,
+        "D530 a 298": 151,
+        "076 a V071": 166,
+        "298 a 076": 134
+      },
+      "maxInterior": 172,
+      "minVecinos": 151,
+      "objetivo": 134,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 4,
+      "modo": 8,
+      "radio": 3,
+      "niveles": {
+        "298 base": 103,
+        "298 rama derecha": 142,
+        "076": 172,
+        "V071": 130,
+        "D530 a 298": 151,
+        "076 a V071": 166,
+        "298 a 076": 134
+      },
+      "maxInterior": 172,
+      "minVecinos": 151,
+      "objetivo": 134,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 4,
+      "modo": 8,
+      "radio": 4,
+      "niveles": {
+        "298 base": 103,
+        "298 rama derecha": 142,
+        "076": 172,
+        "V071": 130,
+        "D530 a 298": 150,
+        "076 a V071": 166,
+        "298 a 076": 134
+      },
+      "maxInterior": 172,
+      "minVecinos": 150,
+      "objetivo": 134,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 8,
+      "modo": 4,
+      "radio": 2,
+      "niveles": {
+        "298 base": 125,
+        "298 rama derecha": 151,
+        "076": 164,
+        "V071": 149,
+        "D530 a 298": 161,
+        "076 a V071": 170,
+        "298 a 076": 157
+      },
+      "maxInterior": 164,
+      "minVecinos": 161,
+      "objetivo": 157,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 8,
+      "modo": 4,
+      "radio": 3,
+      "niveles": {
+        "298 base": 125,
+        "298 rama derecha": 151,
+        "076": 164,
+        "V071": 149,
+        "D530 a 298": 161,
+        "076 a V071": 170,
+        "298 a 076": 157
+      },
+      "maxInterior": 164,
+      "minVecinos": 161,
+      "objetivo": 157,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 8,
+      "modo": 4,
+      "radio": 4,
+      "niveles": {
+        "298 base": 125,
+        "298 rama derecha": 151,
+        "076": 164,
+        "V071": 149,
+        "D530 a 298": 160,
+        "076 a V071": 170,
+        "298 a 076": 157
+      },
+      "maxInterior": 164,
+      "minVecinos": 160,
+      "objetivo": 157,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 8,
+      "modo": 8,
+      "radio": 2,
+      "niveles": {
+        "298 base": 125,
+        "298 rama derecha": 151,
+        "076": 163,
+        "V071": 144,
+        "D530 a 298": 160,
+        "076 a V071": 170,
+        "298 a 076": 156
+      },
+      "maxInterior": 163,
+      "minVecinos": 160,
+      "objetivo": 156,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 8,
+      "modo": 8,
+      "radio": 3,
+      "niveles": {
+        "298 base": 125,
+        "298 rama derecha": 151,
+        "076": 163,
+        "V071": 142,
+        "D530 a 298": 160,
+        "076 a V071": 170,
+        "298 a 076": 156
+      },
+      "maxInterior": 163,
+      "minVecinos": 160,
+      "objetivo": 156,
+      "separa": false,
+      "decision": "sin calibracion"
+    },
+    {
+      "relieve": 8,
+      "modo": 8,
+      "radio": 4,
+      "niveles": {
+        "298 base": 125,
+        "298 rama derecha": 151,
+        "076": 163,
+        "V071": 142,
+        "D530 a 298": 160,
+        "076 a V071": 170,
+        "298 a 076": 156
+      },
+      "maxInterior": 163,
+      "minVecinos": 160,
+      "objetivo": 156,
+      "separa": false,
+      "decision": "sin calibracion"
+    }
+  ]
+}

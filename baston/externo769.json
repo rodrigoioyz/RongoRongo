@@ -1,0 +1,83 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "D1": {
+    "familias": [
+      "D",
+      "HPQ",
+      "I",
+      "N",
+      "R",
+      "S"
+    ],
+    "par": [],
+    "inverso": [],
+    "simple": [
+      {
+        "l": "Ia10",
+        "familia": "I",
+        "inicio": [
+          3,
+          1
+        ],
+        "tipo": "único",
+        "previo": 76,
+        "posterior": 381,
+        "grupos": [
+          "430.076",
+          "769",
+          "381.076"
+        ]
+      }
+    ],
+    "compatibles": [],
+    "completos": [
+      0,
+      1
+    ]
+  },
+  "D2": {
+    "familias": [
+      "D",
+      "F",
+      "HPQ",
+      "I",
+      "J",
+      "L",
+      "M",
+      "N",
+      "O",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X"
+    ],
+    "par": [],
+    "inverso": [],
+    "simple": [
+      {
+        "l": "Ia2",
+        "familia": "I",
+        "inicio": [
+          3,
+          1
+        ],
+        "tipo": "único",
+        "previo": 76,
+        "posterior": 381,
+        "grupos": [
+          "430.076",
+          "769",
+          "381.076"
+        ]
+      }
+    ],
+    "compatibles": [],
+    "completos": [
+      0,
+      1
+    ]
+  }
+}

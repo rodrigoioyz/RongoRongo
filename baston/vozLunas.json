@@ -1,0 +1,1576 @@
+{
+  "sha256": "2ecb150d0956301379b3551f08a7c9ed97f2ff78532fff3071b501578e12839d",
+  "resultados": [
+    {
+      "estricto": {
+        "ejemplos": [
+          {
+            "l": "Cb11",
+            "i": 11,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 13,
+            "d": -2,
+            "anclas": [
+              14
+            ],
+            "p": [
+              12
+            ],
+            "tokens": [
+              111,
+              13,
+              426,
+              72
+            ]
+          },
+          {
+            "l": "Ca12",
+            "i": 4,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 2,
+            "d": 2,
+            "anclas": [
+              2
+            ],
+            "p": [
+              4
+            ],
+            "tokens": [
+              40
+            ]
+          },
+          {
+            "l": "Ca11",
+            "i": 19,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 17,
+            "d": 2,
+            "anclas": [
+              15
+            ],
+            "p": [
+              17
+            ],
+            "tokens": [
+              95,
+              40,
+              443,
+              259
+            ]
+          },
+          {
+            "l": "Ca10",
+            "i": 7,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 9,
+            "d": -2,
+            "anclas": [
+              10
+            ],
+            "p": [
+              8
+            ],
+            "tokens": [
+              16,
+              31,
+              3,
+              111
+            ]
+          },
+          {
+            "l": "Ca10",
+            "i": 26,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 24,
+            "d": 2,
+            "anclas": [
+              26
+            ],
+            "p": [
+              28
+            ],
+            "tokens": [
+              40,
+              443,
+              259
+            ]
+          },
+          {
+            "l": "Ca9",
+            "i": 4,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 2,
+            "d": 2,
+            "anclas": [
+              1
+            ],
+            "p": [
+              3
+            ],
+            "tokens": [
+              5,
+              3,
+              111
+            ]
+          }
+        ],
+        "sinVoz": [
+          {
+            "l": "Br1",
+            "i": 9,
+            "codigo": "004",
+            "observado": "004",
+            "luna": 11,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Br1",
+            "i": 13,
+            "codigo": "091",
+            "observado": "091",
+            "luna": 11,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Cb2",
+            "i": 5,
+            "codigo": "207",
+            "observado": "207",
+            "luna": 7,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Cb2",
+            "i": 9,
+            "codigo": "067.010",
+            "observado": "067.010",
+            "luna": 7,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Ca12",
+            "i": 21,
+            "codigo": "067",
+            "observado": "067",
+            "luna": 23,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Ev5",
+            "i": 20,
+            "codigo": "053",
+            "observado": "053",
+            "luna": 22,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Ev5",
+            "i": 24,
+            "codigo": "380.001",
+            "observado": "380.001",
+            "luna": 22,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Ev6",
+            "i": 14,
+            "codigo": "002.034",
+            "observado": "002.034",
+            "luna": 12,
+            "d": 2,
+            "anclas": []
+          }
+        ],
+        "n": 151,
+        "sinAncla": 8,
+        "sinAncla017": [],
+        "empates": [],
+        "nTipos": 73,
+        "general": [
+          {
+            "codigo": "040",
+            "n": 25,
+            "lineas": [
+              "Bv2",
+              "Ab7",
+              "Aa4",
+              "Cb13",
+              "Ca8",
+              "Ca7",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "017",
+            "n": 3,
+            "lineas": [
+              "Cb6",
+              "Cb14",
+              "Ca9"
+            ],
+            "comunes": [
+              86
+            ]
+          },
+          {
+            "codigo": "022",
+            "n": 3,
+            "lineas": [
+              "Cb9",
+              "Ca5",
+              "Er3"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "070",
+            "n": 3,
+            "lineas": [
+              "Cb11",
+              "Ca10",
+              "Ca9"
+            ],
+            "comunes": [
+              111
+            ]
+          },
+          {
+            "codigo": "670",
+            "n": 4,
+            "lineas": [
+              "Cb13",
+              "Ca8",
+              "Ca7",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "430",
+            "n": 3,
+            "lineas": [
+              "Ca12",
+              "Ca11",
+              "Ca10"
+            ],
+            "comunes": [
+              40
+            ]
+          },
+          {
+            "codigo": "008.078.711",
+            "n": 10,
+            "lineas": [
+              "Ca8",
+              "Ca7",
+              "Ca6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "390.041",
+            "n": 10,
+            "lineas": [
+              "Ca8",
+              "Ca7",
+              "Ca6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "300.028",
+            "n": 6,
+            "lineas": [
+              "Er1",
+              "Er2",
+              "Er3",
+              "Er4",
+              "Er6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "004.430",
+            "n": 5,
+            "lineas": [
+              "Er1",
+              "Er2",
+              "Er3",
+              "Er6"
+            ],
+            "comunes": []
+          }
+        ],
+        "objetivo": [
+          {
+            "l": "Cb6",
+            "i": 7,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 5,
+            "d": 2,
+            "anclas": [
+              5
+            ],
+            "p": [
+              7
+            ],
+            "tokens": [
+              86
+            ]
+          },
+          {
+            "l": "Cb14",
+            "i": 8,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 10,
+            "d": -2,
+            "anclas": [
+              11
+            ],
+            "p": [
+              9
+            ],
+            "tokens": [
+              86,
+              72
+            ]
+          },
+          {
+            "l": "Ca9",
+            "i": 9,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 11,
+            "d": -2,
+            "anclas": [
+              10
+            ],
+            "p": [
+              8
+            ],
+            "tokens": [
+              86
+            ]
+          }
+        ],
+        "comunes": [
+          86
+        ],
+        "porLinea": [
+          {
+            "l": "Cb6",
+            "posiciones": [
+              7
+            ],
+            "girosConTodos": 2,
+            "total": 29
+          },
+          {
+            "l": "Cb14",
+            "posiciones": [
+              9
+            ],
+            "girosConTodos": 1,
+            "total": 21
+          },
+          {
+            "l": "Ca9",
+            "posiciones": [
+              8
+            ],
+            "girosConTodos": 1,
+            "total": 26
+          }
+        ],
+        "giros86": 2,
+        "girosCualquiera": 1836,
+        "totalGiros": 15834
+      },
+      "conDuda": {
+        "ejemplos": [
+          {
+            "l": "Cb11",
+            "i": 11,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 13,
+            "d": -2,
+            "anclas": [
+              14
+            ],
+            "p": [
+              12
+            ],
+            "tokens": [
+              111,
+              13,
+              426,
+              72
+            ]
+          },
+          {
+            "l": "Ca12",
+            "i": 4,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 2,
+            "d": 2,
+            "anclas": [
+              2
+            ],
+            "p": [
+              4
+            ],
+            "tokens": [
+              40
+            ]
+          },
+          {
+            "l": "Ca11",
+            "i": 19,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 17,
+            "d": 2,
+            "anclas": [
+              15
+            ],
+            "p": [
+              17
+            ],
+            "tokens": [
+              95,
+              40,
+              443,
+              259
+            ]
+          },
+          {
+            "l": "Ca10",
+            "i": 7,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 9,
+            "d": -2,
+            "anclas": [
+              10
+            ],
+            "p": [
+              8
+            ],
+            "tokens": [
+              16,
+              31,
+              3,
+              111
+            ]
+          },
+          {
+            "l": "Ca10",
+            "i": 26,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 24,
+            "d": 2,
+            "anclas": [
+              26
+            ],
+            "p": [
+              28
+            ],
+            "tokens": [
+              40,
+              443,
+              259
+            ]
+          },
+          {
+            "l": "Ca9",
+            "i": 4,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 2,
+            "d": 2,
+            "anclas": [
+              1
+            ],
+            "p": [
+              3
+            ],
+            "tokens": [
+              5,
+              3,
+              111
+            ]
+          }
+        ],
+        "sinVoz": [
+          {
+            "l": "Br1",
+            "i": 9,
+            "codigo": "004",
+            "observado": "004",
+            "luna": 11,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Br1",
+            "i": 13,
+            "codigo": "091",
+            "observado": "091",
+            "luna": 11,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Cb2",
+            "i": 5,
+            "codigo": "207",
+            "observado": "207",
+            "luna": 7,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Cb2",
+            "i": 9,
+            "codigo": "067.010",
+            "observado": "067.010",
+            "luna": 7,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Ca12",
+            "i": 21,
+            "codigo": "067",
+            "observado": "067",
+            "luna": 23,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Ev5",
+            "i": 20,
+            "codigo": "053",
+            "observado": "053",
+            "luna": 22,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Ev5",
+            "i": 24,
+            "codigo": "380.001",
+            "observado": "380.001",
+            "luna": 22,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Ev6",
+            "i": 14,
+            "codigo": "002.034",
+            "observado": "002.034",
+            "luna": 12,
+            "d": 2,
+            "anclas": []
+          }
+        ],
+        "n": 151,
+        "sinAncla": 8,
+        "sinAncla017": [],
+        "empates": [],
+        "nTipos": 73,
+        "general": [
+          {
+            "codigo": "040",
+            "n": 25,
+            "lineas": [
+              "Bv2",
+              "Ab7",
+              "Aa4",
+              "Cb13",
+              "Ca8",
+              "Ca7",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "017",
+            "n": 3,
+            "lineas": [
+              "Cb6",
+              "Cb14",
+              "Ca9"
+            ],
+            "comunes": [
+              86
+            ]
+          },
+          {
+            "codigo": "022",
+            "n": 3,
+            "lineas": [
+              "Cb9",
+              "Ca5",
+              "Er3"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "070",
+            "n": 3,
+            "lineas": [
+              "Cb11",
+              "Ca10",
+              "Ca9"
+            ],
+            "comunes": [
+              111
+            ]
+          },
+          {
+            "codigo": "670",
+            "n": 4,
+            "lineas": [
+              "Cb13",
+              "Ca8",
+              "Ca7",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "430",
+            "n": 3,
+            "lineas": [
+              "Ca12",
+              "Ca11",
+              "Ca10"
+            ],
+            "comunes": [
+              40
+            ]
+          },
+          {
+            "codigo": "008.078.711",
+            "n": 10,
+            "lineas": [
+              "Ca8",
+              "Ca7",
+              "Ca6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "390.041",
+            "n": 10,
+            "lineas": [
+              "Ca8",
+              "Ca7",
+              "Ca6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "300.028",
+            "n": 6,
+            "lineas": [
+              "Er1",
+              "Er2",
+              "Er3",
+              "Er4",
+              "Er6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "004.430",
+            "n": 5,
+            "lineas": [
+              "Er1",
+              "Er2",
+              "Er3",
+              "Er6"
+            ],
+            "comunes": []
+          }
+        ],
+        "objetivo": [
+          {
+            "l": "Cb6",
+            "i": 7,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 5,
+            "d": 2,
+            "anclas": [
+              5
+            ],
+            "p": [
+              7
+            ],
+            "tokens": [
+              86
+            ]
+          },
+          {
+            "l": "Cb14",
+            "i": 8,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 10,
+            "d": -2,
+            "anclas": [
+              11
+            ],
+            "p": [
+              9
+            ],
+            "tokens": [
+              86,
+              72
+            ]
+          },
+          {
+            "l": "Ca9",
+            "i": 9,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 11,
+            "d": -2,
+            "anclas": [
+              10
+            ],
+            "p": [
+              8
+            ],
+            "tokens": [
+              86
+            ]
+          }
+        ],
+        "comunes": [
+          86
+        ],
+        "porLinea": [
+          {
+            "l": "Cb6",
+            "posiciones": [
+              7
+            ],
+            "girosConTodos": 2,
+            "total": 29
+          },
+          {
+            "l": "Cb14",
+            "posiciones": [
+              9
+            ],
+            "girosConTodos": 1,
+            "total": 21
+          },
+          {
+            "l": "Ca9",
+            "posiciones": [
+              8
+            ],
+            "girosConTodos": 1,
+            "total": 26
+          }
+        ],
+        "giros86": 2,
+        "girosCualquiera": 1836,
+        "totalGiros": 15834
+      }
+    },
+    {
+      "estricto": {
+        "ejemplos": [
+          {
+            "l": "Cb11",
+            "i": 11,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 13,
+            "d": -2,
+            "anclas": [
+              14
+            ],
+            "p": [
+              12
+            ],
+            "tokens": [
+              111,
+              13,
+              426,
+              72
+            ]
+          },
+          {
+            "l": "Ca12",
+            "i": 4,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 2,
+            "d": 2,
+            "anclas": [
+              2
+            ],
+            "p": [
+              4
+            ],
+            "tokens": [
+              40
+            ]
+          },
+          {
+            "l": "Ca11",
+            "i": 19,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 17,
+            "d": 2,
+            "anclas": [
+              15
+            ],
+            "p": [
+              17
+            ],
+            "tokens": [
+              95,
+              40,
+              443,
+              259
+            ]
+          },
+          {
+            "l": "Ca10",
+            "i": 7,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 9,
+            "d": -2,
+            "anclas": [
+              10
+            ],
+            "p": [
+              8
+            ],
+            "tokens": [
+              16,
+              31,
+              3,
+              111
+            ]
+          },
+          {
+            "l": "Ca10",
+            "i": 26,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 24,
+            "d": 2,
+            "anclas": [
+              26
+            ],
+            "p": [
+              28
+            ],
+            "tokens": [
+              40,
+              443,
+              259
+            ]
+          },
+          {
+            "l": "Ca9",
+            "i": 4,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 2,
+            "d": 2,
+            "anclas": [
+              1
+            ],
+            "p": [
+              3
+            ],
+            "tokens": [
+              5,
+              3,
+              111
+            ]
+          },
+          {
+            "l": "Er2",
+            "i": 19,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 21,
+            "d": -2,
+            "anclas": [
+              26
+            ],
+            "p": [
+              24
+            ],
+            "tokens": [
+              7,
+              39,
+              3,
+              87
+            ]
+          }
+        ],
+        "sinVoz": [
+          {
+            "l": "Br1",
+            "i": 9,
+            "codigo": "004",
+            "observado": "004",
+            "luna": 11,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Br1",
+            "i": 13,
+            "codigo": "091",
+            "observado": "091",
+            "luna": 11,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Cb2",
+            "i": 5,
+            "codigo": "207",
+            "observado": "207",
+            "luna": 7,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Cb2",
+            "i": 9,
+            "codigo": "067.010",
+            "observado": "067.010",
+            "luna": 7,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Ev6",
+            "i": 14,
+            "codigo": "002.034",
+            "observado": "002.034",
+            "luna": 12,
+            "d": 2,
+            "anclas": []
+          }
+        ],
+        "n": 159,
+        "sinAncla": 5,
+        "sinAncla017": [],
+        "empates": [],
+        "nTipos": 76,
+        "general": [
+          {
+            "codigo": "008",
+            "n": 5,
+            "lineas": [
+              "Br7",
+              "Ca7",
+              "Ca6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "004",
+            "n": 3,
+            "lineas": [
+              "Br10",
+              "Ab8",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "040",
+            "n": 27,
+            "lineas": [
+              "Bv2",
+              "Ab7",
+              "Aa4",
+              "Cb13",
+              "Ca8",
+              "Ca7",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "022",
+            "n": 3,
+            "lineas": [
+              "Cb9",
+              "Ca5",
+              "Er3"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "070",
+            "n": 4,
+            "lineas": [
+              "Cb11",
+              "Ca10",
+              "Ca9",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "670",
+            "n": 4,
+            "lineas": [
+              "Cb13",
+              "Ca8",
+              "Ca7",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "430",
+            "n": 3,
+            "lineas": [
+              "Ca12",
+              "Ca11",
+              "Ca10"
+            ],
+            "comunes": [
+              40
+            ]
+          },
+          {
+            "codigo": "390.041",
+            "n": 10,
+            "lineas": [
+              "Ca8",
+              "Ca7",
+              "Ca6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "300.028",
+            "n": 6,
+            "lineas": [
+              "Er1",
+              "Er2",
+              "Er3",
+              "Er4",
+              "Er6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "004.430",
+            "n": 5,
+            "lineas": [
+              "Er1",
+              "Er2",
+              "Er3",
+              "Er6"
+            ],
+            "comunes": []
+          }
+        ],
+        "objetivo": [
+          {
+            "l": "Cb14",
+            "i": 8,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 10,
+            "d": -2,
+            "anclas": [
+              11
+            ],
+            "p": [
+              9
+            ],
+            "tokens": [
+              86,
+              72
+            ]
+          },
+          {
+            "l": "Ca9",
+            "i": 9,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 11,
+            "d": -2,
+            "anclas": [
+              10
+            ],
+            "p": [
+              8
+            ],
+            "tokens": [
+              86
+            ]
+          }
+        ],
+        "comunes": [
+          86
+        ],
+        "porLinea": [
+          {
+            "l": "Cb14",
+            "posiciones": [
+              9
+            ],
+            "girosConTodos": 1,
+            "total": 21
+          },
+          {
+            "l": "Ca9",
+            "posiciones": [
+              8
+            ],
+            "girosConTodos": 1,
+            "total": 26
+          }
+        ],
+        "giros86": 1,
+        "girosCualquiera": 149,
+        "totalGiros": 546
+      },
+      "conDuda": {
+        "ejemplos": [
+          {
+            "l": "Cb11",
+            "i": 11,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 13,
+            "d": -2,
+            "anclas": [
+              14
+            ],
+            "p": [
+              12
+            ],
+            "tokens": [
+              111,
+              13,
+              426,
+              72
+            ]
+          },
+          {
+            "l": "Ca12",
+            "i": 4,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 2,
+            "d": 2,
+            "anclas": [
+              2
+            ],
+            "p": [
+              4
+            ],
+            "tokens": [
+              40
+            ]
+          },
+          {
+            "l": "Ca11",
+            "i": 19,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 17,
+            "d": 2,
+            "anclas": [
+              15
+            ],
+            "p": [
+              17
+            ],
+            "tokens": [
+              95,
+              40,
+              443,
+              259
+            ]
+          },
+          {
+            "l": "Ca10",
+            "i": 7,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 9,
+            "d": -2,
+            "anclas": [
+              10
+            ],
+            "p": [
+              8
+            ],
+            "tokens": [
+              16,
+              31,
+              3,
+              111
+            ]
+          },
+          {
+            "l": "Ca10",
+            "i": 26,
+            "codigo": "430",
+            "observado": "430",
+            "luna": 24,
+            "d": 2,
+            "anclas": [
+              26
+            ],
+            "p": [
+              28
+            ],
+            "tokens": [
+              40,
+              443,
+              259
+            ]
+          },
+          {
+            "l": "Ca9",
+            "i": 4,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 2,
+            "d": 2,
+            "anclas": [
+              1
+            ],
+            "p": [
+              3
+            ],
+            "tokens": [
+              5,
+              3,
+              111
+            ]
+          },
+          {
+            "l": "Er2",
+            "i": 19,
+            "codigo": "070",
+            "observado": "070",
+            "luna": 21,
+            "d": -2,
+            "anclas": [
+              26
+            ],
+            "p": [
+              24
+            ],
+            "tokens": [
+              7,
+              39,
+              3,
+              87
+            ]
+          }
+        ],
+        "sinVoz": [
+          {
+            "l": "Br1",
+            "i": 9,
+            "codigo": "004",
+            "observado": "004",
+            "luna": 11,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Br1",
+            "i": 13,
+            "codigo": "091",
+            "observado": "091",
+            "luna": 11,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Cb2",
+            "i": 5,
+            "codigo": "207",
+            "observado": "207",
+            "luna": 7,
+            "d": -2,
+            "anclas": []
+          },
+          {
+            "l": "Cb2",
+            "i": 9,
+            "codigo": "067.010",
+            "observado": "067.010",
+            "luna": 7,
+            "d": 2,
+            "anclas": []
+          },
+          {
+            "l": "Ev6",
+            "i": 14,
+            "codigo": "002.034",
+            "observado": "002.034",
+            "luna": 12,
+            "d": 2,
+            "anclas": []
+          }
+        ],
+        "n": 160,
+        "sinAncla": 5,
+        "sinAncla017": [],
+        "empates": [],
+        "nTipos": 76,
+        "general": [
+          {
+            "codigo": "008",
+            "n": 5,
+            "lineas": [
+              "Br7",
+              "Ca7",
+              "Ca6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "004",
+            "n": 3,
+            "lineas": [
+              "Br10",
+              "Ab8",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "040",
+            "n": 27,
+            "lineas": [
+              "Bv2",
+              "Ab7",
+              "Aa4",
+              "Cb13",
+              "Ca8",
+              "Ca7",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "017",
+            "n": 3,
+            "lineas": [
+              "Cb6",
+              "Cb14",
+              "Ca9"
+            ],
+            "comunes": [
+              86
+            ]
+          },
+          {
+            "codigo": "022",
+            "n": 3,
+            "lineas": [
+              "Cb9",
+              "Ca5",
+              "Er3"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "070",
+            "n": 4,
+            "lineas": [
+              "Cb11",
+              "Ca10",
+              "Ca9",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "670",
+            "n": 4,
+            "lineas": [
+              "Cb13",
+              "Ca8",
+              "Ca7",
+              "Er2"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "430",
+            "n": 3,
+            "lineas": [
+              "Ca12",
+              "Ca11",
+              "Ca10"
+            ],
+            "comunes": [
+              40
+            ]
+          },
+          {
+            "codigo": "390.041",
+            "n": 10,
+            "lineas": [
+              "Ca8",
+              "Ca7",
+              "Ca6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "300.028",
+            "n": 6,
+            "lineas": [
+              "Er1",
+              "Er2",
+              "Er3",
+              "Er4",
+              "Er6"
+            ],
+            "comunes": []
+          },
+          {
+            "codigo": "004.430",
+            "n": 5,
+            "lineas": [
+              "Er1",
+              "Er2",
+              "Er3",
+              "Er6"
+            ],
+            "comunes": []
+          }
+        ],
+        "objetivo": [
+          {
+            "l": "Cb6",
+            "i": 7,
+            "codigo": "017",
+            "observado": "017.000",
+            "luna": 5,
+            "d": 2,
+            "anclas": [
+              5
+            ],
+            "p": [
+              7
+            ],
+            "tokens": [
+              86
+            ]
+          },
+          {
+            "l": "Cb14",
+            "i": 8,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 10,
+            "d": -2,
+            "anclas": [
+              11
+            ],
+            "p": [
+              9
+            ],
+            "tokens": [
+              86,
+              72
+            ]
+          },
+          {
+            "l": "Ca9",
+            "i": 9,
+            "codigo": "017",
+            "observado": "017",
+            "luna": 11,
+            "d": -2,
+            "anclas": [
+              10
+            ],
+            "p": [
+              8
+            ],
+            "tokens": [
+              86
+            ]
+          }
+        ],
+        "comunes": [
+          86
+        ],
+        "porLinea": [
+          {
+            "l": "Cb6",
+            "posiciones": [
+              7
+            ],
+            "girosConTodos": 2,
+            "total": 29
+          },
+          {
+            "l": "Cb14",
+            "posiciones": [
+              9
+            ],
+            "girosConTodos": 1,
+            "total": 21
+          },
+          {
+            "l": "Ca9",
+            "posiciones": [
+              8
+            ],
+            "girosConTodos": 1,
+            "total": 26
+          }
+        ],
+        "giros86": 2,
+        "girosCualquiera": 1836,
+        "totalGiros": 15834
+      }
+    }
+  ]
+}
