@@ -4,6 +4,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Las cabezas de 522f y 099](#las-cabezas-de-522f-y-099)
 - [Las manos y las cabezas en el recitado](#las-manos-y-las-cabezas-en-el-recitado)
 - [Espacio y dirección de la mano](#espacio-y-dirección-de-la-mano)
 - [Las manos de 384 y 386](#las-manos-de-384-y-386)
@@ -19,6 +20,29 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Las cabezas de 522f y 099
+
+[Conclusión B589](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/ariki522f.md) · [Lámina de Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/espacio/keitiPares.png) · [Cómo verificar los resultados](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/ariki522f.md#reproducción) · [Versión completa de la investigación](https://github.com/rodrigoioyz/RongoRongo/tree/0f45517823b37eabfa1e7dca17d7302a49d5eba1)
+
+| Estudio | Qué aporta |
+|---|---|
+| [B574 · Criterios y antecedentes](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/plan522f.md) | Distinguir una lectura de Metoro, una jerarquía y una identidad. |
+| [B575 · La grafía exacta](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/exacto522f.md) | Siete de los nueve 522f de la edición digital fuera de Cb13 quedan cerca de ariki. |
+| [B576 · La cabeza y el cuerpo](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/aspa522.md) | El 099 sin letras también alcanza siete menciones en ocho lugares. |
+| [B577 · Reglas para los vecinos](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/planVecinos522.md) | Excluir el título y aprender las correspondencias en otras tablillas. |
+| [B578 · Predicción de la posición](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/vecinos522.md) | Once aciertos, un error y cinco casos sin posición única. |
+| [B579 · Dos huecos de Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/flancos522.md) | Entre 405s y entre 755, el segmento central es e ariki. |
+| [B580 · El catálogo y la edición digital](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/ediciones522.md) | Siete rótulos coinciden. Aa6, Cb12 y Ca3 requieren cautela. |
+| [B581 · Los dos ariki de Cb5](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/dosAriki.md) | 523f y 522f quedan al final donde Metoro usa un numeral. |
+| [B582 · Primogénito y títulos](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/titulos522.md) | Atariki, paka, mau y henua frente a las propuestas de Barthel. |
+| [B583 · Los pasajes de H, P y Q](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/entornos522.md) | 099 y 522 mantienen posiciones distintas en un mismo pasaje. |
+| [B584 · Tres figuras en Cb13](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/lamina522.md) | La punta del arco baja más en la figura central del calco. |
+| [B585 · Fotografías de Ca3 y Cb5](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/cotejoCa3.md) | El aspa de Ca3 y los límites de la imagen de Cb5. |
+| [B586 · Nombres y atributos](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/persona522.md) | Qué permiten distinguir los testimonios históricos y la gramática. |
+| [B587 · Controles del emparejamiento](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/control522f.md) | Resultados al retirar la pareja de Cb5 y los rótulos discutidos. |
+| [B588 · Los dibujos de Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/keiti522.md) | La mención del tocado también aparece con un arco corto. |
+| [B589 · Balance y reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/cotejo/ariki522f.md) | Qué permite afirmar la voz y qué sigue abierto en la escritura. |
 
 ## Las manos y las cabezas en el recitado
 
@@ -226,7 +250,7 @@
 
 Los enlaces de esta serie apuntan a la [versión de B498](https://github.com/rodrigoioyz/RongoRongo/tree/a5e3c16f03b8904c1a7645d27dc825a758e1689c). Las fichas indican qué resultados proceden de la transcripción, del dibujo o de una fotografía.
 
-- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B573](https://github.com/rodrigoioyz/RongoRongo/blob/6921dc162abf6ba30ec1f431aa5d87fa8a960966/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
+- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B589](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
 
 ### Sustituciones y nombres
 
