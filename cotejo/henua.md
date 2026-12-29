@@ -4,6 +4,8 @@
 
 **La mejor anotación provisional para 001 es «Metoro lo asocia a *henua*».** Hay motivos para pensar que reconocía este signo y lo nombraba de forma bastante regular. No hay evidencia suficiente para atribuirle las dos palabras *te henua* como lectura fija ni para trasladar su pronunciación a los escribas antiguos.
 
+[Continuación B433–B445 · ¿Qué cambia entre 001 y 011?](once.md)
+
 ## La comparación más fácil de comprobar
 
 En dos líneas de Mamari se repite la secuencia gráfica **001 – 380.001**. Al ubicar 380.001 por el orden de las menciones de *kiore* y *kikiu*, sin buscar la palabra *henua*, encontramos lo siguiente.

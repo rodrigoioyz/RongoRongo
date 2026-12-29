@@ -2,6 +2,8 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
+[Última serie B433–B445 · El rayado de 011 y la glosa *henua*](../cotejo/once.md)
+
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
 | Pregunta | Lo que ya se sostiene | Qué falta distinguir |
@@ -741,6 +743,19 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B430 · Tablilla reservada](../cotejo/referencias.md) | Medir la cobertura y los fallos además de los aciertos. |
 | [B431 · Orden de las palabras](../cotejo/rangoHenua.md) | Comparar el exceso de henua y te en la posición prevista. |
 | [B432 · ¿001 se leía *te henua*?](../cotejo/henua.md) | Balance del recitado, el artículo y la relación con 013, 110 y 200. |
+| [B433 · Preguntas y controles](../cotejo/planOnce.md) | Separar alteración del dibujo, diferencia oral y lectura antigua. |
+| [B434 · Comparación dentro del renglón](../cotejo/vozOnce.md) | Solo siete líneas en D1 y seis en D2 contienen ambos signos simples. |
+| [B435 · Mismo vecino, mismo lado](../cotejo/anclasOnce.md) | Solo 007 con *Rei* permite la comparación en ambas matrices al umbral principal. |
+| [B436 · Los compuestos](../cotejo/soportesOnce.md) | Siete posiciones comunes dentro de una pieza. En Sb4 hay un grupo mixto. |
+| [B437 · Copias alineadas sin usar el centro](../cotejo/copiasOnce.md) | Tres contrastes de código resisten en H, P y Q. |
+| [B438 · Ediciones en desacuerdo](../cotejo/impresoOnce.md) | Pr6 y Pv4 también figuran como rayados en otra edición. |
+| [B439 · Medición en los calcos](../cotejo/trazosOnce.md) | En Pv3 y Qv4 dos series de dibujos distinguen la barra lisa de la rayada. |
+| [B440 · Los siete lugares de Hv9 y Pv10](../cotejo/sieteOnce.md) | El quinto cambia de código. En otro inventario las siete parejas llevan rayado. |
+| [B441 · Una línea con las dos formas](../cotejo/ordenBv6.md) | Se alcanza *ki te henua* dos veces bajo referencias explícitas. Una forma integra un compuesto. |
+| [B442 · La figura de Aa1](../cotejo/branquiasOnce.md) | El orden relativo limita la comparación de 015af con los bastones de H, P y Q. |
+| [B443 · Criterio léxico previo](../cotejo/planVocabulario.md) | Comparar todas las palabras controlando la búsqueda simultánea. |
+| [B444 · Vocabulario en los pasajes mixtos](../cotejo/vocabularioOnce.md) | No se detecta un acompañante de 011 que supere los controles. |
+| [B445 · Balance de 001 y 011](../cotejo/once.md) | Alternancia local. Se conserva la diferencia de trazo. Lectura antigua pendiente. |
 
 ## Comprobación y evidencia pendiente
 
