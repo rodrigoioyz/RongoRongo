@@ -6,6 +6,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Barras del Bastón y predicción de 076](#barras-del-bastón-y-predicción-de-076)
 - [La elección de 099 y el orden de 605](#la-elección-de-099-y-el-orden-de-605)
 - [Posición de las figuras en las inscripciones](#posición-de-las-figuras-en-las-inscripciones)
 - [Entre 099 y 522](#entre-099-y-522)
@@ -25,6 +26,24 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Barras del Bastón y predicción de 076
+
+- [B619 · Cómo buscar las barras sin mirar 076](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/plan.md)
+- [B620 · Las 96 marcas se pueden cotejar aun retirando 076](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/poblacion.md)
+- [B621 · Predicción fuera de línea de las barras del Bastón](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/prueba.md)
+- [B622 · Qué queda al comparar lugares que comparten 076](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/contrastes.md)
+- [B623 · De dónde sale la ventaja al anticipar barras](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/descomponer.md)
+- [B624 · El modelo no recupera los dos bordes de los tríos marcados](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/trios.md)
+- [B625 · Transferencia a otras inscripciones antes de calcularla](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/planExterno.md)
+- [B626 · I6 cambia de lectura editorial sin cambiar los predictores](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/ediciones.md)
+- [B627 · La predicción de 076 no supera el control entre familias](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/externo.md)
+- [B628 · Barrido gráfico completo y protocolo de observación](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/planCalco.md)
+- [B629 · Un trazo del calco puede producir dos detecciones](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/calco.md)
+- [B630 · La ventaja externa desaparece al igualar las líneas](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/cobertura.md)
+- [B631 · Panel para revisar el calco sin etiquetas de la edición](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/observacion.md)
+- [B632 · Los 88 extremos con marca corresponden a 63 barras distintas](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/procedencia.md)
+- [B633 · Qué se puede segmentar sin conocer 076](https://github.com/rodrigoioyz/RongoRongo/blob/58f678a149b4ce28592251f00313679d31b52b39/segmentacion/README.md)
 
 ## La elección de 099 y el orden de 605
 
