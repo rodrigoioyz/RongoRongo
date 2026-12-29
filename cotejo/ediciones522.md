@@ -4,7 +4,7 @@
 
 [Programa](ediciones522.js) · [Resultados](ediciones522.json) · Ejecutar `node cotejo/ediciones522.js --verificar`
 
-El [texto impreso de 1958, pp. 44–56](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf) y la [edición digital con letras](tablets.json) coinciden en siete de los nueve 522f de B575 fuera de Cb13. En esos siete casos quedan tres *ariki* en el centro, cinco dentro del margen de uno y seis dentro del de dos. [Los vecinos](vecinos522.md) escogen una posición en cuatro de los siete y en los cuatro aciertan. Se pierde el único ejemplo exacto de Tahua. El acuerdo de ediciones no da, por tanto, una demostración en las cuatro piezas.
+El [texto impreso de 1958, pp. 44–56](https://kohaumotu.org/Rongorongo/Barthel/Barthel_43-81.pdf) y la [edición digital con letras](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json) coinciden en siete de los nueve 522f de B575 fuera de Cb13. En esos siete casos quedan tres *ariki* en el centro, cinco dentro del margen de uno y seis dentro del de dos. [Los vecinos](vecinos522.md) escogen una posición en cuatro de los siete y en los cuatro aciertan. Se pierde el único ejemplo exacto de Tahua. El acuerdo de ediciones no da, por tanto, una demostración en las cuatro piezas.
 
 | Lugar | Barthel, transcripción de la línea | Registro con letras | Tratamiento |
 |---|---|---|---|

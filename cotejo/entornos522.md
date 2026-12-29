@@ -4,7 +4,7 @@
 
 [Programa](entornos522.js) · [Resultados](entornos522.json) · Ejecutar `node cotejo/entornos522.js --verificar`
 
-**Hr7 y Pr7 conservan primero 099 y luego 522 en los mismos lugares.** Entre ambas figuras permanecen 011, 007, 004 y 600. Al admitir letras, la segunda figura es 522y en H y 522b en P. Qr7 conserva la secuencia intermedia y lleva 522c, pero su 099 está marcado como dudoso en [el registro detallado](tablets.json). Este tercer caso se trata como parcial.
+**Hr7 y Pr7 conservan primero 099 y luego 522 en los mismos lugares.** Entre ambas figuras permanecen 011, 007, 004 y 600. Al admitir letras, la segunda figura es 522y en H y 522b en P. Qr7 conserva la secuencia intermedia y lleva 522c, pero su 099 está marcado como dudoso en [el registro detallado](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json). Este tercer caso se trata como parcial.
 
 | Objeto y grupos, registro con letras | Inicio | Entre los dos | Final |
 |---|---|---|---|

@@ -10,7 +10,7 @@
 
 ## 1. Qué permite concluir la voz
 
-En [Keiti](flancos522.md) se localizan dos segmentos sin utilizar la palabra buscada. En Ev4 se repite *manu* a ambos lados de *e ariki*. En Ev8 ocupa esa posición *tara*. Los centros gráficos son 522f y 099, respectivamente. Ya [Barthel, 1958, pp. 266–267](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=8) atribuía el empleo común del término al cuerpo en aspa. La comprobación nueva sitúa cada segmento mediante las palabras vecinas y mide su especificidad.
+En [Keiti](flancos522.md) se localizan dos segmentos sin utilizar la palabra buscada. En Ev4 se repite *manu* a ambos lados de *e ariki*. En Ev8 se repite *tara* a ambos lados de la misma expresión. Los centros gráficos son 522f y 099, respectivamente. Ya [Barthel, 1958, pp. 266–267](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=8) atribuía el empleo común del término al cuerpo en aspa. La comprobación nueva sitúa cada segmento mediante las palabras vecinas y mide su especificidad.
 
 | Figura simple fuera de Cb13 | Casos | *Ariki* a ±1 del centro proporcional | Posiciones elegidas por vecinos | Aciertos exactos entre las elegidas |
 |---|---:|---:|---:|---:|
@@ -26,7 +26,7 @@ Se seleccionaron [las posiciones](vecinos522.md) aprendiendo correspondencias de
 
 ![Fotografías y calcos de Ca3 y Cb5](espacio/cotejoCa3.png)
 
-Al final de [Cb5](dosAriki.md), 523f y 522f corresponden localmente a *e ariki erua*, «dos ariki». El adjetivo *paka* que se ha propuesto para distinguir a uno de ellos no está en la frase. No es posible distribuir dos cargos a partir de ese numeral. En [Ca3](cotejoCa3.md) el cuerpo en aspa favorece la transcripción 522 de la base frente a 252, sin que se hayan modificado los datos de partida.
+Al final de [Cb5](dosAriki.md), 523f y 522f corresponden localmente a *e ariki erua*, «dos ariki». El modificador *paka* que se ha propuesto para distinguir a uno de ellos no está en la frase. No es posible distribuir dos cargos a partir de ese numeral. En [Ca3](cotejoCa3.md) el cuerpo en aspa favorece la transcripción 522 de la base frente a 252, sin que se hayan modificado los datos de partida.
 
 En [Cb13](lamina522.md), tres figuras llevan el mismo código y solo una recibe *puo haú*, posible mención de un tocado. El arco del calco llega más abajo en ese caso. En [Er4 de Keiti](keiti522.md) se repite la expresión junto a 526y con un arco corto y vuelto hacia el otro lado. La forma y la dirección cambian. El contraste desaconseja usar la altura del arco como regla de lectura.
 
@@ -65,10 +65,12 @@ En [Cb13](lamina522.md), tres figuras llevan el mismo código y solo una recibe 
 
 ## Reproducción
 
-Desde la raíz de la versión que contiene esta ficha ejecutar
+Se necesita el archivo externo [tablets.json de Jonas Gregorio de Souza](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json) de la revisión `f7f6e80`, el mismo utilizado en [los controles anteriores](README.md#reproducir-los-diez-controles). Guardarlo como `cotejo/tablets.json` si aún no está presente. La comparación de la copia de trabajo con esa revisión dio contenido idéntico tras normalizar los saltos de línea y omitir el espacio final. [base.js](base.js) comprueba la huella SHA-256 del texto normalizado y detiene la ejecución ante discrepancias.
+
+Desde la raíz de esta revisión de la rama `investigacion/baston-y`, con ese archivo presente, ejecutar
 
 ```sh
 node cotejo/verificar522f.js
 ```
 
-El [verificador](verificar522f.js) comprueba nueve programas, sus resultados en JSON y los controles cruzados, incluida la exclusión del objeto evaluado y de los términos que revelarían la respuesta. Se probó con Node.js 24.14.0 sin red ni bibliotecas externas. Las láminas, los datos de procedencia y los controles en PowerShell se conservan en [B584](lamina522.md), [B585](cotejoCa3.md) y [B588](keiti522.md). Una ejecución no reproduce el juicio paleográfico.
+El [verificador](verificar522f.js) comprueba nueve programas, sus resultados en JSON y los controles cruzados, incluida la exclusión del objeto evaluado y de los términos que revelarían la respuesta. Una vez instalado el archivo, los cálculos funcionan sin red ni bibliotecas externas. Se probaron con Node.js 24.14.0. Las láminas, los datos de procedencia y los controles en PowerShell se conservan en [B584](lamina522.md), [B585](cotejoCa3.md) y [B588](keiti522.md). Una ejecución no reproduce el juicio paleográfico.
