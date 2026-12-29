@@ -1,0 +1,146 @@
+{
+  "hash": "d7f90f96b34a4c10c53195837b3789cba8b41f4ce31ee41c0d530c5dd8760ce0",
+  "todos": {
+    "comun": 96,
+    "sin": 1534,
+    "duda": 5
+  },
+  "legibles": {
+    "comun": 77,
+    "sin": 1292,
+    "duda": 1
+  },
+  "visibles": {
+    "comun": 73,
+    "sin": 1224,
+    "duda": 1
+  },
+  "disputas": [
+    {
+      "id": "I10",
+      "fuente": "CSV",
+      "campo": 114,
+      "derechas": [
+        115
+      ]
+    },
+    {
+      "id": "I8",
+      "fuente": "impreso",
+      "campo": 80,
+      "derechas": [
+        80,
+        81
+      ]
+    },
+    {
+      "id": "I7",
+      "fuente": "impreso",
+      "campo": 112,
+      "derechas": [
+        112,
+        113
+      ]
+    }
+  ],
+  "resumen": [
+    {
+      "id": "I11",
+      "campos": 123,
+      "grupos": 123,
+      "bordes": 122,
+      "comunes": 0
+    },
+    {
+      "id": "I10",
+      "campos": 133,
+      "grupos": 126,
+      "bordes": 125,
+      "comunes": 6
+    },
+    {
+      "id": "I9",
+      "campos": 136,
+      "grupos": 122,
+      "bordes": 121,
+      "comunes": 14
+    },
+    {
+      "id": "I8",
+      "campos": 126,
+      "grupos": 115,
+      "bordes": 114,
+      "comunes": 11
+    },
+    {
+      "id": "I7",
+      "campos": 129,
+      "grupos": 117,
+      "bordes": 116,
+      "comunes": 12
+    },
+    {
+      "id": "I6",
+      "campos": 120,
+      "grupos": 110,
+      "bordes": 109,
+      "comunes": 10
+    },
+    {
+      "id": "I5",
+      "campos": 117,
+      "grupos": 105,
+      "bordes": 104,
+      "comunes": 13
+    },
+    {
+      "id": "I4",
+      "campos": 117,
+      "grupos": 112,
+      "bordes": 111,
+      "comunes": 5
+    },
+    {
+      "id": "I3",
+      "campos": 112,
+      "grupos": 104,
+      "bordes": 103,
+      "comunes": 8
+    },
+    {
+      "id": "I2",
+      "campos": 129,
+      "grupos": 125,
+      "bordes": 124,
+      "comunes": 4
+    },
+    {
+      "id": "I1",
+      "campos": 135,
+      "grupos": 131,
+      "bordes": 130,
+      "comunes": 4
+    },
+    {
+      "id": "I14",
+      "campos": 126,
+      "grupos": 123,
+      "bordes": 122,
+      "comunes": 3
+    },
+    {
+      "id": "I13",
+      "campos": 137,
+      "grupos": 133,
+      "bordes": 132,
+      "comunes": 4
+    },
+    {
+      "id": "I12",
+      "campos": 105,
+      "grupos": 103,
+      "bordes": 102,
+      "comunes": 2
+    }
+  ]
+}
