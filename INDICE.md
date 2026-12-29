@@ -4,6 +4,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [386 y las expresiones de pesca](#386-y-las-expresiones-de-pesca)
 - [710 y 711 en el recitado de Metoro](#710-y-711-en-el-recitado-de-metoro)
 - [010 y las siete entradas de H y P](#010-y-las-siete-entradas-de-h-y-p)
 - [El lugar de 002 y la lectura de 011.010](#el-lugar-de-002-y-la-lectura-de-011010)
@@ -15,6 +16,39 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## 386 y las expresiones de pesca
+
+[Conclusión B524](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/tagata386.md) · [Cómo verificar los resultados](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/tagata386.md#reproducción) · [Versión completa de la investigación](https://github.com/rodrigoioyz/RongoRongo/tree/0387c511f79d6da1c7965c73428105a40f2cfd3d)
+
+| Estudio | Qué aporta |
+|---|---|
+| [B499 · Separar voz y figura](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/plan386.md) | Se reservan los lugares sin la escena de pesca. |
+| [B500 · Inventario crítico](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/catalogo386.md) | Los casos dudosos de Aa6 y Aa8 y la propuesta de recitar. |
+| [B501 · Siete sitios sin los peces de Aa7 y Er9](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/voz386.md) | Qué queda de cinco coincidencias si se retira Aa6. |
+| [B502 · Cuatro intervalos](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/marcos386.md) | Aa8 y Aa6 dan apoyo. Er4 y Aa2 limitan su alcance. |
+| [B503 · El orden de Ev7](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/ev7386.md) | Una mención de *tara* separa *tagata* de 386. |
+| [B504 · Forma y número](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/disposicion386.md) | Qué predicciones quedan después de excluir los pasajes conocidos. |
+| [B505 · Plan para las copias y Bv9](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/contrastes386.md) | Cómo evitar completar un dibujo con el recitado. |
+| [B506 · Peces en textos paralelos](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/copias386.md) | Qué se conserva en las parejas de H y P. |
+| [B507 · 384 en el lugar de 386](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/variantes386.md) | El paralelo Hv6 y Pv7 y el caso más corto con 381. |
+| [B508 · Dos colas y un pez](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/colas386.md) | El alcance de *erua* en Aa6 y los cortes de *tui* en Ab1. |
+| [B509 · El borde de Bv9](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/borde386.md) | El calco y la imagen no confirman dos cuerpos. |
+| [B510 · Pruebas de cantidad](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/planCantidad386.md) | Cómo separar la serie del nombre de la especie. |
+| [B511 · Tres peces, un ave y otro pez](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/manos386.md) | Delimitación de Ca5 por dos figuras de brazos levantados. |
+| [B512 · Distancias entre series](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/distancia386.md) | Ev2 y los falsos emparejamientos de Aa7 y Ab4. |
+| [B513 · Niños y tiburones](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/vecinos386.md) | Qué se cuenta en Ca4 y Ca5 incluso si se deja una laguna. |
+| [B514 · La persona de Br7](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/relevo386.md) | 384 entre las referencias a tierra y sol. El primer 386 de Aa6. |
+| [B515 · La esquina del calco](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/mano386.md) | Sensibilidad de la clasificación de 386 y 746 a un píxel. |
+| [B516 · El pez de Aa3](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/insercion386.md) | Tres referencias a aves dejan una acción junto a 700. |
+| [B517 · Los sufijos de Aa3](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/letras386.md) | Cambian también dos variantes a la izquierda del pez. |
+| [B518 · Acción y objeto](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/alcance386.md) | Diferencia entre las nueve construcciones de *tui* con *ika*. |
+| [B519 · Persona y pez](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/orden386.md) | Dos órdenes posibles en Er9 y Cb11. El sentido histórico de *tangata ika*. |
+| [B520 · Hipótesis de la mano bifurcada](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/planManos386.md) | Prueba de la propuesta de Barthel sin usar la familia de 386. |
+| [B521 · Otras tres figuras de H](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/alternar386.md) | Dónde se repite el cambio de mano y cuánto depende de las copias. |
+| [B522 · Las letras de los vecinos](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/detalle386.md) | Hr6 y Qr6 coinciden en detalle, pero discrepan las ediciones de H. |
+| [B523 · Los cuatro calcos](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/trazos386.md) | Dónde mirar la orientación de las dos personas de Pv7. |
+| [B524 · Balance y reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/cotejo/tagata386.md) | Qué puede leerse con apoyo de la voz de Metoro y qué sigue abierto. |
 
 ## 710 y 711 en el recitado de Metoro
 
@@ -119,7 +153,7 @@
 
 Los enlaces de esta serie apuntan a la [versión de B498](https://github.com/rodrigoioyz/RongoRongo/tree/a5e3c16f03b8904c1a7645d27dc825a758e1689c). Las fichas indican qué resultados proceden de la transcripción, del dibujo o de una fotografía.
 
-- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B498](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
+- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B524](https://github.com/rodrigoioyz/RongoRongo/blob/0387c511f79d6da1c7965c73428105a40f2cfd3d/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
 
 ### Sustituciones y nombres
 
