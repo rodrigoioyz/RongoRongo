@@ -1,6 +1,6 @@
 # B484 · Qué representa 010 y qué enumeran las siete entradas de H y P
 
-29 de diciembre de 2026 · [Portada](../README.md) · [Índice](../INDICE.md) · [Estudio anterior](cierre.md) · [Verificador](verificarSerieHP.js)
+29 de diciembre de 2026 · [Portada](../README.md) · [Índice](../INDICE.md) · [Estudio anterior](cierre.md) · [Verificador](verificarSerieHP.js) · [Estudio siguiente sobre 710 y 711](ika.md)
 
 **La interpretación mejor apoyada es una enumeración relacionada con el mar.** El indicio más concreto es la figura con dos peces de la séptima entrada, que tiene un paralelo con voz en Mamari. La evidencia no permite elegir entre una lista de recursos, capturas, caladeros o nombres que incorporan motivos marinos. Tampoco permite afirmar que las siete entradas sean especies comestibles.
 

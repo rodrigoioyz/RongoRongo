@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -812,6 +812,27 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B484 · Balance de las siete entradas](../cotejo/serieHP.md) | Comparación por posición y verificación de los doce cálculos. |
 
 [Verificar B471–B484](../cotejo/serieHP.md#reproducción)
+
+## Los peces 710 y 711 en la voz de Metoro
+
+| Estudio | Qué aporta |
+|---|---|
+| [B485 · Preguntas y controles](../cotejo/planIka.md) | Distinguir entre vida, captura y presentación del pez. |
+| [B486 · El nombre en los relatos](../cotejo/lenguaIka.md) | La palabra *ika* antes de pescar y al transportar la captura. |
+| [B487 · Sustituciones](../cotejo/paresIka.md) | Cuatro pares con el mismo vecino a cada lado. Un paralelo conserva trece componentes posteriores. |
+| [B488 · El pez en posición inferior](../cotejo/formasIka.md) | Cómo se corresponden 710t y 711 en H, P y Q. |
+| [B489 · El recitado fuera de los casos iniciales](../cotejo/vozIka.md) | Nueve coincidencias de *ika* entre 17 grupos con 711 y el control por desplazamiento. |
+| [B490 · La excepción de Aa8](../cotejo/aa8Ika.md) | Alternancia de edición 700/710 y posible mención de atún. |
+| [B491 · La nota de Barthel y los dibujos de Davletshin](../cotejo/catalogoIka.md) | Dos números para el diseño de pez en un sedal. |
+| [B492 · Cuando Metoro dice reva](../cotejo/revaIka.md) | Cinco segmentos con *reva* e *ika* y las otras figuras próximas. |
+| [B493 · La serie de peces en Q y H](../cotejo/alternanciaIka.md) | Cuatro 710f frente a cuatro 700f con los mismos signos entre ellos. |
+| [B494 · El final de Er6](../cotejo/bordesIka.md) | La expresión de suspensión queda frente al signo incierto bajo una alineación uno a uno. |
+| [B495 · Tui ika entre dos 005](../cotejo/doblesIka.md) | La pareja de peces de Er5 se transcribe 700 – 700. |
+| [B496 · Una persona y dos peces](../cotejo/numeroIka.md) | La repetición de Er9 permite comparar 386 antes de 700, 710 y 711. |
+| [B497 · El trazo en Tahua](../cotejo/calcoIka.md) | Coordenadas para comparar ambos grupos en el calco y la fotografía histórica. |
+| [B498 · Balance de 710 y 711](../cotejo/ika.md) | Qué relación guardan con *ika* y cómo reproducir los nueve cálculos. |
+
+[Verificar B485–B498](../cotejo/ika.md#reproducción)
 
 ## Comprobación y evidencia pendiente
 
