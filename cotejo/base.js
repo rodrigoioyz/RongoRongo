@@ -2,6 +2,9 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
 const base=process.argv[2]&&!process.argv[2].startsWith('--')?process.argv[2]:__dirname
 const sumas={
+ 'I.csv':'b8d0db836598ac6709f2c39ce4e5a7c59ad5f4da12ee099c5b6507b4b6550e0d',
+ 'staff_stretches.csv':'de6a40c812fa054c90fa48d92a1ba349fa65806fe10cf5e7f75b0fe0a6f4f108',
+ 'staff_triads.csv':'ad80a7e33515a66372cd41b173b72c7de285ad176e424c4aeeb398a0428e5f76',
  'allograph_pairs.csv':'4924ad5b4b40a2ef4df6ebf66c2bb479da667fb2a44b23294b0d04515485b2d6',
  'Ev.json':'abd487ebe15fc26fa0f9ec59d2c1ce04f301a36e7377642b90940b71b9783ecc',
  'list_entries.csv':'173a71592d75e68ddd990b469a2470100d736ea3e070d5b33641b2fd89a49956',
