@@ -1,94 +1,24 @@
 # Rongorongo · Estructura, recitación y lectura
 
-**Investigación en curso · Corte documental del 24 de diciembre de 2026**
+[Contexto](#contexto) · [Índice de investigaciones](INDICE.md) · [Fuentes](docs/BIBLIOGRAFIA.md#referencias) · [Cómo verificar los resultados](#uso-del-repositorio)
 
-[Contexto histórico e índice del capítulo](#contexto) · [Guía de investigaciones](#catorce-puntos-de-entrada) · [Bibliografía](docs/BIBLIOGRAFIA.md#referencias)
+Estudiamos las inscripciones de Rapa Nui comparando el trazo de cada figura, los pasajes repetidos y las palabras que Metoro recitó ante cuatro tablillas. Los números como `001` y `011` identifican formas en un catálogo. **La escritura sigue sin descifrarse.**
 
-[¿001 se leía *te henua*? · B419–B432](cotejo/henua.md) · 29 de diciembre de 2026 · [Contraste entre tablillas](cotejo/referencias.md) · [001, 013, 110 y 200](cotejo/serieNueva.md)
+## Estado de la investigación
 
-[Cotejo de las 29 secciones de rochal · B407–B418](cotejo/README.md) · 29 de diciembre de 2026 · [Los seis 013 del Bastón](cotejo/baston.md) · [V13 en Ev6](cotejo/ev6.md) · [200 y la voz de Metoro](cotejo/posicion.md)
+**29 de diciembre de 2026 · [B445 · ¿Qué cambia entre 001 y 011?](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/cotejo/once.md)**
 
-[Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B432](baston/README.md) · 29 de diciembre de 2026 · [Fotografías públicas](baston/fotosIT.md) · [Relieve de I3](baston/relieveIT.md) · [Cotejo de Tahua y Keiti](baston/fotos298.md)
+En un pasaje de las dos tablillas de San Petersburgo, una barra lisa ocupa el lugar de una rayada. En otra pieza, Aruku Kurenga, la expresión *ki te henua* puede acompañar a las dos formas bajo una alineación que depende de otras palabras. No se ha demostrado que las rayas añadan un significado fijo ni que *henua* fuera la lectura de ambos signos.
 
-[013, 110 y 200 en los calcos, Tahua y el reverso de G](baston/README.md#013-110-y-200-en-los-calcos-tahua-y-el-reverso-de-g) · [Los diez controles gráficos](baston/controlesHQ.md) · [Qué cambia al corregir G](baston/capaG.md) · [El recitado de Keiti](baston/vozCuerpo.md) · [La variante de Tahua y el caso de Berlín](baston/otraMano.md)
-
-[Qué distingue a 013, 027, 110 y 200](baston/README.md#qué-distingue-a-013-027-110-y-200) · [Los ocho vecinos de 013 y 110y](baston/tramosFinales.md) · [027 y el recitado de Metoro](baston/formulasFinales.md) · [Nombres y atributos en rapanui](baston/hagaHistorica.md)
-
-[Título o rango de 090 y función de 13 y V13 entre repeticiones](baston/README.md#títulos-y-repeticiones) · [Dos posiciones de 021](baston/rango021.md) · [Límites de las entradas de P y Q](baston/bordes13.md) · [Las dos continuaciones en Keiti](baston/rangoVoz.md)
-
-[Qué cambia al añadir 021 a 090 y qué distingue 13 de V13](baston/README.md#el-alcance-de-021-y-las-dos-grafías-de-13) · [El desfase del visor](baston/cortesVisor.md) · [Los dos pasajes de Sb7](baston/sustituir021.md) · [El vocabulario de Metoro](baston/palabras13.md) · [Las repeticiones](baston/repeticiones13.md)
-
-[013, 001V y 087 ante la filiación materna y paterna](baston/README.md#los-tres-centros-y-la-filiación) · [El contraste de I3](baston/dosProgenitores.md) · [Henua en Keiti y los recitados](baston/margenHenua.md) · [Qué queda al retirar los tres pares](baston/reglaCompleta.md)
-
-[Referentes y parentesco · 021, 087, 088 y 078](baston/README.md#referentes-y-parentesco-en-el-bastón) · [Los tres finales compartidos](baston/extremos090.md) · [Dos fotos de detalle de Keiti](baston/detalle088.md) · [Posesión en rapanui](baston/reciprocos.md)
-
-[El círculo 021 y la posición de 087](baston/README.md#el-círculo-021-y-la-posición-de-087) · [Control de las dos secciones](baston/seccion087.md) · [Longitud tras barra](baston/barrasPares.md) · [Corrección de Tahua](baston/tahuaDosCodigos.md)
-
-[Qué veía y qué decía Metoro · 090, 090f y 092](baston/README.md#qué-veía-y-qué-decía-metoro) · [El recitado de Keiti](baston/sentidoKeiti.md) · [La escritura sin el recitado](baston/ordenEscrito.md) · [021:090.076 en el Bastón](baston/vecino087.md)
-
-[Hakaua, makere y las variantes de 090](baston/README.md#hakaua-makere-y-las-variantes-de-090) · [Cuatro repeticiones en Keiti](baston/copiasEv7.md) · [Fotografía y calcos](baston/cotejoFlancos.md) · [El control de Br2](baston/controlBr2.md)
-
-[090 y la voz de Metoro](baston/README.md#090-y-la-voz-de-metoro) · [Los cinco lugares de hakaua](baston/dosHakaua.md) · [Hanau y ariki](baston/separarHanau.md) · [Las dos oportunidades de comprobar 076](baston/oportunidad076.md)
-
-[¿Y y Z designan al mismo individuo? ¿Dónde se expresa el nacimiento?](baston/README.md#identidad-y-nacimiento) · [Relatos rapanui](baston/dosRelatos.md) · [Aves, pez y sol en I12](baston/avesYSol.md) · [Cotejo de las uniones](baston/cortesIdentidad.md)
-
-[Verbo, nacido y nombre propio en el Bastón](baston/README.md#verbo-nacido-y-nombre-propio) · [Orden en rapanui antiguo](baston/ordenIntransitivo.md) · [071 solo, en Y y en Z](baston/tresPuestos.md) · [Revisión de Aa2](baston/anclasAa2.md)
-
-[Gramática del Bastón y duplicaciones](baston/README.md#gramática-nacimiento-y-duplicación) · [Nacimientos en rapanui](baston/dosNacidos.md) · [Marquesano y māori](baston/comparacionPolinesica.md) · [076 entre dos barras](baston/entreBarras.md) · [Gv7 en la foto](baston/fotoGv7.md) y [prueba fuera de G](baston/transferirGv7.md)
-
-[Entradas cortas y barras del Bastón](baston/README.md#entradas-cortas-y-barras-del-bastón) · [Reconstrucción de los 499 límites](baston/fronteras513.md) · [El control por fórmula](baston/mismoInicio.md) · [Fotografía de I5 y relieves de I3](baston/cortasI3I5.md)
-
-[¿Qué hacen las parejas de 048 y 280?](baston/README.md#qué-hacen-las-parejas-de-048-y-280) · [El final variable de I4 e I7](baston/puestoZ.md) · [El papel de 076](baston/basePares.md) · [El par en P y Q](baston/anclasPr11.md) · [Keiti y Viena](baston/ev4Viena.md)
-
-[Barras y estrofas del Bastón](baston/README.md#qué-se-conserva-al-cambiar-de-fuente) · [Glosas de la hoja atribuida a Tomenika](baston/tomenika.md) · [Los cinco lugares compartidos de 430, 076 y 006](baston/controles006.md) · [Parejas de 048 y 280](baston/doble048.md)
-
-[¿Qué se puede leer sin Metoro?](baston/README.md#lecturas-sin-depender-de-metoro) · [070, 430 y 048 en las siete entradas de H y P](baston/listaHP.md) · [Calcos cotejados](baston/calcosHPV.md) · [Los pulpos de Papa Vaka](baston/motivosExternos.md)
-
-[Tres preguntas sobre 076, 016/017 y 430/048](baston/README.md#tres-preguntas-sobre-el-bastón-y-las-demás-tablillas) · [Competencia entre lecturas](baston/competencia.md) · [El límite de la fotografía y el relieve de Cb1](baston/fotoCb1.md)
-
-¿Hasta dónde se puede anticipar lo que contiene una inscripción sin conocer de antemano su recitado? Este proyecto compara inscripciones de Rapa Nui, transcripciones numéricas, paralelos entre tablillas y las recitaciones atribuidas a Metoro.
-
-**Resultado central.** En [R004](iteraciones/hitos.md#r004) se identificó el recitado entre alternativas en 81 de 83 líneas. El modelo de [R210](mamari/sensibilidadMetoro.md) obtuvo 78 en D1 y 77 en D2. Al intentar producir siete segmentos completos sin recibir las alternativas, se obtuvieron 0 coincidencias exactas en 172 ventanas. Los resultados documentan una relación entre el texto y la recitación. Sigue pendiente demostrar una traducción independiente.
-
-| Para consultar | Contenido |
+| Para explorar | Empezar aquí |
 |---|---|
-| [Qué recitó Metoro en cada línea](mamari/vozYSignos.md) · [Dos y tres en 81 líneas](mamari/numerales.md) | R204–R206 · Las cantidades se corresponden con repeticiones en Mamari. El resultado externo depende del margen. El vínculo entre 400 y el vuelo se restringe a una serie. |
-| [Pares de 022](serie022/pares022.md) · [Límites sin usar la voz](serie022/limites022.md) | R207–R208 · Dos casos de *hokohuki erua* cerca de pares simples. Tahua y P conservan los mismos extremos al ocultar 554 y 553. |
-| [Variantes de 551 y tablas de Barthel](serie022/variantes551.md) | R209 · P y Q conservan los vecinos de 551d en dos posiciones. La coincidencia se pierde al exigir la misma variante de 015. |
-| [Metoro y 800 simulaciones](mamari/sensibilidadMetoro.md) · [Calibración](mamari/calibracionMetoro.md) · [Numerales](mamari/diferenciaNumerales.md) | R210–R212 · Qué depende de la alineación, del umbral y de contar *rua* por separado. |
-| [Doce listas y 022](serie022/listasExactas.md) | R213 · El mejor control cambia al separar 008 y 081. Los diez nombres de taros no identifican la serie. |
-| [Guy y Keiti](mamari/keitiGuy.md) · [Traslado de Ev1 a Ev2](mamari/controlesKeiti.md) · [Registro de Jaussen](mamari/registroJaussen.md) · [Vecinos por período](mamari/vecinosPorPeriodo.md) | R214–R218 · Qué parte del traslado se puede localizar y qué limita el análisis de la voz conservada. |
-| [Las plantas de H](serie022/plantasH.md) · [El numeral común](serie022/formulaTaros.md) | R219–R220 · Hv11 y Hr5–6 son pasajes distintos. Una palabra común a los diez nombres de taro deja intacta la correlación. |
-| [Sensibilidad en Tahua y Aruku-Kurenga](mamari/sensibilidadRegistro.md) · [Empates](mamari/empatesRegistro.md) | R221–R222 · Se comparan las dos formas de separar las tablillas y se comprueban 96 tasas de detección. |
-| [Inventario de signos](inventario/cotejo.md) · [Contextos entre piezas](inventario/transferencia.md) | R223–R227 · Se corrige la cobertura de los paralelos y se localizan cuatro parejas recurrentes entre ediciones. Compartir postura o terminación no predice en general los vecinos. |
-| [Predicciones en H, P y Q](inventario/prueba430.md) · [Cuatro signos en fotografías de Tahua](inventario/formas430.md) · [Otros pasajes](inventario/contrastes430.md) | R228–R233 · P registra 420. En Q falta el centro alineado. No se confirmó una tercera sustitución. Tahua y R conservan juntos 630 y 631. |
-| [Qué recitó Metoro en Keiti](inventario/keiti430.md) | R234–R235 · Las siete repeticiones completas de *hokohuki* y *kiore* coinciden localmente con una fórmula gráfica. Fallan los dos pronósticos de Er1. |
-| [Réplica de la prueba de Keiti](inventario/revisionKeiti.md) | R236 · Diez marcos con doble *hokohuki*, siete con doble *kiore* y seis con el mismo par gráfico exacto. |
-| [El lugar de Rongo en Mamari](mamari/rongoCa8.md) · [Plan previo](mamari/planRongoCa8.md) | R237–R239 · El orden rapanui permite proponer Rongo sin ver el 003. La predicción del nombre falla fuera de la isla. |
-| [Las dos últimas lunas de Ca8](mamari/ordenFinalCa8.md) | R240 · El programa escolar de 2012 conserva el par de nombres con Rongo y ofrece un orden final distinto. |
-| [El ave y las cinco lunas de Ca8](mamari/ave600.md) · [Predicciones](mamari/contraste600.md) · [Paralelo y fotografías](mamari/tramos600.md) | R241–R247 · El límite se reconoce sin 600. El cómputo de cinco es viable. Para contar una sexta noche hay que ceder un puesto en otro tramo. |
-| [Mauri Nui y Mutu en las fuentes](mamari/fechas1886.md) · [Escuelas](mamari/intervalosEscolares.md) · [Gran Washington](mamari/pasajeSa6.md) | R248–R251 · Thomson sitúa los nombres a cinco y tres días de la luna nueva. Ninguna de estas fuentes identifica un arco en C. |
-| [Las cuatro posiciones propuestas](mamari/posicionesNoches.md) · [Desde Motohi](mamari/desdeMotohi.md) · [Ahu Ra’ai](mamari/panelRaai.md) · [El tramo VI](mamari/terceroVI.md) · [Las fases de 1886](mamari/fasesDe1886.md) | R252–R258 · Colocar los nombres en los arcos segundo y cuarto admite dos inicios locales. El segundo exige cambiar la cuenta anterior para conservar los intervalos. |
-| [La serie de 022](serie022/README.md) · [Comparación de los dibujos](serie022/formas.md) · [Metoro y Mamari](serie022/voz022.md) | R198–R203 · Tahua y P coinciden en los últimos cinco intervalos. Las diez marcas de Aa1 superan las siete menciones de *tapamea*. Se contrastó la hipótesis de ocho nombres con 94 tablas distintas del corpus rapanui. |
-| [Mamari, las 28 líneas](mamari/README.md#mamari-línea-por-línea) · [Ca1–Ca14](mamari/lecturaCa.md) · [Cb1–Cb14](mamari/lecturaCb.md) | R192–R197 · Dos transcripciones, 802 segmentos de Metoro y 140 glosas en español. Cada línea distingue lo que se reconoce, lo que se infiere y lo que sigue abierto. |
-| [Las seis vueltas de Ca10 a Ca12](mamari/serieMoko.md) | R194 · En esta serie 400 y 430 coinciden con dos maneras de describir el ave. El contraste no se sostiene como regla general. |
-| [Las dos menciones de *nuku ragi* en Tahua](mamari/nukuRagi.md) | R188–R191 · Al ordenar solo las menciones de *ragi*, los dos 599 de Ab7 quedan frente a las dos expresiones completas. La relación pierde fuerza fuera de esa línea. |
-| [El 683 de Santiago y el giro de San Petersburgo](mamari/paraleloHv8.md) | R183–R187 · Dos límites ubican el pasaje en H y P. El número de componentes al final de Pv9 cambia las alternativas para el centro. |
-| [Los cuatro 290 y el quinto dudoso](mamari/figuras290.md) | R174–R180 · El interior de Ca14 conserva la correspondencia. En Ca1 el pez y el ave enmarcan el 290. En Ab6 el orden favorece a 280. |
-| [El ave de dos cabezas de Ca14](mamari/ave683.md) | R181–R182 · La expresión de Metoro tiene paralelos en Tahua y Échancrée. La posición de 095f continúa abierta. |
-| [Once grupos al final de Mamari, Ca14](mamari/huri002.md) | R170–R173 · Al ocultar cinco signos 290, los otros cuatro puntos de referencia sitúan las cinco menciones de *honu*. La correspondencia pierde fuerza fuera de Ca14. |
-| [Qué sigue a Hua en Ca7](mamari/relieve059.md) | R165–R169 · Relieve 3D, fotografía de Tahua y contraste de *Atua* y *Hotu* fuera del calendario. |
-| [Qué aporta cada componente de la posible noche Hua](mamari/tresHua.md) | R159–R164 · Fotos de C, G y H y [prueba con 44 calendarios externos](mamari/nocheHua.md). Entre Maharu y Atua, 14 de 15 listas con un hueco dan un cognado de Hua. |
-| [Qué falta para descifrar el rongorongo](docs/METAANALISIS.md) | R157 · Qué puede predecirse fuera de Mamari y [R158 · qué habría que comprobar en Santiago](docs/contrasteHua.md) |
-| [Mamari glifo por glifo](mamari/README.md) | Línea Ca7 completa, 43 componentes y [contraste en otras tres tablillas](mamari/especificidad.md) |
-| [Tesis de trabajo](docs/TESIS.md) | Pregunta, hipótesis, método, resultados, objeciones y criterios de validación |
-| [Referencias en APA 7](docs/BIBLIOGRAFIA.md) | 84 referencias, fuentes por informe y procedencia de los datos |
-| [V1–V90](iteraciones/historico.md) | Avances por versión, correcciones y límites de la reconstrucción |
-| [Bitácora posterior](iteraciones/README.md) | 258 hitos con evidencia y decisiones |
-| [Experimentos](experimentos/README.md) | 25 programas de Node.js y sus 25 informes HTML |
-| [Correcciones y próximos contrastes](docs/CONTINUIDAD.md) | Qué se corrigió, qué falta y qué pruebas evitar repetir |
-| [Registro de datos](datos/iteraciones.json) · [Inventario](datos/inventario.json) | Historial estructurado y 684 referencias de archivo |
-| [Plantilla de iteración](iteraciones/plantilla.md) | Cómo registrar una prueba nueva o una corrección |
+| El dibujo y la voz de Metoro | [Veinte barras en los calcos](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/cotejo/trazosOnce.md) · [Bv6 paso a paso](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/cotejo/ordenBv6.md) · [Prueba de vocabulario](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/cotejo/vocabularioOnce.md) |
+| El Bastón de Santiago y la tablilla de Honolulu | [Registro B01–B445](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/README.md) · [El signo 076](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/funcion076B.md) · [021 y 090](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/rango021.md) |
+| Nombres, atributos y repeticiones | [013, 027, 110 y 200](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/README.md#qué-distingue-a-013-027-110-y-200) · [13 y V13](https://github.com/rodrigoioyz/RongoRongo/blob/25276e0237b2e3bb5713f8aa1abfa7726eee1d20/baston/README.md#títulos-y-repeticiones) |
+| Mamari y otras tablillas | [Las 28 líneas de Mamari](mamari/README.md#mamari-línea-por-línea) · [Serie 022](serie022/README.md) · [Inventario de signos](inventario/cotejo.md) |
+| Historia del proyecto | [Catorce puntos de entrada](#catorce-puntos-de-entrada) · [Bitácora](iteraciones/README.md) · [Correcciones](docs/CONTINUIDAD.md) |
+
+Los informes B y sus programas se enlazan a la [versión de investigación del 29 de diciembre](https://github.com/rodrigoioyz/RongoRongo/tree/25276e0237b2e3bb5713f8aa1abfa7726eee1d20). El [índice temático](INDICE.md) reúne las series anteriores y los controles que conviene consultar antes de ensayar otra lectura.
 
 ## Contexto
 
@@ -219,23 +149,22 @@ En la cara b de una misma tablilla cambia el perfil del ave. También se inviert
 
 ## Catorce puntos de entrada
 
-- [R147–R156 · Mamari en fotografía y relieve](mamari/inicioAve.md) · [JPEG completo](mamari/fuenteCb.md) · [Dos líneas reconstruidas](mamari/lineasCb.md) · [Viena](mamari/vienaNb5.md) · [Prueba en Ca8](mamari/bloqueCa8.md).
-- [R136–R146 · Qué cambia entre 011 y 050](mamari/marcos011050.md) · [Tasas por aparición](mamari/tasas011050.md) · [Las aves de Cb10 y Cb12](mamari/ave040050.md) · [050 sin sufijos](mamari/formasAC.md).
-- [R124–R135 · Las cuatro aves de Br2](mamari/fotoBr2.md). [Fotografía de Tahua](mamari/fotoTahua.md) · [El pasaje de Aa8](mamari/partesAa8.md) · [011 y henua sin Tahua](mamari/fueraTahua.md) · [Control de la frase](mamari/kiTeHenua.md).
-- [R112–R123 · ¿Está escrito el vuelo?](mamari/vuelo600.md) [Br2](mamari/marcoBr2.md) alterna cuatro menciones de ave. [Bv10](mamari/anclasBv10.md) permite ubicar una frase. En [cinco líneas](mamari/lineasVuelo.md) hay 600 y *manu* sin *rere*.
-- [R101–R111 · El ariki, el alimento y el ave](mamari/cuatroTablillas.md). Cuatro reconstrucciones en G, K, H y R. [La búsqueda conjunta](mamari/conjuntoFormula.md) recupera las dos grafías entre más de seis mil cadenas. [El verbo alimentar](mamari/verboFormula.md) sigue abierto.
-- [R089–R100 · Qué aportan 004 y 064](mamari/doble004.md). En [dos pasajes de siete posiciones](mamari/orden059.md) el primer 004 coincide con *ihe*. En el extremo con *toga* cambia la figura. La lectura del doble 004 falla en las tres líneas de control.
-- [R078–R088 · Las tres menciones de aves en Mamari](mamari/alternanciaCb4.md). Dos intervalos de Cb4 coinciden con *kua tu*. El [contraste con Cb2](mamari/contrasteCb2.md) limita esa lectura y la [prueba fuera de Mamari](mamari/prediceToga.md) distingue 064h del compuesto 004.064.
-- [R068–R077 · Las figuras de la serie de 144](mamari/paralelo464.md). H y P conservan trece vecinos de 309a y 464c en las dos matrices. Un [contraste con la voz de Metoro](mamari/posicion084.md) descarta una lectura propuesta a partir de la proximidad.
-- [R061–R067 · Reconstrucción en H, P y Q](mamari/restitucion.md). Tres versiones conservan 592 aunque la figura anterior cambia. [Aruku-Kurenga](mamari/final300.md) contradice una predicción sobre la curva final. [Guía para comprobarlo en la fotografía](mamari/fotoB.md).
-- [R056–R060 · La excepción en el canto](mamari/canto.md). Con los ocho cierres, la orientación de los peces identifica un cambio entre dos fórmulas de Ca7. Un pez del canto rompe el patrón.
-- [R047–R055 · La luna llena en Mamari](mamari/README.md). La lectura propuesta sitúa tres fórmulas entre series de noches. El contraste fuera de Mamari favorece tres asociaciones con la voz de Metoro. El signo 078 queda abierto.
-- [R010 · El Bastón de Santiago](iteraciones/hitos.md#r010). Una condición concreta permite anticipar 076 en 67 de 67 casos legibles de la concordancia.
-- [R019–R023 · Cuatro entradas de H y P](iteraciones/hitos.md#r019). Las repeticiones permiten emparejar los bloques. Sigue abierta la identidad de sus referentes.
-- [R043–R046 · Rei, viento y cierres](iteraciones/hitos.md#r043). Los casos positivos, los ceros compartidos y el margen entre segmentos cambian la interpretación.
+La [guía comentada](INDICE.md#catorce-puntos-de-entrada) incluye las pruebas que dieron origen a cada pregunta, las correcciones y los enlaces a las imágenes.
+
+| R078–R156 | R010–R077 |
+|---|---|
+| [R147–R156 · Mamari en fotografía y relieve](mamari/inicioAve.md) | [R068–R077 · Las figuras de la serie de 144](mamari/paralelo464.md) |
+| [R136–R146 · Qué cambia entre 011 y 050](mamari/marcos011050.md) | [R061–R067 · Reconstrucción en H, P y Q](mamari/restitucion.md) |
+| [R124–R135 · Las cuatro aves de Br2](mamari/fotoBr2.md) | [R056–R060 · La excepción en el canto](mamari/canto.md) |
+| [R112–R123 · ¿Está escrito el vuelo?](mamari/vuelo600.md) | [R047–R055 · La luna llena en Mamari](mamari/README.md) |
+| [R101–R111 · El ariki, el alimento y el ave](mamari/cuatroTablillas.md) | [R010 · El Bastón de Santiago](iteraciones/hitos.md#r010) |
+| [R089–R100 · Qué aportan 004 y 064](mamari/doble004.md) | [R019–R023 · Cuatro entradas de H y P](iteraciones/hitos.md#r019) |
+| [R078–R088 · Las tres menciones de aves en Mamari](mamari/alternanciaCb4.md) | [R043–R046 · Rei, viento y cierres](iteraciones/hitos.md#r043) |
 
 ## Uso del repositorio
 
-Para consultar los resultados basta con seguir los enlaces de Markdown. Para abrir los HTML interactivos, descargar el repositorio y abrir los archivos de `informes/` en un navegador. Ejecutar `node verificar.js` desde la raíz para revisar las referencias y los archivos incluidos.
+Para reproducir las pruebas B, usar la versión enlazada en cada informe y seguir sus instrucciones de datos y ejecución. Para abrir los HTML interactivos, descargar el repositorio y abrir los archivos de `informes/` en un navegador. Ejecutar `node verificar.js` desde la raíz para revisar las referencias y los archivos incluidos.
 
 Este repositorio es una reconstrucción documental asistida por IA. Los commits de importación agrupan trabajo anterior. Las fechas de la bitácora corresponden al registro de investigación. El inventario distingue los archivos incluidos de los citados. Se incluyen reproducciones fotográficas con sus fuentes y condiciones de uso. Se mantienen fuera del repositorio las conversaciones privadas y los paquetes históricos sin revisar. El contenido permanece sujeto a revisión académica y al cotejo con las fuentes y el conocimiento de la comunidad rapanui.
+
+[Volver al inicio](#estado-de-la-investigación) · [Índice temático](INDICE.md)
