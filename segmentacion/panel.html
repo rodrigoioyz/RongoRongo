@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registro de trazos · Bastón de Santiago</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.5 system-ui,sans-serif;background:#f6f4ee;color:#173d41;margin:0}
+main{margin:auto;padding:22px 18px;max-width:740px}h1{font:600 2.2rem/1.12 Georgia,serif;margin:6px 0 14px}
+small,label,footer{font-size:.86rem}strong{color:#133037}label{display:block;margin:1em 0}
+button,select,input{font:inherit;max-width:100%}button,select{border-radius:.45em;padding:.5em .9em;border:1px solid #9ab3ae;background:white;color:#193f40;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}.primary{background:#175953;color:white}.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:9px 0}
+canvas{width:min(100%,405px);height:auto;display:block;margin:12px auto;cursor:crosshair;image-rendering:pixelated;touch-action:manipulation}
+#estado{color:#713613;font-weight:600}progress{accent-color:#145a51;width:100%}footer{margin-top:22px;border-top:1px solid #abbbb2;padding-top:10px}
+</style>
+<main>
+<small>RAPA NUI &nbsp; / &nbsp; REGISTRO INDIVIDUAL</small>
+<h1>¿Dónde ves una raya vertical?</h1>
+<section id="inicio">
+<p>Examina cada fragmento por separado. Busca líneas verticales que parezcan trazos independientes. Si una raya podría ser parte de una figura, marca la duda. Los fragmentos en blanco también cuentan.</p>
+<label>Turno asignado <select id="turno"><option>A</option><option>B</option></select></label>
+<label>Calco original Barthel_I.png <input id="fuente" type="file" accept="image/png"></label>
+<label>Registro propio para continuar, opcional <input id="previo" type="file" accept=".json"></label>
+<button class="primary" id="comenzar">Comenzar</button>
+</section>
+<section id="visor" hidden>
+<div id="cuenta"></div><progress id="progreso" max="882"></progress>
+<canvas id="fragmento" width="405" height="369" aria-label="Fragmento ampliado del calco"></canvas>
+<div class="bar"><select id="tipo" aria-label="Tipo de trazo"><option value="clara">Raya clara</option><option value="dudosa">Raya dudosa</option></select>
+<button id="limpiar">Limpiar fragmento</button></div>
+<p id="leyenda"></p>
+<p>Toca el eje de cada raya. Tocar la misma columna con la misma opción elimina la marca. Si una figura queda cortada y no puedes juzgar, usa «No evaluable».</p>
+<div class="bar"><button id="atras">Anterior</button><button class="primary" id="guardar">Confirmar marcas</button><button id="nada">Sin raya</button><button id="duda">No evaluable</button></div>
+<div class="bar"><button id="pendiente">Ir al pendiente</button><button id="exportar">Descargar registro</button></div>
+<small>Solo se exportan fragmentos confirmados. Descarga una copia antes de cerrar la página o hacer una pausa.</small>
+</section>
+<p id="estado" role="status"></p>
+<footer>Calco de T. S. Barthel, 1958. Archivo de Wikimedia Commons, Barthel_I.png. Se procesa en tu dispositivo y no se envía a ningún servidor.</footer>
+</main>
+<script id="protocolo">
+'use strict'
+const sha='e5d118765309d84c2b35b69d0cc93fa35bc8ce88b41770db6199ce2968d9c90a'
+function ventanas(turno){
+ if(!['A','B'].includes(turno))throw Error('Turno no válido')
+ let s=turno==='A'?628:629
+ const centros=[23,68,113,157,201,245,289,333,377,421,466,509,553,597]
+ const orden=centros.flatMap((y,i)=>Array.from({length:63},(_,j)=>({id:'I'+(i+1),x:j*45,y:Math.min(y-20,617-41)})))
+ for(let i=orden.length-1;i>0;i--){
+  s^=s<<13;s^=s>>>17;s^=s<<5
+  const j=Math.floor((s>>>0)*(i+1)/4294967296)
+  const swap=orden[i];orden[i]=orden[j];orden[j]=swap
+ }
+ return orden
+}
+function validar(r,turno,completo=false){
+ const ok=v=>{if(!v)throw Error('Registro incompatible, incompleto o de otro turno')}
+ ok(r&&r.turno===turno&&r.version===1&&r.sha===sha&&Array.isArray(r.filas)&&r.filas.length===882)
+ for(const f of r.filas){
+  if(f===null){ok(!completo);continue}
+  ok(Array.isArray(f)||f==='incierto')
+  if(Array.isArray(f)){
+   const xs=new Set()
+   for(const m of f){
+    ok(Number.isInteger(m.x)&&m.x>=0&&m.x<45&&!xs.has(m.x)&&['clara','dudosa'].includes(m.tipo))
+    xs.add(m.x)
+   }
+  }
+ }
+ return r
+}
+</script>
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+const c=el('fragmento'),ctx=c.getContext('2d')
+let r,orden,im,i=0,marcas=[],edicion=false
+el('comenzar').onclick=async()=>{
+ try{
+  const f=el('fuente').files[0],t=el('turno').value,p=el('previo').files[0]
+  if(!f)throw Error('Selecciona el PNG original.')
+  const hash=await crypto.subtle.digest('SHA-256',await f.arrayBuffer())
+  if(Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('')!==sha)throw Error('El PNG no coincide con el original.')
+  im=await createImageBitmap(f)
+  orden=ventanas(t)
+  r=p?validar(JSON.parse(await p.text()),t):{turno:t,version:1,sha,filas:Array(882).fill(null)}
+  el('inicio').hidden=true;el('visor').hidden=false
+  ir(Math.max(0,r.filas.indexOf(null)))
+ }catch(e){el('estado').textContent=e.message}
+}
+function pintar(){
+ const v=orden[i]
+ ctx.imageSmoothingEnabled=false;ctx.fillStyle='#fff';ctx.fillRect(0,0,405,369)
+ ctx.drawImage(im,v.x,v.y,45,41,0,0,405,369)
+ for(const m of marcas){
+  ctx.fillStyle=m.tipo==='clara'?'#086c68':'#c34713'
+  for(const y of [0,354])ctx.fillRect(m.x*9,y,9,15)
+ }
+ el('leyenda').textContent=marcas.length?marcas.map(m=>'Columna '+(m.x+1)+' · '+m.tipo).join(' / '):'Sin marcas seleccionadas'
+ el('guardar').disabled=!marcas.length
+ el('exportar').disabled=edicion
+ el('estado').textContent=edicion?'Selección sin confirmar.':r.filas[i]==='incierto'?'Registrado como no evaluable.':r.filas[i]===null?'Pendiente de revisión.':'Respuesta guardada en esta sesión.'
+}
+function ir(n){
+ i=n;edicion=false
+ const f=r.filas[i],total=r.filas.filter(x=>x!==null).length
+ marcas=Array.isArray(f)?f.slice():[]
+ el('cuenta').textContent='Turno '+r.turno+' · Fragmento '+(i+1)+' de 882 · '+total+' confirmados'
+ el('progreso').value=total;el('atras').disabled=!i
+ pintar()
+ if(total===882)el('estado').textContent='Registro completo. Descarga tu archivo.'
+}
+c.onclick=e=>{
+ const b=c.getBoundingClientRect(),x=Math.min(44,Math.max(0,Math.floor(45*(e.clientX-b.left)/b.width))),tipo=el('tipo').value
+ const a=marcas.find(m=>m.x===x)
+ marcas=marcas.filter(m=>m.x!==x)
+ if(a?.tipo!==tipo)marcas.push({x,tipo})
+ edicion=true;pintar()
+}
+function registrar(f){
+ if(!Array.isArray(f)||!f.length)if(marcas.length&&!confirm('¿Reemplazar las marcas de este fragmento?'))return
+ r.filas[i]=f
+ const prox=r.filas.indexOf(null)
+ ir(prox<0?i:i===881?prox:i+1)
+}
+el('limpiar').onclick=()=>{marcas=[];edicion=true;pintar()}
+el('guardar').onclick=()=>registrar(marcas.slice())
+el('nada').onclick=()=>registrar([])
+el('duda').onclick=()=>registrar('incierto')
+function salir(){return !edicion||confirm('¿Descartar la selección sin confirmar?')}
+el('atras').onclick=()=>{if(i&&salir())ir(i-1)}
+el('pendiente').onclick=()=>{if(r.filas.includes(null)&&salir())ir(r.filas.indexOf(null))}
+el('exportar').onclick=()=>{
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(validar(r,r.turno))],{type:'application/json'}))
+ a.download='trazos-'+r.turno+'.json';a.click()
+ setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+}
+window.addEventListener('beforeunload',e=>{if(r){e.preventDefault();e.returnValue=''}})
+</script>
+</html>
