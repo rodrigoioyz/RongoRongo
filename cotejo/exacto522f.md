@@ -14,9 +14,9 @@ Fuera de la línea que motivó la pregunta quedan **nueve grupos escritos exacta
 | Mamari Cb5 | 22 | 24 | 24 | 0 |
 | Mamari Cb11 | 14 | 15 | 15 | 0 |
 | Mamari Cb12 | 24 | 26 | 26 | 0 |
-| Échancrée Ev2 | 27 | 43 | 35 | 8 |
-| Échancrée Ev4 | 10 | 12 | 12 | 0 |
-| Échancrée Ev8 | 23 | 24 | 25 | 1 |
+| Keiti Ev2 | 27 | 43 | 35 | 8 |
+| Keiti Ev4 | 10 | 12 | 12 | 0 |
+| Keiti Ev8 | 23 | 24 | 25 | 1 |
 
 Ev4 tiene *ariki* también en W11. La tabla muestra el más próximo. Para maximizar emparejamientos en orden sin reutilizar un segmento, el programa toma el primero que cabe, que puede ser otro. En Bv8 se mantiene fuera del margen principal la coincidencia con W17 analizada en [B178](../baston/separarHanau.md).
 
@@ -29,6 +29,8 @@ Ev4 tiene *ariki* también en W11. La tabla muestra el más próximo. Para maxim
 | 522fy! con marca editorial, aparte | 1 | 1 | 1 | 1 |
 
 El único 522 sin letra alguna es Cb1. No sumarlo otra vez a los cinco. La tabla permite comparar formas, sin decidir que tengan el mismo valor. La diferencia entre siete de nueve y cuatro de cinco es demasiado pequeña para atribuir *ariki* a las rayas.
+
+El [cotejo con Barthel](ediciones522.md) distingue los siete rótulos concordantes de los nueve digitales. Corrección de nomenclatura en B580. Los tres renglones Ev pertenecen a Keiti (E). La Échancrée es D. La denominación inicial no intervino en ningún cálculo.
 
 ## Cómo se enlazan los datos
 
