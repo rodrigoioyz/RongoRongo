@@ -4,6 +4,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Entre 099 y 522](#entre-099-y-522)
 - [Las cabezas de 522f y 099](#las-cabezas-de-522f-y-099)
 - [Las manos y las cabezas en el recitado](#las-manos-y-las-cabezas-en-el-recitado)
 - [Espacio y dirección de la mano](#espacio-y-dirección-de-la-mano)
@@ -20,6 +21,29 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Entre 099 y 522
+
+[Conclusión B605](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/entre.md) · [Cuatro posiciones en los calcos](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/ladoHPQ.md) · [Tres figuras de Mamari](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/vageEntre.md) · [Verificación](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/entre.md#reproducción) · [Revisión completa](https://github.com/rodrigoioyz/RongoRongo/tree/5375f80f52856e6f2e3ec50ba1f5b390817956fa)
+
+| Estudio | Resultado |
+|---|---|
+| [B590 · ¿Qué hay entre 099 y 522 en H, P y Q?](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/planEntre.md) | Alcance, antecedentes y criterios. |
+| [B591 · Una cuarta aparición en Tahua cambia los dos extremos](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/cadenaEntre.md) | Aa2 repite los cuatro componentes con 522fy y 741 en los extremos. |
+| [B592 · Aa2 conserva el orden henua, Rei, ihe y manu](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/vozEntre.md) | El segundo 007 y el segundo Rei sitúan el recitado. |
+| [B593 · La segunda mención de Rei es decisiva para situar el pasaje](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/anclasEntre.md) | Sin las palabras del tramo, los vecinos no eligen W84. |
+| [B594 · Los cuatro signos se conservan juntos, los extremos cambian](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/cortesEntre.md) | Seis componentes y seis grupos dan conjuntos diferentes. |
+| [B595 · Al mover 007 cambia la posición de Rei en Tahua](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/giroEntre.md) | Seis órdenes comprobados. Ab5 impide reconstruir el dibujo desde la voz. |
+| [B596 · El final de Aa4 repite dos veces la misma secuencia](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/dobleEntre.md) | Dos repeticiones al final de Aa4 y una discrepancia en D2. |
+| [B597 · La figura que precede a 011 cambia de cabeza y de contexto](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/marcoEntre.md) | Sa2 cambia la continuación. En I5 hay una barra después de 011. |
+| [B598 · A ambos lados de 007, las dos cabezas evocan ariki](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/ladoEntre.md) | Cuatro coincidencias de lado, ninguna en los otros 99 lados disponibles. |
+| [B599 · Qué palabra se recupera sin pedir ariki](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/ciegoEntre.md) | El título reaparece por separado en cada pieza. La diferencia con kua falla. |
+| [B600 · Qué se pierde si se reducen cuatro signos a cuatro palabras](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/palabrasEntre.md) | Dos menciones de ma to y una división tentativa de ihe tau. |
+| [B601 · Las cabezas, las bases y el espacio entre 522 y 606](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/laminaHPQ.md) | En los calcos se distingue una separación entre 522 y 606. |
+| [B602 · La barra y el ave se unen en el calco de Tahua](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/aa2HPQ.md) | El calco une 004 y 600. La fotografía no resuelve el contacto. |
+| [B603 · Las cuatro posiciones de ariki y Rei en los calcos](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/ladoHPQ.md) | Comparación visual de Tahua y Mamari. |
+| [B604 · La línea anterior de Mamari conserva vage Rei y cambia ariki por tagata](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/vageEntre.md) | 254, 099 y 522f seguidos de 007 en tres líneas consecutivas. |
+| [B605 · Qué distingue Metoro entre 099 y 522](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/cotejo/entre.md) | Balance de las inferencias y verificación de los once programas. |
 
 ## Las cabezas de 522f y 099
 
@@ -250,7 +274,7 @@
 
 Los enlaces de esta serie apuntan a la [versión de B498](https://github.com/rodrigoioyz/RongoRongo/tree/a5e3c16f03b8904c1a7645d27dc825a758e1689c). Las fichas indican qué resultados proceden de la transcripción, del dibujo o de una fotografía.
 
-- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B589](https://github.com/rodrigoioyz/RongoRongo/blob/0f45517823b37eabfa1e7dca17d7302a49d5eba1/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
+- [Bastón y tablilla T · 430.076 – 530, fuentes gráficas y pruebas B01–B605](https://github.com/rodrigoioyz/RongoRongo/blob/5375f80f52856e6f2e3ec50ba1f5b390817956fa/baston/README.md) · [Fotografías públicas](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotosIT.md) · [Relieve de I3](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/relieveIT.md) · [Cotejo de Tahua y Keiti](https://github.com/rodrigoioyz/RongoRongo/blob/a5e3c16f03b8904c1a7645d27dc825a758e1689c/baston/fotos298.md)
 
 ### Sustituciones y nombres
 
