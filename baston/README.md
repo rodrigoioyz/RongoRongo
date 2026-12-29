@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B590–B605 · Entre 099 y 522](../cotejo/entre.md) · [B574–B589 · 522f y el título ariki](../cotejo/ariki522f.md) · [B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B606–B607 · La posición de 099 y 522](../cotejo/antesDeAspa.md) · [B590–B605 · Entre 099 y 522](../cotejo/entre.md) · [B574–B589 · 522f y el título ariki](../cotejo/ariki522f.md) · [B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -912,6 +912,11 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B556 · Balance y reproducción](../cotejo/espacio.md) | Qué se sabe de la postura, el espacio de la mano y las posibles variantes de escritura. |
 
 [Verificar B543–B556](../cotejo/espacio.md#reproducción)
+
+## B606–B607 · Contrastes gráficos entre 099 y 522
+
+- [B606 · Orden de 605 y 007](../cotejo/tramo450.md) entre dos marcas externas, con comparación de Tahua y P.
+- [B607 · Las dos familias después de 003](../cotejo/antesDeAspa.md) con los seis lugares y el control de Bv8.
 
 ## B590–B605 · Entre 099 y 522
 
