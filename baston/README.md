@@ -2,7 +2,7 @@
 
 **29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
 
-[Última serie B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
+[Última serie B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -891,6 +891,27 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B542 · Balance y reproducción](../cotejo/gesto.md) | Qué se puede atribuir a la mano de la figura sentada y qué dato permitiría distinguir dos acciones. |
 
 [Verificar B525–B542](../cotejo/gesto.md#reproducción)
+
+## B543–B556 · El espacio y la posición del brazo
+
+| Estudio | Qué aporta |
+|---|---|
+| [B543 · Espacio, dirección y postura](../cotejo/planEspacio.md) | Qué debería observarse si la mano bifurcada sirve para ahorrar sitio. |
+| [B544 · Localización por los vecinos](../cotejo/sitiosEspacio.md) | Dieciocho búsquedas en dos ediciones con el grupo de interés oculto. |
+| [B545 · La foto de Gran Santiago](../cotejo/registroHv6.md) | El punto de referencia de Hv6 se desplaza 23 píxeles al variar la franja o el filtro. |
+| [B546 · La foto de Gran San Petersburgo](../cotejo/fotoEspacioP.md) | Qué se puede medir en los calcos de H y P y qué se pierde en la reproducción impresa. |
+| [B547 · Dos figuras en una fotografía](../cotejo/brazoI.md) | En el Bastón ambas levantan el brazo a la derecha. Las inclinaciones aparentes son compatibles. |
+| [B548 · El modelo del museo](../cotejo/cilindroI.md) | Cuatro vistas del relieve de la pieza 5499 y límites para medir las muñecas. |
+| [B549 · Seis figuras de Tahua](../cotejo/brazoA.md) | Ocho recortes de las fotografías, una vista repetida y dos exclusiones. |
+| [B550 · La escala cambia el resultado](../cotejo/escalaA.md) | Las cuatro comparaciones de Aa1 con Aa6 se invierten al usar el ancho de cabeza. |
+| [B551 · Los tres renglones mixtos](../cotejo/mismaLineaI.md) | En I4 el calco deja el mismo espacio a dos manos distintas. Lámina con los puntos de medida. |
+| [B552 · El contorno junto a la mano](../cotejo/contornoI.md) | Una regla ajustada al dibujo del Bastón y su predicción para otras tres piezas. |
+| [B553 · Prueba en A, H y P](../cotejo/contornoAHP.md) | Seis aciertos en diez posiciones. Tres ventanas limitan la predicción a un único código. |
+| [B554 · Ocultar la zona de la mano](../cotejo/planFranja.md) | Cómo medir el trazo más abajo sin seguir las líneas que llevan a los dedos. |
+| [B555 · Predicción por línea y pieza](../cotejo/franja.md) | La relación se invierte al retirar I2. El cambio del paralelo de H y P queda sin explicar. |
+| [B556 · Balance y reproducción](../cotejo/espacio.md) | Qué se sabe de la postura, el espacio de la mano y las posibles variantes de escritura. |
+
+[Verificar B543–B556](../cotejo/espacio.md#reproducción)
 
 ## Comprobación y evidencia pendiente
 
