@@ -1,0 +1,481 @@
+{
+ "marcos": {
+  "T": {
+   "candidatos": [
+    {
+     "ref": "Ia01#92.2",
+     "anterior": 386,
+     "hueco": [
+      300,
+      71
+     ],
+     "fin": "Ia01#95.1",
+     "ultimo": 76,
+     "posterior": 93,
+     "limites": "--.-."
+    },
+    {
+     "ref": "Ia13#24.2",
+     "anterior": 72,
+     "hueco": [
+      73
+     ],
+     "fin": "Ia13#27.1",
+     "ultimo": 76,
+     "limites": "---."
+    }
+   ],
+   "completos": 2,
+   "uniones": [
+    "Ia04#74.1",
+    "Ia03#33.1",
+    "Ia01#54.1",
+    "Ia01#95.1",
+    "Ia14#13.1",
+    "Ia14#50.1",
+    "Ia13#27.1"
+   ],
+   "bloques": [
+    {
+     "ref": "Ia01#94.1",
+     "unidos": 1,
+     "previo": 11,
+     "posterior": 27
+    }
+   ]
+  },
+  "D1": {
+   "candidatos": [
+    {
+     "ref": "Ia01#92.2",
+     "anterior": 386,
+     "hueco": [
+      300,
+      71
+     ],
+     "fin": "Ia01#95.1",
+     "ultimo": 76,
+     "posterior": 93,
+     "limites": "--.-."
+    },
+    {
+     "ref": "Ia13#24.2",
+     "anterior": 72,
+     "hueco": [
+      73
+     ],
+     "fin": "Ia13#27.1",
+     "ultimo": 76,
+     "posterior": 0,
+     "limites": "---."
+    }
+   ],
+   "completos": 2,
+   "uniones": [
+    "Ia04#74.1",
+    "Ia03#33.1",
+    "Ia01#54.1",
+    "Ia01#95.1",
+    "Ia14#13.1",
+    "Ia14#50.1",
+    "Ia13#27.1"
+   ],
+   "bloques": [
+    {
+     "ref": "Ia01#94.1",
+     "unidos": 1,
+     "previo": 11,
+     "posterior": 27
+    }
+   ]
+  },
+  "D2": {
+   "candidatos": [
+    {
+     "ref": "Ia11#92.2",
+     "anterior": 386,
+     "hueco": [
+      300,
+      71
+     ],
+     "fin": "Ia11#95.1",
+     "ultimo": 76,
+     "posterior": 93,
+     "limites": "--.-."
+    },
+    {
+     "ref": "Ia13#23.2",
+     "anterior": 72,
+     "hueco": [
+      73
+     ],
+     "fin": "Ia13#26.1",
+     "ultimo": 0,
+     "posterior": 0,
+     "limites": "---."
+    }
+   ],
+   "completos": 1,
+   "uniones": [
+    "Ia8#71.1",
+    "Ia11#54.1",
+    "Ia11#95.1",
+    "Ia12#12.1",
+    "Ia12#49.1",
+    "Tb5#3.1"
+   ],
+   "bloques": [
+    {
+     "ref": "Ia11#94.1",
+     "unidos": 1,
+     "previo": 11,
+     "posterior": 27
+    }
+   ]
+  }
+ },
+ "grupos": [
+  {
+   "tipo": "mano",
+   "n": 10,
+   "con076": [
+    5,
+    10
+   ],
+   "tras": [
+    2,
+    9
+   ],
+   "antes_barra": [
+    3,
+    10
+   ],
+   "intervalos": 3,
+   "puestos": {
+    "en extremo": 3
+   }
+  },
+  {
+   "tipo": "F",
+   "n": 5,
+   "con076": [
+    0,
+    5
+   ],
+   "tras": [
+    3,
+    5
+   ],
+   "antes_barra": [
+    1,
+    5
+   ],
+   "intervalos": 4,
+   "puestos": {
+    "1": 3,
+    "2": 1
+   }
+  },
+  {
+   "tipo": "O",
+   "n": 1,
+   "con076": [
+    1,
+    1
+   ],
+   "tras": [
+    0,
+    1
+   ],
+   "antes_barra": [
+    0,
+    1
+   ],
+   "intervalos": 1,
+   "puestos": {
+    "en extremo": 1
+   }
+  }
+ ],
+ "filas": [
+  {
+   "ref": "Ia10#64.1",
+   "clase": "S",
+   "grupo": "073.006.076.075",
+   "contiene076": 1,
+   "tras076": 0,
+   "antes_barra": 0,
+   "anterior": "090",
+   "siguiente": "720",
+   "anterior076": "Ia10#61.2",
+   "siguiente076": "Ia10#64.3",
+   "entre": "005-090-073.006",
+   "grupos_entre": 2,
+   "puesto": null,
+   "grupo_derecho": 1,
+   "dist_izq": 3,
+   "dist_der": 1
+  },
+  {
+   "ref": "Ia10#103.1",
+   "clase": "D",
+   "grupo": "073.064.076",
+   "contiene076": 1,
+   "tras076": 0,
+   "antes_barra": 0,
+   "anterior": "999",
+   "siguiente": "075",
+   "siguiente076": "Ia10#103.3",
+   "entre": "",
+   "grupos_entre": null,
+   "puesto": null,
+   "grupo_derecho": 1,
+   "dist_izq": null,
+   "dist_der": 1
+  },
+  {
+   "ref": "Ia08#49.1",
+   "clase": "S",
+   "grupo": "073.006",
+   "contiene076": 0,
+   "tras076": null,
+   "antes_barra": 1,
+   "anterior": "037?",
+   "siguiente": "999",
+   "entre": "",
+   "grupos_entre": null,
+   "puesto": null,
+   "grupo_derecho": null,
+   "dist_izq": null,
+   "dist_der": null
+  },
+  {
+   "ref": "Ia07#46.1",
+   "clase": "D",
+   "grupo": "073.064",
+   "contiene076": 0,
+   "tras076": 0,
+   "antes_barra": 1,
+   "anterior": "070",
+   "siguiente": "999",
+   "anterior076": "Ia07#44.2",
+   "entre": "",
+   "grupos_entre": null,
+   "puesto": null,
+   "grupo_derecho": null,
+   "dist_izq": 2,
+   "dist_der": null
+  },
+  {
+   "ref": "Ia07#101.1",
+   "clase": "F",
+   "grupo": "073f:490",
+   "contiene076": 0,
+   "tras076": 0,
+   "antes_barra": 1,
+   "anterior": "607",
+   "siguiente": "999h",
+   "anterior076": "Ia07#99.2",
+   "entre": "",
+   "grupos_entre": null,
+   "puesto": null,
+   "grupo_derecho": null,
+   "dist_izq": 2,
+   "dist_der": null
+  },
+  {
+   "ref": "Ia07#107.1",
+   "clase": "F",
+   "grupo": "073f",
+   "contiene076": 0,
+   "tras076": 1,
+   "antes_barra": 0,
+   "anterior": "440.076",
+   "siguiente": "631",
+   "anterior076": "Ia07#106.2",
+   "siguiente076": "Ia07#109.2",
+   "entre": "073f-631-024",
+   "grupos_entre": 2,
+   "puesto": 1,
+   "grupo_derecho": 0,
+   "dist_izq": 1,
+   "dist_der": 3
+  },
+  {
+   "ref": "Ia06#69.1",
+   "clase": "F",
+   "grupo": "073f",
+   "contiene076": 0,
+   "tras076": 1,
+   "antes_barra": 0,
+   "anterior": "202.076",
+   "siguiente": "639",
+   "anterior076": "Ia06#68.2",
+   "siguiente076": "Ia06#71.2",
+   "entre": "073f-639-005",
+   "grupos_entre": 2,
+   "puesto": 1,
+   "grupo_derecho": 0,
+   "dist_izq": 1,
+   "dist_der": 3
+  },
+  {
+   "ref": "Ia04#29.1",
+   "clase": "S",
+   "grupo": "073.006.071",
+   "contiene076": 0,
+   "tras076": 1,
+   "antes_barra": 0,
+   "anterior": "244.076",
+   "siguiente": "071",
+   "anterior076": "Ia04#28.2",
+   "entre": "",
+   "grupos_entre": null,
+   "puesto": null,
+   "grupo_derecho": null,
+   "dist_izq": 1,
+   "dist_der": null
+  },
+  {
+   "ref": "Ia03#31.1",
+   "clase": "S",
+   "grupo": "073.006",
+   "contiene076": 0,
+   "tras076": 0,
+   "antes_barra": 1,
+   "anterior": "013",
+   "siguiente": "999",
+   "anterior076": "Ia03#29.2",
+   "entre": "",
+   "grupos_entre": null,
+   "puesto": null,
+   "grupo_derecho": null,
+   "dist_izq": 2,
+   "dist_der": null
+  },
+  {
+   "ref": "Ia02#4.1",
+   "clase": "D",
+   "grupo": "073.064.076",
+   "contiene076": 1,
+   "tras076": 1,
+   "antes_barra": 0,
+   "anterior": "076",
+   "siguiente": "381",
+   "anterior076": "Ia02#3.1",
+   "siguiente076": "Ia02#4.3",
+   "entre": "073.064",
+   "grupos_entre": 0,
+   "puesto": null,
+   "grupo_derecho": 1,
+   "dist_izq": 1,
+   "dist_der": 1
+  },
+  {
+   "ref": "Ia02#24.1",
+   "clase": "S",
+   "grupo": "073.006.076",
+   "contiene076": 1,
+   "tras076": 0,
+   "antes_barra": 0,
+   "anterior": "449",
+   "siguiente": "430.061",
+   "siguiente076": "Ia02#24.3",
+   "entre": "",
+   "grupos_entre": null,
+   "puesto": null,
+   "grupo_derecho": 1,
+   "dist_izq": null,
+   "dist_der": 1
+  },
+  {
+   "ref": "Ia14#71.1",
+   "clase": "S",
+   "grupo": "073.006.076",
+   "contiene076": 1,
+   "tras076": 0,
+   "antes_barra": 0,
+   "anterior": "070",
+   "siguiente": "011",
+   "anterior076": "Ia14#69.2",
+   "siguiente076": "Ia14#71.3",
+   "entre": "070-073.006",
+   "grupos_entre": 1,
+   "puesto": null,
+   "grupo_derecho": 1,
+   "dist_izq": 2,
+   "dist_der": 1
+  },
+  {
+   "ref": "Ia13#26.1",
+   "clase": "F",
+   "grupo": "073f",
+   "contiene076": 0,
+   "tras076": 0,
+   "antes_barra": 0,
+   "anterior": "011",
+   "siguiente": "027.076",
+   "anterior076": "Ia13#24.2",
+   "siguiente076": "Ia13#27.2",
+   "entre": "011-073f-027",
+   "grupos_entre": 2,
+   "puesto": 2,
+   "grupo_derecho": 0,
+   "dist_izq": 2,
+   "dist_der": 2
+  },
+  {
+   "ref": "Ia13#62.1",
+   "clase": "S",
+   "grupo": "073.006",
+   "contiene076": 0,
+   "tras076": 0,
+   "antes_barra": 0,
+   "anterior": "020.010",
+   "siguiente": "(076.)076",
+   "anterior076": "Ia13#60.2",
+   "entre": "",
+   "grupos_entre": null,
+   "puesto": null,
+   "grupo_derecho": null,
+   "dist_izq": 3,
+   "dist_der": null
+  },
+  {
+   "ref": "Ia13#73.1",
+   "clase": "O",
+   "grupo": "073.076",
+   "contiene076": 1,
+   "tras076": 0,
+   "antes_barra": 0,
+   "anterior": "729",
+   "siguiente": "381",
+   "anterior076": "Ia13#70.2",
+   "siguiente076": "Ia13#73.2",
+   "entre": "071-729-073",
+   "grupos_entre": 2,
+   "puesto": null,
+   "grupo_derecho": 1,
+   "dist_izq": 3,
+   "dist_der": 1
+  },
+  {
+   "ref": "Ia12#90.1",
+   "clase": "F",
+   "grupo": "073f",
+   "contiene076": 0,
+   "tras076": 1,
+   "antes_barra": 0,
+   "anterior": "006:700.076",
+   "siguiente": "050",
+   "anterior076": "Ia12#89.3",
+   "siguiente076": "Ia12#93.2",
+   "entre": "073f-050-050:090-055a",
+   "grupos_entre": 3,
+   "puesto": 1,
+   "grupo_derecho": 0,
+   "dist_izq": 1,
+   "dist_der": 5
+  }
+ ]
+}
