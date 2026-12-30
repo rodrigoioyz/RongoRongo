@@ -1,0 +1,190 @@
+{
+ "todos": {
+  "076": 257,
+  "barra": 58
+ },
+ "trios": {
+  "076": 177,
+  "barra": 50
+ },
+ "candidatos": [
+  {
+   "inicio": "Ia10#103",
+   "fin": "Ia10#105",
+   "limite": "barra",
+   "n": 3,
+   "puestos": "D0",
+   "texto": "073.064.076-075-720",
+   "cabecera": "073.064.076",
+   "cierre": "720",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia07#44",
+   "fin": "Ia07#46",
+   "limite": "barra",
+   "n": 3,
+   "puestos": "D2",
+   "texto": "720.076-070-073.064",
+   "cabecera": "720.076",
+   "cierre": "073.064",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia07#99",
+   "fin": "Ia07#101",
+   "limite": "barra",
+   "n": 3,
+   "puestos": "F2",
+   "texto": "090.076-607-073f:490",
+   "cabecera": "090.076",
+   "cierre": "073f:490",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia07#106",
+   "fin": "Ia07#108",
+   "limite": "076",
+   "n": 3,
+   "puestos": "F1",
+   "texto": "440.076-073f-631",
+   "cabecera": "440.076",
+   "cierre": "631",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia06#68",
+   "fin": "Ia06#70",
+   "limite": "076",
+   "n": 3,
+   "puestos": "F1",
+   "texto": "202.076-073f-639",
+   "cabecera": "202.076",
+   "cierre": "639",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia04#28",
+   "fin": "Ia04#34",
+   "limite": "barra",
+   "n": 7,
+   "puestos": "S1",
+   "texto": "244.076-073.006.071-071-129-129-071-381.052hx",
+   "cabecera": "244.076",
+   "cierre": "381.052hx",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia03#29",
+   "fin": "Ia03#31",
+   "limite": "barra",
+   "n": 3,
+   "puestos": "S2",
+   "texto": "090.076-013-073.006",
+   "cabecera": "090.076",
+   "cierre": "073.006",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia02#4",
+   "fin": "Ia02#6",
+   "limite": "barra",
+   "n": 3,
+   "puestos": "D0",
+   "texto": "073.064.076-381-070",
+   "cabecera": "073.064.076",
+   "cierre": "070",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia14#71",
+   "fin": "Ia14#73",
+   "limite": "076",
+   "n": 3,
+   "puestos": "S0",
+   "texto": "073.006.076-011-090",
+   "cabecera": "073.006.076",
+   "cierre": "090",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia13#24",
+   "fin": "Ia13#26",
+   "limite": "076",
+   "n": 3,
+   "puestos": "F2",
+   "texto": "072.076-011-073f",
+   "cabecera": "072.076",
+   "cierre": "073f",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia13#73",
+   "fin": "Ia13#75",
+   "limite": "barra",
+   "n": 3,
+   "puestos": "O0",
+   "texto": "073.076-381-700f",
+   "cabecera": "073.076",
+   "cierre": "700f",
+   "contiene073": 1
+  },
+  {
+   "inicio": "Ia12#89",
+   "fin": "Ia12#92",
+   "limite": "076",
+   "n": 4,
+   "puestos": "F1",
+   "texto": "006:700.076-073f-050-050:090",
+   "cabecera": "006:700.076",
+   "cierre": "050:090",
+   "contiene073": 1
+  }
+ ],
+ "con073": {
+  "D0": 2,
+  "D2": 1,
+  "F2": 2,
+  "F1": 2,
+  "S2": 1,
+  "S0": 1,
+  "O0": 1
+ },
+ "siguientes": [
+  {
+   "ref": "Ia09#119.1",
+   "previo": "024",
+   "forma": "631",
+   "sigue": "048"
+  },
+  {
+   "ref": "Ia08#30.1",
+   "previo": "070",
+   "forma": "631",
+   "sigue": "499.076"
+  },
+  {
+   "ref": "Ia08#33.1",
+   "previo": "532a",
+   "forma": "631",
+   "sigue": "631"
+  },
+  {
+   "ref": "Ia08#34.1",
+   "previo": "631",
+   "forma": "631"
+  },
+  {
+   "ref": "Ia07#108.1",
+   "previo": "073f",
+   "forma": "631",
+   "sigue": "024.076"
+  },
+  {
+   "ref": "Ia06#70.1",
+   "previo": "073f",
+   "forma": "639",
+   "sigue": "005.076"
+  }
+ ]
+}
