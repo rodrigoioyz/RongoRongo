@@ -23,9 +23,9 @@ def efecto(cfg,L,idf,conjuntos=None):
             a.append(len(seq))
             for s in seq:
                 a.append(len(s))
-                a.extend(x if x is not None else 735 for x in s)
+                a.extend(x if x is not None else 804 for x in s)
     dat=np.array(a,dtype=np.int32)
-    wt=np.array([idf.get(w,0.) for w in range(735)]+[idf.get(None,0.)],dtype=np.float64)
+    wt=np.array([idf.get(w,0.) for w in range(804)]+[idf.get(None,0.)],dtype=np.float64)
     siz=[len(w) for i,w,g in L]
     al=np.zeros(sum(siz),dtype=np.int32);res=np.zeros((3,2,3,2))
     if motor(*(z.ctypes.data for z in [dat,wt,al,res])): raise ValueError('Corpus inesperado')

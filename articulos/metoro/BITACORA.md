@@ -17,3 +17,18 @@ Desde `articulos/metoro/replica` se puede ejecutar `python replicar.py ../../.. 
 Terminó la simulación de los 6.800 recitados con nueve procesos. Frente a las salidas recibidas, se conservan los 12 valores p y las 48 tasas de superación del percentil 95 de las referencias. Excluido el número de procesos, cambian 24 campos de vecinos y 10 de registro, incluidos resúmenes y valores de simulaciones. Se distingue así la reproducción de los resultados publicados de la identidad de los archivos. Identificación y glosario coinciden al comparar todos los campos.
 
 Las correcciones editoriales recibidas después de iniciar esta réplica se estudiarán en una copia separada. Los archivos de este apartado corresponden al registro previo. La carpeta `original` conserva los resultados de la réplica y `referencia` las salidas para comparar.
+
+## M04 · Cotejo independiente de 240 segmentos y registro revisado
+
+El libro entregado contiene 16 bloques de 15 segmentos contiguos, dos bloques por cara. No se conserva la semilla de selección. Tres agentes de IA revisaron por separado las filas 6–85, 86–165 y 166–245 frente a la imagen de Barthel (1958). Cada agente terminó antes de que se abriera la hoja de soluciones. El cotejo conocía las clases de problemas y la existencia de cuatro casos en la muestra. No fue una validación por especialistas humanos.
+
+| Fila | Lugar | Resultado de la inspección |
+|---|---|---|
+| 10 | Br4, 19 | *utu* en lugar de *tuu* |
+| 20 | Br4, 29 | nota alemana y palabras tachadas |
+| 132 | Cb4, 14 | segmento tachado completo |
+| 209 | Er5, 37 | *haaati* en lugar de *haati* |
+
+Son los cuatro lugares que indicó después la clave. Se leyeron también 11 incógnitas. Permanecen 225 filas sin observaciones. Las marcas gráficas se separan de las interpretaciones lingüísticas. No se estima un error global a partir de este cotejo.
+
+El programa recibido aplica 61 cambios de segmento en las dos ediciones sobre una copia. La serie anterior contiene 4.224 segmentos y 14.782 posiciones (una vacía). La propuesta corregida contiene 4.223 segmentos y 14.715 posiciones no vacías. Se conserva el vocabulario como hipótesis de correspondencia por código, no como edición diplomática. En la copia corregida, el reconocimiento pasa de 78/77 a 78/78 y la tasa del glosario de 39,7/39,1 a 39,8/39,2 por ciento. El motor opcional admite los tres códigos añadidos.

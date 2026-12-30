@@ -12,7 +12,7 @@ using namespace std;
 #else
 #define PUBLIC extern "C"
 #endif
-const int W=736,C=781;
+const int W=805,C=781;
 using V=vector<int>;
 struct Fila { int T; vector<V> g,s; V id,al; vector<V> palabras; };
 struct Peso {int c; double p;};
