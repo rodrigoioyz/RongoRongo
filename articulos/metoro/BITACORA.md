@@ -78,3 +78,9 @@ El 30 de diciembre de 2026 se recibieron [cuatro archivos de resultados](contras
 El archivo de identificación y glosario coincide íntegramente. Coinciden también los cuatro valores *p* globales y los ocho por conjunto de piezas, las 32 tasas de detección globales, las 16 de los conjuntos y las cuatro proporciones de falsos positivos a 0,05. Hay [51 campos numéricos diferentes](contraste/discrepancias.json) en las dos calibraciones, sin contar el número de procesos (dos frente a seis). Son 48 valores individuales y tres medias. El [recálculo selectivo en Python](contraste/verificar.py) recupera los 48 valores de la réplica a cinco decimales. La comparación comprueba el motor acelerado bajo la misma implementación del ajuste. No identifica la causa de las diferencias con el otro entorno. La mayor diferencia absoluta en un *p* interno fue de 0,075 y ninguna cruzó el umbral 0,05.
 
 Los resultados son computacionalmente concordantes para las conclusiones publicadas. Las dos ejecuciones utilizan el mismo recitado y comparten código y semillas. Constituyen una comprobación de reproducibilidad.
+
+## M11 · Reconstrucción del orden, cotejo y depósito del recitado
+
+Se verificaron 498 medidas por línea. La referencia externa excluye los giros de menos de cuatro segmentos. El [contraste de ambas ventanas](contraste/README.md) conserva los intervalos con los mismos remuestreos y precisa por qué no puede identificarse el efecto causal del orden del recorrido.
+
+El balance de 134 se reconstruye como operaciones mínimas de edición, excluida la posición vacía. Se distingue el comentario del cuaderno de Jaussen en Bv4.56 de la indicación alemana de la edición. Se registran los [240 dictámenes asistidos por IA](contraste/muestra240.json), incluidas las once incógnitas, y se publica el [registro verbal corregido](analisis/recitado_98.json) que se usa en el artículo. La matriz original sigue disponible.

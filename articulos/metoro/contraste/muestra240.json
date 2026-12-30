@@ -1,0 +1,2402 @@
+[
+ {
+  "fila": 6,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 15,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 7,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 16,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 8,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 9,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 10,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 19,
+  "igual": "No",
+  "impreso": "kua huki ko te manu utu huki a ruga o te tagata mai tae rere i te toki",
+  "estado": "Grafía distinta",
+  "clave": "Sí"
+ },
+ {
+  "fila": 11,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 12,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 13,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 14,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 15,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 24,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 16,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 25,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 17,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 26,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 18,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 27,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 19,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 28,
+  "igual": "Sí",
+  "impreso": "hakahunu kua tupu te kihikihi i te henua",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 20,
+  "linea": "Br4",
+  "pagina": 174,
+  "segmento": 29,
+  "igual": "Sí",
+  "impreso": "e tae ai ihe tagata hakakaikai toki (durchgestrichen: kua kake) tae ai ihe tagata tua tino e hiti",
+  "estado": "Tachadura o nota",
+  "clave": "Sí"
+ },
+ {
+  "fila": 21,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": "koia anake",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 22,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": "ka mou ia",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 23,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 24,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 24,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 25,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 25,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 26,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 26,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 27,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 27,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 28,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 28,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 29,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 29,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 30,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 30,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 31,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 31,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 32,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 32,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 33,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 33,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 34,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 34,
+  "igual": "Sí",
+  "impreso": "koia ra kua hoki to rarahoi",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 35,
+  "linea": "Br10",
+  "pagina": 177,
+  "segmento": 35,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 36,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 37,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 38,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 39,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 40,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 41,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 24,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 42,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 25,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 43,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 26,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 44,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 27,
+  "igual": "Sí",
+  "impreso": "ki te tuiga o te ika",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 45,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 28,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 46,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 29,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 47,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 30,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 48,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 31,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 49,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 32,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 50,
+  "linea": "Bv8",
+  "pagina": 179,
+  "segmento": 33,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 51,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 11,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 52,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 12,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 53,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 13,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 54,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 14,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 55,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 15,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 56,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 16,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 57,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 58,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 59,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 60,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 61,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 62,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": "hakahumu i te vai",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 63,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 64,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 24,
+  "igual": "Sí",
+  "impreso": "ko te metimeti",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 65,
+  "linea": "Bv9",
+  "pagina": 180,
+  "segmento": 25,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 66,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 67,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 68,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 69,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 70,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 71,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 24,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 72,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 25,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 73,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 26,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 74,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 27,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 75,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 28,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 76,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 29,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 77,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 30,
+  "igual": "Sí",
+  "impreso": "o te tagata ui ki te tahana",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 78,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 31,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 79,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 32,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 80,
+  "linea": "Ab5",
+  "pagina": 184,
+  "segmento": 33,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 81,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 69,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 82,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 70,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 83,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 71,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 84,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 72,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 85,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 73,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 86,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 74,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 87,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 75,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 88,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 76,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 89,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 77,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 90,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 78,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 91,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 79,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 92,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 80,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 93,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 81,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 94,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 82,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 95,
+  "linea": "Ab7",
+  "pagina": 185,
+  "segmento": 83,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 96,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 66,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 97,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 67,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 98,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 68,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 99,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 69,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 100,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 70,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 101,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 71,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 102,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 72,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 103,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 73,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 104,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 74,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 105,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 75,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 106,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 76,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 107,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 77,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 108,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 78,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 109,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 79,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 110,
+  "linea": "Aa3",
+  "pagina": 187,
+  "segmento": 80,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 111,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 6,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 112,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 7,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 113,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 8,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 114,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 9,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 115,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 10,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 116,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 11,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 117,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 12,
+  "igual": "Sí",
+  "impreso": "ka kau te nahe",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 118,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 13,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 119,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 14,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 120,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 15,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 121,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 16,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 122,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 123,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 124,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 125,
+  "linea": "Aa5",
+  "pagina": 188,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 126,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 8,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 127,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 9,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 128,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 10,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 129,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 11,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 130,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 12,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 131,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 13,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 132,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 14,
+  "igual": "Sí",
+  "impreso": "(ausgestrichen: manu rere ki te hau tea)",
+  "estado": "Tachadura o nota",
+  "clave": "Sí"
+ },
+ {
+  "fila": 133,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 15,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 134,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 16,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 135,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 136,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 137,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 138,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 139,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 140,
+  "linea": "Cb4",
+  "pagina": 191,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 141,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 8,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 142,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 9,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 143,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 10,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 144,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 11,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 145,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 12,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 146,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 13,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 147,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 14,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 148,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 15,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 149,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 16,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 150,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 151,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 152,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 153,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 154,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 155,
+  "linea": "Cb9",
+  "pagina": 192,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 156,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 9,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 157,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 10,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 158,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 11,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 159,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 12,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 160,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 13,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 161,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 14,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 162,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 15,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 163,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 16,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 164,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 165,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 166,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 167,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 168,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 169,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 170,
+  "linea": "Ca13",
+  "pagina": 193,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 171,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 13,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 172,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 14,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 173,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 15,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 174,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 16,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 175,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 176,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 177,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 178,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 179,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 180,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 181,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 182,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 24,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 183,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 25,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 184,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 26,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 185,
+  "linea": "Ca1",
+  "pagina": 195,
+  "segmento": 27,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 186,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 187,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 188,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 189,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 190,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 191,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 192,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 193,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 24,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 194,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 25,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 195,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 26,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 196,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 27,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 197,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 28,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 198,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 29,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 199,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 30,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 200,
+  "linea": "Er4",
+  "pagina": 196,
+  "segmento": 31,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 201,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 29,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 202,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 30,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 203,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 31,
+  "igual": "Sí",
+  "impreso": "kua tupu i te tupuga",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 204,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 32,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 205,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 33,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 206,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 34,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 207,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 35,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 208,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 36,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 209,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 37,
+  "igual": "No",
+  "impreso": "manu haaati",
+  "estado": "Grafía distinta",
+  "clave": "Sí"
+ },
+ {
+  "fila": 210,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 38,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 211,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 39,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 212,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 40,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 213,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 41,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 214,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 42,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 215,
+  "linea": "Er5",
+  "pagina": 196,
+  "segmento": 43,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 216,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 26,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 217,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 27,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 218,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 28,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 219,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 29,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 220,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 30,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 221,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 31,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 222,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 32,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 223,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 33,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 224,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 34,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 225,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 35,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 226,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 36,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 227,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 37,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 228,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 38,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 229,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 39,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 230,
+  "linea": "Ev4",
+  "pagina": 198,
+  "segmento": 40,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 231,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 12,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 232,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 13,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 233,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 14,
+  "igual": "Sí",
+  "impreso": "te koka",
+  "estado": "Incógnita leída",
+  "clave": "No"
+ },
+ {
+  "fila": 234,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 15,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 235,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 16,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 236,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 17,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 237,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 18,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 238,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 19,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 239,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 20,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 240,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 21,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 241,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 22,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 242,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 23,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 243,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 24,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 244,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 25,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ },
+ {
+  "fila": 245,
+  "linea": "Ev7",
+  "pagina": 199,
+  "segmento": 26,
+  "igual": "Sí",
+  "impreso": null,
+  "estado": "Sin incidencia",
+  "clave": "No"
+ }
+]
