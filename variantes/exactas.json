@@ -1,0 +1,90 @@
+[
+  {
+    "forma": "063y",
+    "por": [
+      [
+        "D",
+        4,
+        2
+      ],
+      [
+        "E",
+        28,
+        2
+      ]
+    ],
+    "observado": 1744,
+    "denominador": 1792,
+    "auc": 0.97321429,
+    "ge": 2,
+    "total": 6525,
+    "colaExacta": 0.0003065134099616858,
+    "enumeracionDirecta": true
+  },
+  {
+    "forma": "306s",
+    "por": [
+      [
+        "B",
+        3,
+        3
+      ],
+      [
+        "A",
+        12,
+        4
+      ]
+    ],
+    "observado": 1710,
+    "denominador": 1728,
+    "auc": 0.98958333,
+    "ge": 1,
+    "total": 36400,
+    "colaExacta": 0.000027472527472527473,
+    "enumeracionDirecta": true
+  },
+  {
+    "forma": "380y",
+    "por": [
+      [
+        "B",
+        4,
+        2
+      ],
+      [
+        "E",
+        28,
+        13
+      ]
+    ],
+    "observado": 9676,
+    "denominador": 11648,
+    "auc": 0.83070055,
+    "ge": 164300638,
+    "total": 264301145400,
+    "colaExacta": 0.0006216417933087021,
+    "enumeracionDirecta": false
+  },
+  {
+    "forma": "700x",
+    "por": [
+      [
+        "A",
+        9,
+        1
+      ],
+      [
+        "C",
+        14,
+        3
+      ]
+    ],
+    "observado": 1494,
+    "denominador": 1512,
+    "auc": 0.98809524,
+    "ge": 2,
+    "total": 6800,
+    "colaExacta": 0.0002941176470588235,
+    "enumeracionDirecta": true
+  }
+]
