@@ -6,6 +6,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [073f y las dos manos](#073f-y-las-dos-manos)
 - [Los trazos f en 33 bases](#los-trazos-f-en-33-bases)
 - [Variantes entre piezas, estilos y ediciones](#variantes-entre-piezas-estilos-y-ediciones)
 - [Barras del Bastón y predicción de 076](#barras-del-bastón-y-predicción-de-076)
@@ -28,6 +29,21 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## 073f y las dos manos
+
+- [B670 · Qué distinguiría una abreviación de dos construcciones de 073](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/plan.md)
+- [B671 · Incluso admitiendo variaciones, los paralelos largos conservan la clase de 073](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/alinear.md)
+- [B672 · Qué ocupa el hueco al ocultar 073 y la mano en todo el corpus](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/huecos.md)
+- [B673 · La mano ocupa un lado y alcanza toda la altura. Los trazos de 073f ocupan los dos costados](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/espacio.md)
+- [B674 · Cómo comprobar si 073f y las manos desempeñan el mismo papel entre marcas de 076](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/planBaston.md)
+- [B675 · En el Bastón 073f ocupa un grupo interior donde también aparece 300.071](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/baston.md)
+- [B676 · Las tres construcciones pueden cerrar una serie de tres grupos](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/puestos.md)
+- [B677 · Siete recortes para comparar 073 en el Bastón de Santiago](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/lamina.md)
+- [B678 · Por qué desaparecen cuatro uniones con 006 al cambiar de matriz](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/ediciones.md)
+- [B679 · Los paralelos largos no tenían margen para demostrar el cambio](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/margen.md)
+- [B680 · Qué se puede decir en rapanui sin atribuirle palabras a un dibujo](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/lectura.md)
+- [B681 · Qué distingue a 073f de las dos construcciones con mano](https://github.com/rodrigoioyz/RongoRongo/blob/9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8/signo073/README.md)
 
 ## Los trazos f en 33 bases
 
