@@ -1,6 +1,6 @@
 # B703 · Qué queda en H y P cuando se oculta la serie de Q
 
-[Plan](plan.md) · [Programa](bordes.cjs) · [Intervalos ocultos](ocultos.tsv) · [48 condiciones](bordes.tsv)
+[Plan](plan.md) · [Programa](bordes.cjs) · [Intervalos ocultos](ocultos.tsv) · [72 condiciones](bordes.tsv)
 
 Se ocultó desde el grupo anterior al 028 hasta 607.074 inclusive en Qr8 y Qv3, y hasta 380–001 en Qv4. Las decisiones sobre extremos conocen los alineamientos de [Barthel (1958, pp. 63, 65 y 66)](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=73). Se contrasta la capacidad de localizarlos de nuevo con esos signos tapados, no el descubrimiento de los paralelos.
 

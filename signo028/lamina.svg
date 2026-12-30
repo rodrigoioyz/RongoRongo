@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 816" width="1100" height="816" role="img" aria-labelledby="tt dd">
+<title id="tt">Tahua, Q y la posición de 001</title>
+<desc id="dd">Cuatro componentes después de 095. Comparación del tramo entre 007 y 034 en las líneas octavas de P y Q y de la laguna en H.</desc>
+<rect x="0" y="0" width="1100" height="816" fill="#fafbf9"/>
+<rect x="0" y="0" width="1100" height="8" fill="#006457"/>
+<text font-family="Arial, sans-serif" x="42" y="48" font-size="15" font-weight="700" fill="#006457" text-anchor="start">RONGORONGO     /     TAHUA Y SAN PETERSBURGO</text>
+<text font-family="Arial, sans-serif" x="42" y="92" font-size="36" font-weight="700" fill="#142c42" text-anchor="start">Qué cambia después de 028–095</text>
+<text font-family="Arial, sans-serif" x="42" y="125" font-size="19" font-weight="400" fill="#435c69" text-anchor="start">Cada columna representa un componente de la transcripción T. Los puntos indican unión en un grupo.</text>
+<text font-family="Arial, sans-serif" x="46" y="172" font-size="17" font-weight="700" fill="#435c69" text-anchor="start">Línea</text>
+<text font-family="Arial, sans-serif" x="143" y="172" font-size="17" font-weight="700" fill="#435c69" text-anchor="start">Grupo anterior</text>
+<text font-family="Arial, sans-serif" x="345" y="172" font-size="17" font-weight="700" fill="#435c69" text-anchor="middle">+1</text>
+<text font-family="Arial, sans-serif" x="485" y="172" font-size="17" font-weight="700" fill="#435c69" text-anchor="middle">+2</text>
+<text font-family="Arial, sans-serif" x="625" y="172" font-size="17" font-weight="700" fill="#435c69" text-anchor="middle">+3</text>
+<text font-family="Arial, sans-serif" x="765" y="172" font-size="17" font-weight="700" fill="#435c69" text-anchor="middle">+4</text>
+<text font-family="Arial, sans-serif" x="880" y="172" font-size="17" font-weight="700" fill="#435c69" text-anchor="start">Después</text>
+<rect x="40" y="185" width="1020" height="51" fill="#e8eef1"/>
+<text font-family="Arial, sans-serif" x="46" y="218" font-size="21" font-weight="700" fill="#142c42" text-anchor="start">Ab2</text>
+<text font-family="Arial, sans-serif" x="143" y="218" font-size="21" font-weight="700" fill="#185488" text-anchor="start">028.095x</text>
+<text font-family="Arial, sans-serif" x="345" y="218" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">300</text>
+<text font-family="Arial, sans-serif" x="485" y="218" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">.074fy</text>
+<text font-family="Arial, sans-serif" x="625" y="218" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">021</text>
+<rect x="697" y="185" width="136" height="51" fill="#c6e9dc"/>
+<text font-family="Arial, sans-serif" x="765" y="218" font-size="22" font-weight="700" fill="#006457" text-anchor="middle">001</text>
+<text font-family="Arial, sans-serif" x="880" y="218" font-size="20" font-weight="400" fill="#435c69" text-anchor="start">.010</text>
+<rect x="40" y="238" width="1020" height="51" fill="#f0f4f5"/>
+<text font-family="Arial, sans-serif" x="46" y="271" font-size="21" font-weight="700" fill="#142c42" text-anchor="start">Qr8</text>
+<text font-family="Arial, sans-serif" x="143" y="271" font-size="21" font-weight="700" fill="#185488" text-anchor="start">028x.095j</text>
+<text font-family="Arial, sans-serif" x="345" y="271" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">073f</text>
+<rect x="417" y="238" width="136" height="51" fill="#c6e9dc"/>
+<text font-family="Arial, sans-serif" x="485" y="271" font-size="22" font-weight="700" fill="#006457" text-anchor="middle">001</text>
+<text font-family="Arial, sans-serif" x="625" y="271" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">057c</text>
+<rect x="697" y="238" width="136" height="51" fill="#c6e9dc"/>
+<text font-family="Arial, sans-serif" x="765" y="271" font-size="22" font-weight="700" fill="#006457" text-anchor="middle">001</text>
+<text font-family="Arial, sans-serif" x="880" y="271" font-size="20" font-weight="400" fill="#435c69" text-anchor="start">607.074f</text>
+<rect x="40" y="291" width="1020" height="51" fill="#e8eef1"/>
+<text font-family="Arial, sans-serif" x="46" y="324" font-size="21" font-weight="700" fill="#142c42" text-anchor="start">Qv3</text>
+<text font-family="Arial, sans-serif" x="143" y="324" font-size="21" font-weight="700" fill="#185488" text-anchor="start">028x.095j</text>
+<text font-family="Arial, sans-serif" x="345" y="324" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">073f</text>
+<rect x="417" y="291" width="136" height="51" fill="#c6e9dc"/>
+<text font-family="Arial, sans-serif" x="485" y="324" font-size="22" font-weight="700" fill="#006457" text-anchor="middle">001</text>
+<text font-family="Arial, sans-serif" x="625" y="324" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">057c</text>
+<rect x="697" y="291" width="136" height="51" fill="#c6e9dc"/>
+<text font-family="Arial, sans-serif" x="765" y="324" font-size="22" font-weight="700" fill="#006457" text-anchor="middle">001</text>
+<text font-family="Arial, sans-serif" x="880" y="324" font-size="20" font-weight="400" fill="#8d4a17" text-anchor="start">Duda</text>
+<rect x="40" y="344" width="1020" height="51" fill="#f0f4f5"/>
+<text font-family="Arial, sans-serif" x="46" y="377" font-size="21" font-weight="700" fill="#142c42" text-anchor="start">Qv4</text>
+<text font-family="Arial, sans-serif" x="143" y="377" font-size="21" font-weight="700" fill="#185488" text-anchor="start">028x.095j</text>
+<text font-family="Arial, sans-serif" x="345" y="377" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">073af</text>
+<rect x="417" y="344" width="136" height="51" fill="#c6e9dc"/>
+<text font-family="Arial, sans-serif" x="485" y="377" font-size="22" font-weight="700" fill="#006457" text-anchor="middle">001</text>
+<text font-family="Arial, sans-serif" x="625" y="377" font-size="22" font-weight="400" fill="#142c42" text-anchor="middle">380</text>
+<rect x="697" y="344" width="136" height="51" fill="#c6e9dc"/>
+<text font-family="Arial, sans-serif" x="765" y="377" font-size="22" font-weight="700" fill="#006457" text-anchor="middle">.001</text>
+<text font-family="Arial, sans-serif" x="880" y="377" font-size="20" font-weight="400" fill="#8d4a17" text-anchor="start">Laguna</text>
+<text font-family="Arial, sans-serif" x="44" y="430" font-size="19" font-weight="700" fill="#8d4a17" text-anchor="start">R  ·  Rb1</text>
+<text font-family="Arial, sans-serif" x="145" y="430" font-size="20" font-weight="400" fill="#8d4a17" text-anchor="start">028.095f   →   642   →   043:001?   →   065V   →   001</text>
+<text font-family="Arial, sans-serif" x="44" y="460" font-size="18" font-weight="400" fill="#435c69" text-anchor="start">La primera lectura de 001 en R es dudosa. En Ab2 el recuento depende de separar 300, 074fy y 021.</text>
+<rect x="40" y="490" width="1020" height="2" fill="#c2d0d4"/>
+<text font-family="Arial, sans-serif" x="42" y="537" font-size="29" font-weight="700" fill="#142c42" text-anchor="start">Entre 007 y 034</text>
+<text font-family="Arial, sans-serif" x="42" y="570" font-size="19" font-weight="400" fill="#435c69" text-anchor="start">En Pr8 los dos números son contiguos. Qr8 contiene once componentes entre ellos.</text>
+<rect x="40" y="593" width="1020" height="47" fill="#eaf0f2"/>
+<text font-family="Arial, sans-serif" x="48" y="624" font-size="21" font-weight="700" fill="#142c42" text-anchor="start">Pr8</text>
+<text font-family="Arial, sans-serif" x="160" y="624" font-size="20" font-weight="700" fill="#185488" text-anchor="middle">007</text>
+<text font-family="Arial, sans-serif" x="575" y="624" font-size="20" font-weight="400" fill="#435c69" text-anchor="middle">sin componentes intermedios</text>
+<text font-family="Arial, sans-serif" x="1008" y="624" font-size="20" font-weight="700" fill="#185488" text-anchor="middle">034</text>
+<rect x="40" y="642" width="1020" height="47" fill="#dcebe8"/>
+<text font-family="Arial, sans-serif" x="48" y="673" font-size="21" font-weight="700" fill="#142c42" text-anchor="start">Qr8</text>
+<text font-family="Arial, sans-serif" x="160" y="673" font-size="20" font-weight="700" fill="#185488" text-anchor="middle">007</text>
+<text font-family="Arial, sans-serif" x="575" y="673" font-size="20" font-weight="700" fill="#006457" text-anchor="middle">093j 306.003a 028x.095j 073f 001 057c 001 607.074f</text>
+<text font-family="Arial, sans-serif" x="1008" y="673" font-size="20" font-weight="700" fill="#185488" text-anchor="middle">034d</text>
+<rect x="40" y="691" width="1020" height="47" fill="#eaf0f2"/>
+<text font-family="Arial, sans-serif" x="48" y="722" font-size="21" font-weight="700" fill="#142c42" text-anchor="start">Hr9</text>
+<text font-family="Arial, sans-serif" x="160" y="722" font-size="20" font-weight="700" fill="#185488" text-anchor="middle">007</text>
+<text font-family="Arial, sans-serif" x="575" y="722" font-size="20" font-weight="400" fill="#435c69" text-anchor="middle">093j y zona ilegible</text>
+<text font-family="Arial, sans-serif" x="1008" y="722" font-size="20" font-weight="700" fill="#8d4a17" text-anchor="middle">?</text>
+<text font-family="Arial, sans-serif" x="42" y="780" font-size="18" font-weight="400" fill="#435c69" text-anchor="start">La posición compartida permite comparar los pasajes. La pronunciación y el significado siguen abiertos.</text>
+</svg>
