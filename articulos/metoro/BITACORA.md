@@ -54,3 +54,11 @@ El control de orden distingue la secuencia de las líneas de la orientación de 
 Se corrigió la prioridad de la inversión de Keiti. Barthel ya discutió el recorrido y la comparación en los dos sentidos. Se incorporaron los antecedentes cuantitativos de Scheuermann y rochal y el estudio de hipótesis alternativas al nombramiento. Se precisó qué fuentes se han contrastado por pasaje o se conocen a través de otras ediciones. La ficha de Jaussen y los resúmenes editoriales de Fischer no sustituyen sus textos completos.
 
 El [corte de datos y programas](https://github.com/rodrigoioyz/RongoRongo/tree/72ffc6f50950241b0ab880ee4fe47cc223ffd373/articulos/metoro) conserva la numeración de las versiones y separa la propuesta inicial de la matriz utilizada en el artículo.
+
+## M08 · Simulaciones ampliadas, controles y reproducción
+
+Se completaron 20.000 recitados simulados distintos por versión en cuatro versiones relacionadas. Son 6.800 por versión en la réplica inicial y otros 13.200 en la extensión. La repetición de un cálculo para comprobar un umbral no se cuenta como nuevo recitado. Los escenarios comparten semillas entre versiones.
+
+En el corte de análisis la prueba arrojó 2, 6, 2 y 1 falsos positivos en 200 ensayos por condición. La sensibilidad cuando el vecino anterior influye con probabilidad 0,50 desciende del 79–87 % al 42–57 % si la expresión asociada a cada combinación se selecciona y reutiliza dentro de cada pieza. La diferencia impide atribuir a cualquier forma de lectura la potencia estimada para un mecanismo particular.
+
+El ensayo de reproducción desde el paquete con el motor de Python validó los localizadores y las matrices, y reprodujo el inventario y los resultados de numerales. Se conservan los programas de referencia y de cálculo acelerado.
