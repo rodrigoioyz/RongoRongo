@@ -1,0 +1,5 @@
+modelo	semilla	minFamilias	campos	posicionesVariables	observado	media	simulaciones	igualOSuperior	fraccionAjustada
+linea	72501	3	2600	2579	1	0.41964	9999	3876	0.3877
+linea	72501	2	2600	2579	11	3.16072	9999	0	0.0001
+serie	72502	3	2600	1181	1	0.73317	9999	6144	0.6145
+serie	72502	2	2600	1181	11	8.53455	9999	1283	0.1284
