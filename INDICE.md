@@ -6,6 +6,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Los trazos f en 33 bases](#los-trazos-f-en-33-bases)
 - [Variantes entre piezas, estilos y ediciones](#variantes-entre-piezas-estilos-y-ediciones)
 - [Barras del Bastón y predicción de 076](#barras-del-bastón-y-predicción-de-076)
 - [La elección de 099 y el orden de 605](#la-elección-de-099-y-el-orden-de-605)
@@ -27,6 +28,27 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Los trazos f en 33 bases
+
+- [B652 · Cómo distinguir un cambio de significado de una convención gráfica](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/plan.md)
+- [B653 · Qué bases permiten aislar la f en catorce objetos](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/poblacion.md)
+- [B654 · Las otras bases y familias no anticipan el trazo por sus vecinos](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/transferencia.md)
+- [B655 · Ningún cambio aislado de f en ventanas de cinco componentes](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/paralelos.md)
+- [B656 · La forma con f aparece menos en compuestos, con excepciones](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/contacto.md)
+- [B657 · Las coincidencias editoriales y el caso dudoso que sostiene 522 en D](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/cotejo.md)
+- [B658 · La diferencia de unión resiste al cambio de línea y de matriz](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/sensibilidad.md)
+- [B659 · En 21 de 30 bases la forma con f es proporcionalmente más ancha en ambos dibujos](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/cajas.md)
+- [B660 · 073 es la única base que supera el ajuste de 33 comparaciones por objeto](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/individual.md)
+- [B661 · Cómo distinguir una sustitución de 006 o 064 de dos construcciones distintas](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/plan073.md)
+- [B662 · El acompañante de 073 predice la ausencia de f pero no se demuestra reemplazo](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/puesto.md)
+- [B663 · ¿Qué borde lleva los trazos y cambia con la construcción?](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/planBorde.md)
+- [B664 · El borde local distingue mejor los dos diseños de 073](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/borde.md)
+- [B665 · En marcos cortos se aísla f, pero casi siempre entre dos signos repetidos](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/cortos.md)
+- [B666 · La f con otras letras como prueba de la definición gráfica](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/planCombinadas.md)
+- [B667 · Las otras letras conservan parte del rasgo de borde y cambian la pauta de unión](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/combinadas.md)
+- [B668 · Qué interpretaciones se pueden distinguir sin recitados](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/significado.md)
+- [B669 · Los trazos f en 33 bases y lo que cambia al acompañar a 073](https://github.com/rodrigoioyz/RongoRongo/blob/8f6cfd363d51db480f782ef44fbba97e4215c1b6/familiaF/README.md)
 
 ## Variantes entre piezas, estilos y ediciones
 
