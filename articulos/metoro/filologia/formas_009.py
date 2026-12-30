@@ -1,4 +1,4 @@
-"""M20. Recuentos dirigidos en las 83 líneas. Ejecutar con Python 3.10+ y NumPy."""
+"""M20–M21. Recuentos dirigidos en las 83 líneas. Ejecutar con Python 3.10+ y NumPy."""
 from collections import Counter
 from pathlib import Path
 import csv
@@ -46,14 +46,14 @@ def pares(G, S, ng, ns, margen):
     return dp(0, 0)[2]
 
 
-def analizar(datos, codes, margen, detalle=False):
+def analizar(datos, codes, margen, detalle=False, inventario=(9,)):
     tot = Counter()
     lineas = {}
     by = {t:Counter() for t in "ABCE"}
     assert set(W) == {name for name, _, _ in datos}
     for name, _, grupos in datos:
         ns, ng = len(W[name]), len(grupos)
-        G = [i for i, g in enumerate(grupos) if 9 in g]
+        G = [i for i, g in enumerate(grupos) if any(x in inventario for x in g)]
         S = [j for j, s in enumerate(W[name]) if any(w in codes for w in s)]
         if not G and not S:
             continue
@@ -102,6 +102,13 @@ def main():
                        "ragi_2.5":analizar(datos,{4},5),
                        "ambas_1":analizar(datos,{4,436},2),
                        "ambas_4":analizar(datos,{4,436},8)}
+        # Barthel 1958, p. 162 n. 8 (continúa en p. 163). No sumar dos veces un grupo.
+        ampliado = (9, *range(590, 600))
+        for dist in (1, 2.5, 4):
+            res = analizar(datos, {4,436}, int(2*dist), True, ampliado)
+            if dist != 2.5:
+                res.pop("por_linea")
+            out[f"D{d}"][f"ampliado_{dist}"] = res
         print(d, {k:v["total"] for k,v in out[f"D{d}"].items()})
     print(out["frecuencias"], out["extension"])
     dest = BASE / "filologia" / "formas_009.json"

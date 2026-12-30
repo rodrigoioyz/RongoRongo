@@ -17,7 +17,8 @@ El facsímil se conserva sin modificaciones. Procede de la Biblioteca Tomás Nav
 La edición de Jaussen de 1893 describe cómo dividió el canto. Al interpretar los 78 aciertos de 83 hay que tener en cuenta que las cuatro piezas comparten anotador. Los dos resúmenes y la discusión del artículo incorporan esa limitación.
 
 - [Facsímil de Jaussen y recuentos por pieza](fuentes/JAUSSEN.md). Las 83 líneas coinciden. Los totales de caracteres, segmentos y grupos gráficos difieren.
-- [Alcance de la consulta de Fischer](BIBLIOGRAFIA.md). Se especifican los tres resúmenes y la cita indirecta de la p. 53. No se dispuso del libro íntegro.
+- [Fischer en su contexto](fuentes/FISCHER.md). Consulta directa del cuerpo del capítulo 9, pp. 47–57, el pasaje de las pp. 227–228 y las notas de las pp. 570–573. Queda pendiente el libro íntegro.
+- [Control sin posición en ambas fases](SIN_POSICION.md) y [contraste de la familia 009](filologia/README.md#el-caso-009-en-fischer).
 - [Cotejo y controles reproducibles](filologia/README.md). Incluyen la última página del repertorio, seis pasajes dudosos, grafías, numerales y el glosario tras reagrupar códigos. No se alteraron los datos del análisis principal.
 
 La [versión anterior del artículo](https://github.com/rodrigoioyz/RongoRongo/blob/9580a96958591a2544b87c9b11e9922c3343ebf0/articulos/metoro/ARTICULO.md) se conserva en la historia. El control con IA del impreso no sustituye la revisión de los manuscritos por especialistas y hablantes de rapanui.

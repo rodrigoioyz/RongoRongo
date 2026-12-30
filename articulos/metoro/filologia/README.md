@@ -139,3 +139,20 @@ Las coincidencias de esta tabla exigen contigüidad dentro del segmento. El núm
 De los 34 casos de *rua* como palabra separada, cinco llevan *e* inmediatamente antes en el segmento. Los dos de *toru* llevan *e*. Agregar todo *rua* sumaría 29 menciones potenciales a una sola clase. Se mantienen los objetivos originales. En la p. 32 del repertorio de Jaussen, I2 e I8 ilustran un ave de dos cabezas y un pez de dos colas. Barthel (pp. 206, nn. 2–3 y 209, tipo f, fila 85) discute estos referentes. Una expresión cuantitativa puede describir dos partes de una figura sin que haya dos grupos iguales seguidos. Las cinco ocurrencias internas de *manu kake rua* y los tres segmentos completos de I2 responden a reglas de búsqueda diferentes.
 
 [Programa](formas_009.py) · [Concordancia, denominadores, parejas e histogramas de giros](formas_009.json). Desde la raíz, ejecutar `python articulos/metoro/filologia/formas_009.py`. Se requiere NumPy. Los resultados no cambian las matrices ni los filtros del contraste de numerales.
+
+## Efecto de ampliar la clasificación gráfica
+
+[Barthel (1958, p. 162, n. 8, continuación en la p. 163)](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=173) analiza los tipos 590–599 como personificaciones con 9. El segundo control conserva las mismas reglas de M20 y acepta grupos con 009 **o** cualquiera de esos diez números. Cada grupo se cuenta una vez. Esta clasificación sigue una propuesta del investigador. Las matrices no conservan todas sus distinciones de variante y soporte.
+
+| Inventario ampliado | D1 | D2 |
+|---|---:|---:|
+| Grupos candidatos | 116 | 111 |
+| Pares a distancia ≤ 1 | 57 | 60 |
+| Pares a distancia ≤ 2,5 | 94 | 93 |
+| Media de giros, margen 2,5 | 30,36 | 30,35 |
+| Pares a distancia ≤ 4 | 105 | 102 |
+| Máximo dentro de línea | 107 | 103 |
+
+El comienzo de Br1 ilustra la diferencia (Barthel, pp. 47, 173 y 211). Las dos transcripciones registran 595 en el primer grupo y 595 con 001 en el sexto. Hay *ragi* en los segmentos 1 y 5. Al ampliar el inventario, Br1 pasa de cero a cinco pares en cada edición. Entre todas las líneas se incorporan 23 y 22 candidatos, con una ganancia neta de 17 y 15 pares. La proporción por candidato baja del 82,8 al 81,0 % y del 87,6 al 83,8 %. El cambio de clasificación afecta tanto al numerador como al denominador.
+
+Los campos `ampliado_*` de [formas_009.json](formas_009.json) separan el segundo control. En ellos, `g9` recoge todos los candidatos de la familia ampliada y `simple` significa un único código en la matriz, aun cuando Barthel lo analizara como compuesto. No se cambió ninguna matriz.

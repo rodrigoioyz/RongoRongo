@@ -128,3 +128,7 @@ Se leyó directamente el cuerpo del capítulo 9 y se cotejó la p. 53 con las pp
 ## M20 · Grafías y cantidades
 
 El [control de 009](filologia/README.md#el-caso-009-en-fischer) encontró 77/93 y 78/89 grupos próximos a segmentos distintos con *ragi* o *rangi* en las 83 líneas. La distancia y el límite de línea afectan al resultado. Se localizan cuatro líneas con déficit incluso sin límite de distancia. El 95 % de Fischer carece en los pasajes cotejados de un denominador reproducible. Se precisó también qué expresiones de cantidad quedan fuera de la prueba de rachas y se ampliaron los [antecedentes](BIBLIOGRAFIA.md).
+
+## M21 · Dos controles de sensibilidad
+
+El [modelo sin posición en ambas fases](SIN_POSICION.md) acierta en 35 y 33 líneas. Con presencia binaria acierta en 30 por edición, con una diferencia importante en Tahua. La [ampliación a 590–599](filologia/README.md#efecto-de-ampliar-la-clasificación-gráfica) sigue el criterio de Barthel, p. 162, n. 8. Los resultados de M20 permanecen en campos separados. No se volvieron a simular los vecinos ni se modificaron las cifras del análisis original.

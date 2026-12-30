@@ -1,0 +1,2494 @@
+{
+  "recitado": "recitado_98.json",
+  "iteraciones": 8,
+  "suavizado": {
+    "peso": 0.7,
+    "piso": 2e-05
+  },
+  "semilla": "default_rng([11, e]), e=0 para D1 y e=1 para D2",
+  "permutaciones": 20000,
+  "orden": "ABCE",
+  "nulo": "Etiquetas dentro de cada pieza con predicciones fijas. Cola superior con corrección +1.",
+  "empates": "Margen absoluto hasta 1e-12. Se elige el primer máximo exacto.",
+  "autocontroles": [
+    "EM escalar en cada iteración",
+    "razón escalar con códigos inéditos",
+    "inversión y unión de grupos en ambas matrices"
+  ],
+  "D1": {
+    "componentes": 4837,
+    "palabras": 14709,
+    "codigo_verbal_0": 227,
+    "frecuencias": {
+      "aciertos": 35,
+      "lineas": 83,
+      "empates": 0,
+      "nulo": {
+        "media": 4.0186,
+        "maximo": 14,
+        "histograma": {
+          "0": 296,
+          "1": 1335,
+          "2": 2844,
+          "3": 3907,
+          "4": 4098,
+          "5": 3333,
+          "6": 2099,
+          "7": 1215,
+          "8": 532,
+          "9": 230,
+          "10": 82,
+          "11": 24,
+          "12": 4,
+          "14": 1
+        },
+        "iguales_o_mayores": 0,
+        "p": 4.999750012499375e-05
+      },
+      "por_pieza": {
+        "A": {
+          "aciertos": 5,
+          "lineas": 16,
+          "empates": 0,
+          "nulo": {
+            "media": 1.0001,
+            "maximo": 6,
+            "histograma": {
+              "0": 7060,
+              "1": 7612,
+              "2": 3893,
+              "3": 1168,
+              "4": 237,
+              "5": 28,
+              "6": 2
+            },
+            "iguales_o_mayores": 30,
+            "p": 0.0015499225038748063
+          },
+          "predicciones": [
+            {
+              "linea": "Ab1",
+              "prediccion": "Aa4",
+              "empates": [],
+              "margen": 0.007925588081
+            },
+            {
+              "linea": "Ab2",
+              "prediccion": "Ab3",
+              "empates": [],
+              "margen": 0.026716934982
+            },
+            {
+              "linea": "Ab3",
+              "prediccion": "Ab3",
+              "empates": [],
+              "margen": 0.020201004826
+            },
+            {
+              "linea": "Ab4",
+              "prediccion": "Aa3",
+              "empates": [],
+              "margen": 0.00570832257
+            },
+            {
+              "linea": "Ab5",
+              "prediccion": "Ab3",
+              "empates": [],
+              "margen": 0.018545326075
+            },
+            {
+              "linea": "Ab6",
+              "prediccion": "Ab6",
+              "empates": [],
+              "margen": 0.013105445566
+            },
+            {
+              "linea": "Ab7",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.002049690722
+            },
+            {
+              "linea": "Ab8",
+              "prediccion": "Ab8",
+              "empates": [],
+              "margen": 0.014350972257
+            },
+            {
+              "linea": "Aa1",
+              "prediccion": "Aa6",
+              "empates": [],
+              "margen": 0.013986309137
+            },
+            {
+              "linea": "Aa2",
+              "prediccion": "Aa6",
+              "empates": [],
+              "margen": 0.009411468705
+            },
+            {
+              "linea": "Aa3",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.007026587923
+            },
+            {
+              "linea": "Aa4",
+              "prediccion": "Aa4",
+              "empates": [],
+              "margen": 0.0274000805
+            },
+            {
+              "linea": "Aa5",
+              "prediccion": "Aa2",
+              "empates": [],
+              "margen": 0.00039348629
+            },
+            {
+              "linea": "Aa6",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.000617553259
+            },
+            {
+              "linea": "Aa7",
+              "prediccion": "Aa7",
+              "empates": [],
+              "margen": 0.00955214907
+            },
+            {
+              "linea": "Aa8",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.001812997217
+            }
+          ]
+        },
+        "B": {
+          "aciertos": 9,
+          "lineas": 22,
+          "empates": 0,
+          "nulo": {
+            "media": 1.0119,
+            "maximo": 7,
+            "histograma": {
+              "0": 7141,
+              "1": 7471,
+              "2": 3812,
+              "3": 1223,
+              "4": 301,
+              "5": 44,
+              "6": 6,
+              "7": 2
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Br1",
+              "prediccion": "Bv3",
+              "empates": [],
+              "margen": 0.026439813571
+            },
+            {
+              "linea": "Br2",
+              "prediccion": "Br2",
+              "empates": [],
+              "margen": 0.005067300809
+            },
+            {
+              "linea": "Br3",
+              "prediccion": "Br4",
+              "empates": [],
+              "margen": 0.00210445595
+            },
+            {
+              "linea": "Br4",
+              "prediccion": "Br5",
+              "empates": [],
+              "margen": 0.014017554254
+            },
+            {
+              "linea": "Br5",
+              "prediccion": "Br5",
+              "empates": [],
+              "margen": 0.015834618865
+            },
+            {
+              "linea": "Br6",
+              "prediccion": "Br6",
+              "empates": [],
+              "margen": 0.007783138573
+            },
+            {
+              "linea": "Br7",
+              "prediccion": "Br8",
+              "empates": [],
+              "margen": 0.014270798869
+            },
+            {
+              "linea": "Br8",
+              "prediccion": "Br8",
+              "empates": [],
+              "margen": 0.030579421697
+            },
+            {
+              "linea": "Br9",
+              "prediccion": "Bv6",
+              "empates": [],
+              "margen": 0.000574847145
+            },
+            {
+              "linea": "Br10",
+              "prediccion": "Br6",
+              "empates": [],
+              "margen": 0.012335237763
+            },
+            {
+              "linea": "Bv1",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.003624615321
+            },
+            {
+              "linea": "Bv2",
+              "prediccion": "Bv2",
+              "empates": [],
+              "margen": 0.02125199393
+            },
+            {
+              "linea": "Bv3",
+              "prediccion": "Bv3",
+              "empates": [],
+              "margen": 0.010243538821
+            },
+            {
+              "linea": "Bv4",
+              "prediccion": "Bv4",
+              "empates": [],
+              "margen": 0.004992770851
+            },
+            {
+              "linea": "Bv5",
+              "prediccion": "Br4",
+              "empates": [],
+              "margen": 0.015120048497
+            },
+            {
+              "linea": "Bv6",
+              "prediccion": "Br10",
+              "empates": [],
+              "margen": 0.005889860179
+            },
+            {
+              "linea": "Bv7",
+              "prediccion": "Bv3",
+              "empates": [],
+              "margen": 0.011247978154
+            },
+            {
+              "linea": "Bv8",
+              "prediccion": "Br10",
+              "empates": [],
+              "margen": 0.001190180156
+            },
+            {
+              "linea": "Bv9",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.001378540215
+            },
+            {
+              "linea": "Bv10",
+              "prediccion": "Br2",
+              "empates": [],
+              "margen": 0.024293550461
+            },
+            {
+              "linea": "Bv11",
+              "prediccion": "Bv11",
+              "empates": [],
+              "margen": 0.036796201574
+            },
+            {
+              "linea": "Bv12",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.073157904717
+            }
+          ]
+        },
+        "C": {
+          "aciertos": 13,
+          "lineas": 28,
+          "empates": 0,
+          "nulo": {
+            "media": 1.01335,
+            "maximo": 6,
+            "histograma": {
+              "0": 7063,
+              "1": 7496,
+              "2": 3900,
+              "3": 1239,
+              "4": 258,
+              "5": 42,
+              "6": 2
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Cb1",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.08101428864
+            },
+            {
+              "linea": "Cb2",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.05530760554
+            },
+            {
+              "linea": "Cb3",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.045652132839
+            },
+            {
+              "linea": "Cb4",
+              "prediccion": "Cb4",
+              "empates": [],
+              "margen": 0.066462668434
+            },
+            {
+              "linea": "Cb5",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.018987462137
+            },
+            {
+              "linea": "Cb6",
+              "prediccion": "Cb6",
+              "empates": [],
+              "margen": 0.083689909139
+            },
+            {
+              "linea": "Cb7",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.03410670591
+            },
+            {
+              "linea": "Cb8",
+              "prediccion": "Cb11",
+              "empates": [],
+              "margen": 0.000104325936
+            },
+            {
+              "linea": "Cb9",
+              "prediccion": "Cb9",
+              "empates": [],
+              "margen": 0.072965193124
+            },
+            {
+              "linea": "Cb10",
+              "prediccion": "Cb10",
+              "empates": [],
+              "margen": 0.006411286596
+            },
+            {
+              "linea": "Cb11",
+              "prediccion": "Cb8",
+              "empates": [],
+              "margen": 0.001643686809
+            },
+            {
+              "linea": "Cb12",
+              "prediccion": "Cb12",
+              "empates": [],
+              "margen": 0.005569782118
+            },
+            {
+              "linea": "Cb13",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.090698945465
+            },
+            {
+              "linea": "Cb14",
+              "prediccion": "Cb4",
+              "empates": [],
+              "margen": 0.051805682829
+            },
+            {
+              "linea": "Ca14",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.040708750293
+            },
+            {
+              "linea": "Ca13",
+              "prediccion": "Ca13",
+              "empates": [],
+              "margen": 0.129233282977
+            },
+            {
+              "linea": "Ca12",
+              "prediccion": "Ca12",
+              "empates": [],
+              "margen": 0.050944641072
+            },
+            {
+              "linea": "Ca11",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.001280768321
+            },
+            {
+              "linea": "Ca10",
+              "prediccion": "Ca11",
+              "empates": [],
+              "margen": 0.010459088782
+            },
+            {
+              "linea": "Ca9",
+              "prediccion": "Ca9",
+              "empates": [],
+              "margen": 0.098486153041
+            },
+            {
+              "linea": "Ca8",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.084527805465
+            },
+            {
+              "linea": "Ca7",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.112553584811
+            },
+            {
+              "linea": "Ca6",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.072343602624
+            },
+            {
+              "linea": "Ca5",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.01917623279
+            },
+            {
+              "linea": "Ca4",
+              "prediccion": "Ca4",
+              "empates": [],
+              "margen": 0.030323089527
+            },
+            {
+              "linea": "Ca3",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.088551214045
+            },
+            {
+              "linea": "Ca2",
+              "prediccion": "Ca2",
+              "empates": [],
+              "margen": 0.166733834438
+            },
+            {
+              "linea": "Ca1",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.002369565882
+            }
+          ]
+        },
+        "E": {
+          "aciertos": 8,
+          "lineas": 17,
+          "empates": 0,
+          "nulo": {
+            "media": 0.99325,
+            "maximo": 6,
+            "histograma": {
+              "0": 6805,
+              "1": 8060,
+              "2": 3839,
+              "3": 1091,
+              "4": 173,
+              "5": 30,
+              "6": 2
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Er1",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.029598191279
+            },
+            {
+              "linea": "Er2",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.190706709478
+            },
+            {
+              "linea": "Er3",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.202634120813
+            },
+            {
+              "linea": "Er4",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.053680367219
+            },
+            {
+              "linea": "Er5",
+              "prediccion": "Er5",
+              "empates": [],
+              "margen": 0.092203756097
+            },
+            {
+              "linea": "Er6",
+              "prediccion": "Er6",
+              "empates": [],
+              "margen": 0.002411550932
+            },
+            {
+              "linea": "Er7",
+              "prediccion": "Ev7",
+              "empates": [],
+              "margen": 0.000986781523
+            },
+            {
+              "linea": "Er8",
+              "prediccion": "Ev4",
+              "empates": [],
+              "margen": 0.005412333047
+            },
+            {
+              "linea": "Er9",
+              "prediccion": "Er9",
+              "empates": [],
+              "margen": 0.077101818046
+            },
+            {
+              "linea": "Ev1",
+              "prediccion": "Ev1",
+              "empates": [],
+              "margen": 0.022685328104
+            },
+            {
+              "linea": "Ev2",
+              "prediccion": "Ev4",
+              "empates": [],
+              "margen": 0.026108336703
+            },
+            {
+              "linea": "Ev3",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.024622755306
+            },
+            {
+              "linea": "Ev4",
+              "prediccion": "Ev4",
+              "empates": [],
+              "margen": 0.121645924979
+            },
+            {
+              "linea": "Ev5",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.024628504612
+            },
+            {
+              "linea": "Ev6",
+              "prediccion": "Er4",
+              "empates": [],
+              "margen": 0.001053285197
+            },
+            {
+              "linea": "Ev7",
+              "prediccion": "Ev7",
+              "empates": [],
+              "margen": 0.083761333348
+            },
+            {
+              "linea": "Ev8",
+              "prediccion": "Ev8",
+              "empates": [],
+              "margen": 0.183456297646
+            }
+          ]
+        }
+      }
+    },
+    "presencia": {
+      "aciertos": 30,
+      "lineas": 83,
+      "empates": 0,
+      "nulo": {
+        "media": 3.9893,
+        "maximo": 13,
+        "histograma": {
+          "0": 345,
+          "1": 1422,
+          "2": 2885,
+          "3": 3965,
+          "4": 4042,
+          "5": 3151,
+          "6": 2030,
+          "7": 1253,
+          "8": 546,
+          "9": 223,
+          "10": 90,
+          "11": 27,
+          "12": 20,
+          "13": 1
+        },
+        "iguales_o_mayores": 0,
+        "p": 4.999750012499375e-05
+      },
+      "por_pieza": {
+        "A": {
+          "aciertos": 1,
+          "lineas": 16,
+          "empates": 0,
+          "nulo": {
+            "media": 0.99635,
+            "maximo": 7,
+            "histograma": {
+              "0": 7129,
+              "1": 7610,
+              "2": 3826,
+              "3": 1140,
+              "4": 242,
+              "5": 42,
+              "6": 10,
+              "7": 1
+            },
+            "iguales_o_mayores": 12871,
+            "p": 0.6435678216089196
+          },
+          "predicciones": [
+            {
+              "linea": "Ab1",
+              "prediccion": "Aa4",
+              "empates": [],
+              "margen": 0.038039708804
+            },
+            {
+              "linea": "Ab2",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.000140829071
+            },
+            {
+              "linea": "Ab3",
+              "prediccion": "Ab2",
+              "empates": [],
+              "margen": 0.004134758022
+            },
+            {
+              "linea": "Ab4",
+              "prediccion": "Aa2",
+              "empates": [],
+              "margen": 0.002157075048
+            },
+            {
+              "linea": "Ab5",
+              "prediccion": "Aa7",
+              "empates": [],
+              "margen": 0.006523196611
+            },
+            {
+              "linea": "Ab6",
+              "prediccion": "Aa2",
+              "empates": [],
+              "margen": 0.071927783463
+            },
+            {
+              "linea": "Ab7",
+              "prediccion": "Aa8",
+              "empates": [],
+              "margen": 0.020851181117
+            },
+            {
+              "linea": "Ab8",
+              "prediccion": "Ab8",
+              "empates": [],
+              "margen": 0.028990356523
+            },
+            {
+              "linea": "Aa1",
+              "prediccion": "Aa2",
+              "empates": [],
+              "margen": 0.026161682659
+            },
+            {
+              "linea": "Aa2",
+              "prediccion": "Ab4",
+              "empates": [],
+              "margen": 0.023688518096
+            },
+            {
+              "linea": "Aa3",
+              "prediccion": "Ab4",
+              "empates": [],
+              "margen": 0.014173599284
+            },
+            {
+              "linea": "Aa4",
+              "prediccion": "Ab3",
+              "empates": [],
+              "margen": 0.023856186539
+            },
+            {
+              "linea": "Aa5",
+              "prediccion": "Aa8",
+              "empates": [],
+              "margen": 0.023918030158
+            },
+            {
+              "linea": "Aa6",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.042078865197
+            },
+            {
+              "linea": "Aa7",
+              "prediccion": "Ab4",
+              "empates": [],
+              "margen": 0.020957310302
+            },
+            {
+              "linea": "Aa8",
+              "prediccion": "Ab5",
+              "empates": [],
+              "margen": 0.002941720568
+            }
+          ]
+        },
+        "B": {
+          "aciertos": 7,
+          "lineas": 22,
+          "empates": 0,
+          "nulo": {
+            "media": 0.9997,
+            "maximo": 6,
+            "histograma": {
+              "0": 7321,
+              "1": 7426,
+              "2": 3652,
+              "3": 1225,
+              "4": 300,
+              "5": 67,
+              "6": 9
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Br1",
+              "prediccion": "Br2",
+              "empates": [],
+              "margen": 0.003334654765
+            },
+            {
+              "linea": "Br2",
+              "prediccion": "Br9",
+              "empates": [],
+              "margen": 0.019590371211
+            },
+            {
+              "linea": "Br3",
+              "prediccion": "Br3",
+              "empates": [],
+              "margen": 0.068006752048
+            },
+            {
+              "linea": "Br4",
+              "prediccion": "Br4",
+              "empates": [],
+              "margen": 0.091019454959
+            },
+            {
+              "linea": "Br5",
+              "prediccion": "Bv6",
+              "empates": [],
+              "margen": 0.00379976973
+            },
+            {
+              "linea": "Br6",
+              "prediccion": "Br9",
+              "empates": [],
+              "margen": 0.008567157412
+            },
+            {
+              "linea": "Br7",
+              "prediccion": "Bv8",
+              "empates": [],
+              "margen": 0.073943470849
+            },
+            {
+              "linea": "Br8",
+              "prediccion": "Br8",
+              "empates": [],
+              "margen": 0.008036302221
+            },
+            {
+              "linea": "Br9",
+              "prediccion": "Br1",
+              "empates": [],
+              "margen": 0.002383086836
+            },
+            {
+              "linea": "Br10",
+              "prediccion": "Br6",
+              "empates": [],
+              "margen": 0.030103336583
+            },
+            {
+              "linea": "Bv1",
+              "prediccion": "Bv1",
+              "empates": [],
+              "margen": 0.030967597552
+            },
+            {
+              "linea": "Bv2",
+              "prediccion": "Bv2",
+              "empates": [],
+              "margen": 0.035076597086
+            },
+            {
+              "linea": "Bv3",
+              "prediccion": "Bv3",
+              "empates": [],
+              "margen": 0.001858210507
+            },
+            {
+              "linea": "Bv4",
+              "prediccion": "Bv9",
+              "empates": [],
+              "margen": 0.042391704328
+            },
+            {
+              "linea": "Bv5",
+              "prediccion": "Br5",
+              "empates": [],
+              "margen": 0.061675849343
+            },
+            {
+              "linea": "Bv6",
+              "prediccion": "Bv7",
+              "empates": [],
+              "margen": 0.016500808613
+            },
+            {
+              "linea": "Bv7",
+              "prediccion": "Bv9",
+              "empates": [],
+              "margen": 0.017116232988
+            },
+            {
+              "linea": "Bv8",
+              "prediccion": "Br10",
+              "empates": [],
+              "margen": 0.022275731782
+            },
+            {
+              "linea": "Bv9",
+              "prediccion": "Br8",
+              "empates": [],
+              "margen": 0.001750679792
+            },
+            {
+              "linea": "Bv10",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.035926045426
+            },
+            {
+              "linea": "Bv11",
+              "prediccion": "Bv8",
+              "empates": [],
+              "margen": 0.086028640077
+            },
+            {
+              "linea": "Bv12",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.055598283788
+            }
+          ]
+        },
+        "C": {
+          "aciertos": 13,
+          "lineas": 28,
+          "empates": 0,
+          "nulo": {
+            "media": 0.9982,
+            "maximo": 6,
+            "histograma": {
+              "0": 7218,
+              "1": 7571,
+              "2": 3630,
+              "3": 1247,
+              "4": 279,
+              "5": 54,
+              "6": 1
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Cb1",
+              "prediccion": "Cb2",
+              "empates": [],
+              "margen": 0.070090536298
+            },
+            {
+              "linea": "Cb2",
+              "prediccion": "Cb2",
+              "empates": [],
+              "margen": 0.007012818448
+            },
+            {
+              "linea": "Cb3",
+              "prediccion": "Cb3",
+              "empates": [],
+              "margen": 0.083082441489
+            },
+            {
+              "linea": "Cb4",
+              "prediccion": "Cb4",
+              "empates": [],
+              "margen": 0.119732183766
+            },
+            {
+              "linea": "Cb5",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.069338906725
+            },
+            {
+              "linea": "Cb6",
+              "prediccion": "Cb6",
+              "empates": [],
+              "margen": 0.067462932367
+            },
+            {
+              "linea": "Cb7",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.071071153534
+            },
+            {
+              "linea": "Cb8",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.010278674011
+            },
+            {
+              "linea": "Cb9",
+              "prediccion": "Cb9",
+              "empates": [],
+              "margen": 0.009261441906
+            },
+            {
+              "linea": "Cb10",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.012081761507
+            },
+            {
+              "linea": "Cb11",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.022550924878
+            },
+            {
+              "linea": "Cb12",
+              "prediccion": "Cb12",
+              "empates": [],
+              "margen": 0.008245002073
+            },
+            {
+              "linea": "Cb13",
+              "prediccion": "Cb13",
+              "empates": [],
+              "margen": 0.011410597989
+            },
+            {
+              "linea": "Cb14",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.240850907561
+            },
+            {
+              "linea": "Ca14",
+              "prediccion": "Ca1",
+              "empates": [],
+              "margen": 0.006451042929
+            },
+            {
+              "linea": "Ca13",
+              "prediccion": "Ca13",
+              "empates": [],
+              "margen": 0.012002272328
+            },
+            {
+              "linea": "Ca12",
+              "prediccion": "Ca6",
+              "empates": [],
+              "margen": 0.002346297039
+            },
+            {
+              "linea": "Ca11",
+              "prediccion": "Cb6",
+              "empates": [],
+              "margen": 0.000288833585
+            },
+            {
+              "linea": "Ca10",
+              "prediccion": "Cb10",
+              "empates": [],
+              "margen": 0.11900910468
+            },
+            {
+              "linea": "Ca9",
+              "prediccion": "Ca9",
+              "empates": [],
+              "margen": 0.106499197745
+            },
+            {
+              "linea": "Ca8",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.254281217791
+            },
+            {
+              "linea": "Ca7",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.054899677301
+            },
+            {
+              "linea": "Ca6",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.08458658083
+            },
+            {
+              "linea": "Ca5",
+              "prediccion": "Cb2",
+              "empates": [],
+              "margen": 0.025933327921
+            },
+            {
+              "linea": "Ca4",
+              "prediccion": "Ca4",
+              "empates": [],
+              "margen": 0.085093692462
+            },
+            {
+              "linea": "Ca3",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.141010096469
+            },
+            {
+              "linea": "Ca2",
+              "prediccion": "Ca2",
+              "empates": [],
+              "margen": 0.094330594192
+            },
+            {
+              "linea": "Ca1",
+              "prediccion": "Cb13",
+              "empates": [],
+              "margen": 0.021144408858
+            }
+          ]
+        },
+        "E": {
+          "aciertos": 9,
+          "lineas": 17,
+          "empates": 0,
+          "nulo": {
+            "media": 0.99505,
+            "maximo": 7,
+            "histograma": {
+              "0": 7166,
+              "1": 7585,
+              "2": 3774,
+              "3": 1180,
+              "4": 254,
+              "5": 35,
+              "6": 5,
+              "7": 1
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Er1",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.051755849233
+            },
+            {
+              "linea": "Er2",
+              "prediccion": "Er2",
+              "empates": [],
+              "margen": 0.01808347894
+            },
+            {
+              "linea": "Er3",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.075953129952
+            },
+            {
+              "linea": "Er4",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.017288210373
+            },
+            {
+              "linea": "Er5",
+              "prediccion": "Er5",
+              "empates": [],
+              "margen": 0.060990240621
+            },
+            {
+              "linea": "Er6",
+              "prediccion": "Ev7",
+              "empates": [],
+              "margen": 0.007170963049
+            },
+            {
+              "linea": "Er7",
+              "prediccion": "Er7",
+              "empates": [],
+              "margen": 0.040699291805
+            },
+            {
+              "linea": "Er8",
+              "prediccion": "Er7",
+              "empates": [],
+              "margen": 0.048622310135
+            },
+            {
+              "linea": "Er9",
+              "prediccion": "Er9",
+              "empates": [],
+              "margen": 0.055673944878
+            },
+            {
+              "linea": "Ev1",
+              "prediccion": "Er1",
+              "empates": [],
+              "margen": 0.02572856911
+            },
+            {
+              "linea": "Ev2",
+              "prediccion": "Ev5",
+              "empates": [],
+              "margen": 0.016416054892
+            },
+            {
+              "linea": "Ev3",
+              "prediccion": "Ev3",
+              "empates": [],
+              "margen": 0.007346080486
+            },
+            {
+              "linea": "Ev4",
+              "prediccion": "Er6",
+              "empates": [],
+              "margen": 0.060767530705
+            },
+            {
+              "linea": "Ev5",
+              "prediccion": "Ev7",
+              "empates": [],
+              "margen": 0.014340727914
+            },
+            {
+              "linea": "Ev6",
+              "prediccion": "Ev6",
+              "empates": [],
+              "margen": 0.006534643068
+            },
+            {
+              "linea": "Ev7",
+              "prediccion": "Ev7",
+              "empates": [],
+              "margen": 0.109286450671
+            },
+            {
+              "linea": "Ev8",
+              "prediccion": "Ev8",
+              "empates": [],
+              "margen": 0.078049957646
+            }
+          ]
+        }
+      }
+    }
+  },
+  "D2": {
+    "componentes": 4780,
+    "palabras": 14709,
+    "codigo_verbal_0": 227,
+    "frecuencias": {
+      "aciertos": 33,
+      "lineas": 83,
+      "empates": 0,
+      "nulo": {
+        "media": 4.0036,
+        "maximo": 12,
+        "histograma": {
+          "0": 307,
+          "1": 1312,
+          "2": 2859,
+          "3": 3999,
+          "4": 4076,
+          "5": 3289,
+          "6": 2129,
+          "7": 1181,
+          "8": 517,
+          "9": 224,
+          "10": 81,
+          "11": 19,
+          "12": 7
+        },
+        "iguales_o_mayores": 0,
+        "p": 4.999750012499375e-05
+      },
+      "por_pieza": {
+        "A": {
+          "aciertos": 6,
+          "lineas": 16,
+          "empates": 0,
+          "nulo": {
+            "media": 0.9962,
+            "maximo": 7,
+            "histograma": {
+              "0": 7138,
+              "1": 7578,
+              "2": 3822,
+              "3": 1185,
+              "4": 242,
+              "5": 32,
+              "6": 2,
+              "7": 1
+            },
+            "iguales_o_mayores": 3,
+            "p": 0.000199990000499975
+          },
+          "predicciones": [
+            {
+              "linea": "Ab1",
+              "prediccion": "Aa4",
+              "empates": [],
+              "margen": 0.004118625513
+            },
+            {
+              "linea": "Ab2",
+              "prediccion": "Ab3",
+              "empates": [],
+              "margen": 0.028394937399
+            },
+            {
+              "linea": "Ab3",
+              "prediccion": "Ab3",
+              "empates": [],
+              "margen": 0.014616778997
+            },
+            {
+              "linea": "Ab4",
+              "prediccion": "Aa3",
+              "empates": [],
+              "margen": 0.000429995071
+            },
+            {
+              "linea": "Ab5",
+              "prediccion": "Ab3",
+              "empates": [],
+              "margen": 0.021262724287
+            },
+            {
+              "linea": "Ab6",
+              "prediccion": "Ab6",
+              "empates": [],
+              "margen": 0.010994454535
+            },
+            {
+              "linea": "Ab7",
+              "prediccion": "Ab2",
+              "empates": [],
+              "margen": 0.005174230156
+            },
+            {
+              "linea": "Ab8",
+              "prediccion": "Ab8",
+              "empates": [],
+              "margen": 0.015363000725
+            },
+            {
+              "linea": "Aa1",
+              "prediccion": "Aa6",
+              "empates": [],
+              "margen": 0.012206306714
+            },
+            {
+              "linea": "Aa2",
+              "prediccion": "Aa2",
+              "empates": [],
+              "margen": 0.027750058897
+            },
+            {
+              "linea": "Aa3",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.016305069911
+            },
+            {
+              "linea": "Aa4",
+              "prediccion": "Aa4",
+              "empates": [],
+              "margen": 0.023038404857
+            },
+            {
+              "linea": "Aa5",
+              "prediccion": "Ab8",
+              "empates": [],
+              "margen": 0.002848931691
+            },
+            {
+              "linea": "Aa6",
+              "prediccion": "Ab6",
+              "empates": [],
+              "margen": 0.000925757656
+            },
+            {
+              "linea": "Aa7",
+              "prediccion": "Aa7",
+              "empates": [],
+              "margen": 0.011895074811
+            },
+            {
+              "linea": "Aa8",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.00946064726
+            }
+          ]
+        },
+        "B": {
+          "aciertos": 8,
+          "lineas": 22,
+          "empates": 0,
+          "nulo": {
+            "media": 1.0082,
+            "maximo": 7,
+            "histograma": {
+              "0": 7145,
+              "1": 7519,
+              "2": 3743,
+              "3": 1277,
+              "4": 262,
+              "5": 47,
+              "6": 4,
+              "7": 3
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Br1",
+              "prediccion": "Bv3",
+              "empates": [],
+              "margen": 0.021105691595
+            },
+            {
+              "linea": "Br2",
+              "prediccion": "Bv9",
+              "empates": [],
+              "margen": 0.002621784815
+            },
+            {
+              "linea": "Br3",
+              "prediccion": "Br4",
+              "empates": [],
+              "margen": 0.009121669264
+            },
+            {
+              "linea": "Br4",
+              "prediccion": "Br5",
+              "empates": [],
+              "margen": 0.009078058037
+            },
+            {
+              "linea": "Br5",
+              "prediccion": "Br5",
+              "empates": [],
+              "margen": 0.002290125053
+            },
+            {
+              "linea": "Br6",
+              "prediccion": "Br6",
+              "empates": [],
+              "margen": 0.021410967177
+            },
+            {
+              "linea": "Br7",
+              "prediccion": "Bv8",
+              "empates": [],
+              "margen": 0.000416122824
+            },
+            {
+              "linea": "Br8",
+              "prediccion": "Br8",
+              "empates": [],
+              "margen": 0.033380706628
+            },
+            {
+              "linea": "Br9",
+              "prediccion": "Bv6",
+              "empates": [],
+              "margen": 0.003027891167
+            },
+            {
+              "linea": "Br10",
+              "prediccion": "Br4",
+              "empates": [],
+              "margen": 0.006107280581
+            },
+            {
+              "linea": "Bv1",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.000229143948
+            },
+            {
+              "linea": "Bv2",
+              "prediccion": "Bv2",
+              "empates": [],
+              "margen": 0.020023822483
+            },
+            {
+              "linea": "Bv3",
+              "prediccion": "Bv3",
+              "empates": [],
+              "margen": 0.001875607755
+            },
+            {
+              "linea": "Bv4",
+              "prediccion": "Bv4",
+              "empates": [],
+              "margen": 0.009588486927
+            },
+            {
+              "linea": "Bv5",
+              "prediccion": "Br4",
+              "empates": [],
+              "margen": 0.019615597892
+            },
+            {
+              "linea": "Bv6",
+              "prediccion": "Br10",
+              "empates": [],
+              "margen": 0.007274298625
+            },
+            {
+              "linea": "Bv7",
+              "prediccion": "Bv3",
+              "empates": [],
+              "margen": 0.006329338947
+            },
+            {
+              "linea": "Bv8",
+              "prediccion": "Br5",
+              "empates": [],
+              "margen": 0.007219457823
+            },
+            {
+              "linea": "Bv9",
+              "prediccion": "Br1",
+              "empates": [],
+              "margen": 0.005814977783
+            },
+            {
+              "linea": "Bv10",
+              "prediccion": "Br2",
+              "empates": [],
+              "margen": 0.010028202877
+            },
+            {
+              "linea": "Bv11",
+              "prediccion": "Bv11",
+              "empates": [],
+              "margen": 0.05652098606
+            },
+            {
+              "linea": "Bv12",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.057472275072
+            }
+          ]
+        },
+        "C": {
+          "aciertos": 11,
+          "lineas": 28,
+          "empates": 0,
+          "nulo": {
+            "media": 0.9989,
+            "maximo": 6,
+            "histograma": {
+              "0": 6982,
+              "1": 7759,
+              "2": 3852,
+              "3": 1152,
+              "4": 221,
+              "5": 29,
+              "6": 5
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Cb1",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.07426895443
+            },
+            {
+              "linea": "Cb2",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.035775613983
+            },
+            {
+              "linea": "Cb3",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.04916277014
+            },
+            {
+              "linea": "Cb4",
+              "prediccion": "Cb4",
+              "empates": [],
+              "margen": 0.05411881024
+            },
+            {
+              "linea": "Cb5",
+              "prediccion": "Ca13",
+              "empates": [],
+              "margen": 0.012800636565
+            },
+            {
+              "linea": "Cb6",
+              "prediccion": "Cb6",
+              "empates": [],
+              "margen": 0.011329552824
+            },
+            {
+              "linea": "Cb7",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.116879081696
+            },
+            {
+              "linea": "Cb8",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.060252985285
+            },
+            {
+              "linea": "Cb9",
+              "prediccion": "Cb9",
+              "empates": [],
+              "margen": 0.087702542655
+            },
+            {
+              "linea": "Cb10",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.044978496298
+            },
+            {
+              "linea": "Cb11",
+              "prediccion": "Ca13",
+              "empates": [],
+              "margen": 0.009653025008
+            },
+            {
+              "linea": "Cb12",
+              "prediccion": "Cb12",
+              "empates": [],
+              "margen": 0.003706208298
+            },
+            {
+              "linea": "Cb13",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.101716874081
+            },
+            {
+              "linea": "Cb14",
+              "prediccion": "Cb4",
+              "empates": [],
+              "margen": 0.045082538892
+            },
+            {
+              "linea": "Ca14",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.045070712031
+            },
+            {
+              "linea": "Ca13",
+              "prediccion": "Ca13",
+              "empates": [],
+              "margen": 0.110613301567
+            },
+            {
+              "linea": "Ca12",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.05142144652
+            },
+            {
+              "linea": "Ca11",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.172920567705
+            },
+            {
+              "linea": "Ca10",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.139419563948
+            },
+            {
+              "linea": "Ca9",
+              "prediccion": "Ca9",
+              "empates": [],
+              "margen": 0.078532690382
+            },
+            {
+              "linea": "Ca8",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.090929518572
+            },
+            {
+              "linea": "Ca7",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.103421517069
+            },
+            {
+              "linea": "Ca6",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.076395634801
+            },
+            {
+              "linea": "Ca5",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.004365206235
+            },
+            {
+              "linea": "Ca4",
+              "prediccion": "Ca4",
+              "empates": [],
+              "margen": 0.004764832989
+            },
+            {
+              "linea": "Ca3",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.076169957689
+            },
+            {
+              "linea": "Ca2",
+              "prediccion": "Ca2",
+              "empates": [],
+              "margen": 0.13991815735
+            },
+            {
+              "linea": "Ca1",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.001056191956
+            }
+          ]
+        },
+        "E": {
+          "aciertos": 8,
+          "lineas": 17,
+          "empates": 0,
+          "nulo": {
+            "media": 1.0003,
+            "maximo": 6,
+            "histograma": {
+              "0": 6745,
+              "1": 8022,
+              "2": 3952,
+              "3": 1070,
+              "4": 190,
+              "5": 16,
+              "6": 5
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Er1",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.024787213113
+            },
+            {
+              "linea": "Er2",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.198530273233
+            },
+            {
+              "linea": "Er3",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.214534076327
+            },
+            {
+              "linea": "Er4",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.068528098959
+            },
+            {
+              "linea": "Er5",
+              "prediccion": "Er5",
+              "empates": [],
+              "margen": 0.032185627606
+            },
+            {
+              "linea": "Er6",
+              "prediccion": "Er6",
+              "empates": [],
+              "margen": 0.01104984863
+            },
+            {
+              "linea": "Er7",
+              "prediccion": "Er6",
+              "empates": [],
+              "margen": 0.006676955026
+            },
+            {
+              "linea": "Er8",
+              "prediccion": "Ev4",
+              "empates": [],
+              "margen": 0.002561135697
+            },
+            {
+              "linea": "Er9",
+              "prediccion": "Er9",
+              "empates": [],
+              "margen": 0.059824464135
+            },
+            {
+              "linea": "Ev1",
+              "prediccion": "Ev1",
+              "empates": [],
+              "margen": 0.019923717079
+            },
+            {
+              "linea": "Ev2",
+              "prediccion": "Ev4",
+              "empates": [],
+              "margen": 0.026250648823
+            },
+            {
+              "linea": "Ev3",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.002979997909
+            },
+            {
+              "linea": "Ev4",
+              "prediccion": "Ev4",
+              "empates": [],
+              "margen": 0.130731628493
+            },
+            {
+              "linea": "Ev5",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.028841126417
+            },
+            {
+              "linea": "Ev6",
+              "prediccion": "Er4",
+              "empates": [],
+              "margen": 0.007331201616
+            },
+            {
+              "linea": "Ev7",
+              "prediccion": "Ev7",
+              "empates": [],
+              "margen": 0.081900084328
+            },
+            {
+              "linea": "Ev8",
+              "prediccion": "Ev8",
+              "empates": [],
+              "margen": 0.177023735019
+            }
+          ]
+        }
+      }
+    },
+    "presencia": {
+      "aciertos": 30,
+      "lineas": 83,
+      "empates": 0,
+      "nulo": {
+        "media": 3.99435,
+        "maximo": 13,
+        "histograma": {
+          "0": 322,
+          "1": 1376,
+          "2": 2933,
+          "3": 3979,
+          "4": 3995,
+          "5": 3239,
+          "6": 2053,
+          "7": 1147,
+          "8": 596,
+          "9": 237,
+          "10": 80,
+          "11": 33,
+          "12": 8,
+          "13": 2
+        },
+        "iguales_o_mayores": 0,
+        "p": 4.999750012499375e-05
+      },
+      "por_pieza": {
+        "A": {
+          "aciertos": 2,
+          "lineas": 16,
+          "empates": 0,
+          "nulo": {
+            "media": 0.992,
+            "maximo": 7,
+            "histograma": {
+              "0": 7283,
+              "1": 7528,
+              "2": 3641,
+              "3": 1227,
+              "4": 263,
+              "5": 52,
+              "6": 5,
+              "7": 1
+            },
+            "iguales_o_mayores": 5189,
+            "p": 0.25948702564871756
+          },
+          "predicciones": [
+            {
+              "linea": "Ab1",
+              "prediccion": "Aa4",
+              "empates": [],
+              "margen": 0.027000842443
+            },
+            {
+              "linea": "Ab2",
+              "prediccion": "Ab1",
+              "empates": [],
+              "margen": 0.011180053653
+            },
+            {
+              "linea": "Ab3",
+              "prediccion": "Ab2",
+              "empates": [],
+              "margen": 0.004204689893
+            },
+            {
+              "linea": "Ab4",
+              "prediccion": "Aa5",
+              "empates": [],
+              "margen": 0.000353587562
+            },
+            {
+              "linea": "Ab5",
+              "prediccion": "Aa7",
+              "empates": [],
+              "margen": 0.000519995583
+            },
+            {
+              "linea": "Ab6",
+              "prediccion": "Aa2",
+              "empates": [],
+              "margen": 0.054389222934
+            },
+            {
+              "linea": "Ab7",
+              "prediccion": "Aa8",
+              "empates": [],
+              "margen": 0.009123089421
+            },
+            {
+              "linea": "Ab8",
+              "prediccion": "Ab8",
+              "empates": [],
+              "margen": 0.015463577732
+            },
+            {
+              "linea": "Aa1",
+              "prediccion": "Aa2",
+              "empates": [],
+              "margen": 0.012328935928
+            },
+            {
+              "linea": "Aa2",
+              "prediccion": "Aa2",
+              "empates": [],
+              "margen": 0.025786984053
+            },
+            {
+              "linea": "Aa3",
+              "prediccion": "Ab4",
+              "empates": [],
+              "margen": 0.003835028542
+            },
+            {
+              "linea": "Aa4",
+              "prediccion": "Ab3",
+              "empates": [],
+              "margen": 0.025101496213
+            },
+            {
+              "linea": "Aa5",
+              "prediccion": "Aa8",
+              "empates": [],
+              "margen": 0.01444739335
+            },
+            {
+              "linea": "Aa6",
+              "prediccion": "Ab7",
+              "empates": [],
+              "margen": 0.00589907485
+            },
+            {
+              "linea": "Aa7",
+              "prediccion": "Ab4",
+              "empates": [],
+              "margen": 0.010296518829
+            },
+            {
+              "linea": "Aa8",
+              "prediccion": "Aa3",
+              "empates": [],
+              "margen": 5.7775804e-05
+            }
+          ]
+        },
+        "B": {
+          "aciertos": 8,
+          "lineas": 22,
+          "empates": 0,
+          "nulo": {
+            "media": 0.9985,
+            "maximo": 6,
+            "histograma": {
+              "0": 7281,
+              "1": 7446,
+              "2": 3719,
+              "3": 1204,
+              "4": 289,
+              "5": 48,
+              "6": 13
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Br1",
+              "prediccion": "Br2",
+              "empates": [],
+              "margen": 0.011810771058
+            },
+            {
+              "linea": "Br2",
+              "prediccion": "Br9",
+              "empates": [],
+              "margen": 0.006988540479
+            },
+            {
+              "linea": "Br3",
+              "prediccion": "Br3",
+              "empates": [],
+              "margen": 0.064968857349
+            },
+            {
+              "linea": "Br4",
+              "prediccion": "Br4",
+              "empates": [],
+              "margen": 0.094445647353
+            },
+            {
+              "linea": "Br5",
+              "prediccion": "Br10",
+              "empates": [],
+              "margen": 0.010602706537
+            },
+            {
+              "linea": "Br6",
+              "prediccion": "Br9",
+              "empates": [],
+              "margen": 0.001604945576
+            },
+            {
+              "linea": "Br7",
+              "prediccion": "Bv8",
+              "empates": [],
+              "margen": 0.078526427157
+            },
+            {
+              "linea": "Br8",
+              "prediccion": "Br8",
+              "empates": [],
+              "margen": 0.010489691412
+            },
+            {
+              "linea": "Br9",
+              "prediccion": "Br1",
+              "empates": [],
+              "margen": 0.008773634164
+            },
+            {
+              "linea": "Br10",
+              "prediccion": "Br6",
+              "empates": [],
+              "margen": 0.028019512241
+            },
+            {
+              "linea": "Bv1",
+              "prediccion": "Bv1",
+              "empates": [],
+              "margen": 0.009383091248
+            },
+            {
+              "linea": "Bv2",
+              "prediccion": "Bv2",
+              "empates": [],
+              "margen": 0.021408728597
+            },
+            {
+              "linea": "Bv3",
+              "prediccion": "Bv3",
+              "empates": [],
+              "margen": 0.010543897095
+            },
+            {
+              "linea": "Bv4",
+              "prediccion": "Bv9",
+              "empates": [],
+              "margen": 0.04601143877
+            },
+            {
+              "linea": "Bv5",
+              "prediccion": "Br5",
+              "empates": [],
+              "margen": 0.05451541771
+            },
+            {
+              "linea": "Bv6",
+              "prediccion": "Bv7",
+              "empates": [],
+              "margen": 0.005866146733
+            },
+            {
+              "linea": "Bv7",
+              "prediccion": "Bv9",
+              "empates": [],
+              "margen": 0.021887823178
+            },
+            {
+              "linea": "Bv8",
+              "prediccion": "Bv8",
+              "empates": [],
+              "margen": 0.023066385002
+            },
+            {
+              "linea": "Bv9",
+              "prediccion": "Br7",
+              "empates": [],
+              "margen": 0.006301677816
+            },
+            {
+              "linea": "Bv10",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.037985458251
+            },
+            {
+              "linea": "Bv11",
+              "prediccion": "Bv8",
+              "empates": [],
+              "margen": 0.011392176546
+            },
+            {
+              "linea": "Bv12",
+              "prediccion": "Bv12",
+              "empates": [],
+              "margen": 0.044049797358
+            }
+          ]
+        },
+        "C": {
+          "aciertos": 13,
+          "lineas": 28,
+          "empates": 0,
+          "nulo": {
+            "media": 1.00425,
+            "maximo": 7,
+            "histograma": {
+              "0": 7118,
+              "1": 7570,
+              "2": 3798,
+              "3": 1202,
+              "4": 257,
+              "5": 46,
+              "6": 8,
+              "7": 1
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Cb1",
+              "prediccion": "Cb2",
+              "empates": [],
+              "margen": 0.042842419271
+            },
+            {
+              "linea": "Cb2",
+              "prediccion": "Cb2",
+              "empates": [],
+              "margen": 0.022984324764
+            },
+            {
+              "linea": "Cb3",
+              "prediccion": "Cb3",
+              "empates": [],
+              "margen": 0.029410569652
+            },
+            {
+              "linea": "Cb4",
+              "prediccion": "Cb4",
+              "empates": [],
+              "margen": 0.056653799909
+            },
+            {
+              "linea": "Cb5",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.044375148796
+            },
+            {
+              "linea": "Cb6",
+              "prediccion": "Cb6",
+              "empates": [],
+              "margen": 0.093650889007
+            },
+            {
+              "linea": "Cb7",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.083555765144
+            },
+            {
+              "linea": "Cb8",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.034846469129
+            },
+            {
+              "linea": "Cb9",
+              "prediccion": "Cb9",
+              "empates": [],
+              "margen": 0.000483330669
+            },
+            {
+              "linea": "Cb10",
+              "prediccion": "Cb7",
+              "empates": [],
+              "margen": 0.027316812559
+            },
+            {
+              "linea": "Cb11",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.071837520759
+            },
+            {
+              "linea": "Cb12",
+              "prediccion": "Cb12",
+              "empates": [],
+              "margen": 0.017418672138
+            },
+            {
+              "linea": "Cb13",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.002040904737
+            },
+            {
+              "linea": "Cb14",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.211492334747
+            },
+            {
+              "linea": "Ca14",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.01074614846
+            },
+            {
+              "linea": "Ca13",
+              "prediccion": "Ca13",
+              "empates": [],
+              "margen": 0.012330786214
+            },
+            {
+              "linea": "Ca12",
+              "prediccion": "Cb6",
+              "empates": [],
+              "margen": 0.002175813734
+            },
+            {
+              "linea": "Ca11",
+              "prediccion": "Cb6",
+              "empates": [],
+              "margen": 0.022881431544
+            },
+            {
+              "linea": "Ca10",
+              "prediccion": "Cb10",
+              "empates": [],
+              "margen": 0.103829302089
+            },
+            {
+              "linea": "Ca9",
+              "prediccion": "Ca9",
+              "empates": [],
+              "margen": 0.113932424873
+            },
+            {
+              "linea": "Ca8",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.218030228172
+            },
+            {
+              "linea": "Ca7",
+              "prediccion": "Ca7",
+              "empates": [],
+              "margen": 0.042390704649
+            },
+            {
+              "linea": "Ca6",
+              "prediccion": "Ca14",
+              "empates": [],
+              "margen": 0.033291434783
+            },
+            {
+              "linea": "Ca5",
+              "prediccion": "Cb2",
+              "empates": [],
+              "margen": 0.032351201867
+            },
+            {
+              "linea": "Ca4",
+              "prediccion": "Ca4",
+              "empates": [],
+              "margen": 0.108549737004
+            },
+            {
+              "linea": "Ca3",
+              "prediccion": "Ca3",
+              "empates": [],
+              "margen": 0.159336268667
+            },
+            {
+              "linea": "Ca2",
+              "prediccion": "Ca2",
+              "empates": [],
+              "margen": 0.06954586452
+            },
+            {
+              "linea": "Ca1",
+              "prediccion": "Cb13",
+              "empates": [],
+              "margen": 0.042751327742
+            }
+          ]
+        },
+        "E": {
+          "aciertos": 7,
+          "lineas": 17,
+          "empates": 0,
+          "nulo": {
+            "media": 0.9996,
+            "maximo": 6,
+            "histograma": {
+              "0": 7026,
+              "1": 7692,
+              "2": 3877,
+              "3": 1121,
+              "4": 241,
+              "5": 39,
+              "6": 4
+            },
+            "iguales_o_mayores": 0,
+            "p": 4.999750012499375e-05
+          },
+          "predicciones": [
+            {
+              "linea": "Er1",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.05739110858
+            },
+            {
+              "linea": "Er2",
+              "prediccion": "Er2",
+              "empates": [],
+              "margen": 0.02327283804
+            },
+            {
+              "linea": "Er3",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.076813377525
+            },
+            {
+              "linea": "Er4",
+              "prediccion": "Er3",
+              "empates": [],
+              "margen": 0.030048449652
+            },
+            {
+              "linea": "Er5",
+              "prediccion": "Er1",
+              "empates": [],
+              "margen": 0.016288732185
+            },
+            {
+              "linea": "Er6",
+              "prediccion": "Er1",
+              "empates": [],
+              "margen": 0.011690785414
+            },
+            {
+              "linea": "Er7",
+              "prediccion": "Er7",
+              "empates": [],
+              "margen": 0.013898313433
+            },
+            {
+              "linea": "Er8",
+              "prediccion": "Er7",
+              "empates": [],
+              "margen": 0.039465075101
+            },
+            {
+              "linea": "Er9",
+              "prediccion": "Er9",
+              "empates": [],
+              "margen": 0.052242627234
+            },
+            {
+              "linea": "Ev1",
+              "prediccion": "Er1",
+              "empates": [],
+              "margen": 0.015882322709
+            },
+            {
+              "linea": "Ev2",
+              "prediccion": "Ev5",
+              "empates": [],
+              "margen": 0.017366970941
+            },
+            {
+              "linea": "Ev3",
+              "prediccion": "Er1",
+              "empates": [],
+              "margen": 0.014759509334
+            },
+            {
+              "linea": "Ev4",
+              "prediccion": "Er6",
+              "empates": [],
+              "margen": 0.027310689696
+            },
+            {
+              "linea": "Ev5",
+              "prediccion": "Ev7",
+              "empates": [],
+              "margen": 0.021466940118
+            },
+            {
+              "linea": "Ev6",
+              "prediccion": "Ev6",
+              "empates": [],
+              "margen": 0.007421833178
+            },
+            {
+              "linea": "Ev7",
+              "prediccion": "Ev7",
+              "empates": [],
+              "margen": 0.095496165508
+            },
+            {
+              "linea": "Ev8",
+              "prediccion": "Ev8",
+              "empates": [],
+              "margen": 0.075951194125
+            }
+          ]
+        }
+      }
+    }
+  }
+}
