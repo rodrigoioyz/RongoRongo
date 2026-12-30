@@ -6,6 +6,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [300.V71 y 073f en el Bastón de Santiago](#300v71-y-073f-en-el-bastón-de-santiago)
 - [073f y las dos manos](#073f-y-las-dos-manos)
 - [Los trazos f en 33 bases](#los-trazos-f-en-33-bases)
 - [Variantes entre piezas, estilos y ediciones](#variantes-entre-piezas-estilos-y-ediciones)
@@ -29,6 +30,23 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## 300.V71 y 073f en el Bastón de Santiago
+
+- [B682 · Cómo separar la función de 300.071 de su parecido de posición con 073f](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/plan.md)
+- [B683 · El impreso distingue 300.V71 y una serie con 220 y 320](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/impreso.md)
+- [B684 · Qué sucede cuando se busca la misma base sin el 071 final](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/uniones.md)
+- [B685 · Qué distingue a 300 de las dos figuras que también llevan V71](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/postura.md)
+- [B686 · Conservar el medio y el comienzo siguiente rara vez fija el final del trío](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/marcos.md)
+- [B687 · El 300 de I6 puede ocupar el mismo puesto sin 071](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/puestos.md)
+- [B688 · Dónde se une V71 en cinco figuras del Bastón](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/lamina.md)
+- [B689 · En dos tablillas cambia el centro entre figuras que llevan 077](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/externos.md)
+- [B690 · Después de 028.095 hay tres continuaciones, una de ellas con una figura de perfil](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/serie.md)
+- [B691 · La fotografía de Tahua y el intercambio de etiquetas en los dibujos](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/tahua.md)
+- [B692 · El Bastón permite escribir f y V71 en la misma figura](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/marcas.md)
+- [B693 · Qué respaldo tiene una lectura ritual de la figura y del remate](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/lectura.md)
+- [B694 · En I1 se repite 027.076 seguido de 093 después de dos finales distintos](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/derecha.md)
+- [B695 · Función de 300.V71 y comparación con 073f](https://github.com/rodrigoioyz/RongoRongo/blob/3a5635538f9be525a9f6182602b8f7b7c7395e87/signo300/README.md)
 
 ## 073f y las dos manos
 
