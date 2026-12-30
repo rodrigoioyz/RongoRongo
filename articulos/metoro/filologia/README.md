@@ -96,3 +96,46 @@ node articulos/metoro/filologia/numerales.cjs control/corpus
 Comparar los tres resultados con [repertorio.json](repertorio.json), [etiquetas.json](etiquetas.json) y [numerales.json](numerales.json). En las ubicaciones, el primer número tras el punto es el segmento de la línea revisada y el segundo, si lo hay, es la palabra inicial. Los índices comienzan en uno.
 
 Para comprobar también la lectura de las veinte filas, transcribir las expresiones en cursiva en un archivo UTF-8 con una fila por entrada, primero a la izquierda y luego a la derecha. Sustituir la fila A9 por un guion. Conservar el guion interior de I9. Usar `python articulos/metoro/filologia/repertorio.py --lectura lectura.txt`. El programa compara la longitud y la huella SHA-256 de cada cadena normalizada con [huellas.json](huellas.json) y señala las filas discrepantes. Estas huellas fijan una lectura y permiten detectar cambios. No certifican que la lectura sea correcta.
+
+## El caso 009 en Fischer
+
+Barthel (1958, pp. 201–202, tipo a, fila 4) asocia 9 con *rangi*. Los números 23 y 490 remiten a la entrada del repertorio y a la página del vocabulario de Englert. Ninguno cuenta casos. Jaussen (1893, p. 22, sección *Ciel*) imprime *Ragi*. En la misma línea del recitado impreso aparecen *ragi* (Ab1.12, 20, 21 y 22) y *rangi* (Ab1.29), Barthel, p. 181, margen 154. Se conservan los códigos 4 y 436.
+
+[Fischer (1997), pp. 227–228 y n. 16](../fuentes/FISCHER.md) propone aproximadamente un 95 % de constancia para este ejemplo. [Valério (2024), tabla 10.2](https://academic.oup.com/book/58672/chapter/485388496) mantiene abierta la interpretación semántica. El problema estadístico es previo a la traducción. ¿Cuántos grupos se pueden emparejar con un segmento distinto en la misma línea?
+
+### Regla de comparación
+
+Se buscó 009 explícito, solo o dentro de un grupo, en valor absoluto. No se descomponen 591 ni 599. Los ceros ocupan su lugar y se marcan como lagunas. Hay 119 apariciones de *ragi* y una de *rangi*, repartidas en 119 segmentos. Se cuenta un segmento una sola vez. A diferencia de [R180](https://github.com/rodrigoioyz/RongoRongo/blob/2c1897d4c90bd51bf629b3e6037257677a98582f/mamari/figuras290.md#r180) y [R191](https://github.com/rodrigoioyz/RongoRongo/blob/2c1897d4c90bd51bf629b3e6037257677a98582f/mamari/nukuRagi.md), se usa la versión cotejada completa y se prohíbe reutilizar un segmento o grupo. La comparación se eligió después de conocer la hipótesis y es descriptiva.
+
+Para un grupo *i* de *G* y un segmento *j* de *S*, con índices desde uno, la distancia es el valor absoluto de *(i − ½) − (j − ½) G/S*. En cada línea se maximiza el número de parejas en orden. A igualdad, se minimiza la suma de distancias y después se eligen los índices menores en orden lexicográfico. El margen de 2,5 grupos procede de la identificación de líneas. Se incluyen también 1 y 4 para mostrar cuánto afecta la elección de ventana.
+
+| Medida | D1 | D2 |
+|---|---:|---:|
+| Grupos que contienen 009 | 93 | 89 |
+| Pares a distancia ≤ 1 | 49 | 50 |
+| Pares a distancia ≤ 2,5 | 77 | 78 |
+| Media de pares con giros, margen 2,5 | 24,68 | 24,95 |
+| Solo *ragi* a distancia ≤ 2,5 | 76 | 77 |
+| Pares a distancia ≤ 4 | 87 | 84 |
+| Máximo posible en la misma línea, sin límite de distancia | 88 | 84 |
+
+La media de referencia suma, por línea, los promedios de **todos** los giros de los segmentos incluida la identidad. Cada giro conserva el número de menciones y la disposición circular interna. No es una comparación con textos independientes. El límite superior suma el menor de los dos recuentos en cada línea. Aun sin exigir proximidad, como máximo coinciden el 94,6 % y el 94,4 % con esta definición. La proximidad de esos límites al 95 % no valida la estimación histórica.
+
+En Bv10 hay dos grupos para un segmento. En Ab5 hay tres para dos. En Ca1 hay dos y en Ev1 uno sin ninguna de las dos grafías en sus líneas. Los cuatro déficits suman cinco en ambas transcripciones. Guy (1999, fig. 2) advirtió un problema de límite entre Ev1 y Ev2. Los segmentos Ev2.2 y Ev2.3 sí contienen *ragi*. No se trasladan para mejorar el resultado.
+
+A distancia 2,5, los grupos simples aportan 18/25 y 20/25 coincidencias, los compuestos 56/65 y 55/61 y los incompletos 3/3 en cada edición. La presencia de 009 en un grupo de varios componentes no basta para identificar la figura que ocupa la parte superior o demostrar que Metoro omitió la inferior. Tampoco se deriva una lectura de *rangi*.
+
+## Numerales y partes de una figura
+
+Las coincidencias de esta tabla exigen contigüidad dentro del segmento. El número que sigue al nombre de la línea es el índice en la versión corregida. Los números de entrada 244 y 250 son los de Barthel.
+
+| Expresión | Localizadores | Barthel (1958), páginas impresas |
+|---|---|---|
+| *nuku rua* | Ab6.13, 58, 66, 106 y Aa5.52, 88 | 184–185, 188 |
+| *nuku erua* | Aa2.3 y Cb1.16 | 186, 190 |
+| *manu kake rua* | Ab5.19, Aa3.58, Ca14.26, Er6.38 y Ev5.6 | 184, 187, 193, 197, 198 |
+| *hikuti erua* | Aa6.31 | 189 |
+
+De los 34 casos de *rua* como palabra separada, cinco llevan *e* inmediatamente antes en el segmento. Los dos de *toru* llevan *e*. Agregar todo *rua* sumaría 29 menciones potenciales a una sola clase. Se mantienen los objetivos originales. En la p. 32 del repertorio de Jaussen, I2 e I8 ilustran un ave de dos cabezas y un pez de dos colas. Barthel (pp. 206, nn. 2–3 y 209, tipo f, fila 85) discute estos referentes. Una expresión cuantitativa puede describir dos partes de una figura sin que haya dos grupos iguales seguidos. Las cinco ocurrencias internas de *manu kake rua* y los tres segmentos completos de I2 responden a reglas de búsqueda diferentes.
+
+[Programa](formas_009.py) · [Concordancia, denominadores, parejas e histogramas de giros](formas_009.json). Desde la raíz, ejecutar `python articulos/metoro/filologia/formas_009.py`. Se requiere NumPy. Los resultados no cambian las matrices ni los filtros del contraste de numerales.

@@ -124,3 +124,7 @@ Se actualizaron la [portada](../../README.md), el [índice](../../INDICE.md), la
 ## M19 · Fischer en su contexto
 
 Se leyó directamente el cuerpo del capítulo 9 y se cotejó la p. 53 con las pp. 227–228 y 572–573, n. 16. La [ficha por páginas](fuentes/FISCHER.md) documenta la transmisión del recitado, la distinción entre regularidad y lectura y los límites de acceso al volumen. La lectura directa reemplaza el uso exclusivamente indirecto de la p. 53. El libro completo sigue pendiente.
+
+## M20 · Grafías y cantidades
+
+El [control de 009](filologia/README.md#el-caso-009-en-fischer) encontró 77/93 y 78/89 grupos próximos a segmentos distintos con *ragi* o *rangi* en las 83 líneas. La distancia y el límite de línea afectan al resultado. Se localizan cuatro líneas con déficit incluso sin límite de distancia. El 95 % de Fischer carece en los pasajes cotejados de un denominador reproducible. Se precisó también qué expresiones de cantidad quedan fuera de la prueba de rachas y se ampliaron los [antecedentes](BIBLIOGRAFIA.md).
