@@ -34,3 +34,7 @@ Las ocho cifras de líneas coinciden. Los cuatro recuentos de segmentos difieren
 ## Consecuencia para el diseño
 
 Al dejar una pieza fuera se comprueba si las asociaciones del registro se mantienen entre objetos. Se comparte el anotador y su forma de dividir el canto. Incluso la prueba que retira la posición al puntuar mantiene información de posición durante el entrenamiento. El resultado cuantifica la regularidad de la cadena documental y por sí solo no distingue cuánto procede del recitador y cuánto del registro.
+
+## Un cambio en el grado de certeza
+
+En la nota que separa XIV y XV de Mamari, [Barthel (1958), p. 193, margen 246](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=25), el anotador describe el desplazamiento a la parte inferior de la cara opuesta. El cambio de tema se introduce mediante una comparación hipotética. En la edición de [Jaussen (1893), p. 17](https://simurg.csic.es/download/attachment/2116694/4305229#page=21), el cambio de asunto se presenta como un hecho. No se sabe en qué etapa cambió la formulación. No son dos observaciones independientes, y el tema no se deduce de la estadística de orden.

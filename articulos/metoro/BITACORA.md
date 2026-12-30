@@ -102,3 +102,9 @@ Se actualizó la [revisión bibliográfica](BIBLIOGRAFIA.md) con Routledge, Kana
 ## M15 · Cotejo dirigido y sensibilidad filológica
 
 Se [registraron seis decisiones editoriales y el contraste de las veinte entradas comparables de la p. 32](filologia/README.md). Cinco coinciden con segmentos enteros y otras cinco solo dentro de segmentos mayores. Se comprobaron las grafías de las pp. 179 y 198 de Barthel y la segmentación de los numerales. Al reunir códigos con etiqueta simple idéntica, 37 posiciones cambian y se mantienen 78 de 83 líneas en D1 y D2. El glosario pasa al 40,0 % en ambas. La inclusión de siete secuencias numerales separadas no aporta nuevos pares. Las dos variantes se calcularon por separado. Se preservaron los resultados principales y se documentó la reproducción.
+
+## M16 · Manuscrito revisado a la luz del impreso de 1893
+
+Se corrigieron los dos resúmenes, el estado de la cuestión, las unidades, los localizadores, los controles de grafía y la discusión del [artículo](ARTICULO.md). El apartado 5.7 distingue el recorrido de Mamari de su explicación temática. Se cotejó el distinto grado de certeza de la nota publicada por Barthel (p. 193) y el opúsculo póstumo (p. 17). Las cifras principales siguen referidas al corte de 98 segmentos. El enlace de datos apunta a la [instantánea con los controles filológicos](https://github.com/rodrigoioyz/RongoRongo/tree/88a0482c8390b7b43d4f36436796841f997070c7/articulos/metoro).
+
+Se verificaron las versiones PDF y Word de 17 páginas, con cuatro tablas, una figura y 23 referencias. La copia anónima omite la firma y el enlace al proyecto. El suplemento y la versión pública sí identifican al autor. No se ha enviado el texto a una revista. Siguen abiertos el acceso íntegro a Fischer (1997), una colación del autógrafo y el dictamen filológico humano.
