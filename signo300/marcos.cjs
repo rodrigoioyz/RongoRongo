@@ -41,6 +41,7 @@ for(const t of sin.filter(t=>pares.some(p=>[p.ref1,p.ref2].includes(t.inicio))))
 const pasan=testigos.filter(t=>t.D1&&t.D2).map(t=>t.ref)
 for(const r of resumen){
  const p=pares.filter(t=>t.nivel===r.nivel&&pasan.includes(t.ref1)&&pasan.includes(t.ref2))
+ r.sitiosFirmes=unicos(p.flatMap(t=>[t.ref1,t.ref2])).length
  r.confirmados=p.length
  r.igualesFirmes=p.filter(t=>t.igual).length
  r.marcosFirmes=unicos(p.map(t=>t.medio+'/'+t.sigue)).length

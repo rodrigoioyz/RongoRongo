@@ -8,7 +8,7 @@ Para no evaluar la hipótesis con el ejemplo que la inspiró, retiré I1#92–94
 |---|---:|---:|---:|---:|
 |T con letras y uniones|12|14|5|1|
 |T por números|13|16|6|1|
-|Los cuatro grupos numéricos seguidos también en D1 y D2|10|12|5|0|
+|Los cuatro grupos numéricos seguidos también en D1 y D2|10|13|5|0|
 
 Se reutilizan algunos pasajes. No son trece observaciones independientes ni una estimación de la probabilidad de sinonimia. El último criterio es un control de sensibilidad añadido tras la comparación. D2 separa en I12 el 090 del 076 siguiente y en I3 une 076 a 430 en vez de 700. Por eso desaparece también el único par con repetición. No desaparecen las figuras correspondientes.
 
