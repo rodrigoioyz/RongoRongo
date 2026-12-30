@@ -1,0 +1,220 @@
+{
+ "literales": [
+  {
+   "loc": "Ia03#89",
+   "txt": "093f",
+   "motivo": "valido",
+   "marca": 0
+  },
+  {
+   "loc": "Ia01#9",
+   "txt": "093?",
+   "motivo": "duda",
+   "marca": 0
+  },
+  {
+   "loc": "Ia01#55",
+   "txt": "093",
+   "motivo": "valido",
+   "marca": 0
+  },
+  {
+   "loc": "Ia01#96",
+   "txt": "093",
+   "motivo": "valido",
+   "marca": 0
+  }
+ ],
+ "todo": [
+  "Ia01#55.1",
+  "Ia01#96.1"
+ ],
+ "filas": [
+  {
+   "capa": "D1",
+   "ref": "Ia03#89",
+   "objetivo": 0,
+   "escalaGrupo": 0,
+   "antes": "460 – 51.76 – 11",
+   "grupo": "93",
+   "despues": "205.76 – 70"
+  },
+  {
+   "capa": "D1",
+   "ref": "Ia01#55",
+   "objetivo": 1,
+   "escalaGrupo": 1,
+   "antes": "50 – 498 – 27.76",
+   "grupo": "93",
+   "despues": "726 – 87.76"
+  },
+  {
+   "capa": "D1",
+   "ref": "Ia01#96",
+   "objetivo": 1,
+   "escalaGrupo": 1,
+   "antes": "11 – 300.71 – 27.76",
+   "grupo": "93",
+   "despues": "90 – 430.76"
+  },
+  {
+   "capa": "D2",
+   "ref": "Ia9#88",
+   "objetivo": 0,
+   "escalaGrupo": 0,
+   "antes": "460 – 51.76 – 11",
+   "grupo": "93",
+   "despues": "205.76 – 70"
+  },
+  {
+   "capa": "D2",
+   "ref": "Ia11#55",
+   "objetivo": 1,
+   "escalaGrupo": 1,
+   "antes": "50 – 498 – 27.76",
+   "grupo": "93",
+   "despues": "726 – 87.76"
+  },
+  {
+   "capa": "D2",
+   "ref": "Ia11#96",
+   "objetivo": 1,
+   "escalaGrupo": 1,
+   "antes": "11 – 300.71 – 27.76",
+   "grupo": "93",
+   "despues": "90 – 430.76"
+  }
+ ],
+ "comienzos": [
+  {
+   "ref": "Ia01#3.2",
+   "forma": "090.076",
+   "derecha": "012.076"
+  },
+  {
+   "ref": "Ia01#11.2",
+   "forma": "090.076",
+   "derecha": "175"
+  },
+  {
+   "ref": "Ia01#17.2",
+   "forma": "522f.076",
+   "derecha": "027V"
+  },
+  {
+   "ref": "Ia01#20.2",
+   "forma": "090.076",
+   "derecha": "755"
+  },
+  {
+   "ref": "Ia01#23.2",
+   "forma": "604.076",
+   "derecha": "022h"
+  },
+  {
+   "ref": "Ia01#42.2",
+   "forma": "298.076",
+   "derecha": "023"
+  },
+  {
+   "ref": "Ia01#50.2",
+   "forma": "604.076",
+   "derecha": "460y"
+  },
+  {
+   "ref": "Ia01#54.2",
+   "forma": "027.076",
+   "derecha": "093"
+  },
+  {
+   "ref": "Ia01#57.2",
+   "forma": "087.076",
+   "derecha": "011"
+  },
+  {
+   "ref": "Ia01#60.2",
+   "forma": "571.076",
+   "derecha": "070"
+  },
+  {
+   "ref": "Ia01#70.2",
+   "forma": "606.076",
+   "derecha": "600"
+  },
+  {
+   "ref": "Ia01#73.2",
+   "forma": "001V.076",
+   "derecha": "011"
+  },
+  {
+   "ref": "Ia01#75.2",
+   "forma": "090.076",
+   "derecha": "430"
+  },
+  {
+   "ref": "Ia01#79.3",
+   "forma": "071.065.076",
+   "derecha": "011"
+  },
+  {
+   "ref": "Ia01#82.2",
+   "forma": "046.076",
+   "derecha": "089"
+  },
+  {
+   "ref": "Ia01#86.2",
+   "forma": "390.076",
+   "derecha": "532a"
+  },
+  {
+   "ref": "Ia01#89.3",
+   "forma": "320.009.076",
+   "derecha": "600"
+  },
+  {
+   "ref": "Ia01#92.2",
+   "forma": "386.076",
+   "derecha": "011"
+  },
+  {
+   "ref": "Ia01#95.2",
+   "forma": "027V.076",
+   "derecha": "093"
+  },
+  {
+   "ref": "Ia01#98.2",
+   "forma": "430.076",
+   "derecha": "006"
+  },
+  {
+   "ref": "Ia01#104.2",
+   "forma": "028.076",
+   "derecha": "011"
+  },
+  {
+   "ref": "Ia01#107.2",
+   "forma": "295s.076",
+   "derecha": "070"
+  },
+  {
+   "ref": "Ia01#110.2",
+   "forma": "072.076",
+   "derecha": "010.044f"
+  },
+  {
+   "ref": "Ia01#116.2",
+   "forma": "294.076",
+   "derecha": "430"
+  },
+  {
+   "ref": "Ia01#122.2",
+   "forma": "700.076",
+   "derecha": "071"
+  },
+  {
+   "ref": "Ia01#128.2",
+   "forma": "698.076",
+   "derecha": "386"
+  }
+ ]
+}
