@@ -1,0 +1,837 @@
+{
+  "principal": [
+    {
+      "forma": "022f",
+      "entrena": 97,
+      "con": 29,
+      "externos": 67,
+      "positivos": 26,
+      "por": [
+        {
+          "o": "G",
+          "familia": "GK",
+          "n": 14,
+          "p": 4,
+          "v": 0.6
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 10,
+          "p": 2,
+          "v": 0.21875
+        },
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 5,
+          "p": 3,
+          "v": 0
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 17,
+          "p": 12,
+          "v": 0.9
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 13,
+          "p": 1,
+          "v": 0.6666666667
+        },
+        {
+          "o": "K",
+          "familia": "GK",
+          "n": 1,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 3,
+          "p": 2,
+          "v": 0.5
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 4,
+          "p": 2,
+          "v": 0.25
+        }
+      ],
+      "familias": 6,
+      "auc": 0.4487847222,
+      "ge": 3365,
+      "cola": 0.6732
+    },
+    {
+      "forma": "001t",
+      "entrena": 241,
+      "con": 6,
+      "externos": 317,
+      "positivos": 10,
+      "por": [
+        {
+          "o": "Q",
+          "familia": "HPQ",
+          "n": 26,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "G",
+          "familia": "GK",
+          "n": 57,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 64,
+          "p": 4,
+          "v": 0.4083333333
+        },
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 20,
+          "p": 1,
+          "v": 0.8157894737
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 45,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 47,
+          "p": 2,
+          "v": 0.5388888889
+        },
+        {
+          "o": "K",
+          "familia": "GK",
+          "n": 34,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 19,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 5,
+          "p": 0,
+          "v": null
+        }
+      ],
+      "familias": 4,
+      "auc": 0.8223501462,
+      "ge": 12,
+      "cola": 0.0026
+    },
+    {
+      "forma": "063y",
+      "entrena": 52,
+      "con": 3,
+      "externos": 16,
+      "positivos": 0,
+      "por": [
+        {
+          "o": "Q",
+          "familia": "HPQ",
+          "n": 2,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 4,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 3,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 6,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 1,
+          "p": 0,
+          "v": null
+        }
+      ],
+      "motivo": "sin contraste por pieza"
+    },
+    {
+      "forma": "306s",
+      "entrena": 24,
+      "con": 7,
+      "externos": 30,
+      "positivos": 10,
+      "por": [
+        {
+          "o": "Q",
+          "familia": "HPQ",
+          "n": 4,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "G",
+          "familia": "GK",
+          "n": 3,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 3,
+          "p": 1,
+          "v": 0.5
+        },
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 4,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 8,
+          "p": 5,
+          "v": 0.8666666667
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 6,
+          "p": 2,
+          "v": 1
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 2,
+          "p": 1,
+          "v": 0.5
+        }
+      ],
+      "familias": 3,
+      "auc": 0.7333333333,
+      "ge": 12,
+      "cola": 0.0026
+    },
+    {
+      "forma": "380y",
+      "entrena": 60,
+      "con": 13,
+      "externos": 62,
+      "positivos": 2,
+      "por": [
+        {
+          "o": "Q",
+          "familia": "HPQ",
+          "n": 1,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "G",
+          "familia": "GK",
+          "n": 29,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 3,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 3,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 1,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "K",
+          "familia": "GK",
+          "n": 18,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 5,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 2,
+          "p": 1,
+          "v": 0.5
+        }
+      ],
+      "familias": 2,
+      "auc": 0.75,
+      "ge": 1621,
+      "cola": 0.3244
+    },
+    {
+      "forma": "700x",
+      "entrena": 54,
+      "con": 4,
+      "externos": 124,
+      "positivos": 12,
+      "por": [
+        {
+          "o": "Q",
+          "familia": "HPQ",
+          "n": 7,
+          "p": 1,
+          "v": 0
+        },
+        {
+          "o": "G",
+          "familia": "GK",
+          "n": 23,
+          "p": 5,
+          "v": 0.55
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 6,
+          "p": 2,
+          "v": 0.3125
+        },
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 9,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 17,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 22,
+          "p": 2,
+          "v": 0.8875
+        },
+        {
+          "o": "K",
+          "familia": "GK",
+          "n": 2,
+          "p": 1,
+          "v": 0
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 2,
+          "p": 1,
+          "v": 0
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 36,
+          "p": 0,
+          "v": null
+        }
+      ],
+      "familias": 3,
+      "auc": 0.225,
+      "ge": 4597,
+      "cola": 0.9196
+    }
+  ],
+  "simples": [
+    {
+      "forma": "022f",
+      "entrena": 49,
+      "con": 19,
+      "externos": 45,
+      "positivos": 18,
+      "por": [
+        {
+          "o": "G",
+          "familia": "GK",
+          "n": 8,
+          "p": 1,
+          "v": 0.7142857143
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 6,
+          "p": 2,
+          "v": 0.75
+        },
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 2,
+          "p": 1,
+          "v": 0
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 14,
+          "p": 10,
+          "v": 0.825
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 12,
+          "p": 1,
+          "v": 0.6818181818
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 2,
+          "p": 2,
+          "v": null
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 1,
+          "p": 1,
+          "v": null
+        }
+      ],
+      "familias": 4,
+      "auc": 0.5637987013,
+      "ge": 1816,
+      "cola": 0.3634
+    },
+    {
+      "forma": "001t",
+      "entrena": 106,
+      "con": 5,
+      "externos": 119,
+      "positivos": 8,
+      "por": [
+        {
+          "o": "Q",
+          "familia": "HPQ",
+          "n": 11,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "G",
+          "familia": "GK",
+          "n": 19,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 27,
+          "p": 3,
+          "v": 0.5416666667
+        },
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 12,
+          "p": 1,
+          "v": 0.6818181818
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 15,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 17,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "K",
+          "familia": "GK",
+          "n": 8,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 7,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 3,
+          "p": 0,
+          "v": null
+        }
+      ],
+      "familias": 4,
+      "auc": 0.8631628788,
+      "ge": 1,
+      "cola": 0.0004
+    },
+    {
+      "forma": "063y",
+      "entrena": 24,
+      "con": 0,
+      "externos": 1,
+      "positivos": 0,
+      "motivo": "falta contraste o muestra"
+    },
+    {
+      "forma": "306s",
+      "entrena": 11,
+      "con": 4,
+      "externos": 12,
+      "positivos": 6,
+      "por": [
+        {
+          "o": "G",
+          "familia": "GK",
+          "n": 2,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "P",
+          "familia": "HPQ",
+          "n": 1,
+          "p": 1,
+          "v": null
+        },
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 1,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 3,
+          "p": 3,
+          "v": null
+        },
+        {
+          "o": "H",
+          "familia": "HPQ",
+          "n": 3,
+          "p": 1,
+          "v": 0.75
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 2,
+          "p": 1,
+          "v": 0.5
+        }
+      ],
+      "familias": 2,
+      "auc": 0.625,
+      "ge": 3303,
+      "cola": 0.6608
+    },
+    {
+      "forma": "380y",
+      "entrena": 1,
+      "con": 0,
+      "externos": 0,
+      "positivos": 0,
+      "motivo": "falta contraste o muestra"
+    },
+    {
+      "forma": "700x",
+      "entrena": 38,
+      "con": 0,
+      "externos": 71,
+      "positivos": 9,
+      "motivo": "falta contraste o muestra"
+    }
+  ],
+  "sinCopias": [
+    {
+      "forma": "022f",
+      "entrena": 97,
+      "con": 29,
+      "externos": 29,
+      "positivos": 19,
+      "por": [
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 5,
+          "p": 3,
+          "v": 0
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 17,
+          "p": 12,
+          "v": 0.9
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 3,
+          "p": 2,
+          "v": 0.5
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 4,
+          "p": 2,
+          "v": 0.25
+        }
+      ],
+      "familias": 4,
+      "auc": 0.4125,
+      "ge": 3512,
+      "cola": 0.7026
+    },
+    {
+      "forma": "001t",
+      "entrena": 241,
+      "con": 6,
+      "externos": 89,
+      "positivos": 2,
+      "por": [
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 20,
+          "p": 1,
+          "v": 0.8157894737
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 45,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 19,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 5,
+          "p": 0,
+          "v": null
+        }
+      ],
+      "familias": 2,
+      "auc": 0.9078947368,
+      "ge": 104,
+      "cola": 0.021
+    },
+    {
+      "forma": "063y",
+      "entrena": 52,
+      "con": 3,
+      "externos": 4,
+      "positivos": 0,
+      "por": [
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 3,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 1,
+          "p": 0,
+          "v": null
+        }
+      ],
+      "motivo": "sin contraste por pieza"
+    },
+    {
+      "forma": "306s",
+      "entrena": 24,
+      "con": 7,
+      "externos": 14,
+      "positivos": 6,
+      "por": [
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 4,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 8,
+          "p": 5,
+          "v": 0.8666666667
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 2,
+          "p": 1,
+          "v": 0.5
+        }
+      ],
+      "familias": 2,
+      "auc": 0.6833333333,
+      "ge": 373,
+      "cola": 0.0748
+    },
+    {
+      "forma": "380y",
+      "entrena": 60,
+      "con": 13,
+      "externos": 10,
+      "positivos": 1,
+      "por": [
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 3,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 5,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 2,
+          "p": 1,
+          "v": 0.5
+        }
+      ],
+      "familias": 1,
+      "auc": 0.5,
+      "ge": 4999,
+      "cola": 1
+    },
+    {
+      "forma": "700x",
+      "entrena": 54,
+      "con": 4,
+      "externos": 64,
+      "positivos": 1,
+      "por": [
+        {
+          "o": "R",
+          "familia": "R",
+          "n": 9,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "S",
+          "familia": "S",
+          "n": 17,
+          "p": 0,
+          "v": null
+        },
+        {
+          "o": "N",
+          "familia": "N",
+          "n": 2,
+          "p": 1,
+          "v": 0
+        },
+        {
+          "o": "I",
+          "familia": "I",
+          "n": 36,
+          "p": 0,
+          "v": null
+        }
+      ],
+      "familias": 1,
+      "auc": 0,
+      "ge": 4999,
+      "cola": 1
+    }
+  ]
+}
