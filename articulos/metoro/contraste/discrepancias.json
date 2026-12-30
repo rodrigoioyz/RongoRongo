@@ -1,0 +1,356 @@
+[
+ {
+  "serie": "vecinos",
+  "campo": "/tamaño/0/p media",
+  "previo": 0.562,
+  "replica": 0.564
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/tamaño/0/p/4",
+  "previo": 0.425,
+  "replica": 0.5,
+  "python": 0.5
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/tamaño/1/p media",
+  "previo": 0.515,
+  "replica": 0.518
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/tamaño/1/p/4",
+  "previo": 0.925,
+  "replica": 1.0,
+  "python": 1.0
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/tamaño/1/p/12",
+  "previo": 0.225,
+  "replica": 0.275,
+  "python": 0.275
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/0/valores/18",
+  "previo": 0.02931,
+  "replica": 0.02951,
+  "python": 0.02951
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/1/valores/18",
+  "previo": 0.03549,
+  "replica": 0.03582,
+  "python": 0.03582
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/6/valores/18",
+  "previo": 0.26785,
+  "replica": 0.26804,
+  "python": 0.26804
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/6/valores/23",
+  "previo": 0.30467,
+  "replica": 0.30468,
+  "python": 0.30468
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/6/valores/64",
+  "previo": 0.27577,
+  "replica": 0.27575,
+  "python": 0.27575
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/6/valores/91",
+  "previo": 0.29717,
+  "replica": 0.29715,
+  "python": 0.29715
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/7/valores/18",
+  "previo": 0.25412,
+  "replica": 0.25442,
+  "python": 0.25442
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/7/valores/64",
+  "previo": 0.31196,
+  "replica": 0.31195,
+  "python": 0.31195
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/7/valores/91",
+  "previo": 0.30953,
+  "replica": 0.30951,
+  "python": 0.30951
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/8/valores/12",
+  "previo": 0.03611,
+  "replica": 0.0361,
+  "python": 0.0361
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/9/valores/12",
+  "previo": 0.04141,
+  "replica": 0.0414,
+  "python": 0.0414
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/11/valores/27",
+  "previo": 0.06479,
+  "replica": 0.0648,
+  "python": 0.0648
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/12/aumento",
+  "previo": 0.0869,
+  "replica": 0.0868
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/12/valores/30",
+  "previo": 0.05499,
+  "replica": 0.05495,
+  "python": 0.05495
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/13/valores/30",
+  "previo": 0.08106,
+  "replica": 0.0809,
+  "python": 0.0809
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/14/valores/20",
+  "previo": 0.15485,
+  "replica": 0.15486,
+  "python": 0.15486
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/15/valores/20",
+  "previo": 0.16274,
+  "replica": 0.16275,
+  "python": 0.16275
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/20/valores/12",
+  "previo": 0.13544,
+  "replica": 0.13542,
+  "python": 0.13542
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/20/valores/84",
+  "previo": 0.16847,
+  "replica": 0.16836,
+  "python": 0.16836
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/21/valores/12",
+  "previo": 0.16264,
+  "replica": 0.16261,
+  "python": 0.16261
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/21/valores/84",
+  "previo": 0.19305,
+  "replica": 0.19297,
+  "python": 0.19297
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 bruto/128",
+  "previo": 0.05265,
+  "replica": 0.0537,
+  "python": 0.0537
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 bruto/214",
+  "previo": 0.05023,
+  "replica": 0.05121,
+  "python": 0.05121
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 bruto/239",
+  "previo": 0.04094,
+  "replica": 0.04095,
+  "python": 0.04095
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 estricto/128",
+  "previo": 0.05291,
+  "replica": 0.05409,
+  "python": 0.05409
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 estricto/214",
+  "previo": 0.04705,
+  "replica": 0.048,
+  "python": 0.048
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 estricto/239",
+  "previo": 0.03591,
+  "replica": 0.03592,
+  "python": 0.03592
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D2 bruto/39",
+  "previo": 0.00034,
+  "replica": 0.00032,
+  "python": 0.00032
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D2 bruto/56",
+  "previo": 0.03705,
+  "replica": 0.03703,
+  "python": 0.03703
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D2 estricto/39",
+  "previo": 0.00891,
+  "replica": 0.0089,
+  "python": 0.0089
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D2 estricto/56",
+  "previo": 0.02442,
+  "replica": 0.02439,
+  "python": 0.02439
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/0/0/347",
+  "previo": 0.06018,
+  "replica": 0.06023,
+  "python": 0.06023
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/0/0/387",
+  "previo": 0.02562,
+  "replica": 0.02678,
+  "python": 0.02678
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/0/0.5/43",
+  "previo": 0.07273,
+  "replica": 0.07287,
+  "python": 0.07287
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/0/0.75/25",
+  "previo": 0.21181,
+  "replica": 0.21475,
+  "python": 0.21475
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/1/0/347",
+  "previo": 0.0657,
+  "replica": 0.06576,
+  "python": 0.06576
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/1/0/387",
+  "previo": 0.05218,
+  "replica": 0.05338,
+  "python": 0.05338
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/1/0.5/43",
+  "previo": 0.07796,
+  "replica": 0.07804,
+  "python": 0.07804
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/1/0.75/25",
+  "previo": 0.21423,
+  "replica": 0.21581,
+  "python": 0.21581
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/2/0/186",
+  "previo": 0.03617,
+  "replica": 0.0361,
+  "python": 0.0361
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/2/0/253",
+  "previo": -0.01884,
+  "replica": -0.01891,
+  "python": -0.01891
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/3/0/186",
+  "previo": -0.00053,
+  "replica": -0.00063,
+  "python": -0.00063
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/3/0/253",
+  "previo": -0.06379,
+  "replica": -0.06389,
+  "python": -0.06389
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/4/0/40",
+  "previo": 0.02605,
+  "replica": 0.02608,
+  "python": 0.02608
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/6/0/141",
+  "previo": -0.04031,
+  "replica": -0.03977,
+  "python": -0.03977
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/7/0/141",
+  "previo": -0.00645,
+  "replica": -0.006,
+  "python": -0.006
+ }
+]

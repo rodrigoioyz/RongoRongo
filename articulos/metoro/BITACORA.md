@@ -69,3 +69,12 @@ El ensayo de reproducción desde el paquete con el motor de Python validó los l
 El 30 de diciembre de 2026 se preparó [el manuscrito](ARTICULO.md) con resúmenes en español e inglés, cuatro tablas y [la figura comparativa](sensibilidad.png). Los cálculos corresponden al [corte M08](https://github.com/rodrigoioyz/RongoRongo/tree/bda5a21f2afb89b5d2783bab7eb637b8c90ec6f0/articulos/metoro). Se conserva el programa de la figura en `replica/figura.py`.
 
 La interpretación cambia respecto del borrador inicial. El éxito de la predicción entre piezas demuestra una asociación en el registro de Metoro. La sensibilidad desigual del contraste impide decidir entre nombramiento, lectura de palabras completas y una práctica mixta con evocación de fórmulas. Se declaran las contribuciones de IA y los límites del cotejo. Quedan para el autor la aprobación de la versión y la adecuación a la revista elegida. Se recomienda un segundo cotejo filológico independiente.
+
+
+## M10 · Contraste de la ejecución de Claude con la réplica de 61 segmentos
+
+El 30 de diciembre de 2026 se recibieron [cuatro archivos de resultados](contraste) correspondientes a la primera propuesta de corrección, conservada en `revisado`. Se contrastaron los valores de los JSON, sin exigir una serialización idéntica. Las dos copias de la calibración general y las dos del vocabulario coinciden en contenido. Se conserva un ejemplar de cada serie.
+
+El archivo de identificación y glosario coincide íntegramente. Coinciden también los cuatro valores *p* globales y los ocho por conjunto de piezas, las 32 tasas de detección globales, las 16 de los conjuntos y las cuatro proporciones de falsos positivos a 0,05. Hay [51 campos numéricos diferentes](contraste/discrepancias.json) en las dos calibraciones, sin contar el número de procesos (dos frente a seis). Son 48 valores individuales y tres medias. El [recálculo selectivo en Python](contraste/verificar.py) recupera los 48 valores de la réplica a cinco decimales. La comparación comprueba el motor acelerado bajo la misma implementación del ajuste. No identifica la causa de las diferencias con el otro entorno. La mayor diferencia absoluta en un *p* interno fue de 0,075 y ninguna cruzó el umbral 0,05.
+
+Los resultados son computacionalmente concordantes para las conclusiones publicadas. Las dos ejecuciones utilizan el mismo recitado y comparten código y semillas. Constituyen una comprobación de reproducibilidad.
