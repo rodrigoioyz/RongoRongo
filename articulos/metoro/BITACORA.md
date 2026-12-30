@@ -98,3 +98,7 @@ Se recuperó el [impreso completo de 1893](fuentes/JAUSSEN.md) y se verificaron 
 ## M14 · Atribución y crítica de fuentes
 
 Se actualizó la [revisión bibliográfica](BIBLIOGRAFIA.md) con Routledge, Kanada, Horley y colaboradores, Kieviet y Melka y Schoch. Se distinguieron los resúmenes de los capítulos 9, 20 y 28 de Fischer y el acceso indirecto a la p. 53. El libro de Fischer sigue pendiente de lectura íntegra. Se documentó también la discrepancia en el localizador de La Rame.
+
+## M15 · Cotejo dirigido y sensibilidad filológica
+
+Se [registraron seis decisiones editoriales y el contraste de las veinte entradas comparables de la p. 32](filologia/README.md). Cinco coinciden con segmentos enteros y otras cinco solo dentro de segmentos mayores. Se comprobaron las grafías de las pp. 179 y 198 de Barthel y la segmentación de los numerales. Al reunir códigos con etiqueta simple idéntica, 37 posiciones cambian y se mantienen 78 de 83 líneas en D1 y D2. El glosario pasa al 40,0 % en ambas. La inclusión de siete secuencias numerales separadas no aporta nuevos pares. Las dos variantes se calcularon por separado. Se preservaron los resultados principales y se documentó la reproducción.

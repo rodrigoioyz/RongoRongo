@@ -1,0 +1,84 @@
+[
+  {
+    "edicion": "D1",
+    "filas": {
+      "C": {
+        "base": [
+          32,
+          16
+        ],
+        "ampliado": [
+          33,
+          16
+        ],
+        "p_giros": 0.00001069481207,
+        "p_etiquetas": 0.009259259259
+      },
+      "externas": {
+        "base": [
+          34,
+          6
+        ],
+        "ampliado": [
+          40,
+          6
+        ],
+        "p_giros": 0.2231394513,
+        "p_etiquetas": 1
+      },
+      "sinLunar": {
+        "base": [
+          24,
+          12
+        ],
+        "ampliado": [
+          25,
+          12
+        ],
+        "p_giros": 0.0002515175653,
+        "p_etiquetas": 0.08333333333
+      }
+    }
+  },
+  {
+    "edicion": "D2",
+    "filas": {
+      "C": {
+        "base": [
+          32,
+          17
+        ],
+        "ampliado": [
+          33,
+          17
+        ],
+        "p_giros": 0.000002133174577,
+        "p_etiquetas": 0.009259259259
+      },
+      "externas": {
+        "base": [
+          34,
+          6
+        ],
+        "ampliado": [
+          40,
+          6
+        ],
+        "p_giros": 0.2208170952,
+        "p_etiquetas": 1
+      },
+      "sinLunar": {
+        "base": [
+          24,
+          11
+        ],
+        "ampliado": [
+          25,
+          11
+        ],
+        "p_giros": 0.0009422918975,
+        "p_etiquetas": 0.08333333333
+      }
+    }
+  }
+]
