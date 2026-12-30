@@ -26,6 +26,8 @@ Se mantienen separados los registros profesionales. No se infiere que sean neces
 
 ## Qué buscar primero
 
+[B732 · Ampliación de la búsqueda](procedencia.md) localiza la carpeta U–V de la caja 24 y las copias cronológicas de las cajas 25 y 26. También identifica al fotógrafo de la campaña chilena de 1956 sobre E.
+
 | Orden | Localizador | Qué permitiría resolver |
 |---|---|---|
 | 1 | NAA.PhotoLot.127, sobre original, ficha de ingreso y reversos anotados | Distinguir a quien entregó las copias de quien fotografió los cuadernos. Buscar numeración de negativos, nombres, lugares y fechas. |

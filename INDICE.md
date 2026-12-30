@@ -78,6 +78,11 @@
 - [B727 · Las siglas de P y Q en la publicación rusa de 1949 y las fuentes de las fotografías](brechas/petersburgo.md)
 - [B728 · Cotejo de Garshin con T y mezcla de dos líneas bajo el rótulo Qr6](brechas/garshin.md) · [29 líneas](brechas/garshin_lineas.tsv) · [120 fragmentos](brechas/garshin_tramos.tsv) · [Verificador](brechas/garshin.cjs)
 - [B729 · Archivos y recursos para contrastar una lectura](brechas/fuentes.md) · [16 localizadores y condiciones de acceso](brechas/fuentes.tsv)
+- [B730 · Pedro Vilaseca, donante de las fotografías de Washington](brechas/vilaseca.md)
+- [B731 · Manuscritos de Oslo y fotografías de E](brechas/cuadernos.md) · [Inventario de A a F](brechas/cuadernos.tsv)
+- [B732 · Gastón Bejarano, las fotos de E de 1956 y la búsqueda de correspondencia en Washington y Oslo](brechas/procedencia.md)
+- [B733 · Dependencia de Jaussen por pasaje](brechas/jaussen.md) · [Lámina de las pp. 20–22](brechas/lamina.jpg) · [Programa](brechas/lamina.cjs)
+- [B734 · Dos recorridos por los mismos cuatro lugares en E](brechas/pasajesE.md) · [Recuento por renglón](brechas/pasajesE.tsv) · [Programa](brechas/pasajesE.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

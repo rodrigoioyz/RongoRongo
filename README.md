@@ -12,6 +12,13 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B734 · Cómo distinguir dos pasajes del manuscrito E](brechas/pasajesE.md)** · [Datos y renglones](brechas/pasajesE.tsv) · [Verificación](brechas/pasajesE.cjs)
+
+La foto publicada en *Moe Varua* y dos pasajes transcritos comparten cuatro nombres de lugar en el mismo orden. La fórmula *a Hau Maka o Hiva* cierra los cuatro grupos en la foto y en uno de los pasajes. En el otro no cierra ninguno. El resultado localiza el relato escrito en alfabeto latino. Las 34 copias del Smithsonian siguen sin identificar.
+
+- [B733 · Lámina comparativa de Jaussen, pp. 20–22](brechas/jaussen.md) · [Ampliar](brechas/lamina.jpg). Qué pasajes conviene excluir como corroboración independiente.
+- [B732 · Gastón Bejarano y las fotos de 1956](brechas/procedencia.md) · [B731 · Cuadernos de Oslo y fotografías de E](brechas/cuadernos.md) · [B730 · Pedro Vilaseca y el lote 127](brechas/vilaseca.md).
+
 **[B729 · Dónde buscar evidencia para contrastar una lectura](brechas/fuentes.md)** · [16 recursos y formas de acceso](brechas/fuentes.tsv)
 
 El Smithsonian conserva fotografías de dos manuscritos con explicaciones de signos. Queda por comprobar si dependen de publicaciones anteriores. Para comparar P y Q, véanse [la diferencia de siglas entre fuentes, B727](brechas/petersburgo.md), y [el cotejo de los 120 fragmentos de Garshin, B728](brechas/garshin.md). La tabla web mezcla dos líneas en Qr6. Pr8, Qr8 y Qv4 coinciden con la transcripción T al retirar blancos.
