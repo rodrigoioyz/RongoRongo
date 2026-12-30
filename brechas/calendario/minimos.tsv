@@ -1,0 +1,8 @@
+listas	minimo_circular	filas_que_al_quitar_una_permiten_30
+RPN1+RPN2	30	—
+RPN1+RPN3	30	—
+RPN1+RPN4	55	—
+RPN2+RPN3	31	—
+RPN2+RPN4	55	—
+RPN3+RPN4	55	—
+RPN1+RPN2+RPN3	31	RPN2/2/firo | RPN3/2/firo
