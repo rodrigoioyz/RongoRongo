@@ -1,0 +1,38 @@
+{
+ "enlaces": 35,
+ "bases": 24,
+ "basesConF": 10,
+ "ambas": [
+  {
+   "base": "022",
+   "n": 283,
+   "marcadas": 146,
+   "unidas071": 3,
+   "ambas": 2,
+   "casos": "Ev2#22 22f.71 / Ev3#30 22f.71"
+  },
+  {
+   "base": "049",
+   "n": 44,
+   "marcadas": 35,
+   "unidas071": 1,
+   "ambas": 1,
+   "casos": "Ia03#84 049f.071"
+  },
+  {
+   "base": "522",
+   "n": 80,
+   "marcadas": 43,
+   "unidas071": 1,
+   "ambas": 1,
+   "casos": "Ia11#107 522f.071"
+  }
+ ],
+ "casos073con071": [
+  [
+   "Ia04#29.1",
+   "073.006.071"
+  ]
+ ],
+ "con300f": 0
+}
