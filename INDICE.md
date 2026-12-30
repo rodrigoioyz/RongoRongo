@@ -6,6 +6,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Diez preguntas sobre el desciframiento](#diez-preguntas-sobre-el-desciframiento)
 - [La fórmula de Tahua y Q tras 306 y 003](#la-fórmula-de-tahua-y-q-tras-306-y-003)
 - [300.V71 y 073f en el Bastón de Santiago](#300v71-y-073f-en-el-bastón-de-santiago)
 - [073f y las dos manos](#073f-y-las-dos-manos)
@@ -31,6 +32,24 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Diez preguntas sobre el desciframiento
+
+[Balance y condiciones de resolución](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/README.md) · [Reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/metodo.md) · [Rastro de B619 a B722](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/rastro.tsv) · [Próxima prueba de la fórmula](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/reserva.md)
+
+- [B712 · Diez preguntas y criterios de comparación](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/plan.md)
+- [B713 · Predicciones para marama y pāpaki antes de buscar las grafías](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/planLengua.md)
+- [B714 · Pasajes compartidos entre las 91 parejas de piezas](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/red.md)
+- [B715 · Qué uniones gráficas se pueden anticipar en otras familias](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/union.md)
+- [B716 · Los cambios de f contiguos dependen de un solo tramo](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/vecinas.md)
+- [B717 · Dónde se separan Q y P según el borde y el coste de alineamiento](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/alternativas.md)
+- [B718 · Cinco grafías propuestas para dos palabras y la falsa pista de Da5](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/lengua/README.md)
+- [B719 · Cuántas cadenas admite el Bastón y qué cambia al duplicar 700](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/baston/README.md)
+- [B720 · La posición de Hiro impide ajustar tres listas a treinta puestos por omisión](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/calendario/README.md)
+- [B721 · Qué distingue a 306.003 y 028.095 entre todas las series de cuatro números](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/familias.md)
+- [B722 · El pectoral L y los dos 002 alrededor de 306.003](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/pectoral.md)
+- [B723 · Fuentes desde B619 y verificación conjunta de las tablas](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/metodo.md)
+- [B724 · Diez preguntas, resultados y condiciones para resolverlas](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/README.md)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
