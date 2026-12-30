@@ -56,4 +56,4 @@ function tabla(nombre,filas){
  guardar(nombre+'.tsv',tsv(Object.keys(filas[0]),filas)+'\n')
 }
 const frac=(x,n)=>n?+(x/n).toFixed(6):'NA'
-module.exports={T,externa,indice,ventanas,loc,fmt,fam,assert,tabla,guardar,frac}
+module.exports={T,extraer,externa,indice,ventanas,loc,fmt,fam,assert,tabla,guardar,frac}

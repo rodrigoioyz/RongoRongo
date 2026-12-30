@@ -24,7 +24,7 @@ Análisis exploratorio. Se elige la región común desde después de 400.007 has
 | 2 | 0 | 81 | 81 | 81 | 81 |
 | 2 | 1 | 1 | 1 | 1 | 1 |
 
-Los resultados coinciden en T, D1 y D2, ediciones relacionadas. **007 y 670 son más estables en esta región que 034.** Los caminos son soluciones matemáticas. Su proporción no representa una probabilidad histórica ni indica pérdida de madera. Estas pruebas no hacen de 073f la traducción de 300.074fy.
+Los recuentos coinciden en T, D1 y D2, ediciones relacionadas. En P antes del segundo 007, T y D1 dan 001.064 y D2 registra 001.010. La diferencia no altera esos recuentos. **007 y 670 son más estables en esta región que 034.** Los caminos son soluciones matemáticas. Su proporción no representa una probabilidad histórica ni indica pérdida de madera. Estas pruebas no hacen de 073f la traducción de 300.074fy.
 
 ## Control de exhaustividad
 
