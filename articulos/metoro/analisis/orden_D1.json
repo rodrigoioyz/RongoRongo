@@ -1,0 +1,489 @@
+{
+  "edicion": 1,
+  "caras": {
+    "Ab": {
+      "n": 8,
+      "asociacion": 0.21934364773075932,
+      "ventajas_positivas": 7,
+      "p_unilateral": 0.0078125,
+      "lineas": [
+        {
+          "linea": "Ab1",
+          "asociacion": 0.031666397791686784,
+          "ventaja_oral": -0.009550560731833635
+        },
+        {
+          "linea": "Ab2",
+          "asociacion": 0.2451009874365667,
+          "ventaja_oral": 0.29970240153616023
+        },
+        {
+          "linea": "Ab3",
+          "asociacion": 0.0699339005020829,
+          "ventaja_oral": 0.18276331095415177
+        },
+        {
+          "linea": "Ab4",
+          "asociacion": 0.38357959991255464,
+          "ventaja_oral": 0.4299481178649023
+        },
+        {
+          "linea": "Ab5",
+          "asociacion": 0.21853189804972495,
+          "ventaja_oral": 0.28045488830346815
+        },
+        {
+          "linea": "Ab6",
+          "asociacion": 0.34018876704027157,
+          "ventaja_oral": 0.3585284227076937
+        },
+        {
+          "linea": "Ab7",
+          "asociacion": 0.25550502445234446,
+          "ventaja_oral": 0.23258861160473968
+        },
+        {
+          "linea": "Ab8",
+          "asociacion": 0.21024260666084238,
+          "ventaja_oral": 0.19362621390963425
+        }
+      ]
+    },
+    "Aa": {
+      "n": 8,
+      "asociacion": 0.24118800000087343,
+      "ventajas_positivas": 8,
+      "p_unilateral": 0.00390625,
+      "lineas": [
+        {
+          "linea": "Aa1",
+          "asociacion": 0.16688066387834669,
+          "ventaja_oral": 0.1895677136921056
+        },
+        {
+          "linea": "Aa2",
+          "asociacion": 0.318429718084379,
+          "ventaja_oral": 0.2566962939852288
+        },
+        {
+          "linea": "Aa3",
+          "asociacion": 0.2905346418073704,
+          "ventaja_oral": 0.3276908723410448
+        },
+        {
+          "linea": "Aa4",
+          "asociacion": 0.30903712666691824,
+          "ventaja_oral": 0.3419135188619116
+        },
+        {
+          "linea": "Aa5",
+          "asociacion": 0.13590912062097807,
+          "ventaja_oral": 0.23460200753201807
+        },
+        {
+          "linea": "Aa6",
+          "asociacion": 0.22601937279231882,
+          "ventaja_oral": 0.3030162596662463
+        },
+        {
+          "linea": "Aa7",
+          "asociacion": 0.25951813184366485,
+          "ventaja_oral": 0.2511893825927452
+        },
+        {
+          "linea": "Aa8",
+          "asociacion": 0.2231752243130113,
+          "ventaja_oral": 0.23231593185262273
+        }
+      ]
+    },
+    "Br": {
+      "n": 10,
+      "asociacion": 0.1247986272924037,
+      "ventajas_positivas": 10,
+      "p_unilateral": 0.0009765625,
+      "lineas": [
+        {
+          "linea": "Br1",
+          "asociacion": 0.0647208799328502,
+          "ventaja_oral": 0.10140844029990503
+        },
+        {
+          "linea": "Br2",
+          "asociacion": 0.12898021946638613,
+          "ventaja_oral": 0.14461785571804936
+        },
+        {
+          "linea": "Br3",
+          "asociacion": 0.06794159904891939,
+          "ventaja_oral": 0.08127653590362824
+        },
+        {
+          "linea": "Br4",
+          "asociacion": 0.02723281063563887,
+          "ventaja_oral": 0.02953102627036336
+        },
+        {
+          "linea": "Br5",
+          "asociacion": 0.10616040017396115,
+          "ventaja_oral": 0.156523869661359
+        },
+        {
+          "linea": "Br6",
+          "asociacion": 0.2042007545560597,
+          "ventaja_oral": 0.1409104703016282
+        },
+        {
+          "linea": "Br7",
+          "asociacion": 0.05863343579996211,
+          "ventaja_oral": 0.05985877919779148
+        },
+        {
+          "linea": "Br8",
+          "asociacion": 0.24501193546740493,
+          "ventaja_oral": 0.2598992361429723
+        },
+        {
+          "linea": "Br9",
+          "asociacion": 0.16756631516948872,
+          "ventaja_oral": 0.17020466630442166
+        },
+        {
+          "linea": "Br10",
+          "asociacion": 0.17753792267336582,
+          "ventaja_oral": 0.21086620387626315
+        }
+      ]
+    },
+    "Bv": {
+      "n": 12,
+      "asociacion": 0.23128893103809792,
+      "ventajas_positivas": 12,
+      "p_unilateral": 0.000244140625,
+      "lineas": [
+        {
+          "linea": "Bv1",
+          "asociacion": 0.19318151481736046,
+          "ventaja_oral": 0.21806097653069836
+        },
+        {
+          "linea": "Bv2",
+          "asociacion": 0.22906078256103385,
+          "ventaja_oral": 0.1795790195110719
+        },
+        {
+          "linea": "Bv3",
+          "asociacion": 0.2705951450251104,
+          "ventaja_oral": 0.22069331291258984
+        },
+        {
+          "linea": "Bv4",
+          "asociacion": 0.2510028478871128,
+          "ventaja_oral": 0.27112000136049036
+        },
+        {
+          "linea": "Bv5",
+          "asociacion": 0.11392334682883096,
+          "ventaja_oral": 0.08712399146645611
+        },
+        {
+          "linea": "Bv6",
+          "asociacion": 0.2802584212356258,
+          "ventaja_oral": 0.3338434569803104
+        },
+        {
+          "linea": "Bv7",
+          "asociacion": 0.1719257925106393,
+          "ventaja_oral": 0.2681364775002939
+        },
+        {
+          "linea": "Bv8",
+          "asociacion": 0.17093755787694498,
+          "ventaja_oral": 0.17539675420970013
+        },
+        {
+          "linea": "Bv9",
+          "asociacion": 0.2317401595558497,
+          "ventaja_oral": 0.3081812943452438
+        },
+        {
+          "linea": "Bv10",
+          "asociacion": 0.2597630112337556,
+          "ventaja_oral": 0.27068519952668846
+        },
+        {
+          "linea": "Bv11",
+          "asociacion": 0.30501772139684213,
+          "ventaja_oral": 0.4067169073494799
+        },
+        {
+          "linea": "Bv12",
+          "asociacion": 0.29806087152806915,
+          "ventaja_oral": 0.33343184213995347
+        }
+      ]
+    },
+    "Cb": {
+      "n": 14,
+      "asociacion": 0.4122757744167563,
+      "ventajas_positivas": 14,
+      "p_unilateral": 6.103515625e-05,
+      "lineas": [
+        {
+          "linea": "Cb1",
+          "asociacion": 0.3434173140722805,
+          "ventaja_oral": 0.3993862958560152
+        },
+        {
+          "linea": "Cb2",
+          "asociacion": 0.5657677829767866,
+          "ventaja_oral": 0.7970230593497284
+        },
+        {
+          "linea": "Cb3",
+          "asociacion": 0.1956243348664811,
+          "ventaja_oral": 0.26303236463554713
+        },
+        {
+          "linea": "Cb4",
+          "asociacion": 0.6168509346448287,
+          "ventaja_oral": 0.4966091223348892
+        },
+        {
+          "linea": "Cb5",
+          "asociacion": 0.48442550425395475,
+          "ventaja_oral": 0.5286322337776803
+        },
+        {
+          "linea": "Cb6",
+          "asociacion": 0.3539929633948178,
+          "ventaja_oral": 0.25884117432701037
+        },
+        {
+          "linea": "Cb7",
+          "asociacion": 0.27259549828557056,
+          "ventaja_oral": 0.37396007649603213
+        },
+        {
+          "linea": "Cb8",
+          "asociacion": 0.5243470430125596,
+          "ventaja_oral": 0.6156511878511236
+        },
+        {
+          "linea": "Cb9",
+          "asociacion": 0.5232339411188233,
+          "ventaja_oral": 0.45511998750367505
+        },
+        {
+          "linea": "Cb10",
+          "asociacion": 0.332824145185765,
+          "ventaja_oral": 0.4599384941436913
+        },
+        {
+          "linea": "Cb11",
+          "asociacion": 0.33052861839254477,
+          "ventaja_oral": 0.32054556272329204
+        },
+        {
+          "linea": "Cb12",
+          "asociacion": 0.4801973774792948,
+          "ventaja_oral": 0.5365268000520504
+        },
+        {
+          "linea": "Cb13",
+          "asociacion": 0.489572833498887,
+          "ventaja_oral": 0.50772607807939
+        },
+        {
+          "linea": "Cb14",
+          "asociacion": 0.2584825506519949,
+          "ventaja_oral": 0.3483279042605312
+        }
+      ]
+    },
+    "Ca": {
+      "n": 14,
+      "asociacion": 0.3228985558209349,
+      "ventajas_positivas": 13,
+      "p_unilateral": 0.0001220703125,
+      "lineas": [
+        {
+          "linea": "Ca14",
+          "asociacion": 0.1847581833174023,
+          "ventaja_oral": 0.16718546192919254
+        },
+        {
+          "linea": "Ca13",
+          "asociacion": 0.12041849758565307,
+          "ventaja_oral": 0.21169605330970614
+        },
+        {
+          "linea": "Ca12",
+          "asociacion": 0.468415259578255,
+          "ventaja_oral": 0.42671895525881
+        },
+        {
+          "linea": "Ca11",
+          "asociacion": 0.23949805342194982,
+          "ventaja_oral": 0.14179999687512923
+        },
+        {
+          "linea": "Ca10",
+          "asociacion": 0.2328318833878941,
+          "ventaja_oral": 0.21324396256093348
+        },
+        {
+          "linea": "Ca9",
+          "asociacion": 0.4907392230850386,
+          "ventaja_oral": 0.6717211394647606
+        },
+        {
+          "linea": "Ca8",
+          "asociacion": 0.08945269190149682,
+          "ventaja_oral": -0.004472975497195414
+        },
+        {
+          "linea": "Ca7",
+          "asociacion": 0.08391854070411164,
+          "ventaja_oral": 0.14921949793411762
+        },
+        {
+          "linea": "Ca6",
+          "asociacion": 0.5111757190584567,
+          "ventaja_oral": 0.7556668219153413
+        },
+        {
+          "linea": "Ca5",
+          "asociacion": 0.5532852351926222,
+          "ventaja_oral": 0.5160686638913459
+        },
+        {
+          "linea": "Ca4",
+          "asociacion": 0.4021555508476876,
+          "ventaja_oral": 0.4021693189845963
+        },
+        {
+          "linea": "Ca3",
+          "asociacion": 0.25541566739088606,
+          "ventaja_oral": 0.3668142174293413
+        },
+        {
+          "linea": "Ca2",
+          "asociacion": 0.5092196515089884,
+          "ventaja_oral": 0.557310117819446
+        },
+        {
+          "linea": "Ca1",
+          "asociacion": 0.3792956245126464,
+          "ventaja_oral": 0.45043461356937076
+        }
+      ]
+    },
+    "Er": {
+      "n": 9,
+      "asociacion": 0.4572116436336182,
+      "ventajas_positivas": 9,
+      "p_unilateral": 0.001953125,
+      "lineas": [
+        {
+          "linea": "Er1",
+          "asociacion": -0.025419373558468572,
+          "ventaja_oral": 0.0036738898772410433
+        },
+        {
+          "linea": "Er2",
+          "asociacion": 0.32441828077124807,
+          "ventaja_oral": 0.2629530999198574
+        },
+        {
+          "linea": "Er3",
+          "asociacion": 0.6402327772948113,
+          "ventaja_oral": 0.7317040802700684
+        },
+        {
+          "linea": "Er4",
+          "asociacion": 0.7754211120381904,
+          "ventaja_oral": 0.9872322367148088
+        },
+        {
+          "linea": "Er5",
+          "asociacion": 0.2973895538145893,
+          "ventaja_oral": 0.3774853529133674
+        },
+        {
+          "linea": "Er6",
+          "asociacion": 0.5769606338514985,
+          "ventaja_oral": 0.6250123168117216
+        },
+        {
+          "linea": "Er7",
+          "asociacion": 0.6069658918793182,
+          "ventaja_oral": 0.7357937185592984
+        },
+        {
+          "linea": "Er8",
+          "asociacion": 0.3130679103466236,
+          "ventaja_oral": 0.3782348074858122
+        },
+        {
+          "linea": "Er9",
+          "asociacion": 0.6058680062647528,
+          "ventaja_oral": 0.7165997195194084
+        }
+      ]
+    },
+    "Ev": {
+      "n": 8,
+      "asociacion": 0.3967568820858116,
+      "ventajas_positivas": 8,
+      "p_unilateral": 0.00390625,
+      "lineas": [
+        {
+          "linea": "Ev1",
+          "asociacion": 0.08302764755307768,
+          "ventaja_oral": 0.2724392300197811
+        },
+        {
+          "linea": "Ev2",
+          "asociacion": 0.1300186417195332,
+          "ventaja_oral": 0.2590156018216918
+        },
+        {
+          "linea": "Ev3",
+          "asociacion": 0.5550040481978208,
+          "ventaja_oral": 0.529600971104608
+        },
+        {
+          "linea": "Ev4",
+          "asociacion": 0.6706670814268767,
+          "ventaja_oral": 0.8204796383174817
+        },
+        {
+          "linea": "Ev5",
+          "asociacion": 0.4010510955751782,
+          "ventaja_oral": 0.4471376970262091
+        },
+        {
+          "linea": "Ev6",
+          "asociacion": 0.4088610502195994,
+          "ventaja_oral": 0.5230800643856092
+        },
+        {
+          "linea": "Ev7",
+          "asociacion": 0.4112598401773786,
+          "ventaja_oral": 0.3649404879531788
+        },
+        {
+          "linea": "Ev8",
+          "asociacion": 0.5141656518170283,
+          "ventaja_oral": 0.6820764476241166
+        }
+      ]
+    }
+  },
+  "diferencia": -0.07491599007181399,
+  "ic95": [
+    -0.1881167530438509,
+    0.03811167980004868
+  ]
+}

@@ -1,0 +1,740 @@
+codigo,etiqueta_previa,lectura_del_unico_o_forma_operativa,n_previo,n_analisis,linea_unico,segmento_previo,posicion_previa,pagina,estado
+0,ka,ka,228,227,,,,,etiqueta operativa
+1,tuu,tuu,66,61,,,,,etiqueta operativa
+2,i,i,512,494,,,,,etiqueta operativa
+3,te,te,2567,2568,,,,,etiqueta operativa
+4,ragi,ragi,119,119,,,,,etiqueta operativa
+5,ki,ki,701,698,,,,,etiqueta operativa
+6,henua,henua,360,362,,,,,etiqueta operativa
+7,e,e,510,510,,,,,etiqueta operativa
+8,rua,rua,34,34,,,,,etiqueta operativa
+9,no,no,46,46,,,,,etiqueta operativa
+10,hoatumatua,Hoatumatua,1,1,Br1,3,2,173,coincide
+11,hakanohoa,hakanohoa,2,2,,,,,etiqueta operativa
+12,hito,hito,2,2,,,,,etiqueta operativa
+13,o,o,235,235,,,,,etiqueta operativa
+14,atariki,atariki,4,4,,,,,etiqueta operativa
+15,tona,tona,129,129,,,,,etiqueta operativa
+16,kua,kua,740,737,,,,,etiqueta operativa
+17,tere,tere,18,18,,,,,etiqueta operativa
+18,vaka,vaka,5,5,,,,,etiqueta operativa
+19,tahina,tahina,6,6,,,,,etiqueta operativa
+20,mai,mai,171,172,,,,,etiqueta operativa
+21,tae,tae,103,103,,,,,etiqueta operativa
+22,atu,atu,21,21,,,,,etiqueta operativa
+23,tamaiti,tamaiti,17,17,,,,,etiqueta operativa
+24,koia,koia,129,129,,,,,etiqueta operativa
+25,hiri,hiri,5,5,,,,,etiqueta operativa
+26,koakoa,koakoa,2,2,,,,,etiqueta operativa
+27,oho,oho,179,178,,,,,etiqueta operativa
+28,tagata,tagata,434,434,,,,,etiqueta operativa
+29,era,era,24,24,,,,,etiqueta operativa
+30,koe,koe,33,33,,,,,etiqueta operativa
+31,noho,noho,69,68,,,,,etiqueta operativa
+32,au,au,3,3,,,,,etiqueta operativa
+33,ko,ko,398,396,,,,,etiqueta operativa
+34,matua,matua,5,5,,,,,etiqueta operativa
+35,ruga,ruga,47,47,,,,,etiqueta operativa
+36,to,to,265,266,,,,,etiqueta operativa
+37,pepe,pepe,8,9,,,,,etiqueta operativa
+38,tuki,tuki,12,13,,,,,etiqueta operativa
+39,rere,rere,195,194,,,,,etiqueta operativa
+40,manu,manu,273,272,,,,,etiqueta operativa
+41,mea,mea,76,76,,,,,etiqueta operativa
+42,kai,kai,42,42,,,,,etiqueta operativa
+43,haga,haga,100,98,,,,,etiqueta operativa
+44,moa,moa,67,67,,,,,etiqueta operativa
+45,koti,koti,5,5,,,,,etiqueta operativa
+46,vero,vero,47,47,,,,,etiqueta operativa
+47,maitaki,maitaki,100,100,,,,,etiqueta operativa
+48,ariki,ariki,78,78,,,,,etiqueta operativa
+49,ia,ia,204,222,,,,,etiqueta operativa
+50,hua,hua,72,72,,,,,etiqueta operativa
+51,rae,rae,4,4,,,,,etiqueta operativa
+52,hakahiri,hakahiri,1,1,Br1,46,2,174,coincide
+53,tu,tu,40,45,,,,,etiqueta operativa
+54,hakahiria,hakahiria,1,1,Br2,1,6,174,coincide
+55,ha,ha,20,2,,,,,etiqueta operativa
+56,iri,iri,16,16,,,,,etiqueta operativa
+57,ona,ona,10,10,,,,,etiqueta operativa
+58,kura,kura,3,3,,,,,etiqueta operativa
+59,kahua,kahua,1,1,Br2,6,6,174,coincide
+60,auroaroa,auroaroa,1,1,Br2,6,7,174,coincide
+61,hakairi,hakairi,1,1,Br2,7,2,174,coincide
+62,toona,toona,13,13,,,,,etiqueta operativa
+63,hakanaganagana,hakanaganagana,1,1,Br2,10,4,174,coincide
+64,mau,mau,91,90,,,,,etiqueta operativa
+65,tapa,tapa,4,4,,,,,etiqueta operativa
+66,hau,hau,82,96,,,,,etiqueta operativa
+67,¿?,,1,0,Br2,14,4,174,sin correlato impreso
+68,hakaumi,hakaumi,1,1,Br2,14,5,174,coincide
+69,hakahoki,hakahoki,1,1,Br2,15,1,174,coincide
+70,rima,rima,124,125,,,,,etiqueta operativa
+71,tao,tao,10,10,,,,,etiqueta operativa
+72,hia,hia,133,132,,,,,etiqueta operativa
+73,kokoti,kokoti,2,2,,,,,etiqueta operativa
+74,ku,ku,91,92,,,,,etiqueta operativa
+75,hukahuka,hukahuka,1,1,Br2,28,2,174,coincide
+76,maro,maro,127,127,,,,,etiqueta operativa
+77,marama,marama,101,101,,,,,etiqueta operativa
+78,nuku,nuku,78,78,,,,,etiqueta operativa
+79,heu,heu,10,10,,,,,etiqueta operativa
+80,uga,uga,2,2,,,,,etiqueta operativa
+81,hahau,hahau,3,8,,,,,etiqueta operativa
+82,roa,roa,19,19,,,,,etiqueta operativa
+83,ma,ma,254,236,,,,,etiqueta operativa
+84,humu,humu,1,1,Br2,37,3,174,coincide
+85,hanau,hanau,23,23,,,,,etiqueta operativa
+86,kotia,kotia,13,13,,,,,etiqueta operativa
+87,toki,toki,85,85,,,,,etiqueta operativa
+88,uta,uta,11,11,,,,,etiqueta operativa
+89,puhi,puhi,11,11,,,,,etiqueta operativa
+90,mahina,mahina,1,1,Br3,3,3,174,coincide
+91,ahi,ahi,38,38,,,,,etiqueta operativa
+92,veroga,veroga,1,1,Br3,6,3,174,coincide
+93,toga,toga,40,40,,,,,etiqueta operativa
+94,hukiga,hukiga,4,4,,,,,etiqueta operativa
+95,ihe,ihe,116,116,,,,,etiqueta operativa
+96,mua,mua,10,10,,,,,etiqueta operativa
+97,eko,eko,25,25,,,,,etiqueta operativa
+98,a,a,30,27,,,,,etiqueta operativa
+99,ke,ke,24,24,,,,,etiqueta operativa
+100,topa,topa,6,6,,,,,etiqueta operativa
+101,kovare,kovare,4,4,,,,,etiqueta operativa
+102,ara,ara,2,2,,,,,etiqueta operativa
+103,mata,mata,40,40,,,,,etiqueta operativa
+104,gagata,gagata,10,9,,,,,etiqueta operativa
+105,hoki,hoki,8,8,,,,,etiqueta operativa
+106,kavahaa,kavahaa,2,2,,,,,etiqueta operativa
+107,ati,ati,6,6,,,,,etiqueta operativa
+108,tara,tara,23,23,,,,,etiqueta operativa
+109,moe,moe,95,95,,,,,etiqueta operativa
+110,huki,huki,86,86,,,,,etiqueta operativa
+111,vai,vai,83,82,,,,,etiqueta operativa
+112,tagi,tagi,10,10,,,,,etiqueta operativa
+113,tauuru,tauuru,2,2,,,,,etiqueta operativa
+114,agaaga,agaaga,1,1,Br3,39,8,174,coincide
+115,hoko,hoko,17,17,,,,,etiqueta operativa
+116,ou,ou,2,1,,,,,etiqueta operativa
+117,hoi,hoi,32,32,,,,,etiqueta operativa
+118,vari,vari,7,7,,,,,etiqueta operativa
+119,tama,tama,2,2,,,,,etiqueta operativa
+120,rama,rama,1,1,Br4,12,2,174,coincide
+121,pua,pua,8,8,,,,,etiqueta operativa
+122,aha,aha,4,4,,,,,etiqueta operativa
+123,kihikihi,kihikihi,33,33,,,,,etiqueta operativa
+124,hakarao,hakarao,3,3,,,,,etiqueta operativa
+125,tupu,tupu,51,51,,,,,etiqueta operativa
+126,vaero,vaero,15,15,,,,,etiqueta operativa
+127,gutu,gutu,9,9,,,,,etiqueta operativa
+128,hakahunu,hakahunu,1,1,Br4,28,1,174,coincide
+129,ai,ai,16,16,,,,,etiqueta operativa
+130,hakakaikai,hakakaikai,4,4,,,,,etiqueta operativa
+131,durchgestrichen,durchgestrichen,3,0,,,,,etiqueta operativa
+132,kake,kake,25,24,,,,,etiqueta operativa
+133,tua,tua,15,13,,,,,etiqueta operativa
+134,tino,tino,12,12,,,,,etiqueta operativa
+135,hiti,hiti,8,8,,,,,etiqueta operativa
+136,kahi,kahi,16,16,,,,,etiqueta operativa
+137,iti,iti,3,3,,,,,etiqueta operativa
+138,dar,darüber,1,0,Br4,34,4,175,nota editorial
+139,ber,darüber,1,0,Br4,34,5,175,nota editorial
+140,sont,sont,2,0,,,,,etiqueta operativa
+141,polis,polis,1,0,Br4,34,10,175,nota editorial
+142,viriga,viriga,1,1,Br5,6,3,175,coincide
+143,taratu,taratu,1,1,Br5,8,3,175,coincide
+144,nohoga,nohoga,7,8,,,,,etiqueta operativa
+145,toa,toa,22,22,,,,,etiqueta operativa
+146,topo,topo,1,1,Br5,15,3,175,coincide
+147,atua,atua,13,13,,,,,etiqueta operativa
+148,mago,mago,14,14,,,,,etiqueta operativa
+149,ravarava,ravarava,9,9,,,,,etiqueta operativa
+150,tahi,tahi,5,5,,,,,etiqueta operativa
+151,oia,oia,3,3,,,,,etiqueta operativa
+152,togavaha,togavaha,1,1,Br5,21,5,175,coincide
+153,huri,huri,23,23,,,,,etiqueta operativa
+154,hatu,hatu,26,26,,,,,etiqueta operativa
+155,kia,kia,27,27,,,,,etiqueta operativa
+156,tutu,tutu,8,8,,,,,etiqueta operativa
+157,niu,niu,25,25,,,,,etiqueta operativa
+158,tapatuu,tapatuu,1,1,Br5,27,3,175,coincide
+159,pa,pa,7,7,,,,,etiqueta operativa
+160,pure,pure,23,23,,,,,etiqueta operativa
+161,hare,hare,6,6,,,,,etiqueta operativa
+162,tomo,tomo,2,2,,,,,etiqueta operativa
+163,purega,purega,10,10,,,,,etiqueta operativa
+164,noi,noi,7,7,,,,,etiqueta operativa
+165,arurua,arurua,2,2,,,,,etiqueta operativa
+166,ra,ra,83,83,,,,,etiqueta operativa
+167,toia,Toia,1,1,Br6,2,2,175,coincide
+168,vaha,vaha,55,55,,,,,etiqueta operativa
+169,ika,ika,97,97,,,,,etiqueta operativa
+170,pare,pare,4,4,,,,,etiqueta operativa
+171,amo,amo,12,12,,,,,etiqueta operativa
+172,hagahaga,hagahaga,3,4,,,,,etiqueta operativa
+173,hura,hura,13,13,,,,,etiqueta operativa
+174,raa,raa,18,18,,,,,etiqueta operativa
+175,va,va,2,1,,,,,etiqueta operativa
+176,hokohuki,hokohuki,128,128,,,,,etiqueta operativa
+177,raro,raro,9,9,,,,,etiqueta operativa
+178,kava,kava,67,66,,,,,etiqueta operativa
+179,hupe,hupe,2,2,,,,,etiqueta operativa
+180,kea,kea,9,9,,,,,etiqueta operativa
+181,here,here,14,14,,,,,etiqueta operativa
+182,tauuru,tauuru,11,11,,,,,etiqueta operativa
+183,makere,makere,2,2,,,,,etiqueta operativa
+184,hetu,hetu,26,26,,,,,etiqueta operativa
+185,maroa,maroa,2,2,,,,,etiqueta operativa
+186,teie,teie,1,1,Br7,20,5,175,coincide
+187,utu,utu,1,2,Br7,22,5,175,coincide
+188,hakaraoa,hakaraoa,5,4,,,,,etiqueta operativa
+189,tea,tea,72,71,,,,,etiqueta operativa
+190,haati,haati,18,16,,,,,etiqueta operativa
+191,hai,hai,1,1,Br7,26,4,176,coincide
+192,hati,hati,4,4,,,,,etiqueta operativa
+193,matahatu,matahatu,1,1,Br7,29,6,176,coincide
+194,rei,rei,76,76,,,,,etiqueta operativa
+195,ura,ura,9,9,,,,,etiqueta operativa
+196,puo,puo,12,12,,,,,etiqueta operativa
+197,ahine,ahine,12,12,,,,,etiqueta operativa
+198,aki,aki,2,2,,,,,etiqueta operativa
+199,hakatupuaki,hakatupuaki,1,1,Br7,47,1,176,coincide
+200,honu,honu,34,34,,,,,etiqueta operativa
+201,motomotou,motomotou,2,2,,,,,etiqueta operativa
+202,ariga,ariga,15,15,,,,,etiqueta operativa
+203,tai,tai,13,13,,,,,etiqueta operativa
+204,kau,kau,10,10,,,,,etiqueta operativa
+205,tarahoi,tarahoi,3,3,,,,,etiqueta operativa
+206,maa,maa,5,5,,,,,etiqueta operativa
+207,maori,Maori,1,1,Br8,18,2,176,coincide
+208,huraga,huraga,1,1,Br8,22,8,176,coincide
+209,vae,vae,51,52,,,,,etiqueta operativa
+210,henna,henua,1,0,Br8,28,4,176,rectificar grafía
+211,maitaki,maitaki,1,1,Br8,31,3,176,coincide
+212,io,io,2,2,,,,,etiqueta operativa
+213,taki,taki,3,2,,,,,etiqueta operativa
+214,iriga,iriga,1,1,Br8,37,6,176,coincide
+215,rau,rau,14,14,,,,,etiqueta operativa
+216,hei,hei,14,14,,,,,etiqueta operativa
+217,puoko,puoko,11,11,,,,,etiqueta operativa
+218,tanu,tanu,1,1,Br8,46,1,176,coincide
+219,tau,tau,42,42,,,,,etiqueta operativa
+220,moko,moko,34,34,,,,,etiqueta operativa
+221,rapue,rapue,1,1,Br9,4,2,176,coincide
+222,hakatega,hakatega,1,1,Br9,7,2,176,coincide
+223,huaaga,huaaga,1,1,Br9,16,3,176,coincide
+224,ui,ui,30,30,,,,,etiqueta operativa
+225,huaga,huaga,15,15,,,,,etiqueta operativa
+226,rave,rave,19,19,,,,,etiqueta operativa
+227,ua,ua,50,49,,,,,etiqueta operativa
+228,inoino,inoino,67,67,,,,,etiqueta operativa
+229,hure,hure,1,1,Br9,42,5,176,coincide
+230,verega,verega,4,4,,,,,etiqueta operativa
+231,hakavari,hakavari,5,5,,,,,etiqueta operativa
+232,tuura,tuura,1,1,Br9,55,8,177,coincide
+233,itiiti,itiiti,3,3,,,,,etiqueta operativa
+234,puu,puu,2,2,,,,,etiqueta operativa
+235,hakaora,hakaora,1,1,Br10,5,2,177,coincide
+236,raua,raua,15,15,,,,,etiqueta operativa
+237,hora,hora,6,6,,,,,etiqueta operativa
+238,hakatetea,hakatetea,2,2,,,,,etiqueta operativa
+239,hagai,hagai,7,7,,,,,etiqueta operativa
+240,ora,ora,2,2,,,,,etiqueta operativa
+241,kikiu,kikiu,14,15,,,,,etiqueta operativa
+242,ure,ure,3,3,,,,,etiqueta operativa
+243,anake,anake,1,1,Br10,21,2,177,coincide
+244,mou,mou,1,1,Br10,22,2,177,coincide
+245,agaagata,agaagata,9,10,,,,,etiqueta operativa
+246,rarahoi,rarahoi,1,1,Br10,34,6,177,coincide
+247,reva,reva,5,5,,,,,etiqueta operativa
+248,huka,huka,1,1,Bv1,2,2,177,coincide
+249,na,na,16,16,,,,,etiqueta operativa
+250,eaha,eaha,14,14,,,,,etiqueta operativa
+251,hakaagana,hakaagana,2,2,,,,,etiqueta operativa
+252,veveke,veveke,4,4,,,,,etiqueta operativa
+253,rerega,rerega,1,1,Bv1,20,2,177,coincide
+254,pepepepe,pepepepe,1,1,Bv1,31,2,177,coincide
+255,kukurutou,kukurutou,2,2,,,,,etiqueta operativa
+256,parei,parei,2,2,,,,,etiqueta operativa
+257,tapatu,tapatu,1,1,Bv2,3,1,177,coincide
+258,tangata,tangata,1,1,Bv2,5,2,177,coincide
+259,etahi,etahi,9,9,,,,,etiqueta operativa
+260,kokore,kokore,3,3,,,,,etiqueta operativa
+261,ihi,ihi,7,7,,,,,etiqueta operativa
+262,goe,goe,9,9,,,,,etiqueta operativa
+263,hiku,hiku,5,5,,,,,etiqueta operativa
+264,raverave,raverave,2,2,,,,,etiqueta operativa
+265,vage,vage,11,11,,,,,etiqueta operativa
+266,hao,hao,2,2,,,,,etiqueta operativa
+267,kahui,kahui,4,4,,,,,etiqueta operativa
+268,rotu,rotu,1,1,Bv2,27,2,177,coincide
+269,eie,eie,1,1,Bv2,34,1,177,coincide
+270,tahiri,tahiri,3,3,,,,,etiqueta operativa
+271,mo,mo,18,18,,,,,etiqueta operativa
+272,hihoga,hihoga,1,1,Bv2,40,2,177,coincide
+273,heke,heke,14,14,,,,,etiqueta operativa
+274,hama,hama,1,1,Bv3,3,2,178,coincide
+275,kava,kava,1,1,Bv3,12,2,178,coincide
+276,uru,uru,3,3,,,,,etiqueta operativa
+277,papageti,papageti,1,1,Bv3,15,3,178,coincide
+278,hakatu,hakatu,7,7,,,,,etiqueta operativa
+279,hahine,hahine,1,1,Bv3,24,4,178,coincide
+280,hakaua,hakaua,5,5,,,,,etiqueta operativa
+281,motoipua,Motoipua,1,1,Bv3,35,5,178,coincide
+282,hipu,hipu,6,6,,,,,etiqueta operativa
+283,vere,vere,14,14,,,,,etiqueta operativa
+284,pito,pito,5,5,,,,,etiqueta operativa
+285,maharoga,maharoga,9,9,,,,,etiqueta operativa
+286,hakaturou,hakaturou,10,10,,,,,etiqueta operativa
+287,pouo,pouo,9,9,,,,,etiqueta operativa
+288,poporo,poporo,23,22,,,,,etiqueta operativa
+289,tamaheka,tamaheka,1,1,Bv4,43,2,178,coincide
+290,hakaroa,hakaroa,3,3,,,,,etiqueta operativa
+291,ohoga,ohoga,5,5,,,,,etiqueta operativa
+292,e,kotokotoga,1,1,Bv4,53,3,178,rectificar grafía
+293,anm,Anm.,1,0,Bv4,56,1,178,nota editorial
+294,la,La,1,0,Bv4,56,2,178,nota editorial
+295,vergerette,Vergerette,1,0,Bv4,56,3,178,nota editorial
+296,re,re,2,0,,,,,etiqueta operativa
+297,ligne,ligne,1,0,Bv4,56,5,178,nota editorial
+298,page,page,1,0,Bv4,56,6,178,nota editorial
+299,et,et,1,0,Bv4,56,7,178,nota editorial
+300,le,le,3,0,,,,,etiqueta operativa
+301,solanum,solanum,1,0,Bv4,56,9,178,nota editorial
+302,avant,avant,1,0,Bv4,56,10,178,nota editorial
+303,derni,dernière,1,0,Bv4,56,11,178,nota editorial
+304,deux,deux,2,0,,,,,etiqueta operativa
+305,plantes,plantes,1,0,Bv4,56,15,178,nota editorial
+306,bien,bien,1,0,Bv4,56,16,178,nota editorial
+307,diff,différentes,1,0,Bv4,56,17,178,nota editorial
+308,rentes,différentes,1,0,Bv4,56,18,178,nota editorial
+309,ici,Ici,1,0,Bv4,56,19,178,nota editorial
+310,elles,elles,1,0,Bv4,56,20,178,nota editorial
+311,portent,portent,1,0,Bv4,56,21,178,nota editorial
+312,nom,nom,1,0,Bv4,56,23,178,nota editorial
+313,commun,commun,1,0,Bv4,56,24,178,nota editorial
+314,de,de,1,0,Bv4,56,25,178,nota editorial
+315,parce,parce,1,0,Bv4,56,27,178,nota editorial
+316,que,que,1,0,Bv4,56,28,178,nota editorial
+317,les,les,1,0,Bv4,56,29,178,nota editorial
+318,indig,indigènes,1,0,Bv4,56,30,178,nota editorial
+319,nes,indigènes,1,0,Bv4,56,31,178,nota editorial
+320,tiraient,tiraient,1,0,Bv4,56,32,178,nota editorial
+321,des,des,1,0,Bv4,56,33,178,nota editorial
+322,une,une,1,0,Bv4,56,35,178,nota editorial
+323,couleur,couleur,1,0,Bv4,56,36,178,nota editorial
+324,identique,identique,1,0,Bv4,56,37,178,nota editorial
+325,pour,pour,1,0,Bv4,56,38,178,nota editorial
+326,tatouage,tatouage,1,0,Bv4,56,40,178,nota editorial
+327,roaroa,roaroa,3,3,,,,,etiqueta operativa
+328,hahata,hahata,1,1,Bv5,2,2,178,coincide
+329,tanu,tanu,4,4,,,,,etiqueta operativa
+330,mauga,mauga,36,36,,,,,etiqueta operativa
+331,kahini,kahini,2,2,,,,,etiqueta operativa
+332,manava,manava,2,2,,,,,etiqueta operativa
+333,reha,Reha,1,1,Bv5,8,4,178,coincide
+334,apareha,Apareha,1,1,Bv5,9,4,178,coincide
+335,hakahonui,hakahonui,2,2,,,,,etiqueta operativa
+336,toru,toru,2,2,,,,,etiqueta operativa
+337,oona,oona,9,9,,,,,etiqueta operativa
+338,hakapura,hakapura,2,2,,,,,etiqueta operativa
+339,harehare,harehare,3,3,,,,,etiqueta operativa
+340,matagi,matagi,12,12,,,,,etiqueta operativa
+341,kiki,kikiu,1,0,Bv6,10,2,179,junto con 342
+342,u,u,2,1,,,,,etiqueta operativa
+343,motu,motu,2,2,,,,,etiqueta operativa
+344,fenua,fenua,6,6,,,,,etiqueta operativa
+345,erua,erua,61,61,,,,,etiqueta operativa
+346,kurarega,kurarega,1,1,Bv6,19,5,179,coincide
+347,kona,kona,3,3,,,,,etiqueta operativa
+348,etoru,etoru,10,10,,,,,etiqueta operativa
+349,akapava,akapava,1,1,Bv6,33,3,179,coincide
+350,hakanohoga,hakanohoga,1,1,Bv6,47,3,179,coincide
+351,tahito,tahito,1,1,Bv6,47,6,179,coincide
+352,hakanaganaga,hakanaganaga,1,1,Bv7,2,3,179,coincide
+353,mama,mama,7,7,,,,,etiqueta operativa
+354,hakatepe,hakatepe,1,1,Bv7,9,2,179,coincide
+355,hagu,hagu,1,1,Bv7,11,3,179,coincide
+356,tokerau,tokerau,1,1,Bv7,11,7,179,coincide
+357,punua,punua,2,2,,,,,etiqueta operativa
+358,eve,eve,3,3,,,,,etiqueta operativa
+359,maga,maga,3,3,,,,,etiqueta operativa
+360,hou,hou,3,3,,,,,etiqueta operativa
+361,aga,aga,1,1,Bv7,33,2,179,coincide
+362,taketake,taketake,6,6,,,,,etiqueta operativa
+363,hetuke,hetuke,1,1,Bv7,38,6,179,coincide
+364,nei,nei,4,4,,,,,etiqueta operativa
+365,maitai,maitai,1,1,Bv8,14,1,179,coincide
+366,tuiga,tuiga,1,1,Bv8,27,3,179,coincide
+367,hoga,hoga,2,2,,,,,etiqueta operativa
+368,pu,pu,32,32,,,,,etiqueta operativa
+369,korua,korua,2,2,,,,,etiqueta operativa
+370,pipiri,pipiri,18,18,,,,,etiqueta operativa
+371,haaati,haaati,3,4,,,,,etiqueta operativa
+372,hakamata,hakamata,2,2,,,,,etiqueta operativa
+373,kupega,kupega,8,8,,,,,etiqueta operativa
+374,oo,oo,3,3,,,,,etiqueta operativa
+375,hupee,hupee,4,4,,,,,etiqueta operativa
+376,tegetege,tegetege,4,4,,,,,etiqueta operativa
+377,uha,uha,2,2,,,,,etiqueta operativa
+378,hoti,hoti,2,2,,,,,etiqueta operativa
+379,viri,viri,7,7,,,,,etiqueta operativa
+380,hakahumu,hakahumu,1,1,Bv9,22,1,180,coincide
+381,tata,tata,4,4,,,,,etiqueta operativa
+382,rnetimeti,metimeti,1,1,Bv9,24,3,180,rectificar grafía
+383,huarae,huarae,2,2,,,,,etiqueta operativa
+384,hahau,hahau,2,2,,,,,etiqueta operativa
+385,tuuga,tuuga,1,1,Bv9,47,3,180,coincide
+386,totoga,totoga,1,1,Bv9,49,4,180,coincide
+387,itiiti,itiiti,2,2,,,,,etiqueta operativa
+388,ea,ea,2,2,,,,,etiqueta operativa
+389,pepepepe,pepepepe,2,2,,,,,etiqueta operativa
+390,piripiri,piripiri,3,3,,,,,etiqueta operativa
+391,hato,hato,1,1,Bv10,18,6,180,coincide
+392,haha,haha,15,9,,,,,etiqueta operativa
+393,pikopiko,pikopiko,2,2,,,,,etiqueta operativa
+394,ta,ta,9,9,,,,,etiqueta operativa
+395,katea,katea,1,1,Bv10,34,2,180,coincide
+396,hiro,hiro,1,1,Bv10,35,5,180,coincide
+397,hakareva,hakareva,2,2,,,,,etiqueta operativa
+398,nui,nui,11,11,,,,,etiqueta operativa
+399,hakaruoi,hakaruoi,1,1,Bv10,45,4,180,coincide
+400,tapamea,tapamea,35,35,,,,,etiqueta operativa
+401,haaati,haaati,1,1,Bv11,10,2,181,coincide
+402,aro,aro,3,3,,,,,etiqueta operativa
+403,itiiti,itiiti,3,3,,,,,etiqueta operativa
+404,hopu,hopu,3,3,,,,,etiqueta operativa
+405,hakarau,hakarau,1,1,Bv11,38,3,181,coincide
+406,ena,ena,2,2,,,,,etiqueta operativa
+407,haki,haki,5,5,,,,,etiqueta operativa
+408,rutu,rutu,3,3,,,,,etiqueta operativa
+409,eaha,eaha,4,4,,,,,etiqueta operativa
+410,hakapuo,hakapuo,1,1,Bv12,4,3,181,coincide
+411,piri,piri,7,7,,,,,etiqueta operativa
+412,opua,opua,1,1,Bv12,13,3,181,coincide
+413,pahu,pahu,4,4,,,,,etiqueta operativa
+414,ana,ana,10,10,,,,,etiqueta operativa
+415,kave,kave,1,1,Bv12,42,3,181,coincide
+416,hahe,hahe,4,5,,,,,etiqueta operativa
+417,hukia,hukia,1,1,Bv12,55,2,181,coincide
+418,ria,ria,1,1,Bv12,60,5,181,coincide
+419,oti,oti,1,1,Bv12,63,6,181,coincide
+420,hoea,hoea,9,9,,,,,etiqueta operativa
+421,rutua,rutua,4,4,,,,,etiqueta operativa
+422,maeva,maeva,1,1,Ab1,3,3,181,coincide normalizado
+423,rerorero,rerorero,2,2,,,,,etiqueta operativa
+424,ata,ata,3,3,,,,,etiqueta operativa
+425,hemoa,hemoa,1,1,Ab1,7,4,181,coincide normalizado
+426,ako,ako,7,7,,,,,etiqueta operativa
+427,hetuu,hetuu,14,14,,,,,etiqueta operativa
+428,roia,roia,1,1,Ab1,11,3,181,coincide normalizado
+429,huhuki,huhuki,2,2,,,,,etiqueta operativa
+430,paka,paka,5,5,,,,,etiqueta operativa
+431,kana,kana,6,6,,,,,etiqueta operativa
+432,heheu,heheu,5,5,,,,,etiqueta operativa
+433,ruku,ruku,4,4,,,,,etiqueta operativa
+434,tui,tui,14,14,,,,,etiqueta operativa
+435,hakapiri,hakapiri,1,1,Ab1,26,2,181,coincide normalizado
+436,rangi,rangi,1,1,Ab1,29,3,181,coincide normalizado
+437,paia,paia,1,1,Ab1,32,2,181,coincide normalizado
+438,mamaketu,mamaketu,2,2,,,,,etiqueta operativa
+439,araro,araro,1,1,Ab1,34,6,182,coincide normalizado
+440,tarupu,tarupu,3,3,,,,,etiqueta operativa
+441,teikahagaiekihi,kihi,1,1,Ab1,40,5,182,corregir grafia
+442,hakauru,hakauru,2,2,,,,,etiqueta operativa
+443,kara,kara,6,6,,,,,etiqueta operativa
+444,roturotu,roturotu,1,1,Ab1,42,5,182,coincide normalizado
+445,taha,taha,3,3,,,,,etiqueta operativa
+446,hiki,hiki,1,1,Ab1,50,2,182,coincide normalizado
+447,gao,gao,11,11,,,,,etiqueta operativa
+448,takoa,takoa,6,6,,,,,etiqueta operativa
+449,apaki,apaki,1,1,Ab1,70,1,182,coincide normalizado
+450,heha,heha,1,1,Ab1,75,2,182,coincide normalizado
+451,kenukenu,kenukenu,1,1,Ab1,77,4,182,coincide normalizado
+452,hakaturi,hakaturi,1,1,Ab1,82,1,182,coincide normalizado
+453,vaiehu,vaiehu,1,1,Ab2,2,3,182,coincide normalizado
+454,ihi,ihi,1,1,Ab2,4,6,182,coincide normalizado
+455,kamaroa,kamaroa,1,1,Ab2,5,1,182,coincide normalizado
+456,hauhau,hauhau,1,1,Ab2,13,2,182,coincide normalizado
+457,mmoho,moho,1,1,Ab2,14,5,182,corregir grafia
+458,hakaganagana,hakaganagana,3,3,,,,,etiqueta operativa
+459,neanea,neanea,1,1,Ab2,19,5,182,coincide normalizado
+460,moti,moti,1,1,Ab2,21,1,182,coincide normalizado
+461,pegapega,pegapega,1,1,Ab2,22,4,182,coincide normalizado
+462,tuhi,tuhi,1,1,Ab2,24,3,182,coincide normalizado
+463,henua,henua,1,1,Ab2,24,4,182,coincide normalizado
+464,tahaga,tahaga,1,1,Ab2,27,5,182,coincide normalizado
+465,maniri,maniri,1,1,Ab2,29,2,182,coincide normalizado
+466,puna,puna,1,1,Ab2,45,5,182,coincide normalizado
+467,uhi,uhi,10,10,,,,,etiqueta operativa
+468,vie,vie,1,1,Ab2,54,3,182,coincide normalizado
+469,toho,toho,1,1,Ab2,56,1,182,coincide normalizado
+470,kape,kape,2,2,,,,,etiqueta operativa
+471,takotakoa,takotakoa,1,1,Ab2,61,5,182,coincide normalizado
+472,tagataga,tagataga,1,1,Ab2,64,3,182,coincide normalizado
+473,riuriu,riuriu,1,1,Ab2,78,4,182,coincide normalizado
+474,hakataa,hakataa,1,1,Ab2,86,1,182,coincide normalizado
+475,mairi,mairi,1,1,Ab2,91,5,182,coincide normalizado
+476,tikea,tikea,3,3,,,,,etiqueta operativa
+477,tia,tia,1,1,Ab3,15,5,182,coincide normalizado
+478,tarahiva,tarahiva,1,1,Ab3,26,2,183,coincide normalizado
+479,akau,akau,3,3,,,,,etiqueta operativa
+480,kaha,kaha,1,1,Ab3,31,3,183,coincide normalizado
+481,kore,kore,4,4,,,,,etiqueta operativa
+482,hatuhuri,hatuhuri,1,1,Ab3,50,3,183,coincide normalizado
+483,tahuri,tahuri,1,1,Ab3,52,2,183,coincide normalizado
+484,taoraa,taoraa,1,1,Ab3,56,7,183,coincide normalizado
+485,pakia,pakia,1,1,Ab3,59,3,183,coincide normalizado
+486,gahu,gahu,1,1,Ab3,62,1,183,coincide normalizado
+487,taro,taro,1,1,Ab3,76,2,183,coincide normalizado
+488,kapa,kapa,1,1,Ab3,77,4,183,coincide normalizado
+489,pia,pia,1,1,Ab3,79,2,183,coincide normalizado
+490,fau,fau,1,1,Ab3,80,2,183,coincide normalizado
+491,toromiro,toromiro,4,4,,,,,etiqueta operativa
+492,turemi,turemi,1,1,Ab3,82,5,183,coincide normalizado
+493,moku,moku,2,2,,,,,etiqueta operativa
+494,kanarega,kanarega,1,1,Ab3,85,3,183,coincide normalizado
+495,aia,aia,1,1,Ab3,94,1,183,coincide normalizado
+496,hakarua,hakarua,1,1,Ab4,4,1,183,coincide normalizado
+497,kaiga,kaiga,11,11,,,,,etiqueta operativa
+498,hakatuu,hakatuu,4,4,,,,,etiqueta operativa
+499,hakamaro,hakamaro,1,1,Ab4,18,1,183,coincide normalizado
+500,ukaa,ukaa,1,1,Ab4,24,4,183,coincide normalizado
+501,mataviri,mataviri,1,1,Ab4,25,3,183,coincide normalizado
+502,marae,marae,2,2,,,,,etiqueta operativa
+503,hea,hea,2,2,,,,,etiqueta operativa
+504,aoai,aoai,1,1,Ab4,37,1,183,coincide normalizado
+505,hiva,hiva,3,3,,,,,etiqueta operativa
+506,tuna,tuna,1,1,Ab4,42,6,183,coincide normalizado
+507,herakiraki,herakiraki,1,1,Ab4,44,3,183,coincide normalizado
+508,gana,gana,2,2,,,,,etiqueta operativa
+509,roturotu,roturotu,2,2,,,,,etiqueta operativa
+510,rino,rino,1,1,Ab4,56,2,183,coincide normalizado
+511,hauhaua,hauhaua,2,2,,,,,etiqueta operativa
+512,rogo,rogo,6,6,,,,,etiqueta operativa
+513,horo,horo,1,1,Ab4,97,3,183,coincide normalizado
+514,tuhuga,tuhuga,6,6,,,,,etiqueta operativa
+515,avaga,avaga,5,5,,,,,etiqueta operativa
+516,ganagana,ganagana,1,1,Ab5,10,3,183,coincide normalizado
+517,tahana,tahana,1,1,Ab5,30,7,184,coincide normalizado
+518,tiaki,tiaki,2,2,,,,,etiqueta operativa
+519,matariki,matariki,12,12,,,,,etiqueta operativa
+520,tana,tana,6,6,,,,,etiqueta operativa
+521,taoraha,taoraha,1,1,Ab5,68,4,184,coincide normalizado
+522,maraga,maraga,1,1,Ab5,88,6,184,coincide normalizado
+523,oga,oga,1,1,Ab6,3,2,184,coincide normalizado
+524,rago,rago,2,2,,,,,etiqueta operativa
+525,ipu,ipu,4,4,,,,,etiqueta operativa
+526,hue,hue,5,5,,,,,etiqueta operativa
+527,iho,iho,1,1,Ab6,73,2,184,coincide normalizado
+528,hotu,hotu,1,1,Ab6,75,2,184,coincide normalizado
+529,iko,iko,2,2,,,,,etiqueta operativa
+530,ere,ere,2,2,,,,,etiqueta operativa
+531,tura,tura,2,2,,,,,etiqueta operativa
+532,uke,uke,1,1,Ab6,99,3,185,coincide normalizado
+533,pikea,pikea,1,1,Ab6,108,3,185,coincide normalizado
+534,amu,amu,1,1,Ab6,112,2,185,coincide normalizado
+535,me,me,1,1,Ab7,1,1,185,coincide normalizado
+536,agau,agau,3,3,,,,,etiqueta operativa
+537,roturotu,roturotu,1,1,Ab7,5,5,185,coincide normalizado
+538,rona,rona,3,3,,,,,etiqueta operativa
+539,hakaaroha,hakaaroha,1,1,Ab7,93,2,185,coincide normalizado
+540,hakaoa,hakaoa,1,1,Ab8,13,1,185,coincide normalizado
+541,niriga,niriga,1,1,Ab8,15,1,185,coincide normalizado
+542,pea,pea,1,1,Ab8,15,2,185,coincide normalizado
+543,katiro,katiro,1,1,Ab8,17,2,185,coincide normalizado
+544,iheihe,iheihe,1,1,Ab8,49,1,185,coincide normalizado
+545,hakamaroa,hakamaroa,1,1,Aa1,6,1,186,coincide normalizado
+546,erueru,erueru,1,1,Aa1,9,4,186,coincide normalizado
+547,kapakapa,kapakapa,1,1,Aa1,10,4,186,coincide normalizado
+548,herehua,herehua,3,3,,,,,etiqueta operativa
+549,tetea,tetea,2,2,,,,,etiqueta operativa
+550,kuukuu,kuukuu,1,1,Aa1,13,2,186,coincide normalizado
+551,marai,marai,1,1,Aa1,16,1,186,coincide normalizado
+552,ero,ero,3,3,,,,,etiqueta operativa
+553,nuahine,nuahine,2,2,,,,,etiqueta operativa
+554,mamau,mamau,1,1,Aa1,28,2,186,coincide normalizado
+555,hakaganagana,hakaganagana,1,1,Aa1,40,3,186,coincide normalizado
+556,ehu,ehu,2,2,,,,,etiqueta operativa
+557,papagete,papagete,1,1,Aa1,49,3,186,coincide normalizado
+558,bauuruuru,tauuruuru,1,1,Aa1,50,4,186,corregir grafia
+559,raara,raaraa,1,1,Aa1,50,5,186,corregir grafia
+560,tute,tute,1,1,Aa1,70,2,186,coincide normalizado
+561,poki,poki,1,1,Aa1,70,5,186,coincide normalizado
+562,totoro,totoro,1,1,Aa1,86,2,186,coincide normalizado
+563,huega,huega,1,1,Aa1,87,3,186,coincide normalizado
+564,reho,reho,1,1,Aa1,90,2,186,coincide normalizado
+565,kuapareho,kuapareho,1,1,Aa1,90,3,186,coincide normalizado
+566,amoamo,amoamo,1,1,Aa1,97,4,186,coincide normalizado
+567,poopouo,poopouo,7,7,,,,,etiqueta operativa
+568,ohata,ohata,1,1,Aa2,2,3,186,coincide normalizado
+569,mahigo,mahigo,2,2,,,,,etiqueta operativa
+570,kotokotona,kotokotona,1,1,Aa2,17,3,186,coincide normalizado
+571,hata,hata,2,2,,,,,etiqueta operativa
+572,hakarava,hakarava,14,15,,,,,etiqueta operativa
+573,areheu,areheu,1,1,Aa2,30,2,186,coincide normalizado
+574,hahaa,hahaua / hahaúa,4,4,,,,,etiqueta operativa
+575,tokotokoga,tokotokoga,1,1,Aa2,61,1,187,coincide normalizado
+576,vaivai,vaivai,2,2,,,,,etiqueta operativa
+577,mahahine,mahahine,1,1,Aa2,82,4,187,coincide normalizado
+578,hiri,hiri,1,1,Aa2,88,2,187,coincide normalizado
+579,takata,takata,1,1,Aa2,90,2,187,coincide normalizado
+580,ahu,ahu,1,1,Aa3,1,2,187,coincide normalizado
+581,katakata,katakata,1,1,Aa3,1,4,187,coincide normalizado
+582,taga,taga,1,1,Aa3,7,4,187,coincide normalizado
+583,hakahora,hakahora,1,1,Aa3,22,4,187,coincide normalizado
+584,hakahanau,hakahanau,1,1,Aa3,83,3,187,coincide normalizado
+585,tokona,tokona,1,1,Aa4,16,2,187,coincide normalizado
+586,maka,maka,2,2,,,,,etiqueta operativa
+587,magoa,magoa,1,1,Aa4,31,5,187,coincide normalizado
+588,huru,huru,1,1,Aa4,37,5,187,coincide normalizado
+589,totohu,totohu,1,1,Aa4,40,2,187,coincide normalizado
+590,tunu,tunu,1,1,Aa4,58,2,188,coincide normalizado
+591,hapai,hapai,1,1,Aa4,83,2,188,coincide normalizado
+592,matou,matou,1,1,Aa4,85,2,188,coincide normalizado
+593,roto,roto,13,12,,,,,etiqueta operativa
+594,nahe,nahe,1,2,Aa5,12,4,188,coincide normalizado
+595,hagans,hagana,1,1,Aa5,22,3,188,corregir grafia
+596,rorua,rorua,1,1,Aa5,32,5,188,coincide normalizado
+597,kaho,kaho,1,1,Aa5,35,4,188,coincide normalizado
+598,hakatupu,hakatupu,2,2,,,,,etiqueta operativa
+599,neva,neva,1,1,Aa5,53,5,188,coincide normalizado
+600,ruaki,ruaki,1,1,Aa5,54,3,188,coincide normalizado
+601,kena,kena,1,1,Aa5,54,6,188,coincide normalizado
+602,vahi,vahi,1,1,Aa5,64,3,188,coincide normalizado
+603,he,he,4,4,,,,,etiqueta operativa
+604,vovou,vovou,1,1,Aa5,83,2,188,coincide normalizado
+605,hiko,hiko,3,3,,,,,etiqueta operativa
+606,pao,pao,4,4,,,,,etiqueta operativa
+607,¿?,,1,0,Aa6,10,3,188,sin palabra correspondiente
+608,nahe,nahe,1,0,Aa6,10,4,188,coincide normalizado
+609,pugapuga,pugapuga,1,1,Aa6,10,5,188,coincide normalizado
+610,tuku,tuku,3,3,,,,,etiqueta operativa
+611,hikuti,hikuti,1,1,Aa6,31,4,189,coincide normalizado
+612,tokotokona,tokotokona,2,2,,,,,etiqueta operativa
+613,hakanaganagana,hakanaganagana,1,1,Aa6,50,2,189,coincide normalizado
+614,vao,vao,4,4,,,,,etiqueta operativa
+615,tegatega,tegatega,1,1,Aa6,66,6,189,coincide normalizado
+616,kaa,kaa,1,1,Aa7,55,8,189,coincide normalizado
+617,hakagana,hakagana,4,4,,,,,etiqueta operativa
+618,ira,ira,5,5,,,,,etiqueta operativa
+619,kaini,kaini,2,2,,,,,etiqueta operativa
+620,roharua,roharua,1,1,Aa8,23,3,190,coincide normalizado
+621,riri,riri,1,1,Aa8,24,2,190,coincide normalizado
+622,atea,atea,1,1,Aa8,24,4,190,coincide normalizado
+623,tehito,tehito,1,1,Aa8,25,3,190,coincide normalizado
+624,uau,uau,1,1,Aa8,32,2,190,coincide normalizado
+625,aa,aa,1,1,Aa8,56,3,190,coincide normalizado
+626,banuga,tanuga,1,1,Aa8,62,2,190,corregir grafia
+627,mahora,mahora,1,1,Aa8,81,3,190,coincide normalizado
+628,hihi,hihi,1,1,Aa8,83,3,190,coincide normalizado
+629,rarua,rarua,3,3,,,,,etiqueta operativa
+630,maeva,maeva,1,1,Cb1,8,3,190,confirmada
+631,higa,higa,1,1,Cb1,12,2,190,confirmada
+632,ao,ao,2,2,,,,,etiqueta operativa
+633,ga,ga,1,1,Cb1,14,3,190,confirmada
+634,hono,hono,1,1,Cb2,3,2,191,confirmada
+635,kiore,kiore,76,76,,,,,etiqueta operativa
+636,huga,huga,1,1,Cb2,18,3,191,confirmada
+637,kue,kue,1,1,Cb2,26,1,191,confirmada
+638,tapu,tapu,1,1,Cb2,26,2,191,confirmada
+639,ivi,ivi,2,2,,,,,etiqueta operativa
+640,ausgestrichen,ausgestrichen,1,0,Cb4,14,1,191,nota
+641,tu,tu,1,1,Cb5,19,3,191,confirmada
+642,harepure,harepure,1,1,Cb5,22,6,191,confirmada
+643,pau,pau,2,2,,,,,etiqueta operativa
+644,honui,honui,4,4,,,,,etiqueta operativa
+645,poo,poo,3,3,,,,,etiqueta operativa
+646,vai,Vai,1,1,Cb9,1,1,192,confirmada
+647,kuku,kuku,1,1,Cb9,6,3,192,confirmada
+648,hakatino,hakatino,1,1,Cb9,12,1,192,confirmada
+649,ruga,ruga,1,1,Cb10,13,6,192,confirmada
+650,hakahitihiti,hakahitihiti,1,1,Cb11,10,3,192,confirmada
+651,hurihia,hurihia,1,1,Cb11,28,2,192,confirmada
+652,mamahia,mamahia,1,1,Cb13,10,2,193,confirmada
+653,haatu,haatu,2,2,,,,,etiqueta operativa
+654,inoino,inoino,1,1,Cb13,28,4,193,confirmada
+655,haro,haro,2,2,,,,,etiqueta operativa
+656,hakaitiiti,hakaitiiti,1,1,Cb14,20,2,193,confirmada
+657,koia,koia,1,1,Ca13,7,3,193,confirmada
+658,tahoga,tahoga,1,1,Ca13,7,6,193,confirmada
+659,marakapa,marakapa,1,1,Ca13,10,9,193,confirmada
+660,okahia,okahia,1,1,Ca12,15,3,193,confirmada
+661,paupau,paupau,1,1,Ca12,26,3,193,confirmada
+662,tutuu,tutuu,1,1,Ca12,27,3,193,confirmada
+663,hagahaga,hagahaga,2,2,,,,,etiqueta operativa
+664,raau,raau,2,2,,,,,etiqueta operativa
+665,hakahagana,hakahagana,2,2,,,,,etiqueta operativa
+666,rakau,rakau,18,18,,,,,etiqueta operativa
+667,oka,oka,3,3,,,,,etiqueta operativa
+668,hakaariki,hakaariki,2,2,,,,,etiqueta operativa
+669,aueue,aueue,4,4,,,,,etiqueta operativa
+670,kaueue,kaueue,1,1,Ca8,14,7,194,confirmada
+671,erima,erima,1,1,Ca8,17,1,194,confirmada
+672,eono,eono,1,1,Ca7,2,4,194,confirmada
+673,teketeke,teketeke,1,1,Ca6,11,2,194,confirmada
+674,takaure,takaure,6,7,,,,,etiqueta operativa
+675,hakapekaga,hakapekaga,1,1,Ca5,20,1,194,confirmada
+676,kotiga,kotiga,1,1,Ca3,14,3,195,confirmada
+677,hakaraoa,hakaraoa,1,1,Ca1,22,1,195,confirmada
+678,vahu,vahu,1,1,Er1,1,7,195,confirmada
+679,huku,huku,1,1,Er1,1,9,195,confirmada
+680,karaga,karaga,3,3,,,,,etiqueta operativa
+681,vae,vae,1,1,Er3,20,3,196,confirmada
+682,taketake,taketake,1,1,Er4,6,2,196,confirmada
+683,ravaraga,ravaraga,1,1,Er4,49,1,196,confirmada
+684,age,age,3,3,,,,,etiqueta operativa
+685,hipuga,hipuga,1,1,Er4,51,2,196,confirmada
+686,hanaga,hanaga,2,2,,,,,etiqueta operativa
+687,tupuga,tupuga,1,1,Er5,31,5,196,confirmada
+688,garu,garu,4,4,,,,,etiqueta operativa
+689,vera,vera,1,1,Er6,11,3,196,confirmada
+690,taau,taau,1,1,Er6,20,2,196,confirmada
+691,oro,oro,1,1,Er6,36,2,197,confirmada
+692,hukihuki,hukihuki,1,1,Er7,6,2,197,confirmada
+693,hakamoe,hakamoe,1,1,Er7,10,1,197,confirmada
+694,etemanukaii,hakairia,1,0,Er7,34,2,197,sustitución
+695,hupee,hupee,1,1,Er8,8,2,197,confirmada
+696,rero,rero,1,1,Er8,41,1,197,confirmada
+697,hakahaganagana,hakahaganagana,1,1,Er8,45,2,197,confirmada
+698,rapa,Rapa,1,1,Er9,7,5,197,confirmada
+699,nehe,nehe,1,1,Er9,8,2,197,confirmada
+700,¿?,,1,0,Er9,11,1,197,sin_correspondencia
+701,takaure,takaure,1,0,Er9,11,2,197,confirmada
+702,popoi,popoi,1,1,Er9,32,1,197,confirmada
+703,vare,vare,1,1,Ev1,1,2,197,confirmada
+704,vanaga,vanaga,1,1,Ev1,4,1,197,confirmada
+705,taka,taka,2,2,,,,,etiqueta operativa
+706,aveave,aveave,1,1,Ev2,12,1,198,confirmada
+707,moto,moto,1,1,Ev2,23,2,198,confirmada
+708,pe,pe,1,1,Ev2,25,2,198,confirmada
+709,koira,koira,1,1,Ev2,26,1,198,confirmada
+710,taua,taua,1,1,Ev2,26,2,198,confirmada
+711,matiro,matiro,1,1,Ev2,29,2,198,confirmada
+712,rapai,rapai,1,1,Ev2,30,2,198,confirmada
+713,tuo,tuo,1,1,Ev3,35,2,198,confirmada
+714,tarai,tarai,1,1,Ev3,40,1,198,confirmada
+715,take,take,1,1,Ev4,3,6,198,confirmada
+716,matakao,matakao,1,1,Ev4,6,2,198,confirmada
+717,hakapau,hakapau,1,1,Ev4,17,2,198,confirmada
+718,toko,toko,1,1,Ev4,49,1,198,confirmada
+719,tokoga,tokoga,1,1,Ev4,49,2,198,confirmada
+720,romi,romi,1,1,Ev5,17,2,198,confirmada
+721,mamae,mamae,3,3,,,,,etiqueta operativa
+722,hakatopa,hakatopa,1,1,Ev5,27,2,198,confirmada
+723,kaoa,kaoa,1,1,Ev5,30,8,198,confirmada
+724,toka,toka,1,1,Ev5,34,2,198,confirmada
+725,hio,hio,2,2,,,,,etiqueta operativa
+726,kagore,kagore,1,1,Ev6,17,3,198,confirmada
+727,gagana,gagana,1,1,Ev6,18,2,198,confirmada
+728,hakapeka,hakapeka,1,1,Ev6,25,1,198,confirmada
+729,koka,koka,1,1,Ev7,14,2,199,confirmada
+730,tutu,tutu,1,1,Ev7,38,4,199,confirmada
+731,okahega,okahega,1,1,Ev7,42,3,199,confirmada
+732,maramarama,maramarama,1,1,Ev8,2,2,199,confirmada
+733,hoe,hoe,1,1,Ev8,29,3,199,confirmada
+734,papamea,papamea,1,1,Ev8,33,4,199,confirmada
+800,,haúa,0,3,,,,,etiqueta operativa
+801,,maú,0,18,,,,,etiqueta operativa
+802,,moea,0,1,,,,,etiqueta operativa
+803,,hakairia,0,1,,,,,etiqueta operativa

@@ -40,3 +40,11 @@ Cotejo visual asistido por IA, realizado después de la muestra y sin atribuirle
 Se mantuvieron 60 de las 61 intervenciones propuestas, incluida la eliminación de una nota en Bv12.22, que también requirió recuperar una vocal. Se retiró la intervención en Er7.40 (Barthel, p. 197, *i te hatu hoi*). El archivo cotejado.json es una etapa intermedia de 85 posiciones. El archivo definitivo.json es el corte de análisis con 98 posiciones originales intervenidas. Los dos parches se aplican por separado al original. Los cambios afectan la segmentación, las vocales y los códigos. Una grafía normalizada sigue siendo una decisión editorial. Se mantiene la versión de 61 cambios para que sea posible contrastar la corrida de otro equipo.
 
 Completada la comparación de los 34 campos discrepantes de la serie anterior. En los 31 valores individuales el cálculo Python reproduce el resultado acelerado a la precisión guardada. Los otros tres campos son medias. No se atribuye una causa a las diferencias con la implementación histórica que faltaba.
+
+## M06 · Resultados de la edición de análisis
+
+El cotejo final aporta 4.222 segmentos y 14.709 posiciones verbales. El control de coordenadas de las 343 fichas no encontró discrepancias de línea o segmento. Las matrices de grupos de signos son idénticas a las de origen. Quedan 78 líneas reconocidas por edición. Sin usar la posición al puntuar se obtienen 55 y 53. El glosario anticipa el 40,4 % y el 40,1 % de las apariciones elegibles frente al 14,6 % y el 14,8 % de referencia.
+
+En la prueba de vecinos los cuatro valores p están entre 0,6060 y 0,8653. La sensibilidad al 50 % de dependencia con el grupo anterior oscila entre 79 y 87 % y con lado variable entre 18 y 25 %. Son frecuencias de superar el percentil interpolado. Usar el umbral p ≤ 0,05 altera 12 de 48 tasas y hasta cuatro puntos porcentuales. La ampliación por pieza y los ensayos de error se registran aparte.
+
+El control de orden distingue la secuencia de las líneas de la orientación de los grupos dentro de la línea. La prueba de numerales exige coincidencia de cantidad y de posición. Se añaden exclusiones de Ca6–9 y Ca5–9, con menor evidencia según el alcance.

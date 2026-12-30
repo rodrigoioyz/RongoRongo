@@ -1,0 +1,482 @@
+[
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.25,
+  "version": "bruto",
+  "cuantil": 0.09,
+  "monte_carlo": 0.08,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.25,
+  "version": "estricto",
+  "cuantil": 0.08,
+  "monte_carlo": 0.07,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "bruto",
+  "cuantil": 0.82,
+  "monte_carlo": 0.8,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "estricto",
+  "cuantil": 0.86,
+  "monte_carlo": 0.86,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "bruto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "estricto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 1,
+  "version": "bruto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 1,
+  "version": "estricto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.25,
+  "version": "bruto",
+  "cuantil": 0.02,
+  "monte_carlo": 0.02,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.25,
+  "version": "estricto",
+  "cuantil": 0.02,
+  "monte_carlo": 0.02,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.5,
+  "version": "bruto",
+  "cuantil": 0.24,
+  "monte_carlo": 0.2,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.5,
+  "version": "estricto",
+  "cuantil": 0.25,
+  "monte_carlo": 0.24,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.75,
+  "version": "bruto",
+  "cuantil": 0.86,
+  "monte_carlo": 0.84,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.75,
+  "version": "estricto",
+  "cuantil": 0.89,
+  "monte_carlo": 0.89,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 1,
+  "version": "bruto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 1,
+  "version": "estricto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.25,
+  "version": "bruto",
+  "cuantil": 0.16,
+  "monte_carlo": 0.16,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.25,
+  "version": "estricto",
+  "cuantil": 0.12,
+  "monte_carlo": 0.12,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "bruto",
+  "cuantil": 0.87,
+  "monte_carlo": 0.87,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "estricto",
+  "cuantil": 0.79,
+  "monte_carlo": 0.79,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "bruto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "estricto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 1,
+  "version": "bruto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "anterior",
+  "dependencia": 1,
+  "version": "estricto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.25,
+  "version": "bruto",
+  "cuantil": 0.09,
+  "monte_carlo": 0.09,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.25,
+  "version": "estricto",
+  "cuantil": 0.02,
+  "monte_carlo": 0.02,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.5,
+  "version": "bruto",
+  "cuantil": 0.18,
+  "monte_carlo": 0.18,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.5,
+  "version": "estricto",
+  "cuantil": 0.2,
+  "monte_carlo": 0.2,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.75,
+  "version": "bruto",
+  "cuantil": 0.76,
+  "monte_carlo": 0.75,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 0.75,
+  "version": "estricto",
+  "cuantil": 0.72,
+  "monte_carlo": 0.72,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 1,
+  "version": "bruto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": null,
+  "modelo": "cualquiera",
+  "dependencia": 1,
+  "version": "estricto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": "A y B",
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "bruto",
+  "cuantil": 0.76,
+  "monte_carlo": 0.76,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": "A y B",
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "bruto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": "A y B",
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "estricto",
+  "cuantil": 0.65,
+  "monte_carlo": 0.65,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": "A y B",
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "estricto",
+  "cuantil": 0.98,
+  "monte_carlo": 0.98,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": "C y E",
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "bruto",
+  "cuantil": 0.6,
+  "monte_carlo": 0.58,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": "C y E",
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "bruto",
+  "cuantil": 0.99,
+  "monte_carlo": 0.99,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": "C y E",
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "estricto",
+  "cuantil": 0.74,
+  "monte_carlo": 0.73,
+  "empates": 0
+ },
+ {
+  "edicion": 1,
+  "registro": "C y E",
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "estricto",
+  "cuantil": 0.99,
+  "monte_carlo": 0.99,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": "A y B",
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "bruto",
+  "cuantil": 0.65,
+  "monte_carlo": 0.64,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": "A y B",
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "bruto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": "A y B",
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "estricto",
+  "cuantil": 0.5,
+  "monte_carlo": 0.47,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": "A y B",
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "estricto",
+  "cuantil": 0.96,
+  "monte_carlo": 0.96,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": "C y E",
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "bruto",
+  "cuantil": 0.55,
+  "monte_carlo": 0.55,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": "C y E",
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "bruto",
+  "cuantil": 0.98,
+  "monte_carlo": 0.98,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": "C y E",
+  "modelo": "anterior",
+  "dependencia": 0.5,
+  "version": "estricto",
+  "cuantil": 0.64,
+  "monte_carlo": 0.6,
+  "empates": 0
+ },
+ {
+  "edicion": 2,
+  "registro": "C y E",
+  "modelo": "anterior",
+  "dependencia": 0.75,
+  "version": "estricto",
+  "cuantil": 1.0,
+  "monte_carlo": 1.0,
+  "empates": 0
+ }
+]
