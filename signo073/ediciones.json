@@ -1,0 +1,1902 @@
+{
+ "totales": {
+  "D1": {
+   "n": 78,
+   "mano": {
+    "0": 29,
+    "6": 40,
+    "64": 9
+   },
+   "solos": 19
+  },
+  "D2": {
+   "n": 81,
+   "mano": {
+    "0": 36,
+    "6": 36,
+    "64": 9
+   },
+   "solos": 24
+  }
+ },
+ "objetos": [
+  {
+   "o": "A",
+   "D1": {
+    "n": 5,
+    "mano": {
+     "0": 2,
+     "6": 2,
+     "64": 1
+    },
+    "solos": 2
+   },
+   "D2": {
+    "n": 5,
+    "mano": {
+     "0": 2,
+     "6": 2,
+     "64": 1
+    },
+    "solos": 2
+   }
+  },
+  {
+   "o": "B",
+   "D1": {
+    "n": 7,
+    "mano": {
+     "0": 3,
+     "6": 4
+    },
+    "solos": 1
+   },
+   "D2": {
+    "n": 7,
+    "mano": {
+     "0": 4,
+     "6": 3
+    },
+    "solos": 1
+   }
+  },
+  {
+   "o": "C",
+   "D1": {
+    "n": 3,
+    "mano": {
+     "0": 2,
+     "6": 1
+    },
+    "solos": 0
+   },
+   "D2": {
+    "n": 3,
+    "mano": {
+     "0": 2,
+     "6": 1
+    },
+    "solos": 0
+   }
+  },
+  {
+   "o": "D",
+   "D1": {
+    "n": 3,
+    "mano": {
+     "6": 2,
+     "64": 1
+    },
+    "solos": 0
+   },
+   "D2": {
+    "n": 3,
+    "mano": {
+     "6": 2,
+     "64": 1
+    },
+    "solos": 0
+   }
+  },
+  {
+   "o": "E",
+   "D1": {
+    "n": 4,
+    "mano": {
+     "6": 4
+    },
+    "solos": 0
+   },
+   "D2": {
+    "n": 4,
+    "mano": {
+     "6": 4
+    },
+    "solos": 0
+   }
+  },
+  {
+   "o": "F",
+   "D1": {
+    "n": 0,
+    "mano": {},
+    "solos": 0
+   },
+   "D2": {
+    "n": 1,
+    "mano": {
+     "0": 1
+    },
+    "solos": 1
+   }
+  },
+  {
+   "o": "G",
+   "D1": {
+    "n": 8,
+    "mano": {
+     "0": 1,
+     "6": 7
+    },
+    "solos": 0
+   },
+   "D2": {
+    "n": 8,
+    "mano": {
+     "0": 1,
+     "6": 7
+    },
+    "solos": 0
+   }
+  },
+  {
+   "o": "H",
+   "D1": {
+    "n": 9,
+    "mano": {
+     "0": 7,
+     "64": 2
+    },
+    "solos": 6
+   },
+   "D2": {
+    "n": 10,
+    "mano": {
+     "0": 8,
+     "64": 2
+    },
+    "solos": 8
+   }
+  },
+  {
+   "o": "I",
+   "D1": {
+    "n": 16,
+    "mano": {
+     "0": 6,
+     "6": 7,
+     "64": 3
+    },
+    "solos": 4
+   },
+   "D2": {
+    "n": 15,
+    "mano": {
+     "0": 7,
+     "6": 5,
+     "64": 3
+    },
+    "solos": 4
+   }
+  },
+  {
+   "o": "K",
+   "D1": {
+    "n": 6,
+    "mano": {
+     "6": 6
+    },
+    "solos": 0
+   },
+   "D2": {
+    "n": 7,
+    "mano": {
+     "0": 1,
+     "6": 6
+    },
+    "solos": 1
+   }
+  },
+  {
+   "o": "N",
+   "D1": {
+    "n": 2,
+    "mano": {
+     "0": 1,
+     "64": 1
+    },
+    "solos": 0
+   },
+   "D2": {
+    "n": 2,
+    "mano": {
+     "0": 1,
+     "64": 1
+    },
+    "solos": 0
+   }
+  },
+  {
+   "o": "P",
+   "D1": {
+    "n": 2,
+    "mano": {
+     "0": 1,
+     "6": 1
+    },
+    "solos": 0
+   },
+   "D2": {
+    "n": 2,
+    "mano": {
+     "0": 1,
+     "6": 1
+    },
+    "solos": 0
+   }
+  },
+  {
+   "o": "Q",
+   "D1": {
+    "n": 4,
+    "mano": {
+     "0": 4
+    },
+    "solos": 4
+   },
+   "D2": {
+    "n": 4,
+    "mano": {
+     "0": 4
+    },
+    "solos": 4
+   }
+  },
+  {
+   "o": "R",
+   "D1": {
+    "n": 4,
+    "mano": {
+     "6": 4
+    },
+    "solos": 0
+   },
+   "D2": {
+    "n": 4,
+    "mano": {
+     "0": 1,
+     "6": 3
+    },
+    "solos": 1
+   }
+  },
+  {
+   "o": "S",
+   "D1": {
+    "n": 5,
+    "mano": {
+     "0": 2,
+     "6": 2,
+     "64": 1
+    },
+    "solos": 2
+   },
+   "D2": {
+    "n": 5,
+    "mano": {
+     "0": 2,
+     "6": 2,
+     "64": 1
+    },
+    "solos": 2
+   }
+  },
+  {
+   "o": "T",
+   "D1": {
+    "n": 0,
+    "mano": {},
+    "solos": 0
+   },
+   "D2": {
+    "n": 1,
+    "mano": {
+     "0": 1
+    },
+    "solos": 0
+   }
+  }
+ ],
+ "registros": [
+  {
+   "loc": "Kr2#12",
+   "T": "013.006",
+   "D1": "13.6",
+   "loc2": "Ka2#12",
+   "D2": "73.6",
+   "delta": 1,
+   "contexto1": "7-203-13.6-666-73.6",
+   "contexto2": "7-203-73.6-670-73.6",
+   "nota": "cambia el número de base"
+  },
+  {
+   "loc": "Kr2#22",
+   "T": "073.006",
+   "D1": "73.6",
+   "loc2": "Ka2#22",
+   "D2": "73",
+   "delta": -1,
+   "contexto1": "73.6-451-73.6",
+   "contexto2": "73.6-451-73",
+   "nota": "final de renglón sin 006 en D2"
+  },
+  {
+   "loc": "Rb8#17",
+   "T": "73.6",
+   "D1": "73.6",
+   "loc2": "Ra8#17",
+   "D2": "73",
+   "delta": -1,
+   "contexto1": "301-73.6-73.6-0",
+   "contexto2": "301-73.6-73-6-0",
+   "nota": "separa 006 en el siguiente grupo"
+  },
+  {
+   "loc": "Ia04#29",
+   "T": "073.006.071",
+   "D1": "73.6.71",
+   "loc2": "Ia8#29",
+   "D2": "73.71.6",
+   "delta": -1,
+   "contexto1": "726.76-244.76-73.6.71-71-129",
+   "contexto2": "726.76-244.76-73.71.6-71-129.129",
+   "nota": "intercala 071 antes de 006"
+  },
+  {
+   "loc": "Bv11#41",
+   "T": "73.6",
+   "D1": "73.6",
+   "loc2": "Bb11#41",
+   "D2": "73.0",
+   "delta": -1,
+   "contexto1": "10.53-46-73.6-0-33",
+   "contexto2": "10.53-46-73.0-0-33",
+   "nota": "segunda posición ilegible"
+  },
+  {
+   "loc": "Ia08#49",
+   "T": "073.006",
+   "D1": "73.6",
+   "loc2": "Ia4#47",
+   "D2": "0.6",
+   "delta": -1,
+   "contexto1": "0-0-73.6-0-48.76",
+   "contexto2": "729-71.0.0.0-0.6-0-48.76",
+   "nota": "primera posición ilegible"
+  },
+  {
+   "loc": "Hr10#38",
+   "T": "73f?",
+   "D1": "0",
+   "loc2": "Ha10#38",
+   "D2": "73",
+   "delta": 0,
+   "contexto1": "605.32-0-0-20-700",
+   "contexto2": "605.32-0-73-20-700",
+   "nota": "073 en D2 contra duda en T"
+  },
+  {
+   "loc": "Hr4#22",
+   "T": "27.109",
+   "D1": "27.109",
+   "loc2": "Ha4#22",
+   "D2": "27.109",
+   "delta": 0,
+   "contexto1": "20.3-204.109-27.109-37.5-37.9",
+   "contexto2": "20.3-204.109-27.109-37.5-37.0",
+   "nota": "paralelo discutido de P"
+  },
+  {
+   "loc": "Pr4#3",
+   "T": "73.6",
+   "D1": "73.6",
+   "loc2": "Pa4#2",
+   "D2": "73.6.109",
+   "delta": 0,
+   "contexto1": "204-109-73.6-109-37",
+   "contexto2": "204.109-73.6.109-37.5.37-52.9",
+   "nota": "añade el siguiente 109"
+  },
+  {
+   "loc": "Ia13#27",
+   "T": "027.076",
+   "D1": "27.76",
+   "loc2": "Ia13#26",
+   "D2": "27.0",
+   "delta": 0,
+   "contexto1": "11-73-27.76-0-2",
+   "contexto2": "11-73-27.0-0-0",
+   "nota": "extremo del marco de 073f"
+  },
+  {
+   "loc": "Ia07#101",
+   "T": "073f:490",
+   "D1": "73.490",
+   "loc2": "Ia5#101",
+   "D2": "490.73",
+   "delta": 0,
+   "contexto1": "90.76-607-73.490-0-240.76",
+   "contexto2": "90.76-607-490.73-0-240.76",
+   "nota": "orden de componentes en el grupo con 490"
+  }
+ ],
+ "dudas": [
+  {
+   "loc": "Ca10#6",
+   "desde": "73f?-70-760-040-6-400-47"
+  },
+  {
+   "loc": "Ca10#15",
+   "desde": "10f.70-760-40-6-400-2-2"
+  },
+  {
+   "loc": "Ca10#22",
+   "desde": "10f.70-760-040-6-430-47-2"
+  },
+  {
+   "loc": "Qr8#37",
+   "desde": "73f-1-57c-1-607.74f-34d-670.10"
+  },
+  {
+   "loc": "Qv3#28",
+   "desde": "73f-1-57c-1-69b?-??-607.74f"
+  },
+  {
+   "loc": "Qv4#38",
+   "desde": "73af-1-380.1-??????"
+  },
+  {
+   "loc": "Hr10#38",
+   "desde": "73f?-20y-700f-20y-700f-1-700f"
+  }
+ ],
+ "p": [
+  {
+   "ref": "Qr2#16.1",
+   "o": "Q",
+   "grupo": "73",
+   "antes": "300.77",
+   "despues": "300.77",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Qr8#37.1",
+   "o": "Q",
+   "grupo": "73",
+   "antes": "28.95",
+   "despues": "1",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Qv3#28.1",
+   "o": "Q",
+   "grupo": "73",
+   "antes": "28.95",
+   "despues": "1",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Qv4#38.1",
+   "o": "Q",
+   "grupo": "73",
+   "antes": "28.95",
+   "despues": "1",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Pr4#3.1",
+   "o": "P",
+   "grupo": "73.6",
+   "antes": "109",
+   "despues": "109",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Pr6#4.1",
+   "o": "P",
+   "grupo": "73.306",
+   "antes": "744",
+   "despues": "431",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Hr4#16.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "10.20",
+   "despues": "63",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hr7#26.1",
+   "o": "H",
+   "grupo": "73.82",
+   "antes": "560",
+   "despues": "65.200",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Hv3#46.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "69.48",
+   "despues": "73",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hv3#47.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "73",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hv4#50.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "589",
+   "despues": "73",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hv4#51.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "73",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hv10#3.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "65",
+   "despues": "90",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hv11#38.1",
+   "o": "H",
+   "grupo": "73.64",
+   "antes": "605",
+   "despues": "48.42",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Hv12#21.1",
+   "o": "H",
+   "grupo": "73.64",
+   "antes": "17",
+   "despues": "17.9",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Aa2#13.1",
+   "o": "A",
+   "grupo": "73.64",
+   "antes": "530.71",
+   "despues": "678",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Aa2#24.1",
+   "o": "A",
+   "grupo": "73.6",
+   "antes": "21",
+   "despues": "393",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Aa2#27.1",
+   "o": "A",
+   "grupo": "73.6",
+   "antes": "246",
+   "despues": "33",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Aa4#58.1",
+   "o": "A",
+   "grupo": "73",
+   "antes": "4.660",
+   "despues": "600.4",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Aa4#60.1",
+   "o": "A",
+   "grupo": "73",
+   "antes": "600.4",
+   "despues": "254",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ca2#13.1",
+   "o": "C",
+   "grupo": "73.6",
+   "antes": "770",
+   "despues": "201",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ca10#3.2",
+   "o": "C",
+   "grupo": "52.73",
+   "antes": "2",
+   "despues": "384.2",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Cb5#18.2",
+   "o": "C",
+   "grupo": "290.73",
+   "antes": "216.0",
+   "despues": "61.24.61",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Br2#9.2",
+   "o": "B",
+   "grupo": "208.73",
+   "antes": "600",
+   "despues": "430",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Br2#35.2",
+   "o": "B",
+   "grupo": "208.73",
+   "antes": "6",
+   "despues": "95",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Bv10#37.1",
+   "o": "B",
+   "grupo": "73.6",
+   "antes": "50",
+   "despues": "493",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Bv11#41.1",
+   "o": "B",
+   "grupo": "73.6",
+   "antes": "46",
+   "despues": "0",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Bv12#12.1",
+   "o": "B",
+   "grupo": "73.6",
+   "antes": "240.27",
+   "despues": "4",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Bv12#20.1",
+   "o": "B",
+   "grupo": "73.6",
+   "antes": "59",
+   "despues": "202.3",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Bv12#25.1",
+   "o": "B",
+   "grupo": "73",
+   "antes": "44",
+   "despues": "60",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Gr2#2.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "203",
+   "despues": "670",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Gr2#4.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "670",
+   "despues": "206",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Gr2#6.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "206",
+   "despues": "200",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Gr2#8.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "200",
+   "despues": "222",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Gr2#10.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "222",
+   "despues": "451",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Gr2#12.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "451",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Gr2#16.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "376",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Gv6#18.2",
+   "o": "G",
+   "grupo": "62.73",
+   "antes": "222.76",
+   "despues": "222",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ra4#24.1",
+   "o": "R",
+   "grupo": "73.6",
+   "antes": "50",
+   "despues": "70",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Rb2#17.1",
+   "o": "R",
+   "grupo": "73.6",
+   "antes": "99",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Rb8#16.1",
+   "o": "R",
+   "grupo": "73.6",
+   "antes": "301",
+   "despues": "73.6",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Rb8#17.1",
+   "o": "R",
+   "grupo": "73.6",
+   "antes": "73.6",
+   "despues": "0",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ev5#17.1",
+   "o": "E",
+   "grupo": "73.6",
+   "antes": "40",
+   "despues": "53",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ev8#2.1",
+   "o": "E",
+   "grupo": "73.6",
+   "antes": "200.7",
+   "despues": "1.6",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ev8#5.1",
+   "o": "E",
+   "grupo": "73.6",
+   "antes": "11",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ev8#18.1",
+   "o": "E",
+   "grupo": "73.6",
+   "antes": "46",
+   "despues": "522",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Da4#8.1",
+   "o": "D",
+   "grupo": "73.64",
+   "antes": "700",
+   "despues": "52.590.52",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Da4#12.1",
+   "o": "D",
+   "grupo": "73.6",
+   "antes": "2.42",
+   "despues": "590.52",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Db2#9.1",
+   "o": "D",
+   "grupo": "73.6",
+   "antes": "606",
+   "despues": "8",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Sa6#14.1",
+   "o": "S",
+   "grupo": "73.64",
+   "antes": "5",
+   "despues": "27",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Sa7#32.1",
+   "o": "S",
+   "grupo": "73.6",
+   "antes": "46",
+   "despues": "7",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Sb3#23.1",
+   "o": "S",
+   "grupo": "73.6",
+   "antes": "70",
+   "despues": "1.670",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Sb5#3.1",
+   "o": "S",
+   "grupo": "73",
+   "antes": "0.200.10.55",
+   "despues": "49",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Sb5#7.1",
+   "o": "S",
+   "grupo": "73",
+   "antes": "200",
+   "despues": "67",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Kr2#14.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "666",
+   "despues": "206",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Kr2#16.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "206",
+   "despues": "200",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Kr2#18.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "200",
+   "despues": "222",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Kr2#20.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "222",
+   "despues": "451",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Kr2#22.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "451",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Kr3#4.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "376",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Na4#3.1",
+   "o": "N",
+   "grupo": "73.64",
+   "antes": "0",
+   "despues": "53",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Nb4#13.1",
+   "o": "N",
+   "grupo": "73.61",
+   "antes": "381",
+   "despues": "0",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ia10#64.1",
+   "o": "I",
+   "grupo": "73.6.76.75",
+   "antes": "90",
+   "despues": "720",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia10#103.1",
+   "o": "I",
+   "grupo": "73.64.76",
+   "antes": "0",
+   "despues": "75",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Ia08#49.1",
+   "o": "I",
+   "grupo": "73.6",
+   "antes": "0",
+   "despues": "0",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia07#46.1",
+   "o": "I",
+   "grupo": "73.64",
+   "antes": "70",
+   "despues": "0",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Ia07#101.1",
+   "o": "I",
+   "grupo": "73.490",
+   "antes": "607",
+   "despues": "0",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ia07#107.1",
+   "o": "I",
+   "grupo": "73",
+   "antes": "440.76",
+   "despues": "631",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ia06#69.1",
+   "o": "I",
+   "grupo": "73",
+   "antes": "202.76",
+   "despues": "639",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ia04#29.1",
+   "o": "I",
+   "grupo": "73.6.71",
+   "antes": "244.76",
+   "despues": "71",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia03#31.1",
+   "o": "I",
+   "grupo": "73.6",
+   "antes": "13",
+   "despues": "0",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia02#4.1",
+   "o": "I",
+   "grupo": "73.64.76",
+   "antes": "76",
+   "despues": "381",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Ia02#24.1",
+   "o": "I",
+   "grupo": "73.6.76",
+   "antes": "449",
+   "despues": "430.61",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia14#71.1",
+   "o": "I",
+   "grupo": "73.6.76",
+   "antes": "70",
+   "despues": "11",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia13#26.1",
+   "o": "I",
+   "grupo": "73",
+   "antes": "11",
+   "despues": "27.76",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ia13#62.1",
+   "o": "I",
+   "grupo": "73.6",
+   "antes": "20.10",
+   "despues": "0.0",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia13#73.1",
+   "o": "I",
+   "grupo": "73.76",
+   "antes": "729",
+   "despues": "381",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ia12#90.1",
+   "o": "I",
+   "grupo": "73",
+   "antes": "6.700.76",
+   "despues": "50",
+   "mano": 0,
+   "solo": 1
+  }
+ ],
+ "q": [
+  {
+   "ref": "Aa2#13.1",
+   "o": "A",
+   "grupo": "73.64",
+   "antes": "530.71",
+   "despues": "678",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Aa2#24.1",
+   "o": "A",
+   "grupo": "73.6",
+   "antes": "21",
+   "despues": "393",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Aa2#27.1",
+   "o": "A",
+   "grupo": "73.6",
+   "antes": "246",
+   "despues": "33",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Aa4#58.1",
+   "o": "A",
+   "grupo": "73",
+   "antes": "4.660",
+   "despues": "600.4",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Aa4#60.1",
+   "o": "A",
+   "grupo": "73",
+   "antes": "600.4",
+   "despues": "254",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ca2#14.1",
+   "o": "C",
+   "grupo": "73.6",
+   "antes": "770",
+   "despues": "201",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ca10#3.2",
+   "o": "C",
+   "grupo": "52.73",
+   "antes": "2",
+   "despues": "384.2",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Cb5#18.2",
+   "o": "C",
+   "grupo": "290.73",
+   "antes": "216.0",
+   "despues": "61.24.61",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ia2#65.1",
+   "o": "I",
+   "grupo": "73.6.76.75",
+   "antes": "90",
+   "despues": "720",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia2#104.1",
+   "o": "I",
+   "grupo": "73.64.76",
+   "antes": "0",
+   "despues": "75",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Ia5#47.1",
+   "o": "I",
+   "grupo": "73.64",
+   "antes": "70",
+   "despues": "0",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Ia5#101.2",
+   "o": "I",
+   "grupo": "490.73",
+   "antes": "607",
+   "despues": "0",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ia5#107.1",
+   "o": "I",
+   "grupo": "73",
+   "antes": "440.76",
+   "despues": "631",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ia6#66.1",
+   "o": "I",
+   "grupo": "73",
+   "antes": "202.76",
+   "despues": "639",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ia8#29.1",
+   "o": "I",
+   "grupo": "73.71.6",
+   "antes": "244.76",
+   "despues": "71",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ia9#31.1",
+   "o": "I",
+   "grupo": "73.6",
+   "antes": "13",
+   "despues": "0",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia10#4.1",
+   "o": "I",
+   "grupo": "73.64.76",
+   "antes": "76",
+   "despues": "381",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Ia10#23.1",
+   "o": "I",
+   "grupo": "73.6.76",
+   "antes": "499",
+   "despues": "430.0",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia12#71.1",
+   "o": "I",
+   "grupo": "73.6.76",
+   "antes": "70",
+   "despues": "11",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia13#25.1",
+   "o": "I",
+   "grupo": "73",
+   "antes": "11",
+   "despues": "27.0",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ia13#61.1",
+   "o": "I",
+   "grupo": "73.6",
+   "antes": "20.10",
+   "despues": "76",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ia13#72.1",
+   "o": "I",
+   "grupo": "73.76",
+   "antes": "729",
+   "despues": "381",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ia14#88.1",
+   "o": "I",
+   "grupo": "73",
+   "antes": "700.6.76",
+   "despues": "50",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Tb3#9.1",
+   "o": "T",
+   "grupo": "73.76",
+   "antes": "0.10",
+   "despues": "2",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ba2#9.2",
+   "o": "B",
+   "grupo": "208.73",
+   "antes": "600",
+   "despues": "430",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ba2#36.2",
+   "o": "B",
+   "grupo": "208.73",
+   "antes": "6",
+   "despues": "95",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Bb10#37.1",
+   "o": "B",
+   "grupo": "73.6",
+   "antes": "50",
+   "despues": "493",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Bb11#41.1",
+   "o": "B",
+   "grupo": "73.0",
+   "antes": "46",
+   "despues": "0",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Bb12#12.1",
+   "o": "B",
+   "grupo": "73.6",
+   "antes": "240.27",
+   "despues": "4",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Bb12#20.1",
+   "o": "B",
+   "grupo": "73.6",
+   "antes": "59",
+   "despues": "202.3",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Bb12#25.1",
+   "o": "B",
+   "grupo": "73",
+   "antes": "44",
+   "despues": "60",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Da4#8.1",
+   "o": "D",
+   "grupo": "73.64",
+   "antes": "700",
+   "despues": "52.590.52",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Da4#12.1",
+   "o": "D",
+   "grupo": "73.6",
+   "antes": "42.2",
+   "despues": "590.52",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Db5#9.1",
+   "o": "D",
+   "grupo": "73.6",
+   "antes": "606",
+   "despues": "8",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Eb5#16.1",
+   "o": "E",
+   "grupo": "73.6",
+   "antes": "207.40",
+   "despues": "53",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Eb8#2.1",
+   "o": "E",
+   "grupo": "73.6",
+   "antes": "200.7",
+   "despues": "1.6",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Eb8#5.1",
+   "o": "E",
+   "grupo": "73.6",
+   "antes": "11",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Eb8#18.1",
+   "o": "E",
+   "grupo": "73.6",
+   "antes": "46",
+   "despues": "522",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Fa1#3.1",
+   "o": "F",
+   "grupo": "73",
+   "antes": "685",
+   "despues": "0",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ga2#2.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "203",
+   "despues": "670",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ga2#4.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "670",
+   "despues": "206",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ga2#6.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "206",
+   "despues": "200",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ga2#8.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "200",
+   "despues": "222",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ga2#10.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "222",
+   "despues": "451",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ga2#12.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "451",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ga2#16.1",
+   "o": "G",
+   "grupo": "73.6",
+   "antes": "376",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Gb6#18.2",
+   "o": "G",
+   "grupo": "62.73",
+   "antes": "222.76",
+   "despues": "222",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Ha4#16.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "10.20",
+   "despues": "63",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ha7#26.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "560",
+   "despues": "82",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ha10#38.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "0",
+   "despues": "20",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hb3#44.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "69.48",
+   "despues": "73",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hb3#45.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "73",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hb4#49.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "589",
+   "despues": "73",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hb4#50.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "73",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hb10#3.1",
+   "o": "H",
+   "grupo": "73",
+   "antes": "65",
+   "despues": "90",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Hb11#39.1",
+   "o": "H",
+   "grupo": "73.64",
+   "antes": "605",
+   "despues": "42.48",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Hb12#19.1",
+   "o": "H",
+   "grupo": "73.64",
+   "antes": "17",
+   "despues": "17.9",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Ka2#12.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "203",
+   "despues": "670",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ka2#14.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "670",
+   "despues": "206",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ka2#16.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "206",
+   "despues": "200",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ka2#18.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "200",
+   "despues": "222",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ka2#20.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "222",
+   "despues": "451",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ka2#22.1",
+   "o": "K",
+   "grupo": "73",
+   "antes": "451",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ka3#4.1",
+   "o": "K",
+   "grupo": "73.6",
+   "antes": "376",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Na4#2.1",
+   "o": "N",
+   "grupo": "73.64",
+   "antes": "0",
+   "despues": "53",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Nb4#13.1",
+   "o": "N",
+   "grupo": "73.0",
+   "antes": "381",
+   "despues": "0",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Pa4#2.1",
+   "o": "P",
+   "grupo": "73.6.109",
+   "antes": "204.109",
+   "despues": "37.5.37",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Pa6#4.1",
+   "o": "P",
+   "grupo": "73.306",
+   "antes": "744",
+   "despues": "431",
+   "mano": 0,
+   "solo": 0
+  },
+  {
+   "ref": "Qa2#16.1",
+   "o": "Q",
+   "grupo": "73",
+   "antes": "300.77",
+   "despues": "300.77",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Qa8#37.1",
+   "o": "Q",
+   "grupo": "73",
+   "antes": "28.95",
+   "despues": "1",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Qb3#27.1",
+   "o": "Q",
+   "grupo": "73",
+   "antes": "28.95",
+   "despues": "1",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Qb4#37.1",
+   "o": "Q",
+   "grupo": "73",
+   "antes": "28.95",
+   "despues": "1",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Ra2#16.1",
+   "o": "R",
+   "grupo": "73.6",
+   "antes": "99",
+   "despues": "700",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ra8#16.1",
+   "o": "R",
+   "grupo": "73.6",
+   "antes": "301",
+   "despues": "73",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Ra8#17.1",
+   "o": "R",
+   "grupo": "73",
+   "antes": "73.6",
+   "despues": "6",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Rb5#25.1",
+   "o": "R",
+   "grupo": "73.6",
+   "antes": "50",
+   "despues": "70",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Sa3#23.1",
+   "o": "S",
+   "grupo": "73.6",
+   "antes": "70",
+   "despues": "1.670",
+   "mano": 6,
+   "solo": 0
+  },
+  {
+   "ref": "Sa5#3.1",
+   "o": "S",
+   "grupo": "73",
+   "antes": "0.200.10.55",
+   "despues": "49",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Sa5#7.1",
+   "o": "S",
+   "grupo": "73",
+   "antes": "200",
+   "despues": "67",
+   "mano": 0,
+   "solo": 1
+  },
+  {
+   "ref": "Sb7#16.1",
+   "o": "S",
+   "grupo": "73.64",
+   "antes": "5",
+   "despues": "27",
+   "mano": 64,
+   "solo": 0
+  },
+  {
+   "ref": "Sb8#35.1",
+   "o": "S",
+   "grupo": "73.6",
+   "antes": "46",
+   "despues": "7",
+   "mano": 6,
+   "solo": 0
+  }
+ ]
+}
