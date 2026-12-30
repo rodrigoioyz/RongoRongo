@@ -1,0 +1,584 @@
+{
+ "resumen": [
+  {
+   "serie": "b",
+   "extendida": {
+    "n": 13,
+    "derecha": 13,
+    "centros_fuera": 13,
+    "mediana_alto": 1.0091,
+    "mediana_distancia": 0.3545,
+    "mediana_ancho": 0.763,
+    "mediana_cuerpo": 0.3749
+   },
+   "bifurcada": {
+    "n": 2,
+    "derecha": 2,
+    "centros_fuera": 2,
+    "mediana_alto": 1.0072,
+    "mediana_distancia": 0.34375,
+    "mediana_ancho": 0.71265,
+    "mediana_cuerpo": 0.3543
+   },
+   "mediana_f": 0.42135,
+   "bilaterales": 4
+  },
+  {
+   "serie": "f",
+   "extendida": {
+    "n": 13,
+    "derecha": 13,
+    "centros_fuera": 12,
+    "mediana_alto": 0.9989,
+    "mediana_distancia": 0.389,
+    "mediana_ancho": 0.7878,
+    "mediana_cuerpo": 0.3763
+   },
+   "bifurcada": {
+    "n": 2,
+    "derecha": 2,
+    "centros_fuera": 2,
+    "mediana_alto": 1.0245000000000002,
+    "mediana_distancia": 0.38095,
+    "mediana_ancho": 0.7714000000000001,
+    "mediana_cuerpo": 0.39685000000000004
+   },
+   "mediana_f": 0.38844999999999996,
+   "bilaterales": 4
+  }
+ ],
+ "relieve": [
+  {
+   "ref": "Br02-011",
+   "codigo": "073f",
+   "b": {
+    "izq": 2,
+    "der": 5,
+    "ancho": 0.355
+   },
+   "f": {
+    "izq": 5,
+    "der": 8,
+    "ancho": 0.3175
+   }
+  },
+  {
+   "ref": "Br02-045",
+   "codigo": "073f",
+   "b": {
+    "izq": 4,
+    "der": 6,
+    "ancho": 0.4201
+   },
+   "f": {
+    "izq": 6,
+    "der": 7,
+    "ancho": 0.3368
+   }
+  },
+  {
+   "ref": "Bv12-037",
+   "codigo": "073f",
+   "b": {
+    "izq": 4,
+    "der": 5,
+    "ancho": 0.4226
+   },
+   "f": {
+    "izq": 5,
+    "der": 4,
+    "ancho": 0.498
+   }
+  },
+  {
+   "ref": "Ca10-004",
+   "codigo": "073f",
+   "b": {
+    "izq": 5,
+    "der": 5,
+    "ancho": 0.5306
+   },
+   "f": {
+    "izq": 3,
+    "der": 5,
+    "ancho": 0.4401
+   }
+  }
+ ],
+ "dudas": [
+  {
+   "ref": "Ca04-018",
+   "codigo": "073f?",
+   "b": {
+    "izq": 4,
+    "der": 4,
+    "ancho": 0.2732
+   },
+   "f": {
+    "izq": 6,
+    "der": 5,
+    "ancho": 0.3048
+   }
+  },
+  {
+   "ref": "Ca04-027",
+   "codigo": "073f?",
+   "b": {
+    "izq": 4,
+    "der": 5,
+    "ancho": 0.2979
+   },
+   "f": {
+    "izq": 7,
+    "der": 6,
+    "ancho": 0.3921
+   }
+  },
+  {
+   "ref": "Ca04-033",
+   "codigo": "073f?",
+   "b": {
+    "izq": 4,
+    "der": 3,
+    "ancho": 0.351
+   },
+   "f": {
+    "izq": 6,
+    "der": 5,
+    "ancho": 0.3533
+   }
+  },
+  {
+   "ref": "Ca05-007",
+   "codigo": "073f?",
+   "b": {
+    "izq": 3,
+    "der": 4,
+    "ancho": 0.2837
+   },
+   "f": {
+    "izq": 7,
+    "der": 7,
+    "ancho": 0.4032
+   }
+  },
+  {
+   "ref": "Ca05-008",
+   "codigo": "073f?",
+   "b": {
+    "izq": 5,
+    "der": 4,
+    "ancho": 0.4332
+   },
+   "f": {
+    "izq": 4,
+    "der": 5,
+    "ancho": 0.5755
+   }
+  },
+  {
+   "ref": "Ca10-009",
+   "codigo": "073f?",
+   "b": {
+    "izq": 5,
+    "der": 3,
+    "ancho": 0.315
+   },
+   "f": {
+    "izq": 5,
+    "der": 5,
+    "ancho": 0.3054
+   }
+  },
+  {
+   "ref": "Er02-045",
+   "codigo": "073?",
+   "b": {
+    "izq": 0,
+    "der": 0,
+    "ancho": 0.3089
+   },
+   "f": {
+    "izq": 0,
+    "der": 1,
+    "ancho": 0.2712
+   }
+  },
+  {
+   "ref": "Fa01-003",
+   "codigo": "073f!",
+   "b": {
+    "izq": 4,
+    "der": 5,
+    "ancho": 0.5688
+   },
+   "f": {
+    "izq": 5,
+    "der": 4,
+    "ancho": 0.6098
+   }
+  }
+ ],
+ "pares": [
+  {
+   "ref": "Aa02-017",
+   "mano": "Aa02-018",
+   "numero": "064",
+   "serie": "b",
+   "dx": 0.3398,
+   "dy": 0.0001,
+   "separacion": -0.0099,
+   "alto": 0.9981,
+   "ancho_conjunto": 0.6894,
+   "cuerpo": 0.3204
+  },
+  {
+   "ref": "Aa02-017",
+   "mano": "Aa02-018",
+   "numero": "064",
+   "serie": "f",
+   "dx": 0.3506,
+   "dy": -0.0394,
+   "separacion": -0.0143,
+   "alto": 1.0012,
+   "ancho_conjunto": 0.7155,
+   "cuerpo": 0.3493
+  },
+  {
+   "ref": "Aa02-032",
+   "mano": "Aa02-033",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.4004,
+   "dy": 0.0106,
+   "separacion": -0.009,
+   "alto": 1.0091,
+   "ancho_conjunto": 0.8099,
+   "cuerpo": 0.3464
+  },
+  {
+   "ref": "Aa02-032",
+   "mano": "Aa02-033",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.3904,
+   "dy": -0.0068,
+   "separacion": -0.007,
+   "alto": 0.9422,
+   "ancho_conjunto": 0.7878,
+   "cuerpo": 0.3887
+  },
+  {
+   "ref": "Aa02-036",
+   "mano": "Aa02-037",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.3631,
+   "dy": -0.0063,
+   "separacion": -0.0067,
+   "alto": 1.0127,
+   "ancho_conjunto": 0.7328,
+   "cuerpo": 0.3573
+  },
+  {
+   "ref": "Aa02-036",
+   "mano": "Aa02-037",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.4226,
+   "dy": -0.0186,
+   "separacion": -0.0019,
+   "alto": 0.963,
+   "ancho_conjunto": 0.8472,
+   "cuerpo": 0.3879
+  },
+  {
+   "ref": "Bv10-056",
+   "mano": "Bv10-057",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.2859,
+   "dy": -0.0411,
+   "separacion": -0.0897,
+   "alto": 1.0626,
+   "ancho_conjunto": 0.6616,
+   "cuerpo": 0.4266
+  },
+  {
+   "ref": "Bv10-056",
+   "mano": "Bv10-057",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.2177,
+   "dy": -0.0119,
+   "separacion": -0.2141,
+   "alto": 1.0247,
+   "ancho_conjunto": 0.6495,
+   "cuerpo": 0.4988
+  },
+  {
+   "ref": "Bv11-061",
+   "mano": "Bv11-062",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.3539,
+   "dy": -0.0103,
+   "separacion": -0.0587,
+   "alto": 1.0173,
+   "ancho_conjunto": 0.7664,
+   "cuerpo": 0.3835
+  },
+  {
+   "ref": "Bv11-061",
+   "mano": "Bv11-062",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.3797,
+   "dy": -0.0411,
+   "separacion": -0.0226,
+   "alto": 0.9727,
+   "ancho_conjunto": 0.7821,
+   "cuerpo": 0.3899
+  },
+  {
+   "ref": "Bv12-015",
+   "mano": "Bv12-016",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.3524,
+   "dy": -0.0328,
+   "separacion": -0.0582,
+   "alto": 1.0627,
+   "ancho_conjunto": 0.763,
+   "cuerpo": 0.434
+  },
+  {
+   "ref": "Bv12-015",
+   "mano": "Bv12-016",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.3787,
+   "dy": -0.0245,
+   "separacion": -0.0039,
+   "alto": 1.0234,
+   "ancho_conjunto": 0.7614,
+   "cuerpo": 0.3804
+  },
+  {
+   "ref": "Bv12-027",
+   "mano": "Bv12-028",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.3986,
+   "dy": 0.0068,
+   "separacion": -0.012,
+   "alto": 0.9863,
+   "ancho_conjunto": 0.8092,
+   "cuerpo": 0.3781
+  },
+  {
+   "ref": "Bv12-027",
+   "mano": "Bv12-028",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.3306,
+   "dy": -0.0045,
+   "separacion": -0.0812,
+   "alto": 0.9508,
+   "ancho_conjunto": 0.7423,
+   "cuerpo": 0.3681
+  },
+  {
+   "ref": "Ca02-017",
+   "mano": "Ca02-018",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.366,
+   "dy": -0.0243,
+   "separacion": -0.0345,
+   "alto": 0.9298,
+   "ancho_conjunto": 0.7665,
+   "cuerpo": 0.4471
+  },
+  {
+   "ref": "Ca02-017",
+   "mano": "Ca02-018",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.3379,
+   "dy": -0.0486,
+   "separacion": -0.0359,
+   "alto": 0.995,
+   "ancho_conjunto": 0.7116,
+   "cuerpo": 0.3462
+  },
+  {
+   "ref": "Da04-010",
+   "mano": "Da04-011",
+   "numero": "064",
+   "serie": "b",
+   "dx": 0.3477,
+   "dy": -0.0293,
+   "separacion": -0.0405,
+   "alto": 1.0163,
+   "ancho_conjunto": 0.7359,
+   "cuerpo": 0.3882
+  },
+  {
+   "ref": "Da04-010",
+   "mano": "Da04-011",
+   "numero": "064",
+   "serie": "f",
+   "dx": 0.4113,
+   "dy": -0.023,
+   "separacion": -0.0048,
+   "alto": 1.0478,
+   "ancho_conjunto": 0.8273,
+   "cuerpo": 0.4444
+  },
+  {
+   "ref": "Da04-018",
+   "mano": "Da04-019",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.3992,
+   "dy": -0.0007,
+   "separacion": -0.0132,
+   "alto": 1.0054,
+   "ancho_conjunto": 0.8116,
+   "cuerpo": 0.3847
+  },
+  {
+   "ref": "Da04-018",
+   "mano": "Da04-019",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.4469,
+   "dy": -0.015,
+   "separacion": -0.0047,
+   "alto": 1.0328,
+   "ancho_conjunto": 0.8986,
+   "cuerpo": 0.4348
+  },
+  {
+   "ref": "Db02-017",
+   "mano": "Db02-018",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.4063,
+   "dy": -0.0099,
+   "separacion": -0.026,
+   "alto": 1.0168,
+   "ancho_conjunto": 0.8386,
+   "cuerpo": 0.3749
+  },
+  {
+   "ref": "Db02-017",
+   "mano": "Db02-018",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.4158,
+   "dy": -0.0469,
+   "separacion": -0.0091,
+   "alto": 1.0938,
+   "ancho_conjunto": 0.8406,
+   "cuerpo": 0.3563
+  },
+  {
+   "ref": "Ev05-023",
+   "mano": "Ev05-024",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.291,
+   "dy": -0.0073,
+   "separacion": -0.0391,
+   "alto": 1.0138,
+   "ancho_conjunto": 0.621,
+   "cuerpo": 0.3297
+  },
+  {
+   "ref": "Ev05-023",
+   "mano": "Ev05-024",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.2904,
+   "dy": -0.0074,
+   "separacion": -0.1065,
+   "alto": 1.0079,
+   "ancho_conjunto": 0.6873,
+   "cuerpo": 0.3763
+  },
+  {
+   "ref": "Ev08-003",
+   "mano": "Ev08-004",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.3173,
+   "dy": 0,
+   "separacion": -0.0395,
+   "alto": 0.9999,
+   "ancho_conjunto": 0.6741,
+   "cuerpo": 0.3147
+  },
+  {
+   "ref": "Ev08-003",
+   "mano": "Ev08-004",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.389,
+   "dy": -0.0072,
+   "separacion": -0.0214,
+   "alto": 1.0031,
+   "ancho_conjunto": 0.7994,
+   "cuerpo": 0.3651
+  },
+  {
+   "ref": "Ev08-008",
+   "mano": "Ev08-009",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.3358,
+   "dy": 0.0056,
+   "separacion": -0.0041,
+   "alto": 0.9876,
+   "ancho_conjunto": 0.6756,
+   "cuerpo": 0.3146
+  },
+  {
+   "ref": "Ev08-008",
+   "mano": "Ev08-009",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.3951,
+   "dy": 0.0002,
+   "separacion": -0.0053,
+   "alto": 0.9989,
+   "ancho_conjunto": 0.7956,
+   "cuerpo": 0.3445
+  },
+  {
+   "ref": "Ev08-024",
+   "mano": "Ev08-025",
+   "numero": "006",
+   "serie": "b",
+   "dx": 0.3545,
+   "dy": -0.0079,
+   "separacion": -0.0104,
+   "alto": 1.0064,
+   "ancho_conjunto": 0.7194,
+   "cuerpo": 0.3458
+  },
+  {
+   "ref": "Ev08-024",
+   "mano": "Ev08-025",
+   "numero": "006",
+   "serie": "f",
+   "dx": 0.3996,
+   "dy": -0.0044,
+   "separacion": -0.004,
+   "alto": 0.9988,
+   "ancho_conjunto": 0.8032,
+   "cuerpo": 0.3703
+  }
+ ]
+}
