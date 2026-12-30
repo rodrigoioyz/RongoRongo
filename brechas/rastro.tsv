@@ -1,0 +1,105 @@
+id	asunto	revision	ruta
+B619	Cómo buscar las barras sin mirar 076	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/plan.md
+B620	Las 96 marcas se pueden cotejar aun retirando 076	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/poblacion.md
+B621	Predicción fuera de línea de las barras del Bastón	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/prueba.md
+B622	Qué queda al comparar lugares que comparten 076	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/contrastes.md
+B623	De dónde sale la ventaja al anticipar barras	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/descomponer.md
+B624	El modelo no recupera los dos bordes de los tríos marcados	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/trios.md
+B625	Transferencia a otras inscripciones antes de calcularla	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/planExterno.md
+B626	I6 cambia de lectura editorial sin cambiar los predictores	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/ediciones.md
+B627	La predicción de 076 no supera el control entre familias	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/externo.md
+B628	Barrido gráfico completo y protocolo de observación	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/planCalco.md
+B629	Un trazo del calco puede producir dos detecciones	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/calco.md
+B630	La ventaja externa desaparece al igualar las líneas	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/cobertura.md
+B631	Panel para revisar el calco sin etiquetas de la edición	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/observacion.md
+B632	Los 88 extremos con marca corresponden a 63 barras distintas	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/procedencia.md
+B633	Qué se puede segmentar sin conocer 076	58f678a149b4ce28592251f00313679d31b52b39	segmentacion/README.md
+B634	Qué debe sobrevivir al cambiar de pieza, estilo y edición	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/plan.md
+B635	Inventario literal de catorce objetos antes de fundir variantes	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/literal.md
+B636	Cómo contrastar dos dibujos sin reutilizar la etiqueta como prueba	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/planImagen.md
+B637	Ocho contrastes atraviesan estilos y familias textuales	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/perfiles.md
+B638	Veinticinco cambios de base en lugares de una misma pieza	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/cruce.md
+B639	Qué puede comprobarse en 5.355 pares de dibujos	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/trazos.md
+B640	Seis contrastes gráficos reconocibles al cambiar de pieza y dibujante	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/imagen.md
+B641	Predicción de 022f por sus vecinos en otras familias	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/planEntorno.md
+B642	Qué conservan H, P y Q en el mismo lugar del texto	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/copias.md
+B643	Los contornos distinguen 022f, sus vecinos no lo anticipan en otras familias	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/entorno.md
+B644	Qué rasgos físicos pueden explicar f y t en los dibujos	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/planRasgos.md
+B645	El contorno de 022f y el límite de la explicación para 522f	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/rasgos.md
+B646	Verificación exacta de los cuatro contrastes entre dos objetos	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/exactas.md
+B647	001 y 001t entre vecinos idénticos en una misma línea de P	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/posicion.md
+B648	Visor de 1.530 grafías y contraste de las dos series de dibujos	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/visor.md
+B649	¿Coinciden los escribas más de lo esperable por frecuencia?	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/planFrecuencia.md
+B650	Los detalles coinciden en más pasajes de los esperados por frecuencia	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/frecuencia.md
+B651	Inventario gráfico y conservación entre piezas, estilos y ediciones	80da8757b9f834d83c8283da1abc37edceaaf843	variantes/README.md
+B652	Cómo distinguir un cambio de significado de una convención gráfica	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/plan.md
+B653	Qué bases permiten aislar la f en catorce objetos	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/poblacion.md
+B654	Las otras bases y familias no anticipan el trazo por sus vecinos	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/transferencia.md
+B655	Ningún cambio aislado de f en ventanas de cinco componentes	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/paralelos.md
+B656	La forma con f aparece menos en compuestos, con excepciones	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/contacto.md
+B657	Las coincidencias editoriales y el caso dudoso que sostiene 522 en D	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/cotejo.md
+B658	La diferencia de unión resiste al cambio de línea y de matriz	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/sensibilidad.md
+B659	En 21 de 30 bases la forma con f es proporcionalmente más ancha en ambos dibujos	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/cajas.md
+B660	073 es la única base que supera el ajuste de 33 comparaciones por objeto	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/individual.md
+B661	Cómo distinguir una sustitución de 006 o 064 de dos construcciones distintas	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/plan073.md
+B662	El acompañante de 073 predice la ausencia de f pero no se demuestra reemplazo	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/puesto.md
+B663	¿Qué borde lleva los trazos y cambia con la construcción?	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/planBorde.md
+B664	El borde local distingue mejor los dos diseños de 073	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/borde.md
+B665	En marcos cortos se aísla f, pero casi siempre entre dos signos repetidos	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/cortos.md
+B666	La f con otras letras como prueba de la definición gráfica	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/planCombinadas.md
+B667	Las otras letras conservan parte del rasgo de borde y cambian la pauta de unión	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/combinadas.md
+B668	Qué interpretaciones se pueden distinguir sin recitados	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/significado.md
+B669	Los trazos f en 33 bases y lo que cambia al acompañar a 073	8f6cfd363d51db480f782ef44fbba97e4215c1b6	familiaF/README.md
+B670	Qué distinguiría una abreviación de dos construcciones de 073	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/plan.md
+B671	Incluso admitiendo variaciones, los paralelos largos conservan la clase de 073	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/alinear.md
+B672	Qué ocupa el hueco al ocultar 073 y la mano en todo el corpus	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/huecos.md
+B673	La mano ocupa un lado y alcanza toda la altura. Los trazos de 073f ocupan los dos costados	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/espacio.md
+B674	Cómo comprobar si 073f y las manos desempeñan el mismo papel entre marcas de 076	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/planBaston.md
+B675	En el Bastón 073f ocupa un grupo interior donde también aparece 300.071	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/baston.md
+B676	Las tres construcciones pueden cerrar una serie de tres grupos	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/puestos.md
+B677	Siete recortes para comparar 073 en el Bastón de Santiago	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/lamina.md
+B678	Por qué desaparecen cuatro uniones con 006 al cambiar de matriz	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/ediciones.md
+B679	Los paralelos largos no tenían margen para demostrar el cambio	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/margen.md
+B680	Qué se puede decir en rapanui sin atribuirle palabras a un dibujo	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/lectura.md
+B681	Qué distingue a 073f de las dos construcciones con mano	9ebaa58f9c8e8af623e05deb8c00a572dc67cfa8	signo073/README.md
+B682	Cómo separar la función de 300.071 de su parecido de posición con 073f	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/plan.md
+B683	El impreso distingue 300.V71 y una serie con 220 y 320	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/impreso.md
+B684	Qué sucede cuando se busca la misma base sin el 071 final	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/uniones.md
+B685	Qué distingue a 300 de las dos figuras que también llevan V71	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/postura.md
+B686	Conservar el medio y el comienzo siguiente rara vez fija el final del trío	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/marcos.md
+B687	El 300 de I6 puede ocupar el mismo puesto sin 071	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/puestos.md
+B688	Dónde se une V71 en cinco figuras del Bastón	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/lamina.md
+B689	En dos tablillas cambia el centro entre figuras que llevan 077	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/externos.md
+B690	Después de 028.095 hay tres continuaciones, una de ellas con una figura de perfil	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/serie.md
+B691	La fotografía de Tahua y el intercambio de etiquetas en los dibujos	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/tahua.md
+B692	El Bastón permite escribir f y V71 en la misma figura	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/marcas.md
+B693	Qué respaldo tiene una lectura ritual de la figura y del remate	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/lectura.md
+B694	En I1 se repite 027.076 seguido de 093 después de dos finales distintos	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/derecha.md
+B695	Función de 300.V71 y comparación con 073f	3a5635538f9be525a9f6182602b8f7b7c7395e87	signo300/README.md
+B696	Criterios para separar el arranque de la continuación	b343a066e5755a8cd8247faeece3438c9562602b	signo028/plan.md
+B697	Controles para el primer 001 y la posible expansión de 095	b343a066e5755a8cd8247faeece3438c9562602b	signo028/controles.md
+B698	Los once grupos 306.003a exactos y lo que les sigue	b343a066e5755a8cd8247faeece3438c9562602b	signo028/entrada.md
+B699	Búsqueda desde 022–243 o 343–005 hacia la izquierda	b343a066e5755a8cd8247faeece3438c9562602b	signo028/retorno.md
+B700	073–001 y las letras de 028 y 095	b343a066e5755a8cd8247faeece3438c9562602b	signo028/eleccion.md
+B701	Dónde coinciden los dos 001 de Q con el de Tahua	b343a066e5755a8cd8247faeece3438c9562602b	signo028/distancia.md
+B702	La comparación de figuras depende de incluir 021	b343a066e5755a8cd8247faeece3438c9562602b	signo028/sustitucion.md
+B703	Localización de H y P con el pasaje de Q oculto	b343a066e5755a8cd8247faeece3438c9562602b	signo028/bordes.md
+B704	Once componentes en Qr8 entre dos signos contiguos en Pr8	b343a066e5755a8cd8247faeece3438c9562602b	signo028/empalme.md
+B705	Dos motivos de Ab2 y Qr8 cambian de orden	b343a066e5755a8cd8247faeece3438c9562602b	signo028/orden.md
+B706	Predicciones sobre 093 y 095 fuera de la serie	b343a066e5755a8cd8247faeece3438c9562602b	signo028/plan093.md
+B707	Un 093 frente a dos 095 con 006 en H, P y Q	b343a066e5755a8cd8247faeece3438c9562602b	signo028/alternancia.md
+B708	Qué figuras usa cada tablilla fuera del pasaje	b343a066e5755a8cd8247faeece3438c9562602b	signo028/repertorio.md
+B709	Apertura, predicado y nombre en relatos rapanui	b343a066e5755a8cd8247faeece3438c9562602b	signo028/lengua.md
+B710	Lámina, datos y reproducción de los controles	b343a066e5755a8cd8247faeece3438c9562602b	signo028/metodo.md
+B711	Qué permite leer 306.003a y 028.095 en Tahua y Q	b343a066e5755a8cd8247faeece3438c9562602b	signo028/README.md
+B712	Diez preguntas y criterios de comparación	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/plan.md
+B713	Predicciones para marama y pāpaki antes de buscar las grafías	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/planLengua.md
+B714	Pasajes compartidos entre las 91 parejas de piezas	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/red.md
+B715	Qué uniones gráficas se pueden anticipar en otras familias	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/union.md
+B716	Los cambios de f contiguos dependen de un solo tramo	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/vecinas.md
+B717	Dónde se separan Q y P según el borde y el coste de alineamiento	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/alternativas.md
+B718	Cinco grafías propuestas para dos palabras y la falsa pista de Da5	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/lengua/README.md
+B719	Cuántas cadenas admite el Bastón y qué cambia al duplicar 700	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/baston/README.md
+B720	La posición de Hiro impide ajustar tres listas a treinta puestos por omisión	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/calendario/README.md
+B721	Qué distingue a 306.003 y 028.095 entre todas las series de cuatro números	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/familias.md
+B722	El pectoral L y los dos 002 alrededor de 306.003	26526d5cf16637559ee348cc276bcd6a50a2bd66	brechas/pectoral.md
