@@ -120,3 +120,7 @@ El [PDF incorporado a la raíz de la rama principal](https://github.com/rodrigoi
 Las [cinco huellas SHA-256](SHA256SUMS_M16.txt) coinciden con las copias de la entrega. Se cotejaron también los 87 archivos de datos, programas y figura del [suplemento de M16](Suplemento_Metoro_M16.zip) que corresponden a rutas del repositorio. De ellos, 52 son idénticos byte a byte y los otros 35 difieren solo en los saltos de línea. Se verificó el manifiesto interno del ZIP.
 
 Se actualizaron la [portada](../../README.md), el [índice](../../INDICE.md), las bibliografías y los enlaces a la fuente. Las referencias a versiones históricas se conservan para reproducir el estudio. Los resultados científicos, el PDF del artículo, los dos documentos de Word y el ZIP permanecen en M16.
+
+## M19 · Fischer en su contexto
+
+Se leyó directamente el cuerpo del capítulo 9 y se cotejó la p. 53 con las pp. 227–228 y 572–573, n. 16. La [ficha por páginas](fuentes/FISCHER.md) documenta la transmisión del recitado, la distinción entre regularidad y lectura y los límites de acceso al volumen. La lectura directa reemplaza el uso exclusivamente indirecto de la p. 53. El libro completo sigue pendiente.

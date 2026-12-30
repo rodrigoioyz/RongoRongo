@@ -12,7 +12,7 @@ Esta revisión está organizada por la pregunta que resuelve cada fuente. Las re
 | [Thomson (1891), p. 516](https://www.kohaumotu.org/rongorongo_org/thomson/516.html) | El episodio de las fotografías corresponde a Ure Vaeiko. El artículo separa los testimonios. |
 | [Métraux (1940), pp. 396–397, fig. 56](https://www.kohaumotu.org/rongorongo_org/metoro/metraux.html) | Pasaje y figura en reproducción electrónica. La comparación con B XXI, p. 181 de Barthel, advierte que una expresión repetida puede aparecer partida o unida. |
 | [Routledge (1919), p. 253](https://www.gutenberg.org/files/69807/69807-h/69807-h.htm#Page_253) | Ya distinguió los nombres que se daban a las figuras del mensaje que estas podían comunicar. Su explicación mnemónica es una posibilidad histórica. La contribución aquí es medir la predicción entre objetos y la sensibilidad del procedimiento. |
-| [Fischer (1997), Oxford Academic](https://academic.oup.com/book/48586) | Consulta directa de tres resúmenes editoriales y consulta indirecta de la p. 53. Se especifica el alcance de cada una al final de esta revisión. |
+| [Fischer (1997), Oxford Academic](https://academic.oup.com/book/48586) | Consulta directa de las pp. 47–57, 227–228 (pasaje sobre Metoro) y 570–573 en la vista previa. Véase el [cotejo por página](fuentes/FISCHER.md). |
 
 ## 2. Cómo se ha interpretado
 
@@ -31,17 +31,9 @@ Esta revisión está organizada por la pregunta que resuelve cada fuente. Las re
 
 ## 4. Qué se comprobó de Fischer
 
-Steven Roger Fischer (1997), *Rongorongo: The Easter Island Script. History, Traditions, Texts*. Oxford, Clarendon Press. ISBN 9780198237105. Se pudieron leer los siguientes resúmenes en Oxford Academic el 30 de diciembre de 2026.
+El [cotejo del original](fuentes/FISCHER.md) sustituye la atribución indirecta de la p. 53 de la edición M16. La [vista previa](https://books.google.cl/books?id=Tj16rYA5xK0C&q=Metoro) permitió revisar el cuerpo del capítulo 9 (pp. 47–57), el pasaje sobre Metoro en pp. 227–228 y las notas 1–20 (pp. 570–573). [Oxford](https://academic.oup.com/book/48586) restringe el texto. El capítulo 28 se conoce aquí por el [resumen editorial](https://doi.org/10.1093/oso/9780198237105.003.0028). Las notas 21–24 del capítulo 9 y la consulta integral del libro siguen pendientes.
 
-| Capítulo | Qué sustenta el resumen | Qué queda fuera |
-|---|---|---|
-| [9. Bishop Jaussen and Metoro Tau’a Ure, pp. 47–57](https://doi.org/10.1093/oso/9780198237105.003.0009) | Jaussen recibió noticias sobre un conocedor de las tablillas. | El relato de terceros no acredita la formación ni el grado de competencia de Metoro. |
-| [20. Thomas S. Barthel, pp. 210–239](https://doi.org/10.1093/oso/9780198237105.003.0020) | Distingue el trabajo de Jaussen con Metoro y su lista, y destaca la aportación documental de Barthel. | No se atribuye a Fischer una aceptación o rechazo global de las interpretaciones de Barthel. |
-| [28. Rongorongo Rites, pp. 331–339](https://doi.org/10.1093/oso/9780198237105.003.0028) | Sitúa una evocación de la práctica cantada en 1873. | No se fecha cada sesión ni se atribuye una misma ocasión a las cuatro tablillas. La paginación citada allí no es la del opúsculo de 32 páginas. |
-
-[Melka y Schoch (2021), p. 412, nota 34](https://www.sav.sk/journals/uploads/1129125106_Melka_KOR3.pdf#page=8) reproducen un pasaje de Fischer (p. 53) que contempla con reservas identificaciones puntuales. Se cita por esos autores. Su contexto es el examen de una identificación gráfica, no una medición de la regularidad del recitado. Esta cautela histórica puede coexistir con una tasa alta de reconocimiento de líneas.
-
-**Acceso pendiente.** Oxford restringió los capítulos. [Google Books](https://books.google.com/books/about/Rongorongo.html?id=Tj16rYA5xK0C), [Open Library](https://openlibrary.org/works/OL8010114W/Rongorongo_The_Easter_Island_Script), [WorldCat](https://search.worldcat.org/title/1023886553) y [Memoria Chilena](https://www.memoriachilena.gob.cl/602/w3-propertyvalue-128896.html) no proporcionaron un ejemplar íntegro de libre consulta en esta búsqueda. Para sustituir la referencia indirecta hay que consultar la p. 53 en su contexto. Una verificación de estos tres capítulos tampoco equivaldría a la lectura íntegra del libro.
+La cautela sobre las identificaciones puntuales citada por [Melka y Schoch (2021), p. 412, n. 34](https://www.sav.sk/journals/uploads/1129125106_Melka_KOR3.pdf#page=8) se confirma en Fischer (1997, p. 53). La n. 16 (pp. 572–573) añade una distinción decisiva. Puede haber una asociación reiterada entre una forma y una expresión aun si su valor en la inscripción se desconoce. El ejemplo concreto del signo 9 se desarrolla en la p. 227.
 
 ## 5. Lengua, edición y clasificación gráfica
 
