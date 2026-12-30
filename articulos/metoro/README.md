@@ -4,15 +4,19 @@ El recitado de Metoro presenta asociaciones transferibles entre cuatro piezas de
 
 [Leer el manuscrito](ARTICULO.md) · [Ver la figura de sensibilidad](sensibilidad.png) · [Índice general](../../INDICE.md)
 
-## Archivos de publicación · M16
+## Archivos de publicación · M22
 
-[PDF](Metoro_M16.pdf) · [Word firmado](Metoro_M16.docx) · [Word sin firma](Metoro_M16_Anonimo.docx) · [Suplemento de reproducción](Suplemento_Metoro_M16.zip) · [Facsímil de Jaussen de 1893](Jaussen_1893_CSIC.pdf)
+[PDF](Metoro_M22.pdf) · [Word firmado](Metoro_M22.docx) · [Word sin firma](Metoro_M22_Anonimo.docx) · [Suplemento de reproducción](Suplemento_Metoro_M22.zip) · [Facsímil de Jaussen de 1893](Jaussen_1893_CSIC.pdf)
 
-La copia de Word sin firma omite el nombre del autor. El enlace al repositorio y el ZIP permiten identificarlo. El suplemento conserva la [instantánea M16](https://github.com/rodrigoioyz/RongoRongo/tree/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro) con la que se preparó el artículo. Las [huellas SHA-256](SHA256SUMS_M16.txt) permiten verificar los cinco archivos desde esta carpeta. En Linux, ejecutar `sha256sum -c SHA256SUMS_M16.txt`. En PowerShell, `Get-FileHash -Algorithm SHA256 -LiteralPath .\Jaussen_1893_CSIC.pdf` permite cotejar el PDF con la primera entrada de la lista.
+La copia de Word sin firma omite el nombre del autor. El enlace al repositorio y el ZIP permiten identificarlo. El suplemento reúne el manuscrito M22 y los programas y resultados del [corte M21](https://github.com/rodrigoioyz/RongoRongo/tree/074e8c97f391619a01192348257ea62c7406504c/articulos/metoro). Las [huellas SHA-256](SHA256SUMS_M22.txt) permiten verificar los cinco archivos desde esta carpeta. En Linux, ejecutar `sha256sum -c SHA256SUMS_M22.txt`. En PowerShell, `Get-FileHash -Algorithm SHA256 -LiteralPath .\Jaussen_1893_CSIC.pdf` permite cotejar el PDF con la primera entrada de la lista.
 
 El facsímil se conserva sin modificaciones. Procede de la Biblioteca Tomás Navarro Tomás del CSIC y se distribuye bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Véanse el [registro de Simurg](https://simurg.csic.es/view/2116694) y el [cotejo por página](fuentes/JAUSSEN.md).
 
-## Revisión de fuentes y filología · M13–M16
+## Versión anterior M16
+
+[PDF](Metoro_M16.pdf) · [Word firmado](Metoro_M16.docx) · [Word sin firma](Metoro_M16_Anonimo.docx) · [Suplemento anterior](Suplemento_Metoro_M16.zip) · [Huellas de M16](SHA256SUMS_M16.txt) · [Manuscrito de esa entrega](https://github.com/rodrigoioyz/RongoRongo/blob/6c76be4f61508abfa55df20fcc3f4b1868780cc7/articulos/metoro/ARTICULO.md)
+
+## Revisión de fuentes y filología · M13–M22
 
 La edición de Jaussen de 1893 describe cómo dividió el canto. Al interpretar los 78 aciertos de 83 hay que tener en cuenta que las cuatro piezas comparten anotador. Los dos resúmenes y la discusión del artículo incorporan esa limitación.
 
@@ -21,7 +25,7 @@ La edición de Jaussen de 1893 describe cómo dividió el canto. Al interpretar 
 - [Control sin posición en ambas fases](SIN_POSICION.md) y [contraste de la familia 009](filologia/README.md#el-caso-009-en-fischer).
 - [Cotejo y controles reproducibles](filologia/README.md). Incluyen la última página del repertorio, seis pasajes dudosos, grafías, numerales y el glosario tras reagrupar códigos. No se alteraron los datos del análisis principal.
 
-La [versión anterior del artículo](https://github.com/rodrigoioyz/RongoRongo/blob/9580a96958591a2544b87c9b11e9922c3343ebf0/articulos/metoro/ARTICULO.md) se conserva en la historia. El control con IA del impreso no sustituye la revisión de los manuscritos por especialistas y hablantes de rapanui.
+Una [versión preliminar del artículo](https://github.com/rodrigoioyz/RongoRongo/blob/9580a96958591a2544b87c9b11e9922c3343ebf0/articulos/metoro/ARTICULO.md) se conserva en la historia. El control con IA del impreso no sustituye la revisión de los manuscritos por especialistas y hablantes de rapanui.
 
 ## Actualización tras la réplica
 
@@ -59,6 +63,17 @@ g++ -O3 -std=c++17 -ffp-contract=off -fPIC -shared motor.cpp -o motor.so
 ```
 
 El motor opcional se carga si el binario compilado está junto al programa. El generador aleatorio sigue siendo NumPy. Se compara el ajuste observado con Python antes de la simulación. El paquete se distribuye sin binarios. En Windows se ejecutó el motor acelerado y se probó el control portátil en Python. No se probó la compilación de Linux.
+
+### Controles añadidos en M20 y M21
+
+Los dos programas siguientes se ejecutan por separado desde la raíz. Cada uno vuelve a escribir la salida correspondiente en el directorio del artículo. Para conservar intacto el corte entregado se puede trabajar en una copia extraída del ZIP.
+
+```sh
+python -B articulos/metoro/filologia/formas_009.py
+python -B articulos/metoro/replica/sin_posicion.py
+```
+
+Las salidas son [formas_009.json](filologia/formas_009.json) y [sin_posicion.json](analisis/sin_posicion.json). Las matrices gráficas y el registro verbal se mantienen intactos.
 
 ## Qué comprueba cada archivo
 

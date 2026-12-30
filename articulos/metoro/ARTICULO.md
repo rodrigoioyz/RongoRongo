@@ -5,7 +5,7 @@ Rodrigo Oyarzún
 
 ## Resumen
 
-¿Qué puede decirnos sobre el rongorongo el recitado de Metoro Tau’a Ure? Comparamos dos transcripciones gráficas de cuatro tablillas con las 83 líneas de canto que Florentin-Étienne Jaussen anotó y dividió según su interpretación de los signos. Cotejamos el registro verbal con la edición de Barthel. Al reservar una tablilla y ajustar el modelo con las otras tres, identificamos el recitado correspondiente en 78 de 83 líneas en ambas ediciones, frente a cuatro esperadas por azar. Un glosario construido del mismo modo anticipó una palabra próxima al signo en el 40,4 % y el 40,1 % de las apariciones evaluables, frente al 14,6 % y el 14,8 % de referencia. No detectamos mayor semejanza verbal al compartir un vecino gráfico. La sensibilidad varió según el lado del vecino y el origen de las expresiones simuladas. Al agrupar códigos de idéntica grafía se mantuvieron los 78 aciertos. La estabilidad observada puede reflejar tanto la práctica de Metoro como la segmentación de Jaussen. Permanece abierta la distinción entre nombrar, leer palabras completas y evocar expresiones de memoria.
+¿Qué vínculo hay entre las tablillas rongorongo y lo que Metoro Tau’a Ure cantó ante ellas? Comparamos dos transcripciones gráficas de cuatro tablillas con las 83 líneas que anotó Florentin-Étienne Jaussen. Cotejamos el recitado con la edición de Barthel. Al ajustar el modelo con tres piezas y reservar la cuarta, identificamos el recitado de 78 de 83 líneas en cada edición, frente a cuatro esperadas por azar. Sin posiciones internas en el ajuste ni en la evaluación, los aciertos bajaron a 35 y 33. Al contar cada palabra y componente una sola vez por línea quedaron 30 en ambas. Un glosario anticipó una palabra próxima en el 40,4 % y el 40,1 % de los casos evaluables, frente al 14,6 % y el 14,8 % de referencia. No detectamos semejanza verbal adicional al compartir un vecino gráfico inmediato. La sensibilidad varió con el mecanismo simulado. El registro conserva asociaciones entre piezas aun sin las divisiones internas de Jaussen. Siguen siendo posibles la denominación, la lectura de palabras completas y la evocación de expresiones memorizadas.
 
 **Palabras clave** · rongorongo, Rapa Nui, Metoro, tradición oral, alineación, escritura.
 
@@ -13,7 +13,7 @@ Rodrigo Oyarzún
 
 **What Metoro’s testimony reveals about four rongorongo tablets**
 
-We compare two graphic transcriptions of four rongorongo tablets with the 83 lines that Florentin-Étienne Jaussen recorded as Metoro Tau’a Ure chanted. Jaussen divided the record according to his interpretation of the signs. We checked the verbal data against Barthel’s edition. Training on three tablets and holding out the fourth identified the matching recitation for 78 of 83 lines in each edition, compared with four expected by chance. A glossary learned on the training tablets predicted a nearby word in 40.4% and 40.1% of eligible occurrences, against baselines of 14.6% and 14.8%. We detected no additional verbal similarity when repeated graphic groups shared an immediate neighbour. Sensitivity varied with the direction of the simulated dependency and the source of the sampled expressions. After merging codes with identical spellings, each edition still yielded 78 correct matches. The observed regularity may reflect both Metoro’s practice and Jaussen’s segmentation. Naming, whole-word reading and the recall of memorised expressions remain possible.
+How closely do the words Metoro Tau’a Ure chanted correspond to the rongorongo tablets he held? We compared two graphic transcriptions of four tablets with the 83 lines recorded by Florentin-Étienne Jaussen and checked the verbal record against Barthel’s edition. Training on three tablets and holding out the fourth identified the matching recitation for 78 of 83 lines in each edition, compared with four expected by chance. Removing within-line positions during both training and evaluation reduced the scores to 35 and 33. Counting each word and component only once per line yielded 30 correct matches in each edition. A glossary predicted a nearby word in 40.4% and 40.1% of eligible cases against baselines of 14.6% and 14.8%. We detected no additional verbal similarity when graphic groups shared an immediate neighbour. Sensitivity varied with the simulated mechanism. Associations across tablets persist without Jaussen’s internal divisions. Naming, whole-word reading and recall of memorised expressions remain possible.
 
 **Keywords** · rongorongo, Rapa Nui, Metoro, oral tradition, alignment, writing.
 
@@ -21,13 +21,13 @@ We compare two graphic transcriptions of four rongorongo tablets with the 83 lin
 
 Cuando una misma figura aparece en dos tablillas y una persona dice ante ella la misma palabra, sabemos algo sobre la respuesta de esa persona. Para saber qué quiso escribir quien grabó la figura hace falta un paso más. El problema se aprecia en un caso sencillo. Si alguien llama *ika* a un dibujo de pez, tanto la imagen como una hipotética lectura logográfica podrían explicar la coincidencia. Contar dos veces la misma pista visual inflaría el respaldo de la lectura.
 
-En Tahití, a comienzos de la década de 1870, Metoro Tau’a Ure cantó ante cuatro tablillas de Rapa Nui. Florentin-Étienne Jaussen anotó sus palabras. Quienes le recomendaron a Metoro hablaban de sus conocimientos (Jaussen, 1893, pp. 13–14, y Fischer, 1997, cap. 9, resumen). El episodio de la fotografía cambiada durante otra recitación corresponde a Ure Vaeiko (Thomson, 1891, p. 516).
+En Tahití, en 1873, Metoro Tau’a Ure cantó ante cuatro tablillas de Rapa Nui. Florentin-Étienne Jaussen anotó sus palabras. Fischer (1997, pp. 47–50 y 571, n. 11) fundamenta la cronología en una carta de Georg Eich y la fecha de una fotografía. Sitúa la colaboración posiblemente en agosto. La formación atribuida a Metoro no acredita cuánto podía interpretar. El episodio de la fotografía cambiada corresponde a otro informante, Ure Vaeiko (Thomson, 1891, p. 516).
 
-Routledge (1919, p. 253) ya separó dos preguntas. ¿Eran correctos los nombres atribuidos a las figuras? ¿Qué comunicaban las figuras juntas? Métraux (1940, pp. 396–397, fig. 56) consideró útiles algunas descripciones para reconocerlas. Barthel (1958, pp. 199–202) examinó la memoria, el tahitiano y el sentido de recorrido en Keiti. Guy (1999, pp. 126–131) describió dos anomalías de recorrido y dejó abierta la intención del recitador. Fischer (1997, p. 53, citado por Melka y Schoch, 2021, p. 412, nota 34) admite con reservas identificaciones ocasionalmente correctas. Una respuesta puede ser constante y, aun así, equivocada.
+Routledge (1919, p. 253) ya separó dos preguntas. ¿Eran correctos los nombres atribuidos a las figuras? ¿Qué comunicaban las figuras juntas? Métraux (1940, pp. 396–397, fig. 56) consideró útiles algunas descripciones para reconocerlas. Barthel (1957, p. 2) juzgó débil la conexión general. En 1958 (pp. 199–202, 222–223) examinó los límites de la memoria y valoró la coexistencia de descripciones y elementos más estables. Guy (1999, pp. 126–131) señaló anomalías de recorrido. Fischer (1997, pp. 52–54) admite formación parcial e identificaciones ocasionales, pero cuestiona que el canto recupere el texto de la madera. Melka y Schoch (2021, p. 412, n. 34) citan esa reserva.
 
 ### 1.1. Hipótesis que se solapan
 
-Una denominación aprendida puede permanecer estable entre piezas. También puede hacerlo una palabra escrita completa. Un lector podría pronunciarla de manera constante aunque la interpretación de la frase dependiera de otras palabras. En una práctica mixta, la figura evocaría una expresión y esta, a su vez, una secuencia recordada. De Laat (2019, pp. 293–295) plantea una posibilidad de este tipo al comparar expresiones de Aa5, Bv1 y Bv9 con un canto.
+Una denominación aprendida puede permanecer estable entre piezas. También puede hacerlo una palabra escrita completa. Un lector podría pronunciarla de manera constante aunque la interpretación de la frase dependiera de otras palabras. En una práctica mixta, la figura evocaría una expresión y esta, a su vez, una secuencia recordada. Butinov (2021, pp. 267–268 y 271–273) propone esa combinación para Tahua. De Laat (2019, pp. 293–295) plantea una posibilidad de este tipo al comparar expresiones de Aa5, Bv1 y Bv9 con un canto.
 
 Por eso preguntamos cuánto del vínculo entre inscripción y recitado se transfiere a otra tablilla y en qué medida un vecino inmediato aporta información adicional. La primera pregunta se evalúa mediante predicciones. La segunda exige medir hasta qué punto el propio procedimiento de alineación puede producir un parecido aparente.
 
@@ -43,7 +43,9 @@ Scheuermann (2023) reunió correspondencias y ensayó asignaciones de palabras a
 
 ### 2.2. Qué pasó del recitado al papel
 
-Ildefonse Alazard redactó la obra póstuma de Jaussen a partir de sus apuntes. En ella, Jaussen (1893, pp. 14–16) describe un canto y dice que separaba con rayas lo que atribuía a cada signo. Para publicar eligió un repertorio temático en lugar del texto completo con traducción interlineal (pp. 17–18). El registro extenso utilizado aquí procede de Barthel (1958, pp. 169–199). En una nota reproducida por Barthel (1958, p. 191), Jaussen explica que procuró reducir lo anotado en Mamari y la pieza siguiente a la palabra esencial. La abreviación coincide con el cambio de objeto. No se pueden separar ambos efectos.
+Jaussen (1893, pp. 14–18), en la redacción póstuma de Ildefonse Alazard, dice que Metoro cantaba incluso al explicar un signo. «Nombrar» designa aquí un mecanismo hipotético. Carecemos de una sesión separada en que se le pidiera nombrar figuras aisladas sin cantar. Jaussen puso rayas donde creyó que terminaba lo dicho ante un signo.
+
+Fischer (1997, pp. 48, 51–52 y 570–571, nn. 2–6) distingue el manuscrito de Tahití fechado en 1874 de la compilación de 1886. Esta última es la fuente de la edición extensa de Barthel (1958, pp. 169–199). Jaussen procuró abreviar lo anotado en Mamari y Keiti (p. 191). En B y A constan 20 de 1.091 y 65 de 1.552 segmentos de una palabra. En C y E son 58 de 801 y 145 de 778. El cambio de criterio coincide con el de pieza.
 
 ### 2.3. Lo que conserva el repertorio
 
@@ -51,13 +53,15 @@ Jaussen (1893, pp. 16–17) atribuye 1.547 caracteres a Tahua, 1.135 a Aruku-Kur
 
 Para estudiar la relación entre las dos fuentes comparamos las veinte entradas con expresión transcrita de la última página de Jaussen (1893, p. 32) con todos los segmentos del registro digital. Se excluyó una entrada que solo lleva glosa francesa. Se ignoraron mayúsculas, espacios sobrantes y punto final. Se mantuvieron letras, tildes, guiones y límites de palabra. Se excluyeron de la coincidencia las secuencias con un código de grafía múltiple. La página se eligió tras observar coincidencias de varias palabras. El recuento solo describe esta página.
 
-Los localizadores indican tablilla, cara, línea y, tras el punto, segmento contado desde uno. Por ejemplo, Br7.26 designa el segmento 26 de la línea 7 del recto de Aruku-Kurenga. Se utiliza la numeración de la edición de análisis salvo indicación contraria.
+Tras la sigla de línea indicamos el segmento desde uno en la edición de análisis. Así, Br7.26 es el segmento 26 de la séptima línea del recto de Aruku-Kurenga.
 
-Cinco entradas coinciden con segmentos completos en seis lugares. Otras cinco aparecen solo dentro de segmentos mayores. Las diez restantes carecen de coincidencia bajo esta regla. Una glosa de siete palabras coincide con Br7.26 (Barthel, 1958, p. 176). Jaussen la interpreta como una oración sobre el afecto hacia el padre. Una expresión local puede ser toda una predicación. Queda por demostrar qué parte de ella codificó el escriba.
+Cinco entradas coinciden con segmentos completos en seis lugares. Otras cinco aparecen solo dentro de segmentos mayores. Las diez restantes carecen de coincidencia bajo esta regla. Una glosa de siete palabras coincide con Br7.26 (Barthel, 1958, p. 176). Jaussen la interpreta como una oración sobre el afecto hacia el padre. La lista se elaboró después del canto y puede contener material ausente de la versión de 1886 (Barthel, 1958, p. 200 y Fischer, 1997, pp. 54 y 573, n. 18). Las diez ausencias no demuestran diez contradicciones de Metoro.
 
 ### 2.4. La lengua de la glosa
 
-Kanada (2000, p. 200) advierte del tahitiano en la lista. Jaussen (1893, p. 29) imprime *te maitai*. En el recitado, *maitai* se registra una vez, en Bv8.14, y *maitaki* aparece 101 veces. Hay 24 segmentos completos *te maitaki*, incluidos Ev3.1, Ev3.4 y Ev3.7, y ninguno *te maitai* (Barthel, 1958, pp. 179 y 198). Horley, Davletshin y Wieczorek (2018, pp. 340 y 343) discuten la distinción lingüística y las variantes gráficas reunidas bajo 002. Estas frecuencias no permiten identificar un dibujo concreto ni atribuir una lengua a cada uso.
+Jaussen (1893, p. 29) imprime *te maitai*. Barthel (1958, p. 203, tipo b) ya comparó esta entrada con *maitaki*. En el recitado, *maitai* aparece una vez, en Bv8.14, y *maitaki* 101 veces. Hay 24 segmentos completos *te maitaki*, incluidos Ev3.1, Ev3.4 y Ev3.7, y ninguno *te maitai* (Barthel, pp. 179 y 198).
+
+Churchill (1912, p. 228) consigna *maitaki* como variante de *meitaki*, la documenta también en paumotu y compara el tahitiano *maitai*. Kanada (2000, p. 200) y Horley, Davletshin y Wieczorek (2018, pp. 340 y 343) discuten el tahitiano y el repertorio. La presencia de *k* por sí sola no identifica al responsable de la forma ni asigna un valor al signo 002.
 
 ## 3. Corpus y control de la transcripción
 
@@ -131,7 +135,7 @@ Se simularon 100 recitados por escenario y edición para λ de 0,25, 0,50, 0,75 
 
 ### 5.1. Correspondencias que se mantienen al cambiar de pieza
 
-En las dos ediciones el modelo identificó correctamente 78 de 83 líneas (94,0 %). El máximo registrado entre las 20.000 permutaciones fue 13 en ambas. Con la corrección de una unidad, *p* = 1/20.001. Al retirar la posición durante la puntuación se conservaron 55 y 53 aciertos. La distribución del vocabulario aporta información incluso cuando se ignora su posición al comparar las líneas.
+El modelo identificó 78 de 83 líneas (94,0 %) en ambas ediciones. Al permutar las etiquetas con predicciones fijas, el máximo en 20.000 sorteos fue 13 en cada edición. La cola empírica corregida fue 1/20.001. Al suprimir la posición solo al puntuar se conservaron 55 y 53 aciertos. Ese contraste todavía aprende asociaciones entre componentes y palabras cercanos. El apartado 5.9 elimina la posición en ambas fases.
 
 **Tabla 2. Predicciones en la tablilla reservada**
 
@@ -226,13 +230,56 @@ Al ajustar de nuevo el modelo, ambas ediciones conservaron 78 aciertos de 83. Al
 
 El repertorio de Jaussen (1893, p. 32) separa *e rua* tras *hikuti*. El único segmento con *hikuti*, Aa6.31, presenta *erua* y dos palabras iniciales adicionales (Barthel, 1958, p. 189). Comprobamos por separado qué ocurre al admitir también *e rua* y *e toru* contiguos dentro de un segmento. Se añaden siete menciones, una en Mamari y seis fuera. El número de pares se mantiene. Son 16 y 17 de 33 menciones en Mamari y seis de 40 en el resto de las tablillas. En estas últimas, los valores *p* por giro pasan a 0,223 y 0,221.
 
+### Qué puede estar contando un numeral
+
+Fedorova (1983, pp. 42–43) cita *nuku rua*. La secuencia aparece seis veces en Tahua. *Nuku erua* se encuentra en Aa2.3 y Cb1.16. De 34 palabras *rua*, cinco van precedidas de *e* en el segmento. Los dos casos de *toru* llevan *e*. Admitir las 29 apariciones restantes de *rua* ampliaría una sola clase. La sintaxis de los numerales obliga a examinar el contexto (Kieviet, 2017, pp. 152–156).
+
+Richter-Ushanas (2016, p. 10) interpreta el uso de numerales ante figuras repetidas como prueba de lectura. Pero *manu kake rua* y la expresión de Aa6.31 admiten otra comparación. El repertorio muestra un ave de dos cabezas y un pez de dos colas (Jaussen, 1893, p. 32 y Barthel, 1958, pp. 206, 209). Se pueden contar partes de una única figura. Una mención sin racha no demuestra un error del recitador.
+
+### 5.9. ¿Qué queda sin el orden dentro de cada línea?
+
+El método de la sección 4.1 aprende con una ventana alrededor de cada posición. Para aislar el efecto del orden repetimos el ajuste suprimiendo los límites entre grupos gráficos y entre segmentos verbales dentro de cada línea. Conservamos la línea, la tablilla y los códigos. Cada palabra puede asociarse con cualquier componente de su línea. En una segunda variante, cada código presente cuenta una sola vez por línea en ambos lados.
+
+Se mantienen las ocho iteraciones, la interpolación y el centrado por candidato. Los ajustes excluyen la pieza evaluada. Invertir cada línea o reunir todos sus grupos en uno deja intactas las matrices de recuentos.
+
+**Tabla 5. Líneas identificadas al eliminar la información de posición**
+
+| Pieza | Líneas | Con posición | Frecuencias | Presencia |
+|---|---:|---:|---:|---:|
+| Tahua | 16 | 16 / 16 | 5 / 6 | 1 / 2 |
+| Aruku-Kurenga | 22 | 19 / 19 | 9 / 8 | 7 / 8 |
+| Mamari | 28 | 27 / 27 | 13 / 11 | 13 / 13 |
+| Keiti | 17 | 16 / 16 | 8 / 8 | 9 / 7 |
+| Total | 83 | 78 / 78 | 35 / 33 | 30 / 30 |
+
+_Cada pareja indica D1 y D2. La primera columna de aciertos reproduce la tabla 2. En las dos últimas se elimina la posición en ambas fases. No hubo empates._
+
+El contraste más claro se da en Tahua. Con presencia binaria, 12.871 y 5.189 de las 20.000 permutaciones dentro de la pieza igualaron o superaron sus respectivos aciertos (*p* = 0,644 y 0,259). En las otras tres piezas ninguna alcanzó el resultado de su pieza en esta variante. Son comparaciones exploratorias sin ajuste por multiplicidad.
+
+La referencia condicional mantiene fijas las predicciones. El máximo conjunto fue de 14 y 12 con frecuencias y de 13 en ambas ediciones con presencia. Los cuatro ajustes comparten datos. Estos máximos describen el barajado de las etiquetas y no sustituyen el reajuste integral sobre corpus aleatorizados. La asociación residual conserva los cortes de línea y las decisiones de transcripción.
+
+### 5.10. ¿Con qué constancia se asocia 009 con *rangi*?
+
+Jaussen (1893, p. 22) imprime *Ragi*. Barthel (1958, pp. 201–202) clasifica la asociación con *rangi* como inequívoca. Fischer (1997, pp. 227–228 y 572, n. 16) estima una constancia próxima al 95 %, sin tabular allí los casos. Distingue la respuesta de Metoro del valor de la figura en contexto. En Ab1 alternan *ragi* y *rangi* (Barthel, p. 181). Hay 119 apariciones de la primera grafía y una de la segunda en 119 segmentos distintos.
+
+Buscamos el componente 009 en cualquier grupo y ambas formas en el mismo renglón. Proyectamos el centro de cada segmento sobre la línea gráfica y maximizamos los pares en orden, sin reutilizar grupos ni segmentos. En caso de empate minimizamos la distancia total. Comparamos todos los giros posibles por línea, incluida la posición original. Un segundo recuento incorpora las personificaciones 590–599 de Barthel (p. 162, n. 8, continuada en p. 163).
+
+**Tabla 6. Coincidencias de 009 con las dos grafías**
+
+| Inventario | Grupos | Pares | Media de giros | Suma de máximos |
+|---|---:|---:|---:|---:|
+| 009 explícito | 93 / 89 | 77 / 78 | 24,68 / 24,95 | 88 / 84 |
+| Con 590–599 | 116 / 111 | 94 / 93 | 30,36 / 30,35 | 107 / 103 |
+
+_D1 / D2. El margen es de 2,5 grupos. La última columna suma los máximos posibles en cada línea sin exigir proximidad. Cada grupo cuenta una vez._
+
+Con 009 explícito, reducir el margen a un grupo deja 49 y 50 pares. Ampliarlo a cuatro da 87 y 84. En Bv10, Ab5, Ca1 y Ev1 los candidatos superan a los segmentos con las grafías buscadas. Entre esas cuatro líneas faltan cinco segmentos para poder emparejarlos todos, aun sin exigir proximidad. La frontera Ev1–Ev2 es discutida (§ 5.7).
+
+En Br1, la inclusión de 595 aporta cinco pares por edición. La clasificación de un grupo como compuesto tampoco indica por sí sola qué parte nombró Metoro o si omitió la figura inferior, como propone Fischer para ciertas fusiones. No sabemos qué inventario ni qué emparejamientos sustentan el porcentaje histórico. La regularidad es clara, pero no se ha reproducido ese porcentaje ni se ha resuelto la ambigüedad semántica que señala Valério (2024, tabla 10.2).
+
 ## 6. Discusión
 
-El 94 % de acierto por línea y el 40 % por aparición responden a preguntas distintas. Varias pistas juntas pueden identificar una línea. El glosario debe anticipar una palabra particular dentro de una ventana estrecha. Ninguna cifra mide qué fracción de la escritura se ha descifrado.
-
-Hay una segunda razón para ser prudentes. Cuando Jaussen asignaba un tramo del canto a una figura, introducía una hipótesis de correspondencia en los datos. Reservar una tablilla evita aprender sus asociaciones particulares, pero conserva al mismo anotador. Incluso el control que omite la posición al puntuar la usa en el ajuste. Por eso son compatibles una alta capacidad de predicción y la falta de certeza sobre lo que significaban los signos.
-
-Una clasificación independiente de lo representado permitiría preguntar si la apariencia predice la respuesta una vez considerado el contexto. Sin ese contraste, la prueba de vecinos no permite elegir entre el nombramiento, la lectura logográfica y una práctica que combine denominación y memoria.
+Muchas pistas débiles pueden identificar juntas una línea. El glosario afronta otra exigencia al anticipar una palabra concreta junto a una figura. Ninguna tasa expresa qué fracción de la escritura se ha descifrado. La caída de aciertos al retirar el orden puede reflejar el canto, la segmentación de Jaussen o ambos. El diseño no separa sus contribuciones.
 
 ### 6.1. Límites e implicaciones para el desciframiento
 
@@ -244,19 +291,25 @@ Una prueba futura podría separar la pista gráfica de la lingüística. Antes d
 
 ## 7. Conclusión
 
-Al aprender asociaciones en tres tablillas y predecir qué recitado corresponde a cada línea de la cuarta, el modelo acierta en 78 de 83 casos. El registro reúne la actuación de Metoro y las decisiones de Jaussen al dividir y abreviar el canto. No detectamos un efecto adicional del vecino inmediato. La sensibilidad depende del mecanismo simulado. Los resultados admiten denominación, lectura de palabras completas y evocación de expresiones memorizadas. Atribuir una lectura a los escribas requiere una predicción independiente.
+Con el orden interno, el modelo reconoce 78 de 83 líneas en ambas transcripciones. Sin él, reconoce 35 y 33. La relación entre lo grabado y lo cantado persiste fuera de las tres tablillas usadas para aprenderla, aunque el rendimiento depende del orden. También puede haber una respuesta regular ante 009 sin que conozcamos su valor en una inscripción. La prueba de vecinos deja abiertas la denominación, la lectura de palabras completas y la evocación de memoria. Para decidir entre ellas se necesita una predicción independiente.
 
 ### Datos, código y asistencia de IA
 
-Los datos, los parches y los programas se conservan en el [repositorio del estudio](README.md). Véase también la [versión de los datos utilizada en el análisis](https://github.com/rodrigoioyz/RongoRongo/tree/88a0482c8390b7b43d4f36436796841f997070c7/articulos/metoro). La [bitácora](BITACORA.md) distingue los archivos iniciales de los resultados reproducidos. El suplemento documenta las fuentes y los límites del cotejo.
+Los datos, los parches y los programas están en el [repositorio del estudio](https://github.com/rodrigoioyz/RongoRongo/tree/074e8c97f391619a01192348257ea62c7406504c/articulos/metoro). La [bitácora](BITACORA.md) distingue las versiones. El [suplemento](README.md) documenta los controles y los límites del cotejo.
 
-El estudio es exploratorio y se diseñó sin prerregistro. El autor planteó la pregunta y reunió el corpus. Claude propuso y programó las pruebas iniciales y redactó el primer borrador. ChatGPT y Codex intervinieron en la revisión bibliográfica, el cotejo de imágenes, la reconstrucción de programas, las simulaciones y la revisión del texto. La responsabilidad de las interpretaciones y de la versión presentada corresponde al autor.
+La consulta directa de Fischer se limita a los pasajes indicados en la bibliografía. El estudio es exploratorio y se diseñó sin prerregistro. El autor planteó la pregunta y reunió el corpus. Claude propuso y programó las pruebas iniciales y redactó el primer borrador. ChatGPT y Codex intervinieron en la revisión bibliográfica, el cotejo de imágenes, la reconstrucción de programas, las simulaciones y la revisión del texto. La responsabilidad de las interpretaciones y de la versión presentada corresponde al autor.
 
 ## Referencias
 
-Barthel, T. S. (1958). *Grundlagen zur Entzifferung der Osterinselschrift*. Cram, de Gruyter & Co. [Capítulo sobre los recitados, pp. 169–202](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf).
+Barthel, T. S. (1957). La investigación sobre la escritura de la Isla de Pascua (informe de su descifración). *Noticiario Mensual del Museo Nacional de Historia Natural, 1*(10), 1–2, 8. [Museo Nacional de Historia Natural](https://publicaciones.mnhn.gob.cl/668/articles-65443_archivo_01.pdf).
+
+Barthel, T. S. (1958). *Grundlagen zur Entzifferung der Osterinselschrift*. Cram, de Gruyter & Co. [Volumen](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf). [Capítulo sobre los recitados, pp. 169–225](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf).
 
 Brown, P. F., Della Pietra, S. A., Della Pietra, V. J. y Mercer, R. L. (1993). The mathematics of statistical machine translation: Parameter estimation. *Computational Linguistics, 19*(2), 263–311. [ACL Anthology, J93-2003](https://aclanthology.org/J93-2003/).
+
+Butinov, N. A. (2021). Decipherment of the Easter Island script. En J. Siikala (ed.), *Culture and History in the Pacific* (pp. 267–282). Helsinki University Press. [doi.org/10.33134/HUP-12-16](https://doi.org/10.33134/HUP-12-16).
+
+Churchill, W. (1912). *Easter Island. The Rapanui speech and the peopling of southeast Polynesia*. Carnegie Institution of Washington. [Facsímil, p. 228](https://upload.wikimedia.org/wikipedia/commons/2/29/Easter_Island_%3B_the_Rapanui_speech_and_the_peopling_of_southeast_Polynesia_%28IA_easterislandrapa00chur%29.pdf#page=244).
 
 Davletshin, A. (2012). Name in the Kohau Rongorongo script (Easter Island). *Journal de la Société des Océanistes, 134*, 95–110. [doi.org/10.4000/jso.6658](https://doi.org/10.4000/jso.6658).
 
@@ -266,7 +319,9 @@ de Laat, M. (2019). Life and death of an egg hunter: Proposal for a reinterpreta
 
 de Souza, J. G. (2023). *rongopy* [datos y código]. GitHub. [Versión f7f6e80](https://github.com/jgregoriods/rongopy/tree/f7f6e80de273d756f68215b351c05df986e1fa70).
 
-Fischer, S. R. (1997). *Rongorongo: The Easter Island Script. History, Traditions, Texts*. Oxford University Press. [Cap. 9, pp. 47–57, resumen editorial](https://doi.org/10.1093/oso/9780198237105.003.0009).
+Fedorova, I. K. (1983). Teksty ostrova Paskhi (Rapa-Nui) [Textos de la isla de Pascua]. *Sovetskaia etnografiia*, 1, 42–53. [Original ruso](https://eo.iea.ras.ru/wp-content/uploads/1983/01/eoarchive_1983_1_042_fedorova.pdf).
+
+Fischer, S. R. (1997). *Rongorongo: The Easter Island Script. History, Traditions, Texts*. Clarendon Press. [Cap. 9](https://doi.org/10.1093/oso/9780198237105.003.0009). Consulta en [vista previa](https://books.google.cl/books?id=Tj16rYA5xK0C&q=Metoro), pp. 47–57, pasaje de pp. 227–228 y nn. 1–20 de pp. 570–573.
 
 Guy, J. B. M. (1999). Peut-on se fonder sur le témoignage de Métoro pour déchiffrer les rongo-rongo ? *Journal de la Société des Océanistes, 108*(1), 125–132. [doi.org/10.3406/jso.1999.2083](https://doi.org/10.3406/jso.1999.2083).
 
@@ -287,6 +342,8 @@ Melka, T. S. y Schoch, R. M. (2021). The quest for information retrieval: An ins
 Métraux, A. (1940). *Ethnology of Easter Island*. Bernice P. Bishop Museum Bulletin 160. [Reproducción de las pp. 396–397 y figura 56](https://www.kohaumotu.org/rongorongo_org/metoro/metraux.html).
 
 Pozdniakov, I. y Pozdniakov, K. (2006). Rapanui writing and the Rapanui language: Preliminary results of a statistical analysis (S. Turner, trad.). *Forum for Anthropology and Culture, 3*, 89–122. [Texto de la edición inglesa](https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf).
+
+Richter-Ushanas, E. (2016). *The Inscribed Tablets of Easter Island in the Reading of Metoro and Ure Vaeiko* (2.ª ed.). Cuvillier. [Vista editorial, p. 10](https://cuvillier.de/uploads/preview/public_file/10032/9783736993075_Leseprobe.pdf#page=5).
 
 rochal (2026). *Rongorongo*, § 17, «Metoro’s readings» [informe técnico y código]. GitHub. [Versión 1ca8cf6](https://github.com/rochal/rongorongo/blob/1ca8cf6302ec799c826ac67bc422a19b9ca36eb8/README.md#17-metoros-readings).
 

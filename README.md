@@ -6,9 +6,9 @@ Estudiamos las inscripciones de Rapa Nui comparando el trazo de cada figura, los
 
 ## Artículo 1 · Qué vale el testimonio de Metoro
 
-[Leer en GitHub](articulos/metoro/ARTICULO.md) · [PDF](articulos/metoro/Metoro_M16.pdf) · [Word firmado](articulos/metoro/Metoro_M16.docx) · [Word sin firma](articulos/metoro/Metoro_M16_Anonimo.docx) · [Suplemento ZIP](articulos/metoro/Suplemento_Metoro_M16.zip) · [Facsímil de Jaussen](articulos/metoro/Jaussen_1893_CSIC.pdf) · [Verificación de archivos](articulos/metoro/SHA256SUMS_M16.txt)
+[Leer en GitHub](articulos/metoro/ARTICULO.md) · [PDF](articulos/metoro/Metoro_M22.pdf) · [Word firmado](articulos/metoro/Metoro_M22.docx) · [Word sin firma](articulos/metoro/Metoro_M22_Anonimo.docx) · [Suplemento ZIP](articulos/metoro/Suplemento_Metoro_M22.zip) · [Facsímil de Jaussen](articulos/metoro/Jaussen_1893_CSIC.pdf) · [Verificación de archivos](articulos/metoro/SHA256SUMS_M22.txt)
 
-El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. El artículo examina cuánto puede atribuirse al canto de Metoro y cuánto a las decisiones de Jaussen al anotarlo. Los [datos, programas y fuentes](articulos/metoro/README.md) permiten verificar las pruebas y sus límites.
+El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [retirar la posición interna en las dos fases](articulos/metoro/SIN_POSICION.md) reconoce 35 y 33. La [lectura directa del capítulo de Fischer](articulos/metoro/fuentes/FISCHER.md) permite distinguir una respuesta repetible de la lectura de la inscripción. Los [datos, programas y fuentes](articulos/metoro/README.md) permiten verificar las pruebas y sus límites.
 
 ## Estado de la investigación
 

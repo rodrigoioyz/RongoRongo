@@ -4,17 +4,24 @@
 
 ## Artículo 1 · Qué vale el testimonio de Metoro
 
-[Leer el artículo](articulos/metoro/ARTICULO.md) · [Datos y reproducción](articulos/metoro/README.md) · [Bitácora M01–M18](articulos/metoro/BITACORA.md)
+[Leer el artículo](articulos/metoro/ARTICULO.md) · [Datos y reproducción](articulos/metoro/README.md) · [Bitácora M01–M22](articulos/metoro/BITACORA.md)
 
 | Archivo | Contenido |
 |---|---|
-| [Artículo en PDF](articulos/metoro/Metoro_M16.pdf) | Versión M16 con 17 páginas, cuatro tablas y una figura |
-| [Word firmado](articulos/metoro/Metoro_M16.docx) | Manuscrito editable de Rodrigo Oyarzún |
-| [Word sin firma](articulos/metoro/Metoro_M16_Anonimo.docx) | Copia para evaluación anónima. El repositorio y el suplemento identifican al autor |
-| [Suplemento en ZIP](articulos/metoro/Suplemento_Metoro_M16.zip) | Datos, programas, resultados e instrucciones de reproducción de M16 |
+| [Artículo en PDF](articulos/metoro/Metoro_M22.pdf) | Versión M22 con 20 páginas, seis tablas, una figura y 28 referencias |
+| [Word firmado](articulos/metoro/Metoro_M22.docx) | Manuscrito editable de Rodrigo Oyarzún |
+| [Word sin firma](articulos/metoro/Metoro_M22_Anonimo.docx) | Copia para evaluación anónima. El repositorio y el suplemento identifican al autor |
+| [Suplemento en ZIP](articulos/metoro/Suplemento_Metoro_M22.zip) | Datos, programas, resultados e instrucciones de reproducción de M22 |
 | [Jaussen, 1893, facsímil completo](articulos/metoro/Jaussen_1893_CSIC.pdf) | 40 páginas de PDF, 32 de obra. [Biblioteca Tomás Navarro Tomás, CSIC](https://simurg.csic.es/view/2116694). [Procedencia y licencia CC BY-NC-SA 4.0](articulos/metoro/fuentes/JAUSSEN.md) |
 
-[Bibliografía comentada](articulos/metoro/BIBLIOGRAFIA.md) · [Recitado corregido](articulos/metoro/analisis/recitado_98.json) · [Contraste entre versiones](articulos/metoro/contraste/README.md) · [Cotejo de Jaussen](articulos/metoro/fuentes/JAUSSEN.md) · [Control filológico](articulos/metoro/filologia/README.md) · [Huellas SHA-256](articulos/metoro/SHA256SUMS_M16.txt)
+[Bibliografía comentada](articulos/metoro/BIBLIOGRAFIA.md) · [Recitado corregido](articulos/metoro/analisis/recitado_98.json) · [Contraste entre versiones](articulos/metoro/contraste/README.md) · [Cotejo de Jaussen](articulos/metoro/fuentes/JAUSSEN.md) · [Control filológico](articulos/metoro/filologia/README.md) · [Huellas SHA-256](articulos/metoro/SHA256SUMS_M22.txt)
+
+### Qué cambió en M19–M22
+
+- [Fischer, capítulo 9 y nota 16](articulos/metoro/fuentes/FISCHER.md). Se cotejó el pasaje de la p. 53. Sigue sin consultarse el volumen íntegro.
+- [El caso 009 y las expresiones de cantidad](articulos/metoro/filologia/README.md#el-caso-009-en-fischer). Los recuentos distinguen 009 explícito de la clasificación ampliada de Barthel.
+- [Identificación sin posiciones internas](articulos/metoro/SIN_POSICION.md). 35 y 33 aciertos con frecuencias. Al eliminar también las repeticiones quedan 30 en ambas ediciones.
+- [Entrega anterior M16](articulos/metoro/README.md#versión-anterior-m16). Se conservan los documentos y las huellas de esa versión.
 
 ## Series de investigación
 

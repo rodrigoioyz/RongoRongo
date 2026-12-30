@@ -132,3 +132,11 @@ El [control de 009](filologia/README.md#el-caso-009-en-fischer) encontró 77/93 
 ## M21 · Dos controles de sensibilidad
 
 El [modelo sin posición en ambas fases](SIN_POSICION.md) acierta en 35 y 33 líneas. Con presencia binaria acierta en 30 por edición, con una diferencia importante en Tahua. La [ampliación a 590–599](filologia/README.md#efecto-de-ampliar-la-clasificación-gráfica) sigue el criterio de Barthel, p. 162, n. 8. Los resultados de M20 permanecen en campos separados. No se volvieron a simular los vecinos ni se modificaron las cifras del análisis original.
+
+## M22 · Manuscrito y suplemento actualizados
+
+30 de diciembre de 2026. El [manuscrito](ARTICULO.md) incorpora el capítulo 9 de Fischer cotejado en vista previa, la crítica de las pp. 227–228 y la salvedad de la nota 16. Se distinguen los testimonios de Jaussen, la transmisión de las formas y la preparación del repertorio. Las secciones 5.9 y 5.10 presentan los controles de posición y clasificación. Se actualizaron los dos resúmenes y la conclusión. Se conservan los resultados de las simulaciones originales y la figura que los documenta.
+
+La [entrega M22](README.md) consta de un PDF y dos archivos Word de 20 páginas, con seis tablas, una figura y 28 referencias, más un [suplemento reproducible](Suplemento_Metoro_M22.zip). La [lista de huellas](SHA256SUMS_M22.txt) incluye el mismo facsímil de Jaussen que en M16. Los archivos públicos y el suplemento identifican al autor. La copia para arbitraje omite su nombre y la dirección del proyecto.
+
+Quedan fuera del cotejo las notas 21–24 del capítulo de Fischer, el resto del volumen salvo los pasajes indicados y la comparación directa entre autógrafos de Jaussen. Sigue siendo necesaria una revisión por el autor y por especialistas y hablantes de rapanui. El artículo no se ha enviado a una revista.

@@ -192,7 +192,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 
 | Informe | Fuentes para el cotejo |
 |---|---|
-| [Artículo 1 · Qué vale el testimonio de Metoro](../articulos/metoro/ARTICULO.md) | Jaussen (1893, pp. 14–18, 29 y 32) y Barthel (1958, pp. 169–202). Véanse la [revisión de fuentes](../articulos/metoro/BIBLIOGRAFIA.md) y el [control filológico](../articulos/metoro/filologia/README.md). |
+| [Artículo 1 · Qué vale el testimonio de Metoro](../articulos/metoro/ARTICULO.md) | Jaussen (1893, pp. 14–18, 29 y 32) y Barthel (1958, pp. 162–163 y 169–225). Véanse el [cotejo de Fischer, pp. 47–57, 227–228 y 570–573](../articulos/metoro/fuentes/FISCHER.md), la [revisión de fuentes](../articulos/metoro/BIBLIOGRAFIA.md) y el [control filológico](../articulos/metoro/filologia/README.md). |
 | [R021 · 144 y 059](../informes/Rongorongo_144_y_hau.html) | Barthel, 1958; Davletshin, 2012b; Davletshin, 2017; Spaelti, s. f.; Valério, 2024 |
 | [R022 · Conteo](../informes/Conteo_y_lectura_144.html) | Barthel, 1958; Biblioteca Nacional de Chile, s. f.; Kieviet, 2017; Spaelti, s. f.; Valério, 2024 |
 | [R023 · HPQ 3–4–2](../informes/Las_cuatro_entradas_HPQ.html) | Barthel, 1958; Davletshin, 2017; Kieviet, 2017; MoeVarua Rapa Nui, 2016; Spaelti, s. f.; Valério, 2024 |

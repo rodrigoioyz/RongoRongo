@@ -4,7 +4,7 @@ Tepano Jaussen, *L’île de Pâques. Historique, écriture et répertoire des s
 
 [Facsímil en el repositorio](../Jaussen_1893_CSIC.pdf) · [Registro permanente](https://simurg.csic.es/view/2116694) · [Descarga del CSIC](https://simurg.csic.es/download/attachment/2116694/4305229) · Biblioteca Tomás Navarro Tomás, CSIC, Simurg. La copia digital se distribuye bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). El [ejemplar archivado](../Jaussen_1893_CSIC.pdf) conserva la licencia de la biblioteca. Se cambió el nombre del archivo y se mantuvo intacto su contenido.
 
-Ejemplar consultado el 30 de diciembre de 2026, archivo 9918463350404201.pdf, 16.670.557 bytes, 40 imágenes, 32 páginas de obra. SHA-256 del archivo descargado `836089d34a1eba7d9c4131d55386ec9e26cc5b9742e710fd74680c9c732a3426`. La huella coincide con la del [listado de la entrega](../SHA256SUMS_M16.txt). Para las páginas citadas, sumar cuatro a la paginación del impreso. En las tablas ilustradas hay que leer la imagen por columnas. El texto reconocido automáticamente puede mezclar entradas contiguas.
+Ejemplar consultado el 30 de diciembre de 2026, archivo 9918463350404201.pdf, 16.670.557 bytes, 40 imágenes, 32 páginas de obra. SHA-256 del archivo descargado `836089d34a1eba7d9c4131d55386ec9e26cc5b9742e710fd74680c9c732a3426`. La huella coincide con la del [listado de M22](../SHA256SUMS_M22.txt) y con el [de M16](../SHA256SUMS_M16.txt). Para las páginas citadas, sumar cuatro a la paginación del impreso. En las tablas ilustradas hay que leer la imagen por columnas. El texto reconocido automáticamente puede mezclar entradas contiguas.
 
 ## Del canto a la página
 
