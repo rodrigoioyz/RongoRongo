@@ -1,0 +1,967 @@
+id	tipo	tema_o_localizador	rutas_inventariadas	n_fuentes	referencias_sin_ruta
+V1	inventario	La pregunta original sobre Tangata Manu		1	Rongorongo_Tangata_Manu_v01.json
+V2	inventario	La pregunta original sobre Tangata Manu		1	Rongorongo_Tangata_Manu_v02.json
+V3	inventario	Lecturas de nombres y del signo 205		1	Rongorongo_Tangata_Manu_v03.json
+V4	inventario	Lecturas de nombres y del signo 205		1	Rongorongo_Tangata_Manu_v04.json
+V5	inventario	Lecturas de nombres y del signo 205		1	Rongorongo_Tangata_Manu_v05.json
+V6	inventario	Metoro y las alternativas a 205		1	Rongorongo_Tangata_Manu_v06.json
+V7	inventario	Metoro y las alternativas a 205		1	Rongorongo_Tangata_Manu_v07.json
+V8	inventario	Metoro y las alternativas a 205		1	Rongorongo_Tangata_Manu_v08.json
+V9	inventario	Metoro y las alternativas a 205		1	Rongorongo_Tangata_Manu_v09.json
+V10	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v10.json
+V11	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v11.json
+V12	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v12.json
+V13	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v13.json
+V14	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v14.json
+V15	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v15.json
+V16	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v16.json
+V17	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v17.json
+V18	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v18.json
+V19	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v19.json
+V20	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v20.json
+V21	inventario	Ganadores, ariki, luna y parentesco		1	Rongorongo_Tangata_Manu_v21.json
+V22	inventario	Corpus comparativo y genealogías		2	Rongorongo_Tangata_Manu_v22.json | Rongorongo_lab_v22.js
+V23	inventario	Corpus comparativo y genealogías		6	Rongorongo_Tangata_Manu_v23.json | Rongorongo_lab_v23.js | Rongorongo_rapanui_counts_v23.json | Rongorongo_horley_map_v23.json | Rongorongo_lab_v23_results.json | Rongorongo_lab_v23_horley_results.json
+V24	inventario	Corpus comparativo y genealogías		5	Rongorongo_Tangata_Manu_v24.json | Rongorongo_lab_v24.js | Rongorongo_anchors_v24.js | Rongorongo_corpus_v24.txt | Rongorongo_lab_v24_results.json
+V25	inventario	Corpus comparativo y genealogías		4	Rongorongo_Tangata_Manu_v25.json | Rongorongo_genealogias_v25.json | Rongorongo_lab_v25.js | Rongorongo_lab_v25_results.json
+V26	inventario	Segmentación, conteo y gramática visual		3	Rongorongo_lab_v26_blind_results.json | Rongorongo_lab_v26_blind.js | Rongorongo_lab_v26_cycles.js
+V27	inventario	Segmentación, conteo y gramática visual		1	Rongorongo_lab_v27.zip
+V28	inventario	Segmentación, conteo y gramática visual		3	Rongorongo_lab_v28.zip | Rongorongo_v28_atlas.png | v28_focus.png
+V29	inventario	Segmentación, conteo y gramática visual		1	Rongorongo_lab_v29.zip
+V30	inventario	Segmentación, conteo y gramática visual		1	Rongorongo_lab_v30.zip
+V31	inventario	Segmentación, conteo y gramática visual		1	Rongorongo_lab_v31.zip
+V32	inventario	Segmentación, conteo y gramática visual		2	Rongorongo_lab_v32.zip | Rongorongo_v32_diccionario_estructural.tsv
+V33	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v33.zip
+V34	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v34.zip
+V35	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v35.zip
+V36	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v36.zip
+V37	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v37.zip
+V38	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v38.zip
+V39	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v39.zip
+V40	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v40.zip
+V41	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v41.zip
+V42	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v42.zip
+V43	inventario	Variantes, posiciones, calendario y alternancias		1	Rongorongo_lab_v43.zip
+V44	inventario	Frecuencia, segmentación y nombres propios		1	Rongorongo_engine_v44.zip
+V45	inventario	Frecuencia, segmentación y nombres propios		1	Rongorongo_engine_v45.zip
+V46	inventario	Papa Mahina y las series de noches		1	Rongorongo_engine_v46.zip
+V47	inventario	Cantos de Thomson y clave de diez glifos		1	Rongorongo_engine_v47.zip
+V48	inventario	Cantos de Thomson y clave de diez glifos		1	Rongorongo_engine_v48.zip
+V49	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v49.zip
+V50	inventario	Ligaduras, espaciado, separadores y objetos cortos		2	Rongorongo_engine_v50.zip | Rongorongo_v50_atlas.png
+V51	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v51.zip
+V52	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v52_README.md
+V53	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v53.zip
+V54	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v54_README.md
+V55	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v55.zip
+V56	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v56.zip
+V57	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v57.zip
+V58	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v58.zip
+V59	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v59.zip
+V60	inventario	Ligaduras, espaciado, separadores y objetos cortos		1	Rongorongo_engine_v60.zip
+V61	inventario	Recalibración y concordancia entre índices		0	
+V62	inventario	Recalibración y concordancia entre índices		1	Rongorongo_v62.zip
+V63	inventario	Recalibración y concordancia entre índices		1	Rongorongo_v63.zip
+V64	inventario	Recalibración y concordancia entre índices		1	Rongorongo_v64.zip
+V65	inventario	Recalibración y concordancia entre índices		1	Rongorongo_v65.zip
+V66	inventario	Bastón, Honolulu, 076 y fórmulas de autoridad		1	Rongorongo_v66.zip
+V67	inventario	Bastón, Honolulu, 076 y fórmulas de autoridad		1	Rongorongo_v67.zip
+V68	inventario	Bastón, Honolulu, 076 y fórmulas de autoridad		1	Rongorongo_v68.zip
+V69	inventario	Bastón, Honolulu, 076 y fórmulas de autoridad		1	Rongorongo_v69.zip
+V70	inventario	Bastón, Honolulu, 076 y fórmulas de autoridad		1	Rongorongo_v70.zip
+V71	inventario	Bastón, Honolulu, 076 y fórmulas de autoridad		1	Rongorongo_v71.zip
+V72	inventario	Bastón, Honolulu, 076 y fórmulas de autoridad		1	Rongorongo_v72.zip
+V73	inventario	Bastón, Honolulu, 076 y fórmulas de autoridad		1	Rongorongo_v73.zip
+V74	inventario	Calibración con una escritura conocida		1	Rongorongo_v74.zip
+V75	inventario	Calibración con una escritura conocida		1	Rongorongo_v75.zip
+V76	inventario	Marama, predicción histórica y pares de sustitución		1	Rongorongo_v76.zip
+V77	inventario	Marama, predicción histórica y pares de sustitución		1	Rongorongo_v77.zip
+V78	inventario	Marama, predicción histórica y pares de sustitución		1	Rongorongo_v78.zip
+V79	inventario	Modelos generativos y fuentes manuscritas		1	Rongorongo_v79.zip
+V80	inventario	Modelos generativos y fuentes manuscritas		1	Rongorongo_v80.zip
+V81	inventario	Modelos generativos y fuentes manuscritas		1	Rongorongo_v81.zip
+V82	inventario	Modelos generativos y fuentes manuscritas		1	Rongorongo_v82.zip
+V83	inventario	Dirección de lectura y vocabulario		1	Rongorongo_v83.zip
+V84	inventario	Dirección de lectura y vocabulario		1	Rongorongo_v84.zip
+V85	inventario	Dirección de lectura y vocabulario		1	Rongorongo_v85.zip
+V86	inventario	Lectura frente a descripción y roles gramaticales		1	Rongorongo_v86.zip
+V87	inventario	Lectura frente a descripción y roles gramaticales		1	Rongorongo_v87.zip
+V88	inventario	Dirección de las uniones y posición		1	Rongorongo_v88.zip
+V89	inventario	Dirección de las uniones y posición		1	Rongorongo_v89.zip
+V90	inventario	Dirección de las uniones y posición		1	Rongorongo_v90.zip
+R001	inventario	Qué aportaron las 90 versiones		3	Auditoria_Rongorongo_V1-V90.md | Auditoria_Rongorongo_V1-V90.zip | Rongorongo_metaanalisis.md
+R002	inventario	Correcciones de escribas, Tomenika y duplicación		3	Rongorongo_evidencia_independiente.zip | Rongorongo_prueba_correcciones.zip | Rongorongo_duplicacion.zip
+R003	inventario	760 y moko fuera de Mamari		2	Rongorongo_Moko.md | rongorongo_83.js
+R004	inventario	Elegir una recitación entre alternativas		2	Rongorongo_transferencia.md | rongorongo_transferencia.js
+R005	inventario	Predecir siete segmentos sin alternativas		1	Rongorongo_transferencia.md
+R006	inventario	Noches lunares y signos 040 y 074		2	Mamari_contrastes.md | mamari_contrastes.js
+R007	inventario	Límites entre componentes		3	Revision_006.md | corpus_006_corregido.jsonl | motor_006.js
+R008	inventario	Variación de 006 en tres copias		2	HPQ_informe.html | HPQ_006.js
+R009	inventario	¿Se puede restituir 009?		2	Contraste_Ia14.html | Contraste_Ia14.js
+R010	inventario	Una predicción de 076 en el Bastón		2	Baston_I6.html | Baston_I6.js
+R011	inventario	Orden de los dos grupos posteriores a 076		2	Orden_076.html | Orden_076.js
+R012	inventario	El pectoral L y los bloques del Bastón		2	Pectorales_076.html | Pectorales_076.js
+R013	inventario	053.076 seguido de 020.010		2	Enlace_076.html | Enlace_076.js
+R014	inventario	Predicción de marcas sin observarlas		2	Fase_Rongorongo.html | Fase_Rongorongo.js
+R015	inventario	Los 92 intervalos del Bastón		2	Intervalos_092.html | Intervalos_092.js
+R016	inventario	021t frente a 021e en H/P/Q		2	Variantes_021.html | Variantes_021.js
+R017	inventario	Pasajes Qv6, Qv7 y Hr6		2	Pasajes_HPQ.html | Pasajes_HPQ.js
+R018	inventario	Extremo dañado de Q		2	Cierre_Qv9.html | Cierre_Qv9.js
+R019	inventario	Dos marcos y cuatro posiciones interiores		2	Serie_144.html | Serie_144.js
+R020	inventario	Orden de los cuatro pasajes		2	Cuatro_entradas_144.html | Cuatro_entradas_144.js
+R021	inventario	La pista de haú	informes/Rongorongo_144_y_hau.html | experimentos/Contraste_144_059.js	2	
+R022	inventario	Dos y tres repeticiones en Mamari	informes/Conteo_y_lectura_144.html | experimentos/Prueba_144_Tahua.js	2	
+R023	inventario	Una serie dentro de la tercera entrada	informes/Las_cuatro_entradas_HPQ.html | experimentos/Prueba_HPQ_342.js	2	
+R024	inventario	Figura entre dos animales iguales	informes/Rongorongo_209.html | experimentos/Prueba_209.js	2	
+R025	inventario	208, 209, 308, 309 y 349	informes/Anatomia_Rongorongo.html | experimentos/Prueba_anatomia.js	2	
+R026	inventario	209.209 frente a cadenas de 200	informes/Composicion_rongorongo.html | experimentos/Prueba_composicion.js	2	
+R027	inventario	Ca13 y los tres objetos	informes/Tres_Tuhuga.html | experimentos/Prueba_Tuhuga.js	2	
+R028	inventario	Marcas interiores de Mamari	informes/Circulos_Mamari.html | experimentos/Prueba_circulos.js	2	
+R029	inventario	¿El vecino permite distinguir montaña y pulpo?	informes/Vecinos_047_048.html | experimentos/Prueba_vecinos.js	2	
+R030	inventario	Dos series de seis grupos	informes/Seis_grupos_Aa7.html | experimentos/Prueba_seis_grupos.js	2	
+R031	inventario	El componente integrado en 009a	informes/Funcion_005.html | experimentos/Funcion_005.js	2	
+R032	inventario	Fórmula de apertura o cierre en Aa7	informes/Formula_080.html | experimentos/Formula_080.js	2	
+R033	inventario	Hipótesis ko y serie X–076–200–X	informes/Particula_076.html | experimentos/Particula_076.js	2	
+R034	inventario	Palabras, partículas y recitación	informes/Gramatica_rongorongo.html | experimentos/Gramatica_rongorongo.js	2	
+R035	inventario	Predicciones con 009 y 591	informes/Diccionario_HPQ.html | experimentos/Diccionario_HPQ.js	2	
+R036	inventario	Nuku en las series de Tahua	informes/Funcion_093.html | experimentos/Prueba_093.js	2	
+R037	inventario	Recuentos de maro y kihikihi	informes/Funcion_003.html | experimentos/Prueba_003.js	2	
+R038	inventario	Kiore y henua en dos órdenes	informes/Formula_380.html | experimentos/Prueba_380.js	2	
+R039	inventario	Variante 022f y tapamea	informes/Funcion_022.html | experimentos/Prueba_022.js	2	
+R040	inventario	Ariki frente a la hipótesis de tapairu	informes/Paralelos_522.html | experimentos/Prueba_522.js	2	
+R041	inventario	Pez o alimento en medio de una expresión	informes/Ariki_700.html | experimentos/Prueba_700.js	2	
+R042	inventario	Cambio entre 600 y 400	informes/Aves_G_K.html | experimentos/Prueba_400.js	2	
+R043	inventario	¿Unir signos obliga a pronunciar mau?	informes/Mau_y_Rei.html | experimentos/Prueba_mau.js	2	
+R044	inventario	Qué cambia con el acompañante de 007	informes/Rei_y_sus_acompanantes.html | experimentos/Rei_007.js	2	
+R045	inventario	Prueba fuera de Bv11	informes/Viento_lluvia_y_oleaje.html | experimentos/Viento_lluvia.js	2	
+R046	inventario	Er5, Hv6 y Pv8 tras tres grupos con 053	informes/Viento_lluvia_y_oleaje.html | experimentos/Viento_lluvia.js	3	Rongorongo_transferencia.md
+R047	inventario	¿Cuántos estribillos se prevén en Ca7?	mamari/protocolo.md	1	
+R048	inventario	¿Se mantiene rima en su puesto?	mamari/resultado.md | mamari/contraste.js | mamari/resultado.json	3	
+R049	inventario	¿Predice el par oral los extremos 670 y 711?	mamari/tahua.md | mamari/tahua.js | mamari/tahua.json	3	
+R050	inventario	¿Distingue moe el estribillo de Mamari?	mamari/orden.md | mamari/orden.js | mamari/orden.json	3	
+R051	inventario	¿Qué comunica la línea completa?	mamari/README.md | mamari/cotejo.js	2	
+R052	inventario	¿Se distingue 670 de 390, 041 y 378?	mamari/moe.md | mamari/moe.js | mamari/moe.json	3	
+R053	inventario	¿Persiste la asociación sin duplicar palabras?	mamari/pares.md | mamari/pares.js | mamari/pares.json	3	
+R054	inventario	¿Qué palabra distingue cada signo?	mamari/especificidad.md | mamari/especificidad.js | mamari/especificidad.json	3	
+R055	inventario	¿Corresponde el hueco a rima?	mamari/rima.md | mamari/rima.js | mamari/rima.json	3	
+R056	inventario	¿Requiere 008 y 711 como vecinos?	mamari/protocolo078.md	1	
+R057	inventario	¿Es un enlace obligatorio?	mamari/vecinos078.md | mamari/vecinos078.js | mamari/vecinos078.json	3	
+R058	inventario	¿Qué cambia al comparar los dibujos?	mamari/calcos078.md	1	
+R059	inventario	¿Se conserva la alternancia fuera de A?	mamari/alternancia.md | mamari/alternancia.js | mamari/alternancia.json	3	
+R060	inventario	¿Dónde cambia la orientación al incluir el cierre del canto?	mamari/canto.md | mamari/canto.js | mamari/canto.json	3	
+R061	inventario	¿Qué equivalencias se pueden ensayar fuera del calendario?	mamari/protocoloBE.md	1	
+R062	inventario	¿Basta renumerar el apéndice de las figuras sentadas?	mamari/cotejoBE.md	1	
+R063	inventario	¿Se repite una misma sustitución con bases diferentes?	mamari/moldes.md | mamari/moldes.js | mamari/moldes.json	3	
+R064	inventario	¿Se mantienen los cuatro vecinos de Q en H?	mamari/contexto592.md | mamari/contexto592.js | mamari/contexto592.json	3	
+R065	inventario	¿Dos testimonios iguales permiten completar el tercero?	mamari/restitucion.md | mamari/restitucion.js | mamari/restitucion.json	3	
+R066	inventario	¿Permite la figura anticipar el tipo de curva?	mamari/final300.md | mamari/final300.js | mamari/final300.json	3	
+R067	inventario	¿Se distinguen las dos configuraciones dentro de una misma tablilla?	mamari/fotoB.md	1	
+R068	inventario	¿Cambian 209, 309 y 349 con los mismos cuatro vecinos?	mamari/protocoloFiguras.md	1	
+R069	inventario	¿Qué centro alterna con la terna original?	mamari/figuras.md | mamari/figuras.js | mamari/figuras.json	3	
+R070	inventario	¿Cuánto texto comparten Hv7 y Pv8?	mamari/paralelo464.md | mamari/paralelo464.js | mamari/paralelo464.json	3	
+R071	inventario	¿Se ven dos perfiles en las seis posiciones?	mamari/variantes309.md	1	
+R072	inventario	¿Se repite el marco fuera del trío?	mamari/marco180.md | mamari/marco180.js | mamari/marco180.json	3	
+R073	inventario	¿Qué pareja reaparece en dos marcos estrictos?	mamari/rangoHP.md | mamari/rangoHP.js | mamari/rangoHP.json	3	
+R074	inventario	¿Basta conocer la tablilla para elegir el signo?	mamari/cambio084.md | mamari/cambio084.js | mamari/cambio084.json	3	
+R075	inventario	¿Qué distingue las correspondencias con P?	mamari/sufijo084.md | mamari/sufijo084.js | mamari/sufijo084.json	3	
+R076	inventario	¿Comparten 056 y 084 una evocación oral?	mamari/voz084.md | mamari/voz084.js | mamari/voz084.json	3	
+R077	inventario	¿Coinciden las dos ediciones en el mismo segmento?	mamari/posicion084.md | mamari/posicion084.js | mamari/posicion084.json	3	
+R078	inventario	¿Qué figura precede a la serie triple?	mamari/protocolo607.md	1	
+R079	inventario	¿Conserva Q el par de H y P?	mamari/serie607.md | mamari/serie607.js | mamari/serie607.json	3	
+R080	inventario	¿Conserva 307 el extremo doblado?	mamari/dibujos607.md	1	
+R081	inventario	¿Qué sigue a 062.006 fuera del trío?	mamari/unidad062.md | mamari/unidad062.js | mamari/unidad062.json	3	
+R082	inventario	¿Se puede completar el noveno puesto?	mamari/periodo3.md | mamari/periodo3.js | mamari/periodo3.json	3	
+R083	inventario	¿Se transfiere manu a 307 y 407?	mamari/voz407.md | mamari/voz407.js | mamari/voz407.json	3	
+R084	inventario	¿Dónde se intercala kua tu?	mamari/alternanciaCb4.md | mamari/alternanciaCb4.js | mamari/alternanciaCb4.json	3	
+R085	inventario	¿Se mantiene kua tu en otras líneas?	mamari/kuaTu.md | mamari/kuaTu.js | mamari/kuaTu.json	3	
+R086	inventario	¿Cuál de tres segmentaciones agota el intervalo?	mamari/contrasteCb2.md | mamari/contrasteCb2.js | mamari/contrasteCb2.json	3	
+R087	inventario	¿Dónde se concentra la palabra fuera de C?	mamari/toga064.md | mamari/toga064.js | mamari/toga064.json	3	
+R088	inventario	¿Qué pasa al excluir Aruku-Kurenga?	mamari/prediceToga.md | mamari/prediceToga.js | mamari/prediceToga.json	3	
+R089	inventario	¿Qué control permite atribuir una palabra a un componente?	mamari/protocolo004.md	1	
+R090	inventario	¿Se conserva 064 al perderse 004?	mamari/marcos004.md | mamari/marcos004.js | mamari/marcos004.json	3	
+R091	inventario	¿Se distribuyen tuu y toga entre los dos signos?	mamari/solos004.md | mamari/solos004.js | mamari/solos004.json	3	
+R092	inventario	¿Qué cambia entre dos puestos flanqueados por 063?	mamari/anclasBr6.md | mamari/anclasBr6.js | mamari/anclasBr6.json	3	
+R093	inventario	¿Cómo cambia la proximidad con el compañero de 004?	mamari/controles004.md | mamari/controles004.js | mamari/controles004.json	3	
+R094	inventario	¿Qué se ve en los dos extremos de la serie de H y P?	mamari/simetria004.md | mamari/simetria004.js | mamari/simetria004.json	3	
+R095	inventario	¿Se mantiene tuu junto a toga en las distintas tablillas?	mamari/sentidosToga.md | mamari/sentidosToga.js | mamari/sentidosToga.json	3	
+R096	inventario	¿Una misma recitación exige el par?	mamari/inversaToga.md | mamari/inversaToga.js | mamari/inversaToga.json	3	
+R097	inventario	¿Se pueden separar los segmentos 28 y 29?	mamari/vecinosAa8.md | mamari/vecinosAa8.js | mamari/vecinosAa8.json	3	
+R098	inventario	¿Qué sigue a la secuencia de cinco componentes?	mamari/serie059.md | mamari/serie059.js | mamari/serie059.json	3	
+R099	inventario	¿Qué ocurre al ocultar ihe y toga?	mamari/orden059.md | mamari/orden059.js | mamari/orden059.json	3	
+R100	inventario	¿Se generaliza la propuesta de Ev6?	mamari/doble004.md | mamari/doble004.js | mamari/doble004.json	3	
+R101	inventario	¿Qué falta comprobar tras R099?	mamari/planFormula059.md	1	
+R102	inventario	¿Existe una séptima copia cercana?	mamari/variantesFormula.md | mamari/variantesFormula.js | mamari/variantesFormula.json	3	
+R103	inventario	¿Cuánto se prolonga el acuerdo?	mamari/limitesFormula.md | mamari/limitesFormula.js | mamari/limitesFormula.json	3	
+R104	inventario	¿Se sostiene la restitución 077 en R?	mamari/antes034.md | mamari/antes034.js | mamari/antes034.json	3	
+R105	inventario	¿Qué expresiones se recuperan al retirar las referencias?	mamari/lexicoFormula.md | mamari/lexicoFormula.js | mamari/lexicoFormula.json	3	
+R106	inventario	¿Qué posición y sentido se recuperan en cada línea?	mamari/posicionFormula.md | mamari/posicionFormula.js | mamari/posicionFormula.json	3	
+R107	inventario	¿Se recuperan ambos lugares sin elegir renglón?	mamari/busquedaFormula.md | mamari/busquedaFormula.js | mamari/busquedaFormula.json	3	
+R108	inventario	¿Se localiza la inscripción desde cada recitado?	mamari/retornoFormula.md | mamari/retornoFormula.js | mamari/retornoFormula.json	3	
+R109	inventario	¿Qué posición ocupa la variante de K en conjunto?	mamari/conjuntoFormula.md | mamari/conjuntoFormula.js | mamari/conjuntoFormula.json	3	
+R110	inventario	¿Qué se puede proponer para G, K, H y R?	mamari/cuatroTablillas.md	1	
+R111	inventario	¿Predice hagai la proximidad de 522 y 700?	mamari/verboFormula.md | mamari/verboFormula.js | mamari/verboFormula.json	3	
+R112	inventario	¿Cómo separar la mención de un ave de la de volar?	mamari/planVuelo.md	1	
+R113	inventario	¿Cambia la frecuencia entre 600 simple y compuesto?	mamari/avesVuelo.md | mamari/avesVuelo.js | mamari/avesVuelo.json	3	
+R114	inventario	¿Se mantiene una ventaja de 600?	mamari/paresVuelo.md | mamari/paresVuelo.js | mamari/paresVuelo.json	3	
+R115	inventario	¿Basta el comienzo 059f 600?	mamari/marcoBr2.md | mamari/marcoBr2.js | mamari/marcoBr2.json	3	
+R116	inventario	¿Se anticipa rere en una pieza retirada?	mamari/transferirVuelo.md | mamari/transferirVuelo.js | mamari/transferirVuelo.json	3	
+R117	inventario	¿Qué cambia si no se exige manu?	mamari/signosVuelo.md | mamari/signosVuelo.js | mamari/signosVuelo.json	3	
+R118	inventario	¿Se ubica la frase sin usar los índices del ave y del vuelo?	mamari/anclasBv10.md | mamari/anclasBv10.js | mamari/anclasBv10.json	3	
+R119	inventario	¿Qué hay entre dos inoino?	mamari/contrasteVuelo.md | mamari/contrasteVuelo.js | mamari/contrasteVuelo.json	3	
+R120	inventario	¿Predice el grupo central por sí solo?	mamari/repeticionVuelo.md | mamari/repeticionVuelo.js | mamari/repeticionVuelo.json	3	
+R121	inventario	¿Acompaña rere a las figuras 527 y 737?	mamari/alasVuelo.md | mamari/alasVuelo.js | mamari/alasVuelo.json	3	
+R122	inventario	¿Obliga 600 a decir rere en alguna parte de la línea?	mamari/lineasVuelo.md | mamari/lineasVuelo.js | mamari/lineasVuelo.json	3	
+R123	inventario	¿Qué añadir a las cuatro reconstrucciones sin voz?	mamari/vuelo600.md	1	
+R124	inventario	¿La altura de las alas distingue las menciones de vuelo?	mamari/planAlas.md	1	
+R125	inventario	¿Alternan los extremos del ave como alterna rere?	mamari/fotoBr2.md | mamari/extraerBr2.ps1 | mamari/Br2-G8.png | mamari/Br2-G12.png | mamari/Br2-G17.png | mamari/Br2-G21.png	6	
+R126	inventario	¿Se conserva la silueta en una línea sin rere?	mamari/fotoTahua.md | mamari/extraerTahua.ps1 | mamari/Tahua-Ab1.png | mamari/Tahua-Ab4.png	4	
+R127	inventario	¿Por qué no entró Aa8 en R121?	mamari/variantesAla.md | mamari/variantesAla.js | mamari/variantesAla.json	3	
+R128	inventario	¿Son siete posiciones en ambos registros?	mamari/marcoRei.md | mamari/marcoRei.js | mamari/marcoRei.json	3	
+R129	inventario	¿Dónde cae W45 sin usar toki ni rere?	mamari/interiorAa8.md | mamari/interiorAa8.js | mamari/interiorAa8.json	3	
+R130	inventario	¿Qué posiciones resisten el cambio de puntuación?	mamari/controlRei.md | mamari/controlRei.js | mamari/controlRei.json	3	
+R131	inventario	¿Se puede separar 734 o 737 de la acción?	mamari/partesAa8.md | mamari/partesAa8.js | mamari/partesAa8.json	3	
+R132	inventario	¿Depende henua de otros signos cercanos?	mamari/henua011.md | mamari/henua011.js | mamari/henua011.json	3	
+R133	inventario	¿Qué término queda primero en B y C?	mamari/fueraTahua.md | mamari/fueraTahua.js | mamari/fueraTahua.json	3	
+R134	inventario	¿Qué expresiones sostienen el indicio?	mamari/limite011.md | mamari/limite011.js | mamari/limite011.json	3	
+R135	inventario	¿Puede atribuirse toda la frase a 011?	mamari/kiTeHenua.md | mamari/kiTeHenua.js | mamari/kiTeHenua.json	3	
+R136	inventario	¿Qué contaría como sustitución?	mamari/plan011050.md	1	
+R137	inventario	¿Comparten cuatro vecinos?	mamari/marcos011050.md | mamari/marcos011050.js | mamari/marcos011050.json	3	
+R138	inventario	¿Qué signo acierta más por aparición?	mamari/tasas011050.md | mamari/tasas011050.js | mamari/tasas011050.json	3	
+R139	inventario	¿Domina la serie de Aa2?	mamari/paresTahua.md | mamari/paresTahua.js | mamari/paresTahua.json	3	
+R140	inventario	¿Dónde se oye henua al tomar el vecino derecho como referencia?	mamari/tres380.md | mamari/tres380.js | mamari/tres380.json	3	
+R141	inventario	¿Persiste la diferencia sin los filtros?	mamari/contraste050.md | mamari/contraste050.js | mamari/contraste050.json	3	
+R142	inventario	¿El compuesto anticipa maro?	mamari/maro050.md | mamari/maro050.js | mamari/maro050.json	3	
+R143	inventario	¿Qué sigue a manu?	mamari/pareja040050.md | mamari/pareja040050.js | mamari/pareja040050.json	3	
+R144	inventario	¿Se conserva manu rere al alternar 004.600 y 004.400?	mamari/ave040050.md | mamari/ave040050.js | mamari/ave040050.json	3	
+R145	inventario	¿Son idénticos los dos 050 aislados?	mamari/variantes050C.md | mamari/variantes050C.js | mamari/variantes050C.json	3	
+R146	inventario	¿Se conserva la diferencia sin usar dos veces una mención?	mamari/formasAC.md | mamari/formasAC.js | mamari/formasAC.json	3	
+R147	inventario	¿Cómo distinguir trazos e interpretación?	mamari/planCb.md	1	
+R148	inventario	¿Qué archivo se conserva?	mamari/fuenteCb.md | mamari/Rongorongo_C-b_Mamari.jpg	2	
+R149	inventario	¿Se distinguen las uniones?	mamari/fotoCb.md | mamari/extraerCb.ps1 | mamari/Cb10.png | mamari/Cb10-detalle.png | mamari/Cb12.png | mamari/Cb12-detalle.png	6	
+R150	inventario	¿Cambia realmente la posición de las marcas?	mamari/relieveCb.md	1	
+R151	inventario	¿Qué cambia en la voz?	mamari/lineasCb.md | mamari/lineasCb.js | mamari/lineasCb.json	3	
+R152	inventario	¿Existe una tercera combinación?	mamari/cruceCb.md | mamari/cruceCb.js | mamari/cruceCb.json	3	
+R153	inventario	¿Se predicen ambas palabras?	mamari/ordenCb.md | mamari/ordenCb.js | mamari/ordenCb.json	3	
+R154	inventario	¿Se puede recuperar el final de Nb5?	mamari/vienaNb5.md | mamari/Rongorongo_N-b_Small_Vienna.png | mamari/Rongorongo_N-b_Small_Vienna.jpg	3	
+R155	inventario	¿Se conserva el orden de cuatro componentes?	mamari/bloqueCa8.md | mamari/bloqueCa8.js | mamari/bloqueCa8.json	3	
+R156	inventario	¿Qué precede a manu rere?	mamari/inicioAve.md | mamari/inicioAve.js | mamari/inicioAve.json	3	
+R157	inventario	¿Se recuperan juntas las asociaciones de R054?	docs/METAANALISIS.md | docs/cobertura.js | docs/cobertura.json | mamari/especificidad.json	4	
+R158	inventario	¿Qué conserva cada edición en Ca7, Gv4 y Hv11?	docs/contrasteHua.md | docs/cobertura.js | docs/cobertura.json	3	
+R159	inventario	¿Se repite la misma forma en Ca7, Gv4 y Hv11?	mamari/tresHua.md | mamari/extraerHua.ps1 | mamari/Rongorongo_C-a_Mamari.jpg | mamari/Rongorongo_G-v_Small_Santiago.jpg | mamari/Rongorongo_H-v_Great_Santiago_unretouched.jpg | mamari/Ca7-074.png | mamari/Gv4-074.png | mamari/Hv11-074.png	8	
+R160	inventario	¿Qué pierde una búsqueda lineal de 074 con 040?	mamari/tresHua.md | mamari/controlesHua.js | mamari/controlesHua.json	3	
+R161	inventario	¿Predice el entorno de 315, 375 y 378 la orientación?	mamari/tresHua.md | mamari/controlesHua.js | mamari/controlesHua.json	3	
+R162	inventario	¿Puede cambiar 040 por 041 si coinciden los vecinos?	mamari/tresHua.md | mamari/controlesHua.js | mamari/controlesHua.json	3	
+R163	inventario	¿Se recupera Hua ocultando una entrada entre Maharu y Atua?	mamari/nocheHua.md | mamari/journal.pone.0353287.s002.csv | mamari/controlesHua.js | mamari/controlesHua.json	4	
+R164	inventario	¿Permiten los calendarios resolver la longitud y el orden de G14–15?	mamari/nocheHua.md | mamari/journal.pone.0353287.s002.csv | mamari/controlesHua.js | mamari/controlesHua.json	4	
+R165	inventario	¿Se une 059f al creciente siguiente?	mamari/relieve059.md | mamari/extraer059.ps1 | mamari/Rongorongo_C-a_Mamari.jpg | mamari/Ca7-059.png	4	
+R166	inventario	¿En qué otra pieza aparece el mismo orden?	mamari/relieve059.md | mamari/contrastes059.js | mamari/contrastes059.json | mamari/Rongorongo_A-b_Tahua_right.jpg | mamari/Ab2-144.png	5	
+R167	inventario	¿Se repite una forma de hau seguida de marama?	mamari/relieve059.md | mamari/contrastes059.js | mamari/contrastes059.json	3	
+R168	inventario	¿Acompañan atua o hatu a 059 fuera de Ca6–Ca9?	mamari/relieve059.md | mamari/contrastes059.js | mamari/contrastes059.json	3	
+R169	inventario	¿Aparecen dos señales orales junto a 008.451?	mamari/relieve059.md | mamari/contrastes059.js | mamari/contrastes059.json | mamari/planAa1_059.md	4	
+R170	inventario	¿Qué figura queda más cerca de huri y hatu?	mamari/huri002.md | mamari/contrastes059.js | mamari/contrastes059.json	3	
+R171	inventario	¿Se repite el centro de Br8?	mamari/huri002.md | mamari/contrastes059.js | mamari/contrastes059.json	3	
+R172	inventario	¿Se mantiene la asociación de 002, 001 y 020 con huri, henua y mata?	mamari/huri002.md | mamari/contrastes059.js | mamari/contrastes059.json | mamari/planCentros.md	4	
+R173	inventario	¿Puede una parte del pasaje localizar la otra?	mamari/huri002.md | mamari/contrastes059.js | mamari/contrastes059.json	3	
+R174	inventario	¿Por qué el índice de Barthel cuenta cuatro?	mamari/figuras290.md | mamari/huri002.md	2	
+R175	inventario	¿Se ve un signo más al final de Ca14?	mamari/figuras290.md | mamari/extraer290.ps1 | mamari/Rongorongo_C-a_Mamari.jpg | mamari/Ca14-borde.png | mamari/Ca1-canto.png | mamari/Rongorongo_A-b_Tahua_left.jpg | mamari/Ab6-detalle.png	7	
+R176	inventario	¿Se recuperan los cuatro 290 dejando sin puntuar los dos últimos grupos?	mamari/figuras290.md | mamari/plan290.md | mamari/figuras290.js | mamari/figuras290.json	4	
+R177	inventario	¿Qué ocurre sin Ca14, Ca1 ni Ab6?	mamari/figuras290.md | mamari/plan290.md | mamari/figuras290.js | mamari/figuras290.json	4	
+R178	inventario	¿Puede leerse 290 como ariki o tagata?	mamari/figuras290.md | mamari/plan290.md | mamari/figuras290.js | mamari/figuras290.json	4	
+R179	inventario	¿Los vecinos identifican la primera mención de honu?	mamari/figuras290.md | mamari/figuras290.js | mamari/figuras290.json	3	
+R180	inventario	¿Cuál de los dos grupos precede a la mención de ragi?	mamari/figuras290.md | mamari/figuras290.js | mamari/figuras290.json	3	
+R181	inventario	¿Qué respaldo tiene la denominación manu kake rua?	mamari/ave683.md | mamari/figuras290.js | mamari/figuras290.json | mamari/Ca14-borde.png	4	
+R182	inventario	¿Sirve nuku para leer W23?	mamari/ave683.md | mamari/figuras290.js | mamari/figuras290.json | mamari/huri002.md	4	
+R183	inventario	¿Qué puso Barthel sobre 683?	mamari/paraleloHv8.md | mamari/planHv8.md | mamari/extraerHv8.ps1 | mamari/Rongorongo_H-v_Great_Santiago_unretouched.jpg | mamari/Rongorongo_P-v_Great_St_Petersburg.jpg | mamari/Hv8-franja.png | mamari/Pv9-10-franja.png	7	
+R184	inventario	¿Se localiza el pasaje sin la figura central?	mamari/paraleloHv8.md | mamari/planHv8.md | mamari/paraleloHv8.js | mamari/paraleloHv8.json	4	
+R185	inventario	¿Obliga la secuencia a emparejar 683 y 599?	mamari/paraleloHv8.md | mamari/paraleloHv8.js | mamari/paraleloHv8.json	3	
+R186	inventario	¿Qué cambio de edición desplaza el centro?	mamari/paraleloHv8.md | mamari/paraleloHv8.js | mamari/paraleloHv8.json	3	
+R187	inventario	¿Qué signo aparece en su lugar en Hv7?	mamari/paraleloHv8.md | mamari/paraleloHv8.js | mamari/paraleloHv8.json	3	
+R188	inventario	¿Qué precede a la repetición en Aa5 y Ab7?	mamari/nukuRagi.md | mamari/paraleloHv8.js | mamari/paraleloHv8.json | mamari/calcos078.md | mamari/Ab7-Rei.png | mamari/Rongorongo_A-b_Tahua_center.jpg | mamari/extraerHv8.ps1	7	
+R189	inventario	¿Se mantiene la asociación con ragi sin Ab7?	mamari/nukuRagi.md | mamari/paraleloHv8.js | mamari/paraleloHv8.json	3	
+R190	inventario	¿Se recuperan sin usar nuku en el ajuste?	mamari/nukuRagi.md | mamari/paraleloHv8.js | mamari/paraleloHv8.json | mamari/Ab7-Rei.png | mamari/Ab7-hetuu.png | mamari/Rongorongo_A-b_Tahua_right.jpg | mamari/extraerHv8.ps1	7	
+R191	inventario	¿Se diferencia W77 por la presencia de manu?	mamari/nukuRagi.md | mamari/paraleloHv8.js | mamari/paraleloHv8.json	3	
+R192	inventario	¿Coinciden los grupos y el orden del recitado?	mamari/baseMamari.md | mamari/baseMamari.js	2	
+R193	inventario	¿Qué puede pronunciarse sin adivinar la lectura de los signos?	mamari/vozMamari.md | mamari/vozMamari.js	2	
+R194	inventario	¿Qué cambia tras 760 040 006 y tras moko, marama y kava?	mamari/serieMoko.md | mamari/serieMoko.js	2	
+R195	inventario	¿Qué se puede reconstruir de la cara a completa?	mamari/lecturaCa.md | mamari/notasCa.json | mamari/lecturaMamari.js	3	
+R196	inventario	¿Qué permite seguir el recitado en la segunda cara?	mamari/lecturaCb.md | mamari/notasCb.json | mamari/lecturaMamari.js	3	
+R197	inventario	¿Cómo comprobar la reconstrucción de una línea sin perder su contexto?	mamari/lecturaMamari.html | mamari/visorMamari.js | mamari/probarVisor.js | mamari/Rongorongo_C-a_Mamari.jpg | mamari/Rongorongo_C-b_Mamari.jpg	5	
+R198	inventario	¿Qué se debe contar antes de buscar ocho nombres?	serie022/plan.md	1	
+R199	inventario	¿Cuánto se repite sin identificar signos distintos?	serie022/intervalos.md | serie022/graficos.js	2	
+R200	inventario	¿Alternan 551 y 008 con 061 fuera de la serie?	serie022/formas.md | serie022/graficos.js	2	
+R201	inventario	¿Cuánto depende la búsqueda de los duplicados y del límite de fila?	serie022/corpus.md | serie022/listas.js | serie022/listas.json	3	
+R202	inventario	¿Ocho referentes exigen ocho comienzos iguales?	serie022/ejemplos.md | serie022/listas.json	2	
+R203	inventario	¿Completan las menciones de hokohuki la cuenta de tapamea?	serie022/voz022.md | serie022/voz022.js | serie022/listas.json	3	
+R204	inventario	¿Se conserva la cantidad una vez fijadas las posiciones?	mamari/planNumerales.md	1	
+R205	inventario	¿Aparecen erua y etoru junto a repeticiones del mismo número?	mamari/numerales.md | mamari/numerales.js | mamari/numerales.json | mamari/comprobarNumerales.js	4	
+R206	inventario	¿Hasta dónde permite interpretar la tablilla la serie del ave?	mamari/vozYSignos.md | mamari/serieMoko.md | mamari/serieMoko.js	3	
+R207	inventario	¿La expresión hokohuki erua coincide con un par de figuras?	serie022/pares022.md | serie022/pares022.js	2	
+R208	inventario	¿Se recuperan los extremos ocultando 554 y 553?	serie022/limites022.md | serie022/limites022.js	2	
+R209	inventario	¿En qué posiciones alterna 551d con dos componentes de P?	serie022/variantes551.md | serie022/variantes551.js	2	
+R210	inventario	¿Cuántos aumentos son tan bajos como el de Metoro?	mamari/sensibilidadMetoro.md | mamari/auditarVecinos.js | mamari/sensibilidadMetoro.json | mamari/sensibilidadReplica.json	4	
+R211	inventario	¿Cuánto depende la detección del umbral de comparación?	mamari/calibracionMetoro.md | mamari/auditarVecinos.js | mamari/sensibilidadMetoro.json	3	
+R212	inventario	¿Por qué se contaron nueve coincidencias en un programa y seis en otro?	mamari/diferenciaNumerales.md | mamari/criteriosNumerales.js | mamari/numerales.md	3	
+R213	inventario	¿Cambia el ajuste al separar 008 y 081 y buscar ambos sentidos a la vez?	serie022/listasExactas.md | serie022/permutacionExacta.js | serie022/repeticionesListas.json	3	
+R214	inventario	¿Qué había establecido Guy sobre la segunda cara?	mamari/keitiGuy.md	1	
+R215	inventario	¿Se reproducen las dos series de 31 configuraciones sin entrenar en E?	mamari/keitiGuy.md | mamari/transposicionKeiti.js | mamari/keitiResultados.json	3	
+R216	inventario	¿Qué identifica el modelo al variar corte, destino y orden interno?	mamari/controlesKeiti.md | mamari/transposicionKeiti.js | mamari/keitiResultados.json	3	
+R217	inventario	¿Cuánto se acorta el registro después de Cb1?	mamari/registroJaussen.md | mamari/registroJaussen.js | mamari/longitudRegistro.json	3	
+R218	inventario	¿Qué sucede al repetir el contraste de vecinos por separado antes y después de Cb1?	mamari/vecinosPorPeriodo.md | mamari/vecinosPorPeriodo.py | mamari/vecinosPorPeriodo.json	3	
+R219	inventario	¿Las dos listas de plantas de Davletshin coinciden con la serie de 022?	serie022/plantasH.md | serie022/plantasH.js | serie022/cotejoPlantas.json	3	
+R220	inventario	¿Cambia el ajuste al introducir cada nombre con una misma palabra?	serie022/formulaTaros.md | serie022/plantasH.js | serie022/cotejoPlantas.json | serie022/permutacionExacta.js	4	
+R221	inventario	¿Qué sensibilidad tiene el contraste restringido a los pares internos de A y B?	mamari/sensibilidadRegistro.md | mamari/auditarRegistro.js | mamari/controlRegistro.json	3	
+R222	inventario	¿Qué efectos se pueden reproducir al cambiar el algoritmo y las instrucciones de NumPy?	mamari/empatesRegistro.md | mamari/contrastarRegistro.py | mamari/empatesRegistro.json	3	
+R223	inventario	¿Cuántos códigos se pueden cotejar entre paralelos?	inventario/cotejo.md | inventario/transferencia.py | inventario/transferencia.json	3	
+R224	inventario	¿Se mantiene el final al cambiar la centena?	inventario/cotejo.md | inventario/transferencia.json	2	
+R225	inventario	¿Compartir terminación permite anticipar los vecinos?	inventario/transferencia.md | inventario/transferencia.py | inventario/transferencia.json	3	
+R226	inventario	¿Se conserva el contexto de una postura con otra cabeza y otra mano?	inventario/transferencia.md | inventario/transferencia.json	2	
+R227	inventario	¿Comparten contexto las parejas que sí alternan en las copias?	inventario/transferencia.md | inventario/cotejo.md | inventario/transferencia.json	3	
+R228	inventario	¿Qué se lee en Pr3 y Qr2 en las posiciones reservadas?	inventario/protocolo430.md | inventario/prueba430.md | inventario/prueba430.js | inventario/prueba430.json	4	
+R229	inventario	¿Se puede anticipar otra sustitución entre las series 43 y 63?	inventario/prueba430.md | inventario/prueba430.json	2	
+R230	inventario	¿Qué contorno puede distinguirse en los cuatro códigos?	inventario/formas430.md | inventario/recortes430.ps1 | inventario/Tahua-430.png | inventario/Tahua-431.png | inventario/Tahua-630.png | inventario/Tahua-631.png | inventario/Tahua-445.png	7	
+R231	inventario	¿Se repite el marco de 630 y 445 fuera de Ab3 y Ab5?	inventario/planTahua430.md | inventario/contrastes430.md | inventario/contrastes430.js | inventario/contrastes430.json | inventario/formas430.md	5	
+R232	inventario	¿Aparece el cambio de centena en otras parejas de líneas?	inventario/contrastes430.md | inventario/contrastes430.json	2	
+R233	inventario	¿Sustituye 117 a 072 también fuera del recto 3?	inventario/contrastes430.md | inventario/contrastes430.json	2	
+R234	inventario	¿Se mantiene el doble hokohuki y kiore si 430 ocupa el lugar de 380?	inventario/planKeiti430.md | inventario/keiti430.md | inventario/keiti430.js | inventario/keiti430.json	4	
+R235	inventario	¿Basta una de las figuras para anticipar kiore en A, B y C?	inventario/keiti430.md | inventario/keiti430.json	2	
+R236	inventario	¿Qué queda al separar el marco oral de la expresión completa?	inventario/revisionKeiti.md | inventario/revisionKeiti.js | inventario/keiti430.md | inventario/cotejo.md	4	
+R237	inventario	¿Dónde queda 003.040 si se cuenta desde Kokore y desde Mutu?	mamari/planRongoCa8.md | mamari/rongoCa8.md | mamari/rongoCa8.js | mamari/rongoCa8.json | mamari/Rongorongo_C-a_Mamari.jpg | mamari/lecturaCa.md	6	
+R238	inventario	¿Se puede predecir el mismo nombre en las otras 44 listas?	mamari/planRongoCa8.md | mamari/rongoCa8.md | mamari/rongoCa8.js | mamari/rongoCa8.json | mamari/journal.pone.0353287.s002.csv	5	
+R239	inventario	¿Se repite el signo 003 cuando vuelve el componente Rongo?	mamari/planRongoCa8.md | mamari/rongoCa8.md | mamari/rongoCa8.js | mamari/rongoCa8.json	4	
+R240	inventario	¿Se conserva el orden de las dos últimas noches en el programa rapanui de 2012?	mamari/ordenFinalCa8.md | mamari/rongoCa8.md | mamari/planRongoCa8.md	3	
+R241	inventario	¿Caben a la vez 030 y 600 como noches adicionales?	mamari/plan600Ca8.md | mamari/ave600.md | mamari/ave600.js | mamari/ave600.json | mamari/journal.pone.0353287.s002.csv	5	
+R242	inventario	¿Se puede reconocer el cierre sin mirar 600?	mamari/ave600.md | mamari/ave600.js | mamari/ave600.json | mamari/canto.md	4	
+R243	inventario	¿Se distingue una unión física entre 600 y alguno de los vecinos?	mamari/ave600.md | mamari/ave600.json | mamari/Ca8-600.png | mamari/extraer600.ps1 | mamari/perfiles600.csv | mamari/Rongorongo_C-a_Mamari.jpg	6	
+R244	inventario	¿Abre el ave regularmente las repeticiones fuera de Mamari?	mamari/ave600.md | mamari/ave600.js | mamari/ave600.json	3	
+R245	inventario	¿Qué ocupa el mismo sitio entre 078 711 y dos 040?	mamari/control600.md | mamari/contraste600.md | mamari/contraste600.js | mamari/contraste600.json	4	
+R246	inventario	¿Qué cambiaría si 600 consumiera una noche?	mamari/contraste600.md | mamari/contraste600.js | mamari/contraste600.json | mamari/ave600.json	4	
+R247	inventario	¿Existe un tramo igual de largo que comience sin el ave simple?	mamari/tramos600.md | mamari/tramos600.js | mamari/tramos600.json | mamari/Ca7-finV.png | mamari/Ca8-inicioV.png | mamari/extraerTramos600.ps1	6	
+R248	inventario	¿Hubo una noche entre los nombres?	mamari/planMauriMutu.md | mamari/fechas1886.md	2	
+R249	inventario	¿Coincide la fecha de luna nueva con la conjunción?	mamari/fechas1886.md | mamari/fechas1886.js | mamari/fechas1886.json	3	
+R250	inventario	¿Confirma otra fuente la separación de los dos nombres?	mamari/intervalosEscolares.md | mamari/ordenFinalCa8.md	2	
+R251	inventario	¿Se traslada literalmente la propuesta de Sa6 a Ca8?	mamari/planSa6.md | mamari/pasajeSa6.md | mamari/pasajeSa6.js | mamari/pasajeSa6.json	4	
+R252	inventario	¿Fija la luna nueva la posición de Mutu?	mamari/posicionesNoches.md | mamari/Ca8-600.png | mamari/intervalosEscolares.md	3	
+R253	inventario	¿Bastaría identificar los dos nombres en C?	mamari/posicionesNoches.md | mamari/posicionesNoches.js | mamari/posicionesNoches.json | mamari/contraste600.md	4	
+R254	inventario	¿Cuántas noches separan a los dos nombres de 152 si indica la luna llena?	mamari/desdeMotohi.md | mamari/desdeMotohi.js | mamari/desdeMotohi.json | mamari/tramos600.json	4	
+R255	inventario	¿Se conserva el total al contar 600 como Rongo?	mamari/desdeMotohi.md | mamari/desdeMotohi.json | mamari/ave600.md	3	
+R256	inventario	¿Es independiente la cuenta del panel 31-44?	mamari/panelRaai.md | mamari/desdeMotohi.md	2	
+R257	inventario	¿Cierra 003.040 otras series de crecientes simples?	mamari/terceroVI.md | mamari/terceroVI.js | mamari/terceroVI.json	3	
+R258	inventario	¿Se puede sustituir una noche nombrada por una fecha astronómica?	mamari/fasesDe1886.md | mamari/fasesDe1886.js | mamari/fasesDe1886.json | mamari/fechas1886.json	4	
+B01	mención	baston/limites530.md#L3			
+B02	mención	baston/ventanas530.md#L3			
+B03	mención	baston/horleyIT.md#L3			
+B04	mención	baston/grafia530.md#L3			
+B05	mención	baston/voz530.md#L3			
+B06	mención	baston/variantes530.md#L3			
+B07	mención	baston/plan430.md#L7			
+B08	mención	baston/orden430.md#L30			
+B09	mención	baston/longitud530.md#L3			
+B10	mención	baston/vecinos430.md#L3			
+B11	mención	baston/longitud530.md#L3			
+B12	mención	baston/ariki530.md#L3			
+B13	mención	baston/vuelta726.md#L3			
+B14	mención	baston/controlAriki.md#L3			
+B15	mención	baston/anterior076.md#L3			
+B16	mención	baston/anterior076.md#L3			
+B17	mención	baston/intercambio002.md#L3			
+B18	mención	baston/regreso076.md#L3			
+B19	mención	baston/horleyIT.md#L3			
+B20	mención	baston/oportunidadesT.md#L3			
+B21	mención	baston/horleyIT.md#L3			
+B22	mención	baston/contextosIT.md#L3			
+B23	mención	baston/voz298.md#L3			
+B24	mención	baston/fotos298.md#L3			
+B25	mención	baston/bettocchiIT.md#L3			
+B26	mención	baston/bettocchiIT.md#L3			
+B27	mención	baston/bettocchiIT.md#L3			
+B28	mención	baston/contactoIT.md#L3			
+B29	mención	baston/planTres.md#L1			
+B30	mención	baston/funcion076.md#L3			
+B31	mención	baston/continuacion.md#L1			
+B32	mención	baston/anclasBr.md#L3			
+B33	mención	baston/lados070.md#L3			
+B34	mención	baston/continuacion.md#L1			
+B35	mención	baston/pasajeBr6.md#L3			
+B36	mención	baston/desfase076.md#L3			
+B37	mención	baston/ordenExterno.md#L3			
+B38	mención	baston/anclasBv8.md#L3			
+B39	mención	baston/desfase076.md#L3			
+B40	mención	baston/anclasBv8.md#L3			
+B41	mención	baston/ordenExterno.md#L3			
+B42	mención	baston/fotoBv8.md#L3			
+B43	mención	baston/dosLunas.md#L3			
+B44	mención	baston/fotoBr.md#L3			
+B45	mención	baston/dosLunas.md#L3			
+B46	mención	baston/dosLunas.md#L29			
+B47	mención	baston/fotoCb1.md#L3			
+B48	mención	baston/extremoCb1.md#L3			
+B49	mención	baston/fotoCb1.md#L3			
+B50	mención	baston/planCompetencia.md#L3			
+B51	mención	baston/planCompetencia.md#L9			
+B52	mención	baston/mama019.md#L3			
+B53	mención	baston/figurasExternas.md#L3			
+B54	mención	baston/testigosExternos.md#L3			
+B55	mención	baston/lexicoExterno.md#L3			
+B56	mención	baston/familiasExternas.md#L3			
+B57	mención	baston/familiasExternas.md#L3			
+B58	mención	baston/plan001.md#L3			
+B59	mención	baston/prueba001.md#L3			
+B60	mención	baston/figurasExternas.md#L3			
+B61	mención	baston/listaHP.md#L3			
+B62	mención	baston/limitesHP.md#L3			
+B63	mención	baston/fueraHP.md#L3			
+B64	mención	baston/calcosHPV.md#L3			
+B65	mención	baston/motivosExternos.md#L3			
+B66	mención	baston/plan769.md#L3			
+B67	mención	baston/externo769.md#L3			
+B68	mención	baston/README.md#L442			
+B69	mención	baston/planBarrasI.md#L3			
+B70	mención	baston/conciliarBarras.md#L3			
+B71	mención	baston/controlBarrasI.md#L3			
+B72	mención	baston/concordarEntradas.md#L3			
+B73	mención	baston/planPasajeI.md#L3			
+B74	mención	baston/pasajeI.md#L3			
+B75	mención	baston/controles006.md#L3			
+B76	mención	baston/tomenika.md#L3			
+B77	mención	baston/planDoble048.md#L3			
+B78	mención	baston/doble048.md#L3			
+B79	mención	baston/README.md#L453			
+B80	mención	baston/planFuncionDoble.md#L3			
+B81	mención	baston/copias.md#L3			
+B82	mención	baston/planVariantesDoble.md#L3			
+B83	mención	baston/planVariantesDoble.md#L3			
+B84	mención	baston/anclasPr11.md#L3			
+B85	mención	baston/limitesPares.md#L3			
+B86	mención	baston/planPuestoZ.md#L3			
+B87	mención	baston/cierresBarra.md#L3			
+B88	mención	baston/cierresBarra.md#L3			
+B89	mención	baston/planGramatica.md#L3			
+B90	mención	baston/basePares.md#L3			
+B91	mención	baston/desdeVoz.md#L3			
+B92	mención	baston/basePares.md#L3			
+B93	mención	baston/ev4Viena.md#L3			
+B94	mención	baston/ev4Viena.md#L3			
+B95	mención	baston/abreviatura.md#L3			
+B96	mención	baston/br8Centro.md#L3			
+B97	mención	baston/README.md#L41			
+B98	mención	baston/fronteras513.md#L3			
+B99	mención	baston/cortasI3I5.md#L3			
+B100	mención	baston/longitudMarca.md#L3			
+B101	mención	baston/mismoInicio.md#L3			
+B102	mención	baston/cortasI3I5.md#L3			
+B103	mención	baston/cortasI3I5.md#L3			
+B104	mención	baston/README.md#L61			
+B105	mención	baston/planGramatica.md#L3			
+B106	mención	baston/segundoEnlace.md#L3			
+B107	mención	baston/formulasCanto.md#L3			
+B108	mención	baston/copiasInternas.md#L3			
+B109	mención	baston/longitudFormula.md#L20			
+B110	mención	baston/longitudFormula.md#L3			
+B111	mención	baston/puestoLocal.md#L3			
+B112	mención	baston/nacimientos.md#L3			
+B113	mención	baston/comparacionPolinesica.md#L3			
+B114	mención	baston/enumeraciones.md#L3			
+B115	mención	baston/campoExtra.md#L3			
+B116	mención	baston/escala.md#L3			
+B117	mención	baston/unionExterna.md#L3			
+B118	mención	baston/dosNacidos.md#L3			
+B119	mención	baston/dosNombres.md#L3			
+B120	mención	baston/transferirGv7.md#L3			
+B121	mención	baston/fotoGv7.md#L3			
+B122	mención	baston/README.md#L79			
+B123	mención	baston/planPapeles.md#L3			
+B124	mención	baston/marcosVoz.md#L3			
+B125	mención	baston/calibrarVoz.md#L3			
+B126	mención	baston/puenteVoz.md#L16			
+B127	mención	baston/planCorteAlterno.md#L15			
+B128	mención	baston/sucesion.md#L3			
+B129	mención	baston/finalesVoz.md#L3			
+B130	mención	baston/corteAlterno.md#L3			
+B131	mención	baston/finalesVoz.md#L3			
+B132	mención	baston/planTresNombres.md#L3			
+B133	mención	baston/movilidad.md#L3			
+B134	mención	baston/versosSeguidos.md#L3			
+B135	mención	baston/anclasAa2.md#L3			
+B136	mención	baston/anclasAa2.md#L3			
+B137	mención	baston/despuesTuu.md#L3			
+B138	mención	baston/despuesTuu.md#L3			
+B139	mención	baston/planHauResultado.md#L3			
+B140	mención	baston/competenciaHau.md#L3			
+B141	mención	baston/ordenIntransitivo.md#L3			
+B142	mención	baston/planOmitirY.md#L3			
+B143	mención	baston/omitirY.md#L3			
+B144	mención	baston/tresPuestos.md#L3			
+B145	mención	baston/README.md#L95			
+B146	mención	baston/planIdentidad.md#L3			
+B147	mención	baston/clasesYZ.md#L3			
+B148	mención	baston/dosRelatos.md#L3			
+B149	mención	baston/cotejoClases.md#L3			
+B150	mención	baston/calibrarClases.md#L3			
+B151	mención	baston/dosCodigosAve.md#L3			
+B152	mención	baston/dosCodigosAve.md#L3			
+B153	mención	baston/avesYSol.md#L3			
+B154	mención	baston/calcosIdentidad.md#L3			
+B155	mención	baston/nombresExclusivos.md#L3			
+B156	mención	baston/invertirYZ.md#L3			
+B157	mención	baston/cortesIdentidad.md#L3			
+B158	mención	baston/clasesFlexibles.md#L3			
+B159	mención	baston/controlFlexibles.md#L3			
+B160	mención	baston/README.md#L534			
+B161	mención	baston/planNoventa.md#L3			
+B162	mención	baston/puestosNoventa.md#L3			
+B163	mención	baston/asimetriaNoventa.md#L3			
+B164	mención	baston/calcoNoventa.md#L3			
+B165	mención	baston/bordesNoventa.md#L3			
+B166	mención	baston/fotosNoventa.md#L3			
+B167	mención	baston/tresAcciones.md#L3			
+B168	mención	baston/retornoAccion.md#L3			
+B169	mención	baston/retornoSetenta.md#L3			
+B170	mención	baston/planFlancos.md#L3			
+B171	mención	baston/puenteNoventa.md#L3			
+B172	mención	baston/dosHakaua.md#L3			
+B173	mención	baston/contextosNoventa.md#L3			
+B174	mención	baston/distinguirUa.md#L3			
+B175	mención	baston/vecinosHanau.md#L3			
+B176	mención	baston/planCentroAa8.md#L3			
+B177	mención	baston/centroAa8.md#L3			
+B178	mención	baston/separarHanau.md#L3			
+B179	mención	baston/oportunidad076.md#L3			
+B180	mención	baston/bordesBv8.md#L3			
+B181	mención	baston/paraleloBv9.md#L3			
+B182	mención	baston/README.md#L556			
+B183	mención	baston/planHakaua.md#L3			
+B184	mención	baston/marquesasHakaua.md#L3			
+B185	mención	baston/lluviaHakaua.md#L3			
+B186	mención	baston/repetirHakaua.md#L3			
+B187	mención	baston/cuatroBv3.md#L3			
+B188	mención	baston/saltosBv3.md#L3			
+B189	mención	baston/fotosHakaua.md#L3			
+B190	mención	baston/continuacionHPQ.md#L3			
+B191	mención	baston/continuacionHPQ.md#L3			
+B192	mención	baston/planFlancos.md#L3			
+B193	mención	baston/planFlancos.md#L3			
+B194	mención	baston/flancos.md#L5			
+B195	mención	baston/flancos.md#L19			
+B196	mención	baston/dosMarcosHPQ.md#L3			
+B197	mención	baston/vozFlancos.md#L13			
+B198	mención	baston/vozFlancos.md#L27			
+B199	mención	baston/vozFlancos.md#L45			
+B200	mención	baston/dosParesB.md#L5			
+B201	mención	baston/dosParesB.md#L23			
+B202	mención	baston/dosParesB.md#L36			
+B203	mención	baston/controlBr2.md#L5			
+B204	mención	baston/controlBr2.md#L20			
+B205	mención	baston/cotejoFlancos.md#L3			
+B206	mención	baston/planCopiasEv7.md#L3			
+B207	mención	baston/copiasEv7.md#L7			
+B208	mención	baston/copiasEv7.md#L23			
+B209	mención	baston/planVoces.md#L3			
+B210	mención	baston/planSiluetas.md#L3			
+B211	mención	baston/faunaEv7.md#L5			
+B212	mención	baston/faunaEv7.md#L21			
+B213	mención	baston/otroNoventaDos.md#L5			
+B214	mención	baston/otroNoventaDos.md#L15			
+B215	mención	baston/otroNoventaDos.md#L27			
+B216	mención	baston/planSiluetas.md#L3			
+B217	mención	baston/siluetasEv7.md#L5			
+B218	mención	baston/siluetasEv7.md#L20			
+B219	mención	baston/calcoSerie.md#L3			
+B220	mención	baston/moscasCa6.md#L5			
+B221	mención	baston/moscasCa6.md#L20			
+B222	mención	baston/iheSinHakaua.md#L5			
+B223	mención	baston/iheSinHakaua.md#L23			
+B224	mención	baston/planInteriores.md#L3			
+B225	mención	baston/interioresMetoro.md#L3			
+B226	mención	baston/planSentido.md#L3			
+B227	mención	baston/sentidoKeiti.md#L5			
+B228	mención	baston/sentidoKeiti.md#L25			
+B229	mención	baston/planOrdenEscrito.md#L3			
+B230	mención	baston/ordenEscrito.md#L3			
+B231	mención	baston/washington090.md#L5			
+B232	mención	baston/washington090.md#L20			
+B233	mención	baston/vecino087.md#L5			
+B234	mención	baston/vecino087.md#L21			
+B235	mención	baston/voz087.md#L3			
+B236	mención	baston/planPuesto087.md#L3			
+B237	mención	baston/planPuesto087.md#L3			
+B238	mención	baston/puesto087.md#L5			
+B239	mención	baston/puesto087.md#L23			
+B240	mención	baston/planDosOchenta.md#L3			
+B241	mención	baston/quitar021.md#L5			
+B242	mención	baston/quitar021.md#L25			
+B243	mención	baston/tahuaDosCodigos.md#L3			
+B244	mención	baston/ocultar087.md#L5			
+B245	mención	baston/ocultar087.md#L21			
+B246	mención	baston/ocultar087.md#L34			
+B247	mención	baston/barrasPares.md#L3			
+B248	mención	baston/barrasPares.md#L7			
+B249	mención	baston/barrasPares.md#L13			
+B250	mención	baston/cruce755.md#L3			
+B251	mención	baston/cruce755.md#L25			
+B252	mención	baston/formas021.md#L5			
+B253	mención	baston/formas021.md#L21			
+B254	mención	baston/inicio150.md#L5			
+B255	mención	baston/inicio150.md#L22			
+B256	mención	baston/seccion087.md#L7			
+B257	mención	baston/seccion087.md#L23			
+B258	mención	baston/cierres087.md#L5			
+B259	mención	baston/cierres087.md#L19			
+B260	mención	baston/planParentesco.md#L3			
+B261	mención	baston/planParentesco.md#L3			
+B262	mención	baston/segundaMencion.md#L5			
+B263	mención	baston/segundaMencion.md#L13			
+B264	mención	baston/ramas087.md#L5			
+B265	mención	baston/ramas087.md#L25			
+B266	mención	baston/ramas087.md#L39			
+B267	mención	baston/reciprocos.md#L5			
+B268	mención	baston/reciprocos.md#L14			
+B269	mención	baston/reciprocos.md#L27			
+B270	mención	baston/planVozParentesco.md#L3			
+B271	mención	baston/anclasKeiti.md#L5			
+B272	mención	baston/anclasKeiti.md#L20			
+B273	mención	baston/vozRelaciones.md#L5			
+B274	mención	baston/vozRelaciones.md#L20			
+B275	mención	baston/vozRelaciones.md#L34			
+B276	mención	baston/enlace078.md#L5			
+B277	mención	baston/enlace078.md#L18			
+B278	mención	baston/enlace078.md#L32			
+B279	mención	baston/extremos090.md#L5			
+B280	mención	baston/extremos090.md#L17			
+B281	mención	baston/extremos090.md#L29			
+B282	mención	baston/extremos090.md#L42			
+B283	mención	baston/extremos090.md#L50			
+B284	mención	baston/detalle088.md#L5			
+B285	mención	baston/detalle088.md#L28			
+B286	mención	baston/README.md#L232			
+B287	mención	baston/planDosLados.md#L3			
+B288	mención	baston/planDosLados.md#L3			
+B289	mención	baston/formasTresCentros.md#L5			
+B290	mención	baston/formasTresCentros.md#L13			
+B291	mención	baston/formasTresCentros.md#L30			
+B292	mención	baston/dosProgenitores.md#L5			
+B293	mención	baston/dosProgenitores.md#L13			
+B294	mención	baston/dosProgenitores.md#L24			
+B295	mención	baston/dosProgenitores.md#L41			
+B296	mención	baston/dosLadosRapanui.md#L5			
+B297	mención	baston/dosLadosRapanui.md#L17			
+B298	mención	baston/dosLadosRapanui.md#L25			
+B299	mención	baston/henuaTresCentros.md#L5			
+B300	mención	baston/henuaTresCentros.md#L11			
+B301	mención	baston/henuaTresCentros.md#L24			
+B302	mención	baston/henuaTresCentros.md#L37			
+B303	mención	baston/margenHenua.md#L5			
+B304	mención	baston/margenHenua.md#L21			
+B305	mención	baston/margenHenua.md#L36			
+B306	mención	baston/margenHenua.md#L52			
+B307	mención	baston/costeNombres.md#L5			
+B308	mención	baston/costeNombres.md#L20			
+B309	mención	baston/costeNombres.md#L26			
+B310	mención	baston/otrosMarcos.md#L5			
+B311	mención	baston/otrosMarcos.md#L18			
+B312	mención	baston/otrosMarcos.md#L32			
+B313	mención	baston/henuaFamilia.md#L5			
+B314	mención	baston/henuaFamilia.md#L13			
+B315	mención	baston/henuaFamilia.md#L28			
+B316	mención	baston/reglaCompleta.md#L5			
+B317	mención	baston/reglaCompleta.md#L22			
+B318	mención	baston/reglaCompleta.md#L34			
+B319	mención	baston/planAlcance.md#L3			
+B320	mención	baston/alcance021.md#L3			
+B321	mención	baston/planDesfase.md#L3			
+B322	mención	baston/cortesVisor.md#L5			
+B323	mención	baston/cortesVisor.md#L11			
+B324	mención	baston/cortesVisor.md#L27			
+B325	mención	baston/cortesVisor.md#L31			
+B326	mención	baston/puntosI6.md#L5			
+B327	mención	baston/puntosI6.md#L20			
+B328	mención	baston/alcance021.md#L5			
+B329	mención	baston/alcance021.md#L28			
+B330	mención	baston/sustituir021.md#L5			
+B331	mención	baston/sustituir021.md#L25			
+B332	mención	baston/notasRecitado.md#L5			
+B333	mención	baston/notasRecitado.md#L9			
+B334	mención	baston/presentacion090.md#L3			
+B335	mención	baston/variantes13.md#L5			
+B336	mención	baston/variantes13.md#L19			
+B337	mención	baston/variantes13.md#L30			
+B338	mención	baston/palabras13.md#L5			
+B339	mención	baston/palabras13.md#L21			
+B340	mención	baston/palabras13.md#L38			
+B341	mención	baston/serieK.md#L5			
+B342	mención	baston/serieK.md#L24			
+B343	mención	baston/perfilesS.md#L3			
+B344	mención	baston/planRepeticiones13.md#L3			
+B345	mención	baston/repeticiones13.md#L5			
+B346	mención	baston/repeticiones13.md#L23			
+B347	mención	baston/planRango.md#L3			
+B348	mención	baston/planRango.md#L3			
+B349	mención	baston/rangoHistorico.md#L5			
+B350	mención	baston/rangoHistorico.md#L21			
+B351	mención	baston/rango021.md#L5			
+B352	mención	baston/rango021.md#L24			
+B353	mención	baston/rango021.md#L40			
+B354	mención	baston/rangoVoz.md#L5			
+B355	mención	baston/rangoVoz.md#L22			
+B356	mención	baston/rangoVoz.md#L44			
+B357	mención	baston/marcosHistoricos.md#L3			
+B358	mención	baston/bordes13.md#L5			
+B359	mención	baston/bordes13.md#L18			
+B360	mención	baston/bordes13.md#L32			
+B361	mención	baston/espaciosPQ.md#L3			
+B362	mención	baston/planPuestoA.md#L3			
+B363	mención	baston/controlHetu.md#L3			
+B364	mención	baston/controlHetu.md#L3			
+B365	mención	baston/planFinales.md#L3			
+B366	mención	baston/planFinales.md#L3			
+B367	mención	baston/ordenFinales.md#L5			
+B368	mención	baston/ordenFinales.md#L21			
+B369	mención	baston/ordenFinales.md#L37			
+B370	mención	baston/vecinosFinales.md#L5			
+B371	mención	baston/vecinosFinales.md#L20			
+B372	mención	baston/vecinosFinales.md#L35			
+B373	mención	baston/tramosFinales.md#L5			
+B374	mención	baston/tramosFinales.md#L18			
+B375	mención	baston/planVozFinales.md#L3			
+B376	mención	baston/vozFinales.md#L5			
+B377	mención	baston/vozFinales.md#L19			
+B378	mención	baston/vozFinales.md#L25			
+B379	mención	baston/formulasFinales.md#L5			
+B380	mención	baston/formulasFinales.md#L28			
+B381	mención	baston/formulasFinales.md#L36			
+B382	mención	baston/buscarFinal.md#L5			
+B383	mención	baston/buscarFinal.md#L18			
+B384	mención	baston/hagaHistorica.md#L5			
+B385	mención	baston/hagaHistorica.md#L22			
+B386	mención	baston/paresHaga.md#L5			
+B387	mención	baston/paresHaga.md#L19			
+B388	mención	baston/paresHaga.md#L31			
+B389	mención	baston/salidaFinales.md#L3			
+B390	mención	baston/planInformeG.md#L3			
+B391	mención	baston/planInformeG.md#L3			
+B392	mención	baston/capaG.md#L5			
+B393	mención	baston/capaG.md#L21			
+B394	mención	baston/capaG.md#L36			
+B395	mención	baston/trazosHQ.md#L7			
+B396	mención	baston/trazosHQ.md#L32			
+B397	mención	baston/controlesHQ.md#L3			
+B398	mención	baston/anclaAP.md#L5			
+B399	mención	baston/anclaAP.md#L25			
+B400	mención	baston/anclaAP.md#L44			
+B401	mención	baston/vozCuerpo.md#L5			
+B402	mención	baston/vozCuerpo.md#L20			
+B403	mención	baston/vozCuerpo.md#L41			
+B404	mención	baston/otraMano.md#L3			
+B405	mención	baston/README.md#L315			
+B406	mención	baston/crucesCopias.md#L3			
+B407	mención	cotejo/plan.md#L1			
+B408	mención	cotejo/testigos.md#L1			
+B409	mención	cotejo/recuperacion.md#L1			
+B410	mención	cotejo/listas.md#L1			
+B411	mención	cotejo/ev6.md#L1			
+B412	mención	cotejo/kokore.md#L1			
+B413	mención	cotejo/voces.md#L1			
+B414	mención	cotejo/baston.md#L1			
+B415	mención	cotejo/metoro.md#L1			
+B416	mención	cotejo/posicion.md#L1			
+B417	mención	cotejo/mixtas.md#L1			
+B418	mención	cotejo/README.md#L1			
+B419	mención	cotejo/planHenua.md#L1			
+B420	mención	cotejo/articulo.md#L1			
+B421	mención	cotejo/anclasHenua.md#L1			
+B422	mención	cotejo/competidores.md#L1			
+B423	mención	cotejo/parientes.md#L1			
+B424	mención	cotejo/serieNueva.md#L1			
+B425	mención	cotejo/reiHenua.md#L1			
+B426	mención	cotejo/ladosRei.md#L1			
+B427	mención	cotejo/aveRei.md#L1			
+B428	mención	cotejo/dosReferencias.md#L1			
+B429	mención	cotejo/planReferencia.md#L1			
+B430	mención	cotejo/referencias.md#L1			
+B431	mención	cotejo/rangoHenua.md#L1			
+B432	mención	cotejo/henua.md#L1			
+B433	mención	cotejo/planOnce.md#L1			
+B434	mención	cotejo/vozOnce.md#L1			
+B435	mención	cotejo/anclasOnce.md#L1			
+B436	mención	cotejo/soportesOnce.md#L1			
+B437	mención	cotejo/copiasOnce.md#L1			
+B438	mención	cotejo/impresoOnce.md#L1			
+B439	mención	cotejo/trazosOnce.md#L1			
+B440	mención	cotejo/sieteOnce.md#L1			
+B441	mención	cotejo/ordenBv6.md#L1			
+B442	mención	cotejo/branquiasOnce.md#L1			
+B443	mención	cotejo/planVocabulario.md#L1			
+B444	mención	cotejo/vocabularioOnce.md#L1			
+B445	mención	cotejo/once.md#L1			
+B446	mención	cotejo/planDoble.md#L1			
+B447	mención	cotejo/inventarioDoble.md#L1			
+B448	mención	cotejo/paraleloDoble.md#L1			
+B449	mención	cotejo/figuraDoble.md#L1			
+B450	mención	cotejo/vozDoble.md#L1			
+B451	mención	cotejo/ordenDoble.md#L1			
+B452	mención	cotejo/personasDoble.md#L1			
+B453	mención	cotejo/gramaticaDoble.md#L1			
+B454	mención	cotejo/fronteraDoble.md#L1			
+B455	mención	cotejo/piriDoble.md#L1			
+B456	mención	cotejo/segundoDoble.md#L1			
+B457	mención	cotejo/predicadoDoble.md#L1			
+B458	mención	cotejo/doble.md#L1			
+B459	mención	cotejo/planCierre.md#L1			
+B460	mención	cotejo/trazoCierre.md#L1			
+B461	mención	cotejo/vozCierre.md#L1			
+B462	mención	cotejo/variantesCierre.md#L1			
+B463	mención	cotejo/articuloCierre.md#L1			
+B464	mención	cotejo/espejoCierre.md#L1			
+B465	mención	cotejo/diezCierre.md#L1			
+B466	mención	cotejo/fraseCierre.md#L1			
+B467	mención	cotejo/barrasCierre.md#L1			
+B468	mención	cotejo/niuCierre.md#L1			
+B469	mención	cotejo/papaCierre.md#L1			
+B470	mención	cotejo/cierre.md#L1			
+B471	mención	cotejo/planSerieHP.md#L1			
+B472	mención	cotejo/ordenSerieHP.md#L1			
+B473	mención	cotejo/cadenaSerieHP.md#L1			
+B474	mención	cotejo/modelosSerieHP.md#L1			
+B475	mención	cotejo/quitarSerieHP.md#L1			
+B476	mención	cotejo/vozSerieHP.md#L1			
+B477	mención	cotejo/tuuSerieHP.md#L1			
+B478	mención	cotejo/nombresSerieHP.md#L1			
+B479	mención	cotejo/pecesSerieHP.md#L1			
+B480	mención	cotejo/anclasSerieHP.md#L1			
+B481	mención	cotejo/ordenDiezHP.md#L1			
+B482	mención	cotejo/meaSerieHP.md#L1			
+B483	mención	cotejo/terceraSerieHP.md#L1			
+B484	mención	cotejo/serieHP.md#L1			
+B485	mención	cotejo/planIka.md#L1			
+B486	mención	cotejo/lenguaIka.md#L1			
+B487	mención	cotejo/paresIka.md#L1			
+B488	mención	cotejo/formasIka.md#L1			
+B489	mención	cotejo/vozIka.md#L1			
+B490	mención	cotejo/aa8Ika.md#L1			
+B491	mención	cotejo/catalogoIka.md#L1			
+B492	mención	cotejo/revaIka.md#L1			
+B493	mención	cotejo/alternanciaIka.md#L1			
+B494	mención	cotejo/bordesIka.md#L1			
+B495	mención	cotejo/doblesIka.md#L1			
+B496	mención	cotejo/numeroIka.md#L1			
+B497	mención	cotejo/calcoIka.md#L1			
+B498	mención	cotejo/ika.md#L1			
+B499	mención	cotejo/plan386.md#L1			
+B500	mención	cotejo/catalogo386.md#L1			
+B501	mención	cotejo/voz386.md#L1			
+B502	mención	cotejo/marcos386.md#L1			
+B503	mención	cotejo/ev7386.md#L1			
+B504	mención	cotejo/disposicion386.md#L1			
+B505	mención	cotejo/contrastes386.md#L1			
+B506	mención	cotejo/copias386.md#L1			
+B507	mención	cotejo/variantes386.md#L1			
+B508	mención	cotejo/colas386.md#L1			
+B509	mención	cotejo/borde386.md#L1			
+B510	mención	cotejo/planCantidad386.md#L1			
+B511	mención	cotejo/manos386.md#L1			
+B512	mención	cotejo/distancia386.md#L1			
+B513	mención	cotejo/vecinos386.md#L1			
+B514	mención	cotejo/relevo386.md#L1			
+B515	mención	cotejo/mano386.md#L1			
+B516	mención	cotejo/insercion386.md#L1			
+B517	mención	cotejo/letras386.md#L1			
+B518	mención	cotejo/alcance386.md#L1			
+B519	mención	cotejo/orden386.md#L1			
+B520	mención	cotejo/planManos386.md#L1			
+B521	mención	cotejo/alternar386.md#L1			
+B522	mención	cotejo/detalle386.md#L1			
+B523	mención	cotejo/trazos386.md#L1			
+B524	mención	cotejo/tagata386.md#L1			
+B525	mención	cotejo/planGesto.md#L1			
+B526	mención	cotejo/piezaGesto.md#L1			
+B527	mención	cotejo/reservaGesto.md#L1			
+B528	mención	cotejo/dudaGesto.md#L1			
+B529	mención	cotejo/bastonGesto.md#L1			
+B530	mención	cotejo/da4Gesto.md#L1			
+B531	mención	cotejo/br4Gesto.md#L1			
+B532	mención	cotejo/limitesGesto.md#L1			
+B533	mención	cotejo/kioreGesto.md#L1			
+B534	mención	cotejo/keitiGesto.md#L1			
+B535	mención	cotejo/rimaGesto.md#L1			
+B536	mención	cotejo/verbosGesto.md#L1			
+B537	mención	cotejo/vueloGesto.md#L1			
+B538	mención	cotejo/tresGesto.md#L1			
+B539	mención	cotejo/vecindadGesto.md#L1			
+B540	mención	cotejo/pahuGesto.md#L1			
+B541	mención	cotejo/avaiGesto.md#L1			
+B542	mención	cotejo/gesto.md#L1			
+B543	mención	cotejo/planEspacio.md#L1			
+B544	mención	cotejo/sitiosEspacio.md#L1			
+B545	mención	cotejo/registroHv6.md#L1			
+B546	mención	cotejo/fotoEspacioP.md#L1			
+B547	mención	cotejo/brazoI.md#L1			
+B548	mención	cotejo/cilindroI.md#L1			
+B549	mención	cotejo/brazoA.md#L1			
+B550	mención	cotejo/escalaA.md#L1			
+B551	mención	cotejo/mismaLineaI.md#L1			
+B552	mención	cotejo/contornoI.md#L1			
+B553	mención	cotejo/contornoAHP.md#L1			
+B554	mención	cotejo/planFranja.md#L1			
+B555	mención	cotejo/franja.md#L1			
+B556	mención	cotejo/espacio.md#L1			
+B557	mención	cotejo/planCuerpos.md#L1			
+B558	mención	cotejo/coberturaCuerpos.md#L1			
+B559	mención	cotejo/marcoBS.md#L1			
+B560	mención	cotejo/separarMano.md#L1			
+B561	mención	cotejo/grupoCuerpos.md#L1			
+B562	mención	cotejo/laminaBS.md#L1			
+B563	mención	cotejo/inversion069.md#L1			
+B564	mención	cotejo/control069.md#L1			
+B565	mención	cotejo/cabezasPuo.md#L1			
+B566	mención	cotejo/lamina069.md#L1			
+B567	mención	cotejo/anclasPuo.md#L1			
+B568	mención	cotejo/planParesPuo.md#L1			
+B569	mención	cotejo/paresPuo.md#L1			
+B570	mención	cotejo/manoPuo.md#L1			
+B571	mención	cotejo/lexicoPuo.md#L1			
+B572	mención	cotejo/rotulosPuo.md#L1			
+B573	mención	cotejo/cuerpos.md#L1			
+B574	mención	cotejo/plan522f.md#L1			
+B575	mención	cotejo/exacto522f.md#L1			
+B576	mención	cotejo/aspa522.md#L1			
+B577	mención	cotejo/planVecinos522.md#L1			
+B578	mención	cotejo/vecinos522.md#L1			
+B579	mención	cotejo/flancos522.md#L1			
+B580	mención	cotejo/ediciones522.md#L1			
+B581	mención	cotejo/dosAriki.md#L1			
+B582	mención	cotejo/titulos522.md#L1			
+B583	mención	cotejo/entornos522.md#L1			
+B584	mención	cotejo/lamina522.md#L1			
+B585	mención	cotejo/cotejoCa3.md#L1			
+B586	mención	cotejo/persona522.md#L1			
+B587	mención	cotejo/control522f.md#L1			
+B588	mención	cotejo/keiti522.md#L1			
+B589	mención	cotejo/ariki522f.md#L1			
+B590	mención	cotejo/planEntre.md#L1			
+B591	mención	cotejo/cadenaEntre.md#L1			
+B592	mención	cotejo/vozEntre.md#L1			
+B593	mención	cotejo/anclasEntre.md#L1			
+B594	mención	cotejo/cortesEntre.md#L1			
+B595	mención	cotejo/giroEntre.md#L1			
+B596	mención	cotejo/dobleEntre.md#L1			
+B597	mención	cotejo/marcoEntre.md#L1			
+B598	mención	cotejo/ladoEntre.md#L1			
+B599	mención	cotejo/ciegoEntre.md#L1			
+B600	mención	cotejo/palabrasEntre.md#L1			
+B601	mención	cotejo/laminaHPQ.md#L1			
+B602	mención	cotejo/aa2HPQ.md#L1			
+B603	mención	cotejo/ladoHPQ.md#L1			
+B604	mención	cotejo/vageEntre.md#L1			
+B605	mención	cotejo/entre.md#L1			
+B606	mención	cotejo/tramo450.md#L1			
+B607	mención	cotejo/antesDeAspa.md#L1			
+B608	mención	cotejo/planCabeza.md#L1			
+B609	mención	cotejo/cruceCabeza.md#L1			
+B610	mención	cotejo/reservaCabeza.md#L1			
+B611	mención	cotejo/lamina003.md#L1			
+B612	mención	cotejo/familiaCabeza.md#L1			
+B613	mención	cotejo/colaCuatro.md#L1			
+B614	mención	cotejo/orden605.md#L1			
+B615	mención	cotejo/sitio605.md#L1			
+B616	mención	cotejo/permuta605.md#L1			
+B617	mención	cotejo/fragmentoF.md#L1			
+B618	mención	cotejo/balanceCabeza.md#L1			

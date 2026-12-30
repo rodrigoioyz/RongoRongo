@@ -1,0 +1,980 @@
+{
+  "revision": "895be00da0e80c20aa55c817a7fdf2ddb3f716c1",
+  "node": "24.14.0",
+  "raiz": [
+    "verificar.js",
+    [],
+    0,
+    "R258 OK"
+  ],
+  "series": [
+    [
+      "cotejo/verificar386.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "Verificados los 16 resultados de Node.js. La medición de imágenes se comprueba por separado en mano386.ps1."
+    ],
+    [
+      "cotejo/verificar522f.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "B574–B589. Nueve programas y controles cruzados correctos."
+    ],
+    [
+      "cotejo/verificarCabeza.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "OK B608-B618. Siete pruebas y controles cruzados."
+    ],
+    [
+      "cotejo/verificarCierre.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "OK niuCierre"
+    ],
+    [
+      "cotejo/verificarCuerpos.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "OK B557–B573 · 11 cálculos y comprobaciones cruzadas"
+    ],
+    [
+      "cotejo/verificarEntre.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "OK B590 a B605, 11 programas y controles cruzados"
+    ],
+    [
+      "cotejo/verificarEspacio.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "OK B543–B556 · nueve cálculos y comprobaciones del balance"
+    ],
+    [
+      "cotejo/verificarGesto.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "Cálculos comprobados 15 de 15"
+    ],
+    [
+      "cotejo/verificarIka.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "9 de 9 resultados verificados"
+    ],
+    [
+      "cotejo/verificarSerieHP.js",
+      [
+        "cotejo"
+      ],
+      0,
+      "12 de 12 resultados verificados"
+    ],
+    [
+      "baston/verificar530.js",
+      [],
+      0,
+      "Los 18 análisis coinciden con los JSON publicados. La inspección gráfica es manual."
+    ],
+    [
+      "baston/verificarAlcance.js",
+      [
+        "DATOS/I.csv",
+        "cotejo/tablets.json"
+      ],
+      0,
+      "OK B320–B347 · ocho comprobaciones y cruces entre archivos"
+    ],
+    [
+      "baston/verificarCortas.js",
+      [
+        "DATOS/I.csv"
+      ],
+      0,
+      "B98–B104 OK. Tres cálculos, 70 coordenadas y 11 imágenes de referencia. Los juicios de lectura son manuales."
+    ],
+    [
+      "baston/verificarDosLados.js",
+      [
+        "DATOS/I.csv",
+        "cotejo/tablets.json"
+      ],
+      0,
+      "OK · ocho análisis y controles cruzados B288–B319"
+    ],
+    [
+      "baston/verificarExternos.js",
+      [],
+      0,
+      "B53-B68 OK: 5 resultados. El cotejo de fuentes y dibujos es manual."
+    ],
+    [
+      "baston/verificarFinales.js",
+      [
+        "DATOS/I.csv",
+        "cotejo/tablets.json"
+      ],
+      0,
+      "OK B390 · Cruces entre archivos. Resultados regenerados 9/10"
+    ],
+    [
+      "baston/verificarFlancos.js",
+      [
+        "DATOS/I.csv",
+        "cotejo/tablets.json"
+      ],
+      0,
+      "OK · 12 salidas y controles cruzados en las dos matrices. Las lecturas de impresos e imágenes se auditan aparte."
+    ],
+    [
+      "baston/verificarGramatica.js",
+      [
+        "DATOS/I.csv"
+      ],
+      0,
+      "OK 12 resultados, coherencia entre tablas, fuente y dimensiones del recorte"
+    ],
+    [
+      "baston/verificarIdentidad.js",
+      [
+        "DATOS/I.csv",
+        "DATOS/Barthel_I.png"
+      ],
+      0,
+      "OK. Diez cálculos, doce detalles del calco y controles cruzados."
+    ],
+    [
+      "baston/verificarInformeG.js",
+      [],
+      0,
+      "OK B405. Seis conjuntos, dos transcripciones, diez controles gráficos externos."
+    ],
+    [
+      "baston/verificarMarcas.js",
+      [
+        "DATOS/I.csv",
+        "DATOS/I_stanzas.txt",
+        "DATOS/Barthel_I.png"
+      ],
+      0,
+      "OK 7 imágenes. Las interpretaciones son manuales."
+    ],
+    [
+      "baston/verificarNoventa.js",
+      [
+        "DATOS/I.csv",
+        "DATOS/Barthel_I.png"
+      ],
+      0,
+      "OK 16 resultados, ocho recortes de I y controles entre series. Las otras tres imágenes se verifican con fotosNoventa.ps1."
+    ],
+    [
+      "baston/verificarPapeles.js",
+      [
+        "DATOS/I.csv"
+      ],
+      0,
+      "OK. 16 cálculos y controles entre resultados. Las anotaciones de las fuentes requieren cotejo manual."
+    ],
+    [
+      "baston/verificarParentesco.js",
+      [
+        "DATOS/I.csv",
+        "cotejo/tablets.json"
+      ],
+      0,
+      "OK · ocho análisis y controles cruzados B261–B287"
+    ],
+    [
+      "baston/verificarPares.js",
+      [
+        "DATOS/I.csv"
+      ],
+      0,
+      "B80–B97 OK. 12 análisis y 5 recortes. Las lecturas de las fuentes requieren cotejo manual."
+    ],
+    [
+      "baston/verificarPuesto087.js",
+      [
+        "DATOS/I.csv",
+        "cotejo/tablets.json"
+      ],
+      0,
+      "OK B237–B260 · Diez salidas y controles cruzados. Las lecturas de los impresos se cotejan por separado."
+    ],
+    [
+      "baston/verificarRango.js",
+      [
+        "DATOS/I.csv",
+        "cotejo/tablets.json"
+      ],
+      0,
+      "OK B365 · Cruces de B348–B364. Pruebas regeneradas 6/7"
+    ],
+    [
+      "baston/verificarTres.js",
+      [],
+      0,
+      "OK 19 análisis. La verificación comprueba reproducibilidad, no interpretación."
+    ],
+    [
+      "baston/verificarVoces.js",
+      [
+        "DATOS/I.csv",
+        "cotejo/tablets.json"
+      ],
+      0,
+      "OK B210–B236 · 10 salidas y controles cruzados. Las fuentes lingüísticas requieren cotejo documental."
+    ]
+  ],
+  "cotejos": [
+    [
+      "aa8Ika.js",
+      0,
+      "OK aa8Ika"
+    ],
+    [
+      "alcance386.js",
+      0,
+      "OK alcance386"
+    ],
+    [
+      "alternanciaIka.js",
+      0,
+      "OK alternanciaIka"
+    ],
+    [
+      "alternar386.js",
+      0,
+      "OK alternar386"
+    ],
+    [
+      "anclasEntre.js",
+      0,
+      "OK anclasEntre"
+    ],
+    [
+      "anclasHenua.js",
+      0,
+      "OK anclasHenua"
+    ],
+    [
+      "anclasOnce.js",
+      0,
+      "OK anclasOnce"
+    ],
+    [
+      "anclasPuo.js",
+      0,
+      "OK anclasPuo"
+    ],
+    [
+      "anclasSerieHP.js",
+      0,
+      "OK anclasSerieHP"
+    ],
+    [
+      "antesDeAspa.js",
+      0,
+      "OK antesDeAspa"
+    ],
+    [
+      "articulo.js",
+      0,
+      "OK articulo"
+    ],
+    [
+      "aspa522.js",
+      0,
+      "OK aspa522"
+    ],
+    [
+      "aveRei.js",
+      0,
+      "OK aveRei"
+    ],
+    [
+      "barrasCierre.js",
+      0,
+      "OK barrasCierre"
+    ],
+    [
+      "baston.js",
+      0,
+      "OK baston"
+    ],
+    [
+      "bastonGesto.js",
+      0,
+      "OK bastonGesto"
+    ],
+    [
+      "borde386.js",
+      0,
+      "OK borde386"
+    ],
+    [
+      "bordesIka.js",
+      0,
+      "OK bordesIka"
+    ],
+    [
+      "br4Gesto.js",
+      0,
+      "OK br4Gesto"
+    ],
+    [
+      "branquiasOnce.js",
+      0,
+      "OK branquiasOnce"
+    ],
+    [
+      "brazoA.js",
+      0,
+      "OK brazoA"
+    ],
+    [
+      "brazoI.js",
+      0,
+      "OK brazoI"
+    ],
+    [
+      "cabezasPuo.js",
+      0,
+      "OK cabezasPuo"
+    ],
+    [
+      "cadenaEntre.js",
+      0,
+      "OK cadenaEntre"
+    ],
+    [
+      "cadenaSerieHP.js",
+      0,
+      "OK cadenaSerieHP"
+    ],
+    [
+      "ciegoEntre.js",
+      0,
+      "OK ciegoEntre"
+    ],
+    [
+      "coberturaCuerpos.js",
+      0,
+      "OK coberturaCuerpos"
+    ],
+    [
+      "colaCuatro.js",
+      0,
+      "OK colaCuatro"
+    ],
+    [
+      "colas386.js",
+      0,
+      "OK colas386"
+    ],
+    [
+      "competidores.js",
+      0,
+      "OK competidores"
+    ],
+    [
+      "contornoAHP.js",
+      0,
+      "OK contornoAHP"
+    ],
+    [
+      "contornoI.js",
+      0,
+      "OK contornoI"
+    ],
+    [
+      "control069.js",
+      0,
+      "OK control069"
+    ],
+    [
+      "control522f.js",
+      0,
+      "OK control522f"
+    ],
+    [
+      "copias386.js",
+      0,
+      "OK copias386"
+    ],
+    [
+      "copiasOnce.js",
+      0,
+      "OK copiasOnce"
+    ],
+    [
+      "cortesEntre.js",
+      0,
+      "OK cortesEntre"
+    ],
+    [
+      "cruceCabeza.js",
+      0,
+      "OK cruceCabeza"
+    ],
+    [
+      "da4Gesto.js",
+      0,
+      "OK da4Gesto"
+    ],
+    [
+      "detalle386.js",
+      0,
+      "OK detalle386"
+    ],
+    [
+      "diezCierre.js",
+      0,
+      "OK diezCierre"
+    ],
+    [
+      "disposicion386.js",
+      0,
+      "OK disposicion386"
+    ],
+    [
+      "distancia386.js",
+      0,
+      "OK distancia386"
+    ],
+    [
+      "dobleEntre.js",
+      0,
+      "OK dobleEntre"
+    ],
+    [
+      "doblesIka.js",
+      0,
+      "OK doblesIka"
+    ],
+    [
+      "dosAriki.js",
+      0,
+      "OK dosAriki"
+    ],
+    [
+      "dosReferencias.js",
+      0,
+      "OK dosReferencias"
+    ],
+    [
+      "dudaGesto.js",
+      0,
+      "OK dudaGesto"
+    ],
+    [
+      "ediciones522.js",
+      0,
+      "OK ediciones522"
+    ],
+    [
+      "entornos522.js",
+      0,
+      "OK entornos522"
+    ],
+    [
+      "escalaA.js",
+      0,
+      "OK escalaA"
+    ],
+    [
+      "espejoCierre.js",
+      0,
+      "OK espejoCierre"
+    ],
+    [
+      "ev6.js",
+      0,
+      "OK ev6"
+    ],
+    [
+      "ev7386.js",
+      0,
+      "OK ev7386"
+    ],
+    [
+      "exacto522f.js",
+      0,
+      "OK exacto522f"
+    ],
+    [
+      "familiaCabeza.js",
+      0,
+      "OK familiaCabeza"
+    ],
+    [
+      "flancos522.js",
+      0,
+      "OK flancos522"
+    ],
+    [
+      "formasIka.js",
+      0,
+      "OK formasIka"
+    ],
+    [
+      "fragmentoF.js",
+      0,
+      "OK fragmentoF"
+    ],
+    [
+      "franja.js",
+      0,
+      "OK franja"
+    ],
+    [
+      "fraseCierre.js",
+      0,
+      "OK fraseCierre"
+    ],
+    [
+      "fronteraDoble.js",
+      0,
+      "OK fronteraDoble"
+    ],
+    [
+      "giroEntre.js",
+      0,
+      "OK giroEntre"
+    ],
+    [
+      "grupoCuerpos.js",
+      0,
+      "OK grupoCuerpos"
+    ],
+    [
+      "insercion386.js",
+      0,
+      "OK insercion386"
+    ],
+    [
+      "inventarioDoble.js",
+      0,
+      "OK inventarioDoble"
+    ],
+    [
+      "inversion069.js",
+      0,
+      "OK inversion069"
+    ],
+    [
+      "keitiGesto.js",
+      0,
+      "OK keitiGesto"
+    ],
+    [
+      "kioreGesto.js",
+      0,
+      "OK kioreGesto"
+    ],
+    [
+      "kokore.js",
+      0,
+      "OK kokore"
+    ],
+    [
+      "ladoEntre.js",
+      0,
+      "OK ladoEntre"
+    ],
+    [
+      "ladosRei.js",
+      0,
+      "OK ladosRei"
+    ],
+    [
+      "letras386.js",
+      0,
+      "OK letras386"
+    ],
+    [
+      "limitesGesto.js",
+      0,
+      "OK limitesGesto"
+    ],
+    [
+      "listas.js",
+      0,
+      "OK listas"
+    ],
+    [
+      "manoPuo.js",
+      0,
+      "OK manoPuo"
+    ],
+    [
+      "manos386.js",
+      0,
+      "OK manos386"
+    ],
+    [
+      "marcoBS.js",
+      0,
+      "OK marcoBS"
+    ],
+    [
+      "marcoEntre.js",
+      0,
+      "OK marcoEntre"
+    ],
+    [
+      "marcos386.js",
+      0,
+      "OK marcos386"
+    ],
+    [
+      "meaSerieHP.js",
+      0,
+      "OK meaSerieHP"
+    ],
+    [
+      "metoro.js",
+      0,
+      "OK metoro"
+    ],
+    [
+      "mismaLineaI.js",
+      0,
+      "OK mismaLineaI"
+    ],
+    [
+      "mixtas.js",
+      0,
+      "OK mixtas"
+    ],
+    [
+      "modelosSerieHP.js",
+      0,
+      "OK modelosSerieHP"
+    ],
+    [
+      "niuCierre.js",
+      0,
+      "OK niuCierre"
+    ],
+    [
+      "nombresSerieHP.js",
+      0,
+      "OK nombresSerieHP"
+    ],
+    [
+      "numeroIka.js",
+      0,
+      "OK numeroIka"
+    ],
+    [
+      "ordenBv6.js",
+      0,
+      "OK ordenBv6"
+    ],
+    [
+      "ordenDiezHP.js",
+      0,
+      "OK ordenDiezHP"
+    ],
+    [
+      "ordenDoble.js",
+      0,
+      "OK ordenDoble"
+    ],
+    [
+      "ordenSerieHP.js",
+      0,
+      "OK ordenSerieHP"
+    ],
+    [
+      "pahuGesto.js",
+      0,
+      "OK pahuGesto"
+    ],
+    [
+      "palabrasEntre.js",
+      0,
+      "OK palabrasEntre"
+    ],
+    [
+      "paraleloDoble.js",
+      0,
+      "OK paraleloDoble"
+    ],
+    [
+      "paresIka.js",
+      0,
+      "OK paresIka"
+    ],
+    [
+      "paresPuo.js",
+      0,
+      "OK paresPuo"
+    ],
+    [
+      "parientes.js",
+      0,
+      "OK parientes"
+    ],
+    [
+      "pecesSerieHP.js",
+      0,
+      "OK pecesSerieHP"
+    ],
+    [
+      "permuta605.js",
+      0,
+      "OK permuta605"
+    ],
+    [
+      "personasDoble.js",
+      0,
+      "OK personasDoble"
+    ],
+    [
+      "piezaGesto.js",
+      0,
+      "OK piezaGesto"
+    ],
+    [
+      "piriDoble.js",
+      0,
+      "OK piriDoble"
+    ],
+    [
+      "posicion.js",
+      0,
+      "OK posicion"
+    ],
+    [
+      "predicadoDoble.js",
+      0,
+      "OK predicadoDoble"
+    ],
+    [
+      "quitarSerieHP.js",
+      0,
+      "OK quitarSerieHP"
+    ],
+    [
+      "rangoHenua.js",
+      0,
+      "OK rangoHenua"
+    ],
+    [
+      "recuperacion.js",
+      0,
+      "OK recuperacion"
+    ],
+    [
+      "referencias.js",
+      0,
+      "OK referencias"
+    ],
+    [
+      "registroHv6.js",
+      0,
+      "OK registroHv6"
+    ],
+    [
+      "reiHenua.js",
+      0,
+      "OK reiHenua"
+    ],
+    [
+      "relevo386.js",
+      0,
+      "OK relevo386"
+    ],
+    [
+      "reservaCabeza.js",
+      0,
+      "OK reservaCabeza"
+    ],
+    [
+      "reservaGesto.js",
+      0,
+      "OK reservaGesto"
+    ],
+    [
+      "revaIka.js",
+      0,
+      "OK revaIka"
+    ],
+    [
+      "rimaGesto.js",
+      0,
+      "OK rimaGesto"
+    ],
+    [
+      "rotulosPuo.js",
+      0,
+      "OK rotulosPuo"
+    ],
+    [
+      "segundoDoble.js",
+      0,
+      "OK segundoDoble"
+    ],
+    [
+      "separarMano.js",
+      0,
+      "OK separarMano"
+    ],
+    [
+      "serieNueva.js",
+      0,
+      "OK serieNueva"
+    ],
+    [
+      "sieteOnce.js",
+      0,
+      "OK sieteOnce"
+    ],
+    [
+      "sitio605.js",
+      0,
+      "OK sitio605"
+    ],
+    [
+      "sitiosEspacio.js",
+      0,
+      "OK sitiosEspacio"
+    ],
+    [
+      "soportesOnce.js",
+      0,
+      "OK soportesOnce"
+    ],
+    [
+      "terceraSerieHP.js",
+      0,
+      "OK terceraSerieHP"
+    ],
+    [
+      "testigos.js",
+      0,
+      "OK testigos"
+    ],
+    [
+      "titulos522.js",
+      0,
+      "OK titulos522"
+    ],
+    [
+      "tramo450.js",
+      0,
+      "OK tramo450"
+    ],
+    [
+      "trazosOnce.js",
+      0,
+      "OK B439"
+    ],
+    [
+      "tresGesto.js",
+      0,
+      "OK tresGesto"
+    ],
+    [
+      "tuuSerieHP.js",
+      0,
+      "OK tuuSerieHP"
+    ],
+    [
+      "vageEntre.js",
+      0,
+      "OK vageEntre"
+    ],
+    [
+      "variantesCierre.js",
+      0,
+      "OK variantesCierre"
+    ],
+    [
+      "vecindadGesto.js",
+      0,
+      "OK vecindadGesto"
+    ],
+    [
+      "vecinos386.js",
+      0,
+      "OK vecinos386"
+    ],
+    [
+      "vecinos522.js",
+      0,
+      "OK vecinos522"
+    ],
+    [
+      "verbosGesto.js",
+      0,
+      "OK verbosGesto"
+    ],
+    [
+      "vocabularioOnce.js",
+      0,
+      "OK vocabularioOnce"
+    ],
+    [
+      "voces.js",
+      0,
+      "OK voces"
+    ],
+    [
+      "voz386.js",
+      0,
+      "OK voz386"
+    ],
+    [
+      "vozCierre.js",
+      0,
+      "OK vozCierre"
+    ],
+    [
+      "vozEntre.js",
+      0,
+      "OK vozEntre"
+    ],
+    [
+      "vozIka.js",
+      0,
+      "OK vozIka"
+    ],
+    [
+      "vozOnce.js",
+      0,
+      "OK vozOnce"
+    ],
+    [
+      "vozSerieHP.js",
+      0,
+      "OK vozSerieHP"
+    ],
+    [
+      "vueloGesto.js",
+      0,
+      "OK vueloGesto"
+    ]
+  ]
+}

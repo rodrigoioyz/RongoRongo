@@ -1,0 +1,117 @@
+{
+  "desde": 6,
+  "hasta": 85,
+  "cobertura": 80,
+  "metodo": "Cotejo visual independiente de las filas 6 a 85 de Cotejo con los facsímiles del PDF de Barthel, pp. 174–175, 177, 179–180, 184–185. Se aplican las instrucciones de Cómo hacerlo. En las filas con incógnita, el dictamen afecta al resto de las palabras. Las filas sin observación coinciden según esos criterios.",
+  "balance": {
+    "coincidencias_sin_observaciones": 70,
+    "incognitas_con_resto_coincidente": 8,
+    "diferencias_lexicas": 1,
+    "coincidencias_con_nota_editorial": 1
+  },
+  "observaciones": [
+    {
+      "fila": 10,
+      "linea": "Br4",
+      "segmento": 19,
+      "pagina": "174",
+      "barthel": "kua huki ko te manu utu huki a ruga o te tagata mai tae rere i te toki",
+      "incognita": null,
+      "veredicto": "No",
+      "motivo": "El impreso dice «utu» tras «manu». El digital tiene «tuu»."
+    },
+    {
+      "fila": 19,
+      "linea": "Br4",
+      "segmento": 28,
+      "pagina": "174",
+      "barthel": "hakahunu kua tupu te kihikihi i te henua",
+      "incognita": "hakahunu",
+      "veredicto": "Sí",
+      "motivo": "Incógnita. Se lee con n, distinta de la m de la fila 62."
+    },
+    {
+      "fila": 20,
+      "linea": "Br4",
+      "segmento": 29,
+      "pagina": "174–175",
+      "barthel": "e tae ai ihe tagata hakakaikai toki (durchgestrichen: kua kake) tae ai ihe tagata tua tino e hiti",
+      "incognita": null,
+      "veredicto": "Sí",
+      "motivo": "Coinciden las palabras impresas. El digital incorpora la nota alemana «durchgestrichen» y las palabras tachadas «kua kake». Para analizar el recitado conviene aislar el paréntesis completo y conservarlo en la transcripción documental."
+    },
+    {
+      "fila": 21,
+      "linea": "Br10",
+      "segmento": 21,
+      "pagina": "177",
+      "barthel": "koia anake",
+      "incognita": "anake",
+      "veredicto": "Sí",
+      "motivo": "Incógnita."
+    },
+    {
+      "fila": 22,
+      "linea": "Br10",
+      "segmento": 22,
+      "pagina": "177",
+      "barthel": "ka mou ia",
+      "incognita": "mou",
+      "veredicto": "Sí",
+      "motivo": "Incógnita."
+    },
+    {
+      "fila": 34,
+      "linea": "Br10",
+      "segmento": 34,
+      "pagina": "177",
+      "barthel": "koia ra kua hoki to rarahoi",
+      "incognita": "rarahoi",
+      "veredicto": "Sí",
+      "motivo": "Incógnita."
+    },
+    {
+      "fila": 44,
+      "linea": "Bv8",
+      "segmento": 27,
+      "pagina": "179",
+      "barthel": "ki te tuiga o te ika",
+      "incognita": "tuiga",
+      "veredicto": "Sí",
+      "motivo": "Incógnita."
+    },
+    {
+      "fila": 62,
+      "linea": "Bv9",
+      "segmento": 22,
+      "pagina": "180",
+      "barthel": "hakahumu i te vai",
+      "incognita": "hakahumu",
+      "veredicto": "Sí",
+      "motivo": "Incógnita. Se lee con m."
+    },
+    {
+      "fila": 64,
+      "linea": "Bv9",
+      "segmento": 24,
+      "pagina": "180",
+      "barthel": "ko te metimeti",
+      "incognita": "metimeti",
+      "veredicto": "Sí",
+      "motivo": "Incógnita."
+    },
+    {
+      "fila": 77,
+      "linea": "Ab5",
+      "segmento": 30,
+      "pagina": "184",
+      "barthel": "o te tagata ui ki te tahana",
+      "incognita": "tahana",
+      "veredicto": "Sí",
+      "motivo": "Incógnita."
+    }
+  ],
+  "dudas": [
+    "En la fila 20 la coincidencia se refiere al impreso. La nota no permite inferir que se recitara el pasaje tachado."
+  ]
+}

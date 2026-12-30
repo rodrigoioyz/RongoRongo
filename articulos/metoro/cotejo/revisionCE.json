@@ -1,0 +1,1279 @@
+{
+  "metodo": "Lectura visual con claves, posterior al cotejo ciego. Se usan los números de segmento originales de pm.cargar anteriores a las correcciones. Los números de página corresponden al impreso y se resta 168 para obtener la página del PDF. Las coincidencias de grafía no prueban identidad léxica. Se revisaron los códigos de frecuencia uno en todo el conjunto de 83 líneas que se localizan en C o E, no todos los vocablos de ambas tablillas.",
+  "fuente": "Barthel_169-225.pdf",
+  "sha256": "84701765b12a32c7e14fff0bb81657edd5b14399e64a50304b9df7b7fb44b757",
+  "correcciones_iniciales": [
+    {
+      "linea": "Cb4",
+      "segmento": 14,
+      "pagina": 191,
+      "antes": [
+        640,
+        40,
+        39,
+        5,
+        3,
+        66,
+        189
+      ],
+      "impreso": "(ausgestrichen: manu rere ki te hau tea)",
+      "estado": "confirmada",
+      "motivo": "Excluir el inciso tachado del análisis principal. Conservarlo en la transcripción documental."
+    },
+    {
+      "linea": "Cb10",
+      "segmento": 1,
+      "pagina": 192,
+      "antes": [
+        0,
+        188
+      ],
+      "impreso": "Ku hakaraoa",
+      "estado": "confirmada",
+      "motivo": "Cambiar ka por ku."
+    },
+    {
+      "linea": "Cb10",
+      "segmento": 3,
+      "pagina": 192,
+      "antes": [
+        188
+      ],
+      "impreso": "hakarava",
+      "estado": "confirmada",
+      "motivo": "Corregir el segundo término de esta serie, distinto de los segmentos 1 y 5."
+    },
+    {
+      "linea": "Cb12",
+      "segmento": 19,
+      "pagina": 192,
+      "antes": [
+        5,
+        3,
+        265,
+        194
+      ],
+      "impreso": "te vage Rei",
+      "estado": "confirmada",
+      "motivo": "Suprimir ki. La línea anterior sí contiene ki te vage Rei."
+    },
+    {
+      "linea": "Er1",
+      "segmento": 22,
+      "pagina": 195,
+      "antes": [
+        7,
+        28,
+        27,
+        29
+      ],
+      "impreso": "e agaagata era e",
+      "estado": "confirmada",
+      "motivo": "Sustituir el texto. Los segmentos digitales 22 y 23 coinciden con Er2.11–12 y no con este pasaje."
+    },
+    {
+      "linea": "Er1",
+      "segmento": 23,
+      "pagina": 195,
+      "antes": [
+        5,
+        593,
+        13,
+        36,
+        111,
+        7
+      ],
+      "impreso": null,
+      "estado": "confirmada",
+      "motivo": "Eliminar. Tras el segmento anterior sigue ka oho koe."
+    },
+    {
+      "linea": "Er2",
+      "segmento": 34,
+      "pagina": 196,
+      "antes": [
+        7,
+        28,
+        133,
+        102,
+        2,
+        3,
+        87
+      ],
+      "impreso": "e tagata tu ara i te toki",
+      "estado": "confirmada",
+      "motivo": "Corregir tua por tu. A continuación sí se lee kua tua koia."
+    },
+    {
+      "linea": "Er5",
+      "segmento": 37,
+      "pagina": 196,
+      "antes": [
+        40,
+        190
+      ],
+      "impreso": "manu haaati",
+      "estado": "confirmada",
+      "motivo": "Hay tres a consecutivas."
+    },
+    {
+      "linea": "Er7",
+      "segmento": 13,
+      "pagina": 197,
+      "antes": [
+        3,
+        70
+      ],
+      "impreso": "te rima – moea – te pepe – te henua – te rima",
+      "estado": "confirmada",
+      "motivo": "Restituir cuatro segmentos después de te rima."
+    },
+    {
+      "linea": "Er7",
+      "segmento": 21,
+      "pagina": 197,
+      "antes": [
+        null
+      ],
+      "impreso": "2",
+      "estado": "confirmada",
+      "motivo": "Cifra aislada, sin palabra. Mantener en el registro diplomático. Hay otro 2 en Er6.39, marama 2."
+    },
+    {
+      "linea": "Er7",
+      "segmento": 34,
+      "pagina": 197,
+      "antes": [
+        194,
+        694
+      ],
+      "impreso": "Rei hakairia",
+      "estado": "confirmada",
+      "motivo": "Sustituir etemanukaii por hakairia."
+    },
+    {
+      "linea": "Er7",
+      "segmento": 40,
+      "pagina": 197,
+      "antes": [
+        2,
+        3,
+        154,
+        117
+      ],
+      "impreso": "i te hatu hoi",
+      "estado": "descartar",
+      "motivo": "Descartar la sustitución de i por ïa. La ampliación confirma i."
+    }
+  ],
+  "omisiones": [
+    {
+      "linea": "Cb5",
+      "segmento": 9,
+      "pagina": 191,
+      "antes": [
+        28,
+        83,
+        123,
+        345
+      ],
+      "impreso": "tagata maú kihikihi erua",
+      "estado": "revisar",
+      "motivo": "Restituir maú."
+    },
+    {
+      "linea": "Cb13",
+      "segmento": 7,
+      "pagina": 193,
+      "antes": [
+        3,
+        48,
+        196,
+        55
+      ],
+      "impreso": "te ariki puo haú",
+      "estado": "revisar",
+      "motivo": "Restituir haú."
+    },
+    {
+      "linea": "Ca6",
+      "segmento": 3,
+      "pagina": 194,
+      "antes": [
+        16,
+        66,
+        3,
+        55,
+        13,
+        36,
+        66,
+        189
+      ],
+      "impreso": "kua hau te haú o to hau tea",
+      "estado": "revisar",
+      "motivo": "Restituir haú tras te."
+    },
+    {
+      "linea": "Er4",
+      "segmento": 51,
+      "pagina": 196,
+      "antes": [
+        3,
+        685,
+        7,
+        48,
+        196,
+        55,
+        166
+      ],
+      "impreso": "te hipuga e ariki puo haú ra",
+      "estado": "revisar",
+      "motivo": "Restituir haú."
+    },
+    {
+      "linea": "Ev6",
+      "segmento": 31,
+      "pagina": 199,
+      "antes": [
+        55,
+        72
+      ],
+      "impreso": "haú hia",
+      "estado": "revisar",
+      "motivo": "Restituir haú."
+    },
+    {
+      "linea": "Er9",
+      "segmento": 11,
+      "pagina": 197,
+      "antes": [
+        700,
+        701
+      ],
+      "impreso": "takaure",
+      "estado": "revisar",
+      "motivo": "Omitir el código 700. No hay palabra entre el guion y takaure. Revisar si 701 se unifica con 674."
+    },
+    {
+      "linea": "Ev2",
+      "segmento": 12,
+      "pagina": 198,
+      "antes": [
+        706
+      ],
+      "impreso": "aveave te kahi",
+      "estado": "revisar",
+      "motivo": "Unir 12 y 13 si se siguen los guiones del impreso. El salto de renglón carece de guion separador."
+    }
+  ],
+  "codigos": [
+    {
+      "codigo": 630,
+      "vocabulario": "maeva",
+      "lectura": "maeva",
+      "estado": "confirmada",
+      "pagina": 190,
+      "linea": "Cb1",
+      "segmento": 8,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [
+        422
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 631,
+      "vocabulario": "higa",
+      "lectura": "higa",
+      "estado": "confirmada",
+      "pagina": 190,
+      "linea": "Cb1",
+      "segmento": 12,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 633,
+      "vocabulario": "ga",
+      "lectura": "ga",
+      "estado": "confirmada",
+      "pagina": 190,
+      "linea": "Cb1",
+      "segmento": 14,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 634,
+      "vocabulario": "hono",
+      "lectura": "hono",
+      "estado": "confirmada",
+      "pagina": 191,
+      "linea": "Cb2",
+      "segmento": 3,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 636,
+      "vocabulario": "huga",
+      "lectura": "huga",
+      "estado": "confirmada",
+      "pagina": 191,
+      "linea": "Cb2",
+      "segmento": 18,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 637,
+      "vocabulario": "kue",
+      "lectura": "kue",
+      "estado": "confirmada",
+      "pagina": 191,
+      "linea": "Cb2",
+      "segmento": 26,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 638,
+      "vocabulario": "tapu",
+      "lectura": "tapu",
+      "estado": "confirmada",
+      "pagina": 191,
+      "linea": "Cb2",
+      "segmento": 26,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 640,
+      "vocabulario": "ausgestrichen",
+      "lectura": "ausgestrichen",
+      "estado": "nota",
+      "pagina": 191,
+      "linea": "Cb4",
+      "segmento": 14,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": "Dentro de la nota alemana que introduce el tachado de Cb4.14."
+    },
+    {
+      "codigo": 641,
+      "vocabulario": "tu",
+      "lectura": "tu",
+      "estado": "confirmada",
+      "pagina": 191,
+      "linea": "Cb5",
+      "segmento": 19,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [
+        53
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 642,
+      "vocabulario": "harepure",
+      "lectura": "harepure",
+      "estado": "confirmada",
+      "pagina": 191,
+      "linea": "Cb5",
+      "segmento": 22,
+      "posicion_digital": 6,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 646,
+      "vocabulario": "vai",
+      "lectura": "Vai",
+      "estado": "confirmada",
+      "pagina": 192,
+      "linea": "Cb9",
+      "segmento": 1,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [
+        111
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 647,
+      "vocabulario": "kuku",
+      "lectura": "kuku",
+      "estado": "confirmada",
+      "pagina": 192,
+      "linea": "Cb9",
+      "segmento": 6,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 648,
+      "vocabulario": "hakatino",
+      "lectura": "hakatino",
+      "estado": "confirmada",
+      "pagina": 192,
+      "linea": "Cb9",
+      "segmento": 12,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 649,
+      "vocabulario": "ruga",
+      "lectura": "ruga",
+      "estado": "confirmada",
+      "pagina": 192,
+      "linea": "Cb10",
+      "segmento": 13,
+      "posicion_digital": 6,
+      "otros_codigos_de_la_misma_grafia": [
+        35
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 650,
+      "vocabulario": "hakahitihiti",
+      "lectura": "hakahitihiti",
+      "estado": "confirmada",
+      "pagina": 192,
+      "linea": "Cb11",
+      "segmento": 10,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 651,
+      "vocabulario": "hurihia",
+      "lectura": "hurihia",
+      "estado": "confirmada",
+      "pagina": 192,
+      "linea": "Cb11",
+      "segmento": 28,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 652,
+      "vocabulario": "mamahia",
+      "lectura": "mamahia",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Cb13",
+      "segmento": 10,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 654,
+      "vocabulario": "inoino",
+      "lectura": "inoino",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Cb13",
+      "segmento": 28,
+      "posicion_digital": 4,
+      "otros_codigos_de_la_misma_grafia": [
+        228
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 656,
+      "vocabulario": "hakaitiiti",
+      "lectura": "hakaitiiti",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Cb14",
+      "segmento": 20,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 657,
+      "vocabulario": "koia",
+      "lectura": "koia",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Ca13",
+      "segmento": 7,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [
+        24
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 658,
+      "vocabulario": "tahoga",
+      "lectura": "tahoga",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Ca13",
+      "segmento": 7,
+      "posicion_digital": 6,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 659,
+      "vocabulario": "marakapa",
+      "lectura": "marakapa",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Ca13",
+      "segmento": 10,
+      "posicion_digital": 9,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 660,
+      "vocabulario": "okahia",
+      "lectura": "okahia",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Ca12",
+      "segmento": 15,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 661,
+      "vocabulario": "paupau",
+      "lectura": "paupau",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Ca12",
+      "segmento": 26,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 662,
+      "vocabulario": "tutuu",
+      "lectura": "tutuu",
+      "estado": "confirmada",
+      "pagina": 193,
+      "linea": "Ca12",
+      "segmento": 27,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 670,
+      "vocabulario": "kaueue",
+      "lectura": "kaueue",
+      "estado": "confirmada",
+      "pagina": 194,
+      "linea": "Ca8",
+      "segmento": 14,
+      "posicion_digital": 7,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 671,
+      "vocabulario": "erima",
+      "lectura": "erima",
+      "estado": "confirmada",
+      "pagina": 194,
+      "linea": "Ca8",
+      "segmento": 17,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 672,
+      "vocabulario": "eono",
+      "lectura": "eono",
+      "estado": "confirmada",
+      "pagina": 194,
+      "linea": "Ca7",
+      "segmento": 2,
+      "posicion_digital": 4,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 673,
+      "vocabulario": "teketeke",
+      "lectura": "teketeke",
+      "estado": "confirmada",
+      "pagina": 194,
+      "linea": "Ca6",
+      "segmento": 11,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 675,
+      "vocabulario": "hakapekaga",
+      "lectura": "hakapekaga",
+      "estado": "confirmada",
+      "pagina": 194,
+      "linea": "Ca5",
+      "segmento": 20,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 676,
+      "vocabulario": "kotiga",
+      "lectura": "kotiga",
+      "estado": "confirmada",
+      "pagina": 195,
+      "linea": "Ca3",
+      "segmento": 14,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 677,
+      "vocabulario": "hakaraoa",
+      "lectura": "hakaraoa",
+      "estado": "confirmada",
+      "pagina": 195,
+      "linea": "Ca1",
+      "segmento": 22,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [
+        188
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 678,
+      "vocabulario": "vahu",
+      "lectura": "vahu",
+      "estado": "confirmada",
+      "pagina": 195,
+      "linea": "Er1",
+      "segmento": 1,
+      "posicion_digital": 7,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 679,
+      "vocabulario": "huku",
+      "lectura": "huku",
+      "estado": "confirmada",
+      "pagina": 195,
+      "linea": "Er1",
+      "segmento": 1,
+      "posicion_digital": 9,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 681,
+      "vocabulario": "vae",
+      "lectura": "vae",
+      "estado": "confirmada",
+      "pagina": 196,
+      "linea": "Er3",
+      "segmento": 20,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [
+        209
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 682,
+      "vocabulario": "taketake",
+      "lectura": "taketake",
+      "estado": "confirmada",
+      "pagina": 196,
+      "linea": "Er4",
+      "segmento": 6,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [
+        362
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 683,
+      "vocabulario": "ravaraga",
+      "lectura": "ravaraga",
+      "estado": "confirmada",
+      "pagina": 196,
+      "linea": "Er4",
+      "segmento": 49,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 685,
+      "vocabulario": "hipuga",
+      "lectura": "hipuga",
+      "estado": "confirmada",
+      "pagina": 196,
+      "linea": "Er4",
+      "segmento": 51,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 687,
+      "vocabulario": "tupuga",
+      "lectura": "tupuga",
+      "estado": "confirmada",
+      "pagina": 196,
+      "linea": "Er5",
+      "segmento": 31,
+      "posicion_digital": 5,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 689,
+      "vocabulario": "vera",
+      "lectura": "vera",
+      "estado": "confirmada",
+      "pagina": 196,
+      "linea": "Er6",
+      "segmento": 11,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 690,
+      "vocabulario": "taau",
+      "lectura": "taau",
+      "estado": "confirmada",
+      "pagina": 196,
+      "linea": "Er6",
+      "segmento": 20,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 691,
+      "vocabulario": "oro",
+      "lectura": "oro",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er6",
+      "segmento": 36,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 692,
+      "vocabulario": "hukihuki",
+      "lectura": "hukihuki",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er7",
+      "segmento": 6,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 693,
+      "vocabulario": "hakamoe",
+      "lectura": "hakamoe",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er7",
+      "segmento": 10,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 694,
+      "vocabulario": "etemanukaii",
+      "lectura": "hakairia",
+      "estado": "sustitución",
+      "pagina": 197,
+      "linea": "Er7",
+      "segmento": 34,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": "El impreso lee Rei hakairia."
+    },
+    {
+      "codigo": 695,
+      "vocabulario": "hupee",
+      "lectura": "hupee",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er8",
+      "segmento": 8,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [
+        375
+      ],
+      "nota": "El impreso encierra te hupee entre paréntesis."
+    },
+    {
+      "codigo": 696,
+      "vocabulario": "rero",
+      "lectura": "rero",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er8",
+      "segmento": 41,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 697,
+      "vocabulario": "hakahaganagana",
+      "lectura": "hakahaganagana",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er8",
+      "segmento": 45,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 698,
+      "vocabulario": "rapa",
+      "lectura": "Rapa",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er9",
+      "segmento": 7,
+      "posicion_digital": 5,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 699,
+      "vocabulario": "nehe",
+      "lectura": "nehe",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er9",
+      "segmento": 8,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 700,
+      "vocabulario": "¿?",
+      "lectura": null,
+      "estado": "sin_correspondencia",
+      "pagina": 197,
+      "linea": "Er9",
+      "segmento": 11,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": "El impreso presenta una sola palabra entre guiones. No hay un segundo vocablo que reconstruir."
+    },
+    {
+      "codigo": 701,
+      "vocabulario": "takaure",
+      "lectura": "takaure",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er9",
+      "segmento": 11,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [
+        674
+      ],
+      "nota": "La palabra impresa coincide con el código 674. Evitar duplicar la forma."
+    },
+    {
+      "codigo": 702,
+      "vocabulario": "popoi",
+      "lectura": "popoi",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Er9",
+      "segmento": 32,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 703,
+      "vocabulario": "vare",
+      "lectura": "vare",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Ev1",
+      "segmento": 1,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 704,
+      "vocabulario": "vanaga",
+      "lectura": "vanaga",
+      "estado": "confirmada",
+      "pagina": 197,
+      "linea": "Ev1",
+      "segmento": 4,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 706,
+      "vocabulario": "aveave",
+      "lectura": "aveave",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev2",
+      "segmento": 12,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": "No hay guion entre aveave y te kahi al cambiar de renglón."
+    },
+    {
+      "codigo": 707,
+      "vocabulario": "moto",
+      "lectura": "moto",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev2",
+      "segmento": 23,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 708,
+      "vocabulario": "pe",
+      "lectura": "pe",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev2",
+      "segmento": 25,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 709,
+      "vocabulario": "koira",
+      "lectura": "koira",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev2",
+      "segmento": 26,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 710,
+      "vocabulario": "taua",
+      "lectura": "taua",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev2",
+      "segmento": 26,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 711,
+      "vocabulario": "matiro",
+      "lectura": "matiro",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev2",
+      "segmento": 29,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 712,
+      "vocabulario": "rapai",
+      "lectura": "rapai",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev2",
+      "segmento": 30,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 713,
+      "vocabulario": "tuo",
+      "lectura": "tuo",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev3",
+      "segmento": 35,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 714,
+      "vocabulario": "tarai",
+      "lectura": "tarai",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev3",
+      "segmento": 40,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 715,
+      "vocabulario": "take",
+      "lectura": "take",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev4",
+      "segmento": 3,
+      "posicion_digital": 6,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 716,
+      "vocabulario": "matakao",
+      "lectura": "matakao",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev4",
+      "segmento": 6,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 717,
+      "vocabulario": "hakapau",
+      "lectura": "hakapau",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev4",
+      "segmento": 17,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 718,
+      "vocabulario": "toko",
+      "lectura": "toko",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev4",
+      "segmento": 49,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 719,
+      "vocabulario": "tokoga",
+      "lectura": "tokoga",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev4",
+      "segmento": 49,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 720,
+      "vocabulario": "romi",
+      "lectura": "romi",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev5",
+      "segmento": 17,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 722,
+      "vocabulario": "hakatopa",
+      "lectura": "hakatopa",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev5",
+      "segmento": 27,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 723,
+      "vocabulario": "kaoa",
+      "lectura": "kaoa",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev5",
+      "segmento": 30,
+      "posicion_digital": 8,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 724,
+      "vocabulario": "toka",
+      "lectura": "toka",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev5",
+      "segmento": 34,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 726,
+      "vocabulario": "kagore",
+      "lectura": "kagore",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev6",
+      "segmento": 17,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 727,
+      "vocabulario": "gagana",
+      "lectura": "gagana",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev6",
+      "segmento": 18,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 728,
+      "vocabulario": "hakapeka",
+      "lectura": "hakapeka",
+      "estado": "confirmada",
+      "pagina": 198,
+      "linea": "Ev6",
+      "segmento": 25,
+      "posicion_digital": 1,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 729,
+      "vocabulario": "koka",
+      "lectura": "koka",
+      "estado": "confirmada",
+      "pagina": 199,
+      "linea": "Ev7",
+      "segmento": 14,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 730,
+      "vocabulario": "tutu",
+      "lectura": "tutu",
+      "estado": "confirmada",
+      "pagina": 199,
+      "linea": "Ev7",
+      "segmento": 38,
+      "posicion_digital": 4,
+      "otros_codigos_de_la_misma_grafia": [
+        156
+      ],
+      "nota": ""
+    },
+    {
+      "codigo": 731,
+      "vocabulario": "okahega",
+      "lectura": "okahega",
+      "estado": "confirmada",
+      "pagina": 199,
+      "linea": "Ev7",
+      "segmento": 42,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 732,
+      "vocabulario": "maramarama",
+      "lectura": "maramarama",
+      "estado": "confirmada",
+      "pagina": 199,
+      "linea": "Ev8",
+      "segmento": 2,
+      "posicion_digital": 2,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 733,
+      "vocabulario": "hoe",
+      "lectura": "hoe",
+      "estado": "confirmada",
+      "pagina": 199,
+      "linea": "Ev8",
+      "segmento": 29,
+      "posicion_digital": 3,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    },
+    {
+      "codigo": 734,
+      "vocabulario": "papamea",
+      "lectura": "papamea",
+      "estado": "confirmada",
+      "pagina": 199,
+      "linea": "Ev8",
+      "segmento": 33,
+      "posicion_digital": 4,
+      "otros_codigos_de_la_misma_grafia": [],
+      "nota": ""
+    }
+  ]
+}

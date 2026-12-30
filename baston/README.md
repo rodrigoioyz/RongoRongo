@@ -1,6 +1,8 @@
 # Bastón de Santiago y tablilla de Honolulu B.3629
 
-**28 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
+**29 de diciembre de 2026** · [Estudio de partida](Informe_Baston_Y.md) · [Fotografías, dibujos y escaneos](grafia530.md) · [Volver al proyecto](../README.md)
+
+[Última serie B608–B618 · 003, 670, 671 y el orden de 605](../cotejo/balanceCabeza.md) · [B606–B607 · La posición de 099 y 522](../cotejo/antesDeAspa.md) · [B590–B605 · Entre 099 y 522](../cotejo/entre.md) · [B574–B589 · 522f y el título ariki](../cotejo/ariki522f.md) · [B557–B573 · Las manos, la cabeza y la voz](../cotejo/cuerpos.md) · [B543–B556 · El espacio de la mano](../cotejo/espacio.md) · [B525–B542 · Las manos de 384 y 386](../cotejo/gesto.md) · [B499–B524 · 386, *tagata* y los peces](../cotejo/tagata386.md) · [B485–B498 · 710, 711 y la palabra *ika*](../cotejo/ika.md) · [B471–B484 · Qué enumera 011.010 en H y P](../cotejo/serieHP.md) · [B459–B470 · El lugar de 002 y la lectura de 011.010](../cotejo/cierre.md)
 
 ## Tres preguntas sobre el Bastón y las demás tablillas
 
@@ -307,6 +309,24 @@ La pregunta tiene tres respuestas distintas. En la [comparación con letras](vec
 **Qué clase de diferencia se puede defender.** La posición de especificación dentro de una enumeración tiene respaldo. No hay un segundo contraste con 13 que permita predecir la misma oposición gramatical tras otra base. En los [ejemplos de rapanui histórico](hagaHistorica.md), el último elemento distingue personajes, variedades de un cultivo o la perspectiva desde la que se habla de un mismo referente. Un atributo puede integrar un nombre propio. Leer *haga* como «bahía», 13 como «tierra», 110 como *huki* o 200 como nombre de un individuo excede los datos. [Controles de las tres palabras](vozFinales.md) · [El compuesto 10.110 de Keiti](formulasFinales.md).
 
 La evidencia que discriminaría los análisis es una nueva versión con la entrada de 200 y los dos lugares anteriores conservados, o un pasaje con recitado independiente que mantenga la misma base, el mismo cierre y un referente identificable. Ampliar la ventana sobre la misma lista no resolvería por sí solo esta limitación.
+
+## 013, 110 y 200 en los calcos, Tahua y el reverso de G
+
+**28 de diciembre de 2026 · B391–B405** · [Informe de partida y correcciones](planInformeG.md) · [Comprobación de resultados](verificarInformeG.js)
+
+**La distinción más clara es de posición y de composición.** Hay dos entradas diferentes en P y Q, una con 110 o 110a y otra con 13. Atribuir un significado distinto al 110y de H en el lugar del 13 es más difícil. En el calco, su trazo central se aparta del eje de manera parecida a los 13 de P y Q. Fuera de esa lista la medida falla incluso en el 13 sin V del Bastón. Se mantienen los códigos publicados.
+
+| Pregunta | Resultado que permite discriminar |
+|---|---|
+| ¿Dos palabras distintas detrás de 13 y V13? | [I3 #30 e I5 #115](controlesHQ.md) comparten con I13 #48 dos salientes a la derecha. Los primeros llevan V y el último no. En la misma línea I5 hay otro V13 con salientes a ambos lados. La etiqueta no define una oposición gráfica única. |
+| ¿Qué comparten las entradas de P? | Al alinear por los cinco intervalos finales con Tahua, [las tres entradas de 27, 13 y 200](anclaAP.md) conservan la mano 61 de forma explícita en P e integrada en 552, 551 y 301 en A según el inventario de Barthel. En la entrada de 110 aparece otra mano en P. El rasgo común no explica por sí solo qué distingue a los tres finales. |
+| ¿Es el 301 de Tahua otra forma de 200? | [Con la lectura impresa 301.8](otraMano.md) coincide también 8, pero cambian la cabeza, el orden descriptivo y la agrupación. Con 301.82 en ambas matrices cambia otro elemento. No se recuperó otro par con un acompañante distinto. |
+| ¿Qué se mantiene en G? | [Gv6 #8–19](capaG.md) repite 280, 730 y 517 alrededor de 200. Con 222 aparece 62.73. En Gv2 la flecha dentada vuelve con 722 y una posible parte desconocida. El centro 200 puede ser una designación común en esa sección. Leerlo como título sigue dependiendo de la identificación de la cabeza y de dónde se divida la lista. |
+| ¿Qué aporta el recitado? | En [Er5](vozCuerpo.md) la oposición *te garu* frente a *o te garu* admite más de una asignación al par 300.53 y 200.53. En Ev6, fijar *tagata* a 200.22 para deducir por descarte el contenido de 10.110 carece de confirmación en las otras cuatro apariciones de 200.22. |
+
+**Límite de la conclusión.** No hay un contraste que identifique a la vez un signo que cambia solo, dos referentes conocidos y una diferencia lingüística que se repita fuera de ese pasaje. Una expresión común puede entrar en un nombre o describir a varias personas. Quedan sin decidir el valor fonético, el título concreto y la clase de palabra. Las lecturas añadidas en G no cambian el [resultado sobre 021 y 090](#el-alcance-de-021-y-las-dos-grafías-de-13) del Bastón.
+
+**Dónde comprobarlo.** Para el contraste gráfico, Hr5 #56 frente a Pr5 #44 y Qr5 #47 y la forma de las cabezas en Gv6 frente a la lista de H, P y Q. Para la hipótesis de composición, el comienzo de Oa5 y los dos acompañantes discutidos de Qv5 y Qv7. Una nueva lectura material resolvería la forma en esos puntos. Para establecer el significado haría falta además un contraste independiente en una fuente lingüística.
 
 ## El punto de partida
 
@@ -688,8 +708,303 @@ Los documentos conservan el orden de la investigación. B04 precisa las equivale
 | [B386–B388 · Pares orales](paresHaga.md) | Búsqueda inversa y tres pares en los que cambia solo una palabra. |
 | [B389 · Otro 27 ante 15](salidaFinales.md) | Control de Sa6 y alcance del orden de la lista. |
 | [B390 · Balance](#qué-distingue-a-013-027-110-y-200) | [Verificación y cruces de los diez resultados](verificarFinales.js). |
+| [B391 · Antecedentes](planInformeG.md) | Distinguir el recitado, las correcciones y los resultados previos. |
+| [B392–B394 · Reverso de G](capaG.md) | Separar el retorno de un componente de la repetición completa y controlar el centro 200. |
+| [B395–B396 · Calcos de H, P y Q](trazosHQ.md) | Medir la posición del trazo y su dependencia de la ventana elegida. |
+| [B397 · Diez controles](controlesHQ.md) | Contrastar las grafías en el Bastón, B, E y S. |
+| [B398–B400 · Serie de Tahua](anclaAP.md) | Buscar el final compartido y aislar los cambios de cuerpo, mano y signo acompañante. |
+| [B401–B403 · Voz y perfil](vozCuerpo.md) | Conservar el resto del grupo y comprobar las atribuciones de Keiti. |
+| [B404 · Variante del impreso](otraMano.md) | Buscar el cambio de disposición con cualquier acompañante, incluida la pista de Berlín. |
+| [B405 · Balance](#013-110-y-200-en-los-calcos-tahua-y-el-reverso-de-g) | [Cruzar los seis conjuntos de resultados](verificarInformeG.js). |
+| [B406 · Un 013, dos alineaciones](crucesCopias.md) | Verificar qué posiciones se cuentan varias veces al comparar H, P y Q. |
+| [B407 · Plan de cotejo](../cotejo/plan.md) | Distinguir las pruebas del proyecto de las 29 secciones de rochal. |
+| [B408 · Sustituciones](../cotejo/testigos.md) | Separar comparaciones que reutilizan una misma posición. |
+| [B409 · Vecinos](../cotejo/recuperacion.md) | Medir la recuperación de un signo conocido en otra pieza. |
+| [B410 · Listas](../cotejo/listas.md) | Diferenciar igualdad de entradas y pertenencia a una familia de 380.001. |
+| [B411 · Ev6](../cotejo/ev6.md) | Localizar 200.022, 010.110 y V13 bajo las dos numeraciones. |
+| [B412 · Mamari](../cotejo/kokore.md) | Mantener los tamaños de los siete tramos y variar su orden. |
+| [B413 · Dos recitadores](../cotejo/voces.md) | Evaluar las doce asociaciones posibles con dos piezas distintas. |
+| [B414 · El sexto 013](../cotejo/baston.md) | Localizar los segmentos y el desacuerdo de I11 en 200.076 ante 021. |
+| [B415 · Metoro](../cotejo/metoro.md) | Igualar las iteraciones del ajuste y reservar cada tablilla. |
+| [B416 · Posición](../cotejo/posicion.md) | Contrastar 200 con koia, 027 con ki te henua y 001 con te henua. |
+| [B417 · Líneas mixtas](../cotejo/mixtas.md) | Separar 001 suelto y compuesto conservando el renglón. |
+| [B418 · Balance de 29 secciones](../cotejo/README.md) | Antecedentes, discrepancias, pruebas y preguntas abiertas. |
+| [B419 · Criterios y antecedentes](../cotejo/planHenua.md) | Fijar qué podría distinguir la glosa de la pronunciación. |
+| [B420 · Artículo, palabra y corte](../cotejo/articulo.md) | Separar el artículo de la palabra y la abreviación de Jaussen. |
+| [B421 · Otras figuras en Keiti](../cotejo/anclasHenua.md) | Localizar tres fragmentos sin puntuar henua. |
+| [B422 · Competencia por una expresión](../cotejo/competidores.md) | Impedir que dos candidatos se adjudiquen la misma mención. |
+| [B423 · Flancos de 001 y 011](../cotejo/parientes.md) | Comparar 503 alternativas simples en trece piezas. |
+| [B424 · Contraste con y sin artículo](../cotejo/serieNueva.md) | Examinar 380.001 en Mamari y Keiti y 001 junto a 200 en las copias. |
+| [B425 · 001 y 191.048 entre dos marcas](../cotejo/reiHenua.md) | Comparar Bv11 con Er4 sin asignar por proporción. |
+| [B426 · El lado de 007](../cotejo/ladosRei.md) | Predecir la posición a ambos lados de Rei. |
+| [B427 · El ave de Ab8](../cotejo/aveRei.md) | Contrastar el fallo con cinco casos y la excepción de Ab1. |
+| [B428 · Dos referencias locales](../cotejo/dosReferencias.md) | Descontar tres posiciones comunes a 002 y 007. |
+| [B429 · Plan del control automático](../cotejo/planReferencia.md) | Retirar una pieza antes de elegir las referencias. |
+| [B430 · Tablilla reservada](../cotejo/referencias.md) | Medir la cobertura y los fallos además de los aciertos. |
+| [B431 · Orden de las palabras](../cotejo/rangoHenua.md) | Comparar el exceso de henua y te en la posición prevista. |
+| [B432 · ¿001 se leía *te henua*?](../cotejo/henua.md) | Balance del recitado, el artículo y la relación con 013, 110 y 200. |
+| [B433 · Preguntas y controles](../cotejo/planOnce.md) | Separar alteración del dibujo, diferencia oral y lectura antigua. |
+| [B434 · Comparación dentro del renglón](../cotejo/vozOnce.md) | Solo siete líneas en D1 y seis en D2 contienen ambos signos simples. |
+| [B435 · Mismo vecino, mismo lado](../cotejo/anclasOnce.md) | Solo 007 con *Rei* permite la comparación en ambas matrices al umbral principal. |
+| [B436 · Los compuestos](../cotejo/soportesOnce.md) | Siete posiciones comunes dentro de una pieza. En Sb4 hay un grupo mixto. |
+| [B437 · Copias alineadas sin usar el centro](../cotejo/copiasOnce.md) | Tres contrastes de código resisten en H, P y Q. |
+| [B438 · Ediciones en desacuerdo](../cotejo/impresoOnce.md) | Pr6 y Pv4 también figuran como rayados en otra edición. |
+| [B439 · Medición en los calcos](../cotejo/trazosOnce.md) | En Pv3 y Qv4 dos series de dibujos distinguen la barra lisa de la rayada. |
+| [B440 · Los siete lugares de Hv9 y Pv10](../cotejo/sieteOnce.md) | El quinto cambia de código. En otro inventario las siete parejas llevan rayado. |
+| [B441 · Una línea con las dos formas](../cotejo/ordenBv6.md) | Se alcanza *ki te henua* dos veces bajo referencias explícitas. Una forma integra un compuesto. |
+| [B442 · La figura de Aa1](../cotejo/branquiasOnce.md) | El orden relativo limita la comparación de 015af con los bastones de H, P y Q. |
+| [B443 · Criterio léxico previo](../cotejo/planVocabulario.md) | Comparar todas las palabras controlando la búsqueda simultánea. |
+| [B444 · Vocabulario en los pasajes mixtos](../cotejo/vocabularioOnce.md) | No se detecta un acompañante de 011 que supere los controles. |
+| [B445 · Balance de 001 y 011](../cotejo/once.md) | Alternancia local. Se conserva la diferencia de trazo. Lectura antigua pendiente. |
+
+## Las dos figuras y la barra rayada
+
+| Estudio | Qué aporta |
+|---|---|
+| [B446 · Preguntas y controles](../cotejo/planDoble.md) | Separar la pareja, la barra y el signo que sigue. |
+| [B447 · Una o dos figuras 200](../cotejo/inventarioDoble.md) | Catorce uniones de 001 con un 200 sin repetir. Los dos pares con barra llevan 011 en la selección estricta. |
+| [B448 · El alcance de la comparación](../cotejo/paraleloDoble.md) | K no llega al pasaje. El remo V también presenta el grupo ante 002. |
+| [B449 · Posición de los trazos](../cotejo/figuraDoble.md) | La barra lisa de Aa5 queda fuera de la pareja. Hay daños en G. |
+| [B450 · Los nombres y las plantas](../cotejo/vozDoble.md) | La variedad Rúa papa está documentada en Rapa Nui. Falta identificarla en la inscripción. |
+| [B451 · ¿Quién recibe W38?](../cotejo/ordenDoble.md) | La asignación de la segunda frase con henua depende de la división del recitado. |
+| [B452 · ¿Se dice rua?](../cotejo/personasDoble.md) | El número de figuras no predice por sí solo el numeral. |
+| [B453 · Tierra y nombres propios](../cotejo/gramaticaDoble.md) | Los ejemplos de la gramática permiten separar nombre, cantidad y función de la frase. |
+| [B454 · El 002 siguiente](../cotejo/fronteraDoble.md) | Otras bases admiten tanto 001 como 011 delante de 002. |
+| [B455 · La unión de las figuras](../cotejo/piriDoble.md) | Aa1 y Ev7 acercan pipiri a henua sin un solo 011 en la línea. |
+| [B456 · El orden de 011 y 010](../cotejo/segundoDoble.md) | Dos repartos conservan la enumeración de plantas. Solo uno atribuye henua a 011.010. |
+| [B457 · Acción o estado](../cotejo/predicadoDoble.md) | La construcción de Bv10 y la alternancia de pronombres en Er7 ayudan a interpretar piripiri. |
+| [B458 · Balance de 200.200.011](../cotejo/doble.md) | Se conserva la construcción gráfica. Sigue abierta la lectura antigua. |
+
+## El lugar de 002 y la lectura de 011.010
+
+| Estudio | Qué aporta |
+|---|---|
+| [B459 · Diseño de la investigación](../cotejo/planCierre.md) | Separar la continuidad de trazos, el final de una fórmula y el cierre gramatical. |
+| [B460 · Los límites en el dibujo](../cotejo/trazoCierre.md) | Hay espacio ante 002 en A, G y V. En Aa6 también hay un 200 unido a 002a. |
+| [B461 · La continuación de piripiri](../cotejo/vozCierre.md) | Solo Aa5 presenta la secuencia con henua y maitaki en ese orden. |
+| [B462 · Posiciones de 002a](../cotejo/variantesCierre.md) | Al ocultar Aa5 se recuperan los dos lugares. La regla no generaliza a toda Tahua. |
+| [B463 · El artículo en te maitaki](../cotejo/articuloCierre.md) | La repetición de te favorece otro sintagma. Puede pertenecer a la misma cláusula. |
+| [B464 · El orden inverso en Ab8](../cotejo/espejoCierre.md) | Dos menciones de nuku sitúan una frase con henua junto a 001.010. |
+| [B465 · Qué aporta 010](../cotejo/diezCierre.md) | Contraste de la proximidad de hokohuki a 010, 004 y 022 sin Aa5. |
+| [B466 · Las cuatro frases no te henua](../cotejo/fraseCierre.md) | Tres controles apuntan a la familia 001. En Aa5 la referencia de niu apunta a 011.010. |
+| [B467 · La quinta barra de la lista](../cotejo/barrasCierre.md) | En Pv10 #46 el calco y el inventario de rayados discrepan. |
+| [B468 · Las variantes y el orden de los componentes](../cotejo/niuCierre.md) | Los controles llevan 001t, 001V y 001a. En Cb13 hay una diferencia de edición. |
+| [B469 · La hipótesis de Barthel](../cotejo/papaCierre.md) | Haka-papa es una interpretación de la ligadura. Falta confirmación de una genealogía. |
+| [B470 · Balance y verificación](../cotejo/cierre.md) | 002a se puede separar de la pareja. Henua es una glosa plausible en Aa5. |
+
+## Qué representa 010 en las siete entradas de H y P
+
+| Estudio | Qué aporta |
+|---|---|
+| [B471 · Preguntas y controles](../cotejo/planSerieHP.md) | Qué se sabía antes de comparar las entradas. |
+| [B472 · Orden sin las marcas](../cotejo/ordenSerieHP.md) | Un solo orden maximiza las coincidencias entre H y P. |
+| [B473 · Enlaces entre vecinos](../cotejo/cadenaSerieHP.md) | Cero de seis transiciones comparten algún componente. |
+| [B474 · Genealogías y deslindes](../cotejo/modelosSerieHP.md) | Dos genealogías y un deslinde documentado, además de caladeros y roquedos. |
+| [B475 · Quitar solo 010](../cotejo/quitarSerieHP.md) | Dos pares estrictos en D1, ninguno con base 011. |
+| [B476 · Control con la misma base](../cotejo/vozSerieHP.md) | La ventaja de la familia de huki se concentra en 002. |
+| [B477 · Tuꞌu y las lunas](../cotejo/tuuSerieHP.md) | La asociación se debilita fuera de las nueve líneas citadas por Valério. |
+| [B478 · Las entradas segunda y quinta](../cotejo/nombresSerieHP.md) | La alternancia de 790 y 730 y el final atribuido a karakama carecen de réplica externa exacta. |
+| [B479 · El doble 711](../cotejo/pecesSerieHP.md) | La comparación de Hv9 con Cb14 y la frase sobre ensartar pescado. |
+| [B480 · Seis bloques de Tahua](../cotejo/anclasSerieHP.md) | Cinco menciones de ika y una ausencia, con controles de posición. |
+| [B481 · La posición de 010](../cotejo/ordenDiezHP.md) | Orden invertido a ambos lados de 050 en H y P. |
+| [B482 · La fórmula de abundancia](../cotejo/meaSerieHP.md) | Qué permite la gramática y qué se oye en las 83 líneas. |
+| [B483 · La tercera entrada](../cotejo/terceraSerieHP.md) | El doble 022bfy y el contraste tai y uta en Ab3. |
+| [B484 · Balance de las siete entradas](../cotejo/serieHP.md) | Comparación por posición y verificación de los doce cálculos. |
+
+[Verificar B471–B484](../cotejo/serieHP.md#reproducción)
+
+## Los peces 710 y 711 en la voz de Metoro
+
+| Estudio | Qué aporta |
+|---|---|
+| [B485 · Preguntas y controles](../cotejo/planIka.md) | Distinguir entre vida, captura y presentación del pez. |
+| [B486 · El nombre en los relatos](../cotejo/lenguaIka.md) | La palabra *ika* antes de pescar y al transportar la captura. |
+| [B487 · Sustituciones](../cotejo/paresIka.md) | Cuatro pares con el mismo vecino a cada lado. Un paralelo conserva trece componentes posteriores. |
+| [B488 · El pez en posición inferior](../cotejo/formasIka.md) | Cómo se corresponden 710t y 711 en H, P y Q. |
+| [B489 · El recitado fuera de los casos iniciales](../cotejo/vozIka.md) | Nueve coincidencias de *ika* entre 17 grupos con 711 y el control por desplazamiento. |
+| [B490 · La excepción de Aa8](../cotejo/aa8Ika.md) | Alternancia de edición 700/710 y posible mención de atún. |
+| [B491 · La nota de Barthel y los dibujos de Davletshin](../cotejo/catalogoIka.md) | Dos números para el diseño de pez en un sedal. |
+| [B492 · Cuando Metoro dice reva](../cotejo/revaIka.md) | Cinco segmentos con *reva* e *ika* y las otras figuras próximas. |
+| [B493 · La serie de peces en Q y H](../cotejo/alternanciaIka.md) | Cuatro 710f frente a cuatro 700f con los mismos signos entre ellos. |
+| [B494 · El final de Er6](../cotejo/bordesIka.md) | La expresión de suspensión queda frente al signo incierto bajo una alineación uno a uno. |
+| [B495 · Tui ika entre dos 005](../cotejo/doblesIka.md) | La pareja de peces de Er5 se transcribe 700 – 700. |
+| [B496 · Una persona y dos peces](../cotejo/numeroIka.md) | La repetición de Er9 permite comparar 386 antes de 700, 710 y 711. |
+| [B497 · El trazo en Tahua](../cotejo/calcoIka.md) | Coordenadas para comparar ambos grupos en el calco y la fotografía histórica. |
+| [B498 · Balance de 710 y 711](../cotejo/ika.md) | Qué relación guardan con *ika* y cómo reproducir los nueve cálculos. |
+
+[Verificar B485–B498](../cotejo/ika.md#reproducción)
+
+## B499–B524 · La figura 386 y las expresiones de pesca
+
+| Estudio | Qué aporta |
+|---|---|
+| [B499 · Separar voz y figura](../cotejo/plan386.md) | Se reservan los lugares sin la escena de pesca. |
+| [B500 · Inventario crítico](../cotejo/catalogo386.md) | Los casos dudosos de Aa6 y Aa8 y la propuesta de recitar. |
+| [B501 · Siete sitios sin los peces de Aa7 y Er9](../cotejo/voz386.md) | Qué queda de cinco coincidencias si se retira Aa6. |
+| [B502 · Cuatro intervalos](../cotejo/marcos386.md) | Aa8 y Aa6 dan apoyo. Er4 y Aa2 limitan su alcance. |
+| [B503 · El orden de Ev7](../cotejo/ev7386.md) | Una mención de *tara* separa *tagata* de 386. |
+| [B504 · Forma y número](../cotejo/disposicion386.md) | Qué predicciones quedan después de excluir los pasajes conocidos. |
+| [B505 · Plan para las copias y Bv9](../cotejo/contrastes386.md) | Cómo evitar completar un dibujo con el recitado. |
+| [B506 · Peces en textos paralelos](../cotejo/copias386.md) | Qué se conserva en las parejas de H y P. |
+| [B507 · 384 en el lugar de 386](../cotejo/variantes386.md) | El paralelo Hv6 y Pv7 y el caso más corto con 381. |
+| [B508 · Dos colas y un pez](../cotejo/colas386.md) | El alcance de *erua* en Aa6 y los cortes de *tui* en Ab1. |
+| [B509 · El borde de Bv9](../cotejo/borde386.md) | El calco y la imagen no confirman dos cuerpos. |
+| [B510 · Pruebas de cantidad](../cotejo/planCantidad386.md) | Cómo separar la serie del nombre de la especie. |
+| [B511 · Tres peces, un ave y otro pez](../cotejo/manos386.md) | Delimitación de Ca5 por dos figuras de brazos levantados. |
+| [B512 · Distancias entre series](../cotejo/distancia386.md) | Ev2 y los falsos emparejamientos de Aa7 y Ab4. |
+| [B513 · Niños y tiburones](../cotejo/vecinos386.md) | Qué se cuenta en Ca4 y Ca5 incluso si se deja una laguna. |
+| [B514 · La persona de Br7](../cotejo/relevo386.md) | 384 entre las referencias a tierra y sol. El primer 386 de Aa6. |
+| [B515 · La esquina del calco](../cotejo/mano386.md) | Sensibilidad de la clasificación de 386 y 746 a un píxel. |
+| [B516 · El pez de Aa3](../cotejo/insercion386.md) | Tres referencias a aves dejan una acción junto a 700. |
+| [B517 · Los sufijos de Aa3](../cotejo/letras386.md) | Cambian también dos variantes a la izquierda del pez. |
+| [B518 · Acción y objeto](../cotejo/alcance386.md) | Diferencia entre las nueve construcciones de *tui* con *ika*. |
+| [B519 · Persona y pez](../cotejo/orden386.md) | Dos órdenes posibles en Er9 y Cb11. El sentido histórico de *tangata ika*. |
+| [B520 · Hipótesis de la mano bifurcada](../cotejo/planManos386.md) | Prueba de la propuesta de Barthel sin usar la familia de 386. |
+| [B521 · Otras tres figuras de H](../cotejo/alternar386.md) | Dónde se repite el cambio de mano y cuánto depende de las copias. |
+| [B522 · Las letras de los vecinos](../cotejo/detalle386.md) | Hr6 y Qr6 coinciden en detalle, pero discrepan las ediciones de H. |
+| [B523 · Los cuatro calcos](../cotejo/trazos386.md) | Dónde mirar la orientación de las dos personas de Pv7. |
+| [B524 · Balance y reproducción](../cotejo/tagata386.md) | Qué puede leerse con apoyo de la voz de Metoro y qué sigue abierto. |
+
+[Verificar B499–B524](../cotejo/tagata386.md#reproducción)
+
+## B525–B542 · Las manos de 384 y 386
+
+| Estudio | Qué aporta |
+|---|---|
+| [B525 · Hipótesis y antecedentes](../cotejo/planGesto.md) | Qué propuso Pozdniakov en 1996 y cómo separar una acción de una variante del trazo. |
+| [B526 · Predicción por pieza](../cotejo/piezaGesto.md) | La preferencia de H frente a P persiste. La predicción falla en los siete 384 de Aruku Kurenga. |
+| [B527 · Otras tres familias](../cotejo/reservaGesto.md) | 254 y 256 se sustituyen en dos pasajes con dos vecinos coincidentes a cada lado. |
+| [B528 · Letras y dudas](../cotejo/dudaGesto.md) | Dos cambios en sentido inverso dependen de identificar como 254 una figura dudosa. |
+| [B529 · Las manos en el Bastón](../cotejo/bastonGesto.md) | I2 e I10 admiten 006 y 064 entre 073 y 076 en orden inverso. |
+| [B530 · La Échancrée](../cotejo/da4Gesto.md) | El cambio en 073 se ve aun dejando abierta la laguna que el estudio 3D atribuye a 206s. |
+| [B531 · Movimiento en Br4](../cotejo/br4Gesto.md) | Una secuencia de cinco referencias permite situar dos menciones de *oho* cerca de 384. |
+| [B532 · Los límites en Aa1 y Br3](../cotejo/limitesGesto.md) | Dos 384 en Tahua coinciden con dos menciones de persona en un intervalo sin *oho*. |
+| [B533 · La figura siguiente de Ca10](../cotejo/kioreGesto.md) | El orden de 002 y *inoino* separa a 384 de la mención de una mano en movimiento. |
+| [B534 · La comparación de Keiti](../cotejo/keitiGesto.md) | Ante *henua* se conserva *oho* y se añade *rima* en el paso de 204s a 206s. |
+| [B535 · Otras tres menciones de mano](../cotejo/rimaGesto.md) | La proximidad de una forma extendida depende del margen y de incluir 006. |
+| [B536 · Mismo cuerpo en la misma línea](../cotejo/verbosGesto.md) | En 76 líneas quedan cinco comparaciones. Solo Bv9 diferencia las manos para *rima* y *mau*. |
+| [B537 · La excepción de Bv9](../cotejo/vueloGesto.md) | Dos 304s cerca de *rere* y un 306s cerca de *mau rima* dependen del reparto de las frases. |
+| [B538 · Los límites de las tres menciones](../cotejo/tresGesto.md) | Br8 y Cb7 dan candidatos. En Bv2 dos menciones de mano compiten por el mismo dibujo. |
+| [B539 · Qué viene después](../cotejo/vecindadGesto.md) | Cinco continuaciones compartidas. Ante peces, fuera de Aa7 y Er9 solo queda el Bastón. |
+| [B540 · El tambor](../cotejo/pahuGesto.md) | La combinación de 073 y mano solo coincide con *pahu* en una de las tres líneas que mencionan el tambor. |
+| [B541 · La propuesta de «dar»](../cotejo/avaiGesto.md) | En Hr10 y Pr9 cambia 070 por 206s. La figura 386 precedente se conserva. |
+| [B542 · Balance y reproducción](../cotejo/gesto.md) | Qué se puede atribuir a la mano de la figura sentada y qué dato permitiría distinguir dos acciones. |
+
+[Verificar B525–B542](../cotejo/gesto.md#reproducción)
+
+## B543–B556 · El espacio y la posición del brazo
+
+| Estudio | Qué aporta |
+|---|---|
+| [B543 · Espacio, dirección y postura](../cotejo/planEspacio.md) | Qué debería observarse si la mano bifurcada sirve para ahorrar sitio. |
+| [B544 · Localización por los vecinos](../cotejo/sitiosEspacio.md) | Dieciocho búsquedas en dos ediciones con el grupo de interés oculto. |
+| [B545 · La foto de Gran Santiago](../cotejo/registroHv6.md) | El punto de referencia de Hv6 se desplaza 23 píxeles al variar la franja o el filtro. |
+| [B546 · La foto de Gran San Petersburgo](../cotejo/fotoEspacioP.md) | Qué se puede medir en los calcos de H y P y qué se pierde en la reproducción impresa. |
+| [B547 · Dos figuras en una fotografía](../cotejo/brazoI.md) | En el Bastón ambas levantan el brazo a la derecha. Las inclinaciones aparentes son compatibles. |
+| [B548 · El modelo del museo](../cotejo/cilindroI.md) | Cuatro vistas del relieve de la pieza 5499 y límites para medir las muñecas. |
+| [B549 · Seis figuras de Tahua](../cotejo/brazoA.md) | Ocho recortes de las fotografías, una vista repetida y dos exclusiones. |
+| [B550 · La escala cambia el resultado](../cotejo/escalaA.md) | Las cuatro comparaciones de Aa1 con Aa6 se invierten al usar el ancho de cabeza. |
+| [B551 · Los tres renglones mixtos](../cotejo/mismaLineaI.md) | En I4 el calco deja el mismo espacio a dos manos distintas. Lámina con los puntos de medida. |
+| [B552 · El contorno junto a la mano](../cotejo/contornoI.md) | Una regla ajustada al dibujo del Bastón y su predicción para otras tres piezas. |
+| [B553 · Prueba en A, H y P](../cotejo/contornoAHP.md) | Seis aciertos en diez posiciones. Tres ventanas limitan la predicción a un único código. |
+| [B554 · Ocultar la zona de la mano](../cotejo/planFranja.md) | Cómo medir el trazo más abajo sin seguir las líneas que llevan a los dedos. |
+| [B555 · Predicción por línea y pieza](../cotejo/franja.md) | La relación se invierte al retirar I2. El cambio del paralelo de H y P queda sin explicar. |
+| [B556 · Balance y reproducción](../cotejo/espacio.md) | Qué se sabe de la postura, el espacio de la mano y las posibles variantes de escritura. |
+
+[Verificar B543–B556](../cotejo/espacio.md#reproducción)
+
+## B608–B618 · 099 y el lugar de 605 respecto de 007
+
+- [B608 · Separar el efecto de 003 del de 670 y 671 en la escritura](../cotejo/planCabeza.md)
+- [B609 · Qué aporta 003 cuando ya está presente 670 o 671](../cotejo/cruceCabeza.md)
+- [B610 · Qué permite anticipar una tablilla a partir de las demás](../cotejo/reservaCabeza.md)
+- [B611 · H y Q cambian la barra contigua y conservan la familia 099](../cotejo/lamina003.md)
+- [B612 · La ventaja de 670 desaparece al retirar juntas las versiones de la lista](../cotejo/familiaCabeza.md)
+- [B613 · Mamari conserva cinco grupos cuando 671.003 pasa a 003.670](../cotejo/colaCuatro.md)
+- [B614 · El cambio de lado se ve en el calco y también cambia la unión con 003](../cotejo/orden605.md)
+- [B615 · Otros lugares donde alternan 600 y 605](../cotejo/sitio605.md)
+- [B616 · La posición después de 007 y la hipótesis de desplazamiento](../cotejo/permuta605.md)
+- [B617 · Fa2 podría contener 522 después de 670, pero ambos rótulos están en disputa](../cotejo/fragmentoF.md)
+- [B618 · Qué distingue a 099 y qué cambia alrededor de 007](../cotejo/balanceCabeza.md)
+
+## B606–B607 · Contrastes gráficos entre 099 y 522
+
+- [B606 · Orden de 605 y 007](../cotejo/tramo450.md) entre dos marcas externas, con comparación de Tahua y P.
+- [B607 · Las dos familias después de 003](../cotejo/antesDeAspa.md) con los seis lugares y el control de Bv8.
+
+## B590–B605 · Entre 099 y 522
+
+[Cuatro contactos con 007](../cotejo/ladoHPQ.md) · [Tres figuras de Mamari](../cotejo/vageEntre.md) · [Verificar la serie](../cotejo/entre.md#reproducción)
+
+| Estudio | Resultado |
+|---|---|
+| [B590 · ¿Qué hay entre 099 y 522 en H, P y Q?](../cotejo/planEntre.md) | Alcance, antecedentes y criterios. |
+| [B591 · Una cuarta aparición en Tahua cambia los dos extremos](../cotejo/cadenaEntre.md) | Aa2 repite los cuatro componentes con 522fy y 741 en los extremos. |
+| [B592 · Aa2 conserva el orden henua, Rei, ihe y manu](../cotejo/vozEntre.md) | El segundo 007 y el segundo Rei sitúan el recitado. |
+| [B593 · La segunda mención de Rei es decisiva para situar el pasaje](../cotejo/anclasEntre.md) | Sin las palabras del tramo, los vecinos no eligen W84. |
+| [B594 · Los cuatro signos se conservan juntos, los extremos cambian](../cotejo/cortesEntre.md) | Seis componentes y seis grupos dan conjuntos diferentes. |
+| [B595 · Al mover 007 cambia la posición de Rei en Tahua](../cotejo/giroEntre.md) | Seis órdenes comprobados. Ab5 impide reconstruir el dibujo desde la voz. |
+| [B596 · El final de Aa4 repite dos veces la misma secuencia](../cotejo/dobleEntre.md) | Dos repeticiones al final de Aa4 y una discrepancia en D2. |
+| [B597 · La figura que precede a 011 cambia de cabeza y de contexto](../cotejo/marcoEntre.md) | Sa2 cambia la continuación. En I5 hay una barra después de 011. |
+| [B598 · A ambos lados de 007, las dos cabezas evocan ariki](../cotejo/ladoEntre.md) | Cuatro coincidencias de lado, ninguna en los otros 99 lados disponibles. |
+| [B599 · Qué palabra se recupera sin pedir ariki](../cotejo/ciegoEntre.md) | El título reaparece por separado en cada pieza. La diferencia con kua falla. |
+| [B600 · Qué se pierde si se reducen cuatro signos a cuatro palabras](../cotejo/palabrasEntre.md) | Dos menciones de ma to y una división tentativa de ihe tau. |
+| [B601 · Las cabezas, las bases y el espacio entre 522 y 606](../cotejo/laminaHPQ.md) | En los calcos se distingue una separación entre 522 y 606. |
+| [B602 · La barra y el ave se unen en el calco de Tahua](../cotejo/aa2HPQ.md) | El calco une 004 y 600. La fotografía no resuelve el contacto. |
+| [B603 · Las cuatro posiciones de ariki y Rei en los calcos](../cotejo/ladoHPQ.md) | Comparación visual de Tahua y Mamari. |
+| [B604 · La línea anterior de Mamari conserva vage Rei y cambia ariki por tagata](../cotejo/vageEntre.md) | 254, 099 y 522f seguidos de 007 en tres líneas consecutivas. |
+| [B605 · Qué distingue Metoro entre 099 y 522](../cotejo/entre.md) | Balance de las inferencias y verificación de los once programas. |
+
+## B574–B589 · 522f, 099 y el título ariki
+
+[Comparación de Keiti](../cotejo/keiti522.md) · [Dos figuras en Mamari](../cotejo/dosAriki.md) · [Balance y reproducción](../cotejo/ariki522f.md)
+
+| Estudio | Resultado |
+|---|---|
+| [B574 · Criterios y antecedentes](../cotejo/plan522f.md) | Distinguir una lectura de Metoro, una jerarquía y una identidad. |
+| [B575 · La grafía exacta](../cotejo/exacto522f.md) | Siete de los nueve 522f de la edición digital fuera de Cb13 quedan cerca de ariki. |
+| [B576 · La cabeza y el cuerpo](../cotejo/aspa522.md) | El 099 sin letras también alcanza siete menciones en ocho lugares. |
+| [B577 · Reglas para los vecinos](../cotejo/planVecinos522.md) | Excluir el título y aprender las correspondencias en otras tablillas. |
+| [B578 · Predicción de la posición](../cotejo/vecinos522.md) | Once aciertos, un error y cinco casos sin posición única. |
+| [B579 · Dos huecos de Keiti](../cotejo/flancos522.md) | Entre 405s y entre 755, el segmento central es e ariki. |
+| [B580 · El catálogo y la edición digital](../cotejo/ediciones522.md) | Siete rótulos coinciden. Aa6, Cb12 y Ca3 requieren cautela. |
+| [B581 · Los dos ariki de Cb5](../cotejo/dosAriki.md) | 523f y 522f quedan al final donde Metoro usa un numeral. |
+| [B582 · Primogénito y títulos](../cotejo/titulos522.md) | Atariki, paka, mau y henua frente a las propuestas de Barthel. |
+| [B583 · Los pasajes de H, P y Q](../cotejo/entornos522.md) | 099 y 522 mantienen posiciones distintas en un mismo pasaje. |
+| [B584 · Tres figuras en Cb13](../cotejo/lamina522.md) | La punta del arco baja más en la figura central del calco. |
+| [B585 · Fotografías de Ca3 y Cb5](../cotejo/cotejoCa3.md) | El aspa de Ca3 y los límites de la imagen de Cb5. |
+| [B586 · Nombres y atributos](../cotejo/persona522.md) | Qué permiten distinguir los testimonios históricos y la gramática. |
+| [B587 · Controles del emparejamiento](../cotejo/control522f.md) | Resultados al retirar la pareja de Cb5 y los rótulos discutidos. |
+| [B588 · Los dibujos de Keiti](../cotejo/keiti522.md) | La mención del tocado también aparece con un arco corto. |
+| [B589 · Balance y reproducción](../cotejo/ariki522f.md) | Qué permite afirmar la voz y qué sigue abierto en la escritura. |
+
+## B557–B573 · Las manos, la cabeza y la voz de Metoro
+
+| Estudio | Qué aporta |
+|---|---|
+| [B557 · Cuatro familias](../cotejo/planCuerpos.md) | Cuándo puede aislarse una mano y qué letras hay que conservar. |
+| [B558 · Dieciocho parejas](../cotejo/coberturaCuerpos.md) | Qué cuerpos permiten cambiar la mano dentro de un mismo renglón con voz. |
+| [B559 · Aruku Kurenga y la Gran Washington](../cotejo/marcoBS.md) | El entorno recupera solo Bv4 y Sa5 aun después de ocultar las figuras centrales. |
+| [B560 · Mano separada o incorporada](../cotejo/separarMano.md) | Dos ediciones discrepan entre 380.061 y 380.064. Ninguna imprime allí 384. |
+| [B561 · El adorno del codo](../cotejo/grupoCuerpos.md) | El gesto y la letra s varían por separado. Control conservando la unión de los grupos. |
+| [B562 · Calcos y fotos de B y S](../cotejo/laminaBS.md) | 574s y 576s conservan 003. En B se intercalan dos componentes antes del 306s.003 común. |
+| [B563 · Inversión de 005 y 069](../cotejo/inversion069.md) | Los cuatro 002 y las cuatro menciones de inoino sitúan el intercambio en Ca9 y Cb9. |
+| [B564 · Contraprueba de 069](../cotejo/control069.md) | Fuera de las dos líneas, los demás 069 no anticipan la expresión kua puo. |
+| [B565 · Seis segmentos con puo y pouo](../cotejo/cabezasPuo.md) | Todos caen cerca de la serie 500, pero la mayoría de esas figuras carece de la pareja oral. |
+| [B566 · Las dos caras de Mamari](../cotejo/lamina069.md) | Fotografías, calcos y coordenadas de los dos signos que intercambian posiciones. |
+| [B567 · Qué dicen los vecinos](../cotejo/anclasPuo.md) | La expresión vae oho precede a 574. Comparación con otros cinco pasajes. |
+| [B568 · Control de selección](../cotejo/planParesPuo.md) | Fijar 572 parejas y siete centenas tras reconocer el primer resultado. |
+| [B569 · Comparación de 4004 cruces](../cotejo/paresPuo.md) | Los dos cruces completos contienen puo y comparten cuatro segmentos. |
+| [B570 · Las doce menciones de puo](../cotejo/manoPuo.md) | Qué queda al retirar la centena 500 o las manos estudiadas. El caso de 045 en Aa6. |
+| [B571 · Ponerse un tocado](../cotejo/lexicoPuo.md) | Distinguir el verbo posible, el nombre del objeto, el peinado y la lectura del signo. |
+| [B572 · Tres 522f en Mamari](../cotejo/rotulosPuo.md) | Metoro repite ariki en Cb13 y añade puo haú solo en la segunda posición. |
+| [B573 · Balance y reproducción](../cotejo/cuerpos.md) | Qué puede atribuirse a la mano, a la cabeza y al orden de las frases. |
+
+[Verificar B557–B573](../cotejo/cuerpos.md#reproducción)
 
 ## Comprobación y evidencia pendiente
+
+Para B391–B405, `node baston/verificarInformeG.js` contrasta seis conjuntos de resultados depositados y calcula de nuevo las distancias del cuarto central. Las instrucciones para verificar cada análisis desde sus fuentes están en [G](capaG.md), [H, P y Q](trazosHQ.md), [los controles](controlesHQ.md), [A y P](anclaAP.md), [la voz](vozCuerpo.md) y [la variante impresa](otraMano.md). Se utilizan los mismos [I.csv](https://raw.githubusercontent.com/jgregoriods/santiago-staff/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv) y [tablets.json](https://raw.githubusercontent.com/jgregoriods/rongopy/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json) de las series anteriores. El control gráfico desde los perfiles solo requiere Python 3. La extracción opcional de los calcos requiere Pillow. Las identificaciones visuales y la interpretación lingüística se revisan por separado.
 
 Para B366–B390 ejecutar `node baston/verificarFinales.js I.csv tablets.json` desde la raíz. Regenera nueve cálculos públicos y revisa el JSON de B384. Añadir la ruta al archivo de [R198](../serie022/plan.md) como tercer argumento para regenerar los diez. Se comprobó con Node.js 24.14.0, sin dependencias externas. Las comprobaciones cubren cifras y posiciones, no validan una traducción.
 

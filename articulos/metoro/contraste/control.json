@@ -1,0 +1,426 @@
+{
+ "revisado": {
+  "intervenciones": 61,
+  "segmentos": 4223,
+  "posiciones": 14715,
+  "tipos": 697,
+  "distancia_por_tipo": {
+   "acento": 30,
+   "palabra": 20,
+   "nota": 65,
+   "acento/palabra": 2,
+   "pasaje": 17
+  },
+  "distancia_total": 134
+ },
+ "analisis": {
+  "intervenciones": 98,
+  "segmentos": 4222,
+  "posiciones": 14709,
+  "tipos": 691,
+  "distancia_por_tipo": {
+   "acento": 29,
+   "revision_visual": 47,
+   "palabra": 20,
+   "nota": 66,
+   "acento/palabra": 2,
+   "pasaje": 17
+  },
+  "distancia_total": 181
+ },
+ "etiquetas_de_procedencia_modificadas": [
+  131,
+  138,
+  139,
+  140,
+  141,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  640
+ ],
+ "poporo_codigo_288_original_revisado_analisis": [
+  23,
+  22,
+  22
+ ],
+ "muestra": {
+  "Sin incidencia": 225,
+  "Grafía distinta": 2,
+  "Incógnita leída": 11,
+  "Tachadura o nota": 2
+ },
+ "figura_externa": [
+  {
+   "edicion": 1,
+   "dependencia": 0,
+   "vecino": "nulo",
+   "n": 400,
+   "cuantiles": [
+    0.0024785,
+    0.035185,
+    0.0683655
+   ]
+  },
+  {
+   "edicion": 1,
+   "dependencia": 0.25,
+   "vecino": "anterior",
+   "n": 100,
+   "cuantiles": [
+    0.0153188,
+    0.049,
+    0.0835375
+   ]
+  },
+  {
+   "edicion": 1,
+   "dependencia": 0.5,
+   "vecino": "anterior",
+   "n": 100,
+   "cuantiles": [
+    0.0529765,
+    0.09211,
+    0.1351997
+   ]
+  },
+  {
+   "edicion": 1,
+   "dependencia": 0.75,
+   "vecino": "anterior",
+   "n": 100,
+   "cuantiles": [
+    0.1196432,
+    0.176035,
+    0.2316988
+   ]
+  },
+  {
+   "edicion": 1,
+   "dependencia": 1,
+   "vecino": "anterior",
+   "n": 100,
+   "cuantiles": [
+    0.234557,
+    0.287245,
+    0.3442738
+   ]
+  },
+  {
+   "edicion": 1,
+   "dependencia": 0.25,
+   "vecino": "cualquiera",
+   "n": 100,
+   "cuantiles": [
+    0.0056247,
+    0.035695,
+    0.0648492
+   ]
+  },
+  {
+   "edicion": 1,
+   "dependencia": 0.5,
+   "vecino": "cualquiera",
+   "n": 100,
+   "cuantiles": [
+    0.0194578,
+    0.055585,
+    0.0876555
+   ]
+  },
+  {
+   "edicion": 1,
+   "dependencia": 0.75,
+   "vecino": "cualquiera",
+   "n": 100,
+   "cuantiles": [
+    0.0487178,
+    0.08496,
+    0.1314825
+   ]
+  },
+  {
+   "edicion": 1,
+   "dependencia": 1,
+   "vecino": "cualquiera",
+   "n": 100,
+   "cuantiles": [
+    0.0886505,
+    0.13804,
+    0.19722
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 0,
+   "vecino": "nulo",
+   "n": 400,
+   "cuantiles": [
+    0.004612,
+    0.03645,
+    0.0658112
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 0.25,
+   "vecino": "anterior",
+   "n": 100,
+   "cuantiles": [
+    0.0066845,
+    0.04572,
+    0.0862087
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 0.5,
+   "vecino": "anterior",
+   "n": 100,
+   "cuantiles": [
+    0.0476312,
+    0.08896,
+    0.1331075
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 0.75,
+   "vecino": "anterior",
+   "n": 100,
+   "cuantiles": [
+    0.1218712,
+    0.16352,
+    0.2122435
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 1,
+   "vecino": "anterior",
+   "n": 100,
+   "cuantiles": [
+    0.2200348,
+    0.27195,
+    0.324228
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 0.25,
+   "vecino": "cualquiera",
+   "n": 100,
+   "cuantiles": [
+    0.006598,
+    0.036485,
+    0.07585
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 0.5,
+   "vecino": "cualquiera",
+   "n": 100,
+   "cuantiles": [
+    0.0141882,
+    0.04851,
+    0.086375
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 0.75,
+   "vecino": "cualquiera",
+   "n": 100,
+   "cuantiles": [
+    0.0409738,
+    0.086915,
+    0.1193487
+   ]
+  },
+  {
+   "edicion": 2,
+   "dependencia": 1,
+   "vecino": "cualquiera",
+   "n": 100,
+   "cuantiles": [
+    0.0892665,
+    0.13341,
+    0.1796845
+   ]
+  }
+ ],
+ "comparacion": {
+  "revisado": [
+   {
+    "edicion": 1,
+    "version": "bruto",
+    "p": 0.6334,
+    "falsos40": 1,
+    "falsos200": 2,
+    "potencia_mitad": {
+     "anterior": [
+      0.9,
+      0.52
+     ],
+     "cualquiera": [
+      0.36,
+      0.24
+     ]
+    }
+   },
+   {
+    "edicion": 1,
+    "version": "estricto",
+    "p": 0.6933,
+    "falsos40": 2,
+    "falsos200": 6,
+    "potencia_mitad": {
+     "anterior": [
+      0.93,
+      0.63
+     ],
+     "cualquiera": [
+      0.34,
+      0.3
+     ]
+    }
+   },
+   {
+    "edicion": 2,
+    "version": "bruto",
+    "p": 0.6259,
+    "falsos40": 1,
+    "falsos200": 5,
+    "potencia_mitad": {
+     "anterior": [
+      0.91,
+      0.58
+     ],
+     "cualquiera": [
+      0.22,
+      0.25
+     ]
+    }
+   },
+   {
+    "edicion": 2,
+    "version": "estricto",
+    "p": 0.803,
+    "falsos40": 1,
+    "falsos200": 5,
+    "potencia_mitad": {
+     "anterior": [
+      0.82,
+      0.59
+     ],
+     "cualquiera": [
+      0.15,
+      0.21
+     ]
+    }
+   }
+  ],
+  "analisis": [
+   {
+    "edicion": 1,
+    "version": "bruto",
+    "p": 0.606,
+    "falsos40": 0,
+    "falsos200": 2,
+    "potencia_mitad": {
+     "anterior": [
+      0.82,
+      0.42
+     ],
+     "cualquiera": [
+      0.24,
+      0.19
+     ]
+    }
+   },
+   {
+    "edicion": 1,
+    "version": "estricto",
+    "p": 0.6683,
+    "falsos40": 0,
+    "falsos200": 6,
+    "potencia_mitad": {
+     "anterior": [
+      0.86,
+      0.52
+     ],
+     "cualquiera": [
+      0.25,
+      0.27
+     ]
+    }
+   },
+   {
+    "edicion": 2,
+    "version": "bruto",
+    "p": 0.7506,
+    "falsos40": 0,
+    "falsos200": 2,
+    "potencia_mitad": {
+     "anterior": [
+      0.87,
+      0.52
+     ],
+     "cualquiera": [
+      0.18,
+      0.15
+     ]
+    }
+   },
+   {
+    "edicion": 2,
+    "version": "estricto",
+    "p": 0.8653,
+    "falsos40": 0,
+    "falsos200": 1,
+    "potencia_mitad": {
+     "anterior": [
+      0.79,
+      0.57
+     ],
+     "cualquiera": [
+      0.2,
+      0.16
+     ]
+    }
+   }
+  ]
+ }
+}

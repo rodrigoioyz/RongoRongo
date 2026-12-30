@@ -1,0 +1,82 @@
+{
+  "principal": {
+    "por": {
+      "HQ": {
+        "n": 46,
+        "iguales": 35,
+        "esperadas": 27.4767458
+      },
+      "HP": {
+        "n": 80,
+        "iguales": 58,
+        "esperadas": 45.4107018
+      },
+      "PQ": {
+        "n": 33,
+        "iguales": 18,
+        "esperadas": 17.1270245
+      },
+      "HPQ": {
+        "n": 23,
+        "iguales": 10,
+        "esperadas": 11.291676
+      }
+    },
+    "cara": {
+      "n": 182,
+      "iguales": 121,
+      "esperadas": 101.3308982,
+      "variables": 132,
+      "ge": 0,
+      "cola": 0.0001
+    },
+    "linea": {
+      "n": 182,
+      "iguales": 121,
+      "esperadas": 111.9882937,
+      "variables": 58,
+      "ge": 33,
+      "cola": 0.0034
+    }
+  },
+  "sinSolapar": {
+    "por": {
+      "HQ": {
+        "n": 11,
+        "iguales": 7,
+        "esperadas": 6.0908796
+      },
+      "HPQ": {
+        "n": 4,
+        "iguales": 2,
+        "esperadas": 1.5597839
+      },
+      "HP": {
+        "n": 30,
+        "iguales": 20,
+        "esperadas": 15.4036433
+      },
+      "PQ": {
+        "n": 9,
+        "iguales": 7,
+        "esperadas": 4.8597116
+      }
+    },
+    "cara": {
+      "n": 54,
+      "iguales": 36,
+      "esperadas": 27.5534174,
+      "variables": 37,
+      "ge": 11,
+      "cola": 0.0012
+    },
+    "linea": {
+      "n": 54,
+      "iguales": 36,
+      "esperadas": 31.6795635,
+      "variables": 16,
+      "ge": 160,
+      "cola": 0.0161
+    }
+  }
+}

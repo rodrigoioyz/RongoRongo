@@ -1,0 +1,12 @@
+# B554 · Fijar una prueba sin la parte superior de la figura
+
+29 de diciembre de 2026 · [Motivación y fallos de la prueba anterior](contornoAHP.md) · [Datos del Bastón](bandasAnchasI.json) · [Datos de comparación](bandasAHP.json)
+
+El buen ajuste del contorno superior podría deberse a que se volvió a medir una parte de la mano que ya distingue el catálogo. El control inferior anterior usaba un corte aprendido en la parte superior. Aquí se cambia la pregunta. **Si se oculta la zona de la mano, ¿la posición del trazo inferior permite anticipar la forma?** Se fija el método antes de calcular la posición media. Ya se han visto las imágenes y las etiquetas, por lo que es una comprobación exploratoria.
+
+1. Conservar dos filas, la más cercana a 0,40 H desde el extremo superior y la inmediatamente inferior. H es la altura usada en B551 y B553. No consultar los píxeles de las filas superiores ni seguir conexiones con ellas. Del lado del brazo, incluir desde el techo de 0,20 H hasta el piso de 0,50 H. Si falta una sola columna o fila de esa ventana, indicar que no hay lectura. El ancho queda definido por la altura, sin adaptarlo al vecino.
+2. Calcular la distancia horizontal media de la tinta respecto del eje de cabeza, con peso 255 menos el nivel de gris de cada píxel. Dividir por H. Omitir ventanas enteramente blancas. Esta medida incluye los dos bordes visibles y no requiere un umbral de negro. La franja puede incluir parte del torso. La zona superior queda excluida sin asegurar un límite anatómico exacto.
+3. En las diez figuras de las tres líneas mixtas de I, obtener la mediana por código y asignar cada figura de A, H y P a la mediana más cercana. En caso de empate conservar una abstención. Informar aciertos, desaciertos y abstenciones sobre las diez posiciones y comparar con elegir siempre 384, como en B553. Dar A, H y P por separado.
+4. Como control interno, retirar cada renglón de I completo, estimar las medianas con los otros dos e intentar anticipar el renglón retirado. Mostrar si la dirección de la diferencia entre medianas se conserva. No cambiar las franjas, probar más cortes ni buscar la mejor combinación. No atribuir una acción o un sonido al resultado.
+
+Solo se usan las bandas ya guardadas. No se añade otro testimonio de una misma figura. Es una prueba de la posición del trazo al ocultar la región superior en los calcos. Un fracaso no excluye otras diferencias en el brazo o la muñeca.

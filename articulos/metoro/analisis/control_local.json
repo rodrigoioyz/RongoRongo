@@ -1,0 +1,60 @@
+{
+ "local": [
+  {
+   "edicion": 1,
+   "modelo": "anterior",
+   "version": "bruto",
+   "potencia": 0.42,
+   "p_valor": 0.37
+  },
+  {
+   "edicion": 1,
+   "modelo": "anterior",
+   "version": "estricto",
+   "potencia": 0.52,
+   "p_valor": 0.5
+  },
+  {
+   "edicion": 1,
+   "modelo": "cualquiera",
+   "version": "bruto",
+   "potencia": 0.19,
+   "p_valor": 0.17
+  },
+  {
+   "edicion": 1,
+   "modelo": "cualquiera",
+   "version": "estricto",
+   "potencia": 0.27,
+   "p_valor": 0.23
+  },
+  {
+   "edicion": 2,
+   "modelo": "anterior",
+   "version": "bruto",
+   "potencia": 0.52,
+   "p_valor": 0.51
+  },
+  {
+   "edicion": 2,
+   "modelo": "anterior",
+   "version": "estricto",
+   "potencia": 0.57,
+   "p_valor": 0.57
+  },
+  {
+   "edicion": 2,
+   "modelo": "cualquiera",
+   "version": "bruto",
+   "potencia": 0.15,
+   "p_valor": 0.15
+  },
+  {
+   "edicion": 2,
+   "modelo": "cualquiera",
+   "version": "estricto",
+   "potencia": 0.16,
+   "p_valor": 0.16
+  }
+ ]
+}

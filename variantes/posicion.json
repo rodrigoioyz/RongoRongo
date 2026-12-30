@@ -1,0 +1,879 @@
+{
+  "colapsar": [
+    {
+      "n": 317,
+      "p": 10,
+      "contextos": 262,
+      "mixtos": [
+        {
+          "familia": "HPQ",
+          "l": 6,
+          "r": 62,
+          "s": -0.6911145027,
+          "refs": [
+            "Qr3#7.1",
+            "Qr3#9.1",
+            "Pr3#13.1",
+            "Pr3#15.1",
+            "Hr3#20.1",
+            "Hr3#22.1"
+          ],
+          "y": null
+        },
+        {
+          "familia": "HPQ",
+          "l": 6,
+          "r": 20,
+          "s": -0.7987355449,
+          "refs": [
+            "Qr3#11.1",
+            "Pr3#17.1"
+          ],
+          "y": null
+        }
+      ],
+      "distintos": 260,
+      "positivos": 5,
+      "por": [
+        {
+          "familia": "HPQ",
+          "n": 101,
+          "p": 2,
+          "v": 0.5328282828
+        },
+        {
+          "familia": "GK",
+          "n": 77,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "familia": "R",
+          "n": 19,
+          "p": 1,
+          "v": 0.8055555556
+        },
+        {
+          "familia": "S",
+          "n": 41,
+          "p": 1,
+          "v": 1
+        },
+        {
+          "familia": "N",
+          "n": 17,
+          "p": 0,
+          "v": null
+        },
+        {
+          "familia": "I",
+          "n": 5,
+          "p": 0,
+          "v": null
+        }
+      ],
+      "media": 0.8345959596,
+      "usos": [
+        {
+          "familia": "GK",
+          "l": 470,
+          "r": 430,
+          "s": 1.3812859421,
+          "refs": [
+            "Gr3#3.1",
+            "Kr3#19.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "HPQ",
+          "l": 606,
+          "r": 1,
+          "s": -1.1961765348,
+          "refs": [
+            "Pr4#21.1",
+            "Hr4#34.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "HPQ",
+          "l": 243,
+          "r": 4,
+          "s": 3.1444426065,
+          "refs": [
+            "Pr7#28.1",
+            "Hr8#9.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "R",
+          "l": 460,
+          "r": 630,
+          "s": -0.3253928492,
+          "refs": [
+            "Ra6#16.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 490,
+          "r": 254,
+          "s": 1.6746097785,
+          "refs": [
+            "Sa1#18.1"
+          ],
+          "y": 1
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "p": 10,
+      "contextos": 29,
+      "mixtos": [],
+      "distintos": 29,
+      "positivos": 9,
+      "por": [
+        {
+          "familia": "HPQ",
+          "n": 12,
+          "p": 3,
+          "v": 0.8888888889
+        },
+        {
+          "familia": "GK",
+          "n": 3,
+          "p": 0,
+          "v": null
+        },
+        {
+          "familia": "R",
+          "n": 4,
+          "p": 0,
+          "v": null
+        },
+        {
+          "familia": "S",
+          "n": 8,
+          "p": 5,
+          "v": 0.8666666667
+        },
+        {
+          "familia": "I",
+          "n": 2,
+          "p": 1,
+          "v": 0.5
+        }
+      ],
+      "media": 0.7518518519,
+      "usos": [
+        {
+          "familia": "HPQ",
+          "l": 739,
+          "r": 431,
+          "s": 0,
+          "refs": [
+            "Qr6#6.2",
+            "Hr6#37.2"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "HPQ",
+          "l": 78,
+          "r": 300,
+          "s": 0,
+          "refs": [
+            "Pr2#42.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 260,
+          "r": 226,
+          "s": -0.1625189295,
+          "refs": [
+            "Sa2#8.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 1,
+          "r": 400,
+          "s": 0.3566749439,
+          "refs": [
+            "Sa3#12.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 3,
+          "r": 1,
+          "s": 0.4565202789,
+          "refs": [
+            "Sa5#35.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 522,
+          "r": 522,
+          "s": 0,
+          "refs": [
+            "Sa6#6.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 6,
+          "r": 260,
+          "s": 0,
+          "refs": [
+            "Sb5#19.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "HPQ",
+          "l": 84,
+          "r": 294,
+          "s": 0,
+          "refs": [
+            "Hv8#29.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "I",
+          "l": 305,
+          "r": 540,
+          "s": 0,
+          "refs": [
+            "Ia11#92.1"
+          ],
+          "y": 1
+        }
+      ]
+    },
+    {
+      "n": 67,
+      "p": 26,
+      "contextos": 65,
+      "mixtos": [],
+      "distintos": 65,
+      "positivos": 25,
+      "por": [
+        {
+          "familia": "GK",
+          "n": 15,
+          "p": 4,
+          "v": 0.5909090909
+        },
+        {
+          "familia": "HPQ",
+          "n": 22,
+          "p": 3,
+          "v": 0.5
+        },
+        {
+          "familia": "R",
+          "n": 5,
+          "p": 3,
+          "v": 0
+        },
+        {
+          "familia": "S",
+          "n": 16,
+          "p": 11,
+          "v": 0.8909090909
+        },
+        {
+          "familia": "N",
+          "n": 3,
+          "p": 2,
+          "v": 0.5
+        },
+        {
+          "familia": "I",
+          "n": 4,
+          "p": 2,
+          "v": 0.25
+        }
+      ],
+      "media": 0.4553030303,
+      "usos": [
+        {
+          "familia": "GK",
+          "l": 254,
+          "r": 153,
+          "s": 0,
+          "refs": [
+            "Gr1#15.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "GK",
+          "l": 109,
+          "r": 291,
+          "s": 0,
+          "refs": [
+            "Gr7#25.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "GK",
+          "l": 123,
+          "r": 48,
+          "s": 0,
+          "refs": [
+            "Gv4#10.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "GK",
+          "l": 321,
+          "r": 81,
+          "s": 0,
+          "refs": [
+            "Gv4#19.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "HPQ",
+          "l": 15,
+          "r": 386,
+          "s": -0.1640802101,
+          "refs": [
+            "Pr5#34.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "HPQ",
+          "l": 15,
+          "r": 81,
+          "s": 0,
+          "refs": [
+            "Pr5#38.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "R",
+          "l": 55,
+          "r": 55,
+          "s": 0.3493203791,
+          "refs": [
+            "Ra5#24.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "R",
+          "l": 7,
+          "r": 67,
+          "s": 0.3493203791,
+          "refs": [
+            "Ra6#13.2"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "R",
+          "l": 22,
+          "r": 460,
+          "s": -0.8864377687,
+          "refs": [
+            "Ra6#14.2"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 67,
+          "r": 67,
+          "s": 0.6986407582,
+          "refs": [
+            "Sa1#16.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 69,
+          "r": 27,
+          "s": 0.6986407582,
+          "refs": [
+            "Sa2#15.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 67,
+          "r": 46,
+          "s": 0.3493203791,
+          "refs": [
+            "Sa4#2.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 46,
+          "r": 46,
+          "s": 0,
+          "refs": [
+            "Sa4#6.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 55,
+          "r": 55,
+          "s": 0.3493203791,
+          "refs": [
+            "Sa5#41.1",
+            "Sb3#37.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 3,
+          "r": 6,
+          "s": -0.1640802101,
+          "refs": [
+            "Sa6#8.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 522,
+          "r": 59,
+          "s": 0.185240169,
+          "refs": [
+            "Sa6#42.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 600,
+          "r": 607,
+          "s": -0.1640802101,
+          "refs": [
+            "Sb3#7.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 55,
+          "r": 776,
+          "s": 0,
+          "refs": [
+            "Sb3#39.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 522,
+          "r": 22,
+          "s": -0.2306190435,
+          "refs": [
+            "Sb4#44.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "S",
+          "l": 700,
+          "r": 4,
+          "s": 0.3027073969,
+          "refs": [
+            "Sb6#11.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "HPQ",
+          "l": 77,
+          "r": 320,
+          "s": 0,
+          "refs": [
+            "Hr2#46.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "N",
+          "l": 64,
+          "r": 205,
+          "s": 0.6077019746,
+          "refs": [
+            "Na1#11.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "N",
+          "l": 670,
+          "r": 205,
+          "s": 0.0443258014,
+          "refs": [
+            "Na1#17.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "I",
+          "l": 76,
+          "r": 280,
+          "s": 0.185240169,
+          "refs": [
+            "Ia08#25.1"
+          ],
+          "y": 1
+        },
+        {
+          "familia": "I",
+          "l": 430,
+          "r": 202,
+          "s": -1.0856611363,
+          "refs": [
+            "Ia06#31.2"
+          ],
+          "y": 1
+        }
+      ]
+    }
+  ],
+  "lista": [
+    {
+      "ref": "Ab2#50.1",
+      "forma": "001",
+      "izq": "243",
+      "gSeparado": true,
+      "der": "006b",
+      "previo2": "022bfy",
+      "familia": "A"
+    },
+    {
+      "ref": "Ab4#19.1",
+      "forma": "001t",
+      "izq": "470",
+      "gSeparado": true,
+      "der": "580c",
+      "previo2": "067a",
+      "familia": "A"
+    },
+    {
+      "ref": "Ca3#8.1",
+      "forma": "001t",
+      "izq": "243",
+      "gSeparado": true,
+      "der": "004",
+      "previo2": "022f",
+      "familia": "C"
+    },
+    {
+      "ref": "Qr7#44.1",
+      "forma": "001t",
+      "izq": "243",
+      "gSeparado": true,
+      "previo2": "022bfy",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Gr3#3.1",
+      "forma": "001t",
+      "izq": "470",
+      "gSeparado": true,
+      "der": "430",
+      "previo2": "680",
+      "familia": "GK"
+    },
+    {
+      "ref": "Pr7#28.1",
+      "forma": "001t",
+      "izq": "243",
+      "gSeparado": true,
+      "der": "004",
+      "previo2": "022",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Ra6#16.1",
+      "forma": "001t",
+      "izq": "460",
+      "gSeparado": true,
+      "der": "630",
+      "previo2": "022f",
+      "familia": "R"
+    },
+    {
+      "ref": "Ev3#23.1",
+      "forma": "001t",
+      "izq": "490",
+      "gSeparado": true,
+      "der": "670",
+      "previo2": "010t",
+      "familia": "E"
+    },
+    {
+      "ref": "Sa1#18.1",
+      "forma": "001t",
+      "izq": "490",
+      "gSeparado": true,
+      "der": "254",
+      "previo2": "067",
+      "familia": "S"
+    },
+    {
+      "ref": "Hr8#9.1",
+      "forma": "001t",
+      "izq": "243",
+      "gSeparado": true,
+      "der": "004",
+      "previo2": "022bf",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Kr3#19.1",
+      "forma": "001t",
+      "izq": "470",
+      "gSeparado": true,
+      "der": "430",
+      "previo2": "400",
+      "familia": "GK"
+    }
+  ],
+  "todas": [
+    {
+      "ref": "Ab4#19.1",
+      "forma": "001t",
+      "izq": "470",
+      "gSeparado": true,
+      "der": "580c",
+      "previo2": "067a",
+      "familia": "A"
+    },
+    {
+      "ref": "Ca3#8.1",
+      "forma": "001t",
+      "izq": "243",
+      "gSeparado": true,
+      "der": "004",
+      "previo2": "022f",
+      "familia": "C"
+    },
+    {
+      "ref": "Cb8#24.1",
+      "forma": "001t",
+      "izq": "205",
+      "gSeparado": true,
+      "der": "002",
+      "previo2": "010",
+      "familia": "C"
+    },
+    {
+      "ref": "Bv9#35.1",
+      "forma": "001t",
+      "izq": "063h",
+      "gSeparado": true,
+      "der": "607",
+      "previo2": "407",
+      "familia": "B"
+    },
+    {
+      "ref": "Qr7#44.1",
+      "forma": "001t",
+      "izq": "243",
+      "gSeparado": true,
+      "previo2": "022bfy",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Gr3#3.1",
+      "forma": "001t",
+      "izq": "470",
+      "gSeparado": true,
+      "der": "430",
+      "previo2": "680",
+      "familia": "GK"
+    },
+    {
+      "ref": "Pr3#15.1",
+      "forma": "001t",
+      "izq": "006",
+      "gSeparado": true,
+      "der": "062y",
+      "previo2": "062y",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Pr3#17.1",
+      "forma": "001t",
+      "izq": "006",
+      "gSeparado": true,
+      "der": "020",
+      "previo2": "062y",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Pr4#21.1",
+      "forma": "001t",
+      "izq": "606a",
+      "gSeparado": true,
+      "der": "006",
+      "previo2": "710t",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Pr7#28.1",
+      "forma": "001t",
+      "izq": "243",
+      "gSeparado": true,
+      "der": "004",
+      "previo2": "022",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Ra6#16.1",
+      "forma": "001t",
+      "izq": "460",
+      "gSeparado": true,
+      "der": "630",
+      "previo2": "022f",
+      "familia": "R"
+    },
+    {
+      "ref": "Ev3#23.1",
+      "forma": "001t",
+      "izq": "490",
+      "gSeparado": true,
+      "der": "670",
+      "previo2": "010t",
+      "familia": "E"
+    },
+    {
+      "ref": "Ev5#9.1",
+      "forma": "001t",
+      "izq": "292",
+      "gSeparado": true,
+      "der": "063",
+      "previo2": "007",
+      "familia": "E"
+    },
+    {
+      "ref": "Sa1#18.1",
+      "forma": "001t",
+      "izq": "490",
+      "gSeparado": true,
+      "der": "254",
+      "previo2": "067",
+      "familia": "S"
+    },
+    {
+      "ref": "Hr4#34.1",
+      "forma": "001t",
+      "izq": "606",
+      "gSeparado": true,
+      "der": "006",
+      "previo2": "711",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Hr8#9.1",
+      "forma": "001t",
+      "izq": "243",
+      "gSeparado": true,
+      "der": "004",
+      "previo2": "022bf",
+      "familia": "HPQ"
+    },
+    {
+      "ref": "Kr3#19.1",
+      "forma": "001t",
+      "izq": "470",
+      "gSeparado": true,
+      "der": "430",
+      "previo2": "400",
+      "familia": "GK"
+    }
+  ],
+  "solapamiento": {
+    "con": {
+      "n": 6,
+      "b": 6,
+      "f": 6,
+      "ambas": 6
+    },
+    "sin": {
+      "n": 255,
+      "b": 69,
+      "f": 72,
+      "ambas": 64
+    },
+    "ejemplos": [
+      {
+        "id": "Ab04-029",
+        "code": "001t",
+        "anterior": "470",
+        "b": 13.473664,
+        "f": 9.0973341
+      },
+      {
+        "id": "Bv09-045",
+        "code": "001t",
+        "anterior": "063h",
+        "b": 0.045407,
+        "f": 7.2441
+      },
+      {
+        "id": "Ca03-011",
+        "code": "001t",
+        "anterior": "243",
+        "b": 4.72232,
+        "f": 8.98223
+      },
+      {
+        "id": "Cb08-029",
+        "code": "001t",
+        "anterior": "205",
+        "b": 15.377876,
+        "f": 14.55892
+      },
+      {
+        "id": "Ev03-036",
+        "code": "001t",
+        "anterior": "490",
+        "b": 12.120988,
+        "f": 11.720829
+      },
+      {
+        "id": "Ev05-010",
+        "code": "001t",
+        "anterior": "292",
+        "b": 6.979304,
+        "f": 12.485035
+      }
+    ]
+  }
+}

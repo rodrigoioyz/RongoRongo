@@ -1,0 +1,255 @@
+{
+ "config": {
+  "semilla": 11,
+  "remuestreos": 5000,
+  "permutaciones": 20000
+ },
+ "D1": {
+  "identificación": {
+   "vocabulario y posición": {
+    "aciertos": 78,
+    "por tablilla": {
+     "A": [
+      16,
+      16
+     ],
+     "B": [
+      19,
+      22
+     ],
+     "C": [
+      27,
+      28
+     ],
+     "E": [
+      16,
+      17
+     ]
+    },
+    "azar": 4.0,
+    "máximo al azar": 13,
+    "p": 4.999750012499375e-05
+   },
+   "solo vocabulario": {
+    "aciertos": 56,
+    "por tablilla": {
+     "A": [
+      10,
+      16
+     ],
+     "B": [
+      14,
+      22
+     ],
+     "C": [
+      19,
+      28
+     ],
+     "E": [
+      13,
+      17
+     ]
+    },
+    "azar": 4.0,
+    "máximo al azar": 14,
+    "p": 4.999750012499375e-05
+   }
+  },
+  "glosario": {
+   "A": {
+    "apariciones": 1076,
+    "acierto": 0.308,
+    "azar": 0.111,
+    "ic95 acierto": [
+     0.26,
+     0.358
+    ],
+    "ic95 diferencia": [
+     0.149,
+     0.247
+    ],
+    "pares del glosario": 58
+   },
+   "B": {
+    "apariciones": 575,
+    "acierto": 0.327,
+    "azar": 0.1,
+    "ic95 acierto": [
+     0.267,
+     0.397
+    ],
+    "ic95 diferencia": [
+     0.17,
+     0.291
+    ],
+    "pares del glosario": 49
+   },
+   "C": {
+    "apariciones": 541,
+    "acierto": 0.58,
+    "azar": 0.241,
+    "ic95 acierto": [
+     0.511,
+     0.647
+    ],
+    "ic95 diferencia": [
+     0.281,
+     0.398
+    ],
+    "pares del glosario": 42
+   },
+   "E": {
+    "apariciones": 456,
+    "acierto": 0.476,
+    "azar": 0.171,
+    "ic95 acierto": [
+     0.4,
+     0.554
+    ],
+    "ic95 diferencia": [
+     0.244,
+     0.367
+    ],
+    "pares del glosario": 49
+   },
+   "todas": {
+    "apariciones": 2648,
+    "acierto": 0.397,
+    "azar": 0.145,
+    "ic95 acierto": [
+     0.365,
+     0.429
+    ],
+    "ic95 diferencia": [
+     0.223,
+     0.281
+    ],
+    "pares del glosario": null
+   }
+  }
+ },
+ "D2": {
+  "identificación": {
+   "vocabulario y posición": {
+    "aciertos": 77,
+    "por tablilla": {
+     "A": [
+      16,
+      16
+     ],
+     "B": [
+      18,
+      22
+     ],
+     "C": [
+      27,
+      28
+     ],
+     "E": [
+      16,
+      17
+     ]
+    },
+    "azar": 4.0,
+    "máximo al azar": 13,
+    "p": 4.999750012499375e-05
+   },
+   "solo vocabulario": {
+    "aciertos": 54,
+    "por tablilla": {
+     "A": [
+      10,
+      16
+     ],
+     "B": [
+      13,
+      22
+     ],
+     "C": [
+      18,
+      28
+     ],
+     "E": [
+      13,
+      17
+     ]
+    },
+    "azar": 4.0,
+    "máximo al azar": 13,
+    "p": 4.999750012499375e-05
+   }
+  },
+  "glosario": {
+   "A": {
+    "apariciones": 1046,
+    "acierto": 0.331,
+    "azar": 0.111,
+    "ic95 acierto": [
+     0.293,
+     0.368
+    ],
+    "ic95 diferencia": [
+     0.183,
+     0.257
+    ],
+    "pares del glosario": 53
+   },
+   "B": {
+    "apariciones": 570,
+    "acierto": 0.323,
+    "azar": 0.104,
+    "ic95 acierto": [
+     0.272,
+     0.38
+    ],
+    "ic95 diferencia": [
+     0.171,
+     0.271
+    ],
+    "pares del glosario": 46
+   },
+   "C": {
+    "apariciones": 558,
+    "acierto": 0.55,
+    "azar": 0.242,
+    "ic95 acierto": [
+     0.463,
+     0.635
+    ],
+    "ic95 diferencia": [
+     0.245,
+     0.371
+    ],
+    "pares del glosario": 43
+   },
+   "E": {
+    "apariciones": 441,
+    "acierto": 0.422,
+    "azar": 0.157,
+    "ic95 acierto": [
+     0.339,
+     0.511
+    ],
+    "ic95 diferencia": [
+     0.2,
+     0.329
+    ],
+    "pares del glosario": 46
+   },
+   "todas": {
+    "apariciones": 2615,
+    "acierto": 0.391,
+    "azar": 0.145,
+    "ic95 acierto": [
+     0.361,
+     0.422
+    ],
+    "ic95 diferencia": [
+     0.221,
+     0.272
+    ],
+    "pares del glosario": null
+   }
+  }
+ }
+}

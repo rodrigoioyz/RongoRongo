@@ -1,0 +1,5021 @@
+{
+  "principal": {
+    "n": 7924,
+    "b": 69,
+    "lineas": 34,
+    "sitiosComparables": 1123,
+    "objetos": 9,
+    "familias": 7,
+    "auc": 0.5767012818,
+    "porObjeto": [
+      {
+        "obj": "A",
+        "familia": "A",
+        "n": 1316,
+        "b": 4,
+        "lineas": 3,
+        "sitiosComparables": 245,
+        "v": 0.8023195345
+      },
+      {
+        "obj": "C",
+        "familia": "C",
+        "n": 664,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "T",
+        "familia": "T",
+        "n": 64,
+        "b": 16,
+        "lineas": 8,
+        "sitiosComparables": 62,
+        "v": 0.7347222222
+      },
+      {
+        "obj": "U",
+        "familia": "U",
+        "n": 7,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "V",
+        "familia": "V",
+        "n": 10,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "W",
+        "familia": "W",
+        "n": 0,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "B",
+        "familia": "B",
+        "n": 854,
+        "b": 7,
+        "lineas": 3,
+        "sitiosComparables": 112,
+        "v": 0.6688638991
+      },
+      {
+        "obj": "D",
+        "familia": "D",
+        "n": 118,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "E",
+        "familia": "E",
+        "n": 521,
+        "b": 2,
+        "lineas": 2,
+        "sitiosComparables": 60,
+        "v": 0.284348865
+      },
+      {
+        "obj": "F",
+        "familia": "F",
+        "n": 24,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "G",
+        "familia": "GK",
+        "n": 410,
+        "b": 27,
+        "lineas": 9,
+        "sitiosComparables": 222,
+        "v": 0.4366528395
+      },
+      {
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 1112,
+        "b": 6,
+        "lineas": 4,
+        "sitiosComparables": 208,
+        "v": 0.5658245349
+      },
+      {
+        "obj": "J",
+        "familia": "J",
+        "n": 1,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "K",
+        "familia": "GK",
+        "n": 129,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "L",
+        "familia": "L",
+        "n": 31,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "M",
+        "familia": "M",
+        "n": 7,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "N",
+        "familia": "N",
+        "n": 115,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "O",
+        "familia": "O",
+        "n": 48,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 1089,
+        "b": 3,
+        "lineas": 2,
+        "sitiosComparables": 116,
+        "v": 0.5657564344
+      },
+      {
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 622,
+        "b": 3,
+        "lineas": 2,
+        "sitiosComparables": 75,
+        "v": 0.4256965944
+      },
+      {
+        "obj": "R",
+        "familia": "R",
+        "n": 294,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "S",
+        "familia": "S",
+        "n": 475,
+        "b": 1,
+        "lineas": 1,
+        "sitiosComparables": 23,
+        "v": 0.5909090909
+      },
+      {
+        "obj": "X",
+        "familia": "X",
+        "n": 13,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      }
+    ],
+    "porFamilia": [
+      {
+        "familia": "A",
+        "v": 0.8023195345
+      },
+      {
+        "familia": "C",
+        "v": null
+      },
+      {
+        "familia": "T",
+        "v": 0.7347222222
+      },
+      {
+        "familia": "U",
+        "v": null
+      },
+      {
+        "familia": "V",
+        "v": null
+      },
+      {
+        "familia": "W",
+        "v": null
+      },
+      {
+        "familia": "B",
+        "v": 0.6688638991
+      },
+      {
+        "familia": "D",
+        "v": null
+      },
+      {
+        "familia": "E",
+        "v": 0.284348865
+      },
+      {
+        "familia": "F",
+        "v": null
+      },
+      {
+        "familia": "GK",
+        "v": 0.4366528395
+      },
+      {
+        "familia": "HPQ",
+        "v": 0.5190925213
+      },
+      {
+        "familia": "J",
+        "v": null
+      },
+      {
+        "familia": "L",
+        "v": null
+      },
+      {
+        "familia": "M",
+        "v": null
+      },
+      {
+        "familia": "N",
+        "v": null
+      },
+      {
+        "familia": "O",
+        "v": null
+      },
+      {
+        "familia": "R",
+        "v": null
+      },
+      {
+        "familia": "S",
+        "v": 0.5909090909
+      },
+      {
+        "familia": "X",
+        "v": null
+      }
+    ],
+    "porLinea": [
+      {
+        "id": "Aa1",
+        "obj": "A",
+        "familia": "A",
+        "n": 87,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa2",
+        "obj": "A",
+        "familia": "A",
+        "n": 80,
+        "b": 2,
+        "v": 0.5705128205
+      },
+      {
+        "id": "Aa3",
+        "obj": "A",
+        "familia": "A",
+        "n": 74,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa4",
+        "obj": "A",
+        "familia": "A",
+        "n": 81,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa5",
+        "obj": "A",
+        "familia": "A",
+        "n": 81,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa6",
+        "obj": "A",
+        "familia": "A",
+        "n": 84,
+        "b": 1,
+        "v": 0.8614457831
+      },
+      {
+        "id": "Aa7",
+        "obj": "A",
+        "familia": "A",
+        "n": 88,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa8",
+        "obj": "A",
+        "familia": "A",
+        "n": 83,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab1",
+        "obj": "A",
+        "familia": "A",
+        "n": 79,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab2",
+        "obj": "A",
+        "familia": "A",
+        "n": 86,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab3",
+        "obj": "A",
+        "familia": "A",
+        "n": 78,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab4",
+        "obj": "A",
+        "familia": "A",
+        "n": 81,
+        "b": 1,
+        "v": 0.975
+      },
+      {
+        "id": "Ab5",
+        "obj": "A",
+        "familia": "A",
+        "n": 80,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab6",
+        "obj": "A",
+        "familia": "A",
+        "n": 92,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab7",
+        "obj": "A",
+        "familia": "A",
+        "n": 83,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab8",
+        "obj": "A",
+        "familia": "A",
+        "n": 79,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca1",
+        "obj": "C",
+        "familia": "C",
+        "n": 20,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca2",
+        "obj": "C",
+        "familia": "C",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca3",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca4",
+        "obj": "C",
+        "familia": "C",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca5",
+        "obj": "C",
+        "familia": "C",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca6",
+        "obj": "C",
+        "familia": "C",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca7",
+        "obj": "C",
+        "familia": "C",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca8",
+        "obj": "C",
+        "familia": "C",
+        "n": 29,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca9",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca10",
+        "obj": "C",
+        "familia": "C",
+        "n": 25,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca11",
+        "obj": "C",
+        "familia": "C",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca12",
+        "obj": "C",
+        "familia": "C",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca13",
+        "obj": "C",
+        "familia": "C",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca14",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb1",
+        "obj": "C",
+        "familia": "C",
+        "n": 20,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb2",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb3",
+        "obj": "C",
+        "familia": "C",
+        "n": 18,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb4",
+        "obj": "C",
+        "familia": "C",
+        "n": 25,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb5",
+        "obj": "C",
+        "familia": "C",
+        "n": 19,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb6",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb7",
+        "obj": "C",
+        "familia": "C",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb8",
+        "obj": "C",
+        "familia": "C",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb9",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb10",
+        "obj": "C",
+        "familia": "C",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb11",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb12",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb13",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb14",
+        "obj": "C",
+        "familia": "C",
+        "n": 16,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Tb1",
+        "obj": "T",
+        "familia": "T",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Tb2",
+        "obj": "T",
+        "familia": "T",
+        "n": 3,
+        "b": 1,
+        "v": 0
+      },
+      {
+        "id": "Tb3",
+        "obj": "T",
+        "familia": "T",
+        "n": 4,
+        "b": 1,
+        "v": 1
+      },
+      {
+        "id": "Tb4",
+        "obj": "T",
+        "familia": "T",
+        "n": 7,
+        "b": 3,
+        "v": 1
+      },
+      {
+        "id": "Tb5",
+        "obj": "T",
+        "familia": "T",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Tb6",
+        "obj": "T",
+        "familia": "T",
+        "n": 15,
+        "b": 3,
+        "v": 0.6388888889
+      },
+      {
+        "id": "Tb7",
+        "obj": "T",
+        "familia": "T",
+        "n": 11,
+        "b": 1,
+        "v": 0.85
+      },
+      {
+        "id": "Tb8",
+        "obj": "T",
+        "familia": "T",
+        "n": 9,
+        "b": 3,
+        "v": 0.7222222222
+      },
+      {
+        "id": "Tb9",
+        "obj": "T",
+        "familia": "T",
+        "n": 8,
+        "b": 2,
+        "v": 1
+      },
+      {
+        "id": "Tb10",
+        "obj": "T",
+        "familia": "T",
+        "n": 5,
+        "b": 2,
+        "v": 0.6666666667
+      },
+      {
+        "id": "Tb11",
+        "obj": "T",
+        "familia": "T",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ua1",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ua2",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ua3",
+        "obj": "U",
+        "familia": "U",
+        "n": 5,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ua4",
+        "obj": "U",
+        "familia": "U",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ua5",
+        "obj": "U",
+        "familia": "U",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ua6",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ua7",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ub1",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ub2",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ub3",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ub4",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ub5",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ub6",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ub7",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ub8",
+        "obj": "U",
+        "familia": "U",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Va1",
+        "obj": "V",
+        "familia": "V",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Vb1",
+        "obj": "V",
+        "familia": "V",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Wa1",
+        "obj": "W",
+        "familia": "W",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Wa2",
+        "obj": "W",
+        "familia": "W",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Wa3",
+        "obj": "W",
+        "familia": "W",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Wa4",
+        "obj": "W",
+        "familia": "W",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba1",
+        "obj": "B",
+        "familia": "B",
+        "n": 46,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba2",
+        "obj": "B",
+        "familia": "B",
+        "n": 38,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba3",
+        "obj": "B",
+        "familia": "B",
+        "n": 36,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba4",
+        "obj": "B",
+        "familia": "B",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba5",
+        "obj": "B",
+        "familia": "B",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba6",
+        "obj": "B",
+        "familia": "B",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba7",
+        "obj": "B",
+        "familia": "B",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba8",
+        "obj": "B",
+        "familia": "B",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba9",
+        "obj": "B",
+        "familia": "B",
+        "n": 44,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ba10",
+        "obj": "B",
+        "familia": "B",
+        "n": 28,
+        "b": 4,
+        "v": 0.6354166667
+      },
+      {
+        "id": "Bb1",
+        "obj": "B",
+        "familia": "B",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb2",
+        "obj": "B",
+        "familia": "B",
+        "n": 45,
+        "b": 2,
+        "v": 0.5290697674
+      },
+      {
+        "id": "Bb3",
+        "obj": "B",
+        "familia": "B",
+        "n": 41,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb4",
+        "obj": "B",
+        "familia": "B",
+        "n": 41,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb5",
+        "obj": "B",
+        "familia": "B",
+        "n": 39,
+        "b": 1,
+        "v": 0.8421052632
+      },
+      {
+        "id": "Bb6",
+        "obj": "B",
+        "familia": "B",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb7",
+        "obj": "B",
+        "familia": "B",
+        "n": 38,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb8",
+        "obj": "B",
+        "familia": "B",
+        "n": 41,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb9",
+        "obj": "B",
+        "familia": "B",
+        "n": 47,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb10",
+        "obj": "B",
+        "familia": "B",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb11",
+        "obj": "B",
+        "familia": "B",
+        "n": 34,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bb12",
+        "obj": "B",
+        "familia": "B",
+        "n": 38,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da1",
+        "obj": "D",
+        "familia": "D",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da2",
+        "obj": "D",
+        "familia": "D",
+        "n": 12,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da3",
+        "obj": "D",
+        "familia": "D",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da4",
+        "obj": "D",
+        "familia": "D",
+        "n": 13,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da5",
+        "obj": "D",
+        "familia": "D",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da6",
+        "obj": "D",
+        "familia": "D",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da7",
+        "obj": "D",
+        "familia": "D",
+        "n": 4,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da8",
+        "obj": "D",
+        "familia": "D",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db1",
+        "obj": "D",
+        "familia": "D",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db2",
+        "obj": "D",
+        "familia": "D",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db3",
+        "obj": "D",
+        "familia": "D",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db4",
+        "obj": "D",
+        "familia": "D",
+        "n": 8,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db5",
+        "obj": "D",
+        "familia": "D",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db6",
+        "obj": "D",
+        "familia": "D",
+        "n": 3,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ea1",
+        "obj": "E",
+        "familia": "E",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ea2",
+        "obj": "E",
+        "familia": "E",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ea3",
+        "obj": "E",
+        "familia": "E",
+        "n": 34,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ea4",
+        "obj": "E",
+        "familia": "E",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ea5",
+        "obj": "E",
+        "familia": "E",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ea6",
+        "obj": "E",
+        "familia": "E",
+        "n": 32,
+        "b": 1,
+        "v": 0.1612903226
+      },
+      {
+        "id": "Ea7",
+        "obj": "E",
+        "familia": "E",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ea8",
+        "obj": "E",
+        "familia": "E",
+        "n": 28,
+        "b": 1,
+        "v": 0.4074074074
+      },
+      {
+        "id": "Ea9",
+        "obj": "E",
+        "familia": "E",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Eb1",
+        "obj": "E",
+        "familia": "E",
+        "n": 19,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Eb2",
+        "obj": "E",
+        "familia": "E",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Eb3",
+        "obj": "E",
+        "familia": "E",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Eb4",
+        "obj": "E",
+        "familia": "E",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Eb5",
+        "obj": "E",
+        "familia": "E",
+        "n": 34,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Eb6",
+        "obj": "E",
+        "familia": "E",
+        "n": 34,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Eb7",
+        "obj": "E",
+        "familia": "E",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Eb8",
+        "obj": "E",
+        "familia": "E",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fa1",
+        "obj": "F",
+        "familia": "F",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fa2",
+        "obj": "F",
+        "familia": "F",
+        "n": 4,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fa3",
+        "obj": "F",
+        "familia": "F",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fa4",
+        "obj": "F",
+        "familia": "F",
+        "n": 6,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fa5",
+        "obj": "F",
+        "familia": "F",
+        "n": 3,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fa6",
+        "obj": "F",
+        "familia": "F",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fb1",
+        "obj": "F",
+        "familia": "F",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fb2",
+        "obj": "F",
+        "familia": "F",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fb3",
+        "obj": "F",
+        "familia": "F",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Fb4",
+        "obj": "F",
+        "familia": "F",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ga1",
+        "obj": "G",
+        "familia": "GK",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ga2",
+        "obj": "G",
+        "familia": "GK",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ga3",
+        "obj": "G",
+        "familia": "GK",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ga4",
+        "obj": "G",
+        "familia": "GK",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ga5",
+        "obj": "G",
+        "familia": "GK",
+        "n": 29,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ga6",
+        "obj": "G",
+        "familia": "GK",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ga7",
+        "obj": "G",
+        "familia": "GK",
+        "n": 30,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ga8",
+        "obj": "G",
+        "familia": "GK",
+        "n": 27,
+        "b": 1,
+        "v": 0.0961538462
+      },
+      {
+        "id": "Gb1",
+        "obj": "G",
+        "familia": "GK",
+        "n": 13,
+        "b": 4,
+        "v": 0.2916666667
+      },
+      {
+        "id": "Gb2",
+        "obj": "G",
+        "familia": "GK",
+        "n": 21,
+        "b": 3,
+        "v": 0.5740740741
+      },
+      {
+        "id": "Gb3",
+        "obj": "G",
+        "familia": "GK",
+        "n": 24,
+        "b": 4,
+        "v": 0.7625
+      },
+      {
+        "id": "Gb4",
+        "obj": "G",
+        "familia": "GK",
+        "n": 29,
+        "b": 4,
+        "v": 0.45
+      },
+      {
+        "id": "Gb5",
+        "obj": "G",
+        "familia": "GK",
+        "n": 29,
+        "b": 1,
+        "v": 0.1964285714
+      },
+      {
+        "id": "Gb6",
+        "obj": "G",
+        "familia": "GK",
+        "n": 25,
+        "b": 5,
+        "v": 0.51
+      },
+      {
+        "id": "Gb7",
+        "obj": "G",
+        "familia": "GK",
+        "n": 29,
+        "b": 3,
+        "v": 0.4294871795
+      },
+      {
+        "id": "Gb8",
+        "obj": "G",
+        "familia": "GK",
+        "n": 25,
+        "b": 2,
+        "v": 0.6195652174
+      },
+      {
+        "id": "Ha1",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ha2",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 56,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ha3",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 48,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ha4",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 53,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ha5",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 57,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ha6",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 59,
+        "b": 1,
+        "v": 0.5
+      },
+      {
+        "id": "Ha7",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 46,
+        "b": 1,
+        "v": 0.1777777778
+      },
+      {
+        "id": "Ha8",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 46,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ha9",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 37,
+        "b": 3,
+        "v": 0.6470588235
+      },
+      {
+        "id": "Ha10",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 45,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ha11",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 31,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ha12",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb1",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb2",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb3",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 44,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb4",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 49,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb5",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 54,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb6",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 52,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb7",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 49,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb8",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 52,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb9",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 64,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb10",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 66,
+        "b": 1,
+        "v": 0.9384615385
+      },
+      {
+        "id": "Hb11",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 53,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hb12",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 48,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Jb1",
+        "obj": "J",
+        "familia": "J",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ka1",
+        "obj": "K",
+        "familia": "GK",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ka2",
+        "obj": "K",
+        "familia": "GK",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ka3",
+        "obj": "K",
+        "familia": "GK",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ka4",
+        "obj": "K",
+        "familia": "GK",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ka5",
+        "obj": "K",
+        "familia": "GK",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kb1",
+        "obj": "K",
+        "familia": "GK",
+        "n": 8,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kb2",
+        "obj": "K",
+        "familia": "GK",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kb3",
+        "obj": "K",
+        "familia": "GK",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kb4",
+        "obj": "K",
+        "familia": "GK",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kb5",
+        "obj": "K",
+        "familia": "GK",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Lb1",
+        "obj": "L",
+        "familia": "L",
+        "n": 31,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma1",
+        "obj": "M",
+        "familia": "M",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma2",
+        "obj": "M",
+        "familia": "M",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma3",
+        "obj": "M",
+        "familia": "M",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma4",
+        "obj": "M",
+        "familia": "M",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma5",
+        "obj": "M",
+        "familia": "M",
+        "n": 3,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma6",
+        "obj": "M",
+        "familia": "M",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma7",
+        "obj": "M",
+        "familia": "M",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma8",
+        "obj": "M",
+        "familia": "M",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma9",
+        "obj": "M",
+        "familia": "M",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ma10",
+        "obj": "M",
+        "familia": "M",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na1",
+        "obj": "N",
+        "familia": "N",
+        "n": 18,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na2",
+        "obj": "N",
+        "familia": "N",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na3",
+        "obj": "N",
+        "familia": "N",
+        "n": 7,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na4",
+        "obj": "N",
+        "familia": "N",
+        "n": 18,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na5",
+        "obj": "N",
+        "familia": "N",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb1",
+        "obj": "N",
+        "familia": "N",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb2",
+        "obj": "N",
+        "familia": "N",
+        "n": 8,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb3",
+        "obj": "N",
+        "familia": "N",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb4",
+        "obj": "N",
+        "familia": "N",
+        "n": 8,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb5",
+        "obj": "N",
+        "familia": "N",
+        "n": 5,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa1",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa2",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa3",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa4",
+        "obj": "O",
+        "familia": "O",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa5",
+        "obj": "O",
+        "familia": "O",
+        "n": 16,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa6",
+        "obj": "O",
+        "familia": "O",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa7",
+        "obj": "O",
+        "familia": "O",
+        "n": 8,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa8",
+        "obj": "O",
+        "familia": "O",
+        "n": 4,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa9",
+        "obj": "O",
+        "familia": "O",
+        "n": 8,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa10",
+        "obj": "O",
+        "familia": "O",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa11",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa12",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa13",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa14",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa15",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa16",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa17",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa18",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa19",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa20",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa21",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa22",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa23",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa24",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa25",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa26",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa27",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Oa28",
+        "obj": "O",
+        "familia": "O",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa1",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 47,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa2",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 57,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa3",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 61,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa4",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 60,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa5",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 79,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa6",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 61,
+        "b": 2,
+        "v": 0.2796610169
+      },
+      {
+        "id": "Pa7",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 58,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa8",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 48,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa9",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 36,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa10",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 36,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pa11",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 20,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb1",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 19,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb2",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb3",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb4",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 50,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb5",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 44,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb6",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 58,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb7",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 61,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb8",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 64,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb9",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 51,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pb10",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 55,
+        "b": 1,
+        "v": 0.8518518519
+      },
+      {
+        "id": "Pb11",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 53,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qa1",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 6,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qa2",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 30,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qa3",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qa4",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qa5",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 54,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qa6",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 39,
+        "b": 1,
+        "v": 0.2631578947
+      },
+      {
+        "id": "Qa7",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 41,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qa8",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 47,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qa9",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 36,
+        "b": 2,
+        "v": 0.5882352941
+      },
+      {
+        "id": "Qb1",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 44,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qb2",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qb3",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qb4",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qb5",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 36,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qb6",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qb7",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qb8",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qb9",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra1",
+        "obj": "R",
+        "familia": "R",
+        "n": 6,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra2",
+        "obj": "R",
+        "familia": "R",
+        "n": 18,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra3",
+        "obj": "R",
+        "familia": "R",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra4",
+        "obj": "R",
+        "familia": "R",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra5",
+        "obj": "R",
+        "familia": "R",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra6",
+        "obj": "R",
+        "familia": "R",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra7",
+        "obj": "R",
+        "familia": "R",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra8",
+        "obj": "R",
+        "familia": "R",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra9",
+        "obj": "R",
+        "familia": "R",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb1",
+        "obj": "R",
+        "familia": "R",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb2",
+        "obj": "R",
+        "familia": "R",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb3",
+        "obj": "R",
+        "familia": "R",
+        "n": 25,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb4",
+        "obj": "R",
+        "familia": "R",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb5",
+        "obj": "R",
+        "familia": "R",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb6",
+        "obj": "R",
+        "familia": "R",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb7",
+        "obj": "R",
+        "familia": "R",
+        "n": 20,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb8",
+        "obj": "R",
+        "familia": "R",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb9",
+        "obj": "R",
+        "familia": "R",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa1",
+        "obj": "S",
+        "familia": "S",
+        "n": 6,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa2",
+        "obj": "S",
+        "familia": "S",
+        "n": 33,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa3",
+        "obj": "S",
+        "familia": "S",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa4",
+        "obj": "S",
+        "familia": "S",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa5",
+        "obj": "S",
+        "familia": "S",
+        "n": 33,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa6",
+        "obj": "S",
+        "familia": "S",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa7",
+        "obj": "S",
+        "familia": "S",
+        "n": 31,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa8",
+        "obj": "S",
+        "familia": "S",
+        "n": 23,
+        "b": 1,
+        "v": 0.5909090909
+      },
+      {
+        "id": "Sa9",
+        "obj": "S",
+        "familia": "S",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb1",
+        "obj": "S",
+        "familia": "S",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb2",
+        "obj": "S",
+        "familia": "S",
+        "n": 29,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb3",
+        "obj": "S",
+        "familia": "S",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb4",
+        "obj": "S",
+        "familia": "S",
+        "n": 33,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb5",
+        "obj": "S",
+        "familia": "S",
+        "n": 38,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb6",
+        "obj": "S",
+        "familia": "S",
+        "n": 47,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb7",
+        "obj": "S",
+        "familia": "S",
+        "n": 43,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb8",
+        "obj": "S",
+        "familia": "S",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb9",
+        "obj": "S",
+        "familia": "S",
+        "n": 4,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock1",
+        "obj": "X",
+        "familia": "X",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock2",
+        "obj": "X",
+        "familia": "X",
+        "n": 7,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock3",
+        "obj": "X",
+        "familia": "X",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock4",
+        "obj": "X",
+        "familia": "X",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock5",
+        "obj": "X",
+        "familia": "X",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock6",
+        "obj": "X",
+        "familia": "X",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock7",
+        "obj": "X",
+        "familia": "X",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock8",
+        "obj": "X",
+        "familia": "X",
+        "n": 1,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Xblock9",
+        "obj": "X",
+        "familia": "X",
+        "n": 0,
+        "b": 0,
+        "v": null
+      }
+    ]
+  },
+  "motivos": {
+    "duda": 1064,
+    "vacio": 17,
+    "noFinalOMultiple": 10
+  },
+  "referencia": {
+    "semilla": 625,
+    "n": 4999,
+    "ge": 608,
+    "cola": 0.1218,
+    "media": 0.5000746827,
+    "q025": 0.37492032,
+    "q975": 0.6274176759
+  },
+  "izq": {
+    "n": 7924,
+    "b": 69,
+    "lineas": 34,
+    "sitiosComparables": 1123,
+    "objetos": 9,
+    "familias": 7,
+    "auc": 0.5113227424
+  },
+  "der": {
+    "n": 7924,
+    "b": 69,
+    "lineas": 34,
+    "sitiosComparables": 1123,
+    "objetos": 9,
+    "familias": 7,
+    "auc": 0.5849058945
+  },
+  "sinGKT": {
+    "n": 7321,
+    "b": 26,
+    "lineas": 17,
+    "sitiosComparables": 839,
+    "objetos": 7,
+    "familias": 5,
+    "auc": 0.5731067822
+  },
+  "nuevos": {
+    "n": 7289,
+    "b": 60,
+    "lineas": 31,
+    "sitiosComparables": 1002,
+    "objetos": 8,
+    "familias": 6,
+    "auc": 0.5715525502
+  },
+  "simples": {
+    "n": 5608,
+    "b": 60,
+    "lineas": 30,
+    "sitiosComparables": 747,
+    "objetos": 9,
+    "familias": 7,
+    "auc": 0.5630494968
+  },
+  "Gb": {
+    "todo": {
+      "n": 195,
+      "b": 26,
+      "lineas": 8,
+      "sitiosComparables": 195,
+      "objetos": 1,
+      "familias": 1,
+      "auc": 0.4792152136
+    },
+    "restringido": {
+      "n": 192,
+      "b": 26,
+      "lineas": 8,
+      "sitiosComparables": 192,
+      "objetos": 1,
+      "familias": 1,
+      "auc": 0.4811589772
+    }
+  },
+  "Tb": {
+    "todo": {
+      "n": 64,
+      "b": 16,
+      "lineas": 8,
+      "sitiosComparables": 62,
+      "objetos": 1,
+      "familias": 1,
+      "auc": 0.7347222222
+    },
+    "restringido": {
+      "n": 55,
+      "b": 12,
+      "lineas": 7,
+      "sitiosComparables": 51,
+      "objetos": 1,
+      "familias": 1,
+      "auc": 0.7365079365
+    }
+  },
+  "GvD1": {
+    "n": 199,
+    "b": 27,
+    "lineas": 8,
+    "sitiosComparables": 199,
+    "objetos": 1,
+    "familias": 1,
+    "auc": 0.4359998855
+  },
+  "D1": {
+    "n": 7468,
+    "b": 51,
+    "lineas": 23,
+    "sitiosComparables": 841,
+    "objetos": 8,
+    "familias": 6,
+    "auc": 0.4731111604,
+    "porObjeto": [
+      {
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 472,
+        "b": 2,
+        "lineas": 1,
+        "sitiosComparables": 31,
+        "v": 0.1810344828
+      },
+      {
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 1012,
+        "b": 3,
+        "lineas": 2,
+        "sitiosComparables": 110,
+        "v": 0.5632573058
+      },
+      {
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 1063,
+        "b": 6,
+        "lineas": 4,
+        "sitiosComparables": 191,
+        "v": 0.5798617623
+      },
+      {
+        "obj": "A",
+        "familia": "A",
+        "n": 1287,
+        "b": 2,
+        "lineas": 1,
+        "sitiosComparables": 78,
+        "v": 0.5493421053
+      },
+      {
+        "obj": "C",
+        "familia": "C",
+        "n": 657,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "B",
+        "familia": "B",
+        "n": 871,
+        "b": 7,
+        "lineas": 3,
+        "sitiosComparables": 110,
+        "v": 0.5654083352
+      },
+      {
+        "obj": "G",
+        "familia": "GK",
+        "n": 422,
+        "b": 28,
+        "lineas": 9,
+        "sitiosComparables": 236,
+        "v": 0.4014443427
+      },
+      {
+        "obj": "R",
+        "familia": "R",
+        "n": 296,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "E",
+        "familia": "E",
+        "n": 543,
+        "b": 2,
+        "lineas": 2,
+        "sitiosComparables": 62,
+        "v": 0.2901785714
+      },
+      {
+        "obj": "D",
+        "familia": "D",
+        "n": 122,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "S",
+        "familia": "S",
+        "n": 473,
+        "b": 1,
+        "lineas": 1,
+        "sitiosComparables": 23,
+        "v": 0.5909090909
+      },
+      {
+        "obj": "K",
+        "familia": "GK",
+        "n": 128,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      },
+      {
+        "obj": "N",
+        "familia": "N",
+        "n": 122,
+        "b": 0,
+        "lineas": 0,
+        "sitiosComparables": 0,
+        "v": null
+      }
+    ],
+    "porFamilia": [
+      {
+        "familia": "HPQ",
+        "v": 0.4413845169
+      },
+      {
+        "familia": "A",
+        "v": 0.5493421053
+      },
+      {
+        "familia": "C",
+        "v": null
+      },
+      {
+        "familia": "B",
+        "v": 0.5654083352
+      },
+      {
+        "familia": "GK",
+        "v": 0.4014443427
+      },
+      {
+        "familia": "R",
+        "v": null
+      },
+      {
+        "familia": "E",
+        "v": 0.2901785714
+      },
+      {
+        "familia": "D",
+        "v": null
+      },
+      {
+        "familia": "S",
+        "v": 0.5909090909
+      },
+      {
+        "familia": "N",
+        "v": null
+      }
+    ],
+    "porLinea": [
+      {
+        "id": "Qr1",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qr2",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 18,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qr3",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 38,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qr4",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qr5",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 47,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qr6",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 31,
+        "b": 2,
+        "v": 0.1810344828
+      },
+      {
+        "id": "Qr7",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 33,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qr8",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 43,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qr9",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 7,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv1",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv2",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 34,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv3",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 33,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv4",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv5",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv6",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 25,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv7",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 20,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv8",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Qv9",
+        "obj": "Q",
+        "familia": "HPQ",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr1",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr2",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 52,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr3",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 63,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr4",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 68,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr5",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 76,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr6",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 63,
+        "b": 2,
+        "v": 0.2786885246
+      },
+      {
+        "id": "Pr7",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 60,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr8",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 49,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr9",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 31,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr10",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pr11",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv1",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 19,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv2",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv3",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv4",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 49,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv5",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 43,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv6",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 53,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv7",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 62,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv8",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 60,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv9",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 50,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Pv10",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 47,
+        "b": 1,
+        "v": 0.847826087
+      },
+      {
+        "id": "Pv11",
+        "obj": "P",
+        "familia": "HPQ",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr1",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr2",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 59,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr3",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 49,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr4",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 54,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr5",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 50,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr6",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 49,
+        "b": 1,
+        "v": 0.5208333333
+      },
+      {
+        "id": "Hr7",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 44,
+        "b": 1,
+        "v": 0.1860465116
+      },
+      {
+        "id": "Hr8",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 43,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr9",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 35,
+        "b": 3,
+        "v": 0.6770833333
+      },
+      {
+        "id": "Hr10",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr11",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hr12",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 10,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv1",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv2",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv3",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 44,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv4",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 46,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv5",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 50,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv6",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 50,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv7",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 48,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv8",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 52,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv9",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 61,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv10",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 63,
+        "b": 1,
+        "v": 0.935483871
+      },
+      {
+        "id": "Hv11",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 52,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Hv12",
+        "obj": "H",
+        "familia": "HPQ",
+        "n": 37,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa1",
+        "obj": "A",
+        "familia": "A",
+        "n": 79,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa2",
+        "obj": "A",
+        "familia": "A",
+        "n": 78,
+        "b": 2,
+        "v": 0.5493421053
+      },
+      {
+        "id": "Aa3",
+        "obj": "A",
+        "familia": "A",
+        "n": 72,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa4",
+        "obj": "A",
+        "familia": "A",
+        "n": 81,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa5",
+        "obj": "A",
+        "familia": "A",
+        "n": 82,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa6",
+        "obj": "A",
+        "familia": "A",
+        "n": 80,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa7",
+        "obj": "A",
+        "familia": "A",
+        "n": 91,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Aa8",
+        "obj": "A",
+        "familia": "A",
+        "n": 87,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab1",
+        "obj": "A",
+        "familia": "A",
+        "n": 75,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab2",
+        "obj": "A",
+        "familia": "A",
+        "n": 84,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab3",
+        "obj": "A",
+        "familia": "A",
+        "n": 78,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab4",
+        "obj": "A",
+        "familia": "A",
+        "n": 80,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab5",
+        "obj": "A",
+        "familia": "A",
+        "n": 81,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab6",
+        "obj": "A",
+        "familia": "A",
+        "n": 86,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab7",
+        "obj": "A",
+        "familia": "A",
+        "n": 81,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ab8",
+        "obj": "A",
+        "familia": "A",
+        "n": 72,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca1",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca2",
+        "obj": "C",
+        "familia": "C",
+        "n": 20,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca3",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca4",
+        "obj": "C",
+        "familia": "C",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca5",
+        "obj": "C",
+        "familia": "C",
+        "n": 29,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca6",
+        "obj": "C",
+        "familia": "C",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca7",
+        "obj": "C",
+        "familia": "C",
+        "n": 31,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca8",
+        "obj": "C",
+        "familia": "C",
+        "n": 25,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca9",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca10",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca11",
+        "obj": "C",
+        "familia": "C",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca12",
+        "obj": "C",
+        "familia": "C",
+        "n": 25,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca13",
+        "obj": "C",
+        "familia": "C",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ca14",
+        "obj": "C",
+        "familia": "C",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb1",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb2",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb3",
+        "obj": "C",
+        "familia": "C",
+        "n": 18,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb4",
+        "obj": "C",
+        "familia": "C",
+        "n": 18,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb5",
+        "obj": "C",
+        "familia": "C",
+        "n": 19,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb6",
+        "obj": "C",
+        "familia": "C",
+        "n": 25,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb7",
+        "obj": "C",
+        "familia": "C",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb8",
+        "obj": "C",
+        "familia": "C",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb9",
+        "obj": "C",
+        "familia": "C",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb10",
+        "obj": "C",
+        "familia": "C",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb11",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb12",
+        "obj": "C",
+        "familia": "C",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb13",
+        "obj": "C",
+        "familia": "C",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Cb14",
+        "obj": "C",
+        "familia": "C",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br1",
+        "obj": "B",
+        "familia": "B",
+        "n": 50,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br2",
+        "obj": "B",
+        "familia": "B",
+        "n": 38,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br3",
+        "obj": "B",
+        "familia": "B",
+        "n": 36,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br4",
+        "obj": "B",
+        "familia": "B",
+        "n": 41,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br5",
+        "obj": "B",
+        "familia": "B",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br6",
+        "obj": "B",
+        "familia": "B",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br7",
+        "obj": "B",
+        "familia": "B",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br8",
+        "obj": "B",
+        "familia": "B",
+        "n": 43,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br9",
+        "obj": "B",
+        "familia": "B",
+        "n": 45,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Br10",
+        "obj": "B",
+        "familia": "B",
+        "n": 28,
+        "b": 3,
+        "v": 0.6866666667
+      },
+      {
+        "id": "Bv1",
+        "obj": "B",
+        "familia": "B",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv2",
+        "obj": "B",
+        "familia": "B",
+        "n": 43,
+        "b": 2,
+        "v": 0.5365853659
+      },
+      {
+        "id": "Bv3",
+        "obj": "B",
+        "familia": "B",
+        "n": 43,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv4",
+        "obj": "B",
+        "familia": "B",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv5",
+        "obj": "B",
+        "familia": "B",
+        "n": 39,
+        "b": 2,
+        "v": 0.472972973
+      },
+      {
+        "id": "Bv6",
+        "obj": "B",
+        "familia": "B",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv7",
+        "obj": "B",
+        "familia": "B",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv8",
+        "obj": "B",
+        "familia": "B",
+        "n": 42,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv9",
+        "obj": "B",
+        "familia": "B",
+        "n": 49,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv10",
+        "obj": "B",
+        "familia": "B",
+        "n": 37,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv11",
+        "obj": "B",
+        "familia": "B",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Bv12",
+        "obj": "B",
+        "familia": "B",
+        "n": 37,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Gr1",
+        "obj": "G",
+        "familia": "GK",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Gr2",
+        "obj": "G",
+        "familia": "GK",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Gr3",
+        "obj": "G",
+        "familia": "GK",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Gr4",
+        "obj": "G",
+        "familia": "GK",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Gr5",
+        "obj": "G",
+        "familia": "GK",
+        "n": 31,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Gr6",
+        "obj": "G",
+        "familia": "GK",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Gr7",
+        "obj": "G",
+        "familia": "GK",
+        "n": 31,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Gr8",
+        "obj": "G",
+        "familia": "GK",
+        "n": 37,
+        "b": 1,
+        "v": 0.125
+      },
+      {
+        "id": "Gv1",
+        "obj": "G",
+        "familia": "GK",
+        "n": 14,
+        "b": 4,
+        "v": 0.2375
+      },
+      {
+        "id": "Gv2",
+        "obj": "G",
+        "familia": "GK",
+        "n": 24,
+        "b": 4,
+        "v": 0.4125
+      },
+      {
+        "id": "Gv3",
+        "obj": "G",
+        "familia": "GK",
+        "n": 25,
+        "b": 5,
+        "v": 0.65
+      },
+      {
+        "id": "Gv4",
+        "obj": "G",
+        "familia": "GK",
+        "n": 28,
+        "b": 4,
+        "v": 0.4895833333
+      },
+      {
+        "id": "Gv5",
+        "obj": "G",
+        "familia": "GK",
+        "n": 29,
+        "b": 1,
+        "v": 0.1964285714
+      },
+      {
+        "id": "Gv6",
+        "obj": "G",
+        "familia": "GK",
+        "n": 25,
+        "b": 5,
+        "v": 0.51
+      },
+      {
+        "id": "Gv7",
+        "obj": "G",
+        "familia": "GK",
+        "n": 29,
+        "b": 3,
+        "v": 0.4294871795
+      },
+      {
+        "id": "Gv8",
+        "obj": "G",
+        "familia": "GK",
+        "n": 25,
+        "b": 1,
+        "v": 0.5625
+      },
+      {
+        "id": "Ra1",
+        "obj": "R",
+        "familia": "R",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra2",
+        "obj": "R",
+        "familia": "R",
+        "n": 25,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra3",
+        "obj": "R",
+        "familia": "R",
+        "n": 29,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra4",
+        "obj": "R",
+        "familia": "R",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra5",
+        "obj": "R",
+        "familia": "R",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra6",
+        "obj": "R",
+        "familia": "R",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra7",
+        "obj": "R",
+        "familia": "R",
+        "n": 24,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ra8",
+        "obj": "R",
+        "familia": "R",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb1",
+        "obj": "R",
+        "familia": "R",
+        "n": 4,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb2",
+        "obj": "R",
+        "familia": "R",
+        "n": 18,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb3",
+        "obj": "R",
+        "familia": "R",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb4",
+        "obj": "R",
+        "familia": "R",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb5",
+        "obj": "R",
+        "familia": "R",
+        "n": 16,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb6",
+        "obj": "R",
+        "familia": "R",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb7",
+        "obj": "R",
+        "familia": "R",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb8",
+        "obj": "R",
+        "familia": "R",
+        "n": 16,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Rb9",
+        "obj": "R",
+        "familia": "R",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Er1",
+        "obj": "E",
+        "familia": "E",
+        "n": 27,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Er2",
+        "obj": "E",
+        "familia": "E",
+        "n": 34,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Er3",
+        "obj": "E",
+        "familia": "E",
+        "n": 36,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Er4",
+        "obj": "E",
+        "familia": "E",
+        "n": 36,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Er5",
+        "obj": "E",
+        "familia": "E",
+        "n": 33,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Er6",
+        "obj": "E",
+        "familia": "E",
+        "n": 33,
+        "b": 1,
+        "v": 0.1875
+      },
+      {
+        "id": "Er7",
+        "obj": "E",
+        "familia": "E",
+        "n": 30,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Er8",
+        "obj": "E",
+        "familia": "E",
+        "n": 29,
+        "b": 1,
+        "v": 0.3928571429
+      },
+      {
+        "id": "Er9",
+        "obj": "E",
+        "familia": "E",
+        "n": 22,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ev1",
+        "obj": "E",
+        "familia": "E",
+        "n": 20,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ev2",
+        "obj": "E",
+        "familia": "E",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ev3",
+        "obj": "E",
+        "familia": "E",
+        "n": 30,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ev4",
+        "obj": "E",
+        "familia": "E",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ev5",
+        "obj": "E",
+        "familia": "E",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ev6",
+        "obj": "E",
+        "familia": "E",
+        "n": 35,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ev7",
+        "obj": "E",
+        "familia": "E",
+        "n": 36,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Ev8",
+        "obj": "E",
+        "familia": "E",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da1",
+        "obj": "D",
+        "familia": "D",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da2",
+        "obj": "D",
+        "familia": "D",
+        "n": 12,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da3",
+        "obj": "D",
+        "familia": "D",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da4",
+        "obj": "D",
+        "familia": "D",
+        "n": 13,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da5",
+        "obj": "D",
+        "familia": "D",
+        "n": 12,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da6",
+        "obj": "D",
+        "familia": "D",
+        "n": 2,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da7",
+        "obj": "D",
+        "familia": "D",
+        "n": 3,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Da8",
+        "obj": "D",
+        "familia": "D",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db1",
+        "obj": "D",
+        "familia": "D",
+        "n": 3,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db2",
+        "obj": "D",
+        "familia": "D",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db3",
+        "obj": "D",
+        "familia": "D",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db4",
+        "obj": "D",
+        "familia": "D",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db5",
+        "obj": "D",
+        "familia": "D",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Db6",
+        "obj": "D",
+        "familia": "D",
+        "n": 12,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa1",
+        "obj": "S",
+        "familia": "S",
+        "n": 30,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa2",
+        "obj": "S",
+        "familia": "S",
+        "n": 23,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa3",
+        "obj": "S",
+        "familia": "S",
+        "n": 31,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa4",
+        "obj": "S",
+        "familia": "S",
+        "n": 39,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa5",
+        "obj": "S",
+        "familia": "S",
+        "n": 41,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa6",
+        "obj": "S",
+        "familia": "S",
+        "n": 37,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa7",
+        "obj": "S",
+        "familia": "S",
+        "n": 28,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sa8",
+        "obj": "S",
+        "familia": "S",
+        "n": 4,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb1",
+        "obj": "S",
+        "familia": "S",
+        "n": 5,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb2",
+        "obj": "S",
+        "familia": "S",
+        "n": 37,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb3",
+        "obj": "S",
+        "familia": "S",
+        "n": 40,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb4",
+        "obj": "S",
+        "familia": "S",
+        "n": 44,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb5",
+        "obj": "S",
+        "familia": "S",
+        "n": 33,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb6",
+        "obj": "S",
+        "familia": "S",
+        "n": 26,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb7",
+        "obj": "S",
+        "familia": "S",
+        "n": 32,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Sb8",
+        "obj": "S",
+        "familia": "S",
+        "n": 23,
+        "b": 1,
+        "v": 0.5909090909
+      },
+      {
+        "id": "Kr1",
+        "obj": "K",
+        "familia": "GK",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kr2",
+        "obj": "K",
+        "familia": "GK",
+        "n": 21,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kr3",
+        "obj": "K",
+        "familia": "GK",
+        "n": 19,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kr4",
+        "obj": "K",
+        "familia": "GK",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kr5",
+        "obj": "K",
+        "familia": "GK",
+        "n": 8,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kv1",
+        "obj": "K",
+        "familia": "GK",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kv2",
+        "obj": "K",
+        "familia": "GK",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kv3",
+        "obj": "K",
+        "familia": "GK",
+        "n": 15,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kv4",
+        "obj": "K",
+        "familia": "GK",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Kv5",
+        "obj": "K",
+        "familia": "GK",
+        "n": 0,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na1",
+        "obj": "N",
+        "familia": "N",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na2",
+        "obj": "N",
+        "familia": "N",
+        "n": 14,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na3",
+        "obj": "N",
+        "familia": "N",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na4",
+        "obj": "N",
+        "familia": "N",
+        "n": 19,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Na5",
+        "obj": "N",
+        "familia": "N",
+        "n": 17,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb1",
+        "obj": "N",
+        "familia": "N",
+        "n": 12,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb2",
+        "obj": "N",
+        "familia": "N",
+        "n": 8,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb3",
+        "obj": "N",
+        "familia": "N",
+        "n": 11,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb4",
+        "obj": "N",
+        "familia": "N",
+        "n": 9,
+        "b": 0,
+        "v": null
+      },
+      {
+        "id": "Nb5",
+        "obj": "N",
+        "familia": "N",
+        "n": 6,
+        "b": 0,
+        "v": null
+      }
+    ]
+  },
+  "excluidosD1": {
+    "duda": 1238,
+    "vacio": 8,
+    "noFinalOMultiple": 6
+  }
+}

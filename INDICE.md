@@ -2,11 +2,25 @@
 
 [Portada](README.md) · [Contexto](README.md#contexto) · [Referencias](docs/BIBLIOGRAFIA.md#referencias) · [Protocolo para una prueba nueva](iteraciones/plantilla.md)
 
-**Artículo 1 · M01–M16.** [Qué vale el testimonio de Metoro](https://github.com/rodrigoioyz/RongoRongo/blob/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro/ARTICULO.md) · [Datos y reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro/README.md) · [Bibliografía comentada](https://github.com/rodrigoioyz/RongoRongo/blob/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro/BIBLIOGRAFIA.md) · [Bitácora](https://github.com/rodrigoioyz/RongoRongo/blob/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro/BITACORA.md) · [Recitado corregido](https://github.com/rodrigoioyz/RongoRongo/blob/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro/analisis/recitado_98.json) · [Contraste entre versiones](https://github.com/rodrigoioyz/RongoRongo/blob/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro/contraste/README.md) · [Jaussen (1893)](https://github.com/rodrigoioyz/RongoRongo/blob/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro/fuentes/JAUSSEN.md) · [Control filológico](https://github.com/rodrigoioyz/RongoRongo/blob/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro/filologia/README.md)
+## Artículo 1 · Qué vale el testimonio de Metoro
+
+[Leer el artículo](articulos/metoro/ARTICULO.md) · [Datos y reproducción](articulos/metoro/README.md) · [Bitácora M01–M17](articulos/metoro/BITACORA.md)
+
+| Archivo | Contenido |
+|---|---|
+| [Artículo en PDF](articulos/metoro/Metoro_M16.pdf) | Versión M16 con 17 páginas, cuatro tablas y una figura |
+| [Word firmado](articulos/metoro/Metoro_M16.docx) | Manuscrito editable de Rodrigo Oyarzún |
+| [Word sin firma](articulos/metoro/Metoro_M16_Anonimo.docx) | Copia para evaluación anónima. El repositorio y el suplemento identifican al autor |
+| [Suplemento en ZIP](articulos/metoro/Suplemento_Metoro_M16.zip) | Datos, programas, resultados e instrucciones de reproducción de M16 |
+| [Jaussen, 1893, facsímil completo](https://simurg.csic.es/download/attachment/2116694/4305229) | Biblioteca Tomás Navarro Tomás, CSIC. [Procedencia y licencia CC BY-NC-SA 4.0](articulos/metoro/fuentes/JAUSSEN.md) |
+
+[Bibliografía comentada](articulos/metoro/BIBLIOGRAFIA.md) · [Recitado corregido](articulos/metoro/analisis/recitado_98.json) · [Contraste entre versiones](articulos/metoro/contraste/README.md) · [Cotejo de Jaussen](articulos/metoro/fuentes/JAUSSEN.md) · [Control filológico](articulos/metoro/filologia/README.md) · [Huellas SHA-256](articulos/metoro/SHA256SUMS_M16.txt)
+
+## Series de investigación
 
 [Auditoría hasta B618](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/README.md) · [Agenda para evitar repeticiones](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/agenda.md) · [Rastro de fuentes](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/rastro.tsv) · [Controles reproducibles](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/metodo.md)
 
-**V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
+**M** identifica las etapas del artículo sobre Metoro. **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
 - [Diez preguntas sobre el desciframiento](#diez-preguntas-sobre-el-desciframiento)
 - [La fórmula de Tahua y Q tras 306 y 003](#la-fórmula-de-tahua-y-q-tras-306-y-003)

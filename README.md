@@ -4,6 +4,12 @@
 
 Estudiamos las inscripciones de Rapa Nui comparando el trazo de cada figura, los pasajes repetidos y las palabras que Metoro recitó ante cuatro tablillas. Los números como `001` y `011` identifican formas en un catálogo. **La escritura sigue sin descifrarse.**
 
+## Artículo 1 · Qué vale el testimonio de Metoro
+
+[Leer en GitHub](articulos/metoro/ARTICULO.md) · [PDF](articulos/metoro/Metoro_M16.pdf) · [Word firmado](articulos/metoro/Metoro_M16.docx) · [Word sin firma](articulos/metoro/Metoro_M16_Anonimo.docx) · [Suplemento ZIP](articulos/metoro/Suplemento_Metoro_M16.zip) · [Facsímil de Jaussen](https://simurg.csic.es/download/attachment/2116694/4305229)
+
+El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. El artículo examina cuánto puede atribuirse al canto de Metoro y cuánto a las decisiones de Jaussen al anotarlo. Los [datos, programas y fuentes](articulos/metoro/README.md) permiten verificar las pruebas y sus límites.
+
 ## Estado de la investigación
 
 **[B725–B726 · Antecedentes y controles de la fórmula de Tahua y Q](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/comparadores.md)** · [Dos pruebas de permutación](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/azarPares.md)

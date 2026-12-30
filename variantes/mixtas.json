@@ -1,0 +1,48 @@
+[
+  {
+    "a": "Cb12-029",
+    "b": "Cb12-030",
+    "primero": "022f",
+    "segundo": "022",
+    "conexion": "-",
+    "aciertos": 6,
+    "series": [
+      {
+        "entrena": "A",
+        "k": "b",
+        "evalua": "f",
+        "diferencia": 0.03723178
+      },
+      {
+        "entrena": "A",
+        "k": "f",
+        "evalua": "b",
+        "diferencia": 0.09894096
+      },
+      {
+        "entrena": "B",
+        "k": "b",
+        "evalua": "f",
+        "diferencia": 0.16250921
+      },
+      {
+        "entrena": "B",
+        "k": "f",
+        "evalua": "b",
+        "diferencia": 0.12227779
+      },
+      {
+        "entrena": "E",
+        "k": "b",
+        "evalua": "f",
+        "diferencia": 0.09678988
+      },
+      {
+        "entrena": "E",
+        "k": "f",
+        "evalua": "b",
+        "diferencia": 0.0909279
+      }
+    ]
+  }
+]

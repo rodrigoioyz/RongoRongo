@@ -1,0 +1,237 @@
+[
+ {
+  "serie": "vecinos",
+  "campo": "/tamaño/3/p media",
+  "previo": 0.621,
+  "replica": 0.62
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/tamaño/3/p/2",
+  "previo": 0.7,
+  "replica": 0.675,
+  "python": 0.675
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/10/valores/77",
+  "previo": 0.05956,
+  "replica": 0.05974,
+  "python": 0.05974
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/10/valores/88",
+  "previo": 0.04524,
+  "replica": 0.04525,
+  "python": 0.04525
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/11/aumento",
+  "previo": 0.0621,
+  "replica": 0.0622
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/11/valores/77",
+  "previo": 0.0493,
+  "replica": 0.04978,
+  "python": 0.04978
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/11/valores/88",
+  "previo": 0.02085,
+  "replica": 0.02086,
+  "python": 0.02086
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/12/valores/24",
+  "previo": 0.10585,
+  "replica": 0.10579,
+  "python": 0.10579
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/12/valores/70",
+  "previo": 0.08508,
+  "replica": 0.08506,
+  "python": 0.08506
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/13/valores/70",
+  "previo": 0.10165,
+  "replica": 0.10162,
+  "python": 0.10162
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/14/valores/24",
+  "previo": 0.13956,
+  "replica": 0.13968,
+  "python": 0.13968
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/15/valores/24",
+  "previo": 0.13317,
+  "replica": 0.13331,
+  "python": 0.13331
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/19/valores/29",
+  "previo": 0.03212,
+  "replica": 0.0321,
+  "python": 0.0321
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/20/valores/25",
+  "previo": 0.17209,
+  "replica": 0.17206,
+  "python": 0.17206
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/21/valores/25",
+  "previo": 0.12853,
+  "replica": 0.1285,
+  "python": 0.1285
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/22/valores/63",
+  "previo": 0.25169,
+  "replica": 0.25168,
+  "python": 0.25168
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/30/valores/87",
+  "previo": 0.16527,
+  "replica": 0.16517,
+  "python": 0.16517
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/potencia/31/valores/87",
+  "previo": 0.19092,
+  "replica": 0.19083,
+  "python": 0.19083
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 bruto/362",
+  "previo": 0.05808,
+  "replica": 0.05803,
+  "python": 0.05803
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 bruto/382",
+  "previo": 0.023,
+  "replica": 0.02404,
+  "python": 0.02404
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 bruto/388",
+  "previo": 0.02633,
+  "replica": 0.02634,
+  "python": 0.02634
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 estricto/362",
+  "previo": 0.04831,
+  "replica": 0.04827,
+  "python": 0.04827
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 estricto/382",
+  "previo": 0.04156,
+  "replica": 0.0426,
+  "python": 0.0426
+ },
+ {
+  "serie": "vecinos",
+  "campo": "/nulos/D1 estricto/388",
+  "previo": 0.03618,
+  "replica": 0.03619,
+  "python": 0.03619
+ },
+ {
+  "serie": "registro",
+  "campo": "/observado/3/esperado",
+  "previo": -0.0338,
+  "replica": -0.0339
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/1/0.75/45",
+  "previo": 0.13725,
+  "replica": 0.13726,
+  "python": 0.13726
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/2/0/52",
+  "previo": -0.03999,
+  "replica": -0.04139,
+  "python": -0.04139
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/2/0.75/21",
+  "previo": 0.14018,
+  "replica": 0.14117,
+  "python": 0.14117
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/3/0/52",
+  "previo": -0.07783,
+  "replica": -0.0807,
+  "python": -0.0807
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/3/0.75/21",
+  "previo": 0.18883,
+  "replica": 0.18683,
+  "python": 0.18683
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/4/0.5/4",
+  "previo": 0.08522,
+  "replica": 0.08518,
+  "python": 0.08518
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/5/0.5/4",
+  "previo": 0.0947,
+  "replica": 0.09464,
+  "python": 0.09464
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/6/0.5/36",
+  "previo": 0.0399,
+  "replica": 0.03984,
+  "python": 0.03984
+ },
+ {
+  "serie": "registro",
+  "campo": "/valores/7/0.5/36",
+  "previo": 0.0187,
+  "replica": 0.01863,
+  "python": 0.01863
+ }
+]

@@ -1,0 +1,139 @@
+{
+  "cobertura": [
+    {
+      "o": "A",
+      "total": 1846,
+      "dos": 1836,
+      "una": 7,
+      "ninguna": 3,
+      "aptas": 1801,
+      "simples": 923
+    },
+    {
+      "o": "B",
+      "total": 1302,
+      "dos": 1299,
+      "una": 3,
+      "ninguna": 0,
+      "aptas": 1261,
+      "simples": 620
+    },
+    {
+      "o": "C",
+      "total": 1025,
+      "dos": 1008,
+      "una": 16,
+      "ninguna": 1,
+      "aptas": 949,
+      "simples": 530
+    },
+    {
+      "o": "D",
+      "total": 316,
+      "dos": 282,
+      "una": 17,
+      "ninguna": 17,
+      "aptas": 215,
+      "simples": 110
+    },
+    {
+      "o": "E",
+      "total": 895,
+      "dos": 888,
+      "una": 7,
+      "ninguna": 0,
+      "aptas": 826,
+      "simples": 402
+    },
+    {
+      "o": "F",
+      "total": 76,
+      "dos": 42,
+      "una": 33,
+      "ninguna": 1,
+      "aptas": 24,
+      "simples": 16
+    }
+  ],
+  "duplicadas": 0,
+  "n": 5076,
+  "formas": 820,
+  "pareja": {
+    "global": {
+      "clases": 628,
+      "n": 4348,
+      "auc": 0.70083015
+    },
+    "por": {
+      "A": {
+        "clases": 228,
+        "n": 1474,
+        "auc": 0.67233398
+      },
+      "B": {
+        "clases": 149,
+        "n": 1132,
+        "auc": 0.721441
+      },
+      "C": {
+        "clases": 108,
+        "n": 833,
+        "auc": 0.71927928
+      },
+      "D": {
+        "clases": 38,
+        "n": 162,
+        "auc": 0.68140222
+      },
+      "E": {
+        "clases": 103,
+        "n": 742,
+        "auc": 0.71934332
+      },
+      "F": {
+        "clases": 2,
+        "n": 5,
+        "auc": 0.83333333
+      }
+    }
+  },
+  "simple": {
+    "global": {
+      "clases": 383,
+      "n": 2020,
+      "auc": 0.64265058
+    },
+    "por": {
+      "A": {
+        "clases": 138,
+        "n": 686,
+        "auc": 0.60764814
+      },
+      "B": {
+        "clases": 92,
+        "n": 500,
+        "auc": 0.65877348
+      },
+      "C": {
+        "clases": 67,
+        "n": 437,
+        "auc": 0.66309782
+      },
+      "D": {
+        "clases": 20,
+        "n": 70,
+        "auc": 0.65997835
+      },
+      "E": {
+        "clases": 65,
+        "n": 325,
+        "auc": 0.66992996
+      },
+      "F": {
+        "clases": 1,
+        "n": 2,
+        "auc": 0.5
+      }
+    }
+  }
+}

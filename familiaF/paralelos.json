@@ -1,0 +1,180 @@
+{
+ "resumen": {
+  "centros": 2572,
+  "pares": 2,
+  "clases": {
+   "estricto": 0,
+   "solo_f": 1,
+   "otra_union": 1,
+   "otra_grafia": 0
+  },
+  "solapados": 0,
+  "zonasTodas": [
+   [
+    [
+     "Gr7#7.1",
+     "Kv4#11.1"
+    ],
+    [
+     "Gr7#6.1",
+     "Kv4#10.1"
+    ]
+   ]
+  ],
+  "zonasEstrictas": [],
+  "zonasSoloF": [
+   [
+    [
+     "Gr7#6.1",
+     "Kv4#10.1"
+    ]
+   ]
+  ],
+  "zonasAdmitiendoUnion": [
+   [
+    [
+     "Gr7#7.1",
+     "Kv4#11.1"
+    ],
+    [
+     "Gr7#6.1",
+     "Kv4#10.1"
+    ]
+   ]
+  ]
+ },
+ "candidatos": [
+  {
+   "base": "522",
+   "con": {
+    "ref": "Gr7#6.1",
+    "forma": "522f",
+    "d1": {
+     "id": "Gr7",
+     "g": 6,
+     "k": 1,
+     "num": 522,
+     "mismaParticion": true
+    },
+    "d2": {
+     "id": "Ga7",
+     "g": 6,
+     "k": 1,
+     "num": 522,
+     "mismaParticion": true
+    }
+   },
+   "sin": {
+    "ref": "Kv4#10.1",
+    "forma": "522",
+    "d1": {
+     "id": "Kv4",
+     "g": 10,
+     "k": 1,
+     "num": 522,
+     "mismaParticion": true
+    },
+    "d2": {
+     "id": "Kb4",
+     "g": 12,
+     "k": 1,
+     "num": 522,
+     "mismaParticion": true
+    }
+   },
+   "familias": [
+    "GK",
+    "GK"
+   ],
+   "ventanas": [
+    "003-162-522f-050f-002",
+    "003-162-522-050-002"
+   ],
+   "marcas": [
+    1
+   ],
+   "cortes": [],
+   "solapado": false,
+   "nivel": "solo_f",
+   "extension": [
+    {
+     "inicio": "Gr7#1.1",
+     "fin": "Gr7#10.3",
+     "texto": "079-450-019.069-380.001.003-162-522f-050f-002-450-380.001.003"
+    },
+    {
+     "inicio": "Kv4#4.1",
+     "fin": "Kv4#13.3",
+     "texto": "079-450-019-069-380.001.003-162-522-050-002.450-380.001.003"
+    }
+   ]
+  },
+  {
+   "base": "050",
+   "con": {
+    "ref": "Gr7#7.1",
+    "forma": "050f",
+    "d1": {
+     "id": "Gr7",
+     "g": 7,
+     "k": 1,
+     "num": 50,
+     "mismaParticion": true
+    },
+    "d2": {
+     "id": "Ga7",
+     "g": 7,
+     "k": 1,
+     "num": 50,
+     "mismaParticion": true
+    }
+   },
+   "sin": {
+    "ref": "Kv4#11.1",
+    "forma": "050",
+    "d1": {
+     "id": "Kv4",
+     "g": 11,
+     "k": 1,
+     "num": 50,
+     "mismaParticion": true
+    },
+    "d2": {
+     "id": "Kb4",
+     "g": 13,
+     "k": 1,
+     "num": 50,
+     "mismaParticion": true
+    }
+   },
+   "familias": [
+    "GK",
+    "GK"
+   ],
+   "ventanas": [
+    "162-522f-050f-002-450",
+    "162-522-050-002.450"
+   ],
+   "marcas": [
+    -1
+   ],
+   "cortes": [
+    1
+   ],
+   "solapado": false,
+   "nivel": "otra_union",
+   "extension": [
+    {
+     "inicio": "Gr7#1.1",
+     "fin": "Gr7#10.3",
+     "texto": "079-450-019.069-380.001.003-162-522f-050f-002-450-380.001.003"
+    },
+    {
+     "inicio": "Kv4#4.1",
+     "fin": "Kv4#13.3",
+     "texto": "079-450-019-069-380.001.003-162-522-050-002.450-380.001.003"
+    }
+   ]
+  }
+ ]
+}

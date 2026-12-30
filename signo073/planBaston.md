@@ -1,0 +1,10 @@
+# B674 · Cómo comprobar si 073f y las manos desempeñan el mismo papel entre marcas de 076
+
+29 de diciembre de 2026 · [Familia f](../familiaF/README.md) · [Diseño](plan.md)
+
+[B672](huecos.md) produjo una pista nueva. En Ia13, 073f ocupa el hueco que en Ia01 contiene 300.071. Se conoce ya que D2 deja sin identificar el último 076 de Ia13. Al revisar los lugares del Bastón se observó también que algunos 073 con mano se unen directamente a 076 y que los ejemplos marcados suelen situarse después de una terminación. Esta comparación es exploratoria, motivada por esos recuentos parciales.
+
+- Buscar 076, 011, hueco de uno a tres componentes, 027 y 076 en T, D1 y D2. Conservar la versión abreviada hasta 027 y registrar el siguiente componente, incluso un cero. Examinar si el par se conserva al añadir una posición exterior, al exigir las letras y al respetar las agrupaciones. Contar también las otras apariciones de 300.071 y si 027 va unido a 076 fuera de ese marco.
+- Delimitar en I los intervalos abiertos entre dos apariciones consecutivas de 076, sin atravesar pérdida, barra o cambio de línea. Conservar su distancia, los grupos intermedios y qué parte ocupa cada 073. Por separado, identificar los lugares en que 073 se encuentra en un grupo que contiene 076, los inmediatamente posteriores a un grupo terminado en 076 y los inmediatamente anteriores a una barra. Diferenciar borde de la inscripción y ausencia del rasgo. No asignar de antemano a los puestos categorías de verbo o nombre.
+- Comparar las formas de H/P/Q y las dudosas de C, H y F con las ediciones disponibles. No asumir que un 073 que aparece sin 006 en una matriz sin letras sea 073f. Registrar todas las diferencias numéricas que cambian el total del grupo 073 seguido de 006 o 064. Los antecedentes de [B529](../cotejo/bastonGesto.md) y [B530](../cotejo/da4Gesto.md) no son hallazgos nuevos.
+- Contrastar la vieja hipótesis de un tambor con fuentes de vocabulario y de cultura material ajenas a las propuestas de lectura. No usar una glosa para seleccionar ejemplos ni como prueba del valor de la f.

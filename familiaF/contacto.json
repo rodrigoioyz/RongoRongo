@@ -1,0 +1,4380 @@
+[
+ {
+  "resumen": {
+   "nombre": "compuesto",
+   "n": 1789,
+   "f": 353,
+   "bases": 33,
+   "piezas": "ABCDEGHIKNPQRS",
+   "familias": 11,
+   "estratos": 115,
+   "positivos_f": 153,
+   "positivos_lisa": 816,
+   "diferencia": -0.1448098959,
+   "bases_positivas": 10,
+   "bases_negativas": 17,
+   "p": 0.0128,
+   "B": 4999,
+   "semilla": 653,
+   "media_nula": -0.0016091254,
+   "q025": -0.1198404059,
+   "q975": 0.1186486352,
+   "holm": 0.0384
+  },
+  "porBase": [
+   {
+    "base": "001",
+    "estratos": 9,
+    "familias": 8,
+    "valor": -0.1112572672
+   },
+   {
+    "base": "022",
+    "estratos": 11,
+    "familias": 10,
+    "valor": -0.1103874829
+   },
+   {
+    "base": "093",
+    "estratos": 4,
+    "familias": 4,
+    "valor": -0.06875
+   },
+   {
+    "base": "200",
+    "estratos": 2,
+    "familias": 2,
+    "valor": -0.0404040404
+   },
+   {
+    "base": "027",
+    "estratos": 2,
+    "familias": 2,
+    "valor": -0.5
+   },
+   {
+    "base": "741",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0.8571428571
+   },
+   {
+    "base": "050",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -0.6363636364
+   },
+   {
+    "base": "048",
+    "estratos": 5,
+    "familias": 3,
+    "valor": 0.0890873016
+   },
+   {
+    "base": "144",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -0.8888888889
+   },
+   {
+    "base": "243",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "600",
+    "estratos": 2,
+    "familias": 2,
+    "valor": -0.1964655427
+   },
+   {
+    "base": "208",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -0.6666666667
+   },
+   {
+    "base": "010",
+    "estratos": 8,
+    "familias": 7,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "estratos": 12,
+    "familias": 10,
+    "valor": 0.2215079365
+   },
+   {
+    "base": "088",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -1
+   },
+   {
+    "base": "305",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0.3333333333
+   },
+   {
+    "base": "020",
+    "estratos": 6,
+    "familias": 6,
+    "valor": -0.0518518519
+   },
+   {
+    "base": "742",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "005",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -0.3
+   },
+   {
+    "base": "073",
+    "estratos": 5,
+    "familias": 5,
+    "valor": -0.6266666667
+   },
+   {
+    "base": "062",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "381",
+    "estratos": 2,
+    "familias": 2,
+    "valor": -0.1875
+   },
+   {
+    "base": "520",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "065",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "estratos": 4,
+    "familias": 4,
+    "valor": 0.0442890443
+   },
+   {
+    "base": "522",
+    "estratos": 6,
+    "familias": 6,
+    "valor": 0.1388888889
+   },
+   {
+    "base": "523",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -1
+   },
+   {
+    "base": "015",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0.5
+   },
+   {
+    "base": "700",
+    "estratos": 5,
+    "familias": 4,
+    "valor": -0.3513888889
+   },
+   {
+    "base": "092",
+    "estratos": 3,
+    "familias": 3,
+    "valor": 0.1777777778
+   },
+   {
+    "base": "044",
+    "estratos": 4,
+    "familias": 4,
+    "valor": 0.09375
+   },
+   {
+    "base": "090",
+    "estratos": 7,
+    "familias": 5,
+    "valor": 0.0020872274
+   },
+   {
+    "base": "049",
+    "estratos": 4,
+    "familias": 4,
+    "valor": -0.5
+   }
+  ],
+  "filas": [
+   {
+    "base": "001",
+    "familia": "A",
+    "o": "A",
+    "clave": "001/A",
+    "n": 87,
+    "nf": 2,
+    "marcada": 1,
+    "lisa": 45,
+    "valor": -0.0294117647
+   },
+   {
+    "base": "022",
+    "familia": "A",
+    "o": "A",
+    "clave": "022/A",
+    "n": 11,
+    "nf": 2,
+    "marcada": 1,
+    "lisa": 5,
+    "valor": -0.0555555556
+   },
+   {
+    "base": "093",
+    "familia": "A",
+    "o": "A",
+    "clave": "093/A",
+    "n": 12,
+    "nf": 4,
+    "marcada": 2,
+    "lisa": 3,
+    "valor": 0.125
+   },
+   {
+    "base": "200",
+    "familia": "A",
+    "o": "A",
+    "clave": "200/A",
+    "n": 12,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 7,
+    "valor": 0.3636363636
+   },
+   {
+    "base": "027",
+    "familia": "A",
+    "o": "A",
+    "clave": "027/A",
+    "n": 5,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.5
+   },
+   {
+    "base": "741",
+    "familia": "A",
+    "o": "A",
+    "clave": "741/A",
+    "n": 23,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 3,
+    "valor": 0.8571428571
+   },
+   {
+    "base": "050",
+    "familia": "A",
+    "o": "A",
+    "clave": "050/A",
+    "n": 13,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 7,
+    "valor": -0.6363636364
+   },
+   {
+    "base": "048",
+    "familia": "A",
+    "o": "A",
+    "clave": "048/A",
+    "n": 16,
+    "nf": 2,
+    "marcada": 1,
+    "lisa": 3,
+    "valor": 0.2857142857
+   },
+   {
+    "base": "144",
+    "familia": "A",
+    "o": "A",
+    "clave": "144/A",
+    "n": 11,
+    "nf": 9,
+    "marcada": 1,
+    "lisa": 2,
+    "valor": -0.8888888889
+   },
+   {
+    "base": "243",
+    "familia": "A",
+    "o": "A",
+    "clave": "243/A",
+    "n": 4,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 3,
+    "valor": 0
+   },
+   {
+    "base": "600",
+    "familia": "A",
+    "o": "A",
+    "clave": "600/A",
+    "n": 52,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 26,
+    "valor": -0.5306122449
+   },
+   {
+    "base": "208",
+    "familia": "A",
+    "o": "A",
+    "clave": "208/A",
+    "n": 9,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 4,
+    "valor": -0.6666666667
+   },
+   {
+    "base": "010",
+    "familia": "A",
+    "o": "A",
+    "clave": "010/A",
+    "n": 17,
+    "nf": 3,
+    "marcada": 3,
+    "lisa": 14,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "A",
+    "o": "A",
+    "clave": "074/A",
+    "n": 6,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 2,
+    "valor": 0.5
+   },
+   {
+    "base": "088",
+    "familia": "A",
+    "o": "A",
+    "clave": "088/A",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -1
+   },
+   {
+    "base": "305",
+    "familia": "A",
+    "o": "A",
+    "clave": "305/A",
+    "n": 6,
+    "nf": 3,
+    "marcada": 3,
+    "lisa": 2,
+    "valor": 0.3333333333
+   },
+   {
+    "base": "020",
+    "familia": "A",
+    "o": "A",
+    "clave": "020/A",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "742",
+    "familia": "A",
+    "o": "A",
+    "clave": "742/A",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "C",
+    "o": "C",
+    "clave": "001/C",
+    "n": 70,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 42,
+    "valor": -0.6086956522
+   },
+   {
+    "base": "010",
+    "familia": "C",
+    "o": "C",
+    "clave": "010/C",
+    "n": 20,
+    "nf": 8,
+    "marcada": 8,
+    "lisa": 12,
+    "valor": 0
+   },
+   {
+    "base": "005",
+    "familia": "C",
+    "o": "C",
+    "clave": "005/C",
+    "n": 21,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 6,
+    "valor": -0.3
+   },
+   {
+    "base": "074",
+    "familia": "C",
+    "o": "C",
+    "clave": "074/C",
+    "n": 5,
+    "nf": 4,
+    "marcada": 4,
+    "lisa": 1,
+    "valor": 0
+   },
+   {
+    "base": "073",
+    "familia": "C",
+    "o": "C",
+    "clave": "073/C",
+    "n": 3,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 2,
+    "valor": 0
+   },
+   {
+    "base": "062",
+    "familia": "C",
+    "o": "C",
+    "clave": "062/C",
+    "n": 7,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 5,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "C",
+    "o": "C",
+    "clave": "022/C",
+    "n": 16,
+    "nf": 10,
+    "marcada": 5,
+    "lisa": 1,
+    "valor": 0.3333333333
+   },
+   {
+    "base": "381",
+    "familia": "C",
+    "o": "C",
+    "clave": "381/C",
+    "n": 7,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "520",
+    "familia": "C",
+    "o": "C",
+    "clave": "520/C",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "familia": "C",
+    "o": "C",
+    "clave": "020/C",
+    "n": 7,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.2
+   },
+   {
+    "base": "065",
+    "familia": "C",
+    "o": "C",
+    "clave": "065/C",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "familia": "C",
+    "o": "C",
+    "clave": "095/C",
+    "n": 14,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 4,
+    "valor": -0.3076923077
+   },
+   {
+    "base": "522",
+    "familia": "C",
+    "o": "C",
+    "clave": "522/C",
+    "n": 7,
+    "nf": 6,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "523",
+    "familia": "C",
+    "o": "C",
+    "clave": "523/C",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -1
+   },
+   {
+    "base": "001",
+    "familia": "B",
+    "o": "B",
+    "clave": "001/B",
+    "n": 43,
+    "nf": 3,
+    "marcada": 2,
+    "lisa": 19,
+    "valor": 0.1916666667
+   },
+   {
+    "base": "022",
+    "familia": "B",
+    "o": "B",
+    "clave": "022/B",
+    "n": 37,
+    "nf": 10,
+    "marcada": 1,
+    "lisa": 17,
+    "valor": -0.5296296296
+   },
+   {
+    "base": "074",
+    "familia": "B",
+    "o": "B",
+    "clave": "074/B",
+    "n": 15,
+    "nf": 12,
+    "marcada": 12,
+    "lisa": 3,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "familia": "B",
+    "o": "B",
+    "clave": "095/B",
+    "n": 17,
+    "nf": 6,
+    "marcada": 2,
+    "lisa": 2,
+    "valor": 0.1515151515
+   },
+   {
+    "base": "073",
+    "familia": "B",
+    "o": "B",
+    "clave": "073/B",
+    "n": 7,
+    "nf": 3,
+    "marcada": 2,
+    "lisa": 4,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "010",
+    "familia": "B",
+    "o": "B",
+    "clave": "010/B",
+    "n": 18,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 17,
+    "valor": 0
+   },
+   {
+    "base": "015",
+    "familia": "B",
+    "o": "B",
+    "clave": "015/B",
+    "n": 3,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 1,
+    "valor": 0.5
+   },
+   {
+    "base": "020",
+    "familia": "B",
+    "o": "B",
+    "clave": "020/B",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 3,
+    "valor": -1
+   },
+   {
+    "base": "700",
+    "familia": "B",
+    "o": "B",
+    "clave": "700/B",
+    "n": 17,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 9,
+    "valor": -0.5625
+   },
+   {
+    "base": "027",
+    "familia": "B",
+    "o": "B",
+    "clave": "027/B",
+    "n": 9,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 4,
+    "valor": -0.5
+   },
+   {
+    "base": "092",
+    "familia": "B",
+    "o": "B",
+    "clave": "092/B",
+    "n": 4,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "familia": "B",
+    "o": "B",
+    "clave": "044/B",
+    "n": 12,
+    "nf": 4,
+    "marcada": 1,
+    "lisa": 3,
+    "valor": -0.125
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "048/Q",
+    "n": 4,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 1,
+    "valor": 0.5
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "074/Q",
+    "n": 5,
+    "nf": 3,
+    "marcada": 3,
+    "lisa": 1,
+    "valor": 0.5
+   },
+   {
+    "base": "090",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "090/Q",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "GK",
+    "o": "G",
+    "clave": "001/G",
+    "n": 68,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 46,
+    "valor": 0.3134328358
+   },
+   {
+    "base": "522",
+    "familia": "GK",
+    "o": "G",
+    "clave": "522/G",
+    "n": 6,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "GK",
+    "o": "G",
+    "clave": "022/G",
+    "n": 16,
+    "nf": 4,
+    "marcada": 3,
+    "lisa": 4,
+    "valor": 0.4166666667
+   },
+   {
+    "base": "010",
+    "familia": "GK",
+    "o": "G",
+    "clave": "010/G",
+    "n": 8,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 6,
+    "valor": 0
+   },
+   {
+    "base": "092",
+    "familia": "GK",
+    "o": "G",
+    "clave": "092/G",
+    "n": 4,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 1
+   },
+   {
+    "base": "090",
+    "familia": "GK",
+    "o": "G",
+    "clave": "090/G",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "familia": "GK",
+    "o": "G",
+    "clave": "044/G",
+    "n": 6,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.5
+   },
+   {
+    "base": "074",
+    "familia": "GK",
+    "o": "G",
+    "clave": "074/G",
+    "n": 8,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 6,
+    "valor": 0.1428571429
+   },
+   {
+    "base": "001",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "001/P",
+    "n": 68,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 40,
+    "valor": -0.6060606061
+   },
+   {
+    "base": "700",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "700/P",
+    "n": 11,
+    "nf": 6,
+    "marcada": 1,
+    "lisa": 3,
+    "valor": -0.4333333333
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "048/P",
+    "n": 11,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 6,
+    "valor": -0.6
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "074/P",
+    "n": 10,
+    "nf": 6,
+    "marcada": 6,
+    "lisa": 2,
+    "valor": 0.5
+   },
+   {
+    "base": "022",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "022/P",
+    "n": 10,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 4,
+    "valor": -0.5
+   },
+   {
+    "base": "044",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "044/P",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "049",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "049/P",
+    "n": 8,
+    "nf": 7,
+    "marcada": 4,
+    "lisa": 1,
+    "valor": -0.4285714286
+   },
+   {
+    "base": "020",
+    "familia": "R",
+    "o": "R",
+    "clave": "020/R",
+    "n": 10,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 1,
+    "valor": 0.8888888889
+   },
+   {
+    "base": "049",
+    "familia": "R",
+    "o": "R",
+    "clave": "049/R",
+    "n": 5,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 4,
+    "valor": -1
+   },
+   {
+    "base": "001",
+    "familia": "R",
+    "o": "R",
+    "clave": "001/R",
+    "n": 33,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 11,
+    "valor": -0.3793103448
+   },
+   {
+    "base": "074",
+    "familia": "R",
+    "o": "R",
+    "clave": "074/R",
+    "n": 4,
+    "nf": 3,
+    "marcada": 2,
+    "lisa": 1,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "522",
+    "familia": "R",
+    "o": "R",
+    "clave": "522/R",
+    "n": 4,
+    "nf": 3,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 0.3333333333
+   },
+   {
+    "base": "700",
+    "familia": "R",
+    "o": "R",
+    "clave": "700/R",
+    "n": 14,
+    "nf": 5,
+    "marcada": 1,
+    "lisa": 3,
+    "valor": -0.1333333333
+   },
+   {
+    "base": "022",
+    "familia": "R",
+    "o": "R",
+    "clave": "022/R",
+    "n": 5,
+    "nf": 3,
+    "marcada": 2,
+    "lisa": 1,
+    "valor": 0.1666666667
+   },
+   {
+    "base": "010",
+    "familia": "R",
+    "o": "R",
+    "clave": "010/R",
+    "n": 6,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 5,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "E",
+    "o": "E",
+    "clave": "022/E",
+    "n": 46,
+    "nf": 11,
+    "marcada": 4,
+    "lisa": 20,
+    "valor": -0.2077922078
+   },
+   {
+    "base": "001",
+    "familia": "E",
+    "o": "E",
+    "clave": "001/E",
+    "n": 64,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 37,
+    "valor": -0.5967741935
+   },
+   {
+    "base": "090",
+    "familia": "E",
+    "o": "E",
+    "clave": "090/E",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "E",
+    "o": "E",
+    "clave": "074/E",
+    "n": 4,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 1,
+    "valor": 0.6666666667
+   },
+   {
+    "base": "049",
+    "familia": "E",
+    "o": "E",
+    "clave": "049/E",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "E",
+    "o": "E",
+    "clave": "010/E",
+    "n": 17,
+    "nf": 3,
+    "marcada": 3,
+    "lisa": 14,
+    "valor": 0
+   },
+   {
+    "base": "522",
+    "familia": "D",
+    "o": "D",
+    "clave": "522/D",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "093",
+    "familia": "D",
+    "o": "D",
+    "clave": "093/D",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "familia": "D",
+    "o": "D",
+    "clave": "020/D",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "familia": "D",
+    "o": "D",
+    "clave": "095/D",
+    "n": 3,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 0,
+    "valor": 1
+   },
+   {
+    "base": "022",
+    "familia": "S",
+    "o": "S",
+    "clave": "022/S",
+    "n": 19,
+    "nf": 13,
+    "marcada": 3,
+    "lisa": 1,
+    "valor": 0.0641025641
+   },
+   {
+    "base": "001",
+    "familia": "S",
+    "o": "S",
+    "clave": "001/S",
+    "n": 55,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 35,
+    "valor": 0.3518518519
+   },
+   {
+    "base": "522",
+    "familia": "S",
+    "o": "S",
+    "clave": "522/S",
+    "n": 12,
+    "nf": 10,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 0.1
+   },
+   {
+    "base": "090",
+    "familia": "S",
+    "o": "S",
+    "clave": "090/S",
+    "n": 7,
+    "nf": 5,
+    "marcada": 3,
+    "lisa": 0,
+    "valor": 0.6
+   },
+   {
+    "base": "074",
+    "familia": "S",
+    "o": "S",
+    "clave": "074/S",
+    "n": 5,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 2,
+    "valor": 0.3333333333
+   },
+   {
+    "base": "073",
+    "familia": "S",
+    "o": "S",
+    "clave": "073/S",
+    "n": 5,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 3,
+    "valor": -1
+   },
+   {
+    "base": "700",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "700/H",
+    "n": 31,
+    "nf": 7,
+    "marcada": 0,
+    "lisa": 9,
+    "valor": -0.375
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "048/H",
+    "n": 11,
+    "nf": 7,
+    "marcada": 6,
+    "lisa": 4,
+    "valor": -0.1428571429
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "074/H",
+    "n": 9,
+    "nf": 6,
+    "marcada": 6,
+    "lisa": 1,
+    "valor": 0.6666666667
+   },
+   {
+    "base": "001",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "001/H",
+    "n": 49,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 31,
+    "valor": 0.3404255319
+   },
+   {
+    "base": "022",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "022/H",
+    "n": 13,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0833333333
+   },
+   {
+    "base": "093",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "093/H",
+    "n": 11,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 4,
+    "valor": -0.4
+   },
+   {
+    "base": "090",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "090/H",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "073",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "073/H",
+    "n": 6,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -1
+   },
+   {
+    "base": "010",
+    "familia": "GK",
+    "o": "K",
+    "clave": "010/K",
+    "n": 3,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 2,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "GK",
+    "o": "K",
+    "clave": "090/K",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "022",
+    "familia": "N",
+    "o": "N",
+    "clave": "022/N",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -1
+   },
+   {
+    "base": "074",
+    "familia": "N",
+    "o": "N",
+    "clave": "074/N",
+    "n": 3,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 1,
+    "valor": 0
+   },
+   {
+    "base": "200",
+    "familia": "I",
+    "o": "I",
+    "clave": "200/I",
+    "n": 21,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 8,
+    "valor": -0.4444444444
+   },
+   {
+    "base": "700",
+    "familia": "I",
+    "o": "I",
+    "clave": "700/I",
+    "n": 58,
+    "nf": 4,
+    "marcada": 1,
+    "lisa": 30,
+    "valor": -0.3055555556
+   },
+   {
+    "base": "381",
+    "familia": "I",
+    "o": "I",
+    "clave": "381/I",
+    "n": 9,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 3,
+    "valor": -0.375
+   },
+   {
+    "base": "010",
+    "familia": "I",
+    "o": "I",
+    "clave": "010/I",
+    "n": 40,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 39,
+    "valor": 0
+   },
+   {
+    "base": "600",
+    "familia": "I",
+    "o": "I",
+    "clave": "600/I",
+    "n": 49,
+    "nf": 3,
+    "marcada": 1,
+    "lisa": 9,
+    "valor": 0.1376811594
+   },
+   {
+    "base": "092",
+    "familia": "I",
+    "o": "I",
+    "clave": "092/I",
+    "n": 8,
+    "nf": 3,
+    "marcada": 1,
+    "lisa": 4,
+    "valor": -0.4666666667
+   },
+   {
+    "base": "522",
+    "familia": "I",
+    "o": "I",
+    "clave": "522/I",
+    "n": 6,
+    "nf": 5,
+    "marcada": 2,
+    "lisa": 0,
+    "valor": 0.4
+   },
+   {
+    "base": "020",
+    "familia": "I",
+    "o": "I",
+    "clave": "020/I",
+    "n": 21,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 20,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "I",
+    "o": "I",
+    "clave": "090/I",
+    "n": 111,
+    "nf": 4,
+    "marcada": 1,
+    "lisa": 72,
+    "valor": -0.4228971963
+   },
+   {
+    "base": "048",
+    "familia": "I",
+    "o": "I",
+    "clave": "048/I",
+    "n": 18,
+    "nf": 2,
+    "marcada": 1,
+    "lisa": 7,
+    "valor": 0.0625
+   },
+   {
+    "base": "074",
+    "familia": "I",
+    "o": "I",
+    "clave": "074/I",
+    "n": 9,
+    "nf": 4,
+    "marcada": 3,
+    "lisa": 2,
+    "valor": 0.35
+   },
+   {
+    "base": "022",
+    "familia": "I",
+    "o": "I",
+    "clave": "022/I",
+    "n": 8,
+    "nf": 4,
+    "marcada": 3,
+    "lisa": 3,
+    "valor": 0
+   },
+   {
+    "base": "049",
+    "familia": "I",
+    "o": "I",
+    "clave": "049/I",
+    "n": 15,
+    "nf": 14,
+    "marcada": 6,
+    "lisa": 1,
+    "valor": -0.5714285714
+   },
+   {
+    "base": "073",
+    "familia": "I",
+    "o": "I",
+    "clave": "073/I",
+    "n": 16,
+    "nf": 5,
+    "marcada": 1,
+    "lisa": 11,
+    "valor": -0.8
+   },
+   {
+    "base": "095",
+    "familia": "I",
+    "o": "I",
+    "clave": "095/I",
+    "n": 6,
+    "nf": 3,
+    "marcada": 1,
+    "lisa": 3,
+    "valor": -0.6666666667
+   },
+   {
+    "base": "044",
+    "familia": "I",
+    "o": "I",
+    "clave": "044/I",
+    "n": 2,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 1
+   },
+   {
+    "base": "093",
+    "familia": "I",
+    "o": "I",
+    "clave": "093/I",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   }
+  ]
+ },
+ {
+  "resumen": {
+   "nombre": "duplicacion",
+   "n": 1192,
+   "f": 264,
+   "bases": 29,
+   "piezas": "ABCDEGHIKPQRS",
+   "familias": 10,
+   "estratos": 113,
+   "positivos_f": 23,
+   "positivos_lisa": 62,
+   "diferencia": -0.0015624206,
+   "bases_positivas": 4,
+   "bases_negativas": 9,
+   "p": 1,
+   "B": 4999,
+   "semilla": 653,
+   "media_nula": 0.0003912886,
+   "q025": -0.0605880968,
+   "q975": 0.0683217051,
+   "holm": 1
+  },
+  "porBase": [
+   {
+    "base": "001",
+    "estratos": 11,
+    "familias": 8,
+    "valor": 0.235663212
+   },
+   {
+    "base": "022",
+    "estratos": 17,
+    "familias": 9,
+    "valor": -0.1198302469
+   },
+   {
+    "base": "093",
+    "estratos": 5,
+    "familias": 4,
+    "valor": 0
+   },
+   {
+    "base": "027",
+    "estratos": 2,
+    "familias": 2,
+    "valor": 0
+   },
+   {
+    "base": "050",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "048",
+    "estratos": 7,
+    "familias": 3,
+    "valor": -0.1111111111
+   },
+   {
+    "base": "243",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "600",
+    "estratos": 3,
+    "familias": 2,
+    "valor": 0
+   },
+   {
+    "base": "208",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "144",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "estratos": 8,
+    "familias": 7,
+    "valor": -0.0178571429
+   },
+   {
+    "base": "074",
+    "estratos": 11,
+    "familias": 8,
+    "valor": 0
+   },
+   {
+    "base": "200",
+    "estratos": 2,
+    "familias": 2,
+    "valor": -0.1428571429
+   },
+   {
+    "base": "305",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "estratos": 4,
+    "familias": 4,
+    "valor": 0
+   },
+   {
+    "base": "742",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "741",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "073",
+    "estratos": 3,
+    "familias": 3,
+    "valor": 0
+   },
+   {
+    "base": "062",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "381",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0.75
+   },
+   {
+    "base": "065",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "estratos": 4,
+    "familias": 3,
+    "valor": -0.1166666667
+   },
+   {
+    "base": "015",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "estratos": 8,
+    "familias": 4,
+    "valor": 0.1848809524
+   },
+   {
+    "base": "092",
+    "estratos": 2,
+    "familias": 2,
+    "valor": 0.3333333333
+   },
+   {
+    "base": "044",
+    "estratos": 4,
+    "familias": 3,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "090",
+    "estratos": 5,
+    "familias": 4,
+    "valor": -0.0408653846
+   },
+   {
+    "base": "522",
+    "estratos": 4,
+    "familias": 4,
+    "valor": 0
+   },
+   {
+    "base": "049",
+    "estratos": 2,
+    "familias": 2,
+    "valor": 0
+   }
+  ],
+  "filas": [
+   {
+    "base": "001",
+    "familia": "A",
+    "o": "A",
+    "clave": "001/A/1/1",
+    "n": 40,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0256410256
+   },
+   {
+    "base": "022",
+    "familia": "A",
+    "o": "A",
+    "clave": "022/A/1/1",
+    "n": 5,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "093",
+    "familia": "A",
+    "o": "A",
+    "clave": "093/A/1/1",
+    "n": 7,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "A",
+    "o": "A",
+    "clave": "001/A/0/1",
+    "n": 46,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.0444444444
+   },
+   {
+    "base": "027",
+    "familia": "A",
+    "o": "A",
+    "clave": "027/A/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "050",
+    "familia": "A",
+    "o": "A",
+    "clave": "050/A/1/1",
+    "n": 5,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "022",
+    "familia": "A",
+    "o": "A",
+    "clave": "022/A/0/1",
+    "n": 6,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "A",
+    "o": "A",
+    "clave": "048/A/1/1",
+    "n": 11,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "243",
+    "familia": "A",
+    "o": "A",
+    "clave": "243/A/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "600",
+    "familia": "A",
+    "o": "A",
+    "clave": "600/A/1/1",
+    "n": 25,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "208",
+    "familia": "A",
+    "o": "A",
+    "clave": "208/A/1/1",
+    "n": 5,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "144",
+    "familia": "A",
+    "o": "A",
+    "clave": "144/A/0/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "A",
+    "o": "A",
+    "clave": "010/A/0/1",
+    "n": 17,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "A",
+    "o": "A",
+    "clave": "074/A/0/1",
+    "n": 4,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "200",
+    "familia": "A",
+    "o": "A",
+    "clave": "200/A/0/1",
+    "n": 8,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.2857142857
+   },
+   {
+    "base": "048",
+    "familia": "A",
+    "o": "A",
+    "clave": "048/A/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "305",
+    "familia": "A",
+    "o": "A",
+    "clave": "305/A/0/1",
+    "n": 5,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "familia": "A",
+    "o": "A",
+    "clave": "020/A/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "742",
+    "familia": "A",
+    "o": "A",
+    "clave": "742/A/1/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "093",
+    "familia": "A",
+    "o": "A",
+    "clave": "093/A/0/1",
+    "n": 5,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "741",
+    "familia": "A",
+    "o": "A",
+    "clave": "741/A/0/1",
+    "n": 5,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "C",
+    "o": "C",
+    "clave": "010/C/0/1",
+    "n": 20,
+    "nf": 8,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "C",
+    "o": "C",
+    "clave": "001/C/1/1",
+    "n": 21,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.1
+   },
+   {
+    "base": "074",
+    "familia": "C",
+    "o": "C",
+    "clave": "074/C/0/1",
+    "n": 5,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "073",
+    "familia": "C",
+    "o": "C",
+    "clave": "073/C/0/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "062",
+    "familia": "C",
+    "o": "C",
+    "clave": "062/C/0/1",
+    "n": 7,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "C",
+    "o": "C",
+    "clave": "022/C/0/1",
+    "n": 6,
+    "nf": 5,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "C",
+    "o": "C",
+    "clave": "022/C/1/1",
+    "n": 8,
+    "nf": 4,
+    "marcada": 1,
+    "lisa": 3,
+    "valor": -0.5
+   },
+   {
+    "base": "381",
+    "familia": "C",
+    "o": "C",
+    "clave": "381/C/1/1",
+    "n": 7,
+    "nf": 4,
+    "marcada": 3,
+    "lisa": 0,
+    "valor": 0.75
+   },
+   {
+    "base": "020",
+    "familia": "C",
+    "o": "C",
+    "clave": "020/C/1/1",
+    "n": 6,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "065",
+    "familia": "C",
+    "o": "C",
+    "clave": "065/C/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "familia": "C",
+    "o": "C",
+    "clave": "095/C/1/1",
+    "n": 6,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 3,
+    "valor": -0.6
+   },
+   {
+    "base": "001",
+    "familia": "B",
+    "o": "B",
+    "clave": "001/B/1/1",
+    "n": 20,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "B",
+    "o": "B",
+    "clave": "001/B/0/1",
+    "n": 21,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "B",
+    "o": "B",
+    "clave": "022/B/1/1",
+    "n": 18,
+    "nf": 9,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.1111111111
+   },
+   {
+    "base": "074",
+    "familia": "B",
+    "o": "B",
+    "clave": "074/B/0/1",
+    "n": 14,
+    "nf": 11,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "familia": "B",
+    "o": "B",
+    "clave": "095/B/1/1",
+    "n": 12,
+    "nf": 4,
+    "marcada": 2,
+    "lisa": 0,
+    "valor": 0.5
+   },
+   {
+    "base": "073",
+    "familia": "B",
+    "o": "B",
+    "clave": "073/B/0/1",
+    "n": 6,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "B",
+    "o": "B",
+    "clave": "022/B/0/1",
+    "n": 17,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0625
+   },
+   {
+    "base": "095",
+    "familia": "B",
+    "o": "B",
+    "clave": "095/B/0/1",
+    "n": 4,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "B",
+    "o": "B",
+    "clave": "010/B/0/1",
+    "n": 17,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.125
+   },
+   {
+    "base": "015",
+    "familia": "B",
+    "o": "B",
+    "clave": "015/B/0/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "B",
+    "o": "B",
+    "clave": "700/B/1/1",
+    "n": 7,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "092",
+    "familia": "B",
+    "o": "B",
+    "clave": "092/B/1/1",
+    "n": 4,
+    "nf": 3,
+    "marcada": 2,
+    "lisa": 0,
+    "valor": 0.6666666667
+   },
+   {
+    "base": "044",
+    "familia": "B",
+    "o": "B",
+    "clave": "044/B/1/1",
+    "n": 7,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "familia": "B",
+    "o": "B",
+    "clave": "044/B/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "027",
+    "familia": "B",
+    "o": "B",
+    "clave": "027/B/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "048/Q/0/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "074/Q/0/1",
+    "n": 4,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "090/Q/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "522",
+    "familia": "GK",
+    "o": "G",
+    "clave": "522/G/1/1",
+    "n": 6,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "GK",
+    "o": "G",
+    "clave": "001/G/0/1",
+    "n": 44,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 1,
+    "valor": 0.976744186
+   },
+   {
+    "base": "022",
+    "familia": "GK",
+    "o": "G",
+    "clave": "022/G/1/1",
+    "n": 8,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "GK",
+    "o": "G",
+    "clave": "010/G/0/1",
+    "n": 7,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "GK",
+    "o": "G",
+    "clave": "090/G/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "GK",
+    "o": "G",
+    "clave": "022/G/0/1",
+    "n": 7,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "familia": "GK",
+    "o": "G",
+    "clave": "044/G/1/1",
+    "n": 4,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -1
+   },
+   {
+    "base": "001",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "001/P/1/1",
+    "n": 26,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0416666667
+   },
+   {
+    "base": "700",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "700/P/1/1",
+    "n": 7,
+    "nf": 5,
+    "marcada": 3,
+    "lisa": 0,
+    "valor": 0.6
+   },
+   {
+    "base": "022",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "022/P/1/1",
+    "n": 6,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.5
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "074/P/0/1",
+    "n": 7,
+    "nf": 5,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "700/P/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "044/P/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "049",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "049/P/0/1",
+    "n": 5,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "048/P/1/1",
+    "n": 5,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "R",
+    "o": "R",
+    "clave": "001/R/1/1",
+    "n": 15,
+    "nf": 4,
+    "marcada": 2,
+    "lisa": 2,
+    "valor": 0.3181818182
+   },
+   {
+    "base": "020",
+    "familia": "R",
+    "o": "R",
+    "clave": "020/R/0/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "R",
+    "o": "R",
+    "clave": "074/R/0/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "522",
+    "familia": "R",
+    "o": "R",
+    "clave": "522/R/1/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "R",
+    "o": "R",
+    "clave": "700/R/1/1",
+    "n": 10,
+    "nf": 4,
+    "marcada": 4,
+    "lisa": 0,
+    "valor": 1
+   },
+   {
+    "base": "700",
+    "familia": "R",
+    "o": "R",
+    "clave": "700/R/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "R",
+    "o": "R",
+    "clave": "022/R/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "R",
+    "o": "R",
+    "clave": "022/R/0/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "R",
+    "o": "R",
+    "clave": "010/R/0/1",
+    "n": 6,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "E",
+    "o": "E",
+    "clave": "022/E/0/1",
+    "n": 22,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "E",
+    "o": "E",
+    "clave": "001/E/1/1",
+    "n": 23,
+    "nf": 2,
+    "marcada": 2,
+    "lisa": 3,
+    "valor": 0.8571428571
+   },
+   {
+    "base": "022",
+    "familia": "E",
+    "o": "E",
+    "clave": "022/E/1/1",
+    "n": 17,
+    "nf": 5,
+    "marcada": 0,
+    "lisa": 10,
+    "valor": -0.8333333333
+   },
+   {
+    "base": "090",
+    "familia": "E",
+    "o": "E",
+    "clave": "090/E/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "E",
+    "o": "E",
+    "clave": "074/E/0/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "049",
+    "familia": "E",
+    "o": "E",
+    "clave": "049/E/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "E",
+    "o": "E",
+    "clave": "010/E/0/1",
+    "n": 17,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "093",
+    "familia": "D",
+    "o": "D",
+    "clave": "093/D/1/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "S",
+    "o": "S",
+    "clave": "022/S/0/1",
+    "n": 4,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "S",
+    "o": "S",
+    "clave": "001/S/0/1",
+    "n": 33,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.0625
+   },
+   {
+    "base": "022",
+    "familia": "S",
+    "o": "S",
+    "clave": "022/S/1/1",
+    "n": 14,
+    "nf": 10,
+    "marcada": 1,
+    "lisa": 1,
+    "valor": -0.15
+   },
+   {
+    "base": "522",
+    "familia": "S",
+    "o": "S",
+    "clave": "522/S/1/1",
+    "n": 11,
+    "nf": 9,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "S",
+    "o": "S",
+    "clave": "074/S/0/1",
+    "n": 4,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "700/H/1/1",
+    "n": 21,
+    "nf": 7,
+    "marcada": 2,
+    "lisa": 0,
+    "valor": 0.2857142857
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "048/H/0/1",
+    "n": 10,
+    "nf": 6,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "074/H/0/1",
+    "n": 7,
+    "nf": 6,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "022/H/1/1",
+    "n": 12,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "001/H/0/1",
+    "n": 33,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 3,
+    "valor": -0.0967741935
+   },
+   {
+    "base": "093",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "093/H/1/1",
+    "n": 7,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "GK",
+    "o": "K",
+    "clave": "010/K/0/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "I",
+    "o": "I",
+    "clave": "700/I/0/1",
+    "n": 26,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.04
+   },
+   {
+    "base": "010",
+    "familia": "I",
+    "o": "I",
+    "clave": "010/I/0/1",
+    "n": 38,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "I",
+    "o": "I",
+    "clave": "700/I/1/1",
+    "n": 17,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0666666667
+   },
+   {
+    "base": "600",
+    "familia": "I",
+    "o": "I",
+    "clave": "600/I/1/1",
+    "n": 32,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "092",
+    "familia": "I",
+    "o": "I",
+    "clave": "092/I/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "522",
+    "familia": "I",
+    "o": "I",
+    "clave": "522/I/1/1",
+    "n": 4,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "familia": "I",
+    "o": "I",
+    "clave": "020/I/0/1",
+    "n": 20,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "200",
+    "familia": "I",
+    "o": "I",
+    "clave": "200/I/1/1",
+    "n": 11,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "I",
+    "o": "I",
+    "clave": "048/I/0/1",
+    "n": 6,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "I",
+    "o": "I",
+    "clave": "074/I/0/1",
+    "n": 5,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "I",
+    "o": "I",
+    "clave": "090/I/1/1",
+    "n": 27,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 7,
+    "valor": -0.2692307692
+   },
+   {
+    "base": "600",
+    "familia": "I",
+    "o": "I",
+    "clave": "600/I/0/1",
+    "n": 10,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "073",
+    "familia": "I",
+    "o": "I",
+    "clave": "073/I/0/1",
+    "n": 10,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "I",
+    "o": "I",
+    "clave": "048/I/1/1",
+    "n": 7,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 4,
+    "valor": -0.6666666667
+   },
+   {
+    "base": "074",
+    "familia": "I",
+    "o": "I",
+    "clave": "074/I/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "familia": "I",
+    "o": "I",
+    "clave": "095/I/0/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "I",
+    "o": "I",
+    "clave": "022/I/0/1",
+    "n": 6,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "I",
+    "o": "I",
+    "clave": "090/I/0/1",
+    "n": 53,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 3,
+    "valor": -0.0576923077
+   },
+   {
+    "base": "093",
+    "familia": "I",
+    "o": "I",
+    "clave": "093/I/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   }
+  ]
+ },
+ {
+  "resumen": {
+   "nombre": "contacto",
+   "n": 1192,
+   "f": 264,
+   "bases": 29,
+   "piezas": "ABCDEGHIKPQRS",
+   "familias": 10,
+   "estratos": 113,
+   "positivos_f": 17,
+   "positivos_lisa": 30,
+   "diferencia": 0.0118656374,
+   "bases_positivas": 8,
+   "bases_negativas": 6,
+   "p": 0.6036,
+   "B": 4999,
+   "semilla": 653,
+   "media_nula": -0.0005591623,
+   "q025": -0.0479005395,
+   "q975": 0.0545546146,
+   "holm": 1
+  },
+  "porBase": [
+   {
+    "base": "001",
+    "estratos": 11,
+    "familias": 8,
+    "valor": 0.1216565644
+   },
+   {
+    "base": "022",
+    "estratos": 17,
+    "familias": 9,
+    "valor": 0.0048611111
+   },
+   {
+    "base": "093",
+    "estratos": 5,
+    "familias": 4,
+    "valor": -0.275
+   },
+   {
+    "base": "027",
+    "estratos": 2,
+    "familias": 2,
+    "valor": 0
+   },
+   {
+    "base": "050",
+    "estratos": 1,
+    "familias": 1,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "048",
+    "estratos": 7,
+    "familias": 3,
+    "valor": 0.0185185185
+   },
+   {
+    "base": "243",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "600",
+    "estratos": 3,
+    "familias": 2,
+    "valor": -0.0307917889
+   },
+   {
+    "base": "208",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "144",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "estratos": 8,
+    "familias": 7,
+    "valor": -0.0886238279
+   },
+   {
+    "base": "074",
+    "estratos": 11,
+    "familias": 8,
+    "valor": 0.09375
+   },
+   {
+    "base": "200",
+    "estratos": 2,
+    "familias": 2,
+    "valor": -0.0625
+   },
+   {
+    "base": "305",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "estratos": 4,
+    "familias": 4,
+    "valor": 0.25
+   },
+   {
+    "base": "742",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "741",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "073",
+    "estratos": 3,
+    "familias": 3,
+    "valor": 0
+   },
+   {
+    "base": "062",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "381",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "065",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "estratos": 4,
+    "familias": 3,
+    "valor": -0.0416666667
+   },
+   {
+    "base": "015",
+    "estratos": 1,
+    "familias": 1,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "estratos": 8,
+    "familias": 4,
+    "valor": 0
+   },
+   {
+    "base": "092",
+    "estratos": 2,
+    "familias": 2,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "estratos": 4,
+    "familias": 3,
+    "valor": 0.2777777778
+   },
+   {
+    "base": "090",
+    "estratos": 5,
+    "familias": 4,
+    "valor": 0.2427884615
+   },
+   {
+    "base": "522",
+    "estratos": 4,
+    "familias": 4,
+    "valor": 0.1666666667
+   },
+   {
+    "base": "049",
+    "estratos": 2,
+    "familias": 2,
+    "valor": 0
+   }
+  ],
+  "filas": [
+   {
+    "base": "001",
+    "familia": "A",
+    "o": "A",
+    "clave": "001/A/1/1",
+    "n": 40,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.0512820513
+   },
+   {
+    "base": "022",
+    "familia": "A",
+    "o": "A",
+    "clave": "022/A/1/1",
+    "n": 5,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "093",
+    "familia": "A",
+    "o": "A",
+    "clave": "093/A/1/1",
+    "n": 7,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.2
+   },
+   {
+    "base": "001",
+    "familia": "A",
+    "o": "A",
+    "clave": "001/A/0/1",
+    "n": 46,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "027",
+    "familia": "A",
+    "o": "A",
+    "clave": "027/A/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "050",
+    "familia": "A",
+    "o": "A",
+    "clave": "050/A/1/1",
+    "n": 5,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.3333333333
+   },
+   {
+    "base": "022",
+    "familia": "A",
+    "o": "A",
+    "clave": "022/A/0/1",
+    "n": 6,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "A",
+    "o": "A",
+    "clave": "048/A/1/1",
+    "n": 11,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "243",
+    "familia": "A",
+    "o": "A",
+    "clave": "243/A/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "600",
+    "familia": "A",
+    "o": "A",
+    "clave": "600/A/1/1",
+    "n": 25,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0454545455
+   },
+   {
+    "base": "208",
+    "familia": "A",
+    "o": "A",
+    "clave": "208/A/1/1",
+    "n": 5,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "144",
+    "familia": "A",
+    "o": "A",
+    "clave": "144/A/0/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "A",
+    "o": "A",
+    "clave": "010/A/0/1",
+    "n": 17,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0714285714
+   },
+   {
+    "base": "074",
+    "familia": "A",
+    "o": "A",
+    "clave": "074/A/0/1",
+    "n": 4,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "200",
+    "familia": "A",
+    "o": "A",
+    "clave": "200/A/0/1",
+    "n": 8,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "A",
+    "o": "A",
+    "clave": "048/A/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "305",
+    "familia": "A",
+    "o": "A",
+    "clave": "305/A/0/1",
+    "n": 5,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "familia": "A",
+    "o": "A",
+    "clave": "020/A/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "742",
+    "familia": "A",
+    "o": "A",
+    "clave": "742/A/1/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "093",
+    "familia": "A",
+    "o": "A",
+    "clave": "093/A/0/1",
+    "n": 5,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "741",
+    "familia": "A",
+    "o": "A",
+    "clave": "741/A/0/1",
+    "n": 5,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "C",
+    "o": "C",
+    "clave": "010/C/0/1",
+    "n": 20,
+    "nf": 8,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "C",
+    "o": "C",
+    "clave": "001/C/1/1",
+    "n": 21,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.05
+   },
+   {
+    "base": "074",
+    "familia": "C",
+    "o": "C",
+    "clave": "074/C/0/1",
+    "n": 5,
+    "nf": 4,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 0.25
+   },
+   {
+    "base": "073",
+    "familia": "C",
+    "o": "C",
+    "clave": "073/C/0/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "062",
+    "familia": "C",
+    "o": "C",
+    "clave": "062/C/0/1",
+    "n": 7,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "C",
+    "o": "C",
+    "clave": "022/C/0/1",
+    "n": 6,
+    "nf": 5,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "C",
+    "o": "C",
+    "clave": "022/C/1/1",
+    "n": 8,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.25
+   },
+   {
+    "base": "381",
+    "familia": "C",
+    "o": "C",
+    "clave": "381/C/1/1",
+    "n": 7,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "familia": "C",
+    "o": "C",
+    "clave": "020/C/1/1",
+    "n": 6,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "065",
+    "familia": "C",
+    "o": "C",
+    "clave": "065/C/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "familia": "C",
+    "o": "C",
+    "clave": "095/C/1/1",
+    "n": 6,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "B",
+    "o": "B",
+    "clave": "001/B/1/1",
+    "n": 20,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0526315789
+   },
+   {
+    "base": "001",
+    "familia": "B",
+    "o": "B",
+    "clave": "001/B/0/1",
+    "n": 21,
+    "nf": 2,
+    "marcada": 1,
+    "lisa": 2,
+    "valor": 0.3947368421
+   },
+   {
+    "base": "022",
+    "familia": "B",
+    "o": "B",
+    "clave": "022/B/1/1",
+    "n": 18,
+    "nf": 9,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "B",
+    "o": "B",
+    "clave": "074/B/0/1",
+    "n": 14,
+    "nf": 11,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "095",
+    "familia": "B",
+    "o": "B",
+    "clave": "095/B/1/1",
+    "n": 12,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.25
+   },
+   {
+    "base": "073",
+    "familia": "B",
+    "o": "B",
+    "clave": "073/B/0/1",
+    "n": 6,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "B",
+    "o": "B",
+    "clave": "022/B/0/1",
+    "n": 17,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0625
+   },
+   {
+    "base": "095",
+    "familia": "B",
+    "o": "B",
+    "clave": "095/B/0/1",
+    "n": 4,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "B",
+    "o": "B",
+    "clave": "010/B/0/1",
+    "n": 17,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.125
+   },
+   {
+    "base": "015",
+    "familia": "B",
+    "o": "B",
+    "clave": "015/B/0/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "B",
+    "o": "B",
+    "clave": "700/B/1/1",
+    "n": 7,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "092",
+    "familia": "B",
+    "o": "B",
+    "clave": "092/B/1/1",
+    "n": 4,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "familia": "B",
+    "o": "B",
+    "clave": "044/B/1/1",
+    "n": 7,
+    "nf": 3,
+    "marcada": 2,
+    "lisa": 0,
+    "valor": 0.6666666667
+   },
+   {
+    "base": "044",
+    "familia": "B",
+    "o": "B",
+    "clave": "044/B/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "027",
+    "familia": "B",
+    "o": "B",
+    "clave": "027/B/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "048/Q/0/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "074/Q/0/1",
+    "n": 4,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "HPQ",
+    "o": "Q",
+    "clave": "090/Q/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "522",
+    "familia": "GK",
+    "o": "G",
+    "clave": "522/G/1/1",
+    "n": 6,
+    "nf": 3,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 0.3333333333
+   },
+   {
+    "base": "001",
+    "familia": "GK",
+    "o": "G",
+    "clave": "001/G/0/1",
+    "n": 44,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "GK",
+    "o": "G",
+    "clave": "022/G/1/1",
+    "n": 8,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "GK",
+    "o": "G",
+    "clave": "010/G/0/1",
+    "n": 7,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.4
+   },
+   {
+    "base": "090",
+    "familia": "GK",
+    "o": "G",
+    "clave": "090/G/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 1
+   },
+   {
+    "base": "022",
+    "familia": "GK",
+    "o": "G",
+    "clave": "022/G/0/1",
+    "n": 7,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "familia": "GK",
+    "o": "G",
+    "clave": "044/G/1/1",
+    "n": 4,
+    "nf": 2,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 0.5
+   },
+   {
+    "base": "001",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "001/P/1/1",
+    "n": 26,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "700/P/1/1",
+    "n": 7,
+    "nf": 5,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "022/P/1/1",
+    "n": 6,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "074/P/0/1",
+    "n": 7,
+    "nf": 5,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "700/P/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "044",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "044/P/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "049",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "049/P/0/1",
+    "n": 5,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "P",
+    "clave": "048/P/1/1",
+    "n": 5,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "R",
+    "o": "R",
+    "clave": "001/R/1/1",
+    "n": 15,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0909090909
+   },
+   {
+    "base": "020",
+    "familia": "R",
+    "o": "R",
+    "clave": "020/R/0/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 1
+   },
+   {
+    "base": "074",
+    "familia": "R",
+    "o": "R",
+    "clave": "074/R/0/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "522",
+    "familia": "R",
+    "o": "R",
+    "clave": "522/R/1/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "R",
+    "o": "R",
+    "clave": "700/R/1/1",
+    "n": 10,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "R",
+    "o": "R",
+    "clave": "700/R/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "R",
+    "o": "R",
+    "clave": "022/R/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "R",
+    "o": "R",
+    "clave": "022/R/0/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "R",
+    "o": "R",
+    "clave": "010/R/0/1",
+    "n": 6,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "E",
+    "o": "E",
+    "clave": "022/E/0/1",
+    "n": 22,
+    "nf": 4,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "E",
+    "o": "E",
+    "clave": "001/E/1/1",
+    "n": 23,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "E",
+    "o": "E",
+    "clave": "022/E/1/1",
+    "n": 17,
+    "nf": 5,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 0.2
+   },
+   {
+    "base": "090",
+    "familia": "E",
+    "o": "E",
+    "clave": "090/E/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "E",
+    "o": "E",
+    "clave": "074/E/0/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "049",
+    "familia": "E",
+    "o": "E",
+    "clave": "049/E/1/1",
+    "n": 2,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "E",
+    "o": "E",
+    "clave": "010/E/0/1",
+    "n": 17,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 2,
+    "valor": -0.1428571429
+   },
+   {
+    "base": "093",
+    "familia": "D",
+    "o": "D",
+    "clave": "093/D/1/1",
+    "n": 3,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -1
+   },
+   {
+    "base": "022",
+    "familia": "S",
+    "o": "S",
+    "clave": "022/S/0/1",
+    "n": 4,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "S",
+    "o": "S",
+    "clave": "001/S/0/1",
+    "n": 33,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 1,
+    "valor": 0.96875
+   },
+   {
+    "base": "022",
+    "familia": "S",
+    "o": "S",
+    "clave": "022/S/1/1",
+    "n": 14,
+    "nf": 10,
+    "marcada": 2,
+    "lisa": 0,
+    "valor": 0.2
+   },
+   {
+    "base": "522",
+    "familia": "S",
+    "o": "S",
+    "clave": "522/S/1/1",
+    "n": 11,
+    "nf": 9,
+    "marcada": 3,
+    "lisa": 0,
+    "valor": 0.3333333333
+   },
+   {
+    "base": "074",
+    "familia": "S",
+    "o": "S",
+    "clave": "074/S/0/1",
+    "n": 4,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "700/H/1/1",
+    "n": 21,
+    "nf": 7,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "048/H/0/1",
+    "n": 10,
+    "nf": 6,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 0.1666666667
+   },
+   {
+    "base": "074",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "074/H/0/1",
+    "n": 7,
+    "nf": 6,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "022/H/1/1",
+    "n": 12,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "001",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "001/H/0/1",
+    "n": 33,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "093",
+    "familia": "HPQ",
+    "o": "H",
+    "clave": "093/H/1/1",
+    "n": 7,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "GK",
+    "o": "K",
+    "clave": "010/K/0/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "700",
+    "familia": "I",
+    "o": "I",
+    "clave": "700/I/0/1",
+    "n": 26,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "010",
+    "familia": "I",
+    "o": "I",
+    "clave": "010/I/0/1",
+    "n": 38,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 3,
+    "valor": -0.0810810811
+   },
+   {
+    "base": "700",
+    "familia": "I",
+    "o": "I",
+    "clave": "700/I/1/1",
+    "n": 17,
+    "nf": 2,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "600",
+    "familia": "I",
+    "o": "I",
+    "clave": "600/I/1/1",
+    "n": 32,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0322580645
+   },
+   {
+    "base": "092",
+    "familia": "I",
+    "o": "I",
+    "clave": "092/I/0/1",
+    "n": 4,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "522",
+    "familia": "I",
+    "o": "I",
+    "clave": "522/I/1/1",
+    "n": 4,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "020",
+    "familia": "I",
+    "o": "I",
+    "clave": "020/I/0/1",
+    "n": 20,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "200",
+    "familia": "I",
+    "o": "I",
+    "clave": "200/I/1/1",
+    "n": 11,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.125
+   },
+   {
+    "base": "048",
+    "familia": "I",
+    "o": "I",
+    "clave": "048/I/0/1",
+    "n": 6,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "I",
+    "o": "I",
+    "clave": "074/I/0/1",
+    "n": 5,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "I",
+    "o": "I",
+    "clave": "090/I/1/1",
+    "n": 27,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0384615385
+   },
+   {
+    "base": "600",
+    "familia": "I",
+    "o": "I",
+    "clave": "600/I/0/1",
+    "n": 10,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "073",
+    "familia": "I",
+    "o": "I",
+    "clave": "073/I/0/1",
+    "n": 10,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "048",
+    "familia": "I",
+    "o": "I",
+    "clave": "048/I/1/1",
+    "n": 7,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "074",
+    "familia": "I",
+    "o": "I",
+    "clave": "074/I/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 1,
+    "lisa": 0,
+    "valor": 1
+   },
+   {
+    "base": "095",
+    "familia": "I",
+    "o": "I",
+    "clave": "095/I/0/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "022",
+    "familia": "I",
+    "o": "I",
+    "clave": "022/I/0/1",
+    "n": 6,
+    "nf": 3,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   },
+   {
+    "base": "090",
+    "familia": "I",
+    "o": "I",
+    "clave": "090/I/0/1",
+    "n": 53,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 1,
+    "valor": -0.0192307692
+   },
+   {
+    "base": "093",
+    "familia": "I",
+    "o": "I",
+    "clave": "093/I/1/1",
+    "n": 3,
+    "nf": 1,
+    "marcada": 0,
+    "lisa": 0,
+    "valor": 0
+   }
+  ]
+ }
+]

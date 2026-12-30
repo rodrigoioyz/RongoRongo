@@ -1,0 +1,362 @@
+familia	clave	H	Hforma	HD2	Hestado	P	Pforma	PD2	Pestado	Q	Qforma	QD2	Qestado	G	Gforma	GD2	Gestado	K	Kforma	KD2	Kestado	literalPiezas	literal	literalFormas	literalEditorial	verificadoPiezas	verificado	verificadoFormas	verificadoEditorial	estrictoPiezas	estricto	estrictoFormas	estrictoEditorial
+HPQ	001.003.060.220	Hr3#2.1	070	Ha3#2.1	estable					Qr2#31.1	070	Qa2#31.1	estable									HQ	igual sin letra	070	0	HQ	igual sin letra	070	0	HQ	igual sin letra	070	0
+HPQ	001.004.044.004	Hr5#10.2	064a	Ha5#10.2	estable	Pr4#60.2	064a	Pa4#52.2	cambia base													HP	igual con letra	064a	0	H	fuera	064a	0	H	fuera	064a	0
+HPQ	001.004.381.022	Hr8#10.2	052x	Ha8#10.2	estable	Pr7#29.2	010x	Pa7#29.2	estable													HP	cambia base	010x/052x	0	HP	cambia base	010x/052x	0	HP	cambia base	010x/052x	0
+HPQ	001.006.006.109	Hr4#35.1	001	Ha4#35.1	estable	Pr4#22.1	001	Pa4#16.1	estable													HP	igual sin letra	001	0	HP	igual sin letra	001	0	HP	igual sin letra	001	0
+HPQ	001.006.050.755	Hr4#35.3	109a	Ha4#35.3	estable	Pr4#22.3	109a	Pa4#16.3	estable	Qr4#13.3	711d	Qa4#12.3	estable									HPQ	cambia base	109a/711d	0	HPQ	cambia base	109a/711d	0	HPQ	cambia base	109a/711d	0
+HPQ	001.008.065.306	Hr6#36.1	739	Ha6#35.1	estable					Qr6#5.1	739c	Qa6#5.1	estable									HQ	alternan letras	739/739c	0	HQ	alternan letras	739/739c	0	HQ	alternan letras	739/739c	0
+HPQ	001.009.006.074	Hr1#31.2	005k	Ha1#29.2	estable	Pr1#28.3	005	Pa1#28.3	estable													HP	alternan letras	005/005k	0	HP	alternan letras	005/005k	0	HP	alternan letras	005/005k	0
+HPQ	001.020.202.003					Pr3#18.2	064	Pa3#18.2	estable	Qr3#12.2	064	Qa3#12.2	estable									PQ	igual sin letra	064	0	PQ	igual sin letra	064	0	PQ	igual sin letra	064	0
+HPQ	001.050.010.022	Hr10#17.1	001	Ha10#17.1	estable	Pr9#31.1	001	Pa9#29.1	estable													HP	igual sin letra	001	0	HP	igual sin letra	001	0	HP	igual sin letra	001	0
+HPQ	001.052.020.010	Hv3#37.1	421y	Hb3#35.1	estable	Pv5#40.1	370y	Pb5#39.1	estable	Qv6#33.1	430y	Qb6#30.1	estable									HPQ	cambia base	370y/421y/430y	0	HPQ	cambia base	370y/421y/430y	0	HPQ	cambia base	370y/421y/430y	0
+HPQ	001.062.001.020					Pr3#16.2	006	Pa3#16.2	estable	Qr3#10.2	006	Qa3#10.2	estable									PQ	igual sin letra	006	0	PQ	igual sin letra	006	0	PQ	igual sin letra	006	0
+HPQ	001.062.001.062	Hr3#21.2	006	Ha3#21.2	estable	Pr3#14.2	006	Pa3#14.2	estable	Qr3#8.2	006	Qa3#8.2	estable									HPQ	igual sin letra	006	0	HPQ	igual sin letra	006	0	HPQ	igual sin letra	006	0
+HPQ	001.062.003.070					Pr2#56.2	001	Pa2#55.2	estable	Qr2#30.2	001	Qa2#30.2	estable									PQ	igual sin letra	001	0	PQ	igual sin letra	001	0	PQ	igual sin letra	001	0
+HPQ	001.063.006.065	Hr4#39.1	013	Ha4#39.1	estable	Pr4#26.1	013b	Pa4#20.1	estable													HP	alternan letras	013/013b	0	HP	alternan letras	013/013b	0	HP	alternan letras	013/013b	0
+HPQ	001.077.078.078	Hv6#16.1	344b	Hb6#17.1	cambia base	Pv7#57.1	464ay	Pb7#56.1	estable													HP	cambia base	344b/464ay	0	P	fuera	464ay	0	P	fuera	464ay	0
+HPQ	001.099.001.050	Hr10#15.1	010	Ha10#15.1	estable	Pr9#29.1	010	Pa9#27.1	estable													HP	igual sin letra	010	0	HP	igual sin letra	010	0	HP	igual sin letra	010	0
+HPQ	001.200.001.240	Hv5#37.2	050a	Hb5#37.2	estable					Qv8#20.2	132a	Qb8#18.2	estable									HQ	cambia base	050a/132a	0	HQ	cambia base	050a/132a	0	HQ	cambia base	050a/132a	0
+HPQ	001.240.022.200	Hv5#38.3	050a	Hb5#38.3	estable					Qv8#21.3	132a	Qb8#19.3	estable									HQ	cambia base	050a/132a	0	HQ	cambia base	050a/132a	0	HQ	cambia base	050a/132a	0
+HPQ	001.260.005.001	Hr4#7.1	591	Ha4#7.1	estable	Pr3#51.1	009b	Pa3#49.1	estable													HP	cambia base	009b/591	0	HP	cambia base	009b/591	0	HP	cambia base	009b/591	0
+HPQ	001.290.450.450	Hv7#34.1	254	Hb7#34.1	estable	Pv9#5.1	256ai	Pb9#5.1	estable													HP	cambia base	254/256ai	0	HP	cambia base	254/256ai	0	HP	cambia base	254/256ai	0
+HPQ	001.366.200.200	Hr7#11.2	076t	Ha7#10.2	estable	Pr6#42.2	076t	Pa6#41.2	estable													HP	igual con letra	076t	0	HP	igual con letra	076t	0	HP	igual con letra	076t	0
+HPQ	002.010.010.144					Pv8#5.1	002a	Pb8#5.1	estable	Qv7#32.1	002d	Qb7#33.1	estable									PQ	alternan letras	002a/002d	0	PQ	alternan letras	002a/002d	0	PQ	alternan letras	002a/002d	0
+HPQ	002.010.026.006	Hv4#43.1	144f	Hb4#42.1	estable					Qv7#33.1	144f	Qb7#34.1	estable									HQ	igual con letra	144f	0	HQ	igual con letra	144f	0	HQ	igual con letra	144f	0
+HPQ	002.010.079.001	Hv8#4.1	254	Hb8#4.1	estable	Pv9#24.3	245	Pb9#25.3	estable													HP	cambia base	245/254	0	HP	cambia base	245/254	0	HP	cambia base	245/254	0
+HPQ	002.010.450.010	Hv3#14.1	010y	Hb3#14.1	estable	Pv5#19.1	010y	Pb5#19.1	estable													HP	igual con letra	010y	0	HP	igual con letra	010y	0	HP	igual con letra	010y	0
+HPQ	002.041.009.220	Hr5#27.1	220	Ha5#27.1	estable	Pr5#9.1	220	Pa5#9.1	estable	Qr5#16.1	220a	Qa5#17.1	estable									HPQ	alternan letras	220/220a	0	HPQ	alternan letras	220/220a	0	HPQ	alternan letras	220/220a	0
+HPQ	002.144.662.680	Hr8#3.1	002a	Ha8#3.1	estable	Pr7#22.1	002a	Pa7#22.1	estable	Qr7#38.1	002a	Qa7#36.1	estable									HPQ	igual con letra	002a	0	HPQ	igual con letra	002a	0	HPQ	igual con letra	002a	0
+HPQ	002.203.090.545	Hr6#61.1	027	Ha6#60.1	estable	Pr6#28.1	027b	Pa6#28.1	estable	Qr6#29.1	027	Qa6#29.1	estable									HPQ	alternan letras	027/027b	0	HPQ	alternan letras	027/027b	0	HPQ	alternan letras	027/027b	0
+HPQ	002.430.002.200	Hv5#26.1	072	Hb5#26.1	estable					Qv8#9.1	072a	Qb8#7.1	estable									HQ	alternan letras	072/072a	0	HQ	alternan letras	072/072a	0	HQ	alternan letras	072/072a	0
+HPQ	002.662.005.010					Pr7#24.1	680	Pa7#24.1	estable	Qr7#40.1	680	Qa7#38.1	estable									PQ	igual sin letra	680	0	PQ	igual sin letra	680	0	PQ	igual sin letra	680	0
+HPQ	003.001.005.006	Hr1#31.1	009	Ha1#29.1	estable	Pr1#28.2	009	Pa1#28.2	estable													HP	igual sin letra	009	0	HP	igual sin letra	009	0	HP	igual sin letra	009	0
+HPQ	003.004.004.006	Hr3#27.2	600		sin cotejo					Qr3#15.1	600a		sin cotejo									HQ	alternan letras	600/600a	0		fuera		0		fuera		0
+HPQ	003.027.086.003	Hr3#32.2	003a	Ha3#32.2	estable	Pr3#26.2	003a	Pa3#26.2	estable	Qr3#20.2	003a	Qa3#20.2	estable									HPQ	igual con letra	003a	0	HPQ	igual con letra	003a	0	HPQ	igual con letra	003a	0
+HPQ	003.028.095.305	Hr7#33.1	027	Ha7#34.1	estable					Qr7#18.1	027	Qa7#16.1	estable									HQ	igual sin letra	027	0	HQ	igual sin letra	027	0	HQ	igual sin letra	027	0
+HPQ	003.050.093.003	Hr3#30.2	003a	Ha3#30.2	estable					Qr3#18.2	003a	Qa3#18.2	estable									HQ	igual con letra	003a	0	HQ	igual con letra	003a	0	HQ	igual con letra	003a	0
+HPQ	003.060.093.003	Hr3#34.2	003a	Ha3#34.2	estable					Qr3#22.2	003a	Qa3#22.2	estable									HQ	igual con letra	003a	0	HQ	igual con letra	003a	0	HQ	igual con letra	003a	0
+HPQ	003.066.066.001	Hr5#41.2	048f	Ha5#41.2	estable	Pr5#25.2	049f	Pa5#24.2	estable													HP	cambia base	048f/049f	0	HP	cambia base	048f/049f	0	HP	cambia base	048f/049f	0
+HPQ	003.069.030.060	Hr4#55.2	065x	Ha4#55.2	estable	Pr4#45.2	065x	Pa4#39.2	otra agrupacion	Qr4#34.1	710	Qa4#33.1	estable									HPQ	cambia base	065x/710	0	HPQ	cambia base	065x/710	0	HQ	cambia base	065x/710	0
+HPQ	003.070.220.005	Hr3#3.1	060a	Ha3#3.1	estable					Qr2#32.1	060a	Qa2#32.1	estable									HQ	igual con letra	060a	0	HQ	igual con letra	060a	0	HQ	igual con letra	060a	0
+HPQ	003.086.060.003	Hr3#33.2	003a	Ha3#33.2	estable	Pr3#27.2	003a	Pa3#27.2	estable	Qr3#21.2	003a	Qa3#21.2	estable									HPQ	igual con letra	003a	0	HPQ	igual con letra	003a	0	HPQ	igual con letra	003a	0
+HPQ	003.093.027.003	Hr3#31.2	003a	Ha3#31.2	estable					Qr3#19.2	003a	Qa3#19.2	estable									HQ	igual con letra	003a	0	HQ	igual con letra	003a	0	HQ	igual con letra	003a	0
+HPQ	003.093.254.003	Hr3#35.2	003a	Ha3#35.2	estable					Qr3#23.2	003a	Qa3#23.2	estable									HQ	igual con letra	003a	0	HQ	igual con letra	003a	0	HQ	igual con letra	003a	0
+HPQ	003.180.006.003	Hv7#26.1	309a	Hb7#26.1	estable	Pv8#62.1	464c	Pb8#62.1	estable													HP	cambia base	309a/464c	0	HP	cambia base	309a/464c	0	HP	cambia base	309a/464c	0
+HPQ	003.200.003.180	Hv7#24.1	006x	Hb7#24.1	estable	Pv8#60.1	006x	Pb8#60.1	estable													HP	igual con letra	006x	0	HP	igual con letra	006x	0	HP	igual con letra	006x	0
+HPQ	003.254.093.003	Hr3#36.2	003a	Ha3#36.2	estable					Qr3#24.2	003a	Qa3#24.2	estable									HQ	igual con letra	003a	0	HQ	igual con letra	003a	0	HQ	igual con letra	003a	0
+HPQ	003.360.360.244	Hv7#28.2	050	Hb7#28.2	estable	Pv8#64.2	050		sin cotejo													HP	igual sin letra	050	0	H	fuera	050	0	H	fuera	050	0
+HPQ	003.600.385.003	Hr3#48.2	003a	Ha3#48.2	estable					Qr3#36.2	003a	Qa3#36.2	estable									HQ	igual con letra	003a	0	HQ	igual con letra	003a	0	HQ	igual con letra	003a	0
+HPQ	004.004.001.600	Hv8#12.1	079	Hb8#12.1	estable	Pv9#31.1	079	Pb9#32.1	otra agrupacion													HP	igual sin letra	079	0	HP	igual sin letra	079	0	H	fuera	079	0
+HPQ	004.004.558.065	Hr3#13.3	206	Ha3#13.3	estable	Pr3#6.1	206a	Pa3#6.1	estable													HP	alternan letras	206/206a	0	HP	alternan letras	206/206a	0	HP	alternan letras	206/206a	0
+HPQ	004.006.003.050	Hr3#29.2	042		sin cotejo					Qr3#17.2	042		sin cotejo									HQ	igual sin letra	042	0		fuera		0		fuera		0
+HPQ	004.007.060.093	Hr6#28.1	021d	Ha6#27.1	estable	Pr5#73.1	002a	Pa5#75.1	otra agrupacion													HP	cambia base	002a/021d	0	HP	cambia base	002a/021d	0	H	fuera	021d	0
+HPQ	004.022.062.006	Hr3#18.1	607a	Ha3#18.1	estable	Pr3#11.1	307	Pa3#11.1	estable													HP	cambia base	307/607a	0	HP	cambia base	307/607a	0	HP	cambia base	307/607a	0
+HPQ	004.044.064.202	Hr5#16.1	004	Ha5#16.1	estable	Pr4#66.1	004	Pa4#58.1	estable													HP	igual sin letra	004	0	HP	igual sin letra	004	0	HP	igual sin letra	004	0
+HPQ	004.045.052.045					Pv7#15.1	004	Pb7#15.1	estable	Qv8#15.1	001	Qb8#13.1	estable									PQ	cambia base	001/004	0	PQ	cambia base	001/004	0	PQ	cambia base	001/004	0
+HPQ	004.049.044.004	Hr5#14.1	004	Ha5#14.1	estable	Pr4#64.1	004	Pa4#56.1	estable													HP	igual sin letra	004	0	HP	igual sin letra	004	0	HP	igual sin letra	004	0
+HPQ	004.052.004.200	Hv5#33.1	046	Hb5#33.1	estable	Pv7#16.1	045	Pb7#16.1	estable													HP	cambia base	045/046	1	HP	cambia base	045/046	1	HP	cambia base	045/046	1
+HPQ	004.064.004.049	Hr5#11.1	044ax	Ha5#11.1	estable	Pr4#61.1	044ax		sin cotejo													HP	igual con letra	044ax	0	H	fuera	044ax	0	H	fuera	044ax	0
+HPQ	004.064.064.209	Hv2#29.1	004		sin cotejo	Pv4#41.1	004	Pb4#39.1	estable	Qv5#12.1	004	Qb5#11.1	estable									HPQ	igual sin letra	004	0	PQ	igual sin letra	004	0	PQ	igual sin letra	004	0
+HPQ	004.064.081.050	Hv2#30.1	209d		sin cotejo	Pv4#42.1	209b	Pb4#40.1	estable	Qv5#13.1	209b	Qb5#12.1	estable									HPQ	alternan letras	209b/209d	0	PQ	igual con letra	209b	0	PQ	igual con letra	209b	0
+HPQ	004.064.430.214	Hr6#56.1	087a	Ha6#55.1	estable					Qr6#24.1	087	Qa6#24.1	estable									HQ	alternan letras	087/087a	0	HQ	alternan letras	087/087a	0	HQ	alternan letras	087/087a	0
+HPQ	004.064.700.470	Hr9#23.1	670	Ha9#24.1	estable					Qr9#21.1	670		sin cotejo									HQ	igual sin letra	670	0	H	fuera	670	0	H	fuera	670	0
+HPQ	004.200.001.200	Hv5#35.2	050a	Hb5#35.2	estable	Pv7#18.2	050d	Pb7#18.2	estable	Qv8#18.2	132	Qb8#16.2	estable									HPQ	cambia base	050a/050d/132	0	HPQ	cambia base	050a/050d/132	0	HPQ	cambia base	050a/050d/132	0
+HPQ	004.206.065.003	Hr3#14.1	558a	Ha3#14.1	estable	Pr3#7.1	558	Pa3#7.1	estable													HP	alternan letras	558/558a	0	HP	alternan letras	558/558a	0	HP	alternan letras	558/558a	0
+HPQ	004.600.006.042	Hr3#28.1	004		sin cotejo					Qr3#16.1	004		sin cotejo									HQ	igual sin letra	004	0		fuera		0		fuera		0
+HPQ	004.600.606.609	Hr7#43.1	522y	Ha7#44.1	estable	Pr7#13.1	522b	Pa7#14.1	otra agrupacion													HP	alternan letras	522b/522y	0	HP	alternan letras	522b/522y	0	H	fuera	522y	0
+HPQ	005.002.220.009	Hr5#26.1	041		sin cotejo	Pr5#8.1	041	Pa5#8.1	estable	Qr5#15.1	041		sin cotejo									HPQ	igual sin letra	041	0	P	fuera	041	0	P	fuera	041	0
+HPQ	005.005.144.005	Hr11#30.2	062	Ha11#29.2	estable	Pv1#8.2	010	Pb1#7.2	estable	Qv2#33.2	062	Qb2#32.2	otra agrupacion									HPQ	cambia base	010/062	0	HPQ	cambia base	010/062	0	HP	cambia base	010/062	0
+HPQ	005.010.052.022					Pr7#26.1	005k	Pa7#26.1	estable	Qr7#42.1	005j	Qa7#40.1	estable									PQ	alternan letras	005j/005k	0	PQ	alternan letras	005j/005k	0	PQ	alternan letras	005j/005k	0
+HPQ	005.021.002.041	Hr5#24.2	005		sin cotejo					Qr5#13.2	005		sin cotejo									HQ	igual sin letra	005	0		fuera		0		fuera		0
+HPQ	005.052.123.004	Hr2#2.1	600	Ha2#2.1	estable	Pr1#44.1	600a	Pa1#45.1	otra agrupacion													HP	alternan letras	600/600a	0	HP	alternan letras	600/600a	0	H	fuera	600	0
+HPQ	005.052.243.001	Hr8#8.1	022bf	Ha8#8.1	estable	Pr7#27.1	022	Pa7#27.1	estable	Qr7#43.1	022bfy	Qa7#41.1	estable									HPQ	alternan letras	022/022bf/022bfy	0	HPQ	alternan letras	022/022bf/022bfy	0	HPQ	alternan letras	022/022bf/022bfy	0
+HPQ	005.099.007.004	Hr7#39.1	011	Ha7#40.1	estable	Pr7#9.1	011	Pa7#10.1	estable													HP	igual sin letra	011	0	HP	igual sin letra	011	0	HP	igual sin letra	011	0
+HPQ	005.246.244.009	Hr1#43.2	009	Ha1#41.2	estable	Pr1#34.2	009	Pa1#34.2	estable													HP	igual sin letra	009	0	HP	igual sin letra	009	0	HP	igual sin letra	009	0
+HPQ	006.001.064.202					Pr3#18.1	020	Pa3#18.1	estable	Qr3#12.1	020Vay	Qa3#12.1	estable									PQ	alternan letras	020/020Vay	0	PQ	alternan letras	020/020Vay	0	PQ	alternan letras	020/020Vay	0
+HPQ	006.001.109.050	Hr4#35.2	006	Ha4#35.2	estable	Pr4#22.2	006	Pa4#16.2	estable													HP	igual sin letra	006	0	HP	igual sin letra	006	0	HP	igual sin letra	006	0
+HPQ	006.003.050.360	Hv7#28.1	360a	Hb7#28.1	estable	Pv8#64.1	360	Pb8#64.1	estable													HP	alternan letras	360/360a	0	HP	alternan letras	360/360a	0	HP	alternan letras	360/360a	0
+HPQ	006.004.022.344	Hr2#11.1	066	Ha2#11.1	estable	Pr2#5.1	066	Pa2#4.1	estable													HP	igual sin letra	066	0	HP	igual sin letra	066	0	HP	igual sin letra	066	0
+HPQ	006.042.050.003	Hr3#29.3	003a		sin cotejo					Qr3#17.3	003a		sin cotejo									HQ	igual con letra	003a	0		fuera		0		fuera		0
+HPQ	006.109.755.001	Hr4#36.1	050	Ha4#36.1	estable	Pr4#23.1	050	Pa4#17.1	estable													HP	igual sin letra	050	0	HP	igual sin letra	050	0	HP	igual sin letra	050	0
+HPQ	007.004.522.606	Hr7#42.1	600	Ha7#43.1	estable	Pr7#12.1	600a	Pa7#13.1	otra agrupacion	Qr7#27.1	600	Qa7#25.1	estable									HPQ	alternan letras	600/600a	0	HPQ	alternan letras	600/600a	0	HQ	igual sin letra	600	0
+HPQ	008.001.739.065	Hr6#35.2	008	Ha6#34.2	estable					Qr6#4.2	008	Qa6#4.2	estable									HQ	igual sin letra	008	0	HQ	igual sin letra	008	0	HQ	igual sin letra	008	0
+HPQ	008.451.022.005	Hr6#7.1	015		sin cotejo	Pr5#53.1	015a		sin cotejo													HP	alternan letras	015/015a	0		fuera		0		fuera		0
+HPQ	008.739.306.431	Hr6#37.1	065ax	Ha6#36.1	estable					Qr6#6.1	065x	Qa6#6.1	estable									HQ	alternan letras	065ax/065x	0	HQ	alternan letras	065ax/065x	0	HQ	alternan letras	065ax/065x	0
+HPQ	009.066.554.015					Pr5#31.2	006	Pa5#30.2	estable	Qr5#38.2	006	Qa5#40.2	estable									PQ	igual sin letra	006	0	PQ	igual sin letra	006	0	PQ	igual sin letra	006	0
+HPQ	009.220.440.440	Hr5#28.2	009jh	Ha5#28.2	estable	Pr5#10.2	009	Pa5#10.2	estable	Qr5#17.2	009	Qa5#18.2	estable									HPQ	alternan letras	009/009jh	0	HPQ	alternan letras	009/009jh	0	HPQ	alternan letras	009/009jh	0
+HPQ	009.440.440.440					Pr5#12.1	440	Pa5#12.1	estable	Qr5#19.1	440	Qa5#20.1	otra agrupacion									PQ	igual sin letra	440	0	PQ	igual sin letra	440	0	P	fuera	440	0
+HPQ	010.001.001.010	Hr10#16.1	050	Ha10#16.1	estable	Pr9#30.1	050	Pa9#28.1	estable													HP	igual sin letra	050	0	HP	igual sin letra	050	0	HP	igual sin letra	050	0
+HPQ	010.002.144.026	Hv4#42.2	010	Hb4#41.2	estable					Qv7#32.2	010	Qb7#33.2	estable									HQ	igual sin letra	010	0	HQ	igual sin letra	010	0	HQ	igual sin letra	010	0
+HPQ	010.002.144.591	Hv4#14.2	062	Hb4#13.2	estable					Qv7#4.2	010	Qb7#5.2	estable									HQ	cambia base	010/062	0	HQ	cambia base	010/062	0	HQ	cambia base	010/062	0
+HPQ	010.002.144.700	Hv6#25.2	010	Hb6#26.2	estable	Pv8#5.2	010	Pb8#5.2	estable													HP	igual sin letra	010	0	HP	igual sin letra	010	0	HP	igual sin letra	010	0
+HPQ	010.005.022.243					Pr7#26.2	052	Pa7#26.2	estable	Qr7#42.2	052	Qa7#40.2	estable									PQ	igual sin letra	052	0	PQ	igual sin letra	052	0	PQ	igual sin letra	052	0
+HPQ	010.009.760.050	Hr8#28.1	002a		sin cotejo	Pr7#50.1	021g	Pa7#48.1	estable													HP	cambia base	002a/021g	0	P	fuera	021g	0	P	fuera	021g	0
+HPQ	010.010.010.144	Hv3#14.2	450	Hb3#14.2	estable	Pv5#19.2	450	Pb5#19.2	estable													HP	igual sin letra	450	0	HP	igual sin letra	450	0	HP	igual sin letra	450	0
+HPQ	010.020.063.002	Hr4#16.1	073af	Ha4#16.1	estable	Pr3#60.1	062bfx	Pa3#58.1	estable													HP	cambia base	062bfx/073af	0	HP	cambia base	062bfx/073af	0	HP	cambia base	062bfx/073af	0
+HPQ	010.022.011.010	Hv9#32.1	022bfy	Hb9#32.1	estable	Pv10#41.1	022bfy	Pb10#41.1	estable													HP	igual con letra	022bfy	0	HP	igual con letra	022bfy	0	HP	igual con letra	022bfy	0
+HPQ	010.048.011.010	Hv9#50.1	021af	Hb9#50.1	estable	Pv10#54.1	017	Pb10#54.1	estable													HP	cambia base	017/021af	0	HP	cambia base	017/021af	0	HP	cambia base	017/021af	0
+HPQ	010.067.107.008	Hv2#46.2	010h		sin cotejo	Pv5#3.2	010	Pb5#3.2	estable													HP	alternan letras	010/010h	0	P	fuera	010	0	P	fuera	010	0
+HPQ	010.144.006.700					Pv6#44.1	026x	Pb6#43.1	estable	Qv7#34.1	026x	Qb7#35.1	estable									PQ	igual con letra	026x	0	PQ	igual con letra	026x	0	PQ	igual con letra	026x	0
+HPQ	010.260.010.067	Hv2#45.1	067		sin cotejo					Qv5#28.1	067	Qb5#27.1	estable									HQ	igual sin letra	067	0	Q	fuera	067	0	Q	fuera	067	0
+HPQ	011.007.600.522	Hr7#41.1	004	Ha7#42.1	estable	Pr7#11.1	004	Pa7#12.1	estable	Qr7#26.1	004b	Qa7#24.1	estable									HPQ	alternan letras	004/004b	0	HPQ	alternan letras	004/004b	0	HPQ	alternan letras	004/004b	0
+HPQ	011.010.022.011	Hv9#31.1	022bfy	Hb9#31.1	estable	Pv10#40.1	022bfy	Pb10#40.1	estable													HP	igual con letra	022bfy	0	HP	igual con letra	022bfy	0	HP	igual con letra	022bfy	0
+HPQ	011.091.005.062	Hr11#29.1	005j	Ha11#28.1	estable					Qv2#32.1	005j	Qb2#31.1	estable									HQ	igual con letra	005j	0	HQ	igual con letra	005j	0	HQ	igual con letra	005j	0
+HPQ	015.022.006.015	Hr6#12.1	008	Ha6#12.1	estable	Pr5#58.1	008	Pa5#57.1	otra agrupacion													HP	igual sin letra	008	0	HP	igual sin letra	008	0	H	fuera	008	0
+HPQ	015.022.110.015	Hr5#55.1	551d	Ha5#55.1	estable					Qr5#42.1	551d	Qa5#44.1	estable									HQ	igual con letra	551d	0	HQ	igual con letra	551d	0	HQ	igual con letra	551d	0
+HPQ	015.022.451.015	Hr6#5.1	008	Ha6#5.1	estable	Pr5#51.1	008	Pa5#50.1	estable													HP	igual sin letra	008	0	HP	igual sin letra	008	0	HP	igual sin letra	008	0
+HPQ	020.003.006.003	Hv7#23.1	200	Hb7#23.1	estable	Pv8#59.1	200	Pb8#59.1	estable													HP	igual sin letra	200	0	HP	igual sin letra	200	0	HP	igual sin letra	200	0
+HPQ	020.010.010.144	Hv3#39.1	021e	Hb3#37.1	estable	Pv5#42.1	021e	Pb5#41.1	estable													HP	igual con letra	021e	0	HP	igual con letra	021e	0	HP	igual con letra	021e	0
+HPQ	020.052.004.064	Hv6#33.1	675b	Hb6#34.1	estable	Pv8#11.1	675b	Pb8#11.1	estable													HP	igual con letra	675b	0	HP	igual con letra	675b	0	HP	igual con letra	675b	0
+HPQ	020.064.003.004	Hr3#26.1	201		sin cotejo	Pr3#19.1	202	Pa3#19.1	estable	Qr3#13.1	202	Qa3#13.1	estable									HPQ	cambia base	201/202	0	PQ	igual sin letra	202	0	PQ	igual sin letra	202	0
+HPQ	020.246.711.606	Hr4#32.1	050	Ha4#32.1	estable					Qr4#11.1	050	Qa4#10.1	estable									HQ	igual sin letra	050	0	HQ	igual sin letra	050	0	HQ	igual sin letra	050	0
+HPQ	020.385.001.381	Hv1#16.1	215	Hb1#15.1	estable	Pv3#39.1	205y	Pb3#39.1	estable													HP	cambia base	205y/215	0	HP	cambia base	205y/215	0	HP	cambia base	205y/215	0
+HPQ	021.005.041.220	Hr5#25.1	002e		sin cotejo					Qr5#14.1	002a		sin cotejo									HQ	alternan letras	002a/002e	0		fuera		0		fuera		0
+HPQ	021.027.209.600					Pv2#24.1	600	Pb2#22.1	estable	Qv3#10.1	600	Qb3#9.1	estable									PQ	igual sin letra	600	0	PQ	igual sin letra	600	0	PQ	igual sin letra	600	0
+HPQ	022.002.002.662					Pr7#21.1	144f	Pa7#21.1	estable	Qr7#37.1	144af	Qa7#35.1	estable									PQ	alternan letras	144af/144f	0	PQ	alternan letras	144af/144f	0	PQ	alternan letras	144af/144f	0
+HPQ	022.005.015.022	Hr6#9.2	082bx		sin cotejo	Pr5#55.2	008d		sin cotejo													HP	cambia base	008d/082bx	0		fuera		0		fuera		0
+HPQ	022.052.010.002	Hv6#24.1	002a	Hb6#25.1	estable	Pv8#4.1	002a	Pb8#4.1	estable													HP	igual con letra	002a	0	HP	igual con letra	002a	0	HP	igual con letra	002a	0
+HPQ	022.200.235.120	Hv9#12.2	060x	Hb9#12.2	estable	Pv10#24.3	060a	Pb10#24.3	estable													HP	alternan letras	060a/060x	0	HP	alternan letras	060a/060x	0	HP	alternan letras	060a/060x	0
+HPQ	022.343.099.011	Hr7#37.1	005kt	Ha7#38.1	estable	Pr7#7.1	005kt	Pa7#8.1	otra agrupacion													HP	igual con letra	005kt	0	HP	igual con letra	005kt	0	H	fuera	005kt	0
+HPQ	022.344.001.063	Hr2#13.1	002a	Ha2#13.1	estable	Pr2#7.1	021e	Pa2#6.1	estable													HP	cambia base	002a/021e	0	HP	cambia base	002a/021e	0	HP	cambia base	002a/021e	0
+HPQ	027.003.003.060	Hr3#33.1	086	Ha3#33.1	estable	Pr3#27.1	086a	Pa3#27.1	estable	Qr3#21.1	086a	Qa3#21.1	estable									HPQ	alternan letras	086/086a	0	HPQ	alternan letras	086/086a	0	HPQ	alternan letras	086/086a	0
+HPQ	027.003.076.700	Hr6#49.1	324	Ha6#48.1	estable	Pr6#16.1	326	Pa6#16.1	estable	Qr6#18.1	326	Qa6#18.1	estable									HPQ	cambia base	324/326	0	HPQ	cambia base	324/326	0	HPQ	cambia base	324/326	0
+HPQ	028.027.305.045	Hr7#33.2	095	Ha7#34.2	estable					Qr7#18.2	095	Qa7#16.2	estable									HQ	igual sin letra	095	0	HQ	igual sin letra	095	0	HQ	igual sin letra	095	0
+HPQ	032.053.600.290	Hr10#34.1	004	Ha10#34.1	estable	Pr10#4.1	004	Pa10#4.1	estable													HP	igual sin letra	004	0	HP	igual sin letra	004	0	HP	igual sin letra	004	0
+HPQ	034.700.755.381	Hv4#30.1	204y	Hb4#29.1	estable	Pv6#30.1	204sy	Pb6#29.1	estable													HP	alternan letras	204sy/204y	0	HP	alternan letras	204sy/204y	0	HP	alternan letras	204sy/204y	0
+HPQ	040.140.301.004	Hv2#26.1	316bs		sin cotejo	Pv4#38.1	356	Pb4#36.1	estable	Qv5#9.1	316bs	Qb5#8.1	estable									HPQ	cambia base	316bs/356	0	PQ	cambia base	316bs/356	0	PQ	cambia base	316bs/356	0
+HPQ	041.220.220.009	Hr5#27.2	009h	Ha5#27.2	estable	Pr5#9.2	009	Pa5#9.2	estable	Qr5#16.2	009	Qa5#17.2	estable									HPQ	alternan letras	009/009h	0	HPQ	alternan letras	009/009h	0	HPQ	alternan letras	009/009h	0
+HPQ	042.003.003.093	Hr3#30.1	050		sin cotejo					Qr3#18.1	050		sin cotejo									HQ	igual sin letra	050	0		fuera		0		fuera		0
+HPQ	044.004.004.044	Hr5#13.1	049f	Ha5#13.1	estable	Pr4#63.1	049f	Pa4#55.1	estable													HP	igual con letra	049f	0	HP	igual con letra	049f	0	HP	igual con letra	049f	0
+HPQ	044.004.202.280	Hr5#16.2	064a	Ha5#16.2	estable	Pr4#66.2	064a	Pa4#58.2	estable													HP	igual con letra	064a	0	HP	igual con letra	064a	0	HP	igual con letra	064a	0
+HPQ	044.048.206.430					Pv3#26.2	081a	Pb3#26.2	estable	Qv4#11.2	008	Qb4#11.2	estable									PQ	cambia base	008/081a	0	PQ	cambia base	008/081a	0	PQ	cambia base	008/081a	0
+HPQ	044.069.382.421	Hv2#17.2	055a		sin cotejo	Pv4#29.2	055a	Pb4#27.2	estable													HP	igual con letra	055a	0	P	fuera	055a	0	P	fuera	055a	0
+HPQ	048.021.739.020					Pv2#28.2	048	Pb2#26.2	estable	Qv3#16.1	048a	Qb3#15.1	estable									PQ	alternan letras	048/048a	0	PQ	alternan letras	048/048a	0	PQ	alternan letras	048/048a	0
+HPQ	048.684.600.326	Hr12#11.1	007	Ha12#13.1	estable	Pv2#4.1	007	Pb2#4.1	otra agrupacion													HP	igual sin letra	007	0	HP	igual sin letra	007	0	H	fuera	007	0
+HPQ	049.004.004.064	Hr5#15.1	044ax	Ha5#15.1	estable	Pr4#65.1	044ax	Pa4#57.1	estable													HP	igual con letra	044ax	0	HP	igual con letra	044ax	0	HP	igual con letra	044ax	0
+HPQ	050.001.050.001	Hv5#37.1	200	Hb5#37.1	estable	Pv7#20.1	200	Pb7#20.1	estable													HP	igual sin letra	200	0	HP	igual sin letra	200	0	HP	igual sin letra	200	0
+HPQ	050.001.050.022	Hv5#38.2	240	Hb5#38.2	estable	Pv7#21.2	200	Pb7#21.2	estable													HP	cambia base	200/240	0	HP	cambia base	200/240	0	HP	cambia base	200/240	0
+HPQ	050.002.065.001	Hr2#27.1	430c	Ha2#25.1	estable	Pr2#19.1	431	Pa2#18.1	estable													HP	cambia base	430c/431	0	HP	cambia base	430c/431	0	HP	cambia base	430c/431	0
+HPQ	050.003.003.027	Hr3#31.1	093	Ha3#31.1	estable					Qr3#19.1	093	Qa3#19.1	estable									HQ	igual sin letra	093	0	HQ	igual sin letra	093	0	HQ	igual sin letra	093	0
+HPQ	050.022.050.022	Hv5#40.1	200	Hb5#40.1	estable	Pv7#23.1	200	Pb7#23.1	estable													HP	igual sin letra	200	0	HP	igual sin letra	200	0	HP	igual sin letra	200	0
+HPQ	050.711.001.006	Hr4#33.1	606	Ha4#33.1	estable					Qr4#12.1	606	Qa4#11.1	estable									HQ	igual sin letra	606	0	HQ	igual sin letra	606	0	HQ	igual sin letra	606	0
+HPQ	050.755.063.013	Hr4#38.1	001	Ha4#38.1	estable	Pr4#25.1	001	Pa4#19.1	estable	Qr4#16.1	001	Qa4#15.1	estable									HPQ	igual sin letra	001	0	HPQ	igual sin letra	001	0	HPQ	igual sin letra	001	0
+HPQ	052.002.002.010	Hv6#24.2	010	Hb6#25.2	estable	Pv8#4.2	010	Pb8#4.2	estable													HP	igual sin letra	010	0	HP	igual sin letra	010	0	HP	igual sin letra	010	0
+HPQ	052.002.010.450	Hv3#13.2	010	Hb3#13.2	estable	Pv5#18.2	010	Pb5#18.2	estable													HP	igual sin letra	010	0	HP	igual sin letra	010	0	HP	igual sin letra	010	0
+HPQ	052.022.001.004	Hr8#8.2	243	Ha8#8.2	estable	Pr7#27.2	243	Pa7#27.2	estable													HP	igual sin letra	243	0	HP	igual sin letra	243	0	HP	igual sin letra	243	0
+HPQ	052.022.005.099	Hr7#36.2	343	Ha7#37.2	estable	Pr7#6.2	343	Pa7#7.1	otra agrupacion													HP	igual sin letra	343	0	HP	igual sin letra	343	0	H	fuera	343	0
+HPQ	052.200.200.001	Hr5#8.2	081	Ha5#8.2	estable	Pr4#58.1	081	Pa4#50.2	otra agrupacion													HP	igual sin letra	081	0	HP	igual sin letra	081	0	H	fuera	081	0
+HPQ	052.600.004.123	Hr2#3.1	123	Ha2#3.1	estable	Pr1#45.1	123	Pa1#46.1	otra agrupacion													HP	igual sin letra	123	0	HP	igual sin letra	123	0	H	fuera	123	0
+HPQ	052.675.064.004	Hv6#34.1	004	Hb6#35.1	estable	Pv8#12.1	004	Pb8#12.1	estable													HP	igual sin letra	004	0	HP	igual sin letra	004	0	HP	igual sin letra	004	0
+HPQ	053.004.290.007	Hr10#34.2	600	Ha10#34.2	estable	Pr10#4.2	600a	Pa10#4.2	estable													HP	alternan letras	600/600a	0	HP	alternan letras	600/600a	0	HP	alternan letras	600/600a	0
+HPQ	060.003.003.254	Hr3#35.1	093	Ha3#35.1	estable					Qr3#23.1	093	Qa3#23.1	estable									HQ	igual sin letra	093	0	HQ	igual sin letra	093	0	HQ	igual sin letra	093	0
+HPQ	060.055.060.001	Hr5#2.1	588a	Ha5#2.1	estable	Pr4#50.1	588	Pa4#43.1	estable													HP	alternan letras	588/588a	0	HP	alternan letras	588/588a	0	HP	alternan letras	588/588a	0
+HPQ	060.069.200.200	Hr5#6.1	162	Ha5#6.1	estable	Pr4#55.1	162	Pa4#48.1	estable													HP	igual sin letra	162	0	HP	igual sin letra	162	0	HP	igual sin letra	162	0
+HPQ	060.235.120.005	Hv9#14.1	120	Hb9#14.1	estable	Pv10#26.1	120	Pb10#26.1	estable													HP	igual sin letra	120	0	HP	igual sin letra	120	0	HP	igual sin letra	120	0
+HPQ	060.301.040.003					Pv3#13.1	060a	Pb3#13.1	estable	Qv3#47.1	060a	Qb3#45.1	estable									PQ	igual con letra	060a	0	PQ	igual con letra	060a	0	PQ	igual con letra	060a	0
+HPQ	060.450.030.290	Hv6#44.1	209c	Hb6#45.1	estable	Pv8#24.1	209V	Pb8#24.1	estable													HP	alternan letras	209V/209c	0	HP	alternan letras	209V/209c	0	HP	alternan letras	209V/209c	0
+HPQ	061.386.091.091	Hr10#4.1	070	Ha10#4.1	estable	Pr9#17.1	206s	Pa9#16.1	estable													HP	cambia base	070/206s	0	HP	cambia base	070/206s	0	HP	cambia base	070/206s	0
+HPQ	061.739.140.316	Hv2#24.1	040		sin cotejo					Qv5#7.1	040	Qb5#6.1	estable									HQ	igual sin letra	040	0	Q	fuera	040	0	Q	fuera	040	0
+HPQ	062.001.070.060	Hr3#1.3	003a	Ha3#1.3	estable	Pr2#56.3	003a	Pa2#55.3	estable	Qr2#30.3	003a	Qa2#30.3	estable									HPQ	igual con letra	003a	0	HPQ	igual con letra	003a	0	HPQ	igual con letra	003a	0
+HPQ	062.006.020.064					Pr3#17.1	001t	Pa3#17.1	estable	Qr3#11.1	001	Qa3#11.1	estable									PQ	alternan letras	001/001t	0	PQ	alternan letras	001/001t	0	PQ	alternan letras	001/001t	0
+HPQ	062.200.061.739					Pv4#34.2	700h	Pb4#32.2	estable	Qv5#5.2	700	Qb5#4.2	estable									PQ	alternan letras	700/700h	0	PQ	alternan letras	700/700h	0	PQ	alternan letras	700/700h	0
+HPQ	063.346.001.052	Hv3#35.1	215s	Hb3#33.2	otra agrupacion					Qv6#31.1	305a	Qb6#28.1	estable									HQ	cambia base	215s/305a	0	HQ	cambia base	215s/305a	0	Q	fuera	305a	0
+HPQ	064.004.209.081	Hv2#29.2	064a		sin cotejo	Pv4#41.2	064	Pb4#39.2	estable	Qv5#12.2	064a	Qb5#11.2	estable									HPQ	alternan letras	064/064a	0	PQ	alternan letras	064/064a	0	PQ	alternan letras	064/064a	0
+HPQ	064.044.049.004	Hr5#12.1	004	Ha5#12.1	estable	Pr4#62.1	004		sin cotejo													HP	igual sin letra	004	0	H	fuera	004	0	H	fuera	004	0
+HPQ	064.087.214.002	Hr6#57.1	430y	Ha6#56.1	estable					Qr6#25.1	430y	Qa6#25.1	estable									HQ	igual con letra	430y	0	HQ	igual con letra	430y	0	HQ	igual con letra	430y	0
+HPQ	064.202.004.600					Pr3#19.2	003a	Pa3#19.2	estable	Qr3#13.2	003a	Qa3#13.2	estable									PQ	igual con letra	003a	0	PQ	igual con letra	003a	0	PQ	igual con letra	003a	0
+HPQ	065.001.065.001	Hr2#30.1	631b	Ha2#28.1	estable	Pr2#22.1	431	Pa2#21.1	estable													HP	cambia base	431/631b	0	HP	cambia base	431/631b	0	HP	cambia base	431/631b	0
+HPQ	065.003.004.022	Hr3#16.1	200	Ha3#16.1	estable	Pr3#9.1	200	Pa3#9.1	estable													HP	igual sin letra	200	0	HP	igual sin letra	200	0	HP	igual sin letra	200	0
+HPQ	065.010.700.009	Hr4#51.1	042	Ha4#51.1	cambia base					Qr4#29.1	048	Qa4#28.1	estable									HQ	cambia base	042/048	1	Q	fuera	048	0	Q	fuera	048	0
+HPQ	065.306.200.276	Hr6#38.1	431d	Ha6#37.1	estable					Qr6#7.1	431d	Qa6#7.1	estable									HQ	igual con letra	431d	0	HQ	igual con letra	431d	0	HQ	igual con letra	431d	0
+HPQ	066.004.006.004	Hr2#9.1	066b	Ha2#9.1	estable	Pr2#3.1	074c	Pa2#2.1	otra agrupacion													HP	cambia base	066b/074c	0	HP	cambia base	066b/074c	0	H	fuera	066b	0
+HPQ	066.006.015.022					Pr5#32.1	554	Pa5#31.1	estable	Qr5#39.1	554b	Qa5#41.1	estable									PQ	alternan letras	554/554b	0	PQ	alternan letras	554/554b	0	PQ	alternan letras	554/554b	0
+HPQ	066.009.006.554					Pr5#31.1	066	Pa5#30.1	estable	Qr5#38.1	066y	Qa5#40.1	estable									PQ	alternan letras	066/066y	0	PQ	alternan letras	066/066y	0	PQ	alternan letras	066/066y	0
+HPQ	066.048.001.066	Hr5#42.1	066a	Ha5#42.1	estable					Qr5#32.1	066y	Qa5#34.1	estable									HQ	alternan letras	066a/066y	0	HQ	alternan letras	066a/066y	0	HQ	alternan letras	066a/066y	0
+HPQ	067.010.010.107	Hv2#46.1	067		sin cotejo	Pv5#3.1	067c	Pb5#3.1	estable													HP	alternan letras	067/067c	0	P	fuera	067c	0	P	fuera	067c	0
+HPQ	067.010.067.010	Hv2#44.1	260		sin cotejo					Qv5#27.1	260	Qb5#26.1	estable									HQ	igual sin letra	260	0	Q	fuera	260	0	Q	fuera	260	0
+HPQ	069.162.200.200	Hr5#7.1	200	Ha5#7.1	estable	Pr4#56.1	200	Pa4#49.1	estable	Qr4#40.1	200i	Qa4#39.1	estable									HPQ	alternan letras	200/200i	0	HPQ	alternan letras	200/200i	0	HPQ	alternan letras	200/200i	0
+HPQ	069.344.062.044	Hv3#20.1	048f	Hb3#20.1	estable	Pv5#26.1	049		sin cotejo	Qv6#11.1	048f	Qb6#8.1	estable									HPQ	cambia base	048f/049	0	HQ	igual con letra	048f	0	HQ	igual con letra	048f	0
+HPQ	070.057.600.200	Hr4#47.1	040	Ha4#47.1	estable	Pr4#34.1	040a	Pa4#28.1	estable													HP	alternan letras	040/040a	0	HP	alternan letras	040/040a	0	HP	alternan letras	040/040a	0
+HPQ	070.061.061.386	Hr10#2.2	001	Ha10#2.2	estable	Pr9#15.2	001	Pa9#14.2	estable													HP	igual sin letra	001	0	HP	igual sin letra	001	0	HP	igual sin letra	001	0
+HPQ	074.209.280.003	Hv7#40.1	537	Hb7#40.1	estable	Pv9#10.1	534	Pb9#10.1	estable													HP	cambia base	534/537	0	HP	cambia base	534/537	0	HP	cambia base	534/537	0
+HPQ	077.001.300.052	Hr2#49.1	301	Ha2#46.1	estable					Qr2#19.1	305		sin cotejo									HQ	cambia base	301/305	0	H	fuera	301	0	H	fuera	301	0
+HPQ	077.570.045.280	Hv7#5.1	055b	Hb7#5.1	estable	Pv8#40.1	055	Pb8#40.1	estable													HP	alternan letras	055/055b	0	HP	alternan letras	055/055b	0	HP	alternan letras	055/055b	0
+HPQ	078.010.700.061	Hv6#19.2	001	Hb6#20.2	estable	Pv7#64.2	001		sin cotejo													HP	igual sin letra	001	0	H	fuera	001	0	H	fuera	001	0
+HPQ	078.078.001.700	Hv6#19.1	010y	Hb6#20.1	estable	Pv7#64.1	010y	Pb7#61.1	estable													HP	igual con letra	010y	0	HP	igual con letra	010y	0	HP	igual con letra	010y	0
+HPQ	079.001.002.010	Hv8#2.2	600	Hb8#2.2	estable	Pv9#23.2	600a	Pb9#24.2	estable													HP	alternan letras	600/600a	0	HP	alternan letras	600/600a	0	HP	alternan letras	600/600a	0
+HPQ	081.050.052.240	Hv2#33.1	710x		sin cotejo	Pv4#45.1	450	Pb4#43.1	estable													HP	cambia base	450/710x	0	P	fuera	450	0	P	fuera	450	0
+HPQ	081.200.004.064	Hr5#9.2	001	Ha5#9.2	estable	Pr4#59.2	001		sin cotejo													HP	igual sin letra	001	0	H	fuera	001	0	H	fuera	001	0
+HPQ	081.420.002.010	Hv3#12.2	052	Hb3#12.2	estable	Pv5#17.2	052	Pb5#17.2	estable													HP	igual sin letra	052	0	HP	igual sin letra	052	0	HP	igual sin letra	052	0
+HPQ	086.003.003.093	Hr3#34.1	060	Ha3#34.1	estable					Qr3#22.1	060a	Qa3#22.1	estable									HQ	alternan letras	060/060a	0	HQ	alternan letras	060/060a	0	HQ	alternan letras	060/060a	0
+HPQ	087.062.700.061	Hv2#22.1	205		sin cotejo					Qv5#5.1	200	Qb5#4.1	estable									HQ	cambia base	200/205	0	Q	fuera	200	0	Q	fuera	200	0
+HPQ	087.430.002.203	Hr6#58.1	214s	Ha6#57.1	estable					Qr6#26.1	214	Qa6#26.1	estable									HQ	alternan letras	214/214s	0	HQ	alternan letras	214/214s	0	HQ	alternan letras	214/214s	0
+HPQ	091.005.062.144	Hr11#30.1	005j	Ha11#29.1	estable					Qv2#33.1	005j	Qb2#32.1	otra agrupacion									HQ	igual con letra	005j	0	HQ	igual con letra	005j	0	H	fuera	005j	0
+HPQ	093.003.003.086	Hr3#32.1	027	Ha3#32.1	estable					Qr3#20.1	027	Qa3#20.1	estable									HQ	igual sin letra	027	0	HQ	igual sin letra	027	0	HQ	igual sin letra	027	0
+HPQ	093.003.003.093	Hr3#36.1	254c	Ha3#36.1	estable					Qr3#24.1	254e	Qa3#24.1	estable									HQ	alternan letras	254c/254e	0	HQ	alternan letras	254c/254e	0	HQ	alternan letras	254c/254e	0
+HPQ	099.010.050.001	Hr10#15.2	001	Ha10#15.2	estable	Pr9#29.2	001	Pa9#27.2	estable													HP	igual sin letra	001	0	HP	igual sin letra	001	0	HP	igual sin letra	001	0
+HPQ	099.011.004.600	Hr7#40.1	007	Ha7#41.1	estable	Pr7#10.1	007	Pa7#11.1	estable													HP	igual sin letra	007	0	HP	igual sin letra	007	0	HP	igual sin letra	007	0
+HPQ	099.721.001.062	Hr2#40.1	022	Ha2#37.1	estable	Pr2#32.1	022	Pa2#31.1	estable													HP	igual sin letra	022	0	HP	igual sin letra	022	0	HP	igual sin letra	022	0
+HPQ	109.050.001.063	Hr4#37.1	755a	Ha4#37.1	estable	Pr4#24.1	755a	Pa4#18.1	estable													HP	igual con letra	755a	0	HP	igual con letra	755a	0	HP	igual con letra	755a	0
+HPQ	120.005.010.070	Hv9#17.1	011	Hb9#17.1	estable	Pv10#29.1	011	Pb10#29.1	estable													HP	igual sin letra	011	0	HP	igual sin letra	011	0	HP	igual sin letra	011	0
+HPQ	120.120.011.010	Hv9#16.1	005j	Hb9#16.1	estable	Pv10#28.1	005j	Pb10#28.1	estable													HP	igual con letra	005j	0	HP	igual con letra	005j	0	HP	igual con letra	005j	0
+HPQ	140.004.206.558	Hr3#13.2	004ay	Ha3#13.2	estable	Pr3#5.2	004	Pa3#5.2	estable													HP	alternan letras	004/004ay	0	HP	alternan letras	004/004ay	0	HP	alternan letras	004/004ay	0
+HPQ	140.316.004.064	Hv2#27.1	301		sin cotejo					Qv5#10.1	301	Qb5#9.1	estable									HQ	igual sin letra	301	0	Q	fuera	301	0	Q	fuera	301	0
+HPQ	144.002.680.005					Pr7#23.1	662	Pa7#23.1	estable	Qr7#39.1	662	Qa7#37.1	estable									PQ	igual sin letra	662	0	PQ	igual sin letra	662	0	PQ	igual sin letra	662	0
+HPQ	144.005.200.200	Hr11#31.2	062	Ha11#30.2	estable	Pv1#10.2	010	Pb1#9.2	estable													HP	cambia base	010/062	0	HP	cambia base	010/062	0	HP	cambia base	010/062	0
+HPQ	144.020.200.006	Hv7#22.2	003a	Hb7#22.2	estable	Pv8#58.2	003a	Pb8#58.2	estable													HP	igual con letra	003a	0	HP	igual con letra	003a	0	HP	igual con letra	003a	0
+HPQ	144.591.700.081	Hv4#17.1	048bf	Hb4#16.1	estable					Qv7#7.1	117afx	Qb7#8.1	estable									HQ	cambia base	048bf/117afx	0	HQ	cambia base	048bf/117afx	0	HQ	cambia base	048bf/117afx	0
+HPQ	162.200.200.052	Hr5#7.2	200	Ha5#7.2	estable	Pr4#56.2	200	Pa4#49.2	estable	Qr4#40.2	200i	Qa4#39.2	estable									HPQ	alternan letras	200/200i	0	HPQ	alternan letras	200/200i	0	HPQ	alternan letras	200/200i	0
+HPQ	200.001.064.044	Hr5#10.1	004	Ha5#10.1	estable	Pr4#60.1	004		sin cotejo													HP	igual sin letra	004	0	H	fuera	004	0	H	fuera	004	0
+HPQ	200.005.005.002	Hr5#24.1	021h		sin cotejo	Pr5#5.1	002a	Pa5#5.1	estable	Qr5#13.1	021		sin cotejo									HPQ	cambia base	002a/021/021h	0	P	fuera	002a	0	P	fuera	002a	0
+HPQ	200.015.008.451	Hr6#4.1	022cf	Ha6#4.1	estable	Pr5#50.1	022cf	Pa5#49.1	estable													HP	igual con letra	022cf	0	HP	igual con letra	022cf	0	HP	igual con letra	022cf	0
+HPQ	200.048.755.003	Hr1#25.1	254	Ha1#24.1	estable	Pr1#24.1	256a	Pa1#24.1	estable	Qr1#7.1	254j		sin cotejo									HPQ	cambia base	254/254j/256a	0	HP	cambia base	254/256a	0	HP	cambia base	254/256a	0
+HPQ	200.052.081.200	Hr5#8.1	200	Ha5#8.1	estable	Pr4#57.1	200	Pa4#50.1	otra agrupacion													HP	igual sin letra	200	0	HP	igual sin letra	200	0	H	fuera	200	0
+HPQ	200.060.120.120	Hv9#13.1	235y	Hb9#13.1	estable	Pv10#25.1	235sy	Pb10#25.1	estable													HP	alternan letras	235sy/235y	0	HP	alternan letras	235sy/235y	0	HP	alternan letras	235sy/235y	0
+HPQ	200.070.040.600	Hr4#46.1	057b	Ha4#46.1	estable	Pr4#33.1	057a	Pa4#27.1	estable													HP	alternan letras	057a/057b	0	HP	alternan letras	057a/057b	0	HP	alternan letras	057a/057b	0
+HPQ	200.081.001.004	Hr5#9.1	200	Ha5#9.1	estable	Pr4#59.1	200	Pa4#51.1	otra agrupacion													HP	igual sin letra	200	0	HP	igual sin letra	200	0	H	fuera	200	0
+HPQ	200.200.052.200	Hr5#7.3	200	Ha5#7.3	estable	Pr4#56.3	200	Pa4#49.3	estable	Qr4#40.3	200j	Qa4#39.3	estable									HPQ	alternan letras	200/200j	0	HPQ	alternan letras	200/200j	0	HPQ	alternan letras	200/200j	0
+HPQ	200.200.200.081	Hr5#7.4	052x	Ha5#7.4	estable	Pr4#56.4	052x	Pa4#49.4	otra agrupacion													HP	igual con letra	052x	0	HP	igual con letra	052x	0	H	fuera	052x	0
+HPQ	200.200.755.090	Hr11#34.1	076	Ha11#33.1	estable					Qv2#38.1	710b	Qb2#36.1	estable									HQ	cambia base	076/710b	0	HQ	cambia base	076/710b	0	HQ	cambia base	076/710b	0
+HPQ	200.381.306.003	Hr7#30.2	072	Ha7#31.2	estable					Qr7#15.1	071e	Qa7#13.2	otra agrupacion									HQ	cambia base	071e/072	0	HQ	cambia base	071e/072	0	H	fuera	072	0
+HPQ	200.451.034.700	Hv4#27.1	084a	Hb4#26.1	estable	Pv6#27.1	056a	Pb6#26.1	estable													HP	cambia base	056a/084a	0	HP	cambia base	056a/084a	0	HP	cambia base	056a/084a	0
+HPQ	200.700.739.040					Pv4#34.3	061h	Pb4#32.3	estable	Qv5#5.3	061	Qb5#4.3	estable									PQ	alternan letras	061/061h	0	PQ	alternan letras	061/061h	0	PQ	alternan letras	061/061h	0
+HPQ	200.736.385.600	Hv5#3.1	204	Hb5#3.1	estable	Pv6#55.1	206	Pb6#54.1	estable													HP	cambia base	204/206	0	HP	cambia base	204/206	0	HP	cambia base	204/206	0
+HPQ	204.755.755.381	Hv4#32.1	381fy	Hb4#31.1	estable	Pv6#32.1	381	Pb6#31.1	estable													HP	alternan letras	381/381fy	0	HP	alternan letras	381/381fy	0	HP	alternan letras	381/381fy	0
+HPQ	206.430.027.700					Pv3#29.1	600	Pb3#29.1	estable	Qv4#14.1	600	Qb4#14.1	estable									PQ	igual sin letra	600	0	PQ	igual sin letra	600	0	PQ	igual sin letra	600	0
+HPQ	206.558.003.200	Hr3#15.1	065	Ha3#15.1	estable	Pr3#8.1	065	Pa3#8.1	estable													HP	igual sin letra	065	0	HP	igual sin letra	065	0	HP	igual sin letra	065	0
+HPQ	208.200.021.005	Hr5#23.2	005j		sin cotejo					Qr5#12.2	005		sin cotejo									HQ	alternan letras	005/005j	0		fuera		0		fuera		0
+HPQ	214.001.755.006	Hr9#39.1	400y	Ha9#40.1	estable	Pr9#11.1	405y	Pa9#10.1	estable													HP	cambia base	400y/405y	0	HP	cambia base	400y/405y	0	HP	cambia base	400y/405y	0
+HPQ	214.002.027.090	Hr6#60.1	203s	Ha6#59.1	estable	Pr6#27.1	203	Pa6#27.1	estable	Qr6#28.1	203	Qa6#28.1	estable									HPQ	alternan letras	203/203s	0	HPQ	alternan letras	203/203s	0	HPQ	alternan letras	203/203s	0
+HPQ	220.009.009.440	Hr5#28.1	220	Ha5#28.1	estable	Pr5#10.1	220	Pa5#10.1	estable	Qr5#17.1	220a	Qa5#18.1	estable									HPQ	alternan letras	220/220a	0	HPQ	alternan letras	220/220a	0	HPQ	alternan letras	220/220a	0
+HPQ	220.009.440.440	Hr5#29.1	440	Ha5#29.1	estable	Pr5#11.1	440	Pa5#11.1	estable	Qr5#18.1	440	Qa5#19.1	estable									HPQ	igual sin letra	440	0	HPQ	igual sin letra	440	0	HPQ	igual sin letra	440	0
+HPQ	235.120.005.011	Hv9#15.1	120y	Hb9#15.1	estable	Pv10#27.1	120y	Pb10#27.1	estable													HP	igual con letra	120y	0	HP	igual con letra	120y	0	HP	igual con letra	120y	0
+HPQ	246.009.009.244	Hr1#44.1	244	Ha1#42.1	estable	Pr1#35.1	244	Pa1#35.1	otra agrupacion													HP	igual sin letra	244	0	HP	igual sin letra	244	0	H	fuera	244	0
+HPQ	246.050.606.001	Hr4#32.2	711	Ha4#32.2	estable					Qr4#11.2	711	Qa4#10.2	estable									HQ	igual sin letra	711	0	HQ	igual sin letra	711	0	HQ	igual sin letra	711	0
+HPQ	254.301.301.200	Hv3#30.1	015	Hb3#29.1	estable	Pv5#34.1	015a	Pb5#33.1	estable													HP	alternan letras	015/015a	0	HP	alternan letras	015/015a	0	HP	alternan letras	015/015a	0
+HPQ	260.008.003.069	Hr4#54.1	304	Ha4#54.1	estable					Qr4#32.1	306as	Qa4#31.1	estable									HQ	cambia base	304/306as	0	HQ	cambia base	304/306as	0	HQ	cambia base	304/306as	0
+HPQ	260.067.067.010	Hv2#45.2	010		sin cotejo					Qv5#28.2	010	Qb5#27.2	estable									HQ	igual sin letra	010	0	Q	fuera	010	0	Q	fuera	010	0
+HPQ	270.067.004.064	Hr6#54.1	470b	Ha6#53.1	estable					Qr6#22.2	057c	Qa6#22.2	cambia base									HQ	cambia base	057c/470b	1	H	fuera	470b	0	H	fuera	470b	0
+HPQ	280.003.010.001	Hv7#42.1	254	Hb7#42.1	estable	Pv9#11.2	254j	Pb9#12.1	otra agrupacion													HP	alternan letras	254/254j	0	HP	alternan letras	254/254j	0	H	fuera	254	0
+HPQ	281.001.003.011					Pr8#4.3	095j	Pa8#3.3	estable	Qr8#9.2	095j	Qa8#9.2	estable									PQ	igual con letra	095j	0	PQ	igual con letra	095j	0	PQ	igual con letra	095j	0
+HPQ	300.005.004.002	Hr8#43.1	591j	Ha8#41.1	estable	Pr8#9.1	009	Pa8#8.1	estable													HP	cambia base	009/591j	0	HP	cambia base	009/591j	0	HP	cambia base	009/591j	0
+HPQ	301.004.004.064	Hv2#28.2	064a		sin cotejo	Pv4#40.2	064	Pb4#38.2	estable	Qv5#11.2	064a	Qb5#10.2	estable									HPQ	alternan letras	064/064a	0	PQ	alternan letras	064/064a	0	PQ	alternan letras	064/064a	0
+HPQ	301.015.200.001	Hv3#31.1	301s	Hb3#30.1	estable	Pv5#35.1	301	Pb5#34.1	estable													HP	alternan letras	301/301s	0	HP	alternan letras	301/301s	0	HP	alternan letras	301/301s	0
+HPQ	301.060.003.025					Pv3#14.1	040a	Pb3#14.1	estable	Qv3#48.1	040c	Qb3#46.1	estable									PQ	alternan letras	040a/040c	0	PQ	alternan letras	040a/040c	0	PQ	alternan letras	040a/040c	0
+HPQ	306.003.004.280	Hr1#21.1	084a	Ha1#20.1	estable	Pr1#20.1	056	Pa1#20.1	estable													HP	cambia base	056/084a	0	HP	cambia base	056/084a	0	HP	cambia base	056/084a	0
+HPQ	306.003.009.005	Hr1#30.1	001a	Ha1#28.1	otra agrupacion	Pr1#28.1	001	Pa1#28.1	estable													HP	alternan letras	001/001a	0	HP	alternan letras	001/001a	0	P	fuera	001	0
+HPQ	306.003.027.095	Hr7#32.1	028	Ha7#33.1	estable	Pr7#2.1	028	Pa7#2.1	estable	Qr7#17.1	028x	Qa7#15.1	estable									HPQ	alternan letras	028/028x	0	HPQ	alternan letras	028/028x	0	HPQ	alternan letras	028/028x	0
+HPQ	306.431.276.011	Hr6#39.1	200a	Ha6#38.1	estable					Qr6#8.1	200	Qa6#8.1	estable									HQ	alternan letras	200/200a	0	HQ	alternan letras	200/200a	0	HQ	alternan letras	200/200a	0
+HPQ	316.301.064.004	Hv2#28.1	004		sin cotejo					Qv5#11.1	004	Qb5#10.1	estable									HQ	igual sin letra	004	0	Q	fuera	004	0	Q	fuera	004	0
+HPQ	343.005.011.007	Hr7#38.1	099	Ha7#39.1	estable	Pr7#8.1	099	Pa7#9.1	estable													HP	igual sin letra	099	0	HP	igual sin letra	099	0	HP	igual sin letra	099	0
+HPQ	344.048.044.451	Hv3#20.2	062	Hb3#20.2	estable					Qv6#11.2	062	Qb6#8.2	estable									HQ	igual sin letra	062	0	HQ	igual sin letra	062	0	HQ	igual sin letra	062	0
+HPQ	360.050.244.711	Hv7#29.1	360	Hb7#29.1	estable	Pv8#65.1	360		sin cotejo													HP	igual sin letra	360	0	H	fuera	360	0	H	fuera	360	0
+HPQ	366.076.200.091	Hr7#12.1	200	Ha7#11.1	estable	Pr6#43.1	200	Pa6#42.1	estable													HP	igual sin letra	200	0	HP	igual sin letra	200	0	HP	igual sin letra	200	0
+HPQ	381.072.052.551	Hr3#46.1	450	Ha3#46.1	estable					Qr3#34.1	450	Qa3#34.1	estable									HQ	igual sin letra	450	0	HQ	igual sin letra	450	0	HQ	igual sin letra	450	0
+HPQ	381.300.027.003	Hr6#48.1	300	Ha6#47.1	estable	Pr6#15.1	330a	Pa6#15.1	estable													HP	cambia base	300/330a	0	HP	cambia base	300/330a	0	HP	cambia base	300/330a	0
+HPQ	382.002.202.202	Hr2#21.1	070	Ha2#20.1	estable	Pr2#14.1	070	Pa2#13.1	estable													HP	igual sin letra	070	0	HP	igual sin letra	070	0	HP	igual sin letra	070	0
+HPQ	382.048.007.600	Hr12#10.1	684b	Ha12#12.1	estable	Pv2#3.1	684d	Pb2#3.1	otra agrupacion													HP	alternan letras	684b/684d	0	HP	alternan letras	684b/684d	0	H	fuera	684b	0
+HPQ	382.382.070.202	Hr2#20.1	002Vaxy	Ha2#19.1	estable	Pr2#13.1	002Vaxy	Pa2#12.1	estable													HP	igual con letra	002Vaxy	0	HP	igual con letra	002Vaxy	0	HP	igual con letra	002Vaxy	0
+HPQ	420.052.010.010	Hv3#13.1	002	Hb3#13.1	estable	Pv5#18.1	002	Pb5#18.1	estable													HP	igual sin letra	002	0	HP	igual sin letra	002	0	HP	igual sin letra	002	0
+HPQ	430.002.002.010	Hv4#41.2	010	Hb4#40.2	estable					Qv7#31.2	010	Qb7#32.2	estable									HQ	igual sin letra	010	0	HQ	igual sin letra	010	0	HQ	igual sin letra	010	0
+HPQ	430.214.203.027	Hr6#59.1	002	Ha6#58.1	estable	Pr6#26.1	002	Pa6#26.1	estable	Qr6#27.1	002	Qa6#27.1	estable									HPQ	igual sin letra	002	0	HPQ	igual sin letra	002	0	HPQ	igual sin letra	002	0
+HPQ	430.600.700.011					Pv3#30.1	027	Pb3#30.1	estable	Qv4#15.1	027	Qb4#15.1	estable									PQ	igual sin letra	027	0	PQ	igual sin letra	027	0	PQ	igual sin letra	027	0
+HPQ	431.200.011.385	Hr6#40.1	276	Ha6#39.1	estable					Qr6#9.1	276	Qa6#9.1	estable									HQ	igual sin letra	276	0	HQ	igual sin letra	276	0	HQ	igual sin letra	276	0
+HPQ	440.280.040.050	Hr7#6.1	002	Ha7#6.1	estable					Qr6#37.1	002a	Qa6#37.1	estable									HQ	alternan letras	002/002a	0	HQ	alternan letras	002/002a	0	HQ	alternan letras	002/002a	0
+HPQ	450.600.074.209	Hv7#37.1	461b	Hb7#37.1	estable	Pv9#7.1	669	Pb9#7.1	estable													HP	cambia base	461b/669	0	HP	cambia base	461b/669	0	HP	cambia base	461b/669	0
+HPQ	455.064.091.044	Hr11#17.1	002a	Ha11#17.1	estable					Qv2#21.1	021e	Qb2#21.1	estable									HQ	cambia base	002a/021e	0	HQ	cambia base	002a/021e	0	HQ	cambia base	002a/021e	0
+HPQ	500.440.002.040	Hr7#5.1	280	Ha7#5.1	estable	Pr6#35.1	290	Pa6#35.1	estable	Qr6#36.1	280	Qa6#36.1	estable									HPQ	cambia base	280/290	1	HPQ	cambia base	280/290	1	HPQ	cambia base	280/290	1
+HPQ	522.254.015.301	Hv3#29.1	301	Hb3#28.1	estable	Pv5#33.1	301	Pb5#32.1	estable													HP	igual sin letra	301	0	HP	igual sin letra	301	0	HP	igual sin letra	301	0
+HPQ	530.040.571.202	Hr7#21.2	522	Ha7#21.2	estable					Qr7#5.2	522	Qa7#4.2	estable									HQ	igual sin letra	522	0	HQ	igual sin letra	522	0	HQ	igual sin letra	522	0
+HPQ	551.003.003.385	Hr3#48.1	600	Ha3#48.1	estable					Qr3#36.1	600	Qa3#36.1	estable									HQ	igual sin letra	600	0	HQ	igual sin letra	600	0	HQ	igual sin letra	600	0
+HPQ	551.200.022.008	Hr6#3.1	015	Ha6#3.1	estable					Qr5#52.1	015	Qa5#54.1	estable									HQ	igual sin letra	015	0	HQ	igual sin letra	015	0	HQ	igual sin letra	015	0
+HPQ	558.065.200.004	Hr3#15.2	003a	Ha3#15.2	estable	Pr3#8.2	003a	Pa3#8.2	estable	Qr3#2.2	003a	Qa3#2.2	estable									HPQ	igual con letra	003a	0	HPQ	igual con letra	003a	0	HPQ	igual con letra	003a	0
+HPQ	600.003.003.670	Hr3#49.1	385	Ha3#49.1	estable					Qr3#37.1	385	Qa3#37.1	estable									HQ	igual sin letra	385	0	HQ	igual sin letra	385	0	HQ	igual sin letra	385	0
+HPQ	600.003.381.072	Hr3#43.1	430c	Ha3#43.1	estable					Qr3#31.1	630c	Qa3#31.1	estable									HQ	cambia base	430c/630c	0	HQ	cambia base	430c/630c	0	HQ	cambia base	430c/630c	0
+HPQ	600.004.042.003	Hr3#29.1	006		sin cotejo	Pr3#22.1	061y		sin cotejo	Qr3#17.1	006		sin cotejo									HPQ	cambia base	006/061y	0		fuera		0		fuera		0
+HPQ	600.027.011.078	Hv1#25.1	700	Hb1#23.1	estable	Pv3#31.1	700c	Pb3#31.1	estable													HP	alternan letras	700/700c	0	HP	alternan letras	700/700c	0	HP	alternan letras	700/700c	0
+HPQ	600.121.600.600	Hr4#28.1	614	Ha4#28.1	estable					Qr4#5.1	600a	Qa4#5.1	cambia base									HQ	cambia base	600a/614	1	H	fuera	614	0	H	fuera	614	0
+HPQ	600.200.600.200					Pr4#36.2	070a	Pa4#30.2	estable	Qv6#27.2	001	Qb6#24.2	estable									PQ	cambia base	001/070a	0	PQ	cambia base	001/070a	0	PQ	cambia base	001/070a	0
+HPQ	600.326.009.308	Hr12#14.1	305	Ha12#16.1	estable	Pv2#7.1	300	Pb2#6.1	estable													HP	cambia base	300/305	0	HP	cambia base	300/305	0	HP	cambia base	300/305	0
+HPQ	600.600.020.246	Hr4#30.2	711	Ha4#30.2	estable					Qr4#8.1	710t	Qa4#7.2	otra agrupacion									HQ	cambia base	710t/711	0	HQ	cambia base	710t/711	0	H	fuera	711	0
+HPQ	600.600.710.020					Pr4#14.1	400b		sin cotejo	Qr4#7.1	600		sin cotejo									PQ	cambia base	400b/600	0		fuera		0		fuera		0
+HPQ	606.001.001.006	Hr4#34.2	006	Ha4#34.2	estable	Pr4#21.2	006	Pa4#15.2	estable													HP	igual sin letra	006	0	HP	igual sin letra	006	0	HP	igual sin letra	006	0
+HPQ	631.208.005.021	Hr5#23.1	200		sin cotejo					Qr5#12.1	200		sin cotejo									HQ	igual sin letra	200	0		fuera		0		fuera		0
+HPQ	662.680.010.005					Pr7#25.1	005k	Pa7#25.1	estable	Qr7#41.1	005j	Qa7#39.1	estable									PQ	alternan letras	005j/005k	0	PQ	alternan letras	005j/005k	0	PQ	alternan letras	005j/005k	0
+HPQ	670.081.069.344	Hv3#19.1	773b	Hb3#19.1	estable					Qv6#9.1	083	Qb6#6.1	estable									HQ	cambia base	083/773b	0	HQ	cambia base	083/773b	0	HQ	cambia base	083/773b	0
+HPQ	675.004.004.064	Hv6#34.2	064a	Hb6#35.2	estable	Pv8#12.2	064a	Pb8#12.2	estable													HP	igual con letra	064a	0	HP	igual con letra	064a	0	HP	igual con letra	064a	0
+HPQ	680.005.005.052					Pr7#25.2	010	Pa7#25.2	estable	Qr7#41.2	010	Qa7#39.2	estable									PQ	igual sin letra	010	0	PQ	igual sin letra	010	0	PQ	igual sin letra	010	0
+HPQ	700.010.022.052	Hv6#22.1	008	Hb6#23.1	estable	Pv8#2.1	081a	Pb8#2.1	estable													HP	cambia base	008/081a	0	HP	cambia base	008/081a	0	HP	cambia base	008/081a	0
+HPQ	700.011.308.034					Pv3#33.1	078y	Pb3#33.1	estable	Qv4#33.1	044a		sin cotejo									PQ	cambia base	044a/078y	0	P	fuera	078y	0	P	fuera	078y	0
+HPQ	700.061.040.140	Hv2#23.1	739		sin cotejo	Pv4#35.1	739	Pb4#33.1	estable	Qv5#6.1	739d	Qb5#5.1	estable									HPQ	alternan letras	739/739d	0	PQ	alternan letras	739/739d	0	PQ	alternan letras	739/739d	0
+HPQ	700.081.031.571	Hv4#20.1	589	Hb4#19.1	estable					Qv7#10.1	589	Qb7#11.1	estable									HQ	igual sin letra	589	0	HQ	igual sin letra	589	0	HQ	igual sin letra	589	0
+HPQ	700.200.057.040	Hr4#45.2	070a	Ha4#45.2	estable					Qr4#23.2	070	Qa4#21.2	estable									HQ	alternan letras	070/070a	0	HQ	alternan letras	070/070a	0	HQ	alternan letras	070/070a	0
+HPQ	700.204.381.755	Hv4#31.1	755a	Hb4#30.1	estable	Pv6#31.1	755ay	Pb6#30.1	estable													HP	alternan letras	755a/755ay	0	HP	alternan letras	755a/755ay	0	HP	alternan letras	755a/755ay	0
+HPQ	710.020.001.710					Pr10#30.1	700f	Pa10#30.1	estable	Qv1#26.1	710f	Qb1#26.1	estable									PQ	cambia base	700f/710f	0	PQ	cambia base	700f/710f	0	PQ	cambia base	700f/710f	0
+HPQ	739.040.316.301	Hv2#25.1	140		sin cotejo					Qv5#8.1	140	Qb5#7.1	estable									HQ	igual sin letra	140	0	Q	fuera	140	0	Q	fuera	140	0
+HPQ	739.065.431.200	Hr6#37.2	306s	Ha6#36.2	estable					Qr6#6.2	306s	Qa6#6.2	estable									HQ	igual con letra	306s	0	HQ	igual con letra	306s	0	HQ	igual con letra	306s	0
+HPQ	755.001.013.006	Hr4#38.2	063	Ha4#38.2	estable	Pr4#25.2	063	Pa4#19.2	estable	Qr4#16.2	063	Qa4#15.2	estable									HPQ	igual sin letra	063	0	HPQ	igual sin letra	063	0	HPQ	igual sin letra	063	0
+HPQ	781.140.004.206	Hr3#13.1	004a	Ha3#13.1	estable	Pr3#5.1	004	Pa3#5.1	estable													HP	alternan letras	004/004a	0	HP	alternan letras	004/004a	0	HP	alternan letras	004/004a	0
+GK	001.003.006.010													Gr4#5.1	005	Ga4#5.1	estable	Kr5#2.1	005	Ka5#2.1	estable	GK	igual sin letra	005	0	GK	igual sin letra	005	0	GK	igual sin letra	005	0
+GK	001.003.066.380													Gr6#21.1	005	Ga6#21.1	estable	Kv3#11.1	005	Kb3#11.1	estable	GK	igual sin letra	005	0	GK	igual sin letra	005	0	GK	igual sin letra	005	0
+GK	001.003.522.050													Gr7#5.1	162	Ga7#5.1	estable	Kv4#9.1	162	Kb4#11.1	otra agrupacion	GK	igual sin letra	162	0	GK	igual sin letra	162	0	G	fuera	162	0
+GK	001.003.720.380													Gr3#23.1	059f	Ga3#23.1	estable	Kr4#13.1	059f	Ka4#13.1	estable	GK	igual con letra	059f	0	GK	igual con letra	059f	0	GK	igual con letra	059f	0
+GK	001.003.773.260													Gr7#11.1	091	Ga7#11.1	estable	Kv4#14.1	090	Kb4#17.1	otra agrupacion	GK	cambia base	090/091	0	GK	cambia base	090/091	0	G	fuera	091	0
+GK	001.004.260.001													Gr1#8.2	711	Ga1#8.2	estable	Kr1#6.2	711	Ka1#6.2	estable	GK	igual sin letra	711	0	GK	igual sin letra	711	0	GK	igual sin letra	711	0
+GK	001.380.003.316													Gr4#11.2	001	Ga4#12.2	estable	Kr5#7.2	001	Ka5#10.2	estable	GK	igual sin letra	001	0	GK	igual sin letra	001	0	GK	igual sin letra	001	0
+GK	001.430.380.001													Gr3#5.1	580c	Ga3#5.1	estable	Kr3#21.1	580c		sin cotejo	GK	igual con letra	580c	0	G	fuera	580c	0	G	fuera	580c	0
+GK	002.450.001.003													Gr7#10.1	380	Ga7#10.1	estable	Kv4#13.1	380	Kb4#15.1	otra agrupacion	GK	igual sin letra	380	0	GK	igual sin letra	380	0	G	fuera	380	0
+GK	003.003.215.380													Gr6#27.3	004	Ga6#27.3	estable	Kv4#1.3	004		sin cotejo	GK	igual sin letra	004	0	G	fuera	004	0	G	fuera	004	0
+GK	003.004.380.001													Gr6#28.1	215		sin cotejo	Kv4#2.1	215		sin cotejo	GK	igual sin letra	215	0		fuera		0		fuera		0
+GK	003.005.010.380													Gr4#5.2	006	Ga4#5.2	estable	Kr5#2.2	006	Ka5#2.2	estable	GK	igual sin letra	006	0	GK	igual sin letra	006	0	GK	igual sin letra	006	0
+GK	003.005.380.001													Gr6#22.1	066	Ga6#22.1	estable	Kv3#12.1	066	Kb3#12.1	estable	GK	igual sin letra	066	0	GK	igual sin letra	066	0	GK	igual sin letra	066	0
+GK	003.090.380.001													Gr4#10.1	001	Ga4#11.1	estable	Kr5#6.2	001		sin cotejo	GK	igual sin letra	001	0	G	fuera	001	0	G	fuera	001	0
+GK	003.162.050.002													Gr7#6.1	522f	Ga7#6.1	estable	Kv4#10.1	522	Kb4#12.1	estable	GK	alternan letras	522/522f	0	GK	alternan letras	522/522f	0	GK	alternan letras	522/522f	0
+GK	003.315.001.003													Gr4#8.1	380	Ga4#9.1	estable	Kr5#5.1	380		sin cotejo	GK	igual sin letra	380	0	G	fuera	380	0	G	fuera	380	0
+GK	003.316.001.003													Gr4#13.1	380	Ga4#14.1	estable	Kr5#9.1	380		sin cotejo	GK	igual sin letra	380	0	G	fuera	380	0	G	fuera	380	0
+GK	003.597.001.003													Gr3#22.1	380	Ga3#22.1	estable	Kr4#12.1	380	Ka4#12.1	estable	GK	igual sin letra	380	0	GK	igual sin letra	380	0	GK	igual sin letra	380	0
+GK	004.215.001.003													Gr6#29.1	380		sin cotejo	Kv4#3.1	380	Kb4#5.1	estable	GK	igual sin letra	380	0	K	fuera	380	0	K	fuera	380	0
+GK	004.711.001.004													Gr1#9.1	260	Ga1#9.1	estable	Kr1#7.1	260	Ka1#7.1	estable	GK	igual sin letra	260	0	GK	igual sin letra	260	0	GK	igual sin letra	260	0
+GK	005.006.380.001													Gr4#5.3	010	Ga4#5.3	estable	Kr5#2.3	010	Ka5#2.3	estable	GK	igual sin letra	010	0	GK	igual sin letra	010	0	GK	igual sin letra	010	0
+GK	005.066.001.003													Gr6#23.1	380	Ga6#23.1	estable	Kv3#13.1	380	Kb3#13.1	estable	GK	igual sin letra	380	0	GK	igual sin letra	380	0	GK	igual sin letra	380	0
+GK	006.010.001.003													Gr4#6.1	380	Ga4#6.1	otra agrupacion	Kr5#3.1	380	Ka5#3.1	otra agrupacion	GK	igual sin letra	380	0	GK	igual sin letra	380	0		fuera		0
+GK	006.200.006.222													Gr2#8.1	073	Ga2#8.1	estable	Kr2#18.1	073	Ka2#18.1	estable	GK	igual sin letra	073	0	GK	igual sin letra	073	0	GK	igual sin letra	073	0
+GK	006.206.006.200													Gr2#6.1	073	Ga2#6.1	estable	Kr2#16.1	073	Ka2#16.1	estable	GK	igual sin letra	073	0	GK	igual sin letra	073	0	GK	igual sin letra	073	0
+GK	006.222.006.451													Gr2#10.1	073V	Ga2#10.1	estable	Kr2#20.1	073V	Ka2#20.1	estable	GK	igual con letra	073V	0	GK	igual con letra	073V	0	GK	igual con letra	073V	0
+GK	009.260.004.711													Gr1#7.2	001	Ga1#7.2	estable	Kr1#5.2	001	Ka1#5.2	estable	GK	igual sin letra	001	0	GK	igual sin letra	001	0	GK	igual sin letra	001	0
+GK	010.380.003.315													Gr4#6.2	001	Ga4#6.2	otra agrupacion	Kr5#3.2	001		sin cotejo	GK	igual sin letra	001	0	G	fuera	001	0		fuera		0
+GK	019.069.001.003													Gr7#4.1	380	Ga7#4.1	estable	Kv4#8.1	380	Kb4#9.1	otra agrupacion	GK	igual sin letra	380	0	GK	igual sin letra	380	0	G	fuera	380	0
+GK	045.061.260.001													Gr1#6.3	009	Ga1#6.3	estable	Kr1#4.3	009		sin cotejo	GK	igual sin letra	009	0	G	fuera	009	0	G	fuera	009	0
+GK	050.002.380.001													Gr7#9.1	450	Ga7#9.1	estable	Kv4#12.2	450	Kb4#14.2	estable	GK	igual sin letra	450	0	GK	igual sin letra	450	0	GK	igual sin letra	450	0
+GK	059.004.132.056													Gr2#24.2	006	Ga2#24.2	estable	Kr3#12.2	064	Ka3#12.2	estable	GK	cambia base	006/064	1	GK	cambia base	006/064	1	GK	cambia base	006/064	1
+GK	061.009.001.004													Gr1#7.1	260	Ga1#7.1	estable	Kr1#5.1	260	Ka1#5.1	otra agrupacion	GK	igual sin letra	260	0	GK	igual sin letra	260	0	G	fuera	260	0
+GK	066.380.003.290													Gr6#23.2	001	Ga6#23.2	estable	Kv3#13.2	001	Kb3#13.2	estable	GK	igual sin letra	001	0	GK	igual sin letra	001	0	GK	igual sin letra	001	0
+GK	069.380.003.162													Gr7#4.2	001	Ga7#4.2	estable	Kv4#8.2	001	Kb4#9.2	otra agrupacion	GK	igual sin letra	001	0	GK	igual sin letra	001	0	G	fuera	001	0
+GK	079.450.069.380													Gr7#3.1	019	Ga7#3.1	estable	Kv4#6.1	019	Kb4#8.1	otra agrupacion	GK	igual sin letra	019	0	GK	igual sin letra	019	0	G	fuera	019	0
+GK	090.001.001.003													Gr4#11.1	380	Ga4#12.1	estable	Kr5#7.1	380	Ka5#10.1	otra agrupacion	GK	igual sin letra	380	0	GK	igual sin letra	380	0	G	fuera	380	0
+GK	162.522.002.450													Gr7#7.1	050f	Ga7#7.1	estable	Kv4#11.1	050	Kb4#13.1	estable	GK	alternan letras	050/050f	0	GK	alternan letras	050/050f	0	GK	alternan letras	050/050f	0
+GK	200.073.222.073													Gr2#8.2	006	Ga2#8.2	estable	Kr2#18.2	006	Ka2#18.2	estable	GK	igual sin letra	006	0	GK	igual sin letra	006	0	GK	igual sin letra	006	0
+GK	206.073.200.073													Gr2#6.2	006	Ga2#6.2	estable	Kr2#16.2	006	Ka2#16.2	estable	GK	igual sin letra	006	0	GK	igual sin letra	006	0	GK	igual sin letra	006	0
+GK	222.073.451.073													Gr2#10.2	006	Ga2#10.2	estable	Kr2#20.2	006	Ka2#20.2	estable	GK	igual sin letra	006	0	GK	igual sin letra	006	0	GK	igual sin letra	006	0
+GK	260.001.711.260													Gr1#8.1	004	Ga1#8.1	estable	Kr1#6.1	004	Ka1#6.1	estable	GK	igual sin letra	004	0	GK	igual sin letra	004	0	GK	igual sin letra	004	0
+GK	290.001.380.001													Gr6#25.1	066	Ga6#25.1	estable	Kv3#15.2	009	Kb3#15.2	estable	GK	cambia base	009/066	0	GK	cambia base	009/066	0	GK	cambia base	009/066	0
+GK	315.380.003.090													Gr4#8.2	001	Ga4#9.2	estable	Kr5#5.2	001		sin cotejo	GK	igual sin letra	001	0	G	fuera	001	0	G	fuera	001	0
+GK	380.001.005.006													Gr4#4.3	003	Ga4#4.3	estable	Kr5#1.3	003	Ka5#1.3	estable	GK	igual sin letra	003	0	GK	igual sin letra	003	0	GK	igual sin letra	003	0
+GK	380.001.005.066													Gr6#20.3	003	Ga6#20.3	estable	Kv3#10.3	003	Kb3#10.3	estable	GK	igual sin letra	003	0	GK	igual sin letra	003	0	GK	igual sin letra	003	0
+GK	380.001.059.720													Gr3#22.3	003	Ga3#22.3	estable	Kr4#12.3	003	Ka4#12.3	estable	GK	igual sin letra	003	0	GK	igual sin letra	003	0	GK	igual sin letra	003	0
+GK	380.001.162.522													Gr7#4.3	003	Ga7#4.3	estable	Kv4#8.3	003	Kb4#10.1	otra agrupacion	GK	igual sin letra	003	0	GK	igual sin letra	003	0	G	fuera	003	0
+GK	380.001.290.001													Gr6#23.3	003	Ga6#23.3	estable	Kv3#13.3	003	Kb3#13.3	estable	GK	igual sin letra	003	0	GK	igual sin letra	003	0	GK	igual sin letra	003	0
+GK	380.001.315.380													Gr4#6.3	003	Ga4#7.1	otra agrupacion	Kr5#3.3	003	Ka5#5.3	estable	GK	igual sin letra	003	0	GK	igual sin letra	003	0	K	fuera	003	0
+GK	380.001.316.380													Gr4#11.3	003	Ga4#12.3	estable	Kr5#7.3	003	Ka5#10.3	estable	GK	igual sin letra	003	0	GK	igual sin letra	003	0	GK	igual sin letra	003	0
+GK	380.001.597.380													Gr3#20.3	003	Ga3#20.3	estable	Kr4#10.3	003	Ka4#10.3	estable	GK	igual sin letra	003	0	GK	igual sin letra	003	0	GK	igual sin letra	003	0
+GK	430.580.001.003													Gr3#6.1	380	Ga3#6.1	estable	Kr3#22.1	380		sin cotejo	GK	igual sin letra	380	0	G	fuera	380	0	G	fuera	380	0
+GK	450.019.380.001													Gr7#3.2	069	Ga7#3.2	estable	Kv4#7.1	069	Kb4#8.2	otra agrupacion	GK	igual sin letra	069	0	GK	igual sin letra	069	0	G	fuera	069	0
+GK	470.001.580.380													Gr3#4.1	430	Ga3#4.1	estable	Kr3#20.1	430	Ka3#20.1	estable	GK	igual sin letra	430	0	GK	igual sin letra	430	0	GK	igual sin letra	430	0
+GK	522.045.009.260													Gr1#6.2	061	Ga1#6.2	estable	Kr1#4.2	061		sin cotejo	GK	igual sin letra	061	0	G	fuera	061	0	G	fuera	061	0
+GK	522.050.450.380													Gr7#8.1	002	Ga7#8.1	estable	Kv4#12.1	002	Kb4#14.1	estable	GK	igual sin letra	002	0	GK	igual sin letra	002	0	GK	igual sin letra	002	0
+GK	522.700.059.004													Gr2#22.2	600	Ga2#22.2	estable	Kr3#10.2	400	Ka3#10.2	estable	GK	cambia base	400/600	0	GK	cambia base	400/600	0	GK	cambia base	400/600	0
+GK	597.380.003.059													Gr3#22.2	001	Ga3#22.2	estable	Kr4#12.2	001	Ka4#12.2	estable	GK	igual sin letra	001	0	GK	igual sin letra	001	0	GK	igual sin letra	001	0
+GK	670.001.001.003													Gr6#8.1	380	Ga6#8.1	estable	Kv2#13.1	380	Kb2#13.1	estable	GK	igual sin letra	380	0	GK	igual sin letra	380	0	GK	igual sin letra	380	0
+GK	700.720.073.006													Gr2#15.1	376	Ga2#15.1	estable	Kr3#3.1	376	Ka3#3.1	estable	GK	igual sin letra	376	0	GK	igual sin letra	376	0	GK	igual sin letra	376	0
+GK	711.260.004.711													Gr1#9.2	001	Ga1#9.2	estable	Kr1#7.2	001	Ka1#7.2	estable	GK	igual sin letra	001	0	GK	igual sin letra	001	0	GK	igual sin letra	001	0
+GK	720.376.006.700													Gr2#16.1	073	Ga2#16.1	estable	Kr3#4.1	073	Ka3#4.1	estable	GK	igual sin letra	073	0	GK	igual sin letra	073	0	GK	igual sin letra	073	0
+GK	773.260.020.306													Gr7#13.2	011	Ga7#13.2	estable	Kv4#16.2	011		sin cotejo	GK	igual sin letra	011	0	G	fuera	011	0	G	fuera	011	0

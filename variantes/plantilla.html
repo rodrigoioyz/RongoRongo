@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rongorongo · Inventario de formas</title>
+<style>
+:root{--ink:#16343a;--teal:#076356;--line:#d6ded8;--soft:#f5f3ec;color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0}header{background:#143d41;color:#f3f6ed}
+header>div,main{max-width:1140px;margin:auto;padding:24px}h1,h2{font:normal 2.15rem/1.13 Georgia,serif;margin:.38em 0}h2{font-size:1.55rem}
+small,footer,summary{font-size:.86rem}header small{text-transform:uppercase;letter-spacing:.16em;color:#bae1d3}
+section{padding:16px 0;border-top:1px solid var(--line)}
+.herramientas{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin:0 0 18px}
+label{font-weight:600;font-size:.85rem}input,select,button{display:block;padding:9px 12px;font:inherit;font-size:.96rem;color:var(--ink);border:1px solid #a7b9b2;border-radius:6px;background:white;max-width:100%}
+button,summary{cursor:pointer}button:hover,button:focus{background:var(--soft)}button:disabled{opacity:.4}
+input[type=search]{width:165px}p{max-width:84ch}a{color:var(--teal)}
+#visor{background:var(--soft);padding:16px;border-radius:10px;margin:16px 0}#visor h2{margin-top:0}
+table{border-collapse:collapse;width:100%;font-size:.9rem;text-align:left}th,td{padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:.8rem;background:#e9f0ec}tr.actual{background:#f1f7ed}td button{padding:4px 8px;font-weight:600;color:var(--teal)}
+.pagina{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px 0}
+#fichas{display:flex;gap:10px;overflow:auto}.ficha{padding:10px;min-width:218px;background:white;border:1px solid var(--line);border-radius:6px}svg{width:90px;height:120px}
+footer{margin-top:24px}#estado{font-weight:600}summary{font-weight:600;color:var(--teal)}
+@media(max-width:600px){header>div,main{padding:15px}h1{font-size:1.8rem}th,td{padding:7px}}
+</style>
+<header><div><small>RongoRongo · B634–B648</small><h1>Inventario de variantes gráficas</h1>14 objetos · 244 líneas · 13.063 componentes con lectura admisible</div></header>
+<main>
+<div class="herramientas">
+<label>Buscar forma o número<input type="search" id="q" placeholder="Ej. 022, 522f"></label>
+<label>Objeto<select id="obj"><option value="">Todos</option></select></label>
+<label>Mostrar<select id="fil"><option value="todas">Todas las formas</option><option value="letra">Con sufijo</option><option value="tres">Tres familias o más</option><option value="estilo">Ocho contrastes de estilo</option><option value="imagen">Seis contrastes visuales</option><option value="ambos">Ambos controles</option></select></label>
+<button id="borrar">Restablecer</button>
+</div>
+<div id="visor">
+<h2 id="nombre"></h2><div id="estado"></div><p id="significado"></p><div id="frecuencias"></div>
+<details id="comparar"><summary>Comparar los dibujos publicados de Barthel y Fischer</summary>
+<p>Abre uno o más archivos A.xml a F.xml de <a target="_blank" rel="noopener" href="https://github.com/phspaelti/RR-corpus/tree/a347e3d04925395affdec928e26c22b64a26d1bf">RR-corpus</a>. El visor los procesa en este dispositivo. Para la pareja de Mamari, abre C.xml y elige 022f o 022.</p>
+<input type="file" id="xml" accept=".xml" multiple><p id="aviso" role="status"></p>
+<div id="fichas"></div>
+<small>En cada ficha se ve Barthel a la izquierda y Fischer a la derecha. Tamaño normalizado, misma orientación del archivo. Los identificadores del XML y los del inventario tienen numeraciones propias. Los recuentos pueden diferir.</small>
+</details>
+</div>
+<div class="pagina"><button id="antes">Anterior</button><span id="contador" aria-live="polite"></span><button id="despues">Siguiente</button></div>
+<div style="overflow:auto"><table><thead><tr><th>Forma</th><th>Casos</th><th>Objetos</th><th>Familias</th><th>Simples</th><th>Ejemplo</th><th>Estilo</th><th>AUC visual</th></tr></thead><tbody id="filas"></tbody></table></div>
+<footer><p>Los recuentos son globales. El filtro de objeto exige presencia allí. Las formas separan letras exactas y el número sin letra. Las filas con letras se comparan con su base sin sufijo. «Estilo» resume el criterio estricto de B637. La AUC es una medida de ordenación de los dibujos, no una probabilidad de lectura. El guion indica que no se midió ese contraste.</p>
+<p>H/P/Q forman una familia textual y G/K otra. Los perfiles de Barthel se refieren al detalle de 070 y no individualizan personas. El código numérico no da el sonido de la figura. <a href="https://github.com/rodrigoioyz/RongoRongo/tree/investigacion/baston-y/variantes">Método y fuentes</a></p></footer>
+</main>
+<script>
+'use strict'
+const data=__DATOS__
+const el=k=>document.getElementById(k)
+const fmt=x=>x.toLocaleString('es-CL'),porPagina=18
+const filtros={todas:()=>true,letra:t=>t[0].length>3,tres:t=>t[3]>=3,estilo:t=>!!t[6],imagen:t=>!!t[8],ambos:t=>!!(t[6]&&t[8])}
+let seleccion='022f',pagina=0
+const vistas=new Map()
+function buscar(q,o,f){return data.filter(t=>t[0].startsWith(q)&&t[2].includes(o)&&filtros[f](t))}
+function fichas(){
+ const cont=el('fichas');cont.replaceChildren()
+ let n=0
+ for(const [o,lista] of vistas)for(const t of lista){
+  if(el('obj').value&&o!==el('obj').value)continue
+  if(t.code!==seleccion&&t.code!==seleccion.slice(0,3))continue
+  n++
+  const caja=document.createElement('div');caja.className='ficha'
+  const desc=document.createElement('small');desc.textContent=t.ref+' · '+t.code;caja.append(desc,document.createElement('br'))
+  for(const d of [t.b,t.f]){
+   const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path')
+   path.setAttribute('d',d);path.setAttribute('fill','#183a3a');path.setAttribute('fill-rule','evenodd')
+   svg.append(path);caja.append(svg);cont.append(caja)
+   const box=path.getBBox()
+   svg.setAttribute('viewBox',[box.x-2,box.y-2,box.width+4,box.height+4].join(' '))
+  }
+ }
+ el('aviso').textContent=vistas.size?n+' ubicaciones con ambas vistas para la forma elegida y su base.':'Ningún XML abierto.'
+}
+function seleccionar(t){
+ seleccion=t?.[0]||''
+ el('nombre').textContent=t?'Forma '+t[0]:'Sin resultados'
+ el('estado').textContent=t?fmt(t[1])+' casos · '+t[2].length+' objetos · '+t[3]+' familias de textos':'Cambia la búsqueda o el filtro.'
+ el('significado').textContent=t?(t[6]?'Pasa el control de tres perfiles y tres familias. ':'')+(t[8]?'La diferencia de contorno se reconoce entre piezas y dibujantes tras la corrección de Holm. ':t[7]!==null?'No supera el control visual ajustado. ':'')+(t[0]==='022f'?'En Cb12-029 el borde tiene salientes. En Cb12-030, 022, el contorno es liso. Los vecinos por sí solos no anticipan esta distinción en otras familias.':''):''
+ el('frecuencias').textContent=t?'Casos por objeto · '+t[9]:''
+ if(el('comparar').open)fichas()
+}
+function mostrar(reiniciar=true){
+ const l=buscar(el('q').value.trim(),el('obj').value,el('fil').value)
+ if(reiniciar)pagina=0
+ const i=pagina*porPagina,v=l.slice(i,i+porPagina)
+ seleccionar(v.find(t=>t[0]===seleccion)||v[0])
+ el('antes').disabled=i===0;el('despues').disabled=i+v.length>=l.length
+ el('contador').textContent=l.length?(i+1)+'–'+(i+v.length)+' de '+fmt(l.length):'0 formas'
+ const b=el('filas');b.replaceChildren()
+ for(const t of v){
+  const row=b.insertRow();if(t[0]===seleccion)row.className='actual'
+  const btn=document.createElement('button');btn.textContent=t[0];btn.onclick=()=>{seleccion=t[0];mostrar(false);el('visor').scrollIntoView({block:'nearest'})}
+  row.insertCell().append(btn)
+  for(const x of [t[1],t[2],t[3],t[4],t[5],t[6]?'Sí':'—',t[7]===null?'—':t[7].toFixed(3)+(t[8]?' ✓':'')])row.insertCell().textContent=x
+ }
+}
+for(const o of 'ABCDEGHIKNPQRS')el('obj').add(new Option(o,o))
+for(const k of ['fil','q','obj'])el(k).oninput=()=>mostrar()
+el('borrar').onclick=()=>{el('q').value='';el('obj').value='';el('fil').value='todas';mostrar()}
+el('antes').onclick=()=>{pagina--;mostrar(false)}
+el('despues').onclick=()=>{pagina++;mostrar(false)}
+el('comparar').ontoggle=()=>{if(el('comparar').open)fichas()}
+function extraer(s){
+ const o=s.match(/<tablet id="([A-F])"/)?.[1]
+ if(!o)throw Error('Se requiere un XML de RR-corpus A–F.')
+ const l=[]
+ for(const [,ref,g] of s.matchAll(/<glyph id="([^"]+)">([\s\S]*?)<\/glyph>/g)){
+  const code=g.match(/<code>(\d{1,3})([a-zA-Z]*)<\/code>/)
+  if(!code)continue
+  const t={ref,code:code[1].padStart(3,'0')+code[2]}
+  for(const [,k,d] of g.matchAll(/<image [^>]*type="([bf])">\s*<path [^>]* d="([MLCzZ.,\s0-9+-]+)"/g))t[k]=d
+  if(t.b&&t.f)l.push(t)
+ }
+ return [o,l]
+}
+el('xml').onchange=async e=>{
+ try{for(const f of e.target.files){const [o,l]=extraer(await f.text());vistas.set(o,l)}fichas()}
+ catch(e){el('aviso').textContent=e.message}
+}
+el('q').value='022';mostrar()
+</script>
+</html>

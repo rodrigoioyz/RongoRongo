@@ -1,0 +1,10 @@
+# B443 · Buscar un acompañante oral de 011 sin elegir la palabra a posteriori
+
+29 de diciembre de 2026 · [Comparación previa](vozOnce.md) · [Prueba local de Bv6](ordenBv6.md)
+
+B434 comparó expresiones fijadas de antemano para las dos formas simples. B441 deja abierta la posibilidad de que el rayado vaya acompañado de otra palabra. En vez de seleccionar una glosa a partir de un ejemplo, se examinarán **todos los códigos de la voz distintos de 0**. Se preserva por separado *fenua* (344). [Aa8 W65 en R140](../mamari/tres380.md) permite identificar 41 como *mea*. Esta forma no equivale por sí sola a *meamea* ni prueba un color.
+
+1. Incluir líneas con grupos de ambas familias. Contar una vez cada grupo, también si tiene varios componentes. Omitir los que incluyen 0, 999 o ambas familias. Comparación principal a distancia máxima de un segmento, con asignación al centro más próximo sin empates como en B434. Repetir con grupos simples y con distancia cero para ver la sensibilidad. Mantener separadas D1 y D2.
+2. Para cada palabra y línea calcular la proporción de centros 011 que la incluyen menos la proporción correspondiente de 001. Dar el mismo peso a cada línea y medir tanto el signo como la magnitud de la suma. Examinar en cuántas piezas cambia en la misma dirección. Un compañero exclusivo observado en una única tablilla no se considera generalizable.
+3. Invertir conjuntamente el signo de todos los contrastes de cada renglón, enumerar todas las combinaciones y comparar el máximo absoluto de todo el vocabulario con cada resultado. Es un control exploratorio bajo simetría e independencia de líneas. Las repeticiones textuales y la desigualdad de tamaños pueden vulnerar estos supuestos. Añadir la retirada de cada pieza.
+4. Para retener un candidato se pide ventaja para 011 en dos piezas o más, suma positiva al retirar una pieza por turno y cola de máximos de hasta 0,05 en ambas matrices en la comparación principal. Aunque se cumpla, no habrá traducción hasta localizar los signos y validar la palabra con otra fuente. Un resultado negativo tampoco descarta una marca que no se pronuncie o que Metoro haya omitido.

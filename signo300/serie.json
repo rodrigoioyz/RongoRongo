@@ -1,0 +1,213 @@
+{
+ "literales": [
+  {
+   "ref": "Aa2#71",
+   "previo": "306.003a",
+   "desde028": "028.006xy-093-302-045.006-022bf.243-005j-077.034V"
+  },
+  {
+   "ref": "Ab2#43",
+   "previo": "306.003a",
+   "desde028": "028.095x-300.074fy-021-001.010-022bfy.243-005jt-022bfy.243"
+  },
+  {
+   "ref": "Qr7#17",
+   "previo": "306.3a",
+   "desde028": "28x-27.95-305s-45.27x-22bfy?.243-5kt-99?"
+  },
+  {
+   "ref": "Qr8#36",
+   "previo": "306.3a",
+   "desde028": "28x.95j-73f-1-57c-1-607.74f-34d"
+  },
+  {
+   "ref": "Qv3#27",
+   "previo": "300.117h.3a",
+   "desde028": "28x.95j-73f-1-57c-1-69b?-??"
+  },
+  {
+   "ref": "Qv4#37",
+   "previo": "306.3a",
+   "desde028": "28x.95j-73af-1-380.1-??????--"
+  },
+  {
+   "ref": "Pr7#2",
+   "previo": "306.3a",
+   "desde028": "28-27.95j-302-46.52x-22bfy.343-5kt-99"
+  },
+  {
+   "ref": "Rb1#14",
+   "previo": "306.3",
+   "desde028": "28.95f-642-43:1?-65V-1-506.22?-?"
+  },
+  {
+   "ref": "Hr7#32",
+   "previo": "306.3a",
+   "desde028": "28-27.95-305-45.52x-22bf.343-5kt-99"
+  }
+ ],
+ "filas": [
+  {
+   "capa": "D1",
+   "ref": "Qr7#17",
+   "fases": "con027",
+   "previo": "306.3",
+   "desde028": "28 – 27.95 – 305 – 45.27 – 0.243 – 5",
+   "despues": 305,
+   "posterior": 45
+  },
+  {
+   "capa": "D1",
+   "ref": "Qr8#36",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 73 – 1 – 57 – 1 – 607.74",
+   "despues": 73,
+   "posterior": 1
+  },
+  {
+   "capa": "D1",
+   "ref": "Qv3#27",
+   "fases": "directa",
+   "previo": "300.117.3",
+   "desde028": "28.95 – 73 – 1 – 57 – 1 – 0",
+   "despues": 73,
+   "posterior": 1
+  },
+  {
+   "capa": "D1",
+   "ref": "Qv4#37",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 73 – 1 – 380.1 – 0",
+   "despues": 73,
+   "posterior": 1
+  },
+  {
+   "capa": "D1",
+   "ref": "Pr7#2",
+   "fases": "con027",
+   "previo": "306.3",
+   "desde028": "28 – 27.95 – 302 – 46.52 – 22.343 – 5",
+   "despues": 302,
+   "posterior": 46
+  },
+  {
+   "capa": "D1",
+   "ref": "Hr7#32",
+   "fases": "con027",
+   "previo": "306.3",
+   "desde028": "28 – 27.95 – 305 – 45.52 – 22.343 – 5",
+   "despues": 305,
+   "posterior": 45
+  },
+  {
+   "capa": "D1",
+   "ref": "Aa2#71",
+   "fases": "otra",
+   "previo": "306.3",
+   "desde028": "28.6 – 93 – 302 – 45.6 – 22.243 – 5",
+   "despues": 302,
+   "posterior": 45
+  },
+  {
+   "capa": "D1",
+   "ref": "Ab2#43",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 300.74 – 21 – 1.10 – 22.243 – 5",
+   "despues": 300,
+   "posterior": 74
+  },
+  {
+   "capa": "D1",
+   "ref": "Rb1#14",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 642 – 43.0 – 65 – 1 – 506.0",
+   "despues": 642,
+   "posterior": 43
+  },
+  {
+   "capa": "D2",
+   "ref": "Aa2#71",
+   "fases": "otra",
+   "previo": "306.3",
+   "desde028": "28.6 – 93 – 302 – 45.6 – 22.243 – 5",
+   "despues": 302,
+   "posterior": 45
+  },
+  {
+   "capa": "D2",
+   "ref": "Ab2#42",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 300.74.21 – 1.10 – 22.243 – 5 – 22.243",
+   "despues": 300,
+   "posterior": 74
+  },
+  {
+   "capa": "D2",
+   "ref": "Ha7#33",
+   "fases": "con027",
+   "previo": "306.3",
+   "desde028": "28 – 27.95 – 305 – 45.52 – 22.343 – 5",
+   "despues": 305,
+   "posterior": 45
+  },
+  {
+   "capa": "D2",
+   "ref": "Pa7#2",
+   "fases": "con027",
+   "previo": "306.3",
+   "desde028": "28 – 27.95 – 302 – 46.52 – 22 – 343",
+   "despues": 302,
+   "posterior": 46
+  },
+  {
+   "capa": "D2",
+   "ref": "Qa7#15",
+   "fases": "con027",
+   "previo": "306.3",
+   "desde028": "28 – 27.95 – 305 – 45.52 – 22.243 – 5",
+   "despues": 305,
+   "posterior": 45
+  },
+  {
+   "capa": "D2",
+   "ref": "Qa8#36",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 73 – 1 – 57 – 1 – 607.74",
+   "despues": 73,
+   "posterior": 1
+  },
+  {
+   "capa": "D2",
+   "ref": "Qb3#26",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 73 – 1 – 57 – 1 – 69",
+   "despues": 73,
+   "posterior": 1
+  },
+  {
+   "capa": "D2",
+   "ref": "Qb4#36",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 73 – 1 – 380 – 1",
+   "despues": 73,
+   "posterior": 1
+  },
+  {
+   "capa": "D2",
+   "ref": "Ra1#5",
+   "fases": "directa",
+   "previo": "306.3",
+   "desde028": "28.95 – 642.43 – 1 – 65 – 1 – 506.0",
+   "despues": 642,
+   "posterior": 43
+  }
+ ]
+}

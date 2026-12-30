@@ -1,0 +1,90 @@
+{
+  "hoja": "Cotejo",
+  "filas": [
+    86,
+    165
+  ],
+  "cobertura": 80,
+  "metodo": "Lectura visual del facsímil de Barthel, sin OCR. Libro abierto solo en modo lectura. Consultadas las instrucciones y las filas 86 a 165 de Cotejo. No se abrió la hoja de soluciones ni se consultaron otros registros para el cotejo.",
+  "contexto": "Conocimiento previo de referencias a Br1, Ab3 y Er7, fuera de este intervalo. Ninguna clave de la hoja consultada.",
+  "bloques": [
+    [
+      "Ab7",
+      185,
+      74,
+      83,
+      86,
+      95
+    ],
+    [
+      "Aa3",
+      187,
+      66,
+      80,
+      96,
+      110
+    ],
+    [
+      "Aa5",
+      188,
+      6,
+      20,
+      111,
+      125
+    ],
+    [
+      "Cb4",
+      191,
+      8,
+      22,
+      126,
+      140
+    ],
+    [
+      "Cb9",
+      192,
+      8,
+      22,
+      141,
+      155
+    ],
+    [
+      "Ca13",
+      193,
+      9,
+      18,
+      156,
+      165
+    ]
+  ],
+  "columnas_bloques": [
+    "linea",
+    "pagina_impresa",
+    "segmento_inicial",
+    "segmento_final",
+    "fila_inicial",
+    "fila_final"
+  ],
+  "observaciones": [
+    {
+      "fila": 117,
+      "linea": "Aa5",
+      "pagina": 188,
+      "segmento": 12,
+      "barthel": "ka kau te nahe",
+      "incognita": "nahe",
+      "motivo": "La cuarta palabra se lee con claridad. Las tres palabras visibles de la hoja coinciden en orden. Recuperar la forma para el marcador de palabra desconocida.",
+      "coinciden_visibles": true
+    },
+    {
+      "fila": 132,
+      "linea": "Cb4",
+      "pagina": 191,
+      "segmento": 14,
+      "barthel": "(ausgestrichen: manu rere ki te hau tea)",
+      "motivo": "Coincidencia material de las palabras impresas. Barthel marca entre paréntesis un pasaje tachado. La palabra alemana ausgestrichen es editorial. Conviene separarla del recitado y comprobar la sensibilidad a retirar el segmento tachado completo.",
+      "coinciden_visibles": true
+    }
+  ],
+  "resumen": "78 segmentos sin observaciones. En uno se restituye una incógnita. En otro el léxico impreso coincide pero contiene una indicación editorial de tachadura. Sin sustituciones inequívocas en las palabras visibles. No se cuentan las comas en la fila 157. La nota (Anm.) entre las filas 157 y 158 está fuera de los segmentos."
+}

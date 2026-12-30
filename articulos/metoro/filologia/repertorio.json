@@ -1,0 +1,426 @@
+{
+  "impreso": "Jaussen 1893, p. 32, A = izquierda, I = derecha. Se excluye A9.",
+  "por_pieza": {
+    "A": {
+      "lineas": 16,
+      "caracteres_1893": 1547,
+      "segmentos": 1552,
+      "diferencia": 5
+    },
+    "B": {
+      "lineas": 22,
+      "caracteres_1893": 1135,
+      "segmentos": 1091,
+      "diferencia": -44
+    },
+    "C": {
+      "lineas": 28,
+      "caracteres_1893": 806,
+      "segmentos": 801,
+      "diferencia": -5
+    },
+    "E": {
+      "lineas": 17,
+      "caracteres_1893": 822,
+      "segmentos": 778,
+      "diferencia": -44
+    }
+  },
+  "filas": {
+    "A1": {
+      "longitud": 6,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "A2": {
+      "longitud": 4,
+      "segmentos_completos": [
+        "Aa6.30"
+      ],
+      "dentro_de_otro_segmento": []
+    },
+    "A3": {
+      "longitud": 3,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "A4": {
+      "longitud": 1,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": [
+        "Br10.17.1",
+        "Bv6.10.2",
+        "Cb2.28.2",
+        "Cb3.5.2",
+        "Cb3.11.2",
+        "Cb6.28.2",
+        "Cb14.12.2",
+        "Ca1.18.2",
+        "Er2.14.2",
+        "Er2.16.3",
+        "Er3.16.3",
+        "Er3.18.2",
+        "Er3.40.2",
+        "Er4.30.2",
+        "Er4.33.2"
+      ]
+    },
+    "A5": {
+      "longitud": 1,
+      "segmentos_completos": [
+        "Er6.9"
+      ],
+      "dentro_de_otro_segmento": [
+        "Br1.19.2",
+        "Br1.21.2",
+        "Br2.16.5",
+        "Br2.38.2",
+        "Br3.12.3",
+        "Br3.18.2",
+        "Br3.34.7",
+        "Br3.36.5",
+        "Br3.37.8",
+        "Br3.39.5",
+        "Br4.6.3",
+        "Br4.11.5",
+        "Br4.14.9",
+        "Br4.21.8",
+        "Br5.13.5",
+        "Br5.18.8",
+        "Br5.23.3",
+        "Br5.31.2",
+        "Br6.44.4",
+        "Br6.46.2",
+        "Br6.47.5",
+        "Br6.52.5",
+        "Br7.9.3",
+        "Br7.17.3",
+        "Br7.46.3",
+        "Br8.1.2",
+        "Br8.24.2",
+        "Br8.25.4",
+        "Br8.39.5",
+        "Bv1.4.5",
+        "Bv1.30.2",
+        "Bv2.29.4",
+        "Bv2.31.2",
+        "Bv2.36.1",
+        "Bv3.16.2",
+        "Bv3.18.2",
+        "Bv3.28.2",
+        "Bv4.13.2",
+        "Bv4.19.4",
+        "Bv4.25.2",
+        "Bv5.11.3",
+        "Bv5.13.5",
+        "Bv5.21.2",
+        "Bv5.25.4",
+        "Bv5.28.4",
+        "Bv5.30.3",
+        "Bv5.35.3",
+        "Bv5.37.5",
+        "Bv5.38.5",
+        "Bv5.41.3",
+        "Bv5.47.5",
+        "Bv6.37.2",
+        "Bv6.43.2",
+        "Bv6.44.2",
+        "Bv6.45.4",
+        "Bv7.7.3",
+        "Bv7.17.4",
+        "Bv7.18.2",
+        "Bv7.39.2",
+        "Bv8.35.2",
+        "Bv8.36.3",
+        "Bv9.7.2",
+        "Bv9.11.5",
+        "Bv10.24.3",
+        "Bv10.26.2",
+        "Bv10.42.3",
+        "Bv11.11.5",
+        "Bv11.16.2",
+        "Bv11.18.3",
+        "Bv11.20.2",
+        "Bv11.25.2",
+        "Bv11.33.2",
+        "Bv11.36.2",
+        "Bv11.39.2",
+        "Bv12.14.5",
+        "Bv12.17.3",
+        "Bv12.28.3",
+        "Bv12.36.4",
+        "Ab1.14.4",
+        "Ab1.31.2",
+        "Ab2.10.3",
+        "Ab4.88.2",
+        "Ab5.26.4",
+        "Ab6.9.2",
+        "Ab6.20.4",
+        "Ab6.26.2",
+        "Ab7.47.2",
+        "Ab7.49.2",
+        "Ab7.63.2",
+        "Ab8.60.2",
+        "Aa1.101.2",
+        "Aa3.3.2",
+        "Aa3.33.1",
+        "Aa3.34.2",
+        "Aa3.36.3",
+        "Aa3.39.3",
+        "Aa3.42.2",
+        "Aa3.56.3",
+        "Aa3.73.2",
+        "Aa4.22.2",
+        "Aa4.23.2",
+        "Aa4.24.3",
+        "Aa4.39.2",
+        "Aa5.60.4",
+        "Aa5.76.5",
+        "Aa6.12.4",
+        "Aa6.30.3",
+        "Aa6.59.7",
+        "Aa6.86.3",
+        "Aa7.1.2",
+        "Aa7.42.2",
+        "Aa7.69.2",
+        "Aa7.97.2",
+        "Aa7.105.2",
+        "Aa8.10.5",
+        "Aa8.12.1",
+        "Aa8.52.2",
+        "Aa8.61.2",
+        "Aa8.102.5",
+        "Aa8.106.2",
+        "Cb3.2.2",
+        "Cb7.27.3",
+        "Cb9.4.2",
+        "Cb9.16.1",
+        "Cb9.18.1",
+        "Cb9.20.1",
+        "Cb9.33.2",
+        "Cb10.11.5",
+        "Cb10.15.2",
+        "Cb12.6.1",
+        "Cb12.8.2",
+        "Cb12.9.5",
+        "Cb13.27.1",
+        "Ca13.5.4",
+        "Ca13.20.1",
+        "Ca12.9.1",
+        "Ca12.11.2",
+        "Ca12.14.1",
+        "Ca12.17.1",
+        "Ca12.19.1",
+        "Ca12.28.1",
+        "Ca10.5.2",
+        "Ca10.19.3",
+        "Ca9.2.3",
+        "Ca8.2.2",
+        "Ca8.10.2",
+        "Ca6.15.2",
+        "Ca6.17.3",
+        "Ca2.4.2",
+        "Ca2.5.2",
+        "Ca2.8.2",
+        "Ca2.10.2",
+        "Ca2.13.2",
+        "Er1.10.2",
+        "Er1.21.2",
+        "Er1.23.2",
+        "Er1.34.2",
+        "Er2.10.2",
+        "Er2.11.3",
+        "Er2.27.3",
+        "Er2.29.2",
+        "Er2.44.1",
+        "Er3.13.2",
+        "Er4.5.2",
+        "Er5.1.2",
+        "Er5.29.3",
+        "Er6.1.2",
+        "Er9.3.1",
+        "Er9.5.2",
+        "Ev1.6.1",
+        "Ev2.21.2",
+        "Ev2.39.2",
+        "Ev3.45.1",
+        "Ev5.39.2",
+        "Ev7.9.2",
+        "Ev8.10.2",
+        "Ev8.36.2"
+      ]
+    },
+    "A6": {
+      "longitud": 1,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": [
+        "Bv4.43.2"
+      ]
+    },
+    "A7": {
+      "longitud": 6,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "A8": {
+      "longitud": 7,
+      "segmentos_completos": [
+        "Br7.26"
+      ],
+      "dentro_de_otro_segmento": []
+    },
+    "A10": {
+      "longitud": 3,
+      "segmentos_completos": [
+        "Br8.35"
+      ],
+      "dentro_de_otro_segmento": []
+    },
+    "I1": {
+      "longitud": 5,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "I2": {
+      "longitud": 3,
+      "segmentos_completos": [
+        "Ca14.26",
+        "Er6.38"
+      ],
+      "dentro_de_otro_segmento": [
+        "Ab5.19.3",
+        "Aa3.58.2",
+        "Ev5.6.2"
+      ]
+    },
+    "I3": {
+      "longitud": 4,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "I4": {
+      "longitud": 5,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "I5": {
+      "longitud": 5,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": [
+        "Aa1.21.2"
+      ]
+    },
+    "I6": {
+      "longitud": 3,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "I7": {
+      "longitud": 3,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": [
+        "Bv10.26.7",
+        "Aa2.89.6"
+      ]
+    },
+    "I8": {
+      "longitud": 4,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "I9": {
+      "longitud": 2,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    },
+    "I10": {
+      "longitud": 4,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": [
+        "Ev6.45.3"
+      ]
+    },
+    "I11": {
+      "longitud": 4,
+      "segmentos_completos": [],
+      "dentro_de_otro_segmento": []
+    }
+  },
+  "filas_con_segmento": [
+    "A2",
+    "A5",
+    "A8",
+    "A10",
+    "I2"
+  ],
+  "filas_con_cadena": [
+    "A2",
+    "A4",
+    "A5",
+    "A6",
+    "A8",
+    "A10",
+    "I2",
+    "I5",
+    "I7",
+    "I10"
+  ],
+  "frecuencias": {
+    "maitai": 1,
+    "maitaki": 101,
+    "hikuti": 1,
+    "erua": 61,
+    "etoru": 10
+  },
+  "segmento_exacto": {
+    "te maitai": [],
+    "te maitaki": [
+      "Aa5.39",
+      "Aa7.44",
+      "Aa8.66",
+      "Cb5.17",
+      "Cb7.13",
+      "Cb8.25",
+      "Cb9.13",
+      "Cb9.15",
+      "Ca12.23",
+      "Ca5.12",
+      "Ca3.26",
+      "Ca1.20",
+      "Er5.24",
+      "Er7.23",
+      "Er7.35",
+      "Ev1.35",
+      "Ev1.39",
+      "Ev2.37",
+      "Ev3.1",
+      "Ev3.4",
+      "Ev3.7",
+      "Ev3.48",
+      "Ev4.41",
+      "Ev8.13"
+    ]
+  },
+  "secuencias": {
+    "maitai": [
+      "Bv8.14"
+    ],
+    "hikuti": [
+      "Aa6.31"
+    ],
+    "e rua": [
+      "Br1.2",
+      "Br4.14",
+      "Br5.14",
+      "Ab2.69",
+      "Aa1.91"
+    ],
+    "e toru": [
+      "Bv5.17",
+      "Ca13.10"
+    ],
+    "ika hikuti erua": [
+      "Aa6.31"
+    ]
+  }
+}

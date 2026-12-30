@@ -1,0 +1,10 @@
+c	tipo	n	inmediato	d2a4	suelto	no	indeterminado	comunesAQ
+T	directo	5	0	4	3	0	1	1
+T	con027	3	0	0	0	2	1	
+T	resto	81	8	6	3	49	18	
+D1	directo	5	0	4	3	0	1	1
+D1	con027	3	0	0	0	2	1	
+D1	resto	82	8	6	3	50	18	
+D2	directo	5	0	5	4	0	0	1
+D2	con027	3	0	0	0	3	0	
+D2	resto	81	9	6	2	49	17	

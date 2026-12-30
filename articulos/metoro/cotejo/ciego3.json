@@ -1,0 +1,62 @@
+{
+  "cobertura": {
+    "hoja": "Cotejo",
+    "primera_fila": 166,
+    "ultima_fila": 245,
+    "n_segmentos": 80,
+    "paginas_impresas": [
+      193,
+      195,
+      196,
+      198,
+      199
+    ],
+    "paginas_pdf": [
+      25,
+      27,
+      28,
+      30,
+      31
+    ],
+    "lectura": "Inspección visual del facsímil con ampliación de las tres observaciones. No se consultaron claves."
+  },
+  "observaciones": [
+    {
+      "fila": 203,
+      "pagina": 196,
+      "segmento": 31,
+      "linea": "Keiti V (Er5)",
+      "digital": "kua tupu i te ¿?",
+      "barthel": "kua tupu i te tupuga",
+      "motivo": "Incógnita resuelta como tupuga. El resto del segmento coincide.",
+      "juicio_resto": "Sí"
+    },
+    {
+      "fila": 209,
+      "pagina": 196,
+      "segmento": 37,
+      "linea": "Keiti V (Er5)",
+      "digital": "manu haati",
+      "barthel": "manu haaati",
+      "motivo": "El impreso tiene tres a consecutivas y el digital dos. Diferencia gráfica confirmada a mayor aumento. El criterio de la hoja no prevé equiparar secuencias vocálicas. No se deduce que sean lexemas distintos.",
+      "juicio_literal": "No"
+    },
+    {
+      "fila": 233,
+      "pagina": 199,
+      "segmento": 14,
+      "linea": "Keiti XVI (Ev7)",
+      "digital": "te ¿?",
+      "barthel": "te koka",
+      "motivo": "Incógnita resuelta como koka. El resto del segmento coincide.",
+      "juicio_resto": "Sí"
+    }
+  ],
+  "resumen": {
+    "coincidencias_sin_incognita": 77,
+    "incognitas_con_resto_coincidente": 2,
+    "diferencias_graficas": 1,
+    "lecturas_dudosas": 0
+  },
+  "nota": "La fila 209 requiere decisión editorial si se evalúa solo identidad léxica. Se registra la diferencia de grafía con independencia de esa decisión."
+}

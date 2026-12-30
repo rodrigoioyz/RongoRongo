@@ -1,0 +1,1122 @@
+[
+ {
+  "edicion": 1,
+  "principal": {
+   "total": {
+    "lineas": 81,
+    "conNumeral": 36,
+    "menciones": 66,
+    "tres": 8,
+    "rachas": 108,
+    "aciertos": 22,
+    "giros": {
+     "media": 9.709177078,
+     "p": 0.00003460557244,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2",
+      "Er2",
+      "Er4",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 18.5,
+     "p": 0.009259259259,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "C": {
+    "lineas": 26,
+    "conNumeral": 15,
+    "menciones": 32,
+    "tres": 5,
+    "rachas": 31,
+    "aciertos": 16,
+    "giros": {
+     "media": 5.631919952,
+     "p": 0.00001047913675,
+     "lineasVariables": [
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 12.5,
+     "p": 0.009259259259,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "externas": {
+    "lineas": 55,
+    "conNumeral": 21,
+    "menciones": 34,
+    "tres": 3,
+    "rachas": 77,
+    "aciertos": 6,
+    "giros": {
+     "media": 4.077257126,
+     "p": 0.1938535039,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Er2",
+      "Er4",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 6,
+     "p": 1,
+     "lineasVariables": []
+    }
+   },
+   "sinLunar": {
+    "lineas": 23,
+    "conNumeral": 12,
+    "menciones": 24,
+    "tres": 2,
+    "rachas": 26,
+    "aciertos": 12,
+    "giros": {
+     "media": 4.3850234,
+     "p": 0.0002464629669,
+     "lineasVariables": [
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 9.833333333,
+     "p": 0.08333333333,
+     "lineasVariables": [
+      "Ca9",
+      "Ca5"
+     ]
+    }
+   },
+   "diferencia": {
+    "fraccionC": 0.5,
+    "fraccionExterna": 0.1764705882,
+    "p": 0.0007276504013
+   }
+  },
+  "radio1": {
+   "total": {
+    "lineas": 81,
+    "conNumeral": 36,
+    "menciones": 66,
+    "tres": 8,
+    "rachas": 108,
+    "aciertos": 16,
+    "giros": {
+     "media": 6.432026453,
+     "p": 0.0003602724438,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2",
+      "Er2",
+      "Er4",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 12.83333333,
+     "p": 0.01851851852,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "C": {
+    "lineas": 26,
+    "conNumeral": 15,
+    "menciones": 32,
+    "tres": 5,
+    "rachas": 31,
+    "aciertos": 13,
+    "giros": {
+     "media": 3.753221965,
+     "p": 0.00002323878812,
+     "lineasVariables": [
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 9.833333333,
+     "p": 0.01851851852,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "externas": {
+    "lineas": 55,
+    "conNumeral": 21,
+    "menciones": 34,
+    "tres": 3,
+    "rachas": 77,
+    "aciertos": 3,
+    "giros": {
+     "media": 2.678804487,
+     "p": 0.5179430452,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Er2",
+      "Er4",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 3,
+     "p": 1,
+     "lineasVariables": []
+    }
+   },
+   "sinLunar": {
+    "lineas": 23,
+    "conNumeral": 12,
+    "menciones": 24,
+    "tres": 2,
+    "rachas": 26,
+    "aciertos": 10,
+    "giros": {
+     "media": 2.935290931,
+     "p": 0.0003958771599,
+     "lineasVariables": [
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 7.833333333,
+     "p": 0.08333333333,
+     "lineasVariables": [
+      "Ca9",
+      "Ca5"
+     ]
+    }
+   },
+   "diferencia": {
+    "fraccionC": 0.40625,
+    "fraccionExterna": 0.08823529412,
+    "p": 0.0000809290553
+   }
+  },
+  "radio3": {
+   "total": {
+    "lineas": 81,
+    "conNumeral": 36,
+    "menciones": 66,
+    "tres": 8,
+    "rachas": 108,
+    "aciertos": 26,
+    "giros": {
+     "media": 12.72617157,
+     "p": 0.000008940272414,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2",
+      "Er2",
+      "Er4",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 22,
+     "p": 0.009259259259,
+     "lineasVariables": [
+      "Bv6",
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "C": {
+    "lineas": 26,
+    "conNumeral": 15,
+    "menciones": 32,
+    "tres": 5,
+    "rachas": 31,
+    "aciertos": 17,
+    "giros": {
+     "media": 7.369178733,
+     "p": 0.00002906834956,
+     "lineasVariables": [
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 13.5,
+     "p": 0.01851851852,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "externas": {
+    "lineas": 55,
+    "conNumeral": 21,
+    "menciones": 34,
+    "tres": 3,
+    "rachas": 77,
+    "aciertos": 9,
+    "giros": {
+     "media": 5.356992834,
+     "p": 0.0428618654,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Er2",
+      "Er4",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 8.5,
+     "p": 0.5,
+     "lineasVariables": [
+      "Bv6"
+     ]
+    }
+   },
+   "sinLunar": {
+    "lineas": 23,
+    "conNumeral": 12,
+    "menciones": 24,
+    "tres": 2,
+    "rachas": 26,
+    "aciertos": 12,
+    "giros": {
+     "media": 5.693316664,
+     "p": 0.001916065394,
+     "lineasVariables": [
+      "Cb1",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 9.833333333,
+     "p": 0.08333333333,
+     "lineasVariables": [
+      "Ca9",
+      "Ca5"
+     ]
+    }
+   },
+   "diferencia": {
+    "fraccionC": 0.53125,
+    "fraccionExterna": 0.2647058824,
+    "p": 0.01220592149
+   }
+  },
+  "sinCa6a8": {
+   "lineas": 23,
+   "conNumeral": 12,
+   "menciones": 24,
+   "tres": 2,
+   "rachas": 26,
+   "aciertos": 12,
+   "giros": {
+    "media": 4.3850234,
+    "p": 0.0002464629669,
+    "lineasVariables": [
+     "Cb1",
+     "Cb4",
+     "Cb8",
+     "Cb13",
+     "Ca13",
+     "Ca9",
+     "Ca5",
+     "Ca4",
+     "Ca2"
+    ]
+   },
+   "permutacion": {
+    "media": 9.833333333,
+    "p": 0.08333333333,
+    "lineasVariables": [
+     "Ca9",
+     "Ca5"
+    ]
+   }
+  },
+  "sinCa6a9": {
+   "lineas": 22,
+   "conNumeral": 11,
+   "menciones": 21,
+   "tres": 1,
+   "rachas": 23,
+   "aciertos": 10,
+   "giros": {
+    "media": 3.461946477,
+    "p": 0.0008843097717,
+    "lineasVariables": [
+     "Cb1",
+     "Cb4",
+     "Cb8",
+     "Cb13",
+     "Ca13",
+     "Ca5",
+     "Ca4",
+     "Ca2"
+    ]
+   },
+   "permutacion": {
+    "media": 8.5,
+    "p": 0.25,
+    "lineasVariables": [
+     "Ca5"
+    ]
+   }
+  },
+  "sinCa5a9": {
+   "lineas": 21,
+   "conNumeral": 10,
+   "menciones": 17,
+   "tres": 0,
+   "rachas": 18,
+   "aciertos": 6,
+   "giros": {
+    "media": 2.086946477,
+    "p": 0.007004646378,
+    "lineasVariables": [
+     "Cb1",
+     "Cb4",
+     "Cb8",
+     "Cb13",
+     "Ca13",
+     "Ca4",
+     "Ca2"
+    ]
+   },
+   "permutacion": {
+    "media": 6,
+    "p": 1,
+    "lineasVariables": []
+   }
+  }
+ },
+ {
+  "edicion": 2,
+  "principal": {
+   "total": {
+    "lineas": 81,
+    "conNumeral": 36,
+    "menciones": 66,
+    "tres": 8,
+    "rachas": 103,
+    "aciertos": 23,
+    "giros": {
+     "media": 9.688445168,
+     "p": 0.000009876025767,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2",
+      "Er2",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 18.5,
+     "p": 0.009259259259,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "C": {
+    "lineas": 26,
+    "conNumeral": 15,
+    "menciones": 32,
+    "tres": 5,
+    "rachas": 30,
+    "aciertos": 17,
+    "giros": {
+     "media": 5.619506159,
+     "p": 0.000002084962552,
+     "lineasVariables": [
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 12.5,
+     "p": 0.009259259259,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "externas": {
+    "lineas": 55,
+    "conNumeral": 21,
+    "menciones": 34,
+    "tres": 3,
+    "rachas": 73,
+    "aciertos": 6,
+    "giros": {
+     "media": 4.068939009,
+     "p": 0.191441393,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Er2",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 6,
+     "p": 1,
+     "lineasVariables": []
+    }
+   },
+   "sinLunar": {
+    "lineas": 23,
+    "conNumeral": 12,
+    "menciones": 24,
+    "tres": 2,
+    "rachas": 24,
+    "aciertos": 11,
+    "giros": {
+     "media": 4.212609607,
+     "p": 0.0009258009996,
+     "lineasVariables": [
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 8.833333333,
+     "p": 0.08333333333,
+     "lineasVariables": [
+      "Ca9",
+      "Ca5"
+     ]
+    }
+   },
+   "diferencia": {
+    "fraccionC": 0.53125,
+    "fraccionExterna": 0.1764705882,
+    "p": 0.0002429047552
+   }
+  },
+  "radio1": {
+   "total": {
+    "lineas": 81,
+    "conNumeral": 36,
+    "menciones": 66,
+    "tres": 8,
+    "rachas": 103,
+    "aciertos": 18,
+    "giros": {
+     "media": 6.456490532,
+     "p": 0.0000439080417,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2",
+      "Er2",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 13.83333333,
+     "p": 0.009259259259,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "C": {
+    "lineas": 26,
+    "conNumeral": 15,
+    "menciones": 32,
+    "tres": 5,
+    "rachas": 30,
+    "aciertos": 14,
+    "giros": {
+     "media": 3.769773689,
+     "p": 0.00001277877262,
+     "lineasVariables": [
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 9.833333333,
+     "p": 0.009259259259,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "externas": {
+    "lineas": 55,
+    "conNumeral": 21,
+    "menciones": 34,
+    "tres": 3,
+    "rachas": 73,
+    "aciertos": 4,
+    "giros": {
+     "media": 2.686716843,
+     "p": 0.2732325681,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Er2",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 4,
+     "p": 1,
+     "lineasVariables": []
+    }
+   },
+   "sinLunar": {
+    "lineas": 23,
+    "conNumeral": 12,
+    "menciones": 24,
+    "tres": 2,
+    "rachas": 24,
+    "aciertos": 9,
+    "giros": {
+     "media": 2.831842655,
+     "p": 0.001638147613,
+     "lineasVariables": [
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 6.833333333,
+     "p": 0.08333333333,
+     "lineasVariables": [
+      "Ca9",
+      "Ca5"
+     ]
+    }
+   },
+   "diferencia": {
+    "fraccionC": 0.4375,
+    "fraccionExterna": 0.1176470588,
+    "p": 0.0001652414883
+   }
+  },
+  "radio3": {
+   "total": {
+    "lineas": 81,
+    "conNumeral": 36,
+    "menciones": 66,
+    "tres": 8,
+    "rachas": 103,
+    "aciertos": 26,
+    "giros": {
+     "media": 12.66024367,
+     "p": 0.000007340243692,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2",
+      "Er2",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 21.33333333,
+     "p": 0.009259259259,
+     "lineasVariables": [
+      "Bv6",
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "C": {
+    "lineas": 26,
+    "conNumeral": 15,
+    "menciones": 32,
+    "tres": 5,
+    "rachas": 30,
+    "aciertos": 17,
+    "giros": {
+     "media": 7.327799422,
+     "p": 0.00002878623274,
+     "lineasVariables": [
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca8",
+      "Ca7",
+      "Ca6",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 12.83333333,
+     "p": 0.01851851852,
+     "lineasVariables": [
+      "Ca9",
+      "Ca8",
+      "Ca6",
+      "Ca5"
+     ]
+    }
+   },
+   "externas": {
+    "lineas": 55,
+    "conNumeral": 21,
+    "menciones": 34,
+    "tres": 3,
+    "rachas": 73,
+    "aciertos": 9,
+    "giros": {
+     "media": 5.332444244,
+     "p": 0.03998505294,
+     "lineasVariables": [
+      "Bv6",
+      "Bv11",
+      "Ab2",
+      "Ab3",
+      "Ab5",
+      "Ab7",
+      "Aa3",
+      "Aa5",
+      "Aa6",
+      "Er2",
+      "Er9",
+      "Ev4",
+      "Ev7",
+      "Ev8"
+     ]
+    },
+    "permutacion": {
+     "media": 8.5,
+     "p": 0.5,
+     "lineasVariables": [
+      "Bv6"
+     ]
+    }
+   },
+   "sinLunar": {
+    "lineas": 23,
+    "conNumeral": 12,
+    "menciones": 24,
+    "tres": 2,
+    "rachas": 24,
+    "aciertos": 11,
+    "giros": {
+     "media": 5.451937353,
+     "p": 0.005269774364,
+     "lineasVariables": [
+      "Cb4",
+      "Cb8",
+      "Cb13",
+      "Ca13",
+      "Ca9",
+      "Ca5",
+      "Ca4",
+      "Ca2"
+     ]
+    },
+    "permutacion": {
+     "media": 8.833333333,
+     "p": 0.08333333333,
+     "lineasVariables": [
+      "Ca9",
+      "Ca5"
+     ]
+    }
+   },
+   "diferencia": {
+    "fraccionC": 0.53125,
+    "fraccionExterna": 0.2647058824,
+    "p": 0.01197705658
+   }
+  },
+  "sinCa6a8": {
+   "lineas": 23,
+   "conNumeral": 12,
+   "menciones": 24,
+   "tres": 2,
+   "rachas": 24,
+   "aciertos": 11,
+   "giros": {
+    "media": 4.212609607,
+    "p": 0.0009258009996,
+    "lineasVariables": [
+     "Cb4",
+     "Cb8",
+     "Cb13",
+     "Ca13",
+     "Ca9",
+     "Ca5",
+     "Ca4",
+     "Ca2"
+    ]
+   },
+   "permutacion": {
+    "media": 8.833333333,
+    "p": 0.08333333333,
+    "lineasVariables": [
+     "Ca9",
+     "Ca5"
+    ]
+   }
+  },
+  "sinCa6a9": {
+   "lineas": 22,
+   "conNumeral": 11,
+   "menciones": 21,
+   "tres": 1,
+   "rachas": 21,
+   "aciertos": 9,
+   "giros": {
+    "media": 3.289532684,
+    "p": 0.003162378128,
+    "lineasVariables": [
+     "Cb4",
+     "Cb8",
+     "Cb13",
+     "Ca13",
+     "Ca5",
+     "Ca4",
+     "Ca2"
+    ]
+   },
+   "permutacion": {
+    "media": 7.5,
+    "p": 0.25,
+    "lineasVariables": [
+     "Ca5"
+    ]
+   }
+  },
+  "sinCa5a9": {
+   "lineas": 21,
+   "conNumeral": 10,
+   "menciones": 17,
+   "tres": 0,
+   "rachas": 16,
+   "aciertos": 5,
+   "giros": {
+    "media": 1.914532684,
+    "p": 0.02489400061,
+    "lineasVariables": [
+     "Cb4",
+     "Cb8",
+     "Cb13",
+     "Ca13",
+     "Ca4",
+     "Ca2"
+    ]
+   },
+   "permutacion": {
+    "media": 5,
+    "p": 1,
+    "lineasVariables": []
+   }
+  }
+ }
+]

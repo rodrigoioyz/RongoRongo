@@ -1,0 +1,2180 @@
+{
+  "hash": "d7f90f96b34a4c10c53195837b3789cba8b41f4ce31ee41c0d530c5dd8760ce0",
+  "resumen": [
+    {
+      "id": "I11",
+      "camposLegibles": 112,
+      "grupos": 123,
+      "elegibles": 101,
+      "barras": 0,
+      "plano": 115,
+      "fusionados": 0,
+      "dentro": 14
+    },
+    {
+      "id": "I10",
+      "camposLegibles": 119,
+      "grupos": 126,
+      "elegibles": 101,
+      "barras": 5,
+      "plano": 118,
+      "fusionados": 4,
+      "dentro": 13
+    },
+    {
+      "id": "I9",
+      "camposLegibles": 109,
+      "grupos": 122,
+      "elegibles": 95,
+      "barras": 10,
+      "plano": 113,
+      "fusionados": 1,
+      "dentro": 17
+    },
+    {
+      "id": "I8",
+      "camposLegibles": 105,
+      "grupos": 115,
+      "elegibles": 93,
+      "barras": 9,
+      "plano": 105,
+      "fusionados": 1,
+      "dentro": 11
+    },
+    {
+      "id": "I7",
+      "camposLegibles": 105,
+      "grupos": 117,
+      "elegibles": 83,
+      "barras": 8,
+      "plano": 99,
+      "fusionados": 4,
+      "dentro": 12
+    },
+    {
+      "id": "I6",
+      "camposLegibles": 102,
+      "grupos": 110,
+      "elegibles": 91,
+      "barras": 9,
+      "plano": 107,
+      "fusionados": 1,
+      "dentro": 15
+    },
+    {
+      "id": "I5",
+      "camposLegibles": 91,
+      "grupos": 105,
+      "elegibles": 74,
+      "barras": 9,
+      "plano": 91,
+      "fusionados": 2,
+      "dentro": 15
+    },
+    {
+      "id": "I4",
+      "camposLegibles": 106,
+      "grupos": 112,
+      "elegibles": 98,
+      "barras": 5,
+      "plano": 116,
+      "fusionados": 1,
+      "dentro": 17
+    },
+    {
+      "id": "I3",
+      "camposLegibles": 98,
+      "grupos": 104,
+      "elegibles": 87,
+      "barras": 6,
+      "plano": 101,
+      "fusionados": 2,
+      "dentro": 12
+    },
+    {
+      "id": "I2",
+      "camposLegibles": 113,
+      "grupos": 125,
+      "elegibles": 91,
+      "barras": 3,
+      "plano": 108,
+      "fusionados": 5,
+      "dentro": 12
+    },
+    {
+      "id": "I1",
+      "camposLegibles": 114,
+      "grupos": 131,
+      "elegibles": 94,
+      "barras": 3,
+      "plano": 108,
+      "fusionados": 3,
+      "dentro": 11
+    },
+    {
+      "id": "I14",
+      "camposLegibles": 113,
+      "grupos": 123,
+      "elegibles": 98,
+      "barras": 2,
+      "plano": 117,
+      "fusionados": 2,
+      "dentro": 17
+    },
+    {
+      "id": "I13",
+      "camposLegibles": 125,
+      "grupos": 133,
+      "elegibles": 108,
+      "barras": 2,
+      "plano": 129,
+      "fusionados": 3,
+      "dentro": 18
+    },
+    {
+      "id": "I12",
+      "camposLegibles": 94,
+      "grupos": 103,
+      "elegibles": 83,
+      "barras": 2,
+      "plano": 103,
+      "fusionados": 2,
+      "dentro": 18
+    }
+  ],
+  "motivos": {
+    "disputa": 5,
+    "duda de lectura": 261,
+    "flanco vacio": 72
+  },
+  "exclusiones": [
+    [
+      "I11",
+      20,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      21,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      23,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      24,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      42,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      43,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      57,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      58,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      60,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      61,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      69,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      70,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      77,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      78,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      86,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      87,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      89,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      90,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      91,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      98,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I11",
+      99,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      11,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      12,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      36,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      37,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      51,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      52,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      57,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I10",
+      58,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I10",
+      75,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I10",
+      76,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I10",
+      86,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I10",
+      87,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I10",
+      89,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      90,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      91,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      92,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      93,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      94,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      97,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      99,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I10",
+      115,
+      "duda",
+      "disputa"
+    ],
+    [
+      "I10",
+      128,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I10",
+      129,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I10",
+      133,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I9",
+      4,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      5,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      6,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      7,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      8,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      12,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      13,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      15,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      16,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      53,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      54,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      62,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      63,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      71,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      72,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      77,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      78,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      81,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      82,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      83,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I9",
+      109,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      110,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      114,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I9",
+      115,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I9",
+      134,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I9",
+      135,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      10,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      11,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      17,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      18,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      22,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I8",
+      24,
+      "comun",
+      "flanco vacio"
+    ],
+    [
+      "I8",
+      47,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      48,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      49,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      67,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      68,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      80,
+      "duda",
+      "disputa"
+    ],
+    [
+      "I8",
+      81,
+      "duda",
+      "disputa"
+    ],
+    [
+      "I8",
+      90,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      91,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      103,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      104,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      106,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      107,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      120,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I8",
+      121,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      2,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      10,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      11,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      15,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      16,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      17,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      18,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      19,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      20,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      24,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      26,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      27,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      30,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      31,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      32,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      37,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      39,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      55,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      56,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      57,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      58,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      67,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      68,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      70,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      71,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      77,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      78,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      112,
+      "duda",
+      "disputa"
+    ],
+    [
+      "I7",
+      113,
+      "duda",
+      "disputa"
+    ],
+    [
+      "I7",
+      117,
+      "comun",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      118,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I7",
+      120,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I7",
+      121,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      14,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      15,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      18,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      19,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      20,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      37,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      38,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      57,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I6",
+      58,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I6",
+      84,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      85,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      88,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      89,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      90,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      91,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      92,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I6",
+      98,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I6",
+      99,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      3,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      13,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      14,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      27,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      28,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      30,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      31,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      32,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      33,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      40,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      41,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      48,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      49,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      51,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      52,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      54,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      58,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      59,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      62,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I5",
+      63,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I5",
+      67,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I5",
+      68,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I5",
+      71,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      72,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      73,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      74,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      76,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      77,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I5",
+      116,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I5",
+      117,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      9,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      10,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      39,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I4",
+      40,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I4",
+      46,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      47,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      48,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      100,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      101,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      103,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      104,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      105,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I4",
+      106,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      23,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      24,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      27,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      29,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      35,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I3",
+      36,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I3",
+      37,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      38,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      57,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      59,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      61,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I3",
+      62,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I3",
+      81,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      82,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      110,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I3",
+      111,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      2,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      3,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      4,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      13,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      14,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      22,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      23,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      26,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      27,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      32,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      33,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      51,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      52,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      64,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      65,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      82,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      83,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      93,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      95,
+      "comun",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      99,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      100,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      104,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      105,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      106,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      107,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      108,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I2",
+      118,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      119,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      120,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      122,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      123,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      124,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I2",
+      129,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      3,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      5,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      6,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      9,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      10,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      27,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      28,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      30,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      31,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      32,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      33,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      35,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      36,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      37,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      46,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      47,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      48,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      64,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      65,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      67,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I1",
+      68,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I1",
+      77,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I1",
+      78,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I1",
+      100,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      101,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      102,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      106,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I1",
+      107,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I1",
+      113,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      114,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      119,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      120,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      125,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      126,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      133,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I1",
+      134,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      10,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      11,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      34,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      35,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      45,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I14",
+      47,
+      "comun",
+      "flanco vacio"
+    ],
+    [
+      "I14",
+      53,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      54,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      58,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I14",
+      59,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I14",
+      83,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      84,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      87,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      88,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      96,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      97,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      101,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      102,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      107,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      108,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      109,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      110,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      118,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I14",
+      119,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      9,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      11,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      28,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      29,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      30,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      31,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      53,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      54,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      63,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      64,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      87,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I13",
+      88,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I13",
+      105,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I13",
+      106,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I13",
+      110,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I13",
+      111,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      112,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      113,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I13",
+      114,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I13",
+      115,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I13",
+      119,
+      "comun",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      120,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      136,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I13",
+      137,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      17,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I12",
+      18,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I12",
+      40,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      41,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      45,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      46,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      48,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      49,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      50,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      69,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      70,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      76,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I12",
+      77,
+      "sin",
+      "flanco vacio"
+    ],
+    [
+      "I12",
+      97,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      98,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      102,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      103,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      104,
+      "sin",
+      "duda de lectura"
+    ],
+    [
+      "I12",
+      105,
+      "sin",
+      "duda de lectura"
+    ]
+  ]
+}

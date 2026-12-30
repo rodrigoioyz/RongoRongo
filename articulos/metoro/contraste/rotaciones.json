@@ -1,0 +1,416 @@
+{
+  "config_externa": {
+    "semilla": 31,
+    "permutaciones": 20000,
+    "remuestreos": 5000,
+    "desplazamiento_min": 4,
+    "desorden": {
+      "C": "Ca",
+      "E": "Ev"
+    }
+  },
+  "tolerancia_absoluta": 1e-12,
+  "config_comun": {
+    "semilla": 20261230,
+    "remuestreos": 20000
+  },
+  "lectura": [
+    "El artículo usa todos los giros, incluido el observado. La referencia externa usa los de 4 a n−4.",
+    "Sentido compara la media observada con la inversión de grupos. Lagunas cuenta grupos con al menos un cero.",
+    "Las dos referencias usan idénticos remuestreos de líneas por cara y el mismo peso para las dos piezas.",
+    "Los intervalos describen líneas de estas caras. Reordenar juntos una línea y su recitado conserva la media.",
+    "Los valores p de sentido exactos suponen simetría independiente de las diferencias por línea.",
+    "La referencia independiente usa la semilla indicada en el archivo externo. Reinicia el generador por edición y por tipo de ensayo (remuestreo o permutación).",
+    "Se permutan caras dentro de pieza con tamaños constantes, después líneas dentro de cara para las pendientes. Se usa la corrección de una unidad.",
+    "El archivo original de resultados no documenta todos los sorteos. Sus intervalos y valores p se comparan sin exigir identidad numérica."
+  ],
+  "contraste_externo": {
+    "D1": {
+      "valores_verificados": 249,
+      "error_maximo": {
+        "local": 3.3306690738754696e-16,
+        "sentido": 5.551115123125783e-16,
+        "lagunas": 0.0
+      },
+      "p_sentido": {
+        "Ab": {
+          "externo": 0.0082,
+          "exacto": 0.0078125
+        },
+        "Aa": {
+          "externo": 0.0032,
+          "exacto": 0.00390625
+        },
+        "Br": {
+          "externo": 0.0012,
+          "exacto": 0.0009765625
+        },
+        "Bv": {
+          "externo": 0.0003,
+          "exacto": 0.000244140625
+        },
+        "Cb": {
+          "externo": 0.0001,
+          "exacto": 6.103515625e-05
+        },
+        "Ca": {
+          "externo": 0.0,
+          "exacto": 0.0001220703125
+        },
+        "Er": {
+          "externo": 0.0022,
+          "exacto": 0.001953125
+        },
+        "Ev": {
+          "externo": 0.0033,
+          "exacto": 0.00390625
+        }
+      },
+      "referencia_independiente": {
+        "Ca": {
+          "diferencia": -0.11102852778082506,
+          "ic95": [
+            -0.24416566825982297,
+            0.021164489612690626
+          ],
+          "ic95_externo": [
+            -0.246,
+            0.025
+          ],
+          "p_menor_externo": 0.0622,
+          "p_menor_reasignacion": 0.06404679766011699
+        },
+        "Ev": {
+          "diferencia": -0.0576505618060274,
+          "ic95": [
+            -0.2679293262156598,
+            0.1581054183280728
+          ],
+          "ic95_externo": [
+            -0.275,
+            0.162
+          ],
+          "p_menor_externo": 0.3178,
+          "p_menor_reasignacion": 0.3168841557922104
+        },
+        "conjunto": {
+          "diferencia": -0.08433954479342623,
+          "ic95": [
+            -0.20970808800316784,
+            0.04325836795304803
+          ],
+          "ic95_externo": [
+            -0.214,
+            0.044
+          ],
+          "p_menor_externo": 0.111,
+          "p_menor_reasignacion": 0.11634418279086045
+        }
+      },
+      "avance": {
+        "todos_los_lados": {
+          "pendiente": 0.013161974078000013,
+          "p_baja_externo": 0.9919,
+          "p_baja_permutacion": 0.9901004949752512
+        },
+        "lados_en_desorden": {
+          "pendiente": 0.024244560676596506,
+          "p_baja_externo": 0.9743,
+          "p_baja_permutacion": 0.976701164941753
+        }
+      }
+    },
+    "D2": {
+      "valores_verificados": 249,
+      "error_maximo": {
+        "local": 3.0531133177191805e-16,
+        "sentido": 3.3306690738754696e-16,
+        "lagunas": 0.0
+      },
+      "p_sentido": {
+        "Ab": {
+          "externo": 0.0049,
+          "exacto": 0.00390625
+        },
+        "Aa": {
+          "externo": 0.0038,
+          "exacto": 0.00390625
+        },
+        "Br": {
+          "externo": 0.0014,
+          "exacto": 0.0009765625
+        },
+        "Bv": {
+          "externo": 0.0001,
+          "exacto": 0.000244140625
+        },
+        "Cb": {
+          "externo": 0.0002,
+          "exacto": 6.103515625e-05
+        },
+        "Ca": {
+          "externo": 0.0001,
+          "exacto": 6.103515625e-05
+        },
+        "Er": {
+          "externo": 0.0018,
+          "exacto": 0.001953125
+        },
+        "Ev": {
+          "externo": 0.0044,
+          "exacto": 0.00390625
+        }
+      },
+      "referencia_independiente": {
+        "Ca": {
+          "diferencia": -0.10668574831828431,
+          "ic95": [
+            -0.23589740973061804,
+            0.02427171753350604
+          ],
+          "ic95_externo": [
+            -0.23,
+            0.025
+          ],
+          "p_menor_externo": 0.0627,
+          "p_menor_reasignacion": 0.06744662766861657
+        },
+        "Ev": {
+          "diferencia": -0.024625718007425135,
+          "ic95": [
+            -0.21887091876240108,
+            0.16147287810059083
+          ],
+          "ic95_externo": [
+            -0.229,
+            0.169
+          ],
+          "p_menor_externo": 0.4148,
+          "p_menor_reasignacion": 0.41557922103894807
+        },
+        "conjunto": {
+          "diferencia": -0.06565573316285472,
+          "ic95": [
+            -0.18235641123335128,
+            0.051785486221771516
+          ],
+          "ic95_externo": [
+            -0.184,
+            0.052
+          ],
+          "p_menor_externo": 0.1544,
+          "p_menor_reasignacion": 0.15834208289585522
+        }
+      },
+      "avance": {
+        "todos_los_lados": {
+          "pendiente": 0.012507564762899102,
+          "p_baja_externo": 0.9886,
+          "p_baja_permutacion": 0.9897005149742513
+        },
+        "lados_en_desorden": {
+          "pendiente": 0.025819832667969302,
+          "p_baja_externo": 0.9889,
+          "p_baja_permutacion": 0.9896505174741262
+        }
+      }
+    }
+  },
+  "revisado": {
+    "D1": {
+      "todos": {
+        "Ca": {
+          "diferencia": -0.08945720884662683,
+          "ic95": [
+            -0.19723456294621208,
+            0.01880148454598823
+          ]
+        },
+        "Ev": {
+          "diferencia": -0.05449818614069801,
+          "ic95": [
+            -0.2483711605635327,
+            0.14435613522107585
+          ]
+        },
+        "conjunto": {
+          "diferencia": -0.07197769749366242,
+          "ic95": [
+            -0.1841682368061358,
+            0.04024180054536647
+          ]
+        }
+      },
+      "minimo_4": {
+        "Ca": {
+          "diferencia": -0.11102852778082506,
+          "ic95": [
+            -0.24076268014333727,
+            0.01882346665514532
+          ]
+        },
+        "Ev": {
+          "diferencia": -0.0576505618060274,
+          "ic95": [
+            -0.2718981727143986,
+            0.16344916304895388
+          ]
+        },
+        "conjunto": {
+          "diferencia": -0.08433954479342623,
+          "ic95": [
+            -0.2112145715578208,
+            0.04233237546359744
+          ]
+        }
+      }
+    },
+    "D2": {
+      "todos": {
+        "Ca": {
+          "diferencia": -0.08606569050669949,
+          "ic95": [
+            -0.19236121570769643,
+            0.019856821949811674
+          ]
+        },
+        "Ev": {
+          "diferencia": -0.02121668671937027,
+          "ic95": [
+            -0.20221648656277036,
+            0.1536216081584667
+          ]
+        },
+        "conjunto": {
+          "diferencia": -0.05364118861303488,
+          "ic95": [
+            -0.15884963818472544,
+            0.04905948400567356
+          ]
+        }
+      },
+      "minimo_4": {
+        "Ca": {
+          "diferencia": -0.10668574831828431,
+          "ic95": [
+            -0.23474750597880759,
+            0.020878299381914944
+          ]
+        },
+        "Ev": {
+          "diferencia": -0.024625718007425135,
+          "ic95": [
+            -0.226427061643397,
+            0.17043647342874718
+          ]
+        },
+        "conjunto": {
+          "diferencia": -0.06565573316285472,
+          "ic95": [
+            -0.1848985225114751,
+            0.05177542944215631
+          ]
+        }
+      }
+    }
+  },
+  "analisis": {
+    "D1": {
+      "todos": {
+        "Ca": {
+          "diferencia": -0.08937721859582137,
+          "ic95": [
+            -0.1958375290517839,
+            0.01745443307813797
+          ]
+        },
+        "Ev": {
+          "diferencia": -0.06045476154780666,
+          "ic95": [
+            -0.25820058601373186,
+            0.14186322459269363
+          ]
+        },
+        "conjunto": {
+          "diferencia": -0.07491599007181401,
+          "ic95": [
+            -0.188116753043851,
+            0.0381116798000486
+          ]
+        }
+      },
+      "minimo_4": {
+        "Ca": {
+          "diferencia": -0.11090241299222686,
+          "ic95": [
+            -0.23940261420625755,
+            0.018155788271553928
+          ]
+        },
+        "Ev": {
+          "diferencia": -0.06395239628183841,
+          "ic95": [
+            -0.28334261153176177,
+            0.16124706114585144
+          ]
+        },
+        "conjunto": {
+          "diferencia": -0.08742740463703264,
+          "ic95": [
+            -0.21559891064419637,
+            0.04029132307391818
+          ]
+        }
+      }
+    },
+    "D2": {
+      "todos": {
+        "Ca": {
+          "diferencia": -0.08660093753939235,
+          "ic95": [
+            -0.19167482867115998,
+            0.018621387095713805
+          ]
+        },
+        "Ev": {
+          "diferencia": -0.02695470332612654,
+          "ic95": [
+            -0.21368792239806095,
+            0.15186814418417205
+          ]
+        },
+        "conjunto": {
+          "diferencia": -0.056777820432759446,
+          "ic95": [
+            -0.16392759566103426,
+            0.047324946051709046
+          ]
+        }
+      },
+      "minimo_4": {
+        "Ca": {
+          "diferencia": -0.10736531297489604,
+          "ic95": [
+            -0.23434483056402886,
+            0.01950176318482728
+          ]
+        },
+        "Ev": {
+          "diferencia": -0.030686501981153302,
+          "ic95": [
+            -0.23820489238314335,
+            0.1682962079817953
+          ]
+        },
+        "conjunto": {
+          "diferencia": -0.06902590747802467,
+          "ic95": [
+            -0.19054794841862566,
+            0.04994739607254254
+          ]
+        }
+      }
+    }
+  },
+  "valores_verificados": 498
+}
