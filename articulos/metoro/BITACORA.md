@@ -94,3 +94,7 @@ La hoja privada de cotejo se completó en una copia con los dictámenes de los t
 ## M13 · Del canto a la edición de Jaussen
 
 Se recuperó el [impreso completo de 1893](fuentes/JAUSSEN.md) y se verificaron la responsabilidad de Alazard, la división por rayas, el carácter selectivo del repertorio y los recuentos por objeto. Coinciden las 83 líneas. Los 4.310 caracteres y los 4.222 segmentos corresponden a unidades distintas. Se deja constancia de la procedencia, licencia y huella del PDF, sin alterar la matriz.
+
+## M14 · Atribución y crítica de fuentes
+
+Se actualizó la [revisión bibliográfica](BIBLIOGRAFIA.md) con Routledge, Kanada, Horley y colaboradores, Kieviet y Melka y Schoch. Se distinguieron los resúmenes de los capítulos 9, 20 y 28 de Fischer y el acceso indirecto a la p. 53. El libro de Fischer sigue pendiente de lectura íntegra. Se documentó también la discrepancia en el localizador de La Rame.
