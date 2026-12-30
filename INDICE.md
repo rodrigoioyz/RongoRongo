@@ -2,6 +2,8 @@
 
 [Portada](README.md) · [Contexto](README.md#contexto) · [Referencias](docs/BIBLIOGRAFIA.md#referencias) · [Protocolo para una prueba nueva](iteraciones/plantilla.md)
 
+**Artículo 1 · M01–M09.** [Qué vale el testimonio de Metoro](https://github.com/rodrigoioyz/RongoRongo/blob/3cc36e3f739bf27eec1164d7c8d5555b6c3756e9/articulos/metoro/ARTICULO.md) · [Datos y reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/3cc36e3f739bf27eec1164d7c8d5555b6c3756e9/articulos/metoro/README.md) · [Bibliografía comentada](https://github.com/rodrigoioyz/RongoRongo/blob/3cc36e3f739bf27eec1164d7c8d5555b6c3756e9/articulos/metoro/BIBLIOGRAFIA.md) · [Bitácora](https://github.com/rodrigoioyz/RongoRongo/blob/3cc36e3f739bf27eec1164d7c8d5555b6c3756e9/articulos/metoro/BITACORA.md)
+
 [Auditoría hasta B618](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/README.md) · [Agenda para evitar repeticiones](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/agenda.md) · [Rastro de fuentes](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/rastro.tsv) · [Controles reproducibles](https://github.com/rodrigoioyz/RongoRongo/blob/24245169a42838ae3a21254196b589d4347df3bb/auditoria/metodo.md)
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
