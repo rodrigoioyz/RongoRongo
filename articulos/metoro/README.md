@@ -4,6 +4,10 @@ El recitado de Metoro presenta asociaciones transferibles entre cuatro piezas de
 
 [Leer el manuscrito](ARTICULO.md) · [Ver la figura de sensibilidad](sensibilidad.png)
 
+## Actualización tras la réplica
+
+El [contraste de las ejecuciones](contraste/README.md) documenta los resultados enviados por Claude, la interpretación de los 134 cambios, la autoría del comentario francés de Bv4 y las dos referencias usadas en la prueba de orden. Se puede consultar directamente el [recitado de análisis por línea y segmento](analisis/recitado_98.json), el [vocabulario cotejado](analisis/vocabulario_cotejado.csv) y el [resultado del cotejo de 240 segmentos](contraste/muestra240.json). El fichero de entrada original se conserva para reproducir las cuatro versiones.
+
 ## Qué archivos corresponden al artículo
 
 | Carpeta | Versión | Intervenciones sobre el original | Identificación D1 / D2 | Glosario D1 / D2 |

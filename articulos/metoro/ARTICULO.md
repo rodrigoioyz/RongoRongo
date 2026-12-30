@@ -71,6 +71,8 @@ La matriz original tenía 14.782 posiciones, una vacía. Una revisión inicial m
 
 Después de contrastar la clave revisamos los 343 códigos de frecuencia uno. El vocabulario inicial ya atribuía 31 a una lista de Mamari y señalaba 35 como notas. De los 277 pendientes, 263 coincidieron después de normalizar la grafía, en diez fue necesario revisar la forma o la identificación, tres carecían de palabra propia y uno se unía al siguiente. En Bv9, por ejemplo, el código 382 correspondía a *metimeti*. Cambiar una etiqueta sin variar su código deja intactas las estadísticas. Unir dos códigos o quitar texto editorial puede alterarlas.
 
+En los 61 segmentos iniciales contamos 134 inserciones, eliminaciones o sustituciones mínimas de códigos, omitiendo la posición vacía. Un solo segmento, Bv4.56, contiene 40 posiciones. Incluye la marca editorial alemana *Anm.* y un comentario francés del cuaderno de Jaussen sobre dos plantas llamadas *poporo* (Barthel, 1958, pp. 171, 173 y 178). Se retiró el segmento completo. Las otras 22 apariciones del código de *poporo* se conservaron.
+
 La edición de análisis conserva 60 de las 61 intervenciones iniciales y amplía el cotejo hasta 98 posiciones de segmento del original. En Er7, segmento 40, se conservó *i* en la secuencia *i te hatu hoi* (Barthel, 1958, p. 197). En esa misma línea se restituyeron cuatro segmentos omitidos. Se excluyó una cifra aislada del cómputo verbal y en Ev2 se unieron dos partes separadas por un salto tipográfico. La codificación mantiene *maú* separado de *mau* y reúne *haú* con *hau* en los casos intervenidos. Son decisiones editoriales locales. No se infiere una oposición fonológica a partir de la tilde.
 
 ## 4. Métodos
@@ -156,6 +158,10 @@ En un análisis separado se retuvieron las parejas de apariciones dentro del con
 
 En el escenario de vecino anterior con expresión compartida, la tasa de detección fue de 8 a 16 % a λ = 0,25, de 79 a 87 % a 0,50 y del 100 % a 0,75. Al sortear el lado, las tasas correspondientes bajaron a 2–9 %, 18–25 % y 72–89 %. Cada tasa se estima sobre 100 recitados. Las versiones completa y estricta se aplicaron a los mismos recitados.
 
+Con el primer parche de 61 segmentos, dos ejecuciones con las mismas semillas coincidieron en identificación, glosario, 12 valores *p* observados y 48 tasas de detección. Se registraron diferencias en 48 valores individuales de simulación y tres medias. El cálculo de referencia en Python confirmó los 48 valores de la réplica acelerada. La causa de las discrepancias entre ejecuciones queda abierta.
+
+En ese primer corte, con λ = 0,50 y vecino anterior, la sensibilidad fue de 82–93 % al compartir expresiones entre piezas y de 52–63 % al elegirlas dentro de cada pieza. El cambio de repertorio también afectó a la edición de análisis (figura 1).
+
 ### 5.5. La expresión elegida por el simulador importa
 
 En el escenario original, al inducir una dependencia también se permite que una expresión pase de una tablilla a otra. Para aislar esta decisión repetimos el escenario de λ = 0,50 usando solo expresiones de cada pieza y fijando la asociación dentro de ella. Con el vecino anterior, las tasas pasaron de 79–87 % a 42–57 %. Con lado variable pasaron de 18–25 % a 15–27 %. La detección depende tanto de la dirección de la relación como del repertorio que se deja compartir.
@@ -190,15 +196,15 @@ La exclusión más amplia tiene una razón filológica. Valério (2024, p. 219) 
 
 ### 5.7. Orden de líneas y sentido de los grupos
 
-Se reconstruyó esta prueba a partir de la descripción del borrador porque faltaba el programa original. La asociación por línea es su puntuación media por palabra menos el promedio de todas las rotaciones del recitado, incluida la observada. El sentido se contrasta invirtiendo los grupos dentro de la línea. La matriz ya orienta Ev según el recorrido atribuido a Metoro. Comprobamos la correspondencia interna con ese recorrido.
+La asociación por línea es su puntuación media por palabra menos la media de todas las rotaciones del recitado, incluida la observada. Como control, se usaron solo giros de cuatro o más segmentos en ambos sentidos. Así se reprodujeron 498 medidas del primer parche de 61 segmentos. En cada una de las 83 líneas de ambas ediciones se midieron la asociación, el sentido y la proporción de grupos con lagunas. Faltaba el programa original para replicar exactamente los sorteos. El sentido se mide al invertir los grupos. La matriz ya orienta Ev según el recorrido atribuido a Metoro.
 
 Las ocho líneas de Ev favorecieron el sentido del recitado en ambas ediciones. Bajo simetría independiente de las diferencias por línea, solo una de las 256 inversiones de signo produce una suma al menos tan alta (*p* unilateral = 0,0039). Las dos cifras provienen del mismo testimonio. Una posible reasignación de seis signos entre Ev1 y Ev2 señalada por Guy (1999, fig. 2) limita la seguridad sobre esos límites.
 
-En Ca se altera la secuencia de las líneas. Permutar parejas intactas de línea y recitado deja invariable la media. Para describir las caras se promediaron las diferencias Ca menos Cb y Ev menos Er, con igual peso por tablilla. En 20.000 remuestreos de líneas estratificados por cara se obtuvo −0,075 nats por palabra en D1 (IC del 95 % de −0,188 a 0,038) y −0,057 en D2 (−0,164 a 0,047). El contraste mezcla recorrido y contenido. Los intervalos permiten tanto una pérdida moderada como una diferencia próxima a cero.
+En Ca se altera la secuencia de las líneas. Permutar parejas intactas de línea y recitado deja invariable la media. Para describir las caras se promediaron las diferencias Ca menos Cb y Ev menos Er, con igual peso por tablilla. En 20.000 remuestreos de líneas estratificados por cara se obtuvo −0,075 nats por palabra en D1 (IC del 95 % de −0,188 a 0,038) y −0,057 en D2 (−0,164 a 0,047). Al excluir giros cortos se obtuvo −0,087 en D1 (−0,216 a 0,040) y −0,069 en D2 (−0,191 a 0,050). El contraste mezcla recorrido y contenido. Todos los intervalos admiten una pérdida moderada y valores próximos a cero.
 
 ## 6. Discusión
 
-Se pueden reconocer 78 líneas y, al mismo tiempo, acertar cerca del 40 % de las predicciones verbales del glosario. No hay contradicción. Para identificar una línea basta con que varias pistas en conjunto la distingan de sus competidoras. Para acertar una aparición se exige una palabra particular en una ventana estrecha. Ninguna de las dos cifras equivale a una fracción descifrada de la escritura.
+El 94 % de acierto por línea y el 40 % por aparición responden a preguntas distintas. Varias pistas juntas pueden identificar una línea. El glosario debe anticipar una palabra particular dentro de una ventana estrecha. Ninguna cifra mide qué fracción de la escritura se ha descifrado.
 
 Un resultado favorable al nombramiento sería que la apariencia del signo predijera el vocablo registrado incluso después de controlar el contexto. Este trabajo mide la estabilidad de las asociaciones y carece de una clasificación independiente y ciega de lo representado. Por eso el resultado de vecinos no permite preferir de forma concluyente el nombramiento a una lectura logográfica o a una práctica en la que se combinan denominación y memoria.
 
@@ -216,7 +222,7 @@ El registro de Jaussen conserva asociaciones entre signos y expresiones que se m
 
 ### Datos, código y asistencia de IA
 
-Los datos, los parches y los programas se conservan en el [repositorio del estudio](https://github.com/rodrigoioyz/RongoRongo/tree/bda5a21f2afb89b5d2783bab7eb637b8c90ec6f0/articulos/metoro). La bitácora distingue los archivos iniciales de los resultados reproducidos. El suplemento documenta las fuentes y los límites del cotejo.
+Los datos, los parches y los programas se conservan en el [repositorio del estudio](https://github.com/rodrigoioyz/RongoRongo/tree/2e709e0f9edc8876a0bc276e68be886b1b4a31b0/articulos/metoro). La bitácora distingue los archivos iniciales de los resultados reproducidos. El suplemento documenta las fuentes y los límites del cotejo.
 
 El estudio es exploratorio y se diseñó sin prerregistro. El autor planteó la pregunta y reunió el corpus. Claude propuso y programó las pruebas iniciales y redactó el primer borrador. ChatGPT y Codex intervinieron en la revisión bibliográfica, el cotejo de imágenes, la reconstrucción de programas, las simulaciones y la revisión del texto. La responsabilidad de las interpretaciones y de la versión presentada corresponde al autor.
 

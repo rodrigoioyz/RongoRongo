@@ -81,6 +81,12 @@ Los resultados son computacionalmente concordantes para las conclusiones publica
 
 ## M11 · Reconstrucción del orden, cotejo y depósito del recitado
 
-Se verificaron 498 medidas por línea. La referencia externa excluye los giros de menos de cuatro segmentos. El [contraste de ambas ventanas](contraste/README.md) conserva los intervalos con los mismos remuestreos y precisa por qué no puede identificarse el efecto causal del orden del recorrido.
+Se verificaron 498 medidas en total, tres para cada línea de ambas ediciones. La referencia externa excluye los giros de menos de cuatro segmentos. El [contraste de ambas ventanas](contraste/README.md) conserva los intervalos con los mismos remuestreos y precisa por qué no puede identificarse el efecto causal del orden del recorrido.
 
 El balance de 134 se reconstruye como operaciones mínimas de edición, excluida la posición vacía. Se distingue el comentario del cuaderno de Jaussen en Bv4.56 de la indicación alemana de la edición. Se registran los [240 dictámenes asistidos por IA](contraste/muestra240.json), incluidas las once incógnitas, y se publica el [registro verbal corregido](analisis/recitado_98.json) que se usa en el artículo. La matriz original sigue disponible.
+
+## M12 · Manuscrito posterior al contraste
+
+Se añadió el recuento operativo de 134 modificaciones en la primera propuesta y el origen del comentario de Bv4. Se incorporó la verificación con las mismas semillas, con los límites de la concordancia numérica. La sección 5.7 explicita las dos referencias de desplazamiento. Los resultados principales, los resúmenes y la figura siguen referidos al [corte de 98 segmentos y su auditoría](https://github.com/rodrigoioyz/RongoRongo/tree/2e709e0f9edc8876a0bc276e68be886b1b4a31b0/articulos/metoro). La primera versión del artículo [se conserva en M09](https://github.com/rodrigoioyz/RongoRongo/blob/3cc36e3f739bf27eec1164d7c8d5555b6c3756e9/articulos/metoro/ARTICULO.md).
+
+La hoja privada de cotejo se completó en una copia con los dictámenes de los tres revisores de IA. Para solicitar una evaluación humana ciega hace falta una plantilla sin respuestas. El suplemento público identifica al autor. El depósito en GitHub no supone el envío a una revista.
