@@ -1,0 +1,42 @@
+{
+ "detalle": [
+  {
+   "serie": "b",
+   "alto074": 0.59592243,
+   "alto021": 0.24468285,
+   "diferenciaCentros074menos021": -0.57771676,
+   "superior": "074fy",
+   "total": 0.9980194
+  },
+  {
+   "serie": "f",
+   "alto074": 0.28184733,
+   "alto021": 0.67054616,
+   "diferenciaCentros074menos021": 0.49108849,
+   "superior": "021",
+   "total": 0.96728523
+  }
+ ],
+ "comparaciones": [
+  {
+   "B": "074fy",
+   "F": "074fy",
+   "similitud": 0.51271561
+  },
+  {
+   "B": "074fy",
+   "F": "021",
+   "similitud": 0.63796065
+  },
+  {
+   "B": "021",
+   "F": "074fy",
+   "similitud": 0.40239142
+  },
+  {
+   "B": "021",
+   "F": "021",
+   "similitud": 0.42648865
+  }
+ ]
+}
