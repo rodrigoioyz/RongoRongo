@@ -1,0 +1,63 @@
+{
+ "balance": [
+  {
+   "tipo": "fin071",
+   "n": 16,
+   "conIntervalo": 6,
+   "finales": 2,
+   "enTrios": [
+    "Ia09#43@3",
+    "Ia03#102@3",
+    "Ia12#99@2"
+   ],
+   "cortes": {
+    "otro": 8,
+    "barra": 2,
+    "incierto": 2,
+    "inicio": 4
+   }
+  },
+  {
+   "tipo": "300",
+   "n": 3,
+   "conIntervalo": 1,
+   "finales": 1,
+   "enTrios": [
+    "Ia06#110@3"
+   ],
+   "cortes": {
+    "otro": 1,
+    "barra": 1,
+    "inicio": 1
+   }
+  },
+  {
+   "tipo": "073f",
+   "n": 4,
+   "conIntervalo": 4,
+   "finales": 1,
+   "enTrios": [
+    "Ia07#101@3",
+    "Ia07#107@2",
+    "Ia06#69@2"
+   ],
+   "cortes": {
+    "barra": 1,
+    "otro": 3
+   }
+  },
+  {
+   "tipo": "foco",
+   "n": 2,
+   "conIntervalo": 2,
+   "finales": 2,
+   "enTrios": [
+    "Ia01#94@3",
+    "Ia13#26@3"
+   ],
+   "cortes": {
+    "inicio": 2
+   }
+  }
+ ]
+}
