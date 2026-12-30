@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B729 · Dónde buscar evidencia para contrastar una lectura](brechas/fuentes.md)** · [16 recursos y formas de acceso](brechas/fuentes.tsv)
+
+El Smithsonian conserva fotografías de dos manuscritos con explicaciones de signos. Queda por comprobar si dependen de publicaciones anteriores. Para comparar P y Q, véanse [la diferencia de siglas entre fuentes, B727](brechas/petersburgo.md), y [el cotejo de los 120 fragmentos de Garshin, B728](brechas/garshin.md). La tabla web mezcla dos líneas en Qr6. Pr8, Qr8 y Qv4 coinciden con la transcripción T al retirar blancos.
+
 **[B725–B726 · Antecedentes y controles de la fórmula de Tahua y Q](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/comparadores.md)** · [Dos pruebas de permutación](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/azarPares.md)
 
 Barthel ya propuso 306.3 como posible inicio de sección y Sproat relacionó los cuatro lugares con Hr7. En T, la coincidencia de 306.003 – 028.095 en tres familias se mantiene por números y se pierde al exigir las letras de variante. Al permutar los campos de dos componentes, aparece al menos una combinación cualquiera en tres familias en el 38,77 % de los ensayos por línea y el 61,45 % de los locales, con el ajuste descrito en [B726](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/azarPares.md). La singularidad observada tiene por sí sola poca fuerza para identificar una fórmula lingüística.

@@ -75,6 +75,9 @@
 - [B724 · Diez preguntas, resultados y condiciones para resolverlas](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/README.md)
 - [B725 · Qué aportan las letras de variante al comparar los cuatro pasajes ya alineados por Sproat con Hr7](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/comparadores.md)
 - [B726 · Cuánto se repiten los pares de campos al permutar sus posiciones en T](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/azarPares.md)
+- [B727 · Las siglas de P y Q en la publicación rusa de 1949 y las fuentes de las fotografías](brechas/petersburgo.md)
+- [B728 · Cotejo de Garshin con T y mezcla de dos líneas bajo el rótulo Qr6](brechas/garshin.md) · [29 líneas](brechas/garshin_lineas.tsv) · [120 fragmentos](brechas/garshin_tramos.tsv) · [Verificador](brechas/garshin.cjs)
+- [B729 · Archivos y recursos para contrastar una lectura](brechas/fuentes.md) · [16 localizadores y condiciones de acceso](brechas/fuentes.tsv)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

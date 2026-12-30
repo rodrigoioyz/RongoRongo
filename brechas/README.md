@@ -2,6 +2,8 @@
 
 [Planes B712](plan.md) y [B713](planLengua.md) · [Resultados reproducibles](metodo.md) · [Pruebas para material nuevo](reserva.md) · [Estudio previo de Tahua y Q](../signo028/README.md)
 
+[Fuentes y archivos B729](fuentes.md) · [Inventario de acceso](fuentes.tsv) · [P y Q en 1949, B727](petersburgo.md) · [Cotejo de Garshin, B728](garshin.md)
+
 **La fórmula 306.003 – 028.095 sobresale por la constancia de su agrupación gráfica. Su traducción al rapanui antiguo sigue abierta.** El contraste se hizo sin recitados de tablillas. Se publican también los intentos que no permitieron elegir entre hipótesis.
 
 ## Qué se ha podido comprobar

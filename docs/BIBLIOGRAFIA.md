@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **Fuentes para contrastar lecturas, B727–B729.** [Inventario de archivos, impresos y recursos de lengua](../brechas/fuentes.md) y [signaturas y acceso](../brechas/fuentes.tsv). El [suplemento de Ol’derogge de 1949](../brechas/petersburgo.md) documenta el origen de las imágenes. Para el uso de Garshin consúltese el [cotejo de las transcripciones de P y Q](../brechas/garshin.md).
 - **Listas de nombres.** Las 97 filas de V1 y V2 proceden de Horley (2012, tabla 1, pp. 58–61). La digitalización, las normalizaciones y sus comparaciones pertenecen al proyecto. La lectura de nombres tiene antecedentes en Davletshin (2012a).
 - **Transcripción y recitación.** Los códigos y los [pasajes atribuidos a Metoro](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf) se consultaron en Barthel (1958, pp. 169–225). Para evaluar el alcance del testimonio se consideró a Guy (1999). Las fuentes del archivo de Spaelti (s. f.) incluyen a Barthel (1958), Fischer (1997) y Englert (1993), según el [aviso de procedencia del archivo](https://www.kohaumotu.org/Rongorongo/copyright.html). Estas obras también se citan para indicar esa dependencia documental.
 - **Repertorio de Jaussen.** La edición póstuma de 1893 y el registro de las sesiones reproducido en Barthel proceden del mismo testimonio. El [cotejo por página](../articulos/metoro/fuentes/JAUSSEN.md) y la [bibliografía del artículo](../articulos/metoro/BIBLIOGRAFIA.md) documentan sus diferencias.
