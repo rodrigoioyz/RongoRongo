@@ -90,3 +90,7 @@ El balance de 134 se reconstruye como operaciones mínimas de edición, excluida
 Se añadió el recuento operativo de 134 modificaciones en la primera propuesta y el origen del comentario de Bv4. Se incorporó la verificación con las mismas semillas, con los límites de la concordancia numérica. La sección 5.7 explicita las dos referencias de desplazamiento. Los resultados principales, los resúmenes y la figura siguen referidos al [corte de 98 segmentos y su auditoría](https://github.com/rodrigoioyz/RongoRongo/tree/2e709e0f9edc8876a0bc276e68be886b1b4a31b0/articulos/metoro). La primera versión del artículo [se conserva en M09](https://github.com/rodrigoioyz/RongoRongo/blob/3cc36e3f739bf27eec1164d7c8d5555b6c3756e9/articulos/metoro/ARTICULO.md).
 
 La hoja privada de cotejo se completó en una copia con los dictámenes de los tres revisores de IA. Para solicitar una evaluación humana ciega hace falta una plantilla sin respuestas. El suplemento público identifica al autor. El depósito en GitHub no supone el envío a una revista.
+
+## M13 · Del canto a la edición de Jaussen
+
+Se recuperó el [impreso completo de 1893](fuentes/JAUSSEN.md) y se verificaron la responsabilidad de Alazard, la división por rayas, el carácter selectivo del repertorio y los recuentos por objeto. Coinciden las 83 líneas. Los 4.310 caracteres y los 4.222 segmentos corresponden a unidades distintas. Se deja constancia de la procedencia, licencia y huella del PDF, sin alterar la matriz.
