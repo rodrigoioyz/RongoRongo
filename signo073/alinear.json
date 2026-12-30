@@ -1,0 +1,356 @@
+{
+ "clases": {
+  "D": 9,
+  "S": 38,
+  "F": 17,
+  "O": 5
+ },
+ "ampliadas": {
+  "D": 9,
+  "S": 40,
+  "F": 23,
+  "O": 6
+ },
+ "principal": [
+  {
+   "clases": "DD",
+   "pares": 36,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 1,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "DF",
+   "pares": 153,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 1,
+   "max_equilibrado": 1,
+   "max_con_ambos": 2
+  },
+  {
+   "clases": "DO",
+   "pares": 45,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 2,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "DS",
+   "pares": 342,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 3,
+   "max_equilibrado": 1,
+   "max_con_ambos": 3
+  },
+  {
+   "clases": "FF",
+   "pares": 136,
+   "aptos": 1,
+   "dos_por_lado": 1,
+   "seis_un_lado": 0,
+   "max_un_lado": 3,
+   "max_equilibrado": 3,
+   "max_con_ambos": 6
+  },
+  {
+   "clases": "FO",
+   "pares": 85,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 1,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "FS",
+   "pares": 646,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 2,
+   "max_equilibrado": 1,
+   "max_con_ambos": 2
+  },
+  {
+   "clases": "OO",
+   "pares": 10,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 1,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "OS",
+   "pares": 190,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 1,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "SS",
+   "pares": 703,
+   "aptos": 1,
+   "dos_por_lado": 3,
+   "seis_un_lado": 0,
+   "max_un_lado": 4,
+   "max_equilibrado": 3,
+   "max_con_ambos": 7
+  }
+ ],
+ "extra": [
+  {
+   "clases": "DF",
+   "pares": 54,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 1,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "DO",
+   "pares": 9,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 0,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "DS",
+   "pares": 18,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 0,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "FF",
+   "pares": 117,
+   "aptos": 1,
+   "dos_por_lado": 2,
+   "seis_un_lado": 0,
+   "max_un_lado": 4,
+   "max_equilibrado": 2,
+   "max_con_ambos": 6
+  },
+  {
+   "clases": "FO",
+   "pares": 53,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 1,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "FS",
+   "pares": 274,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 2,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "OO",
+   "pares": 5,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 0,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "OS",
+   "pares": 50,
+   "aptos": 0,
+   "dos_por_lado": 0,
+   "seis_un_lado": 0,
+   "max_un_lado": 1,
+   "max_equilibrado": 0,
+   "max_con_ambos": 0
+  },
+  {
+   "clases": "SS",
+   "pares": 77,
+   "aptos": 1,
+   "dos_por_lado": 1,
+   "seis_un_lado": 0,
+   "max_un_lado": 4,
+   "max_equilibrado": 2,
+   "max_con_ambos": 6
+  }
+ ],
+ "aciertos": [
+  {
+   "clases": "FF",
+   "a": "Qv3#28.1",
+   "b": "Qr8#37.1",
+   "exactas": 1,
+   "familia": 1,
+   "apto": 1,
+   "n": 6,
+   "min": 3,
+   "izq": 3,
+   "der": 3,
+   "camino_izq": "===",
+   "camino_der": "===",
+   "A": "003a-028x.095j-073f-001-057c-001",
+   "B": "003a-028x.095j-073f-001-057c-001"
+  },
+  {
+   "clases": "FF",
+   "a": "Qv4#38.1",
+   "b": "Qr8#37.1",
+   "exactas": 0,
+   "familia": 1,
+   "apto": 1,
+   "n": 6,
+   "min": 2,
+   "izq": 4,
+   "der": 2,
+   "camino_izq": "====",
+   "camino_der": "=x=",
+   "A": "306.003a-028x.095j-073af-001-380.001",
+   "B": "306.003a-028x.095j-073f-001-057c-001"
+  },
+  {
+   "clases": "SS",
+   "a": "Kr2#18.1",
+   "b": "Gr2#8.1",
+   "exactas": 1,
+   "familia": 1,
+   "apto": 1,
+   "n": 7,
+   "min": 3,
+   "izq": 4,
+   "der": 3,
+   "camino_izq": "==x==",
+   "camino_der": "=x==",
+   "A": "006-206s-073.006-200-073.006-222-073V.006-451",
+   "B": "006-206s-073.006-200-073.006-222-073V.006-451"
+  },
+  {
+   "clases": "SS",
+   "a": "Kr2#20.1",
+   "b": "Gr2#10.1",
+   "exactas": 0,
+   "familia": 1,
+   "apto": 1,
+   "n": 6,
+   "min": 2,
+   "izq": 4,
+   "der": 2,
+   "camino_izq": "==x==",
+   "camino_der": "=x=",
+   "A": "006-200-073.006-222-073V.006-451-073.006",
+   "B": "006-200-073.006-222-073V.006-451-073.006"
+  }
+ ],
+ "cercanos": [
+  {
+   "clases": "DS",
+   "a": "Da4#12.1",
+   "b": "Da4#8.1",
+   "exactas": 1,
+   "familia": 1,
+   "apto": 0,
+   "n": 3,
+   "min": 1,
+   "izq": 1,
+   "der": 2,
+   "camino_izq": "x=",
+   "camino_der": "b==",
+   "A": "002:042-073.006-590.052",
+   "B": "002-700-073.064-052.590.052"
+  },
+  {
+   "clases": "DS",
+   "a": "Ia10#103.1",
+   "b": "Ia10#64.1",
+   "exactas": 1,
+   "familia": 1,
+   "apto": 0,
+   "n": 3,
+   "min": 0,
+   "izq": 0,
+   "der": 3,
+   "camino_izq": "",
+   "camino_der": "===",
+   "A": "073.064.076-075-720",
+   "B": "073.006.076.075-720"
+  },
+  {
+   "clases": "DS",
+   "a": "Ia14#71.1",
+   "b": "Ia02#4.1",
+   "exactas": 1,
+   "familia": 1,
+   "apto": 0,
+   "n": 2,
+   "min": 1,
+   "izq": 1,
+   "der": 1,
+   "camino_izq": "a=",
+   "camino_der": "=",
+   "A": "076-070-073.006.076",
+   "B": "076-073.064.076"
+  },
+  {
+   "clases": "DF",
+   "a": "Ia13#26.1",
+   "b": "Ia02#4.1",
+   "exactas": 1,
+   "familia": 1,
+   "apto": 0,
+   "n": 2,
+   "min": 1,
+   "izq": 1,
+   "der": 1,
+   "camino_izq": "a=",
+   "camino_der": "a=",
+   "A": "076-011-073f-027.076",
+   "B": "076-073.064.076"
+  },
+  {
+   "clases": "FS",
+   "a": "Ia13#26.1",
+   "b": "Ia14#71.1",
+   "exactas": 1,
+   "familia": 1,
+   "apto": 0,
+   "n": 2,
+   "min": 1,
+   "izq": 1,
+   "der": 1,
+   "camino_izq": "x=",
+   "camino_der": "a=",
+   "A": "076-011-073f-027.076",
+   "B": "076-070-073.006.076"
+  }
+ ]
+}
