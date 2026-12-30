@@ -1,0 +1,33 @@
+c	tipo	muestra	n	legibles	aciertos028	otros	cero	fin
+T	otra base.003	todos	310	290	1	289	11	9
+T	otra base.003	sin B690	309	289	0	289	11	9
+T	306+003 continuo	todos	24	24	8	16	0	0
+T	306+003 continuo	sin B690	16	16	0	16	0	0
+T	306.003 unido	todos	23	23	8	15	0	0
+T	306.003 unido	sin B690	15	15	0	15	0	0
+T	306.003a exacto	todos	11	11	7	4	0	0
+T	306.003a exacto	sin B690	4	4	0	4	0	0
+T	306.otro	todos	11	10	0	10	0	1
+T	306.otro	sin B690	11	10	0	10	0	1
+T	003 suelto	todos	21	20	0	20	1	0
+T	003 suelto	sin B690	21	20	0	20	1	0
+D1	otra base.003	todos	312	291	1	290	12	9
+D1	otra base.003	sin B690	311	290	0	290	12	9
+D1	306+003 continuo	todos	24	24	8	16	0	0
+D1	306+003 continuo	sin B690	16	16	0	16	0	0
+D1	306.003 unido	todos	23	23	8	15	0	0
+D1	306.003 unido	sin B690	15	15	0	15	0	0
+D1	003 suelto	todos	21	20	0	20	1	0
+D1	003 suelto	sin B690	21	20	0	20	1	0
+D1	306.otro	todos	12	11	0	11	0	1
+D1	306.otro	sin B690	12	11	0	11	0	1
+D2	otra base.003	todos	303	298	0	298	5	0
+D2	otra base.003	sin B690	303	298	0	298	5	0
+D2	306+003 continuo	todos	27	27	9	18	0	0
+D2	306+003 continuo	sin B690	18	18	0	18	0	0
+D2	306.003 unido	todos	27	27	9	18	0	0
+D2	306.003 unido	sin B690	18	18	0	18	0	0
+D2	306.otro	todos	11	10	0	10	1	0
+D2	306.otro	sin B690	11	10	0	10	1	0
+D2	003 suelto	todos	30	27	0	27	3	0
+D2	003 suelto	sin B690	30	27	0	27	3	0
