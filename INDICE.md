@@ -6,6 +6,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [Variantes entre piezas, estilos y ediciones](#variantes-entre-piezas-estilos-y-ediciones)
 - [Barras del Bastón y predicción de 076](#barras-del-bastón-y-predicción-de-076)
 - [La elección de 099 y el orden de 605](#la-elección-de-099-y-el-orden-de-605)
 - [Posición de las figuras en las inscripciones](#posición-de-las-figuras-en-las-inscripciones)
@@ -26,6 +27,27 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## Variantes entre piezas, estilos y ediciones
+
+- [B634 · Qué debe sobrevivir al cambiar de pieza, estilo y edición](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/plan.md)
+- [B635 · Inventario literal de catorce objetos antes de fundir variantes](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/literal.md)
+- [B636 · Cómo contrastar dos dibujos sin reutilizar la etiqueta como prueba](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/planImagen.md)
+- [B637 · Ocho contrastes atraviesan estilos y familias textuales](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/perfiles.md)
+- [B638 · Veinticinco cambios de base en lugares de una misma pieza](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/cruce.md)
+- [B639 · Qué puede comprobarse en 5.355 pares de dibujos](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/trazos.md)
+- [B640 · Seis contrastes gráficos reconocibles al cambiar de pieza y dibujante](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/imagen.md)
+- [B641 · Predicción de 022f por sus vecinos en otras familias](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/planEntorno.md)
+- [B642 · Qué conservan H, P y Q en el mismo lugar del texto](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/copias.md)
+- [B643 · Los contornos distinguen 022f, sus vecinos no lo anticipan en otras familias](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/entorno.md)
+- [B644 · Qué rasgos físicos pueden explicar f y t en los dibujos](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/planRasgos.md)
+- [B645 · El contorno de 022f y el límite de la explicación para 522f](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/rasgos.md)
+- [B646 · Verificación exacta de los cuatro contrastes entre dos objetos](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/exactas.md)
+- [B647 · 001 y 001t entre vecinos idénticos en una misma línea de P](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/posicion.md)
+- [B648 · Visor de 1.530 grafías y contraste de las dos series de dibujos](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/visor.md)
+- [B649 · ¿Coinciden los escribas más de lo esperable por frecuencia?](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/planFrecuencia.md)
+- [B650 · Los detalles coinciden en más pasajes de los esperados por frecuencia](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/frecuencia.md)
+- [B651 · Inventario gráfico y conservación entre piezas, estilos y ediciones](https://github.com/rodrigoioyz/RongoRongo/blob/80da8757b9f834d83c8283da1abc37edceaaf843/variantes/README.md)
 
 ## Barras del Bastón y predicción de 076
 
