@@ -48,3 +48,9 @@ El cotejo final aporta 4.222 segmentos y 14.709 posiciones verbales. El control 
 En la prueba de vecinos los cuatro valores p están entre 0,6060 y 0,8653. La sensibilidad al 50 % de dependencia con el grupo anterior oscila entre 79 y 87 % y con lado variable entre 18 y 25 %. Son frecuencias de superar el percentil interpolado. Usar el umbral p ≤ 0,05 altera 12 de 48 tasas y hasta cuatro puntos porcentuales. La ampliación por pieza y los ensayos de error se registran aparte.
 
 El control de orden distingue la secuencia de las líneas de la orientación de los grupos dentro de la línea. La prueba de numerales exige coincidencia de cantidad y de posición. Se añaden exclusiones de Ca6–9 y Ca5–9, con menor evidencia según el alcance.
+
+## M07 · Antecedentes y revisión histórica
+
+Se corrigió la prioridad de la inversión de Keiti. Barthel ya discutió el recorrido y la comparación en los dos sentidos. Se incorporaron los antecedentes cuantitativos de Scheuermann y rochal y el estudio de hipótesis alternativas al nombramiento. Se precisó qué fuentes se han contrastado por pasaje o se conocen a través de otras ediciones. La ficha de Jaussen y los resúmenes editoriales de Fischer no sustituyen sus textos completos.
+
+El [corte de datos y programas](https://github.com/rodrigoioyz/RongoRongo/tree/72ffc6f50950241b0ab880ee4fe47cc223ffd373/articulos/metoro) conserva la numeración de las versiones y separa la propuesta inicial de la matriz utilizada en el artículo.
