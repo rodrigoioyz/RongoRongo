@@ -2,15 +2,15 @@
 
 El recitado de Metoro presenta asociaciones transferibles entre cuatro piezas de Rapa Nui. Este análisis estudia esas asociaciones. No asigna lecturas a los signos. Para los antecedentes y el historial de enmiendas véanse [Bibliografía comentada](BIBLIOGRAFIA.md) y [Bitácora](BITACORA.md).
 
-[Leer el manuscrito](ARTICULO.md) · [Ver la figura de sensibilidad](sensibilidad.png)
+[Leer el manuscrito](ARTICULO.md) · [Ver la figura de sensibilidad](sensibilidad.png) · [Índice general](../../INDICE.md)
 
 ## Archivos de publicación · M16
 
-[PDF](Metoro_M16.pdf) · [Word firmado](Metoro_M16.docx) · [Word sin firma](Metoro_M16_Anonimo.docx) · [Suplemento de reproducción](Suplemento_Metoro_M16.zip) · [Facsímil de Jaussen de 1893](https://simurg.csic.es/download/attachment/2116694/4305229)
+[PDF](Metoro_M16.pdf) · [Word firmado](Metoro_M16.docx) · [Word sin firma](Metoro_M16_Anonimo.docx) · [Suplemento de reproducción](Suplemento_Metoro_M16.zip) · [Facsímil de Jaussen de 1893](Jaussen_1893_CSIC.pdf)
 
-La copia de Word sin firma omite el nombre del autor. El enlace al repositorio y el ZIP permiten identificarlo. El suplemento conserva la [instantánea M16](https://github.com/rodrigoioyz/RongoRongo/tree/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro) con la que se preparó el artículo. Las [huellas SHA-256](SHA256SUMS_M16.txt) permiten comprobar los cuatro archivos y el PDF del CSIC una vez descargado como `Jaussen_1893_CSIC.pdf`.
+La copia de Word sin firma omite el nombre del autor. El enlace al repositorio y el ZIP permiten identificarlo. El suplemento conserva la [instantánea M16](https://github.com/rodrigoioyz/RongoRongo/tree/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f/articulos/metoro) con la que se preparó el artículo. Las [huellas SHA-256](SHA256SUMS_M16.txt) permiten verificar los cinco archivos desde esta carpeta. En Linux, ejecutar `sha256sum -c SHA256SUMS_M16.txt`. En PowerShell, `Get-FileHash -Algorithm SHA256 -LiteralPath .\Jaussen_1893_CSIC.pdf` permite cotejar el PDF con la primera entrada de la lista.
 
-El facsímil procede de la Biblioteca Tomás Navarro Tomás del CSIC. El CSIC lo distribuye bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Véanse el [registro de Simurg](https://simurg.csic.es/view/2116694) y el [cotejo por página](fuentes/JAUSSEN.md).
+El facsímil se conserva sin modificaciones. Procede de la Biblioteca Tomás Navarro Tomás del CSIC y se distribuye bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Véanse el [registro de Simurg](https://simurg.csic.es/view/2116694) y el [cotejo por página](fuentes/JAUSSEN.md).
 
 ## Revisión de fuentes y filología · M13–M16
 

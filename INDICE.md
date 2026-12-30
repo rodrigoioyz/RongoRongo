@@ -4,7 +4,7 @@
 
 ## Artículo 1 · Qué vale el testimonio de Metoro
 
-[Leer el artículo](articulos/metoro/ARTICULO.md) · [Datos y reproducción](articulos/metoro/README.md) · [Bitácora M01–M17](articulos/metoro/BITACORA.md)
+[Leer el artículo](articulos/metoro/ARTICULO.md) · [Datos y reproducción](articulos/metoro/README.md) · [Bitácora M01–M18](articulos/metoro/BITACORA.md)
 
 | Archivo | Contenido |
 |---|---|
@@ -12,7 +12,7 @@
 | [Word firmado](articulos/metoro/Metoro_M16.docx) | Manuscrito editable de Rodrigo Oyarzún |
 | [Word sin firma](articulos/metoro/Metoro_M16_Anonimo.docx) | Copia para evaluación anónima. El repositorio y el suplemento identifican al autor |
 | [Suplemento en ZIP](articulos/metoro/Suplemento_Metoro_M16.zip) | Datos, programas, resultados e instrucciones de reproducción de M16 |
-| [Jaussen, 1893, facsímil completo](https://simurg.csic.es/download/attachment/2116694/4305229) | Biblioteca Tomás Navarro Tomás, CSIC. [Procedencia y licencia CC BY-NC-SA 4.0](articulos/metoro/fuentes/JAUSSEN.md) |
+| [Jaussen, 1893, facsímil completo](articulos/metoro/Jaussen_1893_CSIC.pdf) | 40 páginas de PDF, 32 de obra. [Biblioteca Tomás Navarro Tomás, CSIC](https://simurg.csic.es/view/2116694). [Procedencia y licencia CC BY-NC-SA 4.0](articulos/metoro/fuentes/JAUSSEN.md) |
 
 [Bibliografía comentada](articulos/metoro/BIBLIOGRAFIA.md) · [Recitado corregido](articulos/metoro/analisis/recitado_98.json) · [Contraste entre versiones](articulos/metoro/contraste/README.md) · [Cotejo de Jaussen](articulos/metoro/fuentes/JAUSSEN.md) · [Control filológico](articulos/metoro/filologia/README.md) · [Huellas SHA-256](articulos/metoro/SHA256SUMS_M16.txt)
 

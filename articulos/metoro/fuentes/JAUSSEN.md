@@ -2,9 +2,9 @@
 
 Tepano Jaussen, *L’île de Pâques. Historique, écriture et répertoire des signes des tablettes ou bois d’hibiscus intelligents*. Redacción póstuma de Ildefonse Alazard a partir de los apuntes de Jaussen. París, E. Leroux, 1893. La atribución consta en la cubierta.
 
-[Registro permanente](https://simurg.csic.es/view/2116694) · [Facsímil completo](https://simurg.csic.es/download/attachment/2116694/4305229) · Biblioteca Tomás Navarro Tomás, CSIC, Simurg. La copia digital se distribuye bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Se enlaza el ejemplar de la biblioteca, sin incorporarlo a la licencia del código.
+[Facsímil en el repositorio](../Jaussen_1893_CSIC.pdf) · [Registro permanente](https://simurg.csic.es/view/2116694) · [Descarga del CSIC](https://simurg.csic.es/download/attachment/2116694/4305229) · Biblioteca Tomás Navarro Tomás, CSIC, Simurg. La copia digital se distribuye bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). El [ejemplar archivado](../Jaussen_1893_CSIC.pdf) conserva la licencia de la biblioteca. Se cambió el nombre del archivo y se mantuvo intacto su contenido.
 
-Ejemplar consultado el 30 de diciembre de 2026, archivo 9918463350404201.pdf, 16.670.557 bytes, 40 imágenes, 32 páginas de obra. SHA-256 del archivo descargado `836089d34a1eba7d9c4131d55386ec9e26cc5b9742e710fd74680c9c732a3426`. Para las páginas citadas, sumar cuatro a la paginación del impreso. En las tablas ilustradas hay que leer la imagen por columnas. El texto reconocido automáticamente puede mezclar entradas contiguas.
+Ejemplar consultado el 30 de diciembre de 2026, archivo 9918463350404201.pdf, 16.670.557 bytes, 40 imágenes, 32 páginas de obra. SHA-256 del archivo descargado `836089d34a1eba7d9c4131d55386ec9e26cc5b9742e710fd74680c9c732a3426`. La huella coincide con la del [listado de la entrega](../SHA256SUMS_M16.txt). Para las páginas citadas, sumar cuatro a la paginación del impreso. En las tablas ilustradas hay que leer la imagen por columnas. El texto reconocido automáticamente puede mezclar entradas contiguas.
 
 ## Del canto a la página
 
@@ -37,4 +37,4 @@ Al dejar una pieza fuera se comprueba si las asociaciones del registro se mantie
 
 ## Un cambio en el grado de certeza
 
-En la nota que separa XIV y XV de Mamari, [Barthel (1958), p. 193, margen 246](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=25), el anotador describe el desplazamiento a la parte inferior de la cara opuesta. El cambio de tema se introduce mediante una comparación hipotética. En la edición de [Jaussen (1893), p. 17](https://simurg.csic.es/download/attachment/2116694/4305229#page=21), el cambio de asunto se presenta como un hecho. No se sabe en qué etapa cambió la formulación. No son dos observaciones independientes, y el tema no se deduce de la estadística de orden.
+En la nota que separa XIV y XV de Mamari, [Barthel (1958), p. 193, margen 246](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=25), el anotador describe el desplazamiento a la parte inferior de la cara opuesta. El cambio de tema se introduce mediante una comparación hipotética. En la edición de [Jaussen (1893), p. 17](../Jaussen_1893_CSIC.pdf#page=21), el cambio de asunto se presenta como un hecho. No se sabe en qué etapa cambió la formulación. No son dos observaciones independientes, y el tema no se deduce de la estadística de orden.

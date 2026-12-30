@@ -33,7 +33,7 @@ Kieviet, P. (2017). [*A grammar of Rapa Nui*](https://doi.org/10.5281/zenodo.235
 
 ## Dos productos de las mismas sesiones
 
-El diseño es descriptivo y posterior a la observación de algunos ejemplos. Se escogió la [p. 32 del repertorio de Jaussen](https://simurg.csic.es/download/attachment/2116694/4305229#page=36) y se inventariaron todas sus entradas. Hay diez filas en la columna izquierda (A) y once en la derecha (I). A9 solo tiene glosa francesa. Las veinte restantes se compararon por orden de palabra con las etiquetas operativas del [corte de 98 segmentos](../analisis/recitado_98.json). Los códigos de las dos columnas son locales a la página y no identifican tablillas.
+El diseño es descriptivo y posterior a la observación de algunos ejemplos. Se escogió la [p. 32 del repertorio de Jaussen](../Jaussen_1893_CSIC.pdf#page=36) (p. 36 del PDF) y se inventariaron todas sus entradas. Hay diez filas en la columna izquierda (A) y once en la derecha (I). A9 solo tiene glosa francesa. Las veinte restantes se compararon por orden de palabra con las etiquetas operativas del [corte de 98 segmentos](../analisis/recitado_98.json). Los códigos de las dos columnas son locales a la página y no identifican tablillas.
 
 Se normalizaron mayúsculas, espacio en blanco y punto final, sin cambiar letras, tildes, guiones ni divisiones de palabras. En I3 se segmentó la inicial como partícula separada. Se excluyeron de la coincidencia las ventanas que contienen la etiqueta múltiple 574. No se atraviesan límites de segmento. Estas son coincidencias con el vocabulario digital, que ya incorpora decisiones editoriales. No se estiman equivalencias entre dibujos.
 

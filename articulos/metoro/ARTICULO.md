@@ -248,7 +248,7 @@ Al aprender asociaciones en tres tablillas y predecir qué recitado corresponde 
 
 ### Datos, código y asistencia de IA
 
-Los datos, los parches y los programas se conservan en el [repositorio del estudio](https://github.com/rodrigoioyz/RongoRongo/tree/88a0482c8390b7b43d4f36436796841f997070c7/articulos/metoro). La bitácora distingue los archivos iniciales de los resultados reproducidos. El suplemento documenta las fuentes y los límites del cotejo.
+Los datos, los parches y los programas se conservan en el [repositorio del estudio](README.md). Véase también la [versión de los datos utilizada en el análisis](https://github.com/rodrigoioyz/RongoRongo/tree/88a0482c8390b7b43d4f36436796841f997070c7/articulos/metoro). La [bitácora](BITACORA.md) distingue los archivos iniciales de los resultados reproducidos. El suplemento documenta las fuentes y los límites del cotejo.
 
 El estudio es exploratorio y se diseñó sin prerregistro. El autor planteó la pregunta y reunió el corpus. Claude propuso y programó las pruebas iniciales y redactó el primer borrador. ChatGPT y Codex intervinieron en la revisión bibliográfica, el cotejo de imágenes, la reconstrucción de programas, las simulaciones y la revisión del texto. La responsabilidad de las interpretaciones y de la versión presentada corresponde al autor.
 
@@ -274,7 +274,7 @@ Horley, P. (2005). Allographic variations and statistical analysis of the rongor
 
 Horley, P., Davletshin, A. y Wieczorek, R. (2018). How many scripts were there on Easter Island? En Z. Jakubowska-Vorbrich (ed.), *The Sleep of Reason Produces Monsters. Misconceptions about Easter Island in the Light of 21st Century Science* (pp. 323–468). University of Warsaw y Museum of the History of the Polish Popular Movement. [Texto del capítulo](https://www.academia.edu/43898597/How_Many_Scripts_Were_There_On_Easter_Island).
 
-Jaussen, T. (1893). *L’île de Pâques. Historique, écriture et répertoire des signes des tablettes ou bois d’hibiscus intelligents*. Redacción póstuma de I. Alazard. E. Leroux. [Facsímil de la Biblioteca Tomás Navarro Tomás, CSIC](https://simurg.csic.es/view/2116694).
+Jaussen, T. (1893). *L’île de Pâques. Historique, écriture et répertoire des signes des tablettes ou bois d’hibiscus intelligents*. Redacción póstuma de I. Alazard. E. Leroux. [Facsímil de la Biblioteca Tomás Navarro Tomás, CSIC](Jaussen_1893_CSIC.pdf). [Registro de procedencia](https://simurg.csic.es/view/2116694).
 
 Kanada, G. N. (2000). Reseña de *Rongorongo: The Easter Island Script. History, Traditions, Texts*, de S. R. Fischer. *Oceanic Linguistics, 39*(1), 199–203. [doi.org/10.1353/ol.2000.0005](https://doi.org/10.1353/ol.2000.0005).
 

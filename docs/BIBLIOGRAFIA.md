@@ -8,6 +8,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 - **Listas de nombres.** Las 97 filas de V1 y V2 proceden de Horley (2012, tabla 1, pp. 58–61). La digitalización, las normalizaciones y sus comparaciones pertenecen al proyecto. La lectura de nombres tiene antecedentes en Davletshin (2012a).
 - **Transcripción y recitación.** Los códigos y los [pasajes atribuidos a Metoro](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf) se consultaron en Barthel (1958, pp. 169–225). Para evaluar el alcance del testimonio se consideró a Guy (1999). Las fuentes del archivo de Spaelti (s. f.) incluyen a Barthel (1958), Fischer (1997) y Englert (1993), según el [aviso de procedencia del archivo](https://www.kohaumotu.org/Rongorongo/copyright.html). Estas obras también se citan para indicar esa dependencia documental.
+- **Repertorio de Jaussen.** La edición póstuma de 1893 y el registro de las sesiones reproducido en Barthel proceden del mismo testimonio. El [cotejo por página](../articulos/metoro/fuentes/JAUSSEN.md) y la [bibliografía del artículo](../articulos/metoro/BIBLIOGRAFIA.md) documentan sus diferencias.
 - **D1.** El identificador `b08f391fbd305705fb2942ba9f8ca54d5826290a` corresponde al contenido de `ga_lstm/tablets/tablets.json` en Rongopy (Gregorio de Souza, 2023). Se verificó su coincidencia exacta con el archivo en el commit `f7f6e80de273d756f68215b351c05df986e1fa70`. Para el Bastón se identificó además el commit `ac2f977e5a2216f9dcff2699b19578f9e9ac85fc` de *santiago-staff*. El depósito de datos (Gregorio de Souza, 2024) y el artículo publicado (Gregorio de Souza, 2025) se citan por separado.
 - **D2.** La revisión de 006 y las matrices que usan los programas son transformaciones del proyecto. La [descripción del corpus](https://rongorongo.top/about) documenta la dependencia entre Rongorongo Research Platform (s. f.) y Spaelti (s. f.). Para contrastar resultados hay que conservar la versión de cada programa.
 - **Cotejo visual.** El visor del ERC INSCRIBE Project (s. f.) de la Universidad de Bolonia se cita como recurso externo. El repositorio no incorpora los modelos 3D. El pectoral de The Metropolitan Museum of Art aporta una comparación material para R044.
@@ -80,6 +81,8 @@ Horley, P. (2021). *Rongorongo: Inscribed objects from Rapa Nui*. Rapanui Press.
 Hunt, T. L., & Lipo, C. P. (2006). Late colonization of Easter Island. *Science, 311*(5767), 1603–1606. https://doi.org/10.1126/science.1121879
 
 Inui, Y. (2014). ロンゴロンゴ記号とインダス文字に関連はあるか [Statistical analyses of the relationship between the Indus script and Rongorongo sign]. *Kotonoha, 142*, 17–38. https://kodaimoji.chowder.jp/pdf/pdf11/inui142.pdf
+
+Jaussen, T. (1893). *L’île de Pâques. Historique, écriture et répertoire des signes des tablettes ou bois d’hibiscus intelligents* (I. Alazard, redacción póstuma). E. Leroux. [Facsímil](../articulos/metoro/Jaussen_1893_CSIC.pdf) de la [Biblioteca Tomás Navarro Tomás, CSIC](https://simurg.csic.es/view/2116694). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 Kieviet, P. (2017). *A grammar of Rapa Nui*. Language Science Press. https://doi.org/10.5281/zenodo.235525
 
@@ -189,6 +192,7 @@ La tabla agrupa los antecedentes de cada contraste. Las citas de los HTML aparec
 
 | Informe | Fuentes para el cotejo |
 |---|---|
+| [Artículo 1 · Qué vale el testimonio de Metoro](../articulos/metoro/ARTICULO.md) | Jaussen (1893, pp. 14–18, 29 y 32) y Barthel (1958, pp. 169–202). Véanse la [revisión de fuentes](../articulos/metoro/BIBLIOGRAFIA.md) y el [control filológico](../articulos/metoro/filologia/README.md). |
 | [R021 · 144 y 059](../informes/Rongorongo_144_y_hau.html) | Barthel, 1958; Davletshin, 2012b; Davletshin, 2017; Spaelti, s. f.; Valério, 2024 |
 | [R022 · Conteo](../informes/Conteo_y_lectura_144.html) | Barthel, 1958; Biblioteca Nacional de Chile, s. f.; Kieviet, 2017; Spaelti, s. f.; Valério, 2024 |
 | [R023 · HPQ 3–4–2](../informes/Las_cuatro_entradas_HPQ.html) | Barthel, 1958; Davletshin, 2017; Kieviet, 2017; MoeVarua Rapa Nui, 2016; Spaelti, s. f.; Valério, 2024 |

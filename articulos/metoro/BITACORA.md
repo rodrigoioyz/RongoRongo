@@ -112,3 +112,11 @@ Se verificaron las versiones PDF y Word de 17 páginas, con cuatro tablas, una f
 ## M17 · Integración en la rama principal
 
 Se reunieron en `main` la investigación, el PDF y las dos versiones en Word del artículo, el suplemento de reproducción y la referencia al [facsímil completo de Jaussen](fuentes/JAUSSEN.md). Se publicaron las [huellas SHA-256](SHA256SUMS_M16.txt) de los cinco archivos de la entrega. La integración conserva el historial de la [rama de investigación hasta M16](https://github.com/rodrigoioyz/RongoRongo/tree/a5e9ef8f0eaaa2c82413fbff84d731a01e23867f) y las entradas de la [portada y el índice de la rama principal](https://github.com/rodrigoioyz/RongoRongo/tree/b99fae9ed9de69d852736989501a80451410c793). El manuscrito sigue en M16. El cambio de ubicación no altera los análisis ni supone el envío a una revista.
+
+## M18 · Facsímil de Jaussen y verificación de la entrega
+
+El [PDF incorporado a la raíz de la rama principal](https://github.com/rodrigoioyz/RongoRongo/blob/d4fdcee37add8c066ea4aa8af246328800487cbf/Jaussen_1893_CSIC.pdf) se trasladó a la carpeta del artículo como [Jaussen_1893_CSIC.pdf](Jaussen_1893_CSIC.pdf). Se conservó el mismo objeto de Git, de 16.670.557 bytes. El [registro de procedencia](fuentes/JAUSSEN.md) identifica a la Biblioteca Tomás Navarro Tomás del CSIC y la licencia CC BY-NC-SA 4.0.
+
+Las [cinco huellas SHA-256](SHA256SUMS_M16.txt) coinciden con las copias de la entrega. Se cotejaron también los 87 archivos de datos, programas y figura del [suplemento de M16](Suplemento_Metoro_M16.zip) que corresponden a rutas del repositorio. De ellos, 52 son idénticos byte a byte y los otros 35 difieren solo en los saltos de línea. Se verificó el manifiesto interno del ZIP.
+
+Se actualizaron la [portada](../../README.md), el [índice](../../INDICE.md), las bibliografías y los enlaces a la fuente. Las referencias a versiones históricas se conservan para reproducir el estudio. Los resultados científicos, el PDF del artículo, los dos documentos de Word y el ZIP permanecen en M16.
