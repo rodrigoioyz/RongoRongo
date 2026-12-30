@@ -1,0 +1,1872 @@
+{
+ "codigos_nuevos": {
+  "800": "haúa",
+  "801": "maú",
+  "802": "moea",
+  "803": "hakairia"
+ },
+ "correcciones": [
+  {
+   "linea": "Br1",
+   "segmento": 16,
+   "antes": [
+    20,
+    21,
+    22,
+    2
+   ],
+   "despues": [
+    [
+     20,
+     21,
+     22,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br1",
+   "segmento": 19,
+   "antes": [
+    16,
+    27,
+    2,
+    5,
+    3,
+    6
+   ],
+   "despues": [
+    [
+     16,
+     27,
+     49,
+     5,
+     3,
+     6
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br1",
+   "segmento": 25,
+   "antes": [
+    7,
+    16,
+    26,
+    2,
+    5,
+    3,
+    4
+   ],
+   "despues": [
+    [
+     7,
+     16,
+     26,
+     49,
+     5,
+     3,
+     4
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br1",
+   "segmento": 35,
+   "antes": [
+    16,
+    45,
+    2
+   ],
+   "despues": [
+    [
+     16,
+     45,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br3",
+   "segmento": 13,
+   "antes": [
+    13,
+    3,
+    6,
+    97,
+    3,
+    28,
+    16,
+    83,
+    98
+   ],
+   "despues": [
+    [
+     13,
+     3,
+     6,
+     97,
+     3,
+     28,
+     16,
+     64
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "mau"
+  },
+  {
+   "linea": "Br3",
+   "segmento": 28,
+   "antes": [
+    20,
+    21,
+    108,
+    1
+   ],
+   "despues": [
+    [
+     20,
+     21,
+     108,
+     53
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "tu"
+  },
+  {
+   "linea": "Br3",
+   "segmento": 29,
+   "antes": [
+    33,
+    3,
+    28,
+    16,
+    109,
+    5,
+    3,
+    93,
+    1
+   ],
+   "despues": [
+    [
+     33,
+     3,
+     28,
+     16,
+     109,
+     5,
+     3,
+     93,
+     53
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "tu"
+  },
+  {
+   "linea": "Br4",
+   "segmento": 19,
+   "antes": [
+    16,
+    110,
+    33,
+    3,
+    40,
+    1,
+    110,
+    98,
+    35,
+    13,
+    3,
+    28,
+    20,
+    21,
+    39,
+    2,
+    3,
+    87
+   ],
+   "despues": [
+    [
+     16,
+     110,
+     33,
+     3,
+     40,
+     187,
+     110,
+     98,
+     35,
+     13,
+     3,
+     28,
+     20,
+     21,
+     39,
+     2,
+     3,
+     87
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "utu"
+  },
+  {
+   "linea": "Br4",
+   "segmento": 29,
+   "antes": [
+    7,
+    21,
+    129,
+    95,
+    28,
+    130,
+    87,
+    131,
+    16,
+    132,
+    21,
+    129,
+    95,
+    28,
+    133,
+    134,
+    7,
+    135
+   ],
+   "despues": [
+    [
+     7,
+     21,
+     129,
+     95,
+     28,
+     130,
+     87,
+     21,
+     129,
+     95,
+     28,
+     133,
+     134,
+     7,
+     135
+    ]
+   ],
+   "tipo": "nota",
+   "impreso": "(durchgestrichen: kua kake)"
+  },
+  {
+   "linea": "Br4",
+   "segmento": 34,
+   "antes": [
+    7,
+    16,
+    1,
+    138,
+    139,
+    116,
+    16,
+    133,
+    140,
+    141
+   ],
+   "despues": [
+    [
+     7,
+     16,
+     1
+    ]
+   ],
+   "tipo": "nota",
+   "impreso": "(darüber: „ou: kua tua, sont polis“)"
+  },
+  {
+   "linea": "Br6",
+   "segmento": 3,
+   "antes": [
+    16,
+    168,
+    41,
+    2
+   ],
+   "despues": [
+    [
+     16,
+     168,
+     41,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br6",
+   "segmento": 32,
+   "antes": [
+    28,
+    124,
+    2
+   ],
+   "despues": [
+    [
+     28,
+     124,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br6",
+   "segmento": 51,
+   "antes": [
+    16,
+    107,
+    2,
+    20,
+    33,
+    3,
+    178
+   ],
+   "despues": [
+    [
+     16,
+     107,
+     49,
+     20,
+     33,
+     3,
+     178
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br6",
+   "segmento": 55,
+   "antes": [
+    16,
+    85,
+    2
+   ],
+   "despues": [
+    [
+     16,
+     85,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br6",
+   "segmento": 57,
+   "antes": [
+    16,
+    1,
+    110,
+    2,
+    5,
+    3,
+    93
+   ],
+   "despues": [
+    [
+     16,
+     1,
+     110,
+     49,
+     5,
+     3,
+     93
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br7",
+   "segmento": 25,
+   "antes": [
+    7,
+    16,
+    190,
+    2,
+    36,
+    178
+   ],
+   "despues": [
+    [
+     7,
+     16,
+     190,
+     49,
+     36,
+     178
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br8",
+   "segmento": 2,
+   "antes": [
+    20,
+    21,
+    153,
+    2
+   ],
+   "despues": [
+    [
+     20,
+     21,
+     153,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br8",
+   "segmento": 27,
+   "antes": [
+    16,
+    1,
+    33,
+    36,
+    93
+   ],
+   "despues": [
+    [
+     16,
+     53,
+     33,
+     36,
+     93
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "tu"
+  },
+  {
+   "linea": "Br8",
+   "segmento": 34,
+   "antes": [
+    16,
+    1
+   ],
+   "despues": [
+    [
+     16,
+     53
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "tu"
+  },
+  {
+   "linea": "Br8",
+   "segmento": 36,
+   "antes": [
+    20,
+    21,
+    213,
+    3,
+    178
+   ],
+   "despues": [
+    [
+     20,
+     21,
+     38,
+     3,
+     178
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "tuki"
+  },
+  {
+   "linea": "Br8",
+   "segmento": 47,
+   "antes": [
+    7,
+    40,
+    160,
+    2
+   ],
+   "despues": [
+    [
+     7,
+     40,
+     160,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br8",
+   "segmento": 49,
+   "antes": [
+    16,
+    46,
+    72,
+    2,
+    20
+   ],
+   "despues": [
+    [
+     16,
+     46,
+     72,
+     49,
+     20
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Br9",
+   "segmento": 3,
+   "antes": [
+    16,
+    192,
+    2,
+    2,
+    3,
+    145
+   ],
+   "despues": [
+    [
+     16,
+     192,
+     49,
+     2,
+     36,
+     145
+    ]
+   ],
+   "tipo": "acento/palabra",
+   "impreso": "ïa to"
+  },
+  {
+   "linea": "Br9",
+   "segmento": 30,
+   "antes": [
+    3,
+    178,
+    74,
+    153,
+    2
+   ],
+   "despues": [
+    [
+     3,
+     178,
+     74,
+     153,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Bv1",
+   "segmento": 9,
+   "antes": [
+    40,
+    0,
+    39,
+    2
+   ],
+   "despues": [
+    [
+     40,
+     0,
+     39,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Bv1",
+   "segmento": 17,
+   "antes": [
+    16,
+    39,
+    2,
+    5,
+    3,
+    252
+   ],
+   "despues": [
+    [
+     16,
+     39,
+     49,
+     5,
+     3,
+     252
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Bv1",
+   "segmento": 32,
+   "antes": [
+    16,
+    64,
+    2
+   ],
+   "despues": [
+    [
+     16,
+     64,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "ïa"
+  },
+  {
+   "linea": "Bv3",
+   "segmento": 37,
+   "antes": [
+    13,
+    3,
+    178,
+    16,
+    190,
+    33
+   ],
+   "despues": [
+    [
+     13,
+     3,
+     178,
+     16,
+     190,
+     99
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "ke"
+  },
+  {
+   "linea": "Bv4",
+   "segmento": 56,
+   "antes": [
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    296,
+    140,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    300,
+    312,
+    313,
+    314,
+    288,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    304,
+    322,
+    323,
+    324,
+    325,
+    300,
+    326
+   ],
+   "despues": [],
+   "tipo": "nota",
+   "impreso": "(Anm.:) La Vergerette… tatouage"
+  },
+  {
+   "linea": "Bv5",
+   "segmento": 37,
+   "antes": [
+    33,
+    3,
+    111,
+    16,
+    27,
+    5,
+    3,
+    41,
+    83
+   ],
+   "despues": [
+    [
+     33,
+     3,
+     111,
+     16,
+     27,
+     5,
+     3,
+     41,
+     801
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Bv8",
+   "segmento": 7,
+   "antes": [
+    20,
+    21,
+    1,
+    64,
+    5,
+    3,
+    159
+   ],
+   "despues": [
+    [
+     20,
+     21,
+     1,
+     20,
+     5,
+     3,
+     159
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "mai"
+  },
+  {
+   "linea": "Bv8",
+   "segmento": 42,
+   "antes": [
+    131,
+    16,
+    190,
+    72,
+    3,
+    178
+   ],
+   "despues": [],
+   "tipo": "nota",
+   "impreso": "(durchgestrichen: kua haati hia te kava)"
+  },
+  {
+   "linea": "Bv12",
+   "segmento": 22,
+   "antes": [
+    20,
+    21,
+    55,
+    131,
+    227,
+    72
+   ],
+   "despues": [
+    [
+     20,
+     21,
+     55,
+     72
+    ]
+   ],
+   "tipo": "nota",
+   "impreso": "(durchgestrichen: ua)"
+  },
+  {
+   "linea": "Ab1",
+   "segmento": 22,
+   "antes": [
+    7,
+    4,
+    83,
+    49
+   ],
+   "despues": [
+    [
+     7,
+     4,
+     801,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab1",
+   "segmento": 71,
+   "antes": [
+    3,
+    104,
+    226,
+    2,
+    3,
+    169
+   ],
+   "despues": [
+    [
+     3,
+     28,
+     226,
+     2,
+     3,
+     169
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "tagata"
+  },
+  {
+   "linea": "Ab2",
+   "segmento": 7,
+   "antes": [
+    83,
+    49
+   ],
+   "despues": [
+    [
+     801,
+     49
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab2",
+   "segmento": 43,
+   "antes": [
+    28,
+    83
+   ],
+   "despues": [
+    [
+     28,
+     801
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab2",
+   "segmento": 62,
+   "antes": [
+    2,
+    83,
+    3,
+    111
+   ],
+   "despues": [
+    [
+     2,
+     801,
+     3,
+     111
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab3",
+   "segmento": 19,
+   "antes": [
+    83,
+    76
+   ],
+   "despues": [
+    [
+     801,
+     76
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab3",
+   "segmento": 21,
+   "antes": [
+    83,
+    76
+   ],
+   "despues": [
+    [
+     801,
+     76
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab3",
+   "segmento": 46,
+   "antes": [
+    83,
+    76
+   ],
+   "despues": [
+    [
+     801,
+     76
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab3",
+   "segmento": 54,
+   "antes": [
+    83,
+    2,
+    3,
+    6
+   ],
+   "despues": [
+    [
+     801,
+     2,
+     3,
+     6
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab3",
+   "segmento": 98,
+   "antes": [
+    0,
+    83,
+    2,
+    3,
+    71
+   ],
+   "despues": [
+    [
+     0,
+     801,
+     2,
+     3,
+     71
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab4",
+   "segmento": 75,
+   "antes": [
+    9,
+    3,
+    28,
+    83
+   ],
+   "despues": [
+    [
+     9,
+     3,
+     28,
+     801
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab5",
+   "segmento": 14,
+   "antes": [
+    5,
+    15,
+    83,
+    2,
+    3,
+    95
+   ],
+   "despues": [
+    [
+     5,
+     15,
+     801,
+     2,
+     3,
+     95
+    ]
+   ],
+   "tipo": "acento",
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab5",
+   "segmento": 85,
+   "antes": [
+    83,
+    3,
+    392,
+    49
+   ],
+   "despues": [
+    [
+     83,
+     3,
+     416,
+     49
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "hahe"
+  },
+  {
+   "linea": "Ab7",
+   "segmento": 6,
+   "antes": [
+    15,
+    31,
+    5,
+    3,
+    4
+   ],
+   "despues": [
+    [
+     15,
+     144,
+     5,
+     3,
+     4
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "nohoga"
+  },
+  {
+   "linea": "Aa1",
+   "segmento": 65,
+   "antes": [
+    33,
+    28
+   ],
+   "despues": [
+    [
+     36,
+     28
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "to"
+  },
+  {
+   "linea": "Aa6",
+   "segmento": 11,
+   "antes": [
+    41,
+    82,
+    99,
+    203,
+    13,
+    3,
+    6
+   ],
+   "despues": [
+    [
+     41,
+     82,
+     3,
+     203,
+     13,
+     3,
+     6
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "te"
+  },
+  {
+   "linea": "Cb4",
+   "segmento": 14,
+   "antes": [
+    640,
+    40,
+    39,
+    5,
+    3,
+    66,
+    189
+   ],
+   "despues": [],
+   "tipo": "nota",
+   "impreso": "(ausgestrichen: manu rere ki te hau tea)"
+  },
+  {
+   "linea": "Cb10",
+   "segmento": 1,
+   "antes": [
+    0,
+    188
+   ],
+   "despues": [
+    [
+     74,
+     188
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "ku"
+  },
+  {
+   "linea": "Cb10",
+   "segmento": 3,
+   "antes": [
+    188
+   ],
+   "despues": [
+    [
+     572
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "hakarava"
+  },
+  {
+   "linea": "Cb12",
+   "segmento": 19,
+   "antes": [
+    5,
+    3,
+    265,
+    194
+   ],
+   "despues": [
+    [
+     3,
+     265,
+     194
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "te vage Rei"
+  },
+  {
+   "linea": "Er1",
+   "segmento": 22,
+   "antes": [
+    7,
+    28,
+    27,
+    29
+   ],
+   "despues": [
+    [
+     7,
+     245,
+     29,
+     7
+    ]
+   ],
+   "tipo": "pasaje",
+   "impreso": "e agaagata era e"
+  },
+  {
+   "linea": "Er1",
+   "segmento": 23,
+   "antes": [
+    5,
+    593,
+    13,
+    36,
+    111,
+    7
+   ],
+   "despues": [],
+   "tipo": "pasaje",
+   "impreso": "no está en el impreso"
+  },
+  {
+   "linea": "Er2",
+   "segmento": 34,
+   "antes": [
+    7,
+    28,
+    133,
+    102,
+    2,
+    3,
+    87
+   ],
+   "despues": [
+    [
+     7,
+     28,
+     53,
+     102,
+     2,
+     3,
+     87
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "tu"
+  },
+  {
+   "linea": "Er5",
+   "segmento": 37,
+   "antes": [
+    40,
+    190
+   ],
+   "despues": [
+    [
+     40,
+     371
+    ]
+   ],
+   "tipo": "palabra",
+   "impreso": "haaati"
+  },
+  {
+   "linea": "Er7",
+   "segmento": 13,
+   "antes": [
+    3,
+    70
+   ],
+   "despues": [
+    [
+     3,
+     70
+    ],
+    [
+     802
+    ],
+    [
+     3,
+     37
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     70
+    ]
+   ],
+   "tipo": "pasaje",
+   "impreso": "faltan: moea – te pepe – te henua – te rima"
+  },
+  {
+   "linea": "Er7",
+   "segmento": 21,
+   "antes": [
+    null
+   ],
+   "despues": [],
+   "tipo": "pasaje",
+   "impreso": "2 (sin palabra)"
+  },
+  {
+   "linea": "Er7",
+   "segmento": 34,
+   "antes": [
+    194,
+    694
+   ],
+   "despues": [
+    [
+     194,
+     803
+    ]
+   ],
+   "tipo": "pasaje",
+   "impreso": "Rei hakairia"
+  },
+  {
+   "linea": "Br2",
+   "segmento": 14,
+   "antes": [
+    33,
+    3,
+    40,
+    67,
+    68
+   ],
+   "despues": [
+    [
+     33,
+     3,
+     40,
+     68
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 174,
+   "impreso": "hakaumi"
+  },
+  {
+   "linea": "Br3",
+   "segmento": 11,
+   "antes": [
+    2,
+    36,
+    95,
+    7,
+    36,
+    19
+   ],
+   "despues": [
+    [
+     2,
+     36,
+     95,
+     7,
+     36,
+     13,
+     19
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 174,
+   "impreso": "o tahina"
+  },
+  {
+   "linea": "Br7",
+   "segmento": 34,
+   "antes": [
+    33,
+    36,
+    175,
+    16,
+    194
+   ],
+   "despues": [
+    [
+     33,
+     36,
+     209,
+     16,
+     194
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 176,
+   "impreso": "vaé"
+  },
+  {
+   "linea": "Br8",
+   "segmento": 28,
+   "antes": [
+    24,
+    5,
+    3,
+    210
+   ],
+   "despues": [
+    [
+     24,
+     5,
+     3,
+     6
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 176,
+   "impreso": "henua"
+  },
+  {
+   "linea": "Bv4",
+   "segmento": 39,
+   "antes": [
+    16,
+    43,
+    5,
+    15,
+    43,
+    43
+   ],
+   "despues": [
+    [
+     16,
+     43,
+     5,
+     15,
+     172
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 178,
+   "impreso": "haga-haga, corte tipográfico"
+  },
+  {
+   "linea": "Bv6",
+   "segmento": 10,
+   "antes": [
+    74,
+    341,
+    342
+   ],
+   "despues": [
+    [
+     74,
+     241
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 179,
+   "impreso": "kikiu"
+  },
+  {
+   "linea": "Bv6",
+   "segmento": 27,
+   "antes": [
+    5,
+    55,
+    98,
+    5,
+    3,
+    48
+   ],
+   "despues": [
+    [
+     5,
+     800,
+     5,
+     3,
+     48
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 179,
+   "impreso": "haúa"
+  },
+  {
+   "linea": "Ab1",
+   "segmento": 68,
+   "antes": [
+    2,
+    3,
+    40,
+    83,
+    2,
+    3,
+    194
+   ],
+   "despues": [
+    [
+     2,
+     3,
+     40,
+     801,
+     2,
+     3,
+     194
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 182,
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab2",
+   "segmento": 51,
+   "antes": [
+    83,
+    2,
+    3,
+    344
+   ],
+   "despues": [
+    [
+     801,
+     2,
+     3,
+     344
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 182,
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab2",
+   "segmento": 79,
+   "antes": [
+    7,
+    40,
+    83,
+    2,
+    3,
+    76
+   ],
+   "despues": [
+    [
+     7,
+     40,
+     801,
+     2,
+     3,
+     76
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 182,
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab3",
+   "segmento": 66,
+   "antes": [
+    83,
+    2,
+    3,
+    76
+   ],
+   "despues": [
+    [
+     801,
+     2,
+     3,
+     76
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 183,
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab3",
+   "segmento": 10,
+   "antes": [
+    0,
+    392,
+    5,
+    3,
+    76
+   ],
+   "despues": [
+    [
+     0,
+     81,
+     5,
+     3,
+     76
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 182,
+   "impreso": "hahaú"
+  },
+  {
+   "linea": "Ab7",
+   "segmento": 41,
+   "antes": [
+    83,
+    3,
+    64,
+    3,
+    66,
+    189
+   ],
+   "despues": [
+    [
+     83,
+     3,
+     801,
+     3,
+     66,
+     189
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 185,
+   "impreso": "maú"
+  },
+  {
+   "linea": "Ab8",
+   "segmento": 33,
+   "antes": [
+    74,
+    55,
+    98
+   ],
+   "despues": [
+    [
+     74,
+     800
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 185,
+   "impreso": "haúa"
+  },
+  {
+   "linea": "Aa4",
+   "segmento": 15,
+   "antes": [
+    16,
+    55,
+    49
+   ],
+   "despues": [
+    [
+     16,
+     66,
+     49
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 187,
+   "impreso": "haú"
+  },
+  {
+   "linea": "Aa6",
+   "segmento": 10,
+   "antes": [
+    33,
+    3,
+    607,
+    608,
+    609
+   ],
+   "despues": [
+    [
+     33,
+     3,
+     594,
+     609
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 188,
+   "impreso": "nahe pugapuga"
+  },
+  {
+   "linea": "Aa7",
+   "segmento": 111,
+   "antes": [
+    16,
+    55
+   ],
+   "despues": [
+    [
+     16,
+     66
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 189,
+   "impreso": "haú"
+  },
+  {
+   "linea": "Cb5",
+   "segmento": 9,
+   "antes": [
+    28,
+    83,
+    123,
+    345
+   ],
+   "despues": [
+    [
+     28,
+     801,
+     123,
+     345
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 191,
+   "impreso": "maú"
+  },
+  {
+   "linea": "Cb13",
+   "segmento": 7,
+   "antes": [
+    3,
+    48,
+    196,
+    55
+   ],
+   "despues": [
+    [
+     3,
+     48,
+     196,
+     66
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 193,
+   "impreso": "haú"
+  },
+  {
+   "linea": "Ca6",
+   "segmento": 3,
+   "antes": [
+    16,
+    66,
+    3,
+    55,
+    13,
+    36,
+    66,
+    189
+   ],
+   "despues": [
+    [
+     16,
+     66,
+     3,
+     66,
+     13,
+     36,
+     66,
+     189
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 194,
+   "impreso": "haú"
+  },
+  {
+   "linea": "Er4",
+   "segmento": 51,
+   "antes": [
+    3,
+    685,
+    7,
+    48,
+    196,
+    55,
+    166
+   ],
+   "despues": [
+    [
+     3,
+     685,
+     7,
+     48,
+     196,
+     66,
+     166
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 196,
+   "impreso": "haú"
+  },
+  {
+   "linea": "Ev6",
+   "segmento": 31,
+   "antes": [
+    55,
+    72
+   ],
+   "despues": [
+    [
+     66,
+     72
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 199,
+   "impreso": "haú"
+  },
+  {
+   "linea": "Er9",
+   "segmento": 11,
+   "antes": [
+    700,
+    701
+   ],
+   "despues": [
+    [
+     674
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 197,
+   "impreso": "takaure"
+  },
+  {
+   "linea": "Ev2",
+   "segmento": 12,
+   "antes": [
+    706
+   ],
+   "despues": [
+    [
+     706,
+     3,
+     136
+    ]
+   ],
+   "tipo": "revision_visual",
+   "pagina": 198,
+   "impreso": "aveave te kahi"
+  },
+  {
+   "linea": "Ev2",
+   "segmento": 13,
+   "antes": [
+    3,
+    136
+   ],
+   "despues": [],
+   "tipo": "revision_visual",
+   "pagina": 198,
+   "impreso": "continuación del segmento anterior"
+  }
+ ]
+}

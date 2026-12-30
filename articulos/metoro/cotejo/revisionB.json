@@ -1,0 +1,1627 @@
+{
+  "fuente": "Barthel (1958), pp. 173–181, Aruku-Kurenga I–XXII. Examen visual de facsímiles del PDF Barthel_169-225.pdf, pp. 5–13.",
+  "metodo": "Ronda con claves. Localizadores de segmentos y posiciones desde 1 según la codificación anterior a las correcciones. Las coincidencias de grafía por sí solas no exigen reunir todos los códigos homógrafos.",
+  "correcciones_revisadas": [
+    {
+      "linea": "Br1",
+      "segmento": 16,
+      "pagina": 173,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br1",
+      "segmento": 19,
+      "pagina": 173,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br1",
+      "segmento": 25,
+      "pagina": 173,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br1",
+      "segmento": 35,
+      "pagina": 173,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br3",
+      "segmento": 13,
+      "pagina": 174,
+      "lectura": "mau",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br3",
+      "segmento": 28,
+      "pagina": 174,
+      "lectura": "tu",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br3",
+      "segmento": 29,
+      "pagina": 174,
+      "lectura": "tu",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br4",
+      "segmento": 19,
+      "pagina": 174,
+      "lectura": "utu",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br4",
+      "segmento": 29,
+      "pagina": "174–175",
+      "lectura": "(durchgestrichen: kua kake)",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br4",
+      "segmento": 34,
+      "pagina": 175,
+      "lectura": "(darüber: „ou: kua tua, sont polis“)",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br6",
+      "segmento": 3,
+      "pagina": 175,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br6",
+      "segmento": 32,
+      "pagina": 175,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br6",
+      "segmento": 51,
+      "pagina": 175,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br6",
+      "segmento": 55,
+      "pagina": 175,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br6",
+      "segmento": 57,
+      "pagina": 175,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br7",
+      "segmento": 25,
+      "pagina": "175–176",
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br8",
+      "segmento": 2,
+      "pagina": 176,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br8",
+      "segmento": 27,
+      "pagina": 176,
+      "lectura": "tu",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br8",
+      "segmento": 34,
+      "pagina": 176,
+      "lectura": "tu",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br8",
+      "segmento": 36,
+      "pagina": 176,
+      "lectura": "tuki",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br8",
+      "segmento": 47,
+      "pagina": 176,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br8",
+      "segmento": 49,
+      "pagina": 176,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br9",
+      "segmento": 3,
+      "pagina": 176,
+      "lectura": "kua hati ïa i to toa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Br9",
+      "segmento": 30,
+      "pagina": 176,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv1",
+      "segmento": 9,
+      "pagina": 177,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv1",
+      "segmento": 17,
+      "pagina": 177,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv1",
+      "segmento": 32,
+      "pagina": 177,
+      "lectura": "ïa",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv3",
+      "segmento": 37,
+      "pagina": 178,
+      "lectura": "ke",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv4",
+      "segmento": 56,
+      "pagina": 178,
+      "lectura": "(Anm.:) La Vergerette… tatouage",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv5",
+      "segmento": 37,
+      "pagina": 179,
+      "lectura": "maú",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv8",
+      "segmento": 7,
+      "pagina": 179,
+      "lectura": "mai",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv8",
+      "segmento": 42,
+      "pagina": 180,
+      "lectura": "(durchgestrichen: kua haati hia te kava)",
+      "estado": "respaldada"
+    },
+    {
+      "linea": "Bv12",
+      "segmento": 22,
+      "pagina": 181,
+      "lectura": "mai tae haú (durchgestrichen: ua) hia",
+      "estado": "respaldada"
+    }
+  ],
+  "observaciones_adicionales": [
+    {
+      "linea": "Br2",
+      "segmento": 14,
+      "pagina": 174,
+      "impreso": "ko te manu hakaumi",
+      "observacion": "Eliminar 67. No se observa palabra entre manu y hakaumi.",
+      "propuesta": [
+        33,
+        3,
+        40,
+        68
+      ]
+    },
+    {
+      "linea": "Br3",
+      "segmento": 11,
+      "pagina": 174,
+      "impreso": "i to ihe e to o tahina",
+      "observacion": "Insertar o (13) entre to y tahina.",
+      "propuesta": [
+        2,
+        36,
+        95,
+        7,
+        36,
+        13,
+        19
+      ]
+    },
+    {
+      "linea": "Br7",
+      "segmento": 34,
+      "pagina": 176,
+      "impreso": "ko to vaé kua Rei",
+      "observacion": "El código 175 va en este lugar abrevia vaé. Si se ignoran los acentos, corresponde 209 vae.",
+      "propuesta": [
+        33,
+        36,
+        209,
+        16,
+        194
+      ]
+    },
+    {
+      "linea": "Br8",
+      "segmento": 28,
+      "pagina": 176,
+      "impreso": "koia ki te henua",
+      "observacion": "Sustituir 210 henna por 6 henua.",
+      "propuesta": [
+        24,
+        5,
+        3,
+        6
+      ]
+    },
+    {
+      "linea": "Bv4",
+      "segmento": 39,
+      "pagina": 178,
+      "impreso": "kua haga ki tona haga-\nhaga",
+      "observacion": "La palabra se corta al final del renglón. Si se unen los cortes tipográficos, sustituir 43 43 por 172 hagahaga.",
+      "propuesta": [
+        16,
+        43,
+        5,
+        15,
+        172
+      ]
+    },
+    {
+      "linea": "Bv4",
+      "segmento": 53,
+      "pagina": 178,
+      "impreso": "ma te kotokotoga",
+      "observacion": "Corregir la etiqueta de 292 sin cambiar la serie numérica.",
+      "propuesta": [
+        83,
+        3,
+        292
+      ]
+    },
+    {
+      "linea": "Bv6",
+      "segmento": 10,
+      "pagina": 179,
+      "impreso": "ku kikiu",
+      "observacion": "Sustituir 341 342 por 241 kikiu.",
+      "propuesta": [
+        74,
+        241
+      ]
+    },
+    {
+      "linea": "Bv6",
+      "segmento": 27,
+      "pagina": 179,
+      "impreso": "ki haúa ki te ariki",
+      "observacion": "El digital divide haúa en ha y a. Asignar un código individual a haúa.",
+      "propuesta": [
+        5,
+        "haúa",
+        5,
+        3,
+        48
+      ]
+    },
+    {
+      "linea": "Bv9",
+      "segmento": 24,
+      "pagina": 180,
+      "impreso": "ko te metimeti",
+      "observacion": "Corregir la etiqueta de 382 sin cambiar la serie numérica.",
+      "propuesta": [
+        33,
+        3,
+        382
+      ]
+    }
+  ],
+  "abreviaturas": [
+    {
+      "lectura": "haú",
+      "codigo": 55,
+      "segmentos": [
+        "Br2.2",
+        "Br2.4",
+        "Br2.8",
+        "Br2.18",
+        "Br2.31 (dos veces)",
+        "Bv12.5",
+        "Bv12.22",
+        "Bv12.26",
+        "Bv12.57"
+      ]
+    },
+    {
+      "lectura": "hahaú",
+      "codigo": 392,
+      "segmentos": [
+        "Bv10.22",
+        "Bv11.43",
+        "Bv12.30",
+        "Bv12.32"
+      ]
+    }
+  ],
+  "codigos_unicos": [
+    {
+      "codigo": 10,
+      "csv": "hoatumatua",
+      "linea": "Br1",
+      "segmento": 3,
+      "posicion": 2,
+      "pagina": 173,
+      "lectura": "Hoatumatua",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 52,
+      "csv": "hakahiri",
+      "linea": "Br1",
+      "segmento": 46,
+      "posicion": 2,
+      "pagina": 174,
+      "lectura": "hakahiri",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 54,
+      "csv": "hakahiria",
+      "linea": "Br2",
+      "segmento": 1,
+      "posicion": 6,
+      "pagina": 174,
+      "lectura": "hakahiria",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 59,
+      "csv": "kahua",
+      "linea": "Br2",
+      "segmento": 6,
+      "posicion": 6,
+      "pagina": 174,
+      "lectura": "kahua",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 60,
+      "csv": "auroaroa",
+      "linea": "Br2",
+      "segmento": 6,
+      "posicion": 7,
+      "pagina": 174,
+      "lectura": "auroaroa",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 61,
+      "csv": "hakairi",
+      "linea": "Br2",
+      "segmento": 7,
+      "posicion": 2,
+      "pagina": 174,
+      "lectura": "hakairi",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 63,
+      "csv": "hakanaganagana",
+      "linea": "Br2",
+      "segmento": 10,
+      "posicion": 4,
+      "pagina": 174,
+      "lectura": "hakanaganagana",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 67,
+      "csv": "¿?",
+      "linea": "Br2",
+      "segmento": 14,
+      "posicion": 4,
+      "pagina": 174,
+      "lectura": null,
+      "estado": "sin correlato impreso"
+    },
+    {
+      "codigo": 68,
+      "csv": "hakaumi",
+      "linea": "Br2",
+      "segmento": 14,
+      "posicion": 5,
+      "pagina": 174,
+      "lectura": "hakaumi",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 69,
+      "csv": "hakahoki",
+      "linea": "Br2",
+      "segmento": 15,
+      "posicion": 1,
+      "pagina": 174,
+      "lectura": "hakahoki",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 75,
+      "csv": "hukahuka",
+      "linea": "Br2",
+      "segmento": 28,
+      "posicion": 2,
+      "pagina": 174,
+      "lectura": "hukahuka",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 84,
+      "csv": "humu",
+      "linea": "Br2",
+      "segmento": 37,
+      "posicion": 3,
+      "pagina": 174,
+      "lectura": "humu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 90,
+      "csv": "mahina",
+      "linea": "Br3",
+      "segmento": 3,
+      "posicion": 3,
+      "pagina": 174,
+      "lectura": "mahina",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 92,
+      "csv": "veroga",
+      "linea": "Br3",
+      "segmento": 6,
+      "posicion": 3,
+      "pagina": 174,
+      "lectura": "veroga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 114,
+      "csv": "agaaga",
+      "linea": "Br3",
+      "segmento": 39,
+      "posicion": 8,
+      "pagina": 174,
+      "lectura": "agaaga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 120,
+      "csv": "rama",
+      "linea": "Br4",
+      "segmento": 12,
+      "posicion": 2,
+      "pagina": 174,
+      "lectura": "rama",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 128,
+      "csv": "hakahunu",
+      "linea": "Br4",
+      "segmento": 28,
+      "posicion": 1,
+      "pagina": 174,
+      "lectura": "hakahunu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 138,
+      "csv": "dar",
+      "linea": "Br4",
+      "segmento": 34,
+      "posicion": 4,
+      "pagina": 175,
+      "lectura": "darüber",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 139,
+      "csv": "ber",
+      "linea": "Br4",
+      "segmento": 34,
+      "posicion": 5,
+      "pagina": 175,
+      "lectura": "darüber",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 141,
+      "csv": "polis",
+      "linea": "Br4",
+      "segmento": 34,
+      "posicion": 10,
+      "pagina": 175,
+      "lectura": "polis",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 142,
+      "csv": "viriga",
+      "linea": "Br5",
+      "segmento": 6,
+      "posicion": 3,
+      "pagina": 175,
+      "lectura": "viriga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 143,
+      "csv": "taratu",
+      "linea": "Br5",
+      "segmento": 8,
+      "posicion": 3,
+      "pagina": 175,
+      "lectura": "taratu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 146,
+      "csv": "topo",
+      "linea": "Br5",
+      "segmento": 15,
+      "posicion": 3,
+      "pagina": 175,
+      "lectura": "topo",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 152,
+      "csv": "togavaha",
+      "linea": "Br5",
+      "segmento": 21,
+      "posicion": 5,
+      "pagina": 175,
+      "lectura": "togavaha",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 158,
+      "csv": "tapatuu",
+      "linea": "Br5",
+      "segmento": 27,
+      "posicion": 3,
+      "pagina": 175,
+      "lectura": "tapatuu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 167,
+      "csv": "toia",
+      "linea": "Br6",
+      "segmento": 2,
+      "posicion": 2,
+      "pagina": 175,
+      "lectura": "Toia",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 186,
+      "csv": "teie",
+      "linea": "Br7",
+      "segmento": 20,
+      "posicion": 5,
+      "pagina": 175,
+      "lectura": "teie",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 187,
+      "csv": "utu",
+      "linea": "Br7",
+      "segmento": 22,
+      "posicion": 5,
+      "pagina": 175,
+      "lectura": "utu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 191,
+      "csv": "hai",
+      "linea": "Br7",
+      "segmento": 26,
+      "posicion": 4,
+      "pagina": 176,
+      "lectura": "hai",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 193,
+      "csv": "matahatu",
+      "linea": "Br7",
+      "segmento": 29,
+      "posicion": 6,
+      "pagina": 176,
+      "lectura": "matahatu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 199,
+      "csv": "hakatupuaki",
+      "linea": "Br7",
+      "segmento": 47,
+      "posicion": 1,
+      "pagina": 176,
+      "lectura": "hakatupuaki",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 207,
+      "csv": "maori",
+      "linea": "Br8",
+      "segmento": 18,
+      "posicion": 2,
+      "pagina": 176,
+      "lectura": "Maori",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 208,
+      "csv": "huraga",
+      "linea": "Br8",
+      "segmento": 22,
+      "posicion": 8,
+      "pagina": 176,
+      "lectura": "huraga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 210,
+      "csv": "henna",
+      "linea": "Br8",
+      "segmento": 28,
+      "posicion": 4,
+      "pagina": 176,
+      "lectura": "henua",
+      "estado": "rectificar grafía"
+    },
+    {
+      "codigo": 211,
+      "csv": "maitaki",
+      "linea": "Br8",
+      "segmento": 31,
+      "posicion": 3,
+      "pagina": 176,
+      "lectura": "maitaki",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 214,
+      "csv": "iriga",
+      "linea": "Br8",
+      "segmento": 37,
+      "posicion": 6,
+      "pagina": 176,
+      "lectura": "iriga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 218,
+      "csv": "tanu",
+      "linea": "Br8",
+      "segmento": 46,
+      "posicion": 1,
+      "pagina": 176,
+      "lectura": "tanu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 221,
+      "csv": "rapue",
+      "linea": "Br9",
+      "segmento": 4,
+      "posicion": 2,
+      "pagina": 176,
+      "lectura": "rapue",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 222,
+      "csv": "hakatega",
+      "linea": "Br9",
+      "segmento": 7,
+      "posicion": 2,
+      "pagina": 176,
+      "lectura": "hakatega",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 223,
+      "csv": "huaaga",
+      "linea": "Br9",
+      "segmento": 16,
+      "posicion": 3,
+      "pagina": 176,
+      "lectura": "huaaga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 229,
+      "csv": "hure",
+      "linea": "Br9",
+      "segmento": 42,
+      "posicion": 5,
+      "pagina": 176,
+      "lectura": "hure",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 232,
+      "csv": "tuura",
+      "linea": "Br9",
+      "segmento": 55,
+      "posicion": 8,
+      "pagina": 177,
+      "lectura": "tuura",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 235,
+      "csv": "hakaora",
+      "linea": "Br10",
+      "segmento": 5,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "hakaora",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 243,
+      "csv": "anake",
+      "linea": "Br10",
+      "segmento": 21,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "anake",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 244,
+      "csv": "mou",
+      "linea": "Br10",
+      "segmento": 22,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "mou",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 246,
+      "csv": "rarahoi",
+      "linea": "Br10",
+      "segmento": 34,
+      "posicion": 6,
+      "pagina": 177,
+      "lectura": "rarahoi",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 248,
+      "csv": "huka",
+      "linea": "Bv1",
+      "segmento": 2,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "huka",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 253,
+      "csv": "rerega",
+      "linea": "Bv1",
+      "segmento": 20,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "rerega",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 254,
+      "csv": "pepepepe",
+      "linea": "Bv1",
+      "segmento": 31,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "pepepepe",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 257,
+      "csv": "tapatu",
+      "linea": "Bv2",
+      "segmento": 3,
+      "posicion": 1,
+      "pagina": 177,
+      "lectura": "tapatu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 258,
+      "csv": "tangata",
+      "linea": "Bv2",
+      "segmento": 5,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "tangata",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 268,
+      "csv": "rotu",
+      "linea": "Bv2",
+      "segmento": 27,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "rotu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 269,
+      "csv": "eie",
+      "linea": "Bv2",
+      "segmento": 34,
+      "posicion": 1,
+      "pagina": 177,
+      "lectura": "eie",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 272,
+      "csv": "hihoga",
+      "linea": "Bv2",
+      "segmento": 40,
+      "posicion": 2,
+      "pagina": 177,
+      "lectura": "hihoga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 274,
+      "csv": "hama",
+      "linea": "Bv3",
+      "segmento": 3,
+      "posicion": 2,
+      "pagina": 178,
+      "lectura": "hama",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 275,
+      "csv": "kava",
+      "linea": "Bv3",
+      "segmento": 12,
+      "posicion": 2,
+      "pagina": 178,
+      "lectura": "kava",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 277,
+      "csv": "papageti",
+      "linea": "Bv3",
+      "segmento": 15,
+      "posicion": 3,
+      "pagina": 178,
+      "lectura": "papageti",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 279,
+      "csv": "hahine",
+      "linea": "Bv3",
+      "segmento": 24,
+      "posicion": 4,
+      "pagina": 178,
+      "lectura": "hahine",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 281,
+      "csv": "motoipua",
+      "linea": "Bv3",
+      "segmento": 35,
+      "posicion": 5,
+      "pagina": 178,
+      "lectura": "Motoipua",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 289,
+      "csv": "tamaheka",
+      "linea": "Bv4",
+      "segmento": 43,
+      "posicion": 2,
+      "pagina": 178,
+      "lectura": "tamaheka",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 292,
+      "csv": "e",
+      "linea": "Bv4",
+      "segmento": 53,
+      "posicion": 3,
+      "pagina": 178,
+      "lectura": "kotokotoga",
+      "estado": "rectificar grafía"
+    },
+    {
+      "codigo": 293,
+      "csv": "anm",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 1,
+      "pagina": 178,
+      "lectura": "Anm.",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 294,
+      "csv": "la",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 2,
+      "pagina": 178,
+      "lectura": "La",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 295,
+      "csv": "vergerette",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 3,
+      "pagina": 178,
+      "lectura": "Vergerette",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 297,
+      "csv": "ligne",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 5,
+      "pagina": 178,
+      "lectura": "ligne",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 298,
+      "csv": "page",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 6,
+      "pagina": 178,
+      "lectura": "page",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 299,
+      "csv": "et",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 7,
+      "pagina": 178,
+      "lectura": "et",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 301,
+      "csv": "solanum",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 9,
+      "pagina": 178,
+      "lectura": "solanum",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 302,
+      "csv": "avant",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 10,
+      "pagina": 178,
+      "lectura": "avant",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 303,
+      "csv": "derni",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 11,
+      "pagina": 178,
+      "lectura": "dernière",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 305,
+      "csv": "plantes",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 15,
+      "pagina": 178,
+      "lectura": "plantes",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 306,
+      "csv": "bien",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 16,
+      "pagina": 178,
+      "lectura": "bien",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 307,
+      "csv": "diff",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 17,
+      "pagina": 178,
+      "lectura": "différentes",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 308,
+      "csv": "rentes",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 18,
+      "pagina": 178,
+      "lectura": "différentes",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 309,
+      "csv": "ici",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 19,
+      "pagina": 178,
+      "lectura": "Ici",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 310,
+      "csv": "elles",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 20,
+      "pagina": 178,
+      "lectura": "elles",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 311,
+      "csv": "portent",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 21,
+      "pagina": 178,
+      "lectura": "portent",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 312,
+      "csv": "nom",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 23,
+      "pagina": 178,
+      "lectura": "nom",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 313,
+      "csv": "commun",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 24,
+      "pagina": 178,
+      "lectura": "commun",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 314,
+      "csv": "de",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 25,
+      "pagina": 178,
+      "lectura": "de",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 315,
+      "csv": "parce",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 27,
+      "pagina": 178,
+      "lectura": "parce",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 316,
+      "csv": "que",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 28,
+      "pagina": 178,
+      "lectura": "que",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 317,
+      "csv": "les",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 29,
+      "pagina": 178,
+      "lectura": "les",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 318,
+      "csv": "indig",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 30,
+      "pagina": 178,
+      "lectura": "indigènes",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 319,
+      "csv": "nes",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 31,
+      "pagina": 178,
+      "lectura": "indigènes",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 320,
+      "csv": "tiraient",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 32,
+      "pagina": 178,
+      "lectura": "tiraient",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 321,
+      "csv": "des",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 33,
+      "pagina": 178,
+      "lectura": "des",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 322,
+      "csv": "une",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 35,
+      "pagina": 178,
+      "lectura": "une",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 323,
+      "csv": "couleur",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 36,
+      "pagina": 178,
+      "lectura": "couleur",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 324,
+      "csv": "identique",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 37,
+      "pagina": 178,
+      "lectura": "identique",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 325,
+      "csv": "pour",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 38,
+      "pagina": 178,
+      "lectura": "pour",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 326,
+      "csv": "tatouage",
+      "linea": "Bv4",
+      "segmento": 56,
+      "posicion": 40,
+      "pagina": 178,
+      "lectura": "tatouage",
+      "estado": "nota editorial"
+    },
+    {
+      "codigo": 328,
+      "csv": "hahata",
+      "linea": "Bv5",
+      "segmento": 2,
+      "posicion": 2,
+      "pagina": 178,
+      "lectura": "hahata",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 333,
+      "csv": "reha",
+      "linea": "Bv5",
+      "segmento": 8,
+      "posicion": 4,
+      "pagina": 178,
+      "lectura": "Reha",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 334,
+      "csv": "apareha",
+      "linea": "Bv5",
+      "segmento": 9,
+      "posicion": 4,
+      "pagina": 178,
+      "lectura": "Apareha",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 341,
+      "csv": "kiki",
+      "linea": "Bv6",
+      "segmento": 10,
+      "posicion": 2,
+      "pagina": 179,
+      "lectura": "kikiu",
+      "estado": "junto con 342"
+    },
+    {
+      "codigo": 346,
+      "csv": "kurarega",
+      "linea": "Bv6",
+      "segmento": 19,
+      "posicion": 5,
+      "pagina": 179,
+      "lectura": "kurarega",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 349,
+      "csv": "akapava",
+      "linea": "Bv6",
+      "segmento": 33,
+      "posicion": 3,
+      "pagina": 179,
+      "lectura": "akapava",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 350,
+      "csv": "hakanohoga",
+      "linea": "Bv6",
+      "segmento": 47,
+      "posicion": 3,
+      "pagina": 179,
+      "lectura": "hakanohoga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 351,
+      "csv": "tahito",
+      "linea": "Bv6",
+      "segmento": 47,
+      "posicion": 6,
+      "pagina": 179,
+      "lectura": "tahito",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 352,
+      "csv": "hakanaganaga",
+      "linea": "Bv7",
+      "segmento": 2,
+      "posicion": 3,
+      "pagina": 179,
+      "lectura": "hakanaganaga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 354,
+      "csv": "hakatepe",
+      "linea": "Bv7",
+      "segmento": 9,
+      "posicion": 2,
+      "pagina": 179,
+      "lectura": "hakatepe",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 355,
+      "csv": "hagu",
+      "linea": "Bv7",
+      "segmento": 11,
+      "posicion": 3,
+      "pagina": 179,
+      "lectura": "hagu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 356,
+      "csv": "tokerau",
+      "linea": "Bv7",
+      "segmento": 11,
+      "posicion": 7,
+      "pagina": 179,
+      "lectura": "tokerau",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 361,
+      "csv": "aga",
+      "linea": "Bv7",
+      "segmento": 33,
+      "posicion": 2,
+      "pagina": 179,
+      "lectura": "aga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 363,
+      "csv": "hetuke",
+      "linea": "Bv7",
+      "segmento": 38,
+      "posicion": 6,
+      "pagina": 179,
+      "lectura": "hetuke",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 365,
+      "csv": "maitai",
+      "linea": "Bv8",
+      "segmento": 14,
+      "posicion": 1,
+      "pagina": 179,
+      "lectura": "maitai",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 366,
+      "csv": "tuiga",
+      "linea": "Bv8",
+      "segmento": 27,
+      "posicion": 3,
+      "pagina": 179,
+      "lectura": "tuiga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 380,
+      "csv": "hakahumu",
+      "linea": "Bv9",
+      "segmento": 22,
+      "posicion": 1,
+      "pagina": 180,
+      "lectura": "hakahumu",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 382,
+      "csv": "rnetimeti",
+      "linea": "Bv9",
+      "segmento": 24,
+      "posicion": 3,
+      "pagina": 180,
+      "lectura": "metimeti",
+      "estado": "rectificar grafía"
+    },
+    {
+      "codigo": 385,
+      "csv": "tuuga",
+      "linea": "Bv9",
+      "segmento": 47,
+      "posicion": 3,
+      "pagina": 180,
+      "lectura": "tuuga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 386,
+      "csv": "totoga",
+      "linea": "Bv9",
+      "segmento": 49,
+      "posicion": 4,
+      "pagina": 180,
+      "lectura": "totoga",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 391,
+      "csv": "hato",
+      "linea": "Bv10",
+      "segmento": 18,
+      "posicion": 6,
+      "pagina": 180,
+      "lectura": "hato",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 395,
+      "csv": "katea",
+      "linea": "Bv10",
+      "segmento": 34,
+      "posicion": 2,
+      "pagina": 180,
+      "lectura": "katea",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 396,
+      "csv": "hiro",
+      "linea": "Bv10",
+      "segmento": 35,
+      "posicion": 5,
+      "pagina": 180,
+      "lectura": "hiro",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 399,
+      "csv": "hakaruoi",
+      "linea": "Bv10",
+      "segmento": 45,
+      "posicion": 4,
+      "pagina": 180,
+      "lectura": "hakaruoi",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 401,
+      "csv": "haaati",
+      "linea": "Bv11",
+      "segmento": 10,
+      "posicion": 2,
+      "pagina": 181,
+      "lectura": "haaati",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 405,
+      "csv": "hakarau",
+      "linea": "Bv11",
+      "segmento": 38,
+      "posicion": 3,
+      "pagina": 181,
+      "lectura": "hakarau",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 410,
+      "csv": "hakapuo",
+      "linea": "Bv12",
+      "segmento": 4,
+      "posicion": 3,
+      "pagina": 181,
+      "lectura": "hakapuo",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 412,
+      "csv": "opua",
+      "linea": "Bv12",
+      "segmento": 13,
+      "posicion": 3,
+      "pagina": 181,
+      "lectura": "opua",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 415,
+      "csv": "kave",
+      "linea": "Bv12",
+      "segmento": 42,
+      "posicion": 3,
+      "pagina": 181,
+      "lectura": "kave",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 417,
+      "csv": "hukia",
+      "linea": "Bv12",
+      "segmento": 55,
+      "posicion": 2,
+      "pagina": 181,
+      "lectura": "hukia",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 418,
+      "csv": "ria",
+      "linea": "Bv12",
+      "segmento": 60,
+      "posicion": 5,
+      "pagina": 181,
+      "lectura": "ria",
+      "estado": "coincide"
+    },
+    {
+      "codigo": 419,
+      "csv": "oti",
+      "linea": "Bv12",
+      "segmento": 63,
+      "posicion": 6,
+      "pagina": 181,
+      "lectura": "oti",
+      "estado": "coincide"
+    }
+  ]
+}
