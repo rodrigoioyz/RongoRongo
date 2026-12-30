@@ -62,3 +62,10 @@ Se completaron 20.000 recitados simulados distintos por versión en cuatro versi
 En el corte de análisis la prueba arrojó 2, 6, 2 y 1 falsos positivos en 200 ensayos por condición. La sensibilidad cuando el vecino anterior influye con probabilidad 0,50 desciende del 79–87 % al 42–57 % si la expresión asociada a cada combinación se selecciona y reutiliza dentro de cada pieza. La diferencia impide atribuir a cualquier forma de lectura la potencia estimada para un mecanismo particular.
 
 El ensayo de reproducción desde el paquete con el motor de Python validó los localizadores y las matrices, y reprodujo el inventario y los resultados de numerales. Se conservan los programas de referencia y de cálculo acelerado.
+
+
+## M09 · Manuscrito y figura de sensibilidad
+
+El 30 de diciembre de 2026 se preparó [el manuscrito](ARTICULO.md) con resúmenes en español e inglés, cuatro tablas y [la figura comparativa](sensibilidad.png). Los cálculos corresponden al [corte M08](https://github.com/rodrigoioyz/RongoRongo/tree/bda5a21f2afb89b5d2783bab7eb637b8c90ec6f0/articulos/metoro). Se conserva el programa de la figura en `replica/figura.py`.
+
+La interpretación cambia respecto del borrador inicial. El éxito de la predicción entre piezas demuestra una asociación en el registro de Metoro. La sensibilidad desigual del contraste impide decidir entre nombramiento, lectura de palabras completas y una práctica mixta con evocación de fórmulas. Se declaran las contribuciones de IA y los límites del cotejo. Quedan para el autor la aprobación de la versión y la adecuación a la revista elegida. Se recomienda un segundo cotejo filológico independiente.

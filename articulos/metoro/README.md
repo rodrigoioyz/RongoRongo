@@ -2,6 +2,8 @@
 
 El recitado de Metoro presenta asociaciones transferibles entre cuatro piezas de Rapa Nui. Este análisis estudia esas asociaciones. No asigna lecturas a los signos. Para los antecedentes y el historial de enmiendas véanse [Bibliografía comentada](BIBLIOGRAFIA.md) y [Bitácora](BITACORA.md).
 
+[Leer el manuscrito](ARTICULO.md) · [Ver la figura de sensibilidad](sensibilidad.png)
+
 ## Qué archivos corresponden al artículo
 
 | Carpeta | Versión | Intervenciones sobre el original | Identificación D1 / D2 | Glosario D1 / D2 |
@@ -47,3 +49,8 @@ El motor opcional se carga si el binario compilado está junto al programa. El g
 - `referencia` conserva las salidas entregadas para el corpus anterior. Para comprobar las discrepancias, ejecutar desde la raíz `python articulos/metoro/replica/auditar_cambios.py . articulos/metoro/referencia articulos/metoro/original` en un lugar donde no exista `diferencias.json`. Los cálculos de Python coinciden con los 31 valores individuales discrepantes de la réplica acelerada. El resto son tres medias.
 
 Los programas de identificación, glosario y calibración recibidos se preservan como material de procedencia. El módulo anterior disponible no admitía el argumento de agrupación ni aplicaba el desempate solicitado. `compatibilidad.py` reconstruye esas operaciones. Para replicar, utilizar el programa de entrada descrito arriba. Ejecutar directamente los módulos históricos omite la adaptación.
+
+
+## Figura 1
+
+Para reconstruir la figura a partir de los dos archivos de resultados en `analisis`, instalar también ReportLab, Pillow y pypdfium2. Desde la raíz, ejecutar `python articulos/metoro/replica/figura.py figura_metoro`. Se crea una carpeta nueva con el PNG y el PDF vectorial. El tipo de letra puede variar si no está instalada la familia Times New Roman de Windows.

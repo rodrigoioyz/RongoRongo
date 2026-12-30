@@ -1,0 +1,259 @@
+# Qué vale el testimonio de Metoro
+**Correspondencias entre signos y palabras en cuatro tablillas rongorongo**
+
+Rodrigo Oyarzún
+
+## Resumen
+
+¿Qué puede decirnos sobre el rongorongo el recitado de Metoro Tau’a Ure? Analizamos las 83 líneas que Florentin-Étienne Jaussen registró ante cuatro tablillas. Contrastamos dos transcripciones gráficas con un registro verbal común, revisado contra la edición de Barthel. Al reservar una tablilla y ajustar el modelo con las otras tres, identificamos el recitado correspondiente en 78 de 83 líneas en ambas ediciones, frente a cuatro esperadas por azar. Un glosario construido del mismo modo anticipó una palabra próxima al signo en el 40,4 % y el 40,1 % de las apariciones evaluables, frente al 14,6 % y el 14,8 % de referencia. No detectamos mayor semejanza verbal al compartir un vecino gráfico. La sensibilidad cambió al variar el lado del vecino y la procedencia de las expresiones simuladas. La estabilidad entre piezas es compatible con denominaciones convencionales, lectura de palabras completas o una práctica mixta. El registro proporciona evidencia sobre las asociaciones de Metoro. Asignar un valor de lectura a un signo requiere una predicción independiente.
+
+**Palabras clave** · rongorongo, Rapa Nui, Metoro, tradición oral, alineación, escritura.
+
+## Abstract
+
+**What Metoro’s testimony reveals about four rongorongo tablets**
+
+We examine the 83 lines recorded by Florentin-Étienne Jaussen as Metoro Tau’a Ure recited over four rongorongo tablets. We compare two graphic transcriptions against a shared verbal record checked against Barthel’s edition. Training on three tablets and holding out the fourth identified the matching recitation for 78 of 83 lines in each edition, compared with four expected by chance. A glossary learned on the training tablets predicted a nearby word in 40.4% and 40.1% of eligible occurrences, against baselines of 14.6% and 14.8%. We detected no additional verbal similarity when repeated graphic groups shared an immediate neighbour. Sensitivity varied with the direction of the simulated dependency and the source of the sampled expressions. Stable associations across tablets are consistent with conventional labels, whole-word reading or a mixed practice. The record provides evidence about Metoro’s associations. Assigning a reading to a sign requires an independent prediction.
+
+**Keywords** · rongorongo, Rapa Nui, Metoro, oral tradition, alignment, writing.
+
+## 1. Qué pregunta permite responder el recitado
+
+Cuando una misma figura aparece en dos tablillas y una persona dice ante ella la misma palabra, sabemos algo sobre la respuesta de esa persona. Para saber qué quiso escribir quien grabó la figura hace falta un paso más. El problema se aprecia en un caso sencillo. Si alguien llama *ika* a un dibujo de pez, tanto la imagen como una hipotética lectura logográfica podrían explicar la coincidencia. Contar dos veces la misma pista visual inflaría el respaldo de la lectura.
+
+A comienzos de la década de 1870, en Tahití, Metoro Tau’a Ure recitó ante cuatro piezas de Rapa Nui. El obispo Florentin-Étienne Jaussen anotó sus palabras. Las noticias sobre la formación de Metoro son indirectas (Fischer, 1997, cap. 9). El conocido episodio en que se cambió una fotografía durante otra recitación se refiere a Ure Vaeiko (Thomson, 1891, p. 516). Trasladar aquella observación a Metoro confundiría dos testigos.
+
+Métraux (1940, pp. 396–397, fig. 56) consideró que numerosas expresiones describían las figuras y podían ayudar a reconocerlas. Barthel (1958, pp. 199–202) advirtió posibles influencias tahitianas, relacionó signos con expresiones en ambas direcciones y examinó el papel de la memoria. Ya señaló el problema del sentido en Keiti. Guy (1999, pp. 126–131) distinguió dos anomalías de recorrido y dejó abiertas tanto la ignorancia como la posibilidad de que Metoro hubiese reservado lo que sabía. La intención del recitador queda fuera del alcance de los datos cuantitativos.
+
+### 1.1. Hipótesis que se solapan
+
+Una denominación aprendida puede permanecer estable entre piezas. También puede hacerlo una palabra escrita completa. Un lector podría pronunciarla de manera constante aunque la interpretación de la frase dependiera de otras palabras. En una práctica mixta, la figura evocaría una expresión y esta, a su vez, una secuencia recordada. De Laat (2019, pp. 293–295) plantea una posibilidad de este tipo al comparar expresiones de Aa5, Bv1 y Bv9 con un canto.
+
+Por eso preguntamos cuánto del vínculo entre inscripción y recitado se transfiere a otra tablilla y en qué medida un vecino inmediato aporta información adicional. La primera pregunta se evalúa mediante predicciones. La segunda exige medir hasta qué punto el propio procedimiento de alineación puede producir un parecido aparente.
+
+## 2. Antecedentes y fuentes
+
+El inventario gráfico condiciona la comparación. Horley (2005) y Pozdniakov y Pozdniakov (2006, pp. 91–92) muestran la importancia de distinguir variantes y ligaduras. Las propuestas sobre el tipo de escritura tampoco dan una predicción única acerca de las palabras de Metoro. Davletshin (2012, pp. 100–102) examina nombres y signos en contexto. En un trabajo posterior propone un sistema logosilábico y deja fuera las interpretaciones de Metoro (Davletshin, 2022, p. 215, nota 8). Korovina (2026) estudia hipótesis silábicas mediante secuencias de signos. Su objetivo difiere del problema de asociar un recitado con una tablilla.
+
+Valério (2024, pp. 197–200, tabla 10.2) considera que las descripciones de Metoro pueden sugerir hipótesis, incluso si adoptan forma narrativa. Su ejemplo de 381.8 en Ab7 ilustra la distancia entre identificar una escena y determinar cómo se escribía una palabra. La distinción importa también cuando una misma figura admite varias denominaciones.
+
+### 2.1. Qué se había medido
+
+Scheuermann (2023) reunió correspondencias y ensayó asignaciones de palabras al principio de Aruku-Kurenga. Un antecedente computacional directo es el informe de rochal (2026, § 17). Trabajó con 83 líneas, 3.690 unidades gráficas y 4.200 grupos verbales. Para los signos con ocho apariciones o más informó una probabilidad media ponderada de 0,36 para la expresión más frecuente, frente a 0,21 al permutar las líneas dentro de cada pieza. Su tratamiento de partículas y su denominador son propios de aquella medida. Aquí reservamos piezas completas y cuantificamos el efecto de la alineación sobre la prueba de vecinos. Ambos antecedentes son informes técnicos.
+
+### 2.2. Qué pasó del recitado al papel
+
+El repertorio publicado en 1893 y el registro extenso de las sesiones son fuentes distintas (Jaussen, 1893, descrito en Barthel, 1958, pp. 172–173, 200). Para este análisis se utiliza el segundo a través de la edición de Barthel (pp. 173–199). Jaussen señaló que en Mamari y la tablilla siguiente procuró anotar solo la palabra esencial (p. 191). Una reducción de longitud puede provenir del anotador. Como el cambio coincide con el de piezas, el efecto del registro y el del contenido quedan confundidos.
+
+## 3. Corpus y control de la transcripción
+
+Llamamos **grupo** a la unidad gráfica que la transcripción presenta como una figura simple o ligada. El **segmento** es una división del registro verbal. Puede contener una o varias palabras. El procedimiento conserva los límites de línea de cada testimonio y no exige el mismo número de grupos y segmentos.
+
+D1 deriva de *rongopy* (de Souza, 2023). D2 procede de una revisión del proyecto a partir de Rongorongo Research Platform, que utiliza el archivo de Spaelti y reconoce la influencia de *rongopy*. Ambas remiten a Barthel. Sus diferencias permiten medir sensibilidad a la transcripción. Las dos usan exactamente el mismo registro verbal.
+
+**Tabla 1. Corpus de análisis tras el cotejo con Barthel**
+
+| Tablilla | Líneas | Grupos D1 | Grupos D2 | Segmentos | Palabras |
+|---|---:|---:|---:|---:|---:|
+| Tahua (A) | 16 | 1.355 | 1.353 | 1.552 | 5.519 |
+| Aruku-Kurenga (B) | 22 | 954 | 944 | 1.091 | 4.764 |
+| Mamari (C) | 28 | 770 | 780 | 801 | 2.378 |
+| Keiti (E) | 17 | 657 | 647 | 778 | 2.048 |
+| Total | 83 | 3.736 | 3.724 | 4.222 | 14.709 |
+
+_Se cuentan posiciones verbales según la segmentación adoptada. Hay 691 códigos verbales distintos. D1 y D2 contienen respectivamente 181 y 196 grupos con al menos un componente ilegible. Se prescinde del componente 0 y se mantiene su posición de grupo._
+
+### 3.1. Auditoría del registro verbal
+
+La matriz original tenía 14.782 posiciones, una vacía. Una revisión inicial mediante reconocimiento óptico propuso intervenir 61 segmentos. Antes de abrir su clave, tres agentes de IA compararon con el facsímil 16 bloques de 15 segmentos contiguos, dos bloques por cara. La selección se recibió ya hecha y carece de semilla documentada. Se conocían el número y las clases de incidencias. Los revisores ignoraron mayúsculas, acentos sin pérdida de letras y ciertas uniones de palabras. Localizaron los cuatro casos de la clave, dos grafías y dos notas de tachadura, y leyeron once formas que figuraban como incógnitas. Se cotejó el impreso, sin consultar los manuscritos. La fracción 4/240 no estima la tasa de error del manuscrito ni de todo el corpus.
+
+### 3.2. De la muestra al análisis
+
+Después de contrastar la clave revisamos los 343 códigos de frecuencia uno. El vocabulario inicial ya atribuía 31 a una lista de Mamari y señalaba 35 como notas. De los 277 pendientes, 263 coincidieron después de normalizar la grafía, en diez fue necesario revisar la forma o la identificación, tres carecían de palabra propia y uno se unía al siguiente. En Bv9, por ejemplo, el código 382 correspondía a *metimeti*. Cambiar una etiqueta sin variar su código deja intactas las estadísticas. Unir dos códigos o quitar texto editorial puede alterarlas.
+
+La edición de análisis conserva 60 de las 61 intervenciones iniciales y amplía el cotejo hasta 98 posiciones de segmento del original. En Er7, segmento 40, se conservó *i* en la secuencia *i te hatu hoi* (Barthel, 1958, p. 197). En esa misma línea se restituyeron cuatro segmentos omitidos. Se excluyó una cifra aislada del cómputo verbal y en Ev2 se unieron dos partes separadas por un salto tipográfico. La codificación mantiene *maú* separado de *mau* y reúne *haú* con *hau* en los casos intervenidos. Son decisiones editoriales locales. No se infiere una oposición fonológica a partir de la tilde.
+
+## 4. Métodos
+
+### 4.1. Ajuste y reconocimiento de líneas
+
+En cada una de cuatro rondas se reserva una tablilla completa. Con las otras tres se estima la probabilidad de una palabra dada la presencia de un signo. Adaptamos el modelo IBM 1 (Brown et al., 1993) con ponderación posicional fija y sin signo nulo latente. Sean *p* y *q* los puntos medios relativos del segmento y del grupo, y *n* el número de segmentos de la línea. Para una distancia *d* = *n* × (*q* − *p*) se usa el peso exp(−*d*²/8) si |*d*| < 5 y cero en otro caso. Se realizan ocho iteraciones de esperanza y maximización para identificar líneas y cinco para alinear grupos.
+
+Para puntuar una palabra se promedia su probabilidad en los signos candidatos. La mezcla asigna 0,7 a esa media y 0,3 a su frecuencia de fondo. El puntaje es el logaritmo natural de la razón entre la mezcla y el fondo. Un signo desconocido aporta la frecuencia de fondo. Para palabras ausentes del entrenamiento se usa 0,00002.
+
+### 4.2. Qué cuenta como acierto
+
+Se comparan los recitados de la tablilla reservada con cada línea gráfica de esa pieza. En la puntuación principal entran los componentes de los grupos a 2,5 posiciones o menos del centro proyectado del segmento. Si no quedan componentes, se usa la línea completa. Se calcula la media por palabra y se resta, para cada recitado candidato, su puntuación media frente a las líneas de esa pieza. Cada línea elige el máximo de manera independiente. Un recitado puede ganar varias veces. La referencia permuta sus identidades dentro de cada tablilla 20.000 veces. Por azar se espera un acierto por pieza.
+
+En el control sin posición se admiten todos los signos de la línea al puntuar. El ajuste sigue utilizando información posicional. Así se mide cuánto añade la localización en la comparación final.
+
+### 4.3. Glosario en una pieza reservada
+
+Se retienen signos y palabras presentes en al menos seis líneas del entrenamiento. Se proyecta cada centro gráfico sobre un segmento verbal y se admite un segmento de margen por lado. En cada una de 400 réplicas se desplaza circularmente la serie de coberturas de cada línea, excluyendo los desplazamientos de menos de cuatro posiciones respecto del origen en ambos sentidos cuando la longitud lo permite.
+
+A la varianza simulada del recuento se añade 0,25 antes de estandarizar. Se conserva la mejor palabra por signo si su puntuación supera el percentil 95 de los máximos simulados sobre todos los pares. Esta selección se repite en las cuatro rondas. En la prueba se cuenta una aparición por pareja de signo seleccionado y grupo que lo contiene. Hay acierto cuando la palabra prevista cae en la ventana. La referencia es la proporción de segmentos cubiertos por esa palabra y su margen en la línea de prueba.
+
+Los intervalos del 95 % usan 5.000 remuestreos de líneas con reemplazo dentro de cada tablilla. Se mantienen fijos los glosarios aprendidos. Los intervalos describen variación entre líneas de estas cuatro piezas. No incorporan el reaprendizaje del modelo ni permiten inferir la variación entre escribas.
+
+### 4.4. Vecinos inmediatos
+
+La alineación asigna cada segmento a un grupo mediante programación dinámica. Permite avanzar cero, uno, dos o tres grupos con penalizaciones de 0,7, 0, 1 y 2. En el comienzo admite los tres primeros grupos con coste creciente y al final penaliza cada grupo restante en 0,5. Los empates de ruta se deciden a nueve decimales.
+
+Se comparan ocurrencias del mismo grupo en líneas diferentes, con espacio para ambos vecinos. Se excluyen las coincidencias continuas de más de tres grupos. El parecido verbal es el coseno entre vectores de presencia de palabras ponderadas por el logaritmo de la razón entre el total de segmentos y los que contienen la palabra. El estadístico Δ resta al parecido medio de los pares con exactamente un vecino coincidente el de los pares sin coincidencias. Los pares con ambos vecinos iguales quedan fuera de esa diferencia.
+
+La versión estricta elimina, para cada par, las palabras asociadas con los vecinos de cualquiera de las dos ocurrencias. Para eliminarlas se requiere una probabilidad estimada superior a 0,01 y a dos veces el fondo. Se descartan los pares que pierden todas sus palabras en cualquiera de los lados.
+
+### 4.5. Calibración y sensibilidad
+
+Una alineación imperfecta puede trasladar palabras de un grupo al contiguo. Para estimar este efecto se vuelven a sortear las expresiones alineadas con cada grupo dentro de la misma tablilla, con reemplazo. Cada recitado simulado vuelve a pasar por ajuste y alineación. Se mantienen los pesos de rareza originales. Con 400 referencias por edición, el valor *p* unilateral es (1 + número de valores de Δ iguales o superiores al observado) / 401. El modelo nulo se estima con el propio registro. No constituye una distribución universal de cómo se nombra una figura.
+
+En las alternativas, cada posición con vecino admisible recibe con probabilidad λ una expresión que se conserva para esa combinación de grupo, lado y vecino. Se comparan dos mecanismos. En uno siempre influye el anterior. En el otro se sortea el lado en cada ocasión. La primera implementación extrae la expresión fija de todas las tablillas y la reutiliza entre ellas. En un control adicional la elección y la clave se restringen a la pieza. Esta distinción permite evaluar cuánto depende la detección de compartir la expresión entre piezas.
+
+Se simularon 100 recitados por escenario y edición para λ de 0,25, 0,50, 0,75 y 1. El control dentro de pieza se realizó para 0,50. La sensibilidad principal es la fracción que supera el percentil 95 interpolado de las 400 referencias. También calculamos la fracción con *p* ≤ 0,05. Para medir falsas alarmas, cada recitado externo sin dependencia se contrasta con 39 nuevas referencias propias. Se ampliaron los 40 ensayos externos iniciales hasta 200 por edición.
+
+## 5. Resultados
+
+### 5.1. Correspondencias que se mantienen al cambiar de pieza
+
+En las dos ediciones el modelo identificó correctamente 78 de 83 líneas (94,0 %). El máximo registrado entre las 20.000 permutaciones fue 13 en ambas. Con la corrección de una unidad, *p* = 1/20.001. Al retirar la posición durante la puntuación se conservaron 55 y 53 aciertos. La distribución del vocabulario aporta información incluso cuando se ignora su posición al comparar las líneas.
+
+**Tabla 2. Predicciones en la tablilla reservada**
+
+| Pieza | Líneas D1 / D2 | Casos D1 / D2 | Acierto D1 / D2 | Referencia D1 / D2 |
+|---|---:|---:|---:|---:|
+| A | 16 / 16 | 1.066 / 1.049 | 31,7 / 34,1 | 11,3 / 11,5 |
+| B | 19 / 19 | 575 / 588 | 32,9 / 34,5 | 10,1 / 11,2 |
+| C | 27 / 27 | 541 / 558 | 58,2 / 55,0 | 23,9 / 24,2 |
+| E | 16 / 16 | 462 / 441 | 48,9 / 42,9 | 17,2 / 15,7 |
+| Total | 78 / 78 | 2.644 / 2.636 | 40,4 / 40,1 | 14,6 / 14,8 |
+
+_Las barras separan ediciones. «Líneas» cuenta identificaciones correctas. «Casos» cuenta apariciones evaluables del glosario. Las dos últimas columnas contienen porcentajes._
+
+En D1 el acierto del glosario fue del 40,4 % (IC del 95 % de 37,1 a 43,9). En D2 fue del 40,1 % (36,9 a 43,3). El exceso frente a la cobertura de referencia se estima entre 22,8 y 28,9 puntos porcentuales en D1 y entre 22,5 y 28,0 en D2. Mamari muestra a la vez la tasa bruta mayor y la mayor cobertura de referencia. Un segmento de margen concede más oportunidades de acierto en una línea breve.
+
+### 5.2. Cuánto cambia el resultado al editar el registro
+
+Con la matriz inicial se identificaron 78 y 77 líneas y el glosario acertó el 39,7 % y el 39,1 %. Con la primera propuesta de 61 cambios, los resultados fueron 78 y 78, y el 39,8 % y el 39,2 %. Un corte intermedio de 85 intervenciones dio 78 y 78, y el 40,4 % y el 39,9 %. Los glosarios se ajustaron de nuevo. Como cambian las apariciones elegibles, la pequeña diferencia entre porcentajes no permite elegir una edición por su supuesto rendimiento.
+
+### 5.3. Qué añade compartir un vecino
+
+Los cuatro aumentos observados fueron positivos y menores que sus medias de referencia. El modelo nulo ya produce aumentos positivos al volver a alinear los recitados. Una comparación directa con cero habría confundido ese mecanismo con una dependencia de las palabras.
+
+**Tabla 3. Aumento de semejanza verbal al compartir un vecino**
+
+| Prueba | Pares 1 / 0 | Δ real | Media nula | 95 % central nulo | p |
+|---|---:|---:|---:|---:|---:|
+| D1 completa | 1.157 / 33.797 | 0,0308 | 0,0353 | 0,0013 a 0,0691 | 0,606 |
+| D1 estricta | 1.002 / 28.458 | 0,0283 | 0,0376 | 0,0024 a 0,0747 | 0,668 |
+| D2 completa | 1.263 / 34.101 | 0,0277 | 0,0394 | 0,0071 a 0,0716 | 0,751 |
+| D2 estricta | 1.085 / 28.073 | 0,0177 | 0,0389 | 0,0026 a 0,0759 | 0,865 |
+
+_Los recuentos muestran pares con un vecino compartido y pares sin coincidencias. Una misma aparición participa en múltiples pares. La referencia se construye por recitado completo. El intervalo central caracteriza las simulaciones bajo el modelo nulo._
+
+En un análisis separado se retuvieron las parejas de apariciones dentro del conjunto A y B y, después, las del conjunto C y E. Se mantuvo la alineación sobre las cuatro piezas, con la tablilla objetivo excluida del aprendizaje. Para cada edición se generaron 400 referencias y 100 recitados por intensidad de 0,50 y 0,75, siempre con el vecino anterior. Los valores *p* fueron de 0,823 a 0,853 en A y B y de 0,551 a 0,903 en C y E. En A y B, la sensibilidad a λ = 0,50 fue de 50 a 76 %. El recorte de Jaussen sigue siendo una fuente de incertidumbre.
+
+### 5.4. Sensibilidad de la prueba
+
+En el escenario de vecino anterior con expresión compartida, la tasa de detección fue de 8 a 16 % a λ = 0,25, de 79 a 87 % a 0,50 y del 100 % a 0,75. Al sortear el lado, las tasas correspondientes bajaron a 2–9 %, 18–25 % y 72–89 %. Cada tasa se estima sobre 100 recitados. Las versiones completa y estricta se aplicaron a los mismos recitados.
+
+### 5.5. La expresión elegida por el simulador importa
+
+En el escenario original, al inducir una dependencia también se permite que una expresión pase de una tablilla a otra. Para aislar esta decisión repetimos el escenario de λ = 0,50 usando solo expresiones de cada pieza y fijando la asociación dentro de ella. Con el vecino anterior, las tasas pasaron de 79–87 % a 42–57 %. Con lado variable pasaron de 18–25 % a 15–27 %. La detección depende tanto de la dirección de la relación como del repertorio que se deja compartir.
+
+![Sensibilidad según la dirección de la dependencia y la procedencia de las expresiones](sensibilidad.png)
+
+_Figura 1. Porcentaje de recitados simulados que superan el percentil 95 nulo con λ = 0,50. Se muestran las dos versiones de cada edición. Los escenarios de una misma columna difieren en la procedencia y el alcance de la expresión fija. Cada marcador representa 100 recitados._
+
+La regla alternativa *p* ≤ 0,05 exige como máximo 19 referencias iguales o superiores al valor ensayado. Cambiaron 12 de las 48 tasas del diseño inicial, hasta cuatro puntos porcentuales. A λ = 0,50 se obtuvieron 79–87 % para el vecino anterior y 18–24 % con lado sorteado. El suplemento conserva ambas reglas.
+
+En los primeros 40 ensayos externos por edición no hubo falsos positivos. Tras ampliar a 200 por edición, los recuentos fueron 2, 6, 2 y 1 en D1 completa, D1 estricta, D2 completa y D2 estricta, respectivamente. El máximo observado fue del 3 % (6/200). Su intervalo binomial exacto bilateral del 95 % va de 1,11 a 6,42 %, por lo que no se puede asegurar un techo del 5 %. La resolución del valor *p* interno es 1/40. Estas cifras calibran el procedimiento bajo un mecanismo construido a partir de las propias expresiones registradas. No garantizan una tasa máxima de error para otros mecanismos de recitación.
+
+### 5.6. Numerales y repeticiones en Mamari
+
+En una prueba exploratoria se buscaron *erua* y *etoru*, codificados como una sola palabra. Se excluyeron Ca10 y Ca11 porque originaron la pregunta. Una mención cuenta si el numeral concuerda con una racha máxima de exactamente dos o tres grupos idénticos legibles y dista hasta dos segmentos de su centro proyectado. Se maximiza el número de pares en orden, sin reutilizar rachas ni menciones. Los empates se resuelven por distancia.
+
+Se enumeraron los desplazamientos circulares de las menciones dentro de cada línea y se combinaron sus distribuciones. Un segundo contraste conserva las posiciones y permuta las etiquetas dos y tres dentro de cada línea. El primero mide conjuntamente proximidad y cantidad. El segundo pregunta qué añade la identidad del numeral en esas posiciones.
+
+**Tabla 4. Coincidencias entre cantidad dicha y repetición gráfica**
+
+| Conjunto | Menciones | Pares D1 / D2 | p por giro D1 / D2 | p por etiqueta |
+|---|---:|---:|---:|---:|
+| Mamari | 32 | 16 / 17 | 0,000011 / 0,000002 | 0,0093 |
+| A, B y E | 34 | 6 / 6 | 0,194 / 0,191 | 1 |
+| C sin Ca6–8 | 24 | 12 / 11 | 0,00025 / 0,00094 | 0,083 |
+| C sin Ca6–9 | 21 | 10 / 9 | 0,00090 / 0,00321 | 0,25 |
+| C sin Ca5–9 | 17 | 6 / 5 | 0,00714 / 0,02528 | 1 |
+
+_Las últimas tres filas son exclusiones anidadas. Los valores por etiqueta son iguales en las dos transcripciones. Los valores p de las variantes exploratorias no se ajustaron por comparaciones múltiples._
+
+La exclusión más amplia tiene una razón filológica. Valério (2024, p. 219) compara expresiones de Ca5 y Ca8, y Guy (1999, p. 126) extiende la discusión hasta Ca9. La asociación posicional persiste con las tres exclusiones. El respaldo específico para distinguir dos de tres se debilita. Fuera de Mamari, ampliar el margen a tres segmentos reduce *p* a 0,043 y 0,040. El margen importa. Una persona puede contar repeticiones visibles sin conocer el valor que el escriba daba a cada grupo.
+
+### 5.7. Orden de líneas y sentido de los grupos
+
+Se reconstruyó esta prueba a partir de la descripción del borrador porque faltaba el programa original. La asociación por línea es su puntuación media por palabra menos el promedio de todas las rotaciones del recitado, incluida la observada. El sentido se contrasta invirtiendo los grupos dentro de la línea. La matriz ya orienta Ev según el recorrido atribuido a Metoro. Comprobamos la correspondencia interna con ese recorrido.
+
+Las ocho líneas de Ev favorecieron el sentido del recitado en ambas ediciones. Bajo simetría independiente de las diferencias por línea, solo una de las 256 inversiones de signo produce una suma al menos tan alta (*p* unilateral = 0,0039). Las dos cifras provienen del mismo testimonio. Una posible reasignación de seis signos entre Ev1 y Ev2 señalada por Guy (1999, fig. 2) limita la seguridad sobre esos límites.
+
+En Ca se altera la secuencia de las líneas. Permutar parejas intactas de línea y recitado deja invariable la media. Para describir las caras se promediaron las diferencias Ca menos Cb y Ev menos Er, con igual peso por tablilla. En 20.000 remuestreos de líneas estratificados por cara se obtuvo −0,075 nats por palabra en D1 (IC del 95 % de −0,188 a 0,038) y −0,057 en D2 (−0,164 a 0,047). El contraste mezcla recorrido y contenido. Los intervalos permiten tanto una pérdida moderada como una diferencia próxima a cero.
+
+## 6. Discusión
+
+Se pueden reconocer 78 líneas y, al mismo tiempo, acertar cerca del 40 % de las predicciones verbales del glosario. No hay contradicción. Para identificar una línea basta con que varias pistas en conjunto la distingan de sus competidoras. Para acertar una aparición se exige una palabra particular en una ventana estrecha. Ninguna de las dos cifras equivale a una fracción descifrada de la escritura.
+
+Un resultado favorable al nombramiento sería que la apariencia del signo predijera el vocablo registrado incluso después de controlar el contexto. Este trabajo mide la estabilidad de las asociaciones y carece de una clasificación independiente y ciega de lo representado. Por eso el resultado de vecinos no permite preferir de forma concluyente el nombramiento a una lectura logográfica o a una práctica en la que se combinan denominación y memoria.
+
+### 6.1. Límites e implicaciones para el desciframiento
+
+El procedimiento descarta del contraste las coincidencias largas, pero dos tablillas pueden conservar fórmulas emparentadas. La transferencia mide generalización entre estos objetos. No implica independencia histórica de sus textos. Las asociaciones internas a una ligadura, las dependencias a distancia y los cambios de significado sin cambio de palabra quedan fuera del estadístico. La abreviación de las notas también pudo borrar información.
+
+La revisión de los códigos de frecuencia uno resolvió problemas de grafía y de segmentación. Quedan decisiones sobre homógrafos, vocales y cortes de palabra. El análisis se hizo sobre la edición impresa, no sobre una grabación ni una colación íntegra de los manuscritos. Los agentes que verificaron las imágenes pueden compartir errores. Hace falta una revisión filológica independiente, en particular con especialistas y hablantes de rapanui.
+
+Una prueba futura podría separar la pista gráfica de la lingüística. Antes de consultar las respuestas de Metoro se fijaría una predicción basada en pasajes paralelos o en una alternancia gramatical. Se elegirían casos en que la predicción difiriera del nombre visual probable y se reservaría una familia textual completa para evaluarla. Si la misma imagen sirvió para proponer una lectura y para anticipar la respuesta de Metoro, ambas coincidencias comparten una fuente.
+
+## 7. Conclusión
+
+El registro de Jaussen conserva asociaciones entre signos y expresiones que se mantienen al cambiar de tablilla. No encontramos evidencia de un aumento adicional del parecido verbal al compartir un vecino inmediato, con una sensibilidad que depende del mecanismo simulado. El nombramiento es plausible. El diseño deja abiertas la lectura de palabras completas y la evocación de expresiones memorizadas. El recitado permite estudiar las respuestas de Metoro. Una lectura atribuida a los escribas necesita corroboración independiente.
+
+### Datos, código y asistencia de IA
+
+Los datos, los parches y los programas se conservan en el [repositorio del estudio](https://github.com/rodrigoioyz/RongoRongo/tree/bda5a21f2afb89b5d2783bab7eb637b8c90ec6f0/articulos/metoro). La bitácora distingue los archivos iniciales de los resultados reproducidos. El suplemento documenta las fuentes y los límites del cotejo.
+
+El estudio es exploratorio y se diseñó sin prerregistro. El autor planteó la pregunta y reunió el corpus. Claude propuso y programó las pruebas iniciales y redactó el primer borrador. ChatGPT y Codex intervinieron en la revisión bibliográfica, el cotejo de imágenes, la reconstrucción de programas, las simulaciones y la revisión del texto. La responsabilidad de las interpretaciones y de la versión presentada corresponde al autor.
+
+## Referencias
+
+Barthel, T. S. (1958). *Grundlagen zur Entzifferung der Osterinselschrift*. Cram, de Gruyter & Co. [Capítulo sobre los recitados, pp. 169–202](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf).
+
+Brown, P. F., Della Pietra, S. A., Della Pietra, V. J. y Mercer, R. L. (1993). The mathematics of statistical machine translation: Parameter estimation. *Computational Linguistics, 19*(2), 263–311. [ACL Anthology, J93-2003](https://aclanthology.org/J93-2003/).
+
+Davletshin, A. (2012). Name in the Kohau Rongorongo script (Easter Island). *Journal de la Société des Océanistes, 134*, 95–110. [doi.org/10.4000/jso.6658](https://doi.org/10.4000/jso.6658).
+
+Davletshin, A. (2022). The script of Rapa Nui (Easter Island) is logosyllabic, the language is East Polynesian: Evidence from cross-readings. *Journal of the Polynesian Society, 131*(2), 185–220. [doi.org/10.15286/jps.131.2.185-220](https://doi.org/10.15286/jps.131.2.185-220).
+
+de Laat, M. (2019). Life and death of an egg hunter: Proposal for a reinterpretation of a Rapa Nui (Easter Island) string figure chant. *Journal of the Polynesian Society, 128*(3), 279–304. [doi.org/10.15286/jps.128.3.279-304](https://doi.org/10.15286/jps.128.3.279-304).
+
+de Souza, J. G. (2023). *rongopy* [datos y código]. GitHub. [Versión f7f6e80](https://github.com/jgregoriods/rongopy/tree/f7f6e80de273d756f68215b351c05df986e1fa70).
+
+Fischer, S. R. (1997). *Rongorongo: The Easter Island Script. History, Traditions, Texts*. Oxford University Press. [Cap. 9, pp. 47–57, resumen editorial](https://doi.org/10.1093/oso/9780198237105.003.0009).
+
+Guy, J. B. M. (1999). Peut-on se fonder sur le témoignage de Métoro pour déchiffrer les rongo-rongo ? *Journal de la Société des Océanistes, 108*(1), 125–132. [doi.org/10.3406/jso.1999.2083](https://doi.org/10.3406/jso.1999.2083).
+
+Horley, P. (2005). Allographic variations and statistical analysis of the rongorongo script. *Rapa Nui Journal, 19*(2), 107–116. [Repositorio de la Universidad de Hawái](https://hdl.handle.net/10524/64678).
+
+Jaussen, T. (1893). *L’île de Pâques. Historique, écriture et répertoire des signes des tablettes ou bois d’hibiscus intelligents*. I. Alazard (ed.). E. Leroux. [Catálogo de la Biblioteca Tomás Navarro Tomás, CSIC](https://simurg.csic.es/view/2116694). Citado a través de Barthel (1958).
+
+Korovina, E. (2026). A computational evaluation of syllabic hypotheses for Rongorongo: Evidence from n-gram analysis. En *Proceedings of the Fourth Workshop on Language Technologies for Historical and Ancient Languages* (pp. 177–183). ELRA. [doi.org/10.63317/2os436inpm37](https://aclanthology.org/2026.lt4hala-1.16/).
+
+Métraux, A. (1940). *Ethnology of Easter Island*. Bernice P. Bishop Museum Bulletin 160. [Reproducción de las pp. 396–397 y figura 56](https://www.kohaumotu.org/rongorongo_org/metoro/metraux.html).
+
+Pozdniakov, I. y Pozdniakov, K. (2006). Rapanui writing and the Rapanui language: Preliminary results of a statistical analysis (S. Turner, trad.). *Forum for Anthropology and Culture, 3*, 89–122. [Texto de la edición inglesa](https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf).
+
+rochal (2026). *Rongorongo*, § 17, «Metoro’s readings» [informe técnico y código]. GitHub. [Versión 1ca8cf6](https://github.com/rochal/rongorongo/blob/1ca8cf6302ec799c826ac67bc422a19b9ca36eb8/README.md#17-metoros-readings).
+
+Rongorongo Research Platform (s. f.). *About*. [Procedencia de los datos y archivos gráficos](https://rongorongo.top/about).
+
+Scheuermann, W. (2023). *Untersuchung zu Metoros Beschreibung der Rongorongo-Glyphen* [informe técnico, V4-3.3]. Forschungskontor. [Texto completo](https://forschungskontor.hier-im-netz.de/4-Metoros%20Beschreibung%20der%20Rongorongo-Zeichen%20V4-3.3.pdf).
+
+Thomson, W. J. (1891). Te Pito te Henua, or Easter Island. En *Report of the United States National Museum for 1889* (pp. 447–552). Government Printing Office. [Reproducción de la p. 516](https://www.kohaumotu.org/rongorongo_org/thomson/516.html).
+
+Valério, M. (2024). The Rongorongo ‘Lunar Calendar’ of Rapa Nui (Easter Island) and the type of script. En S. Ferrara, B. Montecchi y M. Valério (eds.), *Writing from Invention to Decipherment* (pp. 189–224). Oxford University Press. [doi.org/10.1093/oso/9780198908746.003.0011](https://doi.org/10.1093/oso/9780198908746.003.0011).
