@@ -50,6 +50,8 @@
 - [B722 · El pectoral L y los dos 002 alrededor de 306.003](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/pectoral.md)
 - [B723 · Fuentes desde B619 y verificación conjunta de las tablas](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/metodo.md)
 - [B724 · Diez preguntas, resultados y condiciones para resolverlas](https://github.com/rodrigoioyz/RongoRongo/blob/6a34546b39425ff0eb4dc2f48bc0fb6106ae2ff1/brechas/README.md)
+- [B725 · Qué aportan las letras de variante al comparar los cuatro pasajes ya alineados por Sproat con Hr7](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/comparadores.md)
+- [B726 · Cuánto se repiten los pares de campos al permutar sus posiciones en T](https://github.com/rodrigoioyz/RongoRongo/blob/3ef2051d903f9e296297a75f39f123ec7d7218e4/brechas/azarPares.md)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
