@@ -6,6 +6,7 @@
 
 **V** identifica las versiones iniciales. **R** identifica los hitos de la investigación general. **B** identifica la serie que comenzó con el Bastón de Santiago y luego se amplió a otras inscripciones. Cada número conserva su sentido dentro de su serie.
 
+- [La fórmula de Tahua y Q tras 306 y 003](#la-fórmula-de-tahua-y-q-tras-306-y-003)
 - [300.V71 y 073f en el Bastón de Santiago](#300v71-y-073f-en-el-bastón-de-santiago)
 - [073f y las dos manos](#073f-y-las-dos-manos)
 - [Los trazos f en 33 bases](#los-trazos-f-en-33-bases)
@@ -30,6 +31,27 @@
 - [Inventarios y paralelos](#inventarios-y-paralelos)
 - [Catorce puntos de entrada](#catorce-puntos-de-entrada)
 - [Método y archivos](#método-y-archivos)
+
+## La fórmula de Tahua y Q tras 306 y 003
+
+[Informe](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/README.md) · [Lámina comparativa](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/lamina.svg) · [Reproducción](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/metodo.md)
+
+- [B696 · Criterios para separar el arranque de la continuación](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/plan.md)
+- [B697 · Controles para el primer 001 y la posible expansión de 095](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/controles.md)
+- [B698 · Los once grupos 306.003a exactos y lo que les sigue](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/entrada.md)
+- [B699 · Búsqueda desde 022–243 o 343–005 hacia la izquierda](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/retorno.md)
+- [B700 · 073–001 y las letras de 028 y 095](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/eleccion.md)
+- [B701 · Dónde coinciden los dos 001 de Q con el de Tahua](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/distancia.md)
+- [B702 · La comparación de figuras depende de incluir 021](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/sustitucion.md)
+- [B703 · Localización de H y P con el pasaje de Q oculto](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/bordes.md)
+- [B704 · Once componentes en Qr8 entre dos signos contiguos en Pr8](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/empalme.md)
+- [B705 · Dos motivos de Ab2 y Qr8 cambian de orden](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/orden.md)
+- [B706 · Predicciones sobre 093 y 095 fuera de la serie](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/plan093.md)
+- [B707 · Un 093 frente a dos 095 con 006 en H, P y Q](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/alternancia.md)
+- [B708 · Qué figuras usa cada tablilla fuera del pasaje](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/repertorio.md)
+- [B709 · Apertura, predicado y nombre en relatos rapanui](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/lengua.md)
+- [B710 · Lámina, datos y reproducción de los controles](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/metodo.md)
+- [B711 · Qué permite leer 306.003a y 028.095 en Tahua y Q](https://github.com/rodrigoioyz/RongoRongo/blob/b343a066e5755a8cd8247faeece3438c9562602b/signo028/README.md)
 
 ## 300.V71 y 073f en el Bastón de Santiago
 
