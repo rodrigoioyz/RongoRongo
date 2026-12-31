@@ -1,0 +1,137 @@
+c	id	W	voz	sinToga	sinDos	grupos	clase
+T	Aa1	15	kua tuu	1	1	-	-
+T	Aa2	41	kua tuu	1	1	-	-
+T	Aa2	77	kua tuu te rima	1	1	-	-
+T	Aa3	28	koia ea kua tuu ki te ohoga	1	1	-	-
+T	Aa3	49	kua tuu kua moe	1	1	-	-
+T	Aa6	64	ko te henua kua tuu i te toga	0	0	62=004a.064a	2
+T	Aa8	29	ka tuu i te toga	0	0	23=004	1
+T	Ab1	20	ka tuu i te ragi	1	1	-	-
+T	Ab2	22	ka tuu ka pegapega te maro	1	1	-	-
+T	Ca4	15	kua tuu tona mea	1	1	12=4	1
+T	Ca6	22	marama kua tuu i te kihikihi	1	1	-	-
+T	Cb2	25	ka tuu te toga o te manu	0	0	-	-
+T	Br1	1	ka tuu i te ragi	1	1	-	-
+T	Br1	33	kua tuu	1	1	-	-
+T	Br2	32	kua tuu i te hau o te heu	1	1	-	-
+T	Br3	8	ki te toga o kua tuu ia ki tona hukiga	0	0	7=330.4	3
+T	Br4	21	e kua tuu ko te vaero kua oho	1	1	-	-
+T	Br4	34	e kua tuu	1	1	-	-
+T	Br6	18	e kua tuu i te toga	0	0	15=4.64	2
+T	Br6	57	kua tuu huki ia ki te toga	0	0	46=4.64	2
+T	Br7	19	ka tuu ra	1	1	-	-
+T	Br7	31	ma to ihe kua tuu ki te toga	0	0	-	-
+T	Br7	32	ko to ihe kua tuu	1	0	-	-
+T	Br8	4	kua tuu ki te hau tea	1	1	-	-
+T	Br8	30	kua tuu ki te kea	1	1	26=4.64	2
+T	Br8	37	kua tuu ia ki te iriga o te rau hei	1	1	33=4.450y	3
+T	Bv2	12	kua tuu te moa	1	1	-	-
+T	Bv8	61	ka tuu i te toga	0	0	43=4.64	2
+T	Bv10	40	ka tuu i to rima	1	1	39=4.64	2
+T	Bv11	5	kua tuu ko te toga	0	0	6=4.64	2
+T	Er6	7	kua tuu ko raua	1	1	-	-
+T	Er7	25	kua tuu	1	1	-	-
+T	Er8	9	kua tuu te hokohuki	1	0	7=4.430	3
+T	Ev2	8	kua tuu	1	1	-	-
+D1	Aa1	15	kua tuu	1	1	-	-
+D1	Aa2	41	kua tuu	1	1	-	-
+D1	Aa2	77	kua tuu te rima	1	1	-	-
+D1	Aa3	28	koia ea kua tuu ki te ohoga	1	1	-	-
+D1	Aa3	49	kua tuu kua moe	1	1	-	-
+D1	Aa6	64	ko te henua kua tuu i te toga	0	0	62=4.64	2
+D1	Aa8	29	ka tuu i te toga	0	0	23=4	1
+D1	Ab1	20	ka tuu i te ragi	1	1	-	-
+D1	Ab2	22	ka tuu ka pegapega te maro	1	1	-	-
+D1	Ca4	15	kua tuu tona mea	1	1	12=4	1
+D1	Ca6	22	marama kua tuu i te kihikihi	1	1	-	-
+D1	Cb2	25	ka tuu te toga o te manu	0	0	-	-
+D1	Br1	1	ka tuu i te ragi	1	1	-	-
+D1	Br1	33	kua tuu	1	1	-	-
+D1	Br2	32	kua tuu i te hau o te heu	1	1	-	-
+D1	Br3	8	ki te toga o kua tuu ia ki tona hukiga	0	0	7=330.4	3
+D1	Br4	21	e kua tuu ko te vaero kua oho	1	1	-	-
+D1	Br4	34	e kua tuu	1	1	-	-
+D1	Br6	18	e kua tuu i te toga	0	0	15=4.64	2
+D1	Br6	57	kua tuu huki ia ki te toga	0	0	46=4.64	2
+D1	Br7	19	ka tuu ra	1	1	-	-
+D1	Br7	31	ma to ihe kua tuu ki te toga	0	0	-	-
+D1	Br7	32	ko to ihe kua tuu	1	0	-	-
+D1	Br8	4	kua tuu ki te hau tea	1	1	6=4.0.42	3
+D1	Br8	30	kua tuu ki te kea	1	1	26=4.64	2
+D1	Br8	37	kua tuu ia ki te iriga o te rau hei	1	1	33=4.450	3
+D1	Bv2	12	kua tuu te moa	1	1	-	-
+D1	Bv8	61	ka tuu i te toga	0	0	43=4.64	2
+D1	Bv10	40	ka tuu i to rima	1	1	39=4.64	2
+D1	Bv11	5	kua tuu ko te toga	0	0	6=4.64	2
+D1	Er6	7	kua tuu ko raua	1	1	6=300.4.0	3
+D1	Er7	25	kua tuu	1	1	-	-
+D1	Er8	9	kua tuu te hokohuki	1	0	7=4.430	3
+D1	Ev2	8	kua tuu	1	1	-	-
+D2	Aa1	15	kua tuu	1	1	12=4	1
+D2	Aa2	41	kua tuu	1	1	-	-
+D2	Aa2	77	kua tuu te rima	1	1	-	-
+D2	Aa3	28	koia ea kua tuu ki te ohoga	1	1	-	-
+D2	Aa3	49	kua tuu kua moe	1	1	-	-
+D2	Aa6	64	ko te henua kua tuu i te toga	0	0	61=11.4	3
+D2	Aa8	29	ka tuu i te toga	0	0	23=4	1
+D2	Ab1	20	ka tuu i te ragi	1	1	-	-
+D2	Ab2	22	ka tuu ka pegapega te maro	1	1	-	-
+D2	Ca4	15	kua tuu tona mea	1	1	12=4	1
+D2	Ca6	22	marama kua tuu i te kihikihi	1	1	-	-
+D2	Cb2	25	ka tuu te toga o te manu	0	0	-	-
+D2	Br1	1	ka tuu i te ragi	1	1	-	-
+D2	Br1	33	kua tuu	1	1	-	-
+D2	Br2	32	kua tuu i te hau o te heu	1	1	-	-
+D2	Br3	8	ki te toga o kua tuu ia ki tona hukiga	0	0	7=330.4	3
+D2	Br4	21	e kua tuu ko te vaero kua oho	1	1	-	-
+D2	Br4	34	e kua tuu	1	1	-	-
+D2	Br6	18	e kua tuu i te toga	0	0	14=4.64	2
+D2	Br6	57	kua tuu huki ia ki te toga	0	0	45=4.64	2
+D2	Br7	19	ka tuu ra	1	1	-	-
+D2	Br7	31	ma to ihe kua tuu ki te toga	0	0	-	-
+D2	Br7	32	ko to ihe kua tuu	1	0	-	-
+D2	Br8	4	kua tuu ki te hau tea	1	1	-	-
+D2	Br8	30	kua tuu ki te kea	1	1	26=4.64	2
+D2	Br8	37	kua tuu ia ki te iriga o te rau hei	1	1	33=4.450	3
+D2	Bv2	12	kua tuu te moa	1	1	-	-
+D2	Bv8	61	ka tuu i te toga	0	0	42=4	1
+D2	Bv10	40	ka tuu i to rima	1	1	39=4.64	2
+D2	Bv11	5	kua tuu ko te toga	0	0	6=4.64	2
+D2	Er6	7	kua tuu ko raua	1	1	-	-
+D2	Er7	25	kua tuu	1	1	-	-
+D2	Er8	9	kua tuu te hokohuki	1	0	7=4.430	3
+D2	Ev2	8	kua tuu	1	1	-	-
+RRC	Aa1	15	kua tuu	1	1	12=4.3u/13=4	3/1
+RRC	Aa2	41	kua tuu	1	1	-	-
+RRC	Aa2	77	kua tuu te rima	1	1	-	-
+RRC	Aa3	28	koia ea kua tuu ki te ohoga	1	1	-	-
+RRC	Aa3	49	kua tuu kua moe	1	1	-	-
+RRC	Aa6	64	ko te henua kua tuu i te toga	0	0	61=4.6	2
+RRC	Aa8	29	ka tuu i te toga	0	0	24=4	1
+RRC	Ab1	20	ka tuu i te ragi	1	1	-	-
+RRC	Ab2	22	ka tuu ka pegapega te maro	1	1	-	-
+RRC	Ca4	15	kua tuu tona mea	1	1	12=4	1
+RRC	Ca6	22	marama kua tuu i te kihikihi	1	1	-	-
+RRC	Cb2	25	ka tuu te toga o te manu	0	0	-	-
+RRC	Br1	1	ka tuu i te ragi	1	1	-	-
+RRC	Br1	33	kua tuu	1	1	-	-
+RRC	Br2	32	kua tuu i te hau o te heu	1	1	-	-
+RRC	Br3	8	ki te toga o kua tuu ia ki tona hukiga	0	0	7=230.4	3
+RRC	Br4	21	e kua tuu ko te vaero kua oho	1	1	-	-
+RRC	Br4	34	e kua tuu	1	1	-	-
+RRC	Br6	18	e kua tuu i te toga	0	0	14=4.6	2
+RRC	Br6	57	kua tuu huki ia ki te toga	0	0	45=4.6	2
+RRC	Br7	19	ka tuu ra	1	1	-	-
+RRC	Br7	31	ma to ihe kua tuu ki te toga	0	0	-	-
+RRC	Br7	32	ko to ihe kua tuu	1	0	-	-
+RRC	Br8	4	kua tuu ki te hau tea	1	1	6=40.4.6	2
+RRC	Br8	30	kua tuu ki te kea	1	1	26=4.6	2
+RRC	Br8	37	kua tuu ia ki te iriga o te rau hei	1	1	33=4.6b	2
+RRC	Bv2	12	kua tuu te moa	1	1	-	-
+RRC	Bv8	61	ka tuu i te toga	0	0	42=4.6	2
+RRC	Bv10	40	ka tuu i to rima	1	1	37=4a.6/39=4.6	2/2
+RRC	Bv11	5	kua tuu ko te toga	0	0	6=4.6	2
+RRC	Er6	7	kua tuu ko raua	1	1	6=200.4.6	2
+RRC	Er7	25	kua tuu	1	1	-	-
+RRC	Er8	9	kua tuu te hokohuki	1	0	7=4.430	3
+RRC	Ev2	8	kua tuu	1	1	-	-
