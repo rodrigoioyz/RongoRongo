@@ -7,3 +7,4 @@
 - [B770 · La mano de 027 dentro de B y de P](doble027.md) — En Bv5 y Bv6 la mano sigue en 027 con y sin pez. P escribe 027 sin mano en Pv3 y Pv4 y con mano en Pv10. En el paralelo de Hv8 y Pv10 ambos conservan una mano anterior.
 - [B771 · Dos diferencias de 006 entre ocho vecinos coincidentes](reservaRRC.md) — En una edición cambia el número de componentes y en otra cambia la clasificación de la figura. Un caso de conservación de 009 depende de cómo se codifica 089a.
 - [B772 · Control del estilo de P frente a H](estilo69.md) — En 30 de 36 marcos ambas versiones incluyen 006. Cinco lo tienen solo en P y uno solo en H. Los detalles de los peces también varían entre ambas piezas.
+- [B773 · La punta de Londres entre dos secuencias repetidas](islas69.md) — Entre Gr6 y Kv3 aparece una sustitución 066/009 en T. La segunda edición propone 065/069 y reduce el último grupo. El lugar sigue ocupado.
