@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B737 · El renglón central de Tori 4](brechas/tori4.md)** · [Lámina de Jaussen](brechas/kiore.jpg) · [Programa](brechas/kiore.cjs)
+
+Se recuperó un dibujo parcial de la línea 3 de E. La pareja que sigue a un trazo vertical difiere en detalles concretos de las entradas de Jaussen de las pp. 23 y 29. Las líneas 4 y 5 dibujadas en el apartado siguiente del artículo pertenecen a Tori 8. Las de Tori 4 continúan sin verificar.
+
 **[B736 · Cómo localizar el entorno de E 97](brechas/vakaE.md)** · [Once posiciones](brechas/vakaE.tsv) · [Verificación](brechas/vakaE.cjs)
 
 En el texto normalizado de E, una frase sobre Hotu y su hijo se repite tras dos rótulos iguales. Un pasaje menciona a Rovi, Hare Pu Rangi y Miru. El otro contiene Hare Moa Viviri y Hotu Iti. El primero es el candidato para buscar E 97. Falta verificar la fotografía y la conclusión de Horley de 2021 sobre esa página.

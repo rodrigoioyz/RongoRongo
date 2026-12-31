@@ -85,6 +85,7 @@
 - [B734 · Dos recorridos por los mismos cuatro lugares en E](brechas/pasajesE.md) · [Recuento por renglón](brechas/pasajesE.tsv) · [Programa](brechas/pasajesE.cjs)
 - [B735 · Orden de las formas 16–23 de Jaussen en C](brechas/ordenC.md) · [Lámina](brechas/ordenC.jpg) · [Rótulos](brechas/ordenC.tsv) · [Programa](brechas/ordenC.cjs)
 - [B736 · Entorno de E 97 y contraste con Tori 8](brechas/vakaE.md) · [Once posiciones](brechas/vakaE.tsv) · [Programa](brechas/vakaE.cjs)
+- [B737 · El renglón central de Tori 4 y los límites de las atribuciones](brechas/tori4.md) · [Jaussen, pp. 23, 29 y 32](brechas/kiore.jpg) · [Programa](brechas/kiore.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
