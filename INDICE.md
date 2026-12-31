@@ -95,6 +95,7 @@
 - [B744 · Sucesión de Hiva y las tres entregas en E](brechas/sucesionE.md) · [Datos](brechas/sucesionE.tsv) · [Programa](brechas/sucesionE.cjs)
 - [B745 · Tres manos de A, dos estados de H y el corte de página frente a E](brechas/transmisionAHE.md)
 - [B746 · El orden de la lista frente a las líneas XI–XIII de Philippi](brechas/ordenPhilippi.md) · [Resultados](brechas/ordenPhilippi.tsv) · [Programa](brechas/ordenPhilippi.cjs)
+- [B747 · El arco de 19–20 y los controles 8–18 y 13–21](brechas/paresAH.md) · [Parejas](brechas/paresAH.tsv) · [Control E](brechas/vocabularioE.tsv) · [Programa](brechas/paresAH.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

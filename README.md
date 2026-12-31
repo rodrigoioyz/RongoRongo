@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B747 · Qué comparten las glosas de A y H](brechas/paresAH.md)** · [210 parejas](brechas/paresAH.tsv) · [Vocabulario de E](brechas/vocabularioE.tsv) · [Programa](brechas/paresAH.cjs)
+
+Las glosas 19 y 20 comparten vocabulario de plátanos respaldado por trabajo de campo. La posición de *kahui* cambia y la glosa simple no reaparece como prefijo de la compuesta. La prueba restringe las lecturas literales del dibujo.
+
 **[B746 · Siete cambios de línea en la selección de Philippi](brechas/ordenPhilippi.md)** · [Resultados](brechas/ordenPhilippi.tsv) · [Programa](brechas/ordenPhilippi.cjs)
 
 En las primeras quince posiciones de A/H, ninguna de 144 combinaciones recorre las tres líneas impresas una sola vez. La pertinencia para F1 depende del cotejo gráfico. Se mantiene abierta la procedencia de F3–F5.
