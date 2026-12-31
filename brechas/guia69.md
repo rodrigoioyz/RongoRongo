@@ -84,3 +84,4 @@
 - [B835 · Comparar 059, 062 y 010 con hahau y mau fuera de Bv12](voz062.md) — En RRC, 059 está en cuatro de las cinco líneas con 81, y 062 en una. La excepción de 059 es Ab3, la única que añade maro al verbo.
 - [B836 · Aislar la inserción de 062 en Aa7 por dos pares a distancia nueve](posicion062.md) — W101 contiene kua hua te hue. El componente 003 conserva maro en W102 y W110. El alineamiento usa henua y maitaki.
 - [B837 · Delimitar hua y maro entre ika y vae en Mamari](hua062.md) — Las únicas dos transiciones orales hua a maro de M22 están en Aa7 y Cb12. En RRC hay cuatro 62–3 sin esa transición y en Cb13 hay 062 sin hua.
+- [B838 · Situar las expresiones de atar sin puntuar el centro](extremos062.md) — Br2 W35 y Bv10 W22 favorecen 059 por los vecinos. Ninguna solución con 81 cae en 062. Seis de ocho segmentos quedan sin posición.
