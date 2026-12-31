@@ -1,0 +1,17 @@
+c	id	inicio	primero	medio	fin
+M22	Aa7	92	ihe ihe tau	ma te henua	maitaki
+M22	Aa7	98	ma to ihe	ko te henua	maitaki
+M22	Aa7	107	eko to ihe	ki to henua	maitaki
+M22	Ev3	46	ihe vage rei	te henua	te maitaki
+T	Aa7	76	004a	001	020b
+T	Aa7	82	004t	001	002a.062a
+T	Aa7	88	004	001	002a
+D1	Aa7	76	4	1	20
+D1	Aa7	82	4	1	2.62
+D1	Aa7	88	4	1	2
+D2	Aa7	75	4	1	20.20
+D2	Aa7	80	4	1	2.62.3
+D2	Aa7	86	4	1	2.3
+RRC	Aa7	75	4	1	2b.2b
+RRC	Aa7	80	4	1	2b.62.3
+RRC	Aa7	86	4	1	2b.3

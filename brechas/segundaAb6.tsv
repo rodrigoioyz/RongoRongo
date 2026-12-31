@@ -1,0 +1,45 @@
+c	G	raw	k	x	W	voz
+T	68	002	1	2	86	o te matariki
+T	69	002.010	1	2	87	ko te matariki
+T	69	002.010	2	10	88	ma te hokohuki
+T	70	005j	1	5	89	ko te hau tea
+T	71	002	1	2	90	ko te matariki
+T	72	002.010.003a	1	2	91	ko te inoino
+T	72	002.010.003a	2	10	92	kua huki
+T	72	002.010.003a	3	3	93	i tona maro
+T	73	002	1	2	94	ko te matariki
+T	74	002.010	1	2	95	ko te inoino
+T	74	002.010	2	10	96	ma te hokohuki
+D1	68	2	1	2	86	o te matariki
+D1	69	2.10	1	2	87	ko te matariki
+D1	69	2.10	2	10	88	ma te hokohuki
+D1	70	5	1	5	89	ko te hau tea
+D1	71	2	1	2	90	ko te matariki
+D1	72	2.10.3	1	2	91	ko te inoino
+D1	72	2.10.3	2	10	92	kua huki
+D1	72	2.10.3	3	3	93	i tona maro
+D1	73	2	1	2	94	ko te matariki
+D1	74	2.10	1	2	95	ko te inoino
+D1	74	2.10	2	10	96	ma te hokohuki
+D2	70	2	1	2	86	o te matariki
+D2	71	2.10	1	2	87	ko te matariki
+D2	71	2.10	2	10	88	ma te hokohuki
+D2	72	5	1	5	89	ko te hau tea
+D2	73	2	1	2	90	ko te matariki
+D2	74	2.10.3	1	2	91	ko te inoino
+D2	74	2.10.3	2	10	92	kua huki
+D2	74	2.10.3	3	3	93	i tona maro
+D2	75	2	1	2	94	ko te matariki
+D2	76	2.10	1	2	95	ko te inoino
+D2	76	2.10	2	10	96	ma te hokohuki
+RRC	70	2	1	2	86	o te matariki
+RRC	71	2.10	1	2	87	ko te matariki
+RRC	71	2.10	2	10	88	ma te hokohuki
+RRC	72	5	1	5	89	ko te hau tea
+RRC	73	2	1	2	90	ko te matariki
+RRC	74	2.10.3	1	2	91	ko te inoino
+RRC	74	2.10.3	2	10	92	kua huki
+RRC	74	2.10.3	3	3	93	i tona maro
+RRC	75	2	1	2	94	ko te matariki
+RRC	76	2.10	1	2	95	ko te inoino
+RRC	76	2.10	2	10	96	ma te hokohuki
