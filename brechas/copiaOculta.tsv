@@ -1,0 +1,109 @@
+id	W	pos	oculto	inicial	tau	inicial_tau	pipiri	par2	par3	par4	doble	voz
+Aa1	13	1	ihe kuukuu ma te maro	1	0	0	0	0	0	0	0	ihe kuukuu ma te maro
+Aa1	58	2	e ihe ka pipiri i te henua	0	0	0	0	0	0	0	0	e ihe ka pipiri i te henua
+Aa2	36	1	ihe hakaua	1	0	0	0	0	0	0	0	ihe hakaua
+Aa2	38	1	ihe hakaua	1	0	0	0	0	0	0	0	ihe hakaua
+Aa2	79	3	tae ai ihe tagata mau i te toki hiti	0	0	0	0	0	0	0	0	tae ai ihe tagata mau i te toki hiti
+Aa2	85	2	e ihe tau ma to manu	0	1	0	0	0	0	0	0	e ihe tau ma to manu
+Aa3	6	3	ma to ihe	0	0	0	0	0	0	0	0	ma to ihe
+Aa3	60	3	ma to ihe	0	0	0	0	0	0	0	0	ma to ihe
+Aa4	3	3	ma to ihe	0	0	0	1	0	0	0	0	ma to ihe
+Aa4	64	3	ki te ihe	0	0	0	0	0	0	0	0	ki te ihe
+Aa4	68	3	ki te ihe	0	0	0	0	0	0	0	0	ki te ihe
+Aa4	71	3	ki to ihe	0	0	0	0	0	0	0	0	ki to ihe
+Aa4	77	3	ki to ihe	0	0	0	0	0	0	0	0	ki to ihe
+Aa4	90	2	e ihe	0	0	0	0	0	0	0	0	e ihe
+Aa4	93	3	ko te ihe	0	0	0	0	0	0	0	0	ko te ihe
+Aa5	10	1	ihe aki pu	1	0	0	0	0	0	0	0	ihe aki pu
+Aa5	58	5	e henua ko to ihe	0	0	0	0	0	0	0	0	e henua ko to ihe
+Aa5	61	3	ki to ihe	0	0	0	0	0	0	0	0	ki to ihe
+Aa5	67	3	ma to ihe	0	0	0	0	0	0	0	0	ma to ihe
+Aa5	93	3	i tona ihe	0	0	0	0	0	0	0	0	i tona ihe
+Aa6	6	3	i te ihe	0	0	0	0	0	0	0	0	i te ihe
+Aa6	37	3	ma to ihe	0	0	0	0	0	0	0	0	ma to ihe
+Aa6	47	3	ma to ihe	0	0	0	0	0	0	0	0	ma to ihe
+Aa6	61	6	ka hua na mo to ihe	0	0	0	0	0	0	0	0	ka hua na mo to ihe
+Aa6	62	2	e ihe tagata kua toki	0	0	0	0	0	0	0	0	e ihe tagata kua toki
+Aa6	87	1	ihe hoi atu	1	0	0	0	0	0	0	0	ihe hoi atu
+Aa7	5	1	ihe tao mau	1	0	0	0	0	0	0	0	ihe tao mau
+Aa7	47	2	te ihe tau	0	1	0	1	0	0	0	0	te ihe tau
+Aa7	52	1	ihe purega	1	0	0	0	0	0	0	0	ihe purega
+Aa7	60	3	ma to ihe	0	0	0	1	0	0	0	0	ma to ihe
+Aa7	73	1	ihe tau	1	1	1	1	1	1	1	1	ihe ihe tau
+Aa7	85	1	ihe tau	1	1	1	1	1	1	1	1	ihe ihe tau
+Aa7	92	1	ihe tau	1	1	1	0	0	0	1	1	ihe ihe tau
+Aa7	98	3	ma to ihe	0	0	0	0	1	1	1	0	ma to ihe
+Aa7	107	3	eko to ihe	0	0	0	0	0	0	0	0	eko to ihe
+Aa8	28	3	ma to ihe	0	0	0	0	0	0	0	0	ma to ihe
+Aa8	78	6	e kua noho ma to ihe	0	0	0	0	0	0	0	0	e kua noho ma to ihe
+Ab1	55	1	ihe hatu hoi	1	0	0	0	0	0	0	0	ihe hatu hoi
+Ab1	59	1	ihe tara tuu	1	0	0	0	0	0	0	0	ihe tara tuu
+Ab1	75	1	ihe heha hia	1	0	0	0	0	0	0	0	ihe heha hia
+Ab2	46	1	ihe hoi atu	1	0	0	0	0	0	0	0	ihe hoi atu
+Ab2	48	3	tae ai ihe tagata tua i te henua	0	0	0	0	0	0	0	0	tae ai ihe tagata tua i te henua
+Ab3	26	1	ihe tarahiva	1	0	0	0	0	0	0	0	ihe tarahiva
+Ab3	51	2	e ihe hoi atu	0	0	0	0	0	0	0	0	e ihe hoi atu
+Ab5	3	3	ma te ihe	0	0	0	0	0	0	0	0	ma te ihe
+Ab5	11	2	i ihe manu ka rere	0	0	0	0	0	0	0	0	i ihe manu ka rere
+Ab5	13	1	ihe tau	1	1	1	0	0	0	0	1	ihe ihe tau
+Ab5	14	5	ki tona i te ihe	0	0	0	0	0	0	0	0	ki tona i te ihe
+Ab5	16	1	ihe vai tau	1	0	0	0	0	0	0	0	ihe vai tau
+Ab5	48	1	ihe maro	1	0	0	0	0	0	0	0	ihe maro
+Ab5	56	1	ihe hoko	1	0	0	0	0	0	0	0	ihe hoko
+Ab5	82	1	ihe hakaua	1	0	0	0	0	0	0	0	ihe hakaua
+Ab6	49	4	i vai tau ihe	0	0	0	0	0	0	0	0	i vai tau ihe
+Ab6	109	3	ma te ihe tau	0	1	0	0	0	0	0	0	ma te ihe tau
+Ab7	42	2	te ihe tau	0	1	0	0	0	0	0	0	te ihe tau
+Ab8	45	1	ihe tau	1	1	1	0	0	0	0	0	ihe tau
+Ab8	72	3	ma te ihe tau	0	1	0	0	0	0	0	0	ma te ihe tau
+Ab8	74	1	ihe tau	1	1	1	0	0	0	0	1	ihe ihe tau
+Ab8	76	1	ihe tau	1	1	1	0	0	0	0	1	ihe ihe tau
+Ab8	85	1	ihe tau	1	1	1	0	0	0	0	1	ihe ihe tau
+Ab8	90	1	ihe tau	1	1	1	0	0	0	0	1	ihe ihe tau
+Ca3	7	1	ihe tapamea	1	0	0	0	0	0	0	0	ihe tapamea
+Ca4	25	1	ihe pepe rere	1	0	0	0	0	0	0	0	ihe pepe rere
+Ca5	8	1	ihe tamaiti	1	0	0	0	0	0	0	0	ihe tamaiti
+Ca10	6	1	ihe nuku hoi	1	0	0	0	0	0	0	0	ihe nuku hoi
+Ca11	17	1	ihe manu kara etahi	1	0	0	0	0	0	0	0	ihe manu kara etahi
+Cb2	16	1	ihe manu ra	1	0	0	0	0	0	0	0	ihe manu ra
+Cb5	7	1	ihe toga maa	1	0	0	0	0	0	0	0	ihe toga maa
+Cb6	6	1	ihe tamaiti	1	0	0	0	0	0	0	0	ihe tamaiti
+Cb13	19	1	ihe tara tu	1	0	0	0	0	0	0	0	ihe tara tu
+Br3	11	3	i to ihe e to o tahina	0	0	0	0	0	0	0	0	i to ihe e to o tahina
+Br3	32	6	kua moe koe i to ihe	0	0	0	0	0	0	0	0	kua moe koe i to ihe
+Br4	29	4	e tae ai ihe tagata hakakaikai toki tae ai ihe tagata tua tino e hiti	0	0	0	0	0	0	0	0	e tae ai ihe tagata hakakaikai toki tae ai ihe tagata tua tino e hiti
+Br4	29	10	e tae ai ihe tagata hakakaikai toki tae ai ihe tagata tua tino e hiti	0	0	0	0	0	0	0	0	e tae ai ihe tagata hakakaikai toki tae ai ihe tagata tua tino e hiti
+Br4	30	3	tae ai ihe tagata hakakaikai toki	0	0	0	0	0	0	0	0	tae ai ihe tagata hakakaikai toki
+Br4	35	12	ki te henua e tagata rere ki te toki tae ai ihe tagata	0	0	0	0	0	0	0	0	ki te henua e tagata rere ki te toki tae ai ihe tagata
+Br4	37	4	e tae ai ihe tagata	0	0	0	0	0	0	0	0	e tae ai ihe tagata
+Br6	7	3	i to ihe	0	0	0	0	0	0	0	0	i to ihe
+Br6	22	2	e ihe	0	0	0	0	0	0	0	0	e ihe
+Br7	31	3	ma to ihe kua tuu ki te toga	0	0	0	0	0	0	0	0	ma to ihe kua tuu ki te toga
+Br7	32	3	ko to ihe kua tuu	0	0	0	0	0	0	0	0	ko to ihe kua tuu
+Br10	8	3	ki to ihe	0	0	0	0	0	0	0	0	ki to ihe
+Br10	13	9	ma to koe tagata ora ra ko to ihe	0	0	0	0	0	0	0	0	ma to koe tagata ora ra ko to ihe
+Bv4	17	2	to ihe	0	0	0	0	0	0	0	0	to ihe
+Bv5	33	1	ihe tamaiti	1	0	0	0	0	0	0	0	ihe tamaiti
+Bv6	32	1	ihe vero hia	1	0	0	0	0	0	0	0	ihe vero hia
+Bv7	36	1	ihe mama ia	1	0	0	0	0	0	0	0	ihe mama ia
+Bv9	36	6	ko to huki ka to ihe	0	0	0	0	0	0	0	0	ko to huki ka to ihe
+Bv10	17	1	ihe hokohuki ka rere te manu	1	0	0	0	0	0	0	0	ihe hokohuki ka rere te manu
+Bv10	39	1	ihe amo hia	1	0	0	0	0	0	0	0	ihe amo hia
+Bv11	12	3	ma to ihe	0	0	0	0	0	0	0	0	ma to ihe
+Bv11	50	1	ihe haki tua pu	1	0	0	0	0	0	0	0	ihe haki tua pu
+Bv12	10	3	ma to ihe	0	0	0	0	0	0	0	0	ma to ihe
+Bv12	18	3	ki to ihe	0	0	0	0	0	0	0	0	ki to ihe
+Er2	13	1	ihe hokohuki	1	0	0	0	0	0	0	0	ihe hokohuki
+Ev2	41	1	ihe tara huki	1	0	0	0	0	0	0	0	ihe tara huki
+Ev3	15	4	ka pipiri to ihe	0	0	0	0	0	0	0	0	ka pipiri to ihe
+Ev3	46	1	ihe vage rei	1	0	0	0	0	0	0	0	ihe vage rei
+Ev5	17	1	ihe romi hia	1	0	0	0	0	0	0	0	ihe romi hia
+Ev6	11	2	e ihe hio rua te hokohuki	0	0	0	0	0	0	0	0	e ihe hio rua te hokohuki
+Ev6	12	1	ihe hoko	1	0	0	0	0	0	0	0	ihe hoko
+Ev6	27	2	te ihe	0	0	0	0	0	0	0	0	te ihe
+Ev6	35	2	to ihe	0	0	0	0	0	0	0	0	to ihe
+Ev6	41	1	ihe rei	1	0	0	0	0	0	0	0	ihe rei
+Ev6	44	2	to ihe	0	0	0	0	0	0	0	0	to ihe
+Ev8	5	1	ihe mama ia	1	0	0	0	0	0	0	0	ihe mama ia
+Ev8	8	1	ihe rima	1	0	0	0	0	0	0	0	ihe rima
+Ev8	23	1	ihe tapamea	1	0	0	0	0	0	0	0	ihe tapamea
