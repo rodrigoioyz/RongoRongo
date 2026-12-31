@@ -2,6 +2,8 @@
 
 30 de diciembre de 2026 · [Abrir la lámina fotográfica](https://www.readkong.com/static/21/42/21424504af331f41658fdc8bb34fd3ba/i-5.jpg) · [Artículo con pies de foto](https://www.readkong.com/page/correspondence-between-thor-heyerdahl-and-max-puelma-8619469) · [Extraer la foto y las filas](fotoTori4.cjs) · [Índice](../INDICE.md)
 
+**Mejor fuente.** [B740](fuenteE.md) recupera la fotografía completa de 934 × 1199 del PDF de la Universidad de Hawái. Conservar este registro para localizar la copia web más pequeña.
+
 **La fotografía publicada está en el cuadrante superior derecho de la lámina.** Se recuperó a través del visor de R. Solsvik, [*Rapa Nui Journal* 30(2), 2016, pp. 85–94](https://doi.org/10.1353/rnj.2016.0022), p. 92, figura 7. El panel reproduce la página Tori 4 completa tal como se publicó. No se dispone de la diapositiva original de Max Puelma Bunster. El recorte mide 292 × 378 píxeles, con unos veinte píxeles útiles de alto por renglón de signos.
 
 ## Identificación de la fotografía

@@ -88,6 +88,7 @@
 - [B737 · El renglón central de Tori 4 y los límites de las atribuciones](brechas/tori4.md) · [Jaussen, pp. 23, 29 y 32](brechas/kiore.jpg) · [Programa](brechas/kiore.cjs)
 - [B738 · Las dos repeticiones junto a la barra de Tori 4](brechas/pruebaTori4.md) · [Resultados](brechas/tori4Resumen.tsv) · [Cobertura](brechas/tori4Cobertura.tsv) · [Programa](brechas/tori4.cjs)
 - [B739 · Fotografía del segundo Tori 4, identificación y coordenadas](brechas/fotoTori4.md) · [Programa](brechas/fotoTori4.cjs)
+- [B740 · Imagen editorial de E y numeración de las filas frente a A y H](brechas/fuenteE.md) · [Extracción del JPEG](brechas/extraerE.py)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

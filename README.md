@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B740 · La figura 7 en resolución editorial y los dos órdenes de las filas](brechas/fuenteE.md)** · [PDF de 2016](https://evols.library.manoa.hawaii.edu/bitstreams/23805d30-cd30-48cb-8abf-9cc7f0bf6eaf/download#page=8) · [PDF de 2015](https://evols.library.manoa.hawaii.edu/bitstreams/c162b71e-9758-43f4-93d1-d2f718261fc9/download#page=3) · [Extracción sin recompresión](brechas/extraerE.py)
+
+El segundo renglón de Rjabchikov coincide con la cuarta fila física girada. La secuencia compartida con A y H se reconoce arriba. El JPEG del artículo mide 934 × 1199 píxeles.
+
 **[B739 · Fotografía del segundo Tori 4](brechas/fotoTori4.md)** · [Lámina, arriba a la derecha](https://www.readkong.com/static/21/42/21424504af331f41658fdc8bb34fd3ba/i-5.jpg) · [Extracción de los cinco renglones](brechas/fotoTori4.cjs)
 
 La figura 7 de Solsvik muestra los cinco renglones y el rótulo inferior de E. Se distingue la posición física de cada fila de la numeración que emplean los investigadores.
