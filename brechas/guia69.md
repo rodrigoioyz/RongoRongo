@@ -28,3 +28,4 @@
 ## Dos formas de mano y la posición del brazo
 
 - [B790 · Prueba de 006 y 064 como componentes explícitos](plan64.md) — Se excluyen las terminaciones integradas. Se compararán los contextos de alternancia con lo esperado por pieza y por posición dentro de la figura.
+- [B791 · Conservación de las manos en contextos comparables](alternancias64.md) — En T alternan 006 y 064 en uno de 19 contextos estrictos. Solo uno de los 19 cruza familias diferentes. En D2 se añade una discrepancia en P y H.
