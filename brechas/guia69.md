@@ -10,3 +10,4 @@
 - [B773 · La punta de Londres entre dos secuencias repetidas](islas69.md) — Entre Gr6 y Kv3 aparece una sustitución 066/009 en T. La segunda edición propone 065/069 y reduce el último grupo. El lugar sigue ocupado.
 - [B774 · Dos repeticiones en P y una revisión 3D de D](serieTres.md) — Solo una de seis aves muestra la mano. Un catálogo la descompone y el otro distingue 606 de 600. En Db6 la revisión de 006 a 055 ocurre sobre la misma madera.
 - [B775 · Qué explica la unión de la mano al resto del dibujo](union69.md) — En RRC hay 9 vacíos en 46 marcos de 006 unido. El único vacío ante un 006 suelto tiene vecinos dudosos. También se conserva 009 cuando la agrupación cambia.
+- [B776 · Qué permite inferir el rapanui histórico](gramatica69.md) — Dos cláusulas sobre el horno de tierra conservan el verbo, el nombre y dos marcas gramaticales mientras cambia la marca de objeto. La permanencia de 009 no decide su categoría.
