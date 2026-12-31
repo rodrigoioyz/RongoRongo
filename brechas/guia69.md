@@ -55,3 +55,4 @@
 - [B812 · El 004 de P y Q ante una continuación compartida](ancla070.md) — En las dos versiones 004 queda dos grupos antes del 070, pero la figura doble pasa de un lado al otro. H comienza en 070.
 - [B813 · Hua y henua en los pasajes de A y B](voz450.md) — En D1 ambos pares se proyectan sobre hua seguido de henua. En D2 se pierde A. Fuera de las dos líneas, ki te henua coincide con ambos signos.
 - [B814 · Los tres 004 de Ab7 contados desde los dos crecientes](anclaKokore.md) — Con Kokore como referencia ambas matrices sitúan un 004 en henua y los dos siguientes en hokohuki.
+- [B815 · Repeticiones de 004 y hokohuki fuera de Ab7](paresHuki.md) — Tres líneas de Mamari concentran las coincidencias. Cb11 repite los signos y falla la pareja oral.
