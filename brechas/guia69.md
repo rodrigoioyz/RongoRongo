@@ -72,3 +72,4 @@
 - [B826 · Situar 003 en Bv3 sin usar maro como extremo](reparto3.md) — Una de siete distribuciones da a 003 su propio segmento con maro. Es la única que coloca 405 frente a manu y requiere reunir 405 con 071.
 - [B827 · Comparar 202.003 y 405.003 por las menciones de persona y ave](figurasMaro.md) — Bv12 da una pareja única a distancia dos. A cada figura le sigue una frase con hahaú y maro. Ambas tienen 062 y 003 en RRC.
 - [B828 · Localizar cuatro 003 de Bv12 a partir de dos aves repetidas](avesMaro.md) — Cuatro posiciones tienen maro y los otros doce vecinos no. El resultado persiste sin el brazo 062 y cae a cero al desplazar la voz un lugar.
+- [B829 · Situar 003 fuera de B y cotejar el testimonio aislado de Mamari](fueraB3.md) — Con posición única, 7 de 18 y 6 de 17 corresponden a maro. En Cb2, el segundo 280 lleva 003 y el cuarto segmento contiene únicamente maro.
