@@ -67,3 +67,4 @@
 - [B821 · Buscar los cinco componentes a través de uniones y cortes de línea](tercera003.md) — RRC conserva B y R entre 12 605 ventanas interiores y 638 de borde. El final libre de cuatro componentes no añade otra pieza.
 - [B822 · Distinguir el final de Hv11 de la secuencia de B y R](extremosH.md) — Cinco líneas de RRC terminan un grupo con 050, X y 003 contiguos. Solo H y R tienen también el inicio señalado por Schürr. H intercala otra figura y repite 050.
 - [B823 · Distinguir un 003 separado de una omisión en H, P y Q](separacion3.md) — La posición se conserva en 33 componentes seguidos. P y Q cambian la agrupación en dos puntos de los mismos 38 componentes.
+- [B824 · Separar cambios de figura, desplazamientos y ausencias de 003](cambios3.md) — En RRC hay cuatro aparentes pérdidas tras tres grupos idénticos. En las cuatro, 003 abre el grupo siguiente. El contraste de G y E ante tres grupos comunes sí persiste.
