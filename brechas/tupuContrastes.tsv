@@ -1,0 +1,45 @@
+id	W	oral	tupu	nota	T	D1	D2	RRC
+Ev7	45-45	te tagata puo pouo	0	desde el final	1=566s	1=566	1=566	1=290.69.381
+Ev7	44-44	kua hua te hipu	0	desde el final	2=74	2=74	2=74	2=74
+Ev7	43-43	ka tu te rakau	0	desde el final	3=35	3=35	3=35	3=35
+Ev7	42-42	te vai okahega	0	desde el final	4=70	4=70	4=70	4=70
+Ev7	41-41	te rakau	0	desde el final	5=35	5=35	5=35	5=35
+Ev7	40-40	te manu	0	desde el final	6=400	6=400	6=400	6=600
+Ev7	39-39	tupu te rakau	1	desde el final	7=35	7=35	7=35	7=35
+Ev7	38-38	ko raua ka tutu	0	desde el final	8=71.65.71	8=71.65.71	8=71.65.71	8=71.65.71
+Ev7	37-37	ka tupu te rakau	1	desde el final	9=35	9=35	9=35	9=35
+Ev7	36-36	ka tu te niu	0	extension tentativa	10=10.67	10=10.67	10=10.67	10=10.67
+Ev7	35-35	kua hua	0	extension tentativa	11=35	11=35	11=35	11=35
+Ev7	34-34	atua mata viri	0	extension tentativa	12=276.76?	12=276.0	12=276.0	12=226.76
+Ev7	33-33	erua oona mea ki te puoko	0	extension tentativa	13=188	13=188	13=0	13=200.36.10
+Ev7	32-32	kua tupu te rakau	1	extension tentativa	14=31	14=31	14=31	14=35
+Ca11	4-4	tupu te raau i te vai	1	madera y agua	4=10f.70	4=10.70	4=10.70	4=10f.70
+Ca11	5-9	te moko | te marama | te kava | manu rere | te mauga hiku hia	0	anclas posteriores	5=760 6=040 7=6 8=400 9=47	5=760 6=40 7=6 8=400 9=47	5=760 6=40 7=6 8=400 9=47	5=760 6=40 7=55 8=600 9=47
+Ca11	13-13	tupu toona rakau i te vai	1	madera y agua	15=10f.70	15=10.70	15=10.70	15=10f.70
+Ca11	14-18	te moko | te marama | te kava | ihe manu kara etahi | te mauga e hiku hia	0	anclas posteriores	16=760 17=040 18=6 19=430 20=47	16=760 17=40 18=6 19=430 20=47	16=760 17=40 18=6 19=430 20=47	16=760 17=40 18=55 19=600 20=47
+Ca11	29-29	te rakau i to vai	0	madera y agua	33=10f.70	33=10.70	33=10	33=10f.70
+Ca11	19-21	te inoino | te hokohuki | te moko	0	primer hokohuki	21=2 22=4 23=760	21=2 22=4 23=760	21=2 22=4 23=760	21=2 22=4 23=760
+Ca11	22-24	te inoino erua | te hokohuki | te moko	0	segundo hokohuki	24=2 25=2 26=4 27=760	24=2 25=2 26=4 27=760	24=2 25=2 26=4 27=760	24=2 25=2 26=4 27=760
+Ca11	25-27	etoru inoino | te hokohuki | kua haga te mata o te moko	0	tercer hokohuki	28=2 29=2 30=002 31=4.763	28=2 29=2 30=2 31=4.763	28=2 29=2 30=2 31=4.763	28=2 29=2 30=2 31=4.760.u
+Ca4	1-1	kua tupu te rakau	1		1=31	1=31	1=31	1=35
+Ca4	2-3	kua tupu | te kihikihi	1	dos W en un grupo	2=31.3	2=31.3	2=31.3	2=35.3
+Ca4	4-4	te hau tea	0		3=5	3=5	3=5	3=5
+Ca4	20-22	te hau tea | tupu te rakau | te henua	1	omite un limite interno	17=5 18=10f.1	17=5 18=10.1	17=5 18=10.1	17=5 18=10f.1
+Ca4	23-24	te hau tea | tupu te rakau	1		19=5 20=73f?	19=5 20=0	19=5 20=0	19=5 20=10f
+Ca4	27-29	te moko | manu rere | tupu te rakau	1		23=760 24=608 25=073f?	23=760 24=608 25=0	23=760 24=608 25=0	23=760 24=633.3u 25=10f
+Ev4	33-37	te rakau | te rakau | te henua | ko te hoea | te rakau	0	control de rakau	17=163 16=1f 15=1 14=57 13=1f	17=163 16=1 15=1 14=57 13=1	17=163 16=1 15=1 14=57 13=1	17=1.6a 16=10f 15=1 14=57 13=10f
+Bv4	37-37	kua hua ki te poporo	0	hua	30=32	30=32	29=32	29=32
+Bv4	38-39	ko te ika | kua haga ki tona hagahaga	0	ika y haga	31=700.69	31=700.69	30=700.69	30=700.69
+Bv4	40-40	kua tupu te poporo	1	tupu	32=32	32=32	31=32	31=32
+Bv4	41-44	e tagata mau | i te poporo | e tamaheka | kua mau i te poporo	0	mau	33=200.32 34=91.32	33=200.32 34=91.32	32=200.32 33=91.32	32=200.32 33=90a.32
+Bv5	15-16	mai tupu ona poporo | i haga o tere	1		12=34 13=27	12=34 13=27	12=34 13=27	12=34 13=27
+Bv5	39-40	ki te huaga o te poporo | e ariki ra ia	0		32=34 33=208	32=34 33=208	32=34 33=208	32=34 33=200.200
+Bv6	28-29	mai tae tupu te poporo | e haga tere hia	1		24=34 25=27	24=34 25=27	24=34 25=27	24=34 25=27
+Cb6	20-20	te moko e te hokohuki	0	moko y hokohuki	20=760.4	20=760.4	19=760.4	19=760.4
+Cb6	21-21	kua tupu te mea ke	1	deterioro o lectura incierta	21=? 22=? 23=?	21=0 22=0 23=0	20=0 21=0 22=0	20=102 21=102 22=102.35
+Cb6	26-26	te moko e te hokohuki	0	moko y hokohuki	28=760 29=4	28=760 29=4	27=760 28=4	27=760 28=4
+Cb6	27-27	kua tupu te kihikihi	1	kihikihi	30=30b	30=30	29=30	29=30a
+Cb1	1-5	e tupu | ki roto | o te hau tea | ki te henua | te maro	1	arranque	1=1 2=280 3=5 4=1 5=3	1=1 2=280 3=5 4=1 5=3	1=1 2=280 3=5 4=1 5=3	1=1 2=280 3=5 4=1 5=3u
+Cb1	9-9	atua rerorero	0	solo posicion ordinal	10=3.1.3	10=3.1.3	9=3.1.3	9=30.1.3u
+Br7	39-41	kua vaha mai ki te raa | kua haga ia ko te kava | ku tupu aki mai ki te raa	1	raa a ambos lados	33=8 34=95f 35=8	33=8 34=95 35=8	34=8 35=95 36=8	34=8 35=30 36=8
+Bv6	13-18	ku haga ia ko to nuku | e nuku haga e | kua motu te pito o te fenua | ki te henua | i ruga o te tagata | kua tu erua toga	0	dos nuku y erua toga en la ventana	12=95f 13=95f 14=105 15=1.300 16=65.65:42	12=95 13=95 14=105 15=1.300 16=65.65.42	12=95 13=95 14=105 15=1.300 16=42.65.65	12=30 13=30 14=15.103.buldge 15=1.200 16=30a
