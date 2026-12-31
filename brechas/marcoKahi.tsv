@@ -1,0 +1,37 @@
+c	id	ref	G	forma	x	W	texto	papel
+T	Ca5	Ca5#24	24	1	1	23	te henua	ancla
+T	Ca5	Ca5#25	25	214	214	24	tuu te rima i ruga	X
+T	Ca5	Ca5#26	26	700	700	25	etoru kahi	pez1
+T	Ca5	Ca5#27	27	700	700	25	etoru kahi	pez2
+T	Ca5	Ca5#28	28	700	700	25	etoru kahi	pez3
+T	Ca5	Ca5#29	29	408	408	26	e manu	Y
+T	Ca5	Ca5#30	30	700	700	27	te kahi	ancla
+T	Ca5	Ca5#31	31	1.214	1	28	te henua	ancla
+T	Ca5	Ca5#31	31	1.214	214	29	haro rima i ruga	Z
+D1	Ca5	Ca5#24	24	1	1	23	te henua	ancla
+D1	Ca5	Ca5#25	25	214	214	24	tuu te rima i ruga	X
+D1	Ca5	Ca5#26	26	700	700	25	etoru kahi	pez1
+D1	Ca5	Ca5#27	27	700	700	25	etoru kahi	pez2
+D1	Ca5	Ca5#28	28	700	700	25	etoru kahi	pez3
+D1	Ca5	Ca5#29	29	408	408	26	e manu	Y
+D1	Ca5	Ca5#30	30	700	700	27	te kahi	ancla
+D1	Ca5	Ca5#31	31	1.214	1	28	te henua	ancla
+D1	Ca5	Ca5#31	31	1.214	214	29	haro rima i ruga	Z
+D2	Ca5	Ca5#24	24	1	1	23	te henua	ancla
+D2	Ca5	Ca5#25	25	214	214	24	tuu te rima i ruga	X
+D2	Ca5	Ca5#26	26	700	700	25	etoru kahi	pez1
+D2	Ca5	Ca5#27	27	700	700	25	etoru kahi	pez2
+D2	Ca5	Ca5#28	28	700	700	25	etoru kahi	pez3
+D2	Ca5	Ca5#29	29	408	408	26	e manu	Y
+D2	Ca5	Ca5#30	30	700	700	27	te kahi	ancla
+D2	Ca5	Ca5#31	31	1.214	1	28	te henua	ancla
+D2	Ca5	Ca5#31	31	1.214	214	29	haro rima i ruga	Z
+RRC	Ca5	Cr5-024	24	1	1	23	te henua	ancla
+RRC	Ca5	Cr5-025	25	760	760	24	tuu te rima i ruga	X
+RRC	Ca5	Cr5-026	26	700	700	25	etoru kahi	pez1
+RRC	Ca5	Cr5-027	27	700	700	25	etoru kahi	pez2
+RRC	Ca5	Cr5-028	28	700	700	25	etoru kahi	pez3
+RRC	Ca5	Cr5-029	29	633	633	26	e manu	Y
+RRC	Ca5	Cr5-030	30	700	700	27	te kahi	ancla
+RRC	Ca5	Cr5-031	31	1.760	1	28	te henua	ancla
+RRC	Ca5	Cr5-031	31	1.760	760	29	haro rima i ruga	Z
