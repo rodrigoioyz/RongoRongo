@@ -1,0 +1,13 @@
+registro	ambito	sentido	unidad	n	inicio	final	ambos	perfil	perfil_con_uniones	familia19	par_familia	mas445	par_mas445
+T	sin_cruzar_barras	directo	base	9900	312	891	28	9	0	13	0	13	0
+T	barra	directo	base	61	1	4	0	0	0	0	0	0	0
+T	sin_cruzar_barras	directo	forma	9900	248	777	23	8	0	NA	NA	NA	NA
+T	barra	directo	forma	61	1	3	0	0	0	NA	NA	NA	NA
+T	sin_cruzar_barras	inverso	base	9900	314	886	39	13	0	13	0	13	0
+T	barra	inverso	base	66	0	1	0	0	0	0	0	0	0
+T	sin_cruzar_barras	inverso	forma	9900	246	771	30	14	0	NA	NA	NA	NA
+T	barra	inverso	forma	66	0	1	0	0	0	NA	NA	NA	NA
+D1	continuo	directo	base	10036	317	906	28	9	0	13	0	13	0
+D1	continuo	inverso	base	10036	318	901	39	13	0	13	0	13	0
+D2	continuo	directo	base	10694	339	946	31	10	0	15	0	15	0
+D2	continuo	inverso	base	10694	328	939	39	13	0	15	0	15	0

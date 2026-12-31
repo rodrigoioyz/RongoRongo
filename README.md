@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B738 · El dibujo de Tori 4 frente a las barras del Bastón](brechas/pruebaTori4.md)** · [Resultados](brechas/tori4Resumen.tsv) · [97 barras](brechas/tori4Cobertura.tsv) · [Verificación](brechas/tori4.cjs)
+
+En 71 de las 97 barras se pudo probar al menos un sentido. Ninguna de las 127 ventanas legibles reproduce las dos repeticiones del dibujo. Sin la condición de barra aparecen ejemplos en Mamari y en el Bastón. La procedencia de la tercera línea sigue abierta.
+
 **[B737 · El renglón central de Tori 4](brechas/tori4.md)** · [Lámina de Jaussen](brechas/kiore.jpg) · [Programa](brechas/kiore.cjs)
 
 Se recuperó un dibujo parcial de la línea 3 de E. La pareja que sigue a un trazo vertical difiere en detalles concretos de las entradas de Jaussen de las pp. 23 y 29. Las líneas 4 y 5 dibujadas en el apartado siguiente del artículo pertenecen a Tori 8. Las de Tori 4 continúan sin verificar.
