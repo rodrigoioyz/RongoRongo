@@ -37,3 +37,4 @@
 - [B797 · Contrastar en Keiti la vertical del ave con la mano de la U](keiti65.md) — Los cinco 065 claros de T en E corresponden a 66 en P&P. El apéndice de 027 recibe 6 en la propia Ev6. Los dos V13 presentan contextos de tres filas diferentes.
 - [B798 · Buscar el reemplazo de 65 por 6 con todos los demás componentes fijos](sustituir65.md) — Los 69 pares de las figuras de partida cruzan piezas distintas. La primera comparación dentro de B exige admitir 6u, que en ese dibujo termina abajo.
 - [B799 · Controlar la pieza y examinar los dos sufijos de 6 en las tres figuras](mismaPieza65.md) — En A, C y R cambia también la longitud del grupo. La figura humana de Br5 con el brazo bajo es 331 en el impreso y la de Bv3 es 235.65.3.
+- [B800 · Distinguir el vecino de 606.74f y 607.74f](ave74.md) — Solo tres de 107 finales 074 tienen un 004 aislado a continuación en T. Dos corresponden a las aves de A y R. El tercero es 395.6.74 en B. Se examina la duda de Qr9.
