@@ -1,0 +1,7 @@
+k	ini	fin	voz	segmentos	palabras	vocales	una	hasta_dos	maitaki	maharoga	ihe_doble	ihe
+1	22	25	i te maitaki | i te maharoga | ka pipiri te hetu | ka tau avaga	4	13	25	0	0	1	1	0	0
+2	32	35	i te maitaki | i te maharoga | pipiri te hetu | tau avaga	4	11	23	0	1	1	1	0	0
+3	44	47	te maitaki | te maharoga | ka pipiri te hetu | te ihe tau	4	11	22	0	2	1	1	0	1
+4	57	60	i te maitaki | i te maharoga | ka pipiri te hetu | ma to ihe	4	13	23	0	0	1	1	0	1
+5	71	73	e maitaki | e pipiri te hetu | ihe ihe tau	3	9	18	0	1	1	0	1	2
+6	83	85	maitaki | pipiri te hetu | ihe ihe tau	3	7	16	1	1	1	0	1	2
