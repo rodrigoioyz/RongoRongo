@@ -1,0 +1,9 @@
+c	id	G	W	dist1	dist2	g1	g2	w1	w2	tercera
+T	Bv9	12	10	-4	-5	4	4	ko te tagata kua oho	kua huki	1
+T	Bv9	12	13	-1	-2	4	4	kua huki	ma te hokohuki	0
+D1	Bv9	12	10	-4	-5	4	4	ko te tagata kua oho	kua huki	1
+D1	Bv9	12	13	-1	-2	4	4	kua huki	ma te hokohuki	0
+D2	Bv9	11	10	-3	-4	4	4	ko te tagata kua oho	kua huki	1
+D2	Bv9	11	13	0	-1	4	4	kua huki	ma te hokohuki	0
+RRC	Bv9	11	10	-3	-4	4	4	ko te tagata kua oho	kua huki	1
+RRC	Bv9	11	13	0	-1	4	4	kua huki	ma te hokohuki	0
