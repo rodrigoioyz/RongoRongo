@@ -1,0 +1,407 @@
+c	f	id	G	raw	n	modo	W	voz	numerales	dos	tres	tupu
+T	tamaiti	Ca2	16/17	91 91	2	libres	15	erua tamaiti	2	1	0	0
+T	tamaiti	Ca4	26/27	91 91	2	libres	30	erua tamaiti	2	1	0	0
+T	tamaiti	Ca5	7	91	1	uno	8	ihe tamaiti		0	0	0
+T	tamaiti	Cb6	6	091	1	uno	6	ihe tamaiti		0	0	0
+T	tamaiti	Br1	13	91	1	uno	12	mai tae atu ki te tamaiti		0	0	0
+T	tamaiti	Br1	29	91	1	uno	24	mai tae tuki tona tamaiti		0	0	0
+T	tamaiti	Br4	16	91t	1	uno	18	kua hakarao ki tona tamaiti		0	0	0
+T	tamaiti	Br4	24	91t	1	uno	25	ki tona tamaiti e manu gutu huki a ruga		0	0	0
+T	tamaiti	Bv5	28	91	1	uno	33	ihe tamaiti		0	0	0
+T	tamaiti	Er7	39	91	1	uno	45	te tamaiti		0	0	0
+T	tamaiti	Er8	1	91	1	uno	1	e tamaiti		0	0	0
+T	tamaiti	Ev5	27	91	1	uno	12	e tamaiti		0	0	0
+T	mago	Ca4	28/29	730 730	2	libres	31	kua vaha te mago erua	2	1	0	0
+T	mago	Ca5	8/9	730 730	2	libres	9	erua mago	2	1	0	0
+T	mago	Cb9	20	730	1	uno	21	e mago vaha ia		0	0	0
+T	mago	Br5	18	730	1	uno	16	i te atua mago		0	0	0
+T	mago	Br5	30	730	1	uno	24	toki kia atua mago ka tutu te niu		0	0	0
+T	mago	Br5	34	730	1	uno	26	kia atua mago		0	0	0
+T	nuku	Cb1	17/18	095 95	2	libres	16	eaha te nuku erua	2	1	0	0
+T	nuku	Cb1	26	95	1	uno	25	e nuku mata		0	0	0
+T	nuku	Cb5	10	95	1	uno	12	e nuku mata		0	0	0
+T	nuku	Cb8	18	95	1	uno	18	te nuku		0	0	0
+T	nuku	Cb8	20	95	1	uno	19	te henua ma te nuku		0	0	0
+T	nuku	Cb9	29	95	1	uno	31	o te nuku		0	0	0
+T	nuku	Cb9	30	95.95	2	dentro	32	erua nuku	2	1	0	0
+T	nuku	Bv2	46	95	1	uno	57	ko nuku		0	0	0
+T	nuku	Bv3	1	95	1	uno	1	ko te nuku		0	0	0
+T	nuku	Bv3	13	95x	1	uno	3	kua hama te nuku		0	0	0
+T	nuku	Bv3	29	95	1	uno	14	nuku		0	0	0
+T	nuku	Bv3	43	95	1	uno	49	e nuku hoi		0	0	0
+T	nuku	Bv4	29	95f	1	uno	36	ko te nuku		0	0	0
+T	ika_kahi	Ab5	46	700a	1	uno	63	mau i tana ika		0	0	0
+T	ika_kahi	Ab5	61	700a	1	uno	79	ma te ika		0	0	0
+T	ika_kahi	Ab6	5	700a	1	uno	5	ki te ika		0	0	0
+T	ika_kahi	Ab6	10	700a	1	uno	11	mau ki te ika		0	0	0
+T	ika_kahi	Ca1	8	700	1	uno	8	te ika		0	0	0
+T	ika_kahi	Ca5	26/27/28	700 700 700	3	libres	25	etoru kahi	3	0	1	0
+T	ika_kahi	Ca5	30	700	1	uno	27	te kahi		0	0	0
+T	ika_kahi	Cb2	16	700	1	uno	18	te kahi huga		0	0	0
+T	ika_kahi	Cb8	26	700	1	uno	26	kua hua te kahi		0	0	0
+T	ika_kahi	Cb8	30	700	1	uno	30	te kahi		0	0	0
+T	ika_kahi	Cb11	22	700	1	uno	23	e ika		0	0	0
+T	ika_kahi	Cb12	3	700	1	uno	3	te ika		0	0	0
+T	ika_kahi	Cb12	21	700	1	uno	23	ki te ika		0	0	0
+T	ika_kahi	Cb13	3	700	1	uno	3	ko te ika		0	0	0
+T	ika_kahi	Cb13	24	700	1	uno	24	te ika		0	0	0
+T	ika_kahi	Br4	35	700	1	uno	31	kua kake ko te kahi		0	0	0
+T	ika_kahi	Br6	5	700	1	uno	6	e to ika kua mau		0	0	0
+T	ika_kahi	Br9	10	700	1	uno	14	kua haga ia i te ika		0	0	0
+T	ika_kahi	Bv6	22	700	1	uno	25	e rave ika		0	0	0
+T	ika_kahi	Er5	16/17	700 700	2	libres	16	tui ika		0	0	0
+T	ika_kahi	Er9	16/17	700 700	2	libres	15	ika erua	2	1	0	0
+T	ika_kahi	Er9	33	700	1	uno	36	ika		0	0	0
+T	ika_kahi	Ev2	20	700	1	uno	12	aveave te kahi		0	0	0
+T	ika_kahi	Ev2	18	700	1	uno	14	mata tata te kahi		0	0	0
+T	ika_kahi	Ev8	6	700	1	uno	37	te kahi		0	0	0
+T	hetu	Aa3	23	008a	1	uno	25	kia ka te hetu		0	0	0
+T	hetu	Aa3	47	008a	1	uno	81	ka pipiri te hetuu tau		0	0	0
+T	hetu	Cb8	1/2	8 8	2	libres	1	hetu erua	2	1	0	0
+T	hetu	Br8	39	8	1	uno	38	ki ruga o te ragi o te hetu		0	0	0
+T	marama	Aa4	80	040a	1	uno	89	ki te marama		0	0	0
+T	marama	Aa4	82	040a	1	uno	92	ko te marama		0	0	0
+T	marama	Ab2	11	040a	1	uno	9	te marama		0	0	0
+T	marama	Ab8	43	040a	1	uno	48	ki tona marama		0	0	0
+T	marama	Ca10	9	040	1	uno	10	te marama		0	0	0
+T	marama	Ca10	17	40	1	uno	20	te marama		0	0	0
+T	marama	Ca10	24	040	1	uno	26	te marama		0	0	0
+T	marama	Ca11	6	040	1	uno	6	te marama		0	0	0
+T	marama	Ca11	17	040	1	uno	15	te marama		0	0	0
+T	marama	Ca12	2	40	1	uno	2	te marama		0	0	0
+T	marama	Cb4	19/20	40 40	2	libres	22	erua marama	2	1	0	0
+T	marama	Cb9	3	40	1	uno	3	ki te marama		0	0	0
+T	marama	Cb11	13	40	1	uno	14	tere te marama		0	0	0
+T	marama	Cb14	3	40	1	uno	3	te marama		0	0	0
+T	marama	Cb14	10	40	1	uno	11	te marama		0	0	0
+T	marama	Br10	10	40	1	uno	10	o te marama		0	0	0
+T	marama	Er6	30/31	40 40	2	libres	39	marama		0	0	0
+T	hokohuki	Aa2	5	022	1	uno	20	te hokohuki ma te vaero		0	0	0
+T	hokohuki	Aa2	49	022bfy	1	uno	50	kua hua ma te hokohuki		0	0	0
+T	hokohuki	Aa8	29/30	022bfy 022bf	2	libres	27	ma te hokohuki		0	0	0
+T	hokohuki	Aa8	44	022f	1	uno	36	ma te hokohuki		0	0	0
+T	hokohuki	Ca3	2	22f	1	uno	9	e hokohuki mau ki te matagi		0	0	0
+T	hokohuki	Ca3	6	22f	1	uno	22	te henua te hokohuki		0	0	0
+T	hokohuki	Bv11	7	22f	1	uno	46	ma te hokohuki		0	0	0
+T	hokohuki	Bv11	9	22f	1	uno	49	ma te hokohuki ma te ua		0	0	0
+T	hokohuki	Ev4	35	22f	1	uno	8	ka hokohuki		0	0	0
+T	manu	Ca1	10	600V	1	uno	10	te manu te henua		0	0	0
+T	manu	Ca1	13	600	1	uno	25	manu rere		0	0	0
+T	manu	Ca2	7	600	1	uno	6	manu rere		0	0	0
+T	manu	Ca6	15	600V	1	uno	11	manu teketeke ki ruga		0	0	0
+T	manu	Ca8	13	600	1	uno	16	manu rere		0	0	0
+T	manu	Br1	31	600	1	uno	26	kua rere te manu		0	0	0
+T	tagata	Ca9	20	200	1	uno	26	etoru gagata hakaariki kia raua	3	0	1	0
+T	kihikihi	Ca6	26	030a	1	uno	22	marama kua tuu i te kihikihi		0	0	0
+T	kihikihi	Cb6	30	30b	1	uno	27	kua tupu te kihikihi		0	0	1
+T	kihikihi	Bv12	6	30a	1	uno	9	ka tupu te kihikihi		0	0	1
+T	kihikihi	Ev6	18	30a	1	uno	28	kua tupu te kihikihi		0	0	1
+D1	tamaiti	Ca2	16/17	91 91	2	libres	15	erua tamaiti	2	1	0	0
+D1	tamaiti	Ca4	26/27	91 91	2	libres	30	erua tamaiti	2	1	0	0
+D1	tamaiti	Ca5	7	91	1	uno	8	ihe tamaiti		0	0	0
+D1	tamaiti	Cb6	6	91	1	uno	6	ihe tamaiti		0	0	0
+D1	tamaiti	Br1	13	91	1	uno	12	mai tae atu ki te tamaiti		0	0	0
+D1	tamaiti	Br1	29	91	1	uno	24	mai tae tuki tona tamaiti		0	0	0
+D1	tamaiti	Br4	16	91	1	uno	18	kua hakarao ki tona tamaiti		0	0	0
+D1	tamaiti	Br4	24	91	1	uno	25	ki tona tamaiti e manu gutu huki a ruga		0	0	0
+D1	tamaiti	Bv5	28	91	1	uno	33	ihe tamaiti		0	0	0
+D1	tamaiti	Er7	39	91	1	uno	45	te tamaiti		0	0	0
+D1	tamaiti	Er8	1	91	1	uno	1	e tamaiti		0	0	0
+D1	tamaiti	Ev5	27	91	1	uno	12	e tamaiti		0	0	0
+D1	mago	Ca4	28/29	730 730	2	libres	31	kua vaha te mago erua	2	1	0	0
+D1	mago	Ca5	8/9	730 730	2	libres	9	erua mago	2	1	0	0
+D1	mago	Cb9	20	730	1	uno	21	e mago vaha ia		0	0	0
+D1	mago	Br5	18	730	1	uno	16	i te atua mago		0	0	0
+D1	mago	Br5	30	730	1	uno	24	toki kia atua mago ka tutu te niu		0	0	0
+D1	mago	Br5	34	730	1	uno	26	kia atua mago		0	0	0
+D1	nuku	Cb1	17/18	95 95	2	libres	16	eaha te nuku erua	2	1	0	0
+D1	nuku	Cb1	26	95	1	uno	25	e nuku mata		0	0	0
+D1	nuku	Cb5	10	95	1	uno	12	e nuku mata		0	0	0
+D1	nuku	Cb8	18	95	1	uno	18	te nuku		0	0	0
+D1	nuku	Cb8	20	95	1	uno	19	te henua ma te nuku		0	0	0
+D1	nuku	Cb9	29	95	1	uno	31	o te nuku		0	0	0
+D1	nuku	Cb9	30	95.95	2	dentro	32	erua nuku	2	1	0	0
+D1	nuku	Bv2	46	95	1	uno	57	ko nuku		0	0	0
+D1	nuku	Bv3	1	95	1	uno	1	ko te nuku		0	0	0
+D1	nuku	Bv3	13	95	1	uno	3	kua hama te nuku		0	0	0
+D1	nuku	Bv3	29	95	1	uno	14	nuku		0	0	0
+D1	nuku	Bv3	43	95	1	uno	49	e nuku hoi		0	0	0
+D1	nuku	Bv4	29	95	1	uno	36	ko te nuku		0	0	0
+D1	ika_kahi	Ab5	46	700	1	uno	63	mau i tana ika		0	0	0
+D1	ika_kahi	Ab5	61	700	1	uno	79	ma te ika		0	0	0
+D1	ika_kahi	Ab6	5	700	1	uno	5	ki te ika		0	0	0
+D1	ika_kahi	Ab6	10	700	1	uno	11	mau ki te ika		0	0	0
+D1	ika_kahi	Ca1	8	700	1	uno	8	te ika		0	0	0
+D1	ika_kahi	Ca5	26/27/28	700 700 700	3	libres	25	etoru kahi	3	0	1	0
+D1	ika_kahi	Ca5	30	700	1	uno	27	te kahi		0	0	0
+D1	ika_kahi	Cb2	16	700	1	uno	18	te kahi huga		0	0	0
+D1	ika_kahi	Cb8	26	700	1	uno	26	kua hua te kahi		0	0	0
+D1	ika_kahi	Cb8	30	700	1	uno	30	te kahi		0	0	0
+D1	ika_kahi	Cb11	22	700	1	uno	23	e ika		0	0	0
+D1	ika_kahi	Cb12	3	700	1	uno	3	te ika		0	0	0
+D1	ika_kahi	Cb12	21	700	1	uno	23	ki te ika		0	0	0
+D1	ika_kahi	Cb13	3	700	1	uno	3	ko te ika		0	0	0
+D1	ika_kahi	Cb13	24	700	1	uno	24	te ika		0	0	0
+D1	ika_kahi	Br4	35	700	1	uno	31	kua kake ko te kahi		0	0	0
+D1	ika_kahi	Br6	5	700	1	uno	6	e to ika kua mau		0	0	0
+D1	ika_kahi	Br9	10	700	1	uno	14	kua haga ia i te ika		0	0	0
+D1	ika_kahi	Bv6	22	700	1	uno	25	e rave ika		0	0	0
+D1	ika_kahi	Er5	16/17	700 700	2	libres	16	tui ika		0	0	0
+D1	ika_kahi	Er9	16/17	700 700	2	libres	15	ika erua	2	1	0	0
+D1	ika_kahi	Er9	33	700	1	uno	36	ika		0	0	0
+D1	ika_kahi	Ev2	20	700	1	uno	12	aveave te kahi		0	0	0
+D1	ika_kahi	Ev2	18	700	1	uno	14	mata tata te kahi		0	0	0
+D1	ika_kahi	Ev8	6	700	1	uno	37	te kahi		0	0	0
+D1	hetu	Aa3	23	8	1	uno	25	kia ka te hetu		0	0	0
+D1	hetu	Aa3	47	8	1	uno	81	ka pipiri te hetuu tau		0	0	0
+D1	hetu	Cb8	1/2	8 8	2	libres	1	hetu erua	2	1	0	0
+D1	hetu	Br8	39	8	1	uno	38	ki ruga o te ragi o te hetu		0	0	0
+D1	marama	Aa4	80	40	1	uno	89	ki te marama		0	0	0
+D1	marama	Aa4	82	40	1	uno	92	ko te marama		0	0	0
+D1	marama	Ab2	11	40	1	uno	9	te marama		0	0	0
+D1	marama	Ab8	43	40	1	uno	48	ki tona marama		0	0	0
+D1	marama	Ca10	9	40	1	uno	10	te marama		0	0	0
+D1	marama	Ca10	17	40	1	uno	20	te marama		0	0	0
+D1	marama	Ca10	24	40	1	uno	26	te marama		0	0	0
+D1	marama	Ca11	6	40	1	uno	6	te marama		0	0	0
+D1	marama	Ca11	17	40	1	uno	15	te marama		0	0	0
+D1	marama	Ca12	2	40	1	uno	2	te marama		0	0	0
+D1	marama	Cb4	19/20	40 40	2	libres	22	erua marama	2	1	0	0
+D1	marama	Cb9	3	40	1	uno	3	ki te marama		0	0	0
+D1	marama	Cb11	13	40	1	uno	14	tere te marama		0	0	0
+D1	marama	Cb14	3	40	1	uno	3	te marama		0	0	0
+D1	marama	Cb14	10	40	1	uno	11	te marama		0	0	0
+D1	marama	Br10	10	40	1	uno	10	o te marama		0	0	0
+D1	marama	Er6	30/31	40 40	2	libres	39	marama		0	0	0
+D1	hokohuki	Aa2	5	22	1	uno	20	te hokohuki ma te vaero		0	0	0
+D1	hokohuki	Aa2	49	22	1	uno	50	kua hua ma te hokohuki		0	0	0
+D1	hokohuki	Aa8	29/30	22 22	2	libres	27	ma te hokohuki		0	0	0
+D1	hokohuki	Aa8	44	22	1	uno	36	ma te hokohuki		0	0	0
+D1	hokohuki	Ca3	2	22	1	uno	9	e hokohuki mau ki te matagi		0	0	0
+D1	hokohuki	Ca3	6	22	1	uno	22	te henua te hokohuki		0	0	0
+D1	hokohuki	Bv11	7	22	1	uno	46	ma te hokohuki		0	0	0
+D1	hokohuki	Bv11	9	22	1	uno	49	ma te hokohuki ma te ua		0	0	0
+D1	hokohuki	Ev4	35	22	1	uno	8	ka hokohuki		0	0	0
+D1	manu	Ca1	10	600	1	uno	10	te manu te henua		0	0	0
+D1	manu	Ca1	13	600	1	uno	25	manu rere		0	0	0
+D1	manu	Ca2	7	600	1	uno	6	manu rere		0	0	0
+D1	manu	Ca6	15	600	1	uno	11	manu teketeke ki ruga		0	0	0
+D1	manu	Ca8	13	600	1	uno	16	manu rere		0	0	0
+D1	manu	Br1	31	600	1	uno	26	kua rere te manu		0	0	0
+D1	tagata	Ca9	20	200	1	uno	26	etoru gagata hakaariki kia raua	3	0	1	0
+D1	kihikihi	Ca6	26	30	1	uno	22	marama kua tuu i te kihikihi		0	0	0
+D1	kihikihi	Cb6	30	30	1	uno	27	kua tupu te kihikihi		0	0	1
+D1	kihikihi	Bv12	6	30	1	uno	9	ka tupu te kihikihi		0	0	1
+D1	kihikihi	Ev6	18	30	1	uno	28	kua tupu te kihikihi		0	0	1
+D2	tamaiti	Ca2	17/18	91 91	2	libres	15	erua tamaiti	2	1	0	0
+D2	tamaiti	Ca4	26/27	91 91	2	libres	30	erua tamaiti	2	1	0	0
+D2	tamaiti	Cb6	6	91	1	uno	6	ihe tamaiti		0	0	0
+D2	tamaiti	Br1	13	91	1	uno	12	mai tae atu ki te tamaiti		0	0	0
+D2	tamaiti	Br1	25	91	1	uno	24	mai tae tuki tona tamaiti		0	0	0
+D2	tamaiti	Br4	16	91	1	uno	18	kua hakarao ki tona tamaiti		0	0	0
+D2	tamaiti	Br4	25	91	1	uno	25	ki tona tamaiti e manu gutu huki a ruga		0	0	0
+D2	tamaiti	Bv5	28	91	1	uno	33	ihe tamaiti		0	0	0
+D2	tamaiti	Er7	38	91	1	uno	45	te tamaiti		0	0	0
+D2	tamaiti	Er8	1	91	1	uno	1	e tamaiti		0	0	0
+D2	tamaiti	Ev5	26	91	1	uno	12	e tamaiti		0	0	0
+D2	mago	Ca4	28/29	730 730	2	libres	31	kua vaha te mago erua	2	1	0	0
+D2	mago	Ca5	8/9	730 730	2	libres	9	erua mago	2	1	0	0
+D2	mago	Cb9	20	730	1	uno	21	e mago vaha ia		0	0	0
+D2	mago	Br5	18	730	1	uno	16	i te atua mago		0	0	0
+D2	mago	Br5	30	730	1	uno	24	toki kia atua mago ka tutu te niu		0	0	0
+D2	mago	Br5	34	730	1	uno	26	kia atua mago		0	0	0
+D2	nuku	Cb1	17	95.95	2	dentro	16	eaha te nuku erua	2	1	0	0
+D2	nuku	Cb1	24	95	1	uno	25	e nuku mata		0	0	0
+D2	nuku	Cb5	10	95	1	uno	12	e nuku mata		0	0	0
+D2	nuku	Cb8	18	95	1	uno	18	te nuku		0	0	0
+D2	nuku	Cb8	20	95	1	uno	19	te henua ma te nuku		0	0	0
+D2	nuku	Cb9	29	95	1	uno	31	o te nuku		0	0	0
+D2	nuku	Cb9	30	95.95	2	dentro	32	erua nuku	2	1	0	0
+D2	nuku	Br2	28	95	1	uno	30	ko te marama o te nuku		0	0	0
+D2	nuku	Br2	33	95	1	uno	31	kua hau i te hau o te nuku		0	0	0
+D2	nuku	Br2	37	95	1	uno	36	i te nuku roa		0	0	0
+D2	nuku	Bv2	48	95	1	uno	57	ko nuku		0	0	0
+D2	nuku	Bv3	1	95	1	uno	1	ko te nuku		0	0	0
+D2	nuku	Bv3	11	95	1	uno	3	kua hama te nuku		0	0	0
+D2	nuku	Bv3	27	95	1	uno	14	nuku		0	0	0
+D2	nuku	Bv3	41	95	1	uno	49	e nuku hoi		0	0	0
+D2	nuku	Bv4	28	95	1	uno	36	ko te nuku		0	0	0
+D2	ika_kahi	Ab5	45	700	1	uno	63	mau i tana ika		0	0	0
+D2	ika_kahi	Ab5	60	700	1	uno	79	ma te ika		0	0	0
+D2	ika_kahi	Ab6	5	700	1	uno	5	ki te ika		0	0	0
+D2	ika_kahi	Ab6	10	700	1	uno	11	mau ki te ika		0	0	0
+D2	ika_kahi	Ca1	7	700	1	uno	8	te ika		0	0	0
+D2	ika_kahi	Ca5	26/27/28	700 700 700	3	libres	25	etoru kahi	3	0	1	0
+D2	ika_kahi	Ca5	30	700	1	uno	27	te kahi		0	0	0
+D2	ika_kahi	Cb2	16	700	1	uno	18	te kahi huga		0	0	0
+D2	ika_kahi	Cb8	26	700	1	uno	26	kua hua te kahi		0	0	0
+D2	ika_kahi	Cb8	30	700	1	uno	30	te kahi		0	0	0
+D2	ika_kahi	Cb11	22	700	1	uno	23	e ika		0	0	0
+D2	ika_kahi	Cb12	3	700	1	uno	3	te ika		0	0	0
+D2	ika_kahi	Cb12	21	700	1	uno	23	ki te ika		0	0	0
+D2	ika_kahi	Cb13	3	700	1	uno	3	ko te ika		0	0	0
+D2	ika_kahi	Cb13	24	700	1	uno	24	te ika		0	0	0
+D2	ika_kahi	Br4	35	700	1	uno	31	kua kake ko te kahi		0	0	0
+D2	ika_kahi	Br6	5	700	1	uno	6	e to ika kua mau		0	0	0
+D2	ika_kahi	Br9	10	700	1	uno	14	kua haga ia i te ika		0	0	0
+D2	ika_kahi	Bv6	22	700	1	uno	25	e rave ika		0	0	0
+D2	ika_kahi	Er5	16/17	700 700	2	libres	16	tui ika		0	0	0
+D2	ika_kahi	Er9	16/17	700 700	2	libres	15	ika erua	2	1	0	0
+D2	ika_kahi	Er9	32	700	1	uno	36	ika		0	0	0
+D2	ika_kahi	Ev2	19	700	1	uno	12	aveave te kahi		0	0	0
+D2	ika_kahi	Ev2	17	700	1	uno	14	mata tata te kahi		0	0	0
+D2	ika_kahi	Ev8	6	700	1	uno	37	te kahi		0	0	0
+D2	hetu	Aa3	23	8	1	uno	25	kia ka te hetu		0	0	0
+D2	hetu	Aa3	47	8	1	uno	81	ka pipiri te hetuu tau		0	0	0
+D2	hetu	Cb8	1/2	8 8	2	libres	1	hetu erua	2	1	0	0
+D2	hetu	Br8	39	8	1	uno	38	ki ruga o te ragi o te hetu		0	0	0
+D2	marama	Aa4	80	40	1	uno	89	ki te marama		0	0	0
+D2	marama	Aa4	82	40	1	uno	92	ko te marama		0	0	0
+D2	marama	Ab2	11	40	1	uno	9	te marama		0	0	0
+D2	marama	Ab4	10	40	1	uno	10	ki te marama		0	0	0
+D2	marama	Ab8	45	40	1	uno	48	ki tona marama		0	0	0
+D2	marama	Ca10	9	40	1	uno	10	te marama		0	0	0
+D2	marama	Ca10	17	40	1	uno	20	te marama		0	0	0
+D2	marama	Ca10	24	40	1	uno	26	te marama		0	0	0
+D2	marama	Ca11	6	40	1	uno	6	te marama		0	0	0
+D2	marama	Ca11	17	40	1	uno	15	te marama		0	0	0
+D2	marama	Ca12	2	40	1	uno	2	te marama		0	0	0
+D2	marama	Cb4	22/23	40 40	2	libres	22	erua marama	2	1	0	0
+D2	marama	Cb9	3	40	1	uno	3	ki te marama		0	0	0
+D2	marama	Cb11	13	40	1	uno	14	tere te marama		0	0	0
+D2	marama	Cb14	3	40	1	uno	3	te marama		0	0	0
+D2	marama	Cb14	10	40	1	uno	11	te marama		0	0	0
+D2	marama	Br10	10	40	1	uno	10	o te marama		0	0	0
+D2	marama	Er6	31/32	40 40	2	libres	39	marama		0	0	0
+D2	hokohuki	Aa2	5	22	1	uno	20	te hokohuki ma te vaero		0	0	0
+D2	hokohuki	Aa2	49	22	1	uno	50	kua hua ma te hokohuki		0	0	0
+D2	hokohuki	Aa8	28/29	22 22	2	libres	27	ma te hokohuki		0	0	0
+D2	hokohuki	Aa8	43	22	1	uno	36	ma te hokohuki		0	0	0
+D2	hokohuki	Ab7	1	22	1	uno	18	ma te hokohuki		0	0	0
+D2	hokohuki	Ab7	8	22	1	uno	20	ma te hokohuki		0	0	0
+D2	hokohuki	Bv8	27	22	1	uno	57	i te hokohuki		0	0	0
+D2	hokohuki	Bv11	7	22	1	uno	46	ma te hokohuki		0	0	0
+D2	hokohuki	Bv11	9	22	1	uno	49	ma te hokohuki ma te ua		0	0	0
+D2	hokohuki	Ev4	36	22	1	uno	8	ka hokohuki		0	0	0
+D2	manu	Ca1	9	600	1	uno	10	te manu te henua		0	0	0
+D2	manu	Ca1	12	600	1	uno	25	manu rere		0	0	0
+D2	manu	Ca2	8	600	1	uno	6	manu rere		0	0	0
+D2	manu	Ca6	15	600	1	uno	11	manu teketeke ki ruga		0	0	0
+D2	manu	Ca8	17	600	1	uno	16	manu rere		0	0	0
+D2	manu	Br1	27	600	1	uno	26	kua rere te manu		0	0	0
+D2	kihikihi	Ca6	27	30	1	uno	22	marama kua tuu i te kihikihi		0	0	0
+D2	kihikihi	Cb6	29	30	1	uno	27	kua tupu te kihikihi		0	0	1
+D2	kihikihi	Bv12	6	30	1	uno	9	ka tupu te kihikihi		0	0	1
+D2	kihikihi	Ev6	17	30	1	uno	28	kua tupu te kihikihi		0	0	1
+RRC	tamaiti	Ca2	17/18	90a 90a	2	libres	15	erua tamaiti	2	1	0	0
+RRC	tamaiti	Ca4	26/27	90a 90a	2	libres	30	erua tamaiti	2	1	0	0
+RRC	tamaiti	Ca5	7	90a	1	uno	8	ihe tamaiti		0	0	0
+RRC	tamaiti	Cb6	6	90a	1	uno	6	ihe tamaiti		0	0	0
+RRC	tamaiti	Br1	13	90a	1	uno	12	mai tae atu ki te tamaiti		0	0	0
+RRC	tamaiti	Br1	25	90a	1	uno	24	mai tae tuki tona tamaiti		0	0	0
+RRC	tamaiti	Br4	16	90a	1	uno	18	kua hakarao ki tona tamaiti		0	0	0
+RRC	tamaiti	Br4	25	90a	1	uno	25	ki tona tamaiti e manu gutu huki a ruga		0	0	0
+RRC	tamaiti	Bv5	28	90a	1	uno	33	ihe tamaiti		0	0	0
+RRC	tamaiti	Er7	38	90a	1	uno	45	te tamaiti		0	0	0
+RRC	mago	Ca4	28/29	730 730	2	libres	31	kua vaha te mago erua	2	1	0	0
+RRC	mago	Ca5	8/9	730 730	2	libres	9	erua mago	2	1	0	0
+RRC	mago	Cb9	20	730	1	uno	21	e mago vaha ia		0	0	0
+RRC	nuku	Aa3	53	95	1	uno	61	ko te nuku hoi		0	0	0
+RRC	nuku	Cb1	17	95.95	2	dentro	16	eaha te nuku erua	2	1	0	0
+RRC	nuku	Cb1	24	95	1	uno	25	e nuku mata		0	0	0
+RRC	nuku	Cb8	18	95	1	uno	18	te nuku		0	0	0
+RRC	nuku	Cb8	20	95	1	uno	19	te henua ma te nuku		0	0	0
+RRC	nuku	Cb9	29	95	1	uno	31	o te nuku		0	0	0
+RRC	nuku	Cb9	30	95.95	2	dentro	32	erua nuku	2	1	0	0
+RRC	nuku	Bv2	48	95f	1	uno	57	ko nuku		0	0	0
+RRC	nuku	Bv4	28	95f	1	uno	36	ko te nuku		0	0	0
+RRC	nuku	Er8	9	95	1	uno	13	te nuku		0	0	0
+RRC	ika_kahi	Ab5	45	700	1	uno	63	mau i tana ika		0	0	0
+RRC	ika_kahi	Ab5	60	700	1	uno	79	ma te ika		0	0	0
+RRC	ika_kahi	Ab6	5	700	1	uno	5	ki te ika		0	0	0
+RRC	ika_kahi	Ab6	10	700	1	uno	11	mau ki te ika		0	0	0
+RRC	ika_kahi	Ab8	56	700	1	uno	60	ka oho mai koe ki te ika		0	0	0
+RRC	ika_kahi	Ca1	7	700	1	uno	8	te ika		0	0	0
+RRC	ika_kahi	Cb2	16	700	1	uno	18	te kahi huga		0	0	0
+RRC	ika_kahi	Cb8	26	700	1	uno	26	kua hua te kahi		0	0	0
+RRC	ika_kahi	Cb8	30	700	1	uno	30	te kahi		0	0	0
+RRC	ika_kahi	Cb11	22	700	1	uno	23	e ika		0	0	0
+RRC	ika_kahi	Cb12	3	700	1	uno	3	te ika		0	0	0
+RRC	ika_kahi	Cb12	21	700	1	uno	23	ki te ika		0	0	0
+RRC	ika_kahi	Cb13	3	700	1	uno	3	ko te ika		0	0	0
+RRC	ika_kahi	Cb13	24	700	1	uno	24	te ika		0	0	0
+RRC	ika_kahi	Br4	35	700	1	uno	31	kua kake ko te kahi		0	0	0
+RRC	ika_kahi	Br6	5	700	1	uno	6	e to ika kua mau		0	0	0
+RRC	ika_kahi	Br9	10	700	1	uno	14	kua haga ia i te ika		0	0	0
+RRC	ika_kahi	Br10	11	700f	1	uno	11	ko te ika		0	0	0
+RRC	ika_kahi	Br10	23	700	1	uno	25	ki to ika		0	0	0
+RRC	ika_kahi	Er5	16/17	700 700	2	libres	16	tui ika		0	0	0
+RRC	ika_kahi	Er9	16/17	700 700	2	libres	15	ika erua	2	1	0	0
+RRC	ika_kahi	Er9	32	700	1	uno	36	ika		0	0	0
+RRC	ika_kahi	Ev2	19	700f	1	uno	12	aveave te kahi		0	0	0
+RRC	ika_kahi	Ev2	17	700f	1	uno	14	mata tata te kahi		0	0	0
+RRC	ika_kahi	Ev8	6	700	1	uno	37	te kahi		0	0	0
+RRC	hetu	Aa7	19	8.8	2	dentro	24	ka pipiri te hetu		0	0	0
+RRC	hetu	Aa7	26	8.8	2	dentro	34	pipiri te hetu		0	0	0
+RRC	hetu	Aa7	37	8.8	2	dentro	46	ka pipiri te hetu		0	0	0
+RRC	hetu	Aa7	49	8.8	2	dentro	59	ka pipiri te hetu		0	0	0
+RRC	hetu	Aa7	59	8.8	2	dentro	72	e pipiri te hetu		0	0	0
+RRC	hetu	Aa7	70	8.8	2	dentro	84	pipiri te hetu		0	0	0
+RRC	hetu	Ab1	9	8.8	2	dentro	11	hetuu e roia		0	0	0
+RRC	hetu	Ab2	6	8.8	2	dentro	4	ki te tagata vae e ihi ki te hetuu		0	0	0
+RRC	hetu	Cb8	1/2	8 8	2	libres	1	hetu erua	2	1	0	0
+RRC	hetu	Br8	39	8	1	uno	38	ki ruga o te ragi o te hetu		0	0	0
+RRC	marama	Aa4	80	40	1	uno	89	ki te marama		0	0	0
+RRC	marama	Aa4	82	40	1	uno	92	ko te marama		0	0	0
+RRC	marama	Aa6	85	40	1	uno	86	mai tae oho ki te marama		0	0	0
+RRC	marama	Ab2	11	40	1	uno	9	te marama		0	0	0
+RRC	marama	Ab4	10	40	1	uno	10	ki te marama		0	0	0
+RRC	marama	Ab8	45	40	1	uno	48	ki tona marama		0	0	0
+RRC	marama	Ca5	12	40	1	uno	11	te marama		0	0	0
+RRC	marama	Ca9	1/2	40 40	2	libres	1	te marama erua	2	1	0	0
+RRC	marama	Ca9	11	40	1	uno	10	ki te marama		0	0	0
+RRC	marama	Ca10	9	40	1	uno	10	te marama		0	0	0
+RRC	marama	Ca10	17	40	1	uno	20	te marama		0	0	0
+RRC	marama	Ca10	24	40	1	uno	26	te marama		0	0	0
+RRC	marama	Ca11	6	40	1	uno	6	te marama		0	0	0
+RRC	marama	Ca11	17	40	1	uno	15	te marama		0	0	0
+RRC	marama	Ca12	2	40	1	uno	2	te marama		0	0	0
+RRC	marama	Cb4	22/23	40 40	2	libres	22	erua marama	2	1	0	0
+RRC	marama	Cb6	5	40	1	uno	5	te marama		0	0	0
+RRC	marama	Cb9	3	40	1	uno	3	ki te marama		0	0	0
+RRC	marama	Cb13	2	40	1	uno	15	kua moe ki te marama		0	0	0
+RRC	marama	Cb13	16/17/18	40 40 40	3	libres	16	e marama erua	2	1	0	0
+RRC	marama	Cb14	3	40	1	uno	3	te marama		0	0	0
+RRC	marama	Cb14	10	40	1	uno	11	te marama		0	0	0
+RRC	marama	Br7	17	40	1	uno	23	mai tae atu ki te marama		0	0	0
+RRC	marama	Br7	38	40	1	uno	43	ki te marama		0	0	0
+RRC	marama	Br10	10	40	1	uno	10	o te marama		0	0	0
+RRC	marama	Er2	8	40	1	uno	8	rere ki te marama		0	0	0
+RRC	marama	Er2	10	40	1	uno	10	kua oho ki te marama		0	0	0
+RRC	marama	Er2	21	40	1	uno	26	ko te marama ku tikea		0	0	0
+RRC	marama	Er2	23	40	1	uno	28	ki te marama e		0	0	0
+RRC	marama	Er2	37/38	40 40	2	libres	42	kua tagi te karaga ki te marama		0	0	0
+RRC	marama	Er6	31/32	40 40	2	libres	39	marama		0	0	0
+RRC	hokohuki	Aa8	29/30	22f 22f	2	libres	27	ma te hokohuki		0	0	0
+RRC	hokohuki	Aa8	44	22f	1	uno	36	ma te hokohuki		0	0	0
+RRC	hokohuki	Bv8	27	22	1	uno	57	i te hokohuki		0	0	0
+RRC	hokohuki	Bv11	7	22f	1	uno	46	ma te hokohuki		0	0	0
+RRC	hokohuki	Bv11	9	22f	1	uno	49	ma te hokohuki ma te ua		0	0	0
+RRC	hokohuki	Ev4	37	22f	1	uno	8	ka hokohuki		0	0	0
+RRC	manu	Ca1	9	600	1	uno	10	te manu te henua		0	0	0
+RRC	manu	Ca1	12	600	1	uno	25	manu rere		0	0	0
+RRC	manu	Ca2	8	600	1	uno	6	manu rere		0	0	0
+RRC	manu	Ca6	15	600	1	uno	11	manu teketeke ki ruga		0	0	0
+RRC	manu	Ca8	17	600	1	uno	16	manu rere		0	0	0
+RRC	manu	Ca10	11	600	1	uno	12	manu rere		0	0	0
+RRC	manu	Ca10	19	600	1	uno	22	manu rere		0	0	0
+RRC	manu	Ca10	26	600	1	uno	28	manu kara etahi		0	0	0
+RRC	manu	Ca11	8	600	1	uno	8	manu rere		0	0	0
+RRC	manu	Ca11	19	600	1	uno	17	ihe manu kara etahi		0	0	0
+RRC	manu	Ca12	4	600	1	uno	4	manu		0	0	0
+RRC	rakau	Ca5	6	10f.10f	2	dentro	7	kua iri i te rakau		0	0	0
+RRC	rakau	Ca10	6	10f	1	uno	24	tupu te raau i vai oka hia		0	0	1
+RRC	kihikihi	Ca6	27	30	1	uno	22	marama kua tuu i te kihikihi		0	0	0
+RRC	kihikihi	Cb6	29	30a	1	uno	27	kua tupu te kihikihi		0	0	1
+RRC	kihikihi	Bv12	7	30	1	uno	9	ka tupu te kihikihi		0	0	1
+RRC	kihikihi	Ev6	17	30	1	uno	28	kua tupu te kihikihi		0	0	1
