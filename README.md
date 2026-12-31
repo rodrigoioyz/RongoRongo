@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B748 · Dos finales de frase reaparecen en la glosa 20 de A](brechas/bloquesA.md)** · [Resultados](brechas/bloquesA.tsv) · [Programa](brechas/bloquesA.cjs)
+
+Diez de las doce palabras de la glosa pueden recomponerse invirtiendo dos fragmentos atribuidos a otra mano del mismo cuaderno. El cotejo depende de una transcripción secundaria de la figura 131. No establece una lectura del dibujo.
+
 **[B747 · Qué comparten las glosas de A y H](brechas/paresAH.md)** · [210 parejas](brechas/paresAH.tsv) · [Vocabulario de E](brechas/vocabularioE.tsv) · [Programa](brechas/paresAH.cjs)
 
 Las glosas 19 y 20 comparten vocabulario de plátanos respaldado por trabajo de campo. La posición de *kahui* cambia y la glosa simple no reaparece como prefijo de la compuesta. La prueba restringe las lecturas literales del dibujo.

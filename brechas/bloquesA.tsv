@@ -1,0 +1,4 @@
+objetivo	palabras	max_contiguas	max_en_orden_con_saltos	dos_bloques_directos	dos_bloques_invertidos
+A20	12	6	8	-	-
+A20_sin_1_2	10	6	7	-	4/20/8
+cambio_ambas_n_por_m	10	4	5	-	-

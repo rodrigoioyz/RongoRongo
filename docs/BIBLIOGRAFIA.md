@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B748.** [Transcripción secundaria de la figura 131 de Heyerdahl y Ferdon](https://www.researchgate.net/publication/359328388_The_Rongorongo_Boards_Relate_The_Walk_through_the_Thickets_of_Unclear_Senses), [atribución de manos](https://hdl.handle.net/10524/65052) y [glosa 20](https://hdl.handle.net/10524/75827). [Recomposición parcial y límites](../brechas/bloquesA.md).
 - **B747.** [Rojas Pantoja, 2019](https://doi.org/10.22199/issn.0718-1043-2019-0010), [IDS](https://ids.clld.org/units/238-693) y [Horley y López Labbé, 2015, tabla 1](https://hdl.handle.net/10524/75827). [Intersecciones de las glosas y control de plátanos](../brechas/paresAH.md).
 - **B746.** [Horley y López Labbé 2015, fig. 1](https://hdl.handle.net/10524/75827) y [Guy 2004, pp. 40–41](https://www.academia.edu/1274039/Where_Does_the_Santiago_Staff_Begin). [Cambios de línea de la lista bajo identificaciones alternativas](../brechas/ordenPhilippi.md).
 - **B745.** [Horley 2011, fig. 1](https://doi.org/10.4000/jso.6314), [Horley y López Labbé 2014, figs. 1, 2, 5, 8 y tabla 1](https://hdl.handle.net/10524/65052) y [2015, tabla 4](https://hdl.handle.net/10524/75827). [Dirección y límites de la transmisión](../brechas/transmisionAHE.md).
