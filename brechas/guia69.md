@@ -57,3 +57,4 @@
 - [B814 · Los tres 004 de Ab7 contados desde los dos crecientes](anclaKokore.md) — Con Kokore como referencia ambas matrices sitúan un 004 en henua y los dos siguientes en hokohuki.
 - [B815 · Repeticiones de 004 y hokohuki fuera de Ab7](paresHuki.md) — Tres líneas de Mamari concentran las coincidencias. Cb11 repite los signos y falla la pareja oral.
 - [B816 · Dos 004 entre inoino en las líneas Cb8 y Cb11](ancla002.md) — En la misma secuencia de cinco grupos el segundo 004 coincide una vez con hokohuki y otra con henua.
+- [B817 · Acotar el 050 de Aruku Kurenga entre tara huki y maro](entre755.md) — Con un segmento por componente, 206, 074 y 050 caen sobre tagata, hua y henua. Si se permite una distribución más libre hay alternativas.
