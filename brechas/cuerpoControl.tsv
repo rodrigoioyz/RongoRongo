@@ -1,0 +1,41 @@
+c	clase	muestra	con_tupu	con_total	sin_tupu	sin_total	positivas	negativas
+T	076	Keiti	1	3	5	14	Er8	Er6 Er7
+T	076	otras	1	4	22	62	Bv5	Aa2 Br10 Bv2
+T	280	Keiti	0	3	6	14	-	Er6 Er9 Ev4
+T	280	otras	5	18	18	48	Ab4 Ca8 Cb1 Cb2 Bv12	Aa2 Aa4 Aa7 Aa8 Ab1 Ab2 Ab6 Ca1 Ca5 Ca6 Cb13 Br8 Bv2
+T	431_631	Keiti	3	5	3	12	Er3 Er5 Ev5	Er6 Er7
+T	431_631	otras	4	12	19	54	Aa6 Ab4 Ab5 Cb2	Aa3 Aa7 Aa8 Ab2 Ab3 Ab7 Ab8 Cb5
+T	431_631_solos	Keiti	3	3	3	14	Er3 Er5 Ev5	-
+T	431_631_solos	otras	4	11	19	55	Aa6 Ab4 Ab5 Cb2	Aa3 Aa7 Aa8 Ab2 Ab3 Ab7 Ab8
+T	430	Keiti	3	9	3	8	Er3 Er5 Er8	Er1 Er2 Er4 Er6 Er9 Ev4
+T	430	otras	7	20	16	46	Aa5 Aa6 Ca10 Ca11 Br6 Bv4 Bv5	Aa2 Aa4 Ab3 Ab6 Ab7 Ca12 Cb4 Cb5 Br1 Br2 Br10 Bv2 Bv9
+D1	076	Keiti	1	3	5	14	Er8	Er6 Er7
+D1	076	otras	1	4	22	62	Bv5	Aa2 Br10 Bv2
+D1	280	Keiti	0	3	6	14	-	Er6 Er9 Ev4
+D1	280	otras	5	18	18	48	Ab4 Ca8 Cb1 Cb2 Bv12	Aa2 Aa4 Aa7 Aa8 Ab1 Ab2 Ab6 Ca1 Ca5 Ca6 Cb13 Br8 Bv2
+D1	431_631	Keiti	3	5	3	12	Er3 Er5 Ev5	Er6 Er7
+D1	431_631	otras	4	12	19	54	Aa6 Ab4 Ab5 Cb2	Aa3 Aa7 Aa8 Ab2 Ab3 Ab7 Ab8 Cb5
+D1	431_631_solos	Keiti	3	3	3	14	Er3 Er5 Ev5	-
+D1	431_631_solos	otras	4	11	19	55	Aa6 Ab4 Ab5 Cb2	Aa3 Aa7 Aa8 Ab2 Ab3 Ab7 Ab8
+D1	430	Keiti	3	9	3	8	Er3 Er5 Er8	Er1 Er2 Er4 Er6 Er9 Ev4
+D1	430	otras	7	21	16	45	Aa5 Aa6 Ca10 Ca11 Br6 Bv4 Bv5	Aa2 Aa4 Ab3 Ab6 Ab7 Ca12 Cb3 Cb4 Cb5 Br1 Br2 Br10 Bv2 Bv9
+D2	076	Keiti	1	3	5	14	Er8	Er6 Er7
+D2	076	otras	3	7	20	59	Aa6 Ab4 Bv5	Aa2 Ab3 Br10 Bv2
+D2	280	Keiti	0	3	6	14	-	Er6 Er9 Ev4
+D2	280	otras	5	19	18	47	Ab4 Ca8 Cb1 Cb2 Bv12	Aa2 Aa4 Aa7 Aa8 Ab1 Ab2 Ab6 Ca1 Ca5 Ca6 Cb13 Br8 Br10 Bv2
+D2	431_631	Keiti	3	5	3	12	Er3 Er5 Ev5	Er6 Er7
+D2	431_631	otras	4	12	19	54	Aa6 Ab4 Ab5 Cb2	Aa3 Aa7 Aa8 Ab2 Ab3 Ab7 Ab8 Cb5
+D2	431_631_solos	Keiti	3	3	3	14	Er3 Er5 Ev5	-
+D2	431_631_solos	otras	4	11	19	55	Aa6 Ab4 Ab5 Cb2	Aa3 Aa7 Aa8 Ab2 Ab3 Ab7 Ab8
+D2	430	Keiti	3	9	3	8	Er3 Er5 Er8	Er1 Er2 Er4 Er6 Er9 Ev4
+D2	430	otras	7	22	16	44	Aa5 Aa6 Ca10 Ca11 Br6 Bv4 Bv5	Aa1 Aa2 Aa4 Ab3 Ab6 Ab7 Ca12 Cb3 Cb4 Cb5 Br1 Br2 Br10 Bv2 Bv9
+RRC	076	Keiti	3	5	3	12	Er5 Er8 Ev7	Er6 Er7
+RRC	076	otras	6	14	17	52	Aa5 Aa6 Ab4 Ab5 Bv5 Bv7	Aa1 Aa2 Aa8 Ab6 Cb5 Cb13 Br10 Bv2
+RRC	280	Keiti	0	3	6	14	-	Er6 Er9 Ev4
+RRC	280	otras	8	20	15	46	Aa6 Ab4 Ca8 Ca14 Cb1 Cb2 Br7 Bv12	Aa2 Aa4 Aa7 Aa8 Ab1 Ab2 Ab6 Ca1 Ca5 Cb13 Br8 Bv2
+RRC	431_631	Keiti	0	0	6	17	-	-
+RRC	431_631	otras	0	0	23	66	-	-
+RRC	431_631_solos	Keiti	0	0	6	17	-	-
+RRC	431_631_solos	otras	0	0	23	66	-	-
+RRC	430	Keiti	4	9	2	8	Er3 Er5 Er8 Ev5	Er1 Er2 Er4 Er6 Er7
+RRC	430	otras	12	31	11	35	Aa5 Aa6 Ab4 Ab5 Ca9 Cb1 Cb2 Cb6 Br6 Bv4 Bv5 Bv7	Aa1 Aa3 Aa8 Ab2 Ab3 Ab6 Ab7 Ab8 Cb4 Cb5 Cb13 Br1 Br2 Br5 Br8 Br10 Bv2 Bv9 Bv10
