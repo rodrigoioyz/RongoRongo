@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B767.** [Paralelos de Sproat H/P](https://richardsproat.com/ror/matches/Hr04_Pr04.html) y [P/Q](https://richardsproat.com/ror/matches/Pr04_Qr04.html), [índice H/P/Q](https://www.kohaumotu.org/Rongorongo/Paralleltexts/parallel_PHQ.html) y [concordancia de dibujos](../brechas/calcosDosManos009.tsv).
 - **B766.** [Valério, 2024, pp. 221–222](https://doi.org/10.1093/oso/9780198908746.003.0011), [POLLEX, LAGI.2](https://pollex.eva.mpg.de/entry/lagi.2/) y [RRC, transcripción digital](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/corpus_transliterations.json).
 - **B765.** [Barthel, p. 163, elementos en posición de cabeza](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=173) y [comienzo de I 14](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=84), cotejados con [RRC](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/corpus_transliterations.json).
 - **B764.** [De Souza, archivo I.csv, revisión ac2f977](https://github.com/jgregoriods/santiago-staff/blob/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). [Inventario de los remates con el mismo filtro](../brechas/otrosFinales009.tsv).

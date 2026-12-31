@@ -115,6 +115,7 @@
 - [B764 · La posición tras 076 y las diez asignaciones de la inversión](brechas/posicion009.md) · [Controles](brechas/otrasPosiciones009.tsv)
 - [B765 · Los siete finales adicionales de RRC y el caso de I 14](brechas/limite076.md) · [Contextos](brechas/limite076.tsv)
 - [B766 · El arco junto a 009, la propuesta raŋi y el balance de la inversión](brechas/techo009.md) · [Ventanas](brechas/distribucion009.tsv)
+- [B767 · Las dos manos de Pr4 y el pez con punta de H, P y Q](brechas/dosManos009.md) · [Tramo íntegro](brechas/tramo009.tsv)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B767 · Dos manos que varían y una punta que se conserva en HPQ4](brechas/dosManos009.md)** · [Calcos](brechas/calcosDosManos009.tsv) · [Balance de 009x](brechas/techo009.md)
+
+Pr4 lleva una mano en 065 y otra en 700 donde Hr4 deja los cuerpos sin ella. Más adelante H, P y Q coinciden en 700.009. El contraste distingue la presencia de un añadido de la sucesión fija que cierra las listas.
+
 **[B766 · Qué cambia al invertir 009 y qué admite la lectura raŋi](brechas/techo009.md)** · [Los dibujos y contextos](brechas/marcos009.md) · [El control de I 11](brechas/posicion009.md)
 
 En los dibujos cotejados, al bajar la punta el enlace llega por arriba. La vecindad del pez no decide el giro. La serie de A, H, P y Q cierra con dos entradas sucesivas. La comparación con Mamari muestra que el arco cambia de figura y no permite trasladar una lectura al Bastón.
