@@ -1,0 +1,481 @@
+c	id	W	voz	ante	r	parejas	todas	alguna
+T	Aa1	38	ma te toga tu	te	0	-	0	0
+T	Aa1	38	ma te toga tu	te	1	-	0	0
+T	Aa1	38	ma te toga tu	te	2	-	0	0
+T	Aa2	26	ko te tuu o te toga	te	0	-	0	0
+T	Aa2	29	ki toga	ki	0	-	0	0
+T	Aa2	26	ko te tuu o te toga	te	1	-	0	0
+T	Aa2	29	ki toga	ki	1	-	0	0
+T	Aa2	26	ko te tuu o te toga	te	2	-	0	0
+T	Aa2	29	ki toga	ki	2	-	0	0
+T	Aa3	10	e toga	e	0	-	0	0
+T	Aa3	10	e toga	e	1	-	0	0
+T	Aa3	10	e toga	e	2	-	0	0
+T	Aa6	23	i toga na	i	0	-	0	0
+T	Aa6	53	i te toga	te	0	-	0	0
+T	Aa6	64	ko te henua kua tuu i te toga	te	0	-	0	0
+T	Aa6	23	i toga na	i	1	-	0	0
+T	Aa6	53	i te toga	te	1	-	0	0
+T	Aa6	64	ko te henua kua tuu i te toga	te	1	Aa6#62	1	1
+T	Aa6	23	i toga na	i	2	-	0	0
+T	Aa6	53	i te toga	te	2	-	0	0
+T	Aa6	64	ko te henua kua tuu i te toga	te	2	Aa6#62	1	1
+T	Aa8	29	ka tuu i te toga	te	0	-	0	0
+T	Aa8	37	ku puhi i te ahi i te toga nui	te	0	-	0	0
+T	Aa8	29	ka tuu i te toga	te	1	-	0	0
+T	Aa8	37	ku puhi i te ahi i te toga nui	te	1	-	0	0
+T	Aa8	29	ka tuu i te toga	te	2	-	0	0
+T	Aa8	37	ku puhi i te ahi i te toga nui	te	2	-	0	0
+T	Ab2	35	ki te toga	te	0	-	0	0
+T	Ab2	37	i e toga hahe hia	e	0	Ab2#35	1	1
+T	Ab2	35	ki te toga	te	1	-	0	0
+T	Ab2	37	i e toga hahe hia	e	1	Ab2#35	1	1
+T	Ab2	35	ki te toga	te	2	-	0	0
+T	Ab2	37	i e toga hahe hia	e	2	Ab2#35	1	1
+T	Ab6	40	mauga tuu toga	tuu	0	-	0	0
+T	Ab6	40	mauga tuu toga	tuu	1	-	0	0
+T	Ab6	40	mauga tuu toga	tuu	2	-	0	0
+T	Ab8	49	iheihe tuu ma te toga	te	0	-	0	0
+T	Ab8	73	toga rima	-	0	-	0	0
+T	Ab8	49	iheihe tuu ma te toga	te	1	-	0	0
+T	Ab8	73	toga rima	-	1	-	0	0
+T	Ab8	49	iheihe tuu ma te toga	te	2	-	0	0
+T	Ab8	73	toga rima	-	2	-	0	0
+T	Ca10	13	te mauga tuu toga	tuu	0	-	0	0
+T	Ca10	13	te mauga tuu toga	tuu	1	-	0	0
+T	Ca10	13	te mauga tuu toga	tuu	2	-	0	0
+T	Cb2	22	toga	-	0	-	0	0
+T	Cb2	24	toga	-	0	-	0	0
+T	Cb2	25	ka tuu te toga o te manu	te	0	-	0	0
+T	Cb2	22	toga	-	1	-	0	0
+T	Cb2	24	toga	-	1	-	0	0
+T	Cb2	25	ka tuu te toga o te manu	te	1	-	0	0
+T	Cb2	22	toga	-	2	-	0	0
+T	Cb2	24	toga	-	2	-	0	0
+T	Cb2	25	ka tuu te toga o te manu	te	2	-	0	0
+T	Cb5	7	ihe toga maa	ihe	0	-	0	0
+T	Cb5	7	ihe toga maa	ihe	1	-	0	0
+T	Cb5	7	ihe toga maa	ihe	2	-	0	0
+T	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	0	-	0	0
+T	Br3	29	ko te tagata kua moe ki te toga tu	te	0	-	0	0
+T	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	1	-	0	0
+T	Br3	29	ko te tagata kua moe ki te toga tu	te	1	-	0	0
+T	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	2	-	0	0
+T	Br3	29	ko te tagata kua moe ki te toga tu	te	2	-	0	0
+T	Br6	18	e kua tuu i te toga	te	0	-	0	0
+T	Br6	57	kua tuu huki ia ki te toga	te	0	Br6#46	1	1
+T	Br6	18	e kua tuu i te toga	te	1	Br6#15	1	1
+T	Br6	57	kua tuu huki ia ki te toga	te	1	Br6#46	1	1
+T	Br6	18	e kua tuu i te toga	te	2	Br6#15	1	1
+T	Br6	57	kua tuu huki ia ki te toga	te	2	Br6#46	1	1
+T	Br7	31	ma to ihe kua tuu ki te toga	te	0	-	0	0
+T	Br7	31	ma to ihe kua tuu ki te toga	te	1	-	0	0
+T	Br7	31	ma to ihe kua tuu ki te toga	te	2	-	0	0
+T	Br8	27	kua tu ko to toga	to	0	-	0	0
+T	Br8	27	kua tu ko to toga	to	1	Br8#26	1	1
+T	Br8	27	kua tu ko to toga	to	2	Br8#26	1	1
+T	Br10	35	kua tu ki to toga	to	0	Br10#33	1	1
+T	Br10	35	kua tu ki to toga	to	1	Br10#33	1	1
+T	Br10	35	kua tu ki to toga	to	2	Br10#33	1	1
+T	Bv2	35	o toga	o	0	-	0	0
+T	Bv2	35	o toga	o	1	-	0	0
+T	Bv2	35	o toga	o	2	-	0	0
+T	Bv5	28	mai tae e oho ki te vaha toga	vaha	0	-	0	0
+T	Bv5	28	mai tae e oho ki te vaha toga	vaha	1	-	0	0
+T	Bv5	28	mai tae e oho ki te vaha toga	vaha	2	-	0	0
+T	Bv6	18	kua tu erua toga	erua	0	-	0	0
+T	Bv6	18	kua tu erua toga	erua	1	-	0	0
+T	Bv6	18	kua tu erua toga	erua	2	-	0	0
+T	Bv8	61	ka tuu i te toga	te	0	Bv8#43	1	1
+T	Bv8	61	ka tuu i te toga	te	1	Bv8#43	1	1
+T	Bv8	61	ka tuu i te toga	te	2	Bv8#43	1	1
+T	Bv9	41	kua rere mai ki te toga	te	0	-	0	0
+T	Bv9	47	ki te tuuga o to toga	to	0	-	0	0
+T	Bv9	41	kua rere mai ki te toga	te	1	-	0	0
+T	Bv9	47	ki te tuuga o to toga	to	1	Bv9#39	1	1
+T	Bv9	41	kua rere mai ki te toga	te	2	-	0	0
+T	Bv9	47	ki te tuuga o to toga	to	2	Bv9#39	1	1
+T	Bv10	38	e tagata tuu ra i te toga	te	0	-	0	0
+T	Bv10	42	mai tae oho ki to toga	to	0	Bv10#39	1	1
+T	Bv10	44	ki to toga nui	to	0	Bv10#41	1	1
+T	Bv10	38	e tagata tuu ra i te toga	te	1	-	0	0
+T	Bv10	42	mai tae oho ki to toga	to	1	Bv10#39	1	1
+T	Bv10	44	ki to toga nui	to	1	Bv10#41	1	1
+T	Bv10	38	e tagata tuu ra i te toga	te	2	-	0	0
+T	Bv10	42	mai tae oho ki to toga	to	2	Bv10#39	1	1
+T	Bv10	44	ki to toga nui	to	2	Bv10#41	1	1
+T	Bv11	5	kua tuu ko te toga	te	0	-	0	0
+T	Bv11	5	kua tuu ko te toga	te	1	-	0	0
+T	Bv11	5	kua tuu ko te toga	te	2	Bv11#6	1	1
+T	Bv12	24	ki te toga tu	te	0	-	0	0
+T	Bv12	24	ki te toga tu	te	1	-	0	0
+T	Bv12	24	ki te toga tu	te	2	-	0	0
+T	Ev1	9	ka tu i te toga te manu	te	0	-	0	0
+T	Ev1	9	ka tu i te toga te manu	te	1	-	0	0
+T	Ev1	9	ka tu i te toga te manu	te	2	-	0	0
+T	Ev6	29	hakatu i te toga	te	0	-	0	0
+T	Ev6	29	hakatu i te toga	te	1	-	0	0
+T	Ev6	29	hakatu i te toga	te	2	-	0	0
+T	Ev7	30	te toga	te	0	-	0	0
+T	Ev7	30	te toga	te	1	-	0	0
+T	Ev7	30	te toga	te	2	-	0	0
+D1	Aa1	38	ma te toga tu	te	0	-	0	0
+D1	Aa1	38	ma te toga tu	te	1	-	0	0
+D1	Aa1	38	ma te toga tu	te	2	-	0	0
+D1	Aa2	26	ko te tuu o te toga	te	0	-	0	0
+D1	Aa2	29	ki toga	ki	0	-	0	0
+D1	Aa2	26	ko te tuu o te toga	te	1	-	0	0
+D1	Aa2	29	ki toga	ki	1	-	0	0
+D1	Aa2	26	ko te tuu o te toga	te	2	-	0	0
+D1	Aa2	29	ki toga	ki	2	-	0	0
+D1	Aa3	10	e toga	e	0	-	0	0
+D1	Aa3	10	e toga	e	1	-	0	0
+D1	Aa3	10	e toga	e	2	-	0	0
+D1	Aa6	23	i toga na	i	0	-	0	0
+D1	Aa6	53	i te toga	te	0	-	0	0
+D1	Aa6	64	ko te henua kua tuu i te toga	te	0	-	0	0
+D1	Aa6	23	i toga na	i	1	-	0	0
+D1	Aa6	53	i te toga	te	1	-	0	0
+D1	Aa6	64	ko te henua kua tuu i te toga	te	1	Aa6#62	1	1
+D1	Aa6	23	i toga na	i	2	-	0	0
+D1	Aa6	53	i te toga	te	2	-	0	0
+D1	Aa6	64	ko te henua kua tuu i te toga	te	2	Aa6#62	1	1
+D1	Aa8	29	ka tuu i te toga	te	0	-	0	0
+D1	Aa8	37	ku puhi i te ahi i te toga nui	te	0	-	0	0
+D1	Aa8	29	ka tuu i te toga	te	1	-	0	0
+D1	Aa8	37	ku puhi i te ahi i te toga nui	te	1	-	0	0
+D1	Aa8	29	ka tuu i te toga	te	2	-	0	0
+D1	Aa8	37	ku puhi i te ahi i te toga nui	te	2	-	0	0
+D1	Ab2	35	ki te toga	te	0	-	0	0
+D1	Ab2	37	i e toga hahe hia	e	0	Ab2#35	1	1
+D1	Ab2	35	ki te toga	te	1	-	0	0
+D1	Ab2	37	i e toga hahe hia	e	1	Ab2#35	1	1
+D1	Ab2	35	ki te toga	te	2	-	0	0
+D1	Ab2	37	i e toga hahe hia	e	2	Ab2#35	1	1
+D1	Ab6	40	mauga tuu toga	tuu	0	-	0	0
+D1	Ab6	40	mauga tuu toga	tuu	1	-	0	0
+D1	Ab6	40	mauga tuu toga	tuu	2	-	0	0
+D1	Ab8	49	iheihe tuu ma te toga	te	0	-	0	0
+D1	Ab8	73	toga rima	-	0	-	0	0
+D1	Ab8	49	iheihe tuu ma te toga	te	1	-	0	0
+D1	Ab8	73	toga rima	-	1	-	0	0
+D1	Ab8	49	iheihe tuu ma te toga	te	2	-	0	0
+D1	Ab8	73	toga rima	-	2	-	0	0
+D1	Ca10	13	te mauga tuu toga	tuu	0	-	0	0
+D1	Ca10	13	te mauga tuu toga	tuu	1	-	0	0
+D1	Ca10	13	te mauga tuu toga	tuu	2	-	0	0
+D1	Cb2	22	toga	-	0	-	0	0
+D1	Cb2	24	toga	-	0	-	0	0
+D1	Cb2	25	ka tuu te toga o te manu	te	0	-	0	0
+D1	Cb2	22	toga	-	1	-	0	0
+D1	Cb2	24	toga	-	1	-	0	0
+D1	Cb2	25	ka tuu te toga o te manu	te	1	-	0	0
+D1	Cb2	22	toga	-	2	-	0	0
+D1	Cb2	24	toga	-	2	-	0	0
+D1	Cb2	25	ka tuu te toga o te manu	te	2	-	0	0
+D1	Cb5	7	ihe toga maa	ihe	0	-	0	0
+D1	Cb5	7	ihe toga maa	ihe	1	-	0	0
+D1	Cb5	7	ihe toga maa	ihe	2	-	0	0
+D1	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	0	-	0	0
+D1	Br3	29	ko te tagata kua moe ki te toga tu	te	0	-	0	0
+D1	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	1	-	0	0
+D1	Br3	29	ko te tagata kua moe ki te toga tu	te	1	-	0	0
+D1	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	2	-	0	0
+D1	Br3	29	ko te tagata kua moe ki te toga tu	te	2	-	0	0
+D1	Br6	18	e kua tuu i te toga	te	0	-	0	0
+D1	Br6	57	kua tuu huki ia ki te toga	te	0	Br6#46	1	1
+D1	Br6	18	e kua tuu i te toga	te	1	Br6#15	1	1
+D1	Br6	57	kua tuu huki ia ki te toga	te	1	Br6#46	1	1
+D1	Br6	18	e kua tuu i te toga	te	2	Br6#15	1	1
+D1	Br6	57	kua tuu huki ia ki te toga	te	2	Br6#46	1	1
+D1	Br7	31	ma to ihe kua tuu ki te toga	te	0	-	0	0
+D1	Br7	31	ma to ihe kua tuu ki te toga	te	1	-	0	0
+D1	Br7	31	ma to ihe kua tuu ki te toga	te	2	-	0	0
+D1	Br8	27	kua tu ko to toga	to	0	-	0	0
+D1	Br8	27	kua tu ko to toga	to	1	Br8#26	1	1
+D1	Br8	27	kua tu ko to toga	to	2	Br8#26	1	1
+D1	Br10	35	kua tu ki to toga	to	0	Br10#33	1	1
+D1	Br10	35	kua tu ki to toga	to	1	Br10#33	1	1
+D1	Br10	35	kua tu ki to toga	to	2	Br10#33	1	1
+D1	Bv2	35	o toga	o	0	-	0	0
+D1	Bv2	35	o toga	o	1	-	0	0
+D1	Bv2	35	o toga	o	2	-	0	0
+D1	Bv5	28	mai tae e oho ki te vaha toga	vaha	0	-	0	0
+D1	Bv5	28	mai tae e oho ki te vaha toga	vaha	1	-	0	0
+D1	Bv5	28	mai tae e oho ki te vaha toga	vaha	2	-	0	0
+D1	Bv6	18	kua tu erua toga	erua	0	-	0	0
+D1	Bv6	18	kua tu erua toga	erua	1	-	0	0
+D1	Bv6	18	kua tu erua toga	erua	2	-	0	0
+D1	Bv8	61	ka tuu i te toga	te	0	Bv8#43	1	1
+D1	Bv8	61	ka tuu i te toga	te	1	Bv8#43	1	1
+D1	Bv8	61	ka tuu i te toga	te	2	Bv8#43	1	1
+D1	Bv9	41	kua rere mai ki te toga	te	0	-	0	0
+D1	Bv9	47	ki te tuuga o to toga	to	0	-	0	0
+D1	Bv9	41	kua rere mai ki te toga	te	1	-	0	0
+D1	Bv9	47	ki te tuuga o to toga	to	1	Bv9#39	1	1
+D1	Bv9	41	kua rere mai ki te toga	te	2	-	0	0
+D1	Bv9	47	ki te tuuga o to toga	to	2	Bv9#39	1	1
+D1	Bv10	38	e tagata tuu ra i te toga	te	0	-	0	0
+D1	Bv10	42	mai tae oho ki to toga	to	0	Bv10#39	1	1
+D1	Bv10	44	ki to toga nui	to	0	Bv10#41	1	1
+D1	Bv10	38	e tagata tuu ra i te toga	te	1	-	0	0
+D1	Bv10	42	mai tae oho ki to toga	to	1	Bv10#39	1	1
+D1	Bv10	44	ki to toga nui	to	1	Bv10#41	1	1
+D1	Bv10	38	e tagata tuu ra i te toga	te	2	-	0	0
+D1	Bv10	42	mai tae oho ki to toga	to	2	Bv10#39	1	1
+D1	Bv10	44	ki to toga nui	to	2	Bv10#41	1	1
+D1	Bv11	5	kua tuu ko te toga	te	0	-	0	0
+D1	Bv11	5	kua tuu ko te toga	te	1	-	0	0
+D1	Bv11	5	kua tuu ko te toga	te	2	Bv11#6	1	1
+D1	Bv12	24	ki te toga tu	te	0	-	0	0
+D1	Bv12	24	ki te toga tu	te	1	-	0	0
+D1	Bv12	24	ki te toga tu	te	2	-	0	0
+D1	Ev1	9	ka tu i te toga te manu	te	0	-	0	0
+D1	Ev1	9	ka tu i te toga te manu	te	1	-	0	0
+D1	Ev1	9	ka tu i te toga te manu	te	2	-	0	0
+D1	Ev6	29	hakatu i te toga	te	0	-	0	0
+D1	Ev6	29	hakatu i te toga	te	1	-	0	0
+D1	Ev6	29	hakatu i te toga	te	2	-	0	0
+D1	Ev7	30	te toga	te	0	-	0	0
+D1	Ev7	30	te toga	te	1	-	0	0
+D1	Ev7	30	te toga	te	2	-	0	0
+D2	Aa1	38	ma te toga tu	te	0	-	0	0
+D2	Aa1	38	ma te toga tu	te	1	Aa1#33	1	1
+D2	Aa1	38	ma te toga tu	te	2	Aa1#33	1	1
+D2	Aa2	26	ko te tuu o te toga	te	0	-	0	0
+D2	Aa2	29	ki toga	ki	0	-	0	0
+D2	Aa2	26	ko te tuu o te toga	te	1	-	0	0
+D2	Aa2	29	ki toga	ki	1	-	0	0
+D2	Aa2	26	ko te tuu o te toga	te	2	-	0	0
+D2	Aa2	29	ki toga	ki	2	-	0	0
+D2	Aa3	10	e toga	e	0	-	0	0
+D2	Aa3	10	e toga	e	1	-	0	0
+D2	Aa3	10	e toga	e	2	-	0	0
+D2	Aa6	23	i toga na	i	0	-	0	0
+D2	Aa6	53	i te toga	te	0	-	0	0
+D2	Aa6	64	ko te henua kua tuu i te toga	te	0	-	0	0
+D2	Aa6	23	i toga na	i	1	-	0	0
+D2	Aa6	53	i te toga	te	1	-	0	0
+D2	Aa6	64	ko te henua kua tuu i te toga	te	1	-	0	0
+D2	Aa6	23	i toga na	i	2	-	0	0
+D2	Aa6	53	i te toga	te	2	-	0	0
+D2	Aa6	64	ko te henua kua tuu i te toga	te	2	-	0	0
+D2	Aa8	29	ka tuu i te toga	te	0	-	0	0
+D2	Aa8	37	ku puhi i te ahi i te toga nui	te	0	-	0	0
+D2	Aa8	29	ka tuu i te toga	te	1	-	0	0
+D2	Aa8	37	ku puhi i te ahi i te toga nui	te	1	-	0	0
+D2	Aa8	29	ka tuu i te toga	te	2	-	0	0
+D2	Aa8	37	ku puhi i te ahi i te toga nui	te	2	-	0	0
+D2	Ab2	35	ki te toga	te	0	-	0	0
+D2	Ab2	37	i e toga hahe hia	e	0	-	0	0
+D2	Ab2	35	ki te toga	te	1	Ab2#34 -	0	1
+D2	Ab2	37	i e toga hahe hia	e	1	- Ab2#34	0	1
+D2	Ab2	35	ki te toga	te	2	Ab2#34 -	0	1
+D2	Ab2	37	i e toga hahe hia	e	2	- Ab2#34	0	1
+D2	Ab6	40	mauga tuu toga	tuu	0	-	0	0
+D2	Ab6	40	mauga tuu toga	tuu	1	-	0	0
+D2	Ab6	40	mauga tuu toga	tuu	2	-	0	0
+D2	Ab8	49	iheihe tuu ma te toga	te	0	-	0	0
+D2	Ab8	73	toga rima	-	0	-	0	0
+D2	Ab8	49	iheihe tuu ma te toga	te	1	-	0	0
+D2	Ab8	73	toga rima	-	1	-	0	0
+D2	Ab8	49	iheihe tuu ma te toga	te	2	Ab8#46	1	1
+D2	Ab8	73	toga rima	-	2	-	0	0
+D2	Ca10	13	te mauga tuu toga	tuu	0	-	0	0
+D2	Ca10	13	te mauga tuu toga	tuu	1	-	0	0
+D2	Ca10	13	te mauga tuu toga	tuu	2	-	0	0
+D2	Cb2	22	toga	-	0	-	0	0
+D2	Cb2	24	toga	-	0	-	0	0
+D2	Cb2	25	ka tuu te toga o te manu	te	0	-	0	0
+D2	Cb2	22	toga	-	1	-	0	0
+D2	Cb2	24	toga	-	1	-	0	0
+D2	Cb2	25	ka tuu te toga o te manu	te	1	-	0	0
+D2	Cb2	22	toga	-	2	-	0	0
+D2	Cb2	24	toga	-	2	-	0	0
+D2	Cb2	25	ka tuu te toga o te manu	te	2	-	0	0
+D2	Cb5	7	ihe toga maa	ihe	0	-	0	0
+D2	Cb5	7	ihe toga maa	ihe	1	-	0	0
+D2	Cb5	7	ihe toga maa	ihe	2	-	0	0
+D2	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	0	-	0	0
+D2	Br3	29	ko te tagata kua moe ki te toga tu	te	0	-	0	0
+D2	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	1	-	0	0
+D2	Br3	29	ko te tagata kua moe ki te toga tu	te	1	-	0	0
+D2	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	2	-	0	0
+D2	Br3	29	ko te tagata kua moe ki te toga tu	te	2	-	0	0
+D2	Br6	18	e kua tuu i te toga	te	0	Ba6#14	1	1
+D2	Br6	57	kua tuu huki ia ki te toga	te	0	Ba6#45	1	1
+D2	Br6	18	e kua tuu i te toga	te	1	Ba6#14	1	1
+D2	Br6	57	kua tuu huki ia ki te toga	te	1	Ba6#45	1	1
+D2	Br6	18	e kua tuu i te toga	te	2	Ba6#14	1	1
+D2	Br6	57	kua tuu huki ia ki te toga	te	2	Ba6#45	1	1
+D2	Br7	31	ma to ihe kua tuu ki te toga	te	0	-	0	0
+D2	Br7	31	ma to ihe kua tuu ki te toga	te	1	-	0	0
+D2	Br7	31	ma to ihe kua tuu ki te toga	te	2	-	0	0
+D2	Br8	27	kua tu ko to toga	to	0	-	0	0
+D2	Br8	27	kua tu ko to toga	to	1	Ba8#26	1	1
+D2	Br8	27	kua tu ko to toga	to	2	Ba8#26	1	1
+D2	Br10	35	kua tu ki to toga	to	0	-	0	0
+D2	Br10	35	kua tu ki to toga	to	1	-	0	0
+D2	Br10	35	kua tu ki to toga	to	2	-	0	0
+D2	Bv2	35	o toga	o	0	-	0	0
+D2	Bv2	35	o toga	o	1	-	0	0
+D2	Bv2	35	o toga	o	2	-	0	0
+D2	Bv5	28	mai tae e oho ki te vaha toga	vaha	0	-	0	0
+D2	Bv5	28	mai tae e oho ki te vaha toga	vaha	1	-	0	0
+D2	Bv5	28	mai tae e oho ki te vaha toga	vaha	2	-	0	0
+D2	Bv6	18	kua tu erua toga	erua	0	-	0	0
+D2	Bv6	18	kua tu erua toga	erua	1	-	0	0
+D2	Bv6	18	kua tu erua toga	erua	2	-	0	0
+D2	Bv8	61	ka tuu i te toga	te	0	-	0	0
+D2	Bv8	61	ka tuu i te toga	te	1	-	0	0
+D2	Bv8	61	ka tuu i te toga	te	2	-	0	0
+D2	Bv9	41	kua rere mai ki te toga	te	0	-	0	0
+D2	Bv9	47	ki te tuuga o to toga	to	0	Bb9#38	1	1
+D2	Bv9	41	kua rere mai ki te toga	te	1	-	0	0
+D2	Bv9	47	ki te tuuga o to toga	to	1	Bb9#38	1	1
+D2	Bv9	41	kua rere mai ki te toga	te	2	-	0	0
+D2	Bv9	47	ki te tuuga o to toga	to	2	Bb9#38	1	1
+D2	Bv10	38	e tagata tuu ra i te toga	te	0	-	0	0
+D2	Bv10	42	mai tae oho ki to toga	to	0	Bb10#39	1	1
+D2	Bv10	44	ki to toga nui	to	0	Bb10#41	1	1
+D2	Bv10	38	e tagata tuu ra i te toga	te	1	-	0	0
+D2	Bv10	42	mai tae oho ki to toga	to	1	Bb10#39	1	1
+D2	Bv10	44	ki to toga nui	to	1	Bb10#41	1	1
+D2	Bv10	38	e tagata tuu ra i te toga	te	2	-	0	0
+D2	Bv10	42	mai tae oho ki to toga	to	2	Bb10#39	1	1
+D2	Bv10	44	ki to toga nui	to	2	Bb10#41	1	1
+D2	Bv11	5	kua tuu ko te toga	te	0	-	0	0
+D2	Bv11	5	kua tuu ko te toga	te	1	-	0	0
+D2	Bv11	5	kua tuu ko te toga	te	2	Bb11#6	1	1
+D2	Bv12	24	ki te toga tu	te	0	-	0	0
+D2	Bv12	24	ki te toga tu	te	1	-	0	0
+D2	Bv12	24	ki te toga tu	te	2	-	0	0
+D2	Ev1	9	ka tu i te toga te manu	te	0	-	0	0
+D2	Ev1	9	ka tu i te toga te manu	te	1	-	0	0
+D2	Ev1	9	ka tu i te toga te manu	te	2	-	0	0
+D2	Ev6	29	hakatu i te toga	te	0	-	0	0
+D2	Ev6	29	hakatu i te toga	te	1	-	0	0
+D2	Ev6	29	hakatu i te toga	te	2	-	0	0
+D2	Ev7	30	te toga	te	0	-	0	0
+D2	Ev7	30	te toga	te	1	-	0	0
+D2	Ev7	30	te toga	te	2	-	0	0
+RRC	Aa1	38	ma te toga tu	te	0	Ar1-034	1	1
+RRC	Aa1	38	ma te toga tu	te	1	Ar1-034	1	1
+RRC	Aa1	38	ma te toga tu	te	2	Ar1-034	1	1
+RRC	Aa2	26	ko te tuu o te toga	te	0	-	0	0
+RRC	Aa2	29	ki toga	ki	0	-	0	0
+RRC	Aa2	26	ko te tuu o te toga	te	1	-	0	0
+RRC	Aa2	29	ki toga	ki	1	-	0	0
+RRC	Aa2	26	ko te tuu o te toga	te	2	-	0	0
+RRC	Aa2	29	ki toga	ki	2	-	0	0
+RRC	Aa3	10	e toga	e	0	-	0	0
+RRC	Aa3	10	e toga	e	1	-	0	0
+RRC	Aa3	10	e toga	e	2	-	0	0
+RRC	Aa6	23	i toga na	i	0	-	0	0
+RRC	Aa6	53	i te toga	te	0	-	0	0
+RRC	Aa6	64	ko te henua kua tuu i te toga	te	0	-	0	0
+RRC	Aa6	23	i toga na	i	1	-	0	0
+RRC	Aa6	53	i te toga	te	1	-	0	0
+RRC	Aa6	64	ko te henua kua tuu i te toga	te	1	-	0	0
+RRC	Aa6	23	i toga na	i	2	-	0	0
+RRC	Aa6	53	i te toga	te	2	-	0	0
+RRC	Aa6	64	ko te henua kua tuu i te toga	te	2	Ar6-061	1	1
+RRC	Aa8	29	ka tuu i te toga	te	0	-	0	0
+RRC	Aa8	37	ku puhi i te ahi i te toga nui	te	0	-	0	0
+RRC	Aa8	29	ka tuu i te toga	te	1	-	0	0
+RRC	Aa8	37	ku puhi i te ahi i te toga nui	te	1	-	0	0
+RRC	Aa8	29	ka tuu i te toga	te	2	-	0	0
+RRC	Aa8	37	ku puhi i te ahi i te toga nui	te	2	-	0	0
+RRC	Ab2	35	ki te toga	te	0	-	0	0
+RRC	Ab2	37	i e toga hahe hia	e	0	-	0	0
+RRC	Ab2	35	ki te toga	te	1	Av2-034 -	0	1
+RRC	Ab2	37	i e toga hahe hia	e	1	- Av2-034	0	1
+RRC	Ab2	35	ki te toga	te	2	Av2-034 -	0	1
+RRC	Ab2	37	i e toga hahe hia	e	2	- Av2-034	0	1
+RRC	Ab6	40	mauga tuu toga	tuu	0	-	0	0
+RRC	Ab6	40	mauga tuu toga	tuu	1	-	0	0
+RRC	Ab6	40	mauga tuu toga	tuu	2	-	0	0
+RRC	Ab8	49	iheihe tuu ma te toga	te	0	-	0	0
+RRC	Ab8	73	toga rima	-	0	-	0	0
+RRC	Ab8	49	iheihe tuu ma te toga	te	1	-	0	0
+RRC	Ab8	73	toga rima	-	1	-	0	0
+RRC	Ab8	49	iheihe tuu ma te toga	te	2	Av8-046	1	1
+RRC	Ab8	73	toga rima	-	2	-	0	0
+RRC	Ca10	13	te mauga tuu toga	tuu	0	-	0	0
+RRC	Ca10	13	te mauga tuu toga	tuu	1	-	0	0
+RRC	Ca10	13	te mauga tuu toga	tuu	2	-	0	0
+RRC	Cb2	22	toga	-	0	-	0	0
+RRC	Cb2	24	toga	-	0	-	0	0
+RRC	Cb2	25	ka tuu te toga o te manu	te	0	-	0	0
+RRC	Cb2	22	toga	-	1	-	0	0
+RRC	Cb2	24	toga	-	1	-	0	0
+RRC	Cb2	25	ka tuu te toga o te manu	te	1	-	0	0
+RRC	Cb2	22	toga	-	2	-	0	0
+RRC	Cb2	24	toga	-	2	-	0	0
+RRC	Cb2	25	ka tuu te toga o te manu	te	2	-	0	0
+RRC	Cb5	7	ihe toga maa	ihe	0	-	0	0
+RRC	Cb5	7	ihe toga maa	ihe	1	-	0	0
+RRC	Cb5	7	ihe toga maa	ihe	2	-	0	0
+RRC	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	0	-	0	0
+RRC	Br3	29	ko te tagata kua moe ki te toga tu	te	0	-	0	0
+RRC	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	1	-	0	0
+RRC	Br3	29	ko te tagata kua moe ki te toga tu	te	1	-	0	0
+RRC	Br3	8	ki te toga o kua tuu ia ki tona hukiga	te	2	-	0	0
+RRC	Br3	29	ko te tagata kua moe ki te toga tu	te	2	-	0	0
+RRC	Br6	18	e kua tuu i te toga	te	0	Ba6-014	1	1
+RRC	Br6	57	kua tuu huki ia ki te toga	te	0	Ba6-045	1	1
+RRC	Br6	18	e kua tuu i te toga	te	1	Ba6-014	1	1
+RRC	Br6	57	kua tuu huki ia ki te toga	te	1	Ba6-045	1	1
+RRC	Br6	18	e kua tuu i te toga	te	2	Ba6-014	1	1
+RRC	Br6	57	kua tuu huki ia ki te toga	te	2	Ba6-045	1	1
+RRC	Br7	31	ma to ihe kua tuu ki te toga	te	0	-	0	0
+RRC	Br7	31	ma to ihe kua tuu ki te toga	te	1	-	0	0
+RRC	Br7	31	ma to ihe kua tuu ki te toga	te	2	-	0	0
+RRC	Br8	27	kua tu ko to toga	to	0	-	0	0
+RRC	Br8	27	kua tu ko to toga	to	1	Ba8-026	1	1
+RRC	Br8	27	kua tu ko to toga	to	2	Ba8-026	1	1
+RRC	Br10	35	kua tu ki to toga	to	0	Ba10-032	1	1
+RRC	Br10	35	kua tu ki to toga	to	1	Ba10-032	1	1
+RRC	Br10	35	kua tu ki to toga	to	2	Ba10-032	1	1
+RRC	Bv2	35	o toga	o	0	-	0	0
+RRC	Bv2	35	o toga	o	1	-	0	0
+RRC	Bv2	35	o toga	o	2	-	0	0
+RRC	Bv5	28	mai tae e oho ki te vaha toga	vaha	0	-	0	0
+RRC	Bv5	28	mai tae e oho ki te vaha toga	vaha	1	-	0	0
+RRC	Bv5	28	mai tae e oho ki te vaha toga	vaha	2	-	0	0
+RRC	Bv6	18	kua tu erua toga	erua	0	-	0	0
+RRC	Bv6	18	kua tu erua toga	erua	1	-	0	0
+RRC	Bv6	18	kua tu erua toga	erua	2	-	0	0
+RRC	Bv8	61	ka tuu i te toga	te	0	Bb8-042	1	1
+RRC	Bv8	61	ka tuu i te toga	te	1	Bb8-042	1	1
+RRC	Bv8	61	ka tuu i te toga	te	2	Bb8-042	1	1
+RRC	Bv9	41	kua rere mai ki te toga	te	0	-	0	0
+RRC	Bv9	47	ki te tuuga o to toga	to	0	-	0	0
+RRC	Bv9	41	kua rere mai ki te toga	te	1	-	0	0
+RRC	Bv9	47	ki te tuuga o to toga	to	1	Bb9-040 Bb9-038	1	1
+RRC	Bv9	41	kua rere mai ki te toga	te	2	-	0	0
+RRC	Bv9	47	ki te tuuga o to toga	to	2	Bb9-040 Bb9-038	1	1
+RRC	Bv10	38	e tagata tuu ra i te toga	te	0	-	0	0
+RRC	Bv10	42	mai tae oho ki to toga	to	0	Bb10-039	1	1
+RRC	Bv10	44	ki to toga nui	to	0	Bb10-041	1	1
+RRC	Bv10	38	e tagata tuu ra i te toga	te	1	-	0	0
+RRC	Bv10	42	mai tae oho ki to toga	to	1	Bb10-039	1	1
+RRC	Bv10	44	ki to toga nui	to	1	Bb10-041	1	1
+RRC	Bv10	38	e tagata tuu ra i te toga	te	2	-	0	0
+RRC	Bv10	42	mai tae oho ki to toga	to	2	Bb10-039	1	1
+RRC	Bv10	44	ki to toga nui	to	2	Bb10-041	1	1
+RRC	Bv11	5	kua tuu ko te toga	te	0	-	0	0
+RRC	Bv11	5	kua tuu ko te toga	te	1	-	0	0
+RRC	Bv11	5	kua tuu ko te toga	te	2	Bb11-006	1	1
+RRC	Bv12	24	ki te toga tu	te	0	-	0	0
+RRC	Bv12	24	ki te toga tu	te	1	-	0	0
+RRC	Bv12	24	ki te toga tu	te	2	-	0	0
+RRC	Ev1	9	ka tu i te toga te manu	te	0	-	0	0
+RRC	Ev1	9	ka tu i te toga te manu	te	1	-	0	0
+RRC	Ev1	9	ka tu i te toga te manu	te	2	-	0	0
+RRC	Ev6	29	hakatu i te toga	te	0	-	0	0
+RRC	Ev6	29	hakatu i te toga	te	1	-	0	0
+RRC	Ev6	29	hakatu i te toga	te	2	Ev6-016	1	1
+RRC	Ev7	30	te toga	te	0	-	0	0
+RRC	Ev7	30	te toga	te	1	-	0	0
+RRC	Ev7	30	te toga	te	2	-	0	0
