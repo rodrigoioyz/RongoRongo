@@ -1,0 +1,25 @@
+c	id	primero	raw	G	fin	Wprev	voz	W	medio	final	ihe	rei	desfase
+T	Aa7	76	004a	77	020b	92	ihe ihe tau	93	ma te henua	maitaki	1	0	0
+T	Aa7	82	004t	83	002a.062a	98	ma to ihe	99	ko te henua	maitaki	1	0	1
+T	Aa7	88	004	89	002a	107	eko to ihe	108	ki to henua	maitaki	1	0	-1
+T	Ev3	4	7	3	2	46	ihe vage rei	47	te henua	te maitaki	1	1	-1
+T	Ev4	12	380.1	11	2	39	te henua	40	te henua	te maitaki	0	0	0
+T	Ev5	7	7	6	2	36	ko te rei	37	henua	maitaki	0	1	0
+D1	Aa7	76	4	77	20	92	ihe ihe tau	93	ma te henua	maitaki	1	0	0
+D1	Aa7	82	4	83	2.62	98	ma to ihe	99	ko te henua	maitaki	1	0	1
+D1	Aa7	88	4	89	2	107	eko to ihe	108	ki to henua	maitaki	1	0	-1
+D1	Ev3	4	7	3	2	46	ihe vage rei	47	te henua	te maitaki	1	1	-1
+D1	Ev4	12	380.1	11	2	39	te henua	40	te henua	te maitaki	0	0	0
+D1	Ev5	7	7	6	2	36	ko te rei	37	henua	maitaki	0	1	0
+D2	Aa7	75	4	76	20.20	92	ihe ihe tau	93	ma te henua	maitaki	1	0	1
+D2	Aa7	80	4	81	2.62.3	98	ma to ihe	99	ko te henua	maitaki	1	0	2
+D2	Aa7	86	4	87	2.3	107	eko to ihe	108	ki to henua	maitaki	1	0	0
+D2	Ev3	4	7	3	2	46	ihe vage rei	47	te henua	te maitaki	1	1	-1
+D2	Ev4	12	380.1	11	2	39	te henua	40	te henua	te maitaki	0	0	1
+D2	Ev5	7	7	6	2	36	ko te rei	37	henua	maitaki	0	1	0
+RRC	Aa7	75	4	76	2b.2b	92	ihe ihe tau	93	ma te henua	maitaki	1	0	1
+RRC	Aa7	80	4	81	2b.62.3	98	ma to ihe	99	ko te henua	maitaki	1	0	2
+RRC	Aa7	86	4	87	2b.3	107	eko to ihe	108	ki to henua	maitaki	1	0	0
+RRC	Ev3	4	7	3	2b	46	ihe vage rei	47	te henua	te maitaki	1	1	-1
+RRC	Ev4	12	381.1	11	2b	39	te henua	40	te henua	te maitaki	0	0	1
+RRC	Ev5	7	7	6	2b	36	ko te rei	37	henua	maitaki	0	1	0
