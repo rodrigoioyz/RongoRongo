@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B744 · Las siete entradas de H y las diez de E](brechas/sucesionE.md)** · [Coordenadas](brechas/sucesionE.tsv) · [Programa](brechas/sucesionE.cjs)
+
+El relato de E separa los nombres también en entregas sucesivas de la insignia real. Nueve enlaces y siete periodos mantienen el orden de su lista. La divergencia entre H y E rebasa la numeración. La dirección de copia sigue abierta.
+
 **[B743 · Las glosas de H en los episodios de Ira, Oroi y Oti](brechas/contextoH.md)** · [17 consultas](brechas/entornoE.tsv) · [Programa](brechas/entornoE.cjs)
 
 En el pasaje de Ira aparecen expresiones de las posiciones 1 y 3 de H. Falta el verbo de las posiciones 2 y 4. Dos partes de la quinta glosa se encuentran en el episodio de Oroi. Las explicaciones no se recuperan como una traducción literal continua junto a los signos de Tori 4.

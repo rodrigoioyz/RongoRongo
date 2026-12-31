@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B744.** Horley y López Labbé, [2014, fig. 5](https://hdl.handle.net/10524/65052) y [2015, tablas 3–4](https://hdl.handle.net/10524/75827). [Scheuermann, V8-1.4](https://forschungskontor.hier-im-netz.de/8-Alt-Rapanui%20V8-1.4.pdf), pp. 58–74. [Control narrativo de las listas](../brechas/sucesionE.md).
 - **B743.** [Contraste léxico](../brechas/contextoH.md) entre la tabla 1 de [P. Horley y L. López Labbé, 2015, p. 26](https://hdl.handle.net/10524/75827) y las [pp. 58–74 de W. Scheuermann, *Alt-Rapanui*, V8-1.4](https://forschungskontor.hier-im-netz.de/8-Alt-Rapanui%20V8-1.4.pdf#page=58).
 - **B742.** [Cotejo de las filas físicas 3–5](../brechas/contrasteE.md). Comparación de las figuras de B740 con la [edición de Jaussen y Alazard de 1893](../articulos/metoro/fuentes/JAUSSEN.md).
 - **B741.** [Control visual](../brechas/controlFilas.md) con siete resúmenes numéricos de los dibujos publicados en [Rjabchikov, pp. 36, 40, 45 y 47](https://www.researchgate.net/publication/359342057_The_Rongorongo_Script_Ten_Papers) y la copia reducida de la figura 7 de Solsvik.

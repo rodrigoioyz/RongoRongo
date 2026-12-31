@@ -1,0 +1,33 @@
+prueba	desde	hasta	forma_1	forma_2	posiciones_E	resultado
+lista	59.6	59.6	oto uta	-	1	inicio
+lista	59.7	59.7	tangaroa	oto uta	2	enlaza
+lista	59.8	59.8	tiki hati	tangaroa	3	enlaza
+lista	59.9	59.9	roroi	tiki hati	4	enlaza
+lista	59.10	59.10	tuu kuma	roroi	5	enlaza
+lista	59.11	59.11	ataranga	tuu kuma	6	enlaza
+lista	59.12	59.12	harai	ataranga	7	enlaza
+lista	59.13	59.13	taana	harai	8	enlaza
+lista	59.14	59.14	matua	taana	9	enlaza
+lista	59.15	59.15	hotu	matua	10	enlaza
+periodos	59.46	59.49	roroi	-	4	mismo_orden
+periodos	59.46	59.49	tuu kuma	-	5	mismo_orden
+periodos	59.46	59.49	ataranga	-	6	mismo_orden
+periodos	59.46	59.49	harai	-	7	mismo_orden
+periodos	59.46	59.49	taana	-	8	mismo_orden
+periodos	59.46	59.49	matua	-	9	mismo_orden
+periodos	59.46	59.49	hotu	-	10	mismo_orden
+cadena	-	-	taana harai	-	-	ausente
+cadena	59.13.2	59.13.4	taana a harai	-	-	presente
+cadena	73.20.12	73.21.2	taana a harai	-	-	presente
+cadena	-	-	hotu matua	-	-	ausente
+cadena	59.15.2	59.15.4	hotu a matua	-	-	presente
+cadena	65.91.5	65.91.7	hotu a matua	-	-	presente
+cadena	73.36.2	73.36.4	hotu a matua	-	-	presente
+cadena	66.18.11	66.19.2	a matua kia hotu	-	-	presente
+cadena	66.21.5	66.21.8	a matua kia hotu	-	-	presente
+cadena	66.36.6	66.36.9	a matua kia hotu	-	-	presente
+cadena	66.45.3	66.45.6	a matua kia hotu	-	-	presente
+cadena	70.30.3	70.30.6	a matua kia hotu	-	-	presente
+entrega	59.62.7	59.63.2	taana	matua	8-9	consecutivos
+entrega	65.90.1	65.90.6	matua	hotu	9-10	consecutivos
+entrega	71.98.8	71.99.2	teke	iko	-	fuera_lista
