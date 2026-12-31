@@ -1,0 +1,573 @@
+id	W	pos	z	tipo	ant	sig	voz
+Aa1	13	1	ihe	inicio	-	kuukuu	ihe kuukuu ma te maro
+Aa1	15	2	tuu	verbal	kua	-	kua tuu
+Aa1	26	2	hokohuki	otro	e	-	e hokohuki
+Aa1	34	3	hokohuki	nominal	te	-	ma te hokohuki
+Aa1	54	3	hokohuki	nominal	te	-	ma te hokohuki
+Aa1	58	2	ihe	otro	e	ka	e ihe ka pipiri i te henua
+Aa1	61	2	ua	nominal	te	roa	te ua roa
+Aa1	91	2	ua	nominal	te	roa	te ua roa kua ta i tona e nuku ka ta e rua
+Aa2	5	1	vero	inicio	-	tahi	vero tahi
+Aa2	20	2	hokohuki	nominal	te	ma	te hokohuki ma te vaero
+Aa2	26	3	tuu	nominal	te	o	ko te tuu o te toga
+Aa2	36	1	ihe	inicio	-	hakaua	ihe hakaua
+Aa2	38	1	ihe	inicio	-	hakaua	ihe hakaua
+Aa2	41	2	tuu	verbal	kua	-	kua tuu
+Aa2	50	5	hokohuki	nominal	te	-	kua hua ma te hokohuki
+Aa2	77	2	tuu	verbal	kua	te	kua tuu te rima
+Aa2	79	3	ihe	otro	ai	tagata	tae ai ihe tagata mau i te toki hiti
+Aa2	79	8	toki	nominal	te	hiti	tae ai ihe tagata mau i te toki hiti
+Aa2	85	2	ihe	otro	e	tau	e ihe tau ma to manu
+Aa3	6	3	ihe	nominal	to	-	ma to ihe
+Aa3	7	3	tuu	otro	manu	taga	e manu tuu taga
+Aa3	24	2	tuu	otro	kia	ki	kia tuu ki te manu vero tata
+Aa3	24	6	vero	otro	manu	tata	kia tuu ki te manu vero tata
+Aa3	28	4	tuu	verbal	kua	ki	koia ea kua tuu ki te ohoga
+Aa3	31	5	toki	otro	mau	-	ko te manu mau toki
+Aa3	48	3	ua	nominal	te	roa	ma te ua roa
+Aa3	49	2	tuu	verbal	kua	kua	kua tuu kua moe
+Aa3	59	2	huki	verbal	ka	te	ka huki te manu
+Aa3	60	3	ihe	nominal	to	-	ma to ihe
+Aa3	63	3	hokohuki	nominal	te	-	ma te hokohuki
+Aa3	69	2	huki	nominal	te	hoi	te huki hoi ko te manu
+Aa4	3	3	ihe	nominal	to	-	ma to ihe
+Aa4	64	3	ihe	nominal	te	-	ki te ihe
+Aa4	68	3	ihe	nominal	te	-	ki te ihe
+Aa4	69	3	tuu	otro	pare	ki	e pare tuu ki te ragi
+Aa4	71	3	ihe	nominal	to	-	ki to ihe
+Aa4	77	3	ihe	nominal	to	-	ki to ihe
+Aa4	90	2	ihe	otro	e	-	e ihe
+Aa4	93	3	ihe	nominal	te	-	ko te ihe
+Aa5	10	1	ihe	inicio	-	aki	ihe aki pu
+Aa5	31	3	tuu	otro	tae	-	mai tae tuu
+Aa5	46	2	hokohuki	nominal	te	-	te hokohuki
+Aa5	58	5	ihe	nominal	to	-	e henua ko to ihe
+Aa5	61	3	ihe	nominal	to	-	ki to ihe
+Aa5	67	3	ihe	nominal	to	-	ma to ihe
+Aa5	85	3	tuu	otro	mauga	tara	o mauga tuu tara
+Aa5	93	3	ihe	nominal	tona	-	i tona ihe
+Aa6	6	3	ihe	nominal	te	-	i te ihe
+Aa6	7	3	ua	nominal	to	-	ma to ua
+Aa6	9	3	ua	nominal	to	-	ma to ua
+Aa6	18	2	toki	otro	e	koe	e toki koe
+Aa6	36	3	huki	verbal	kua	te	e kua huki te gutu o te manu
+Aa6	37	3	ihe	nominal	to	-	ma to ihe
+Aa6	47	3	ihe	nominal	to	-	ma to ihe
+Aa6	54	3	toki	nominal	te	-	rere te toki
+Aa6	60	3	ua	nominal	to	-	ki to ua
+Aa6	61	6	ihe	nominal	to	-	ka hua na mo to ihe
+Aa6	62	2	ihe	otro	e	tagata	e ihe tagata kua toki
+Aa6	62	5	toki	verbal	kua	-	e ihe tagata kua toki
+Aa6	64	5	tuu	verbal	kua	i	ko te henua kua tuu i te toga
+Aa6	78	3	ua	nominal	to	-	o to ua
+Aa6	80	3	ua	nominal	to	-	ma to ua
+Aa6	87	1	ihe	inicio	-	hoi	ihe hoi atu
+Aa6	88	3	hokohuki	nominal	te	-	i te hokohuki
+Aa6	89	7	ua	nominal	te	-	ko te tagata mau i te ua
+Aa7	5	1	ihe	inicio	-	tao	ihe tao mau
+Aa7	41	3	tuu	otro	tae	ki	mai tae tuu ki te maka nuku
+Aa7	47	2	ihe	nominal	te	tau	te ihe tau
+Aa7	52	1	ihe	inicio	-	purega	ihe purega
+Aa7	60	3	ihe	nominal	to	-	ma to ihe
+Aa7	64	2	tuu	otro	i	ia	i tuu ia ki te purega haga
+Aa7	73	1	ihe	inicio	-	ihe	ihe ihe tau
+Aa7	73	2	ihe	copia	ihe	tau	ihe ihe tau
+Aa7	85	1	ihe	inicio	-	ihe	ihe ihe tau
+Aa7	85	2	ihe	copia	ihe	tau	ihe ihe tau
+Aa7	92	1	ihe	inicio	-	ihe	ihe ihe tau
+Aa7	92	2	ihe	copia	ihe	tau	ihe ihe tau
+Aa7	98	3	ihe	nominal	to	-	ma to ihe
+Aa7	104	5	huki	verbal	kua	ia	ma te hoko kua huki ia
+Aa7	107	3	ihe	nominal	to	-	eko to ihe
+Aa8	13	2	ua	otro	e	roa	e ua roa
+Aa8	14	3	vero	otro	ika	tai	e ika vero tai
+Aa8	20	3	ua	nominal	te	roa	o te ua roa
+Aa8	27	3	hokohuki	nominal	te	-	ma te hokohuki
+Aa8	28	3	ihe	nominal	to	-	ma to ihe
+Aa8	29	2	tuu	verbal	ka	i	ka tuu i te toga
+Aa8	34	3	vero	nominal	to	hia	i to vero hia
+Aa8	36	3	hokohuki	nominal	te	-	ma te hokohuki
+Aa8	43	3	vero	otro	tau	hia	e tau vero hia
+Aa8	45	3	toki	nominal	te	kua	ki te toki kua rere te toki ki te henua
+Aa8	45	7	toki	nominal	te	ki	ki te toki kua rere te toki ki te henua
+Aa8	76	2	vero	verbal	kua	ia	kua vero ia
+Aa8	78	6	ihe	nominal	to	-	e kua noho ma to ihe
+Aa8	89	3	ua	nominal	to	-	ma to ua
+Aa8	92	4	ua	otro	akau	-	ma te akau ua
+Aa8	94	4	huki	otro	nuku	-	o te nuku huki
+Aa8	104	3	ua	nominal	to	mata	ma to ua mata
+Ab1	5	3	tuu	otro	ata	-	atua ata tuu
+Ab1	7	1	tuu	inicio	-	te	tuu te rei hemoa
+Ab1	20	2	tuu	verbal	ka	i	ka tuu i te ragi
+Ab1	55	1	ihe	inicio	-	hatu	ihe hatu hoi
+Ab1	59	1	ihe	inicio	-	tara	ihe tara tuu
+Ab1	59	3	tuu	otro	tara	-	ihe tara tuu
+Ab1	73	2	huki	otro	e	hoi	e huki hoi
+Ab1	75	1	ihe	inicio	-	heha	ihe heha hia
+Ab1	78	1	huki	inicio	-	-	huki
+Ab2	16	4	vero	otro	tagata	tai	ki te tagata vero tai
+Ab2	22	2	tuu	verbal	ka	ka	ka tuu ka pegapega te maro
+Ab2	36	1	tuu	inicio	-	hia	tuu hia
+Ab2	46	1	ihe	inicio	-	hoi	ihe hoi atu
+Ab2	48	3	ihe	otro	ai	tagata	tae ai ihe tagata tua i te henua
+Ab2	58	3	tuu	otro	kape	ia	e kape tuu ia
+Ab2	59	3	huki	nominal	te	hoi	ma te huki hoi
+Ab2	67	1	vero	inicio	-	-	vero
+Ab2	74	4	huki	otro	tagata	hia	no te tagata huki hia
+Ab2	89	2	tuu	otro	i	ki	i tuu ki te fenua
+Ab3	5	3	hokohuki	nominal	te	-	no te hokohuki
+Ab3	7	4	vero	otro	hoko	-	no te hoko vero
+Ab3	24	2	huki	otro	e	hoi	e huki hoi
+Ab3	26	1	ihe	inicio	-	tarahiva	ihe tarahiva
+Ab3	37	3	vero	otro	tagata	tai	e tagata vero tai
+Ab3	38	2	huki	verbal	kua	i	kua huki i te maro
+Ab3	51	2	ihe	otro	e	hoi	e ihe hoi atu
+Ab4	7	3	hokohuki	nominal	te	-	ma te hokohuki
+Ab4	22	1	vero	inicio	-	-	vero
+Ab4	35	3	toki	nominal	te	-	ko te toki
+Ab4	40	5	ua	otro	tau	i	mai marae hea tau ua i hao ai te maro
+Ab4	48	3	ua	nominal	te	roa	ki te ua roa
+Ab4	61	3	ua	nominal	te	tahi	ma te ua tahi
+Ab4	74	2	vero	otro	e	ki	e vero ki te henua
+Ab4	84	2	ua	nominal	te	roa	te ua roa
+Ab4	93	1	vero	inicio	-	-	vero
+Ab4	95	2	vero	otro	e	-	e vero
+Ab5	2	4	tuu	otro	pare	-	na te pare tuu
+Ab5	3	3	ihe	nominal	te	-	ma te ihe
+Ab5	11	2	ihe	otro	i	manu	i ihe manu ka rere
+Ab5	13	1	ihe	inicio	-	ihe	ihe ihe tau
+Ab5	13	2	ihe	copia	ihe	tau	ihe ihe tau
+Ab5	14	5	ihe	nominal	te	-	ki tona  i te ihe
+Ab5	16	1	ihe	inicio	-	vai	ihe vai tau
+Ab5	21	8	huki	otro	ragi	-	o te vai ako ma te ragi huki
+Ab5	32	1	huki	inicio	-	ki	huki ki te maro
+Ab5	34	1	huki	inicio	-	matagi	huki matagi
+Ab5	40	4	huki	otro	i	ai	i ruga i huki ai
+Ab5	42	6	huki	otro	vai	-	ko te vai e vai huki
+Ab5	48	1	ihe	inicio	-	maro	ihe maro
+Ab5	51	1	vero	inicio	-	huki	vero huki
+Ab5	51	2	huki	otro	vero	-	vero huki
+Ab5	53	2	huki	otro	noho	-	noho huki
+Ab5	56	1	ihe	inicio	-	hoko	ihe hoko
+Ab5	82	1	ihe	inicio	-	hakaua	ihe hakaua
+Ab5	99	3	ua	nominal	te	roa	ma te ua roa
+Ab6	26	5	ua	nominal	te	roa	kua oho ki te ua roa
+Ab6	28	3	ua	nominal	te	-	ma te ua
+Ab6	40	2	tuu	otro	mauga	toga	mauga tuu toga
+Ab6	49	4	ihe	otro	tau	-	i vai tau ihe
+Ab6	71	3	ua	nominal	te	-	ma te ua
+Ab6	88	3	hokohuki	nominal	te	-	ma te hokohuki
+Ab6	92	2	huki	verbal	kua	-	kua huki
+Ab6	96	3	hokohuki	nominal	te	-	ma te hokohuki
+Ab6	109	3	ihe	nominal	te	tau	ma te ihe tau
+Ab7	16	3	vero	otro	io	ia	ku io vero ia
+Ab7	18	3	hokohuki	nominal	te	-	ma te hokohuki
+Ab7	20	3	hokohuki	nominal	te	-	ma te hokohuki
+Ab7	24	1	ua	inicio	-	hakarao	ua hakarao ia
+Ab7	39	3	vero	nominal	te	ia	ma te vero ia
+Ab7	42	2	ihe	nominal	te	tau	te ihe tau
+Ab7	53	2	vero	verbal	kua	ki	kua vero ki te mago
+Ab7	77	3	huki	otro	manu	ki	e manu huki ki te ragi
+Ab7	78	3	ua	nominal	te	roa	ma te ua roa
+Ab8	43	1	huki	inicio	-	hoi	huki hoi
+Ab8	45	1	ihe	inicio	-	tau	ihe tau
+Ab8	49	2	tuu	otro	iheihe	ma	iheihe tuu ma te toga
+Ab8	72	3	ihe	nominal	te	tau	ma te ihe tau
+Ab8	74	1	ihe	inicio	-	ihe	ihe ihe tau
+Ab8	74	2	ihe	copia	ihe	tau	ihe ihe tau
+Ab8	76	1	ihe	inicio	-	ihe	ihe ihe tau
+Ab8	76	2	ihe	copia	ihe	tau	ihe ihe tau
+Ab8	85	1	ihe	inicio	-	ihe	ihe ihe tau
+Ab8	85	2	ihe	copia	ihe	tau	ihe ihe tau
+Ab8	90	1	ihe	inicio	-	ihe	ihe ihe tau
+Ab8	90	2	ihe	copia	ihe	tau	ihe ihe tau
+Ab8	91	3	ua	nominal	te	roa	ma te ua roa
+Ca1	24	2	huki	otro	tagata	-	tagata huki
+Ca2	26	2	huki	verbal	ku	-	ku huki
+Ca3	4	5	toki	nominal	te	-	tagata rere ki te toki
+Ca3	7	1	ihe	inicio	-	tapamea	ihe tapamea
+Ca3	8	4	toki	otro	mau	ki	e tagata mau toki ki te henua
+Ca3	9	2	hokohuki	otro	e	mau	e hokohuki mau ki te matagi
+Ca3	22	4	hokohuki	nominal	te	-	te henua te hokohuki
+Ca3	25	2	tuu	otro	tagata	rima	tagata tuu rima ki ruga
+Ca4	7	2	hokohuki	nominal	te	i	te hokohuki i te moko
+Ca4	12	2	hokohuki	nominal	te	-	te hokohuki
+Ca4	14	2	hokohuki	nominal	te	-	te hokohuki
+Ca4	15	2	tuu	verbal	kua	tona	kua tuu tona mea
+Ca4	25	1	ihe	inicio	-	pepe	ihe pepe rere
+Ca5	2	2	huki	verbal	ka	-	ka huki
+Ca5	8	1	ihe	inicio	-	tamaiti	ihe tamaiti
+Ca5	10	2	hokohuki	nominal	te	erua	te hokohuki erua
+Ca5	16	4	huki	nominal	te	-	kua heu te huki
+Ca5	24	1	tuu	inicio	-	te	tuu te rima i ruga
+Ca6	22	3	tuu	verbal	kua	i	marama kua tuu i te kihikihi
+Ca10	6	1	ihe	inicio	-	nuku	ihe nuku hoi
+Ca10	13	3	tuu	otro	mauga	toga	te mauga tuu toga
+Ca11	17	1	ihe	inicio	-	manu	ihe manu kara etahi
+Ca11	20	2	hokohuki	nominal	te	-	te hokohuki
+Ca11	23	2	hokohuki	nominal	te	-	te hokohuki
+Ca11	26	2	hokohuki	nominal	te	-	te hokohuki
+Ca12	22	5	ua	otro	hakatu	-	te niu ku hakatu ua
+Ca13	11	3	hokohuki	nominal	te	te	ma te hokohuki te tapamea
+Ca13	18	3	huki	otro	tae	hia	mai tae huki hia
+Ca13	23	1	vero	inicio	-	hia	vero hia
+Ca14	8	2	vero	nominal	te	-	te vero
+Ca14	14	2	vero	nominal	te	-	te vero
+Cb1	17	3	huki	verbal	kua	-	koia kua huki
+Cb1	29	3	ua	nominal	te	-	ma te ua
+Cb2	3	3	huki	otro	hono	-	te hono huki
+Cb2	5	2	ua	nominal	te	-	te ua
+Cb2	16	1	ihe	inicio	-	manu	ihe manu ra
+Cb2	25	2	tuu	verbal	ka	te	ka tuu te toga o te manu
+Cb3	4	2	huki	verbal	kua	-	kua huki
+Cb3	28	5	vero	verbal	kua	te	ko te henua kua vero te ahi
+Cb4	7	2	ua	nominal	te	-	te ua
+Cb5	7	1	ihe	inicio	-	toga	ihe toga maa
+Cb5	10	2	hokohuki	nominal	te	-	te hokohuki
+Cb5	14	2	hokohuki	nominal	te	-	te hokohuki
+Cb6	6	1	ihe	inicio	-	tamaiti	ihe tamaiti
+Cb6	8	2	hokohuki	nominal	te	-	te hokohuki
+Cb6	11	2	hokohuki	nominal	te	-	te hokohuki
+Cb6	14	2	hokohuki	nominal	te	-	te hokohuki
+Cb6	18	1	hokohuki	inicio	-	-	hokohuki
+Cb6	20	5	hokohuki	nominal	te	-	te moko e te hokohuki
+Cb6	26	5	hokohuki	nominal	te	-	te moko e te hokohuki
+Cb7	1	2	hokohuki	nominal	te	-	te hokohuki
+Cb7	4	2	hokohuki	nominal	te	-	te hokohuki
+Cb7	8	2	hokohuki	nominal	te	-	te hokohuki
+Cb7	10	2	hokohuki	nominal	te	-	te hokohuki
+Cb7	12	2	hokohuki	nominal	te	-	te hokohuki
+Cb7	17	2	hokohuki	nominal	te	-	te hokohuki
+Cb7	20	2	hokohuki	nominal	te	-	te hokohuki
+Cb7	22	1	vero	inicio	-	hia	vero hia
+Cb7	25	1	hokohuki	inicio	-	-	hokohuki
+Cb8	3	2	hokohuki	nominal	te	-	te hokohuki
+Cb8	5	1	vero	inicio	-	hia	vero hia
+Cb8	8	2	hokohuki	nominal	te	-	te hokohuki
+Cb8	10	2	hokohuki	nominal	te	ma	te hokohuki ma te maro
+Cb8	13	1	hokohuki	inicio	-	-	hokohuki
+Cb8	15	2	hokohuki	nominal	te	-	te hokohuki
+Cb8	22	2	huki	verbal	kua	-	kua huki
+Cb8	29	4	huki	otro	tara	-	ma te tara huki
+Cb9	23	2	huki	verbal	kua	te	kua huki te inoino
+Cb10	18	2	hokohuki	nominal	te	-	te hokohuki
+Cb10	21	2	hokohuki	nominal	te	-	te hokohuki
+Cb10	24	2	hokohuki	nominal	te	-	te hokohuki
+Cb10	26	2	hokohuki	nominal	te	-	te hokohuki
+Cb10	30	2	vero	verbal	kua	-	kua vero
+Cb11	4	2	hokohuki	nominal	te	-	te hokohuki
+Cb12	2	2	ua	nominal	te	-	te ua
+Cb12	12	2	hokohuki	nominal	te	-	te hokohuki
+Cb12	21	2	hokohuki	nominal	te	ki	te hokohuki ki te tapamea
+Cb12	22	2	hokohuki	nominal	te	-	te hokohuki
+Cb12	25	4	vero	nominal	to	-	haga ko to vero
+Cb13	2	2	huki	verbal	kua	-	kua huki
+Cb13	6	2	vero	nominal	te	-	te vero
+Cb13	9	2	vero	verbal	kua	-	kua vero
+Cb13	11	2	vero	nominal	te	-	te vero
+Cb13	14	2	hokohuki	nominal	te	i	te hokohuki i te inoino
+Cb13	19	1	ihe	inicio	-	tara	ihe tara tu
+Cb13	20	2	hokohuki	nominal	te	-	te hokohuki
+Cb13	22	2	hokohuki	nominal	te	hoi	te hokohuki hoi haatu ia
+Cb13	23	2	hokohuki	nominal	te	-	te hokohuki
+Cb13	30	1	hokohuki	inicio	-	ki	hokohuki ki te niu
+Br1	1	2	tuu	verbal	ka	i	ka tuu i te ragi
+Br1	33	2	tuu	verbal	kua	-	kua tuu
+Br1	37	2	vero	verbal	ka	koe	ka vero koe
+Br1	42	2	vero	verbal	ka	ia	ka vero ia
+Br2	26	3	vero	otro	tae	hia	mai tae vero hia
+Br2	32	2	tuu	verbal	kua	i	kua tuu i te hau o te heu
+Br2	43	2	vero	verbal	kua	-	kua vero
+Br2	46	3	toki	nominal	te	-	ki te toki
+Br3	2	5	toki	nominal	te	-	ki uta o te toki
+Br3	4	6	toki	nominal	te	-	mai tae rere ki te toki
+Br3	7	1	tuu	inicio	-	-	tuu
+Br3	8	6	tuu	verbal	kua	ia	ki te toga o kua tuu ia ki tona hukiga
+Br3	11	3	ihe	nominal	to	e	i to ihe e to o tahina
+Br3	23	2	toki	nominal	te	-	te toki
+Br3	31	4	huki	otro	o	-	i haga o huki
+Br3	32	6	ihe	nominal	to	-	kua moe koe i to ihe
+Br4	10	4	huki	otro	manu	ki	e ko manu huki ki to toki
+Br4	10	7	toki	nominal	to	-	e ko manu huki ki to toki
+Br4	15	1	tuu	inicio	-	i	tuu i te kihikihi
+Br4	19	2	huki	verbal	kua	ko	kua huki ko te manu utu huki a ruga o te tagata mai tae rere i te toki
+Br4	19	7	huki	otro	utu	a	kua huki ko te manu utu huki a ruga o te tagata mai tae rere i te toki
+Br4	19	18	toki	nominal	te	-	kua huki ko te manu utu huki a ruga o te tagata mai tae rere i te toki
+Br4	21	3	tuu	verbal	kua	ko	e kua tuu ko te vaero kua oho
+Br4	25	7	huki	otro	gutu	a	ki tona tamaiti e manu gutu huki a ruga
+Br4	26	5	toki	nominal	te	-	kua rere ki te toki
+Br4	29	4	ihe	otro	ai	tagata	e tae ai ihe tagata hakakaikai toki tae ai ihe tagata tua tino e hiti
+Br4	29	7	toki	otro	hakakaikai	tae	e tae ai ihe tagata hakakaikai toki tae ai ihe tagata tua tino e hiti
+Br4	29	10	ihe	otro	ai	tagata	e tae ai ihe tagata hakakaikai toki tae ai ihe tagata tua tino e hiti
+Br4	30	3	ihe	otro	ai	tagata	tae ai ihe tagata hakakaikai toki
+Br4	30	6	toki	otro	hakakaikai	-	tae ai ihe tagata hakakaikai toki
+Br4	33	4	toki	otro	rere	iti	e tagata rere toki iti e tagata mau toki iti
+Br4	33	9	toki	otro	mau	iti	e tagata rere toki iti e tagata mau toki iti
+Br4	34	3	tuu	verbal	kua	-	e kua tuu
+Br4	35	9	toki	nominal	te	tae	ki te henua e tagata rere ki te toki tae ai ihe tagata
+Br4	35	12	ihe	otro	ai	tagata	ki te henua e tagata rere ki te toki tae ai ihe tagata
+Br4	36	2	toki	otro	rere	-	rere toki
+Br4	37	4	ihe	otro	ai	tagata	e tae ai ihe tagata
+Br5	1	2	toki	otro	rere	-	rere toki
+Br5	2	2	huki	verbal	kua	ko	kua huki ko te nuku
+Br5	3	5	toki	nominal	te	-	kua tere ko te toki
+Br5	4	1	toki	inicio	-	te	toki te henua
+Br5	5	4	toki	otro	rere	-	e kua rere toki
+Br5	10	4	toki	nominal	te	i	kua rere te toki i ruga o to manu
+Br5	11	6	toki	nominal	te	i	kua rere koe e te toki i ruga
+Br5	15	9	toki	nominal	te	-	koia kua topo te kovare ka rere te toki
+Br5	17	3	toki	nominal	te	-	rere te toki
+Br5	18	6	toki	nominal	te	kua	rere ki uta eko te toki kua oho ki te ravarava
+Br5	24	1	toki	inicio	-	kia	toki kia atua mago ka tutu te niu
+Br5	25	5	toki	nominal	te	-	mai tae rere te toki
+Br6	1	2	huki	verbal	kua	-	kua huki
+Br6	4	2	huki	verbal	kua	-	kua huki
+Br6	7	3	ihe	nominal	to	-	i to ihe
+Br6	15	3	toki	nominal	to	-	ki to toki
+Br6	16	3	huki	otro	tara	kua	te tara huki kua huki
+Br6	16	5	huki	verbal	kua	-	te tara huki kua huki
+Br6	17	3	toki	nominal	te	-	ki te toki
+Br6	18	3	tuu	verbal	kua	i	e kua tuu i te toga
+Br6	19	7	toki	nominal	te	-	mai tae rere hia ki te toki
+Br6	21	2	toki	nominal	te	-	te toki
+Br6	22	2	ihe	otro	e	-	e ihe
+Br6	23	3	toki	nominal	te	-	ki te toki
+Br6	25	5	toki	nominal	te	-	e kua rere te toki
+Br6	27	6	toki	nominal	te	-	mai tae rere ki te toki
+Br6	29	5	toki	nominal	te	-	mai tae rere te toki
+Br6	31	4	toki	nominal	te	-	kua hoko te toki
+Br6	33	5	toki	nominal	te	-	kua rere ko te toki
+Br6	35	3	toki	nominal	te	-	ko te toki
+Br6	37	5	toki	nominal	te	-	e kua rere te toki
+Br6	40	4	toki	nominal	te	-	kua rere te toki
+Br6	42	8	toki	nominal	te	-	e kura rere te manu ki te toki
+Br6	48	3	hokohuki	nominal	te	kua	ki te hokohuki kua hua ia i raro
+Br6	50	3	hokohuki	nominal	te	-	ki te hokohuki
+Br6	54	3	toki	nominal	to	-	o to toki
+Br6	57	2	tuu	verbal	kua	huki	kua tuu huki ia ki te toga
+Br6	57	3	huki	otro	tuu	ia	kua tuu huki ia ki te toga
+Br7	19	2	tuu	verbal	ka	ra	ka tuu ra
+Br7	31	3	ihe	nominal	to	kua	ma to ihe kua tuu ki te toga
+Br7	31	5	tuu	verbal	kua	ki	ma to ihe kua tuu ki te toga
+Br7	32	3	ihe	nominal	to	kua	ko to ihe kua tuu
+Br7	32	5	tuu	verbal	kua	-	ko to ihe kua tuu
+Br8	4	2	tuu	verbal	kua	ki	kua tuu ki te hau tea
+Br8	6	2	vero	verbal	kua	ko	kua vero ko te tai
+Br8	30	2	tuu	verbal	kua	ki	kua tuu ki te kea
+Br8	37	2	tuu	verbal	kua	ia	kua tuu ia ki te iriga o te rau hei
+Br8	40	7	vero	otro	tagata	i	mai tae atu i te tagata vero i te puoko
+Br8	49	2	vero	verbal	kua	hia	kua vero hia ia mai
+Br9	10	3	tuu	otro	tara	-	e tara tuu
+Br9	41	3	ua	nominal	to	-	o to ua
+Br10	8	3	ihe	nominal	to	-	ki to ihe
+Br10	13	9	ihe	nominal	to	-	ma to koe tagata ora ra ko to ihe
+Br10	19	5	huki	otro	ure	-	i te tagata ure huki
+Br10	32	3	ua	nominal	to	e	i to ua e kua koti ko te henua
+Bv1	18	3	hokohuki	otro	tae	-	mai tae hokohuki
+Bv1	33	3	vero	nominal	to	-	ki to vero
+Bv2	12	2	tuu	verbal	kua	te	kua tuu te moa
+Bv2	15	1	hokohuki	inicio	-	-	hokohuki
+Bv2	17	1	hokohuki	inicio	-	-	hokohuki
+Bv2	19	1	hokohuki	inicio	-	ma	hokohuki ma te henua
+Bv2	37	3	tuu	otro	tae	mai	mai tae tuu mai te tagata hura
+Bv3	2	3	huki	otro	tara	-	ku tara huki
+Bv3	23	3	ua	nominal	te	-	ma te ua
+Bv3	42	2	vero	verbal	kua	hia	kua vero hia raua
+Bv4	1	2	huki	verbal	kua	-	kua huki
+Bv4	17	2	ihe	nominal	to	-	to ihe
+Bv4	20	4	huki	otro	tara	-	ma te tara huki
+Bv4	23	3	hokohuki	nominal	te	-	ma te hokohuki
+Bv5	19	2	vero	verbal	kua	hia	kua vero hia ia
+Bv5	29	2	huki	verbal	kua	ra	kua huki ra te tagata
+Bv5	33	1	ihe	inicio	-	tamaiti	ihe tamaiti
+Bv5	42	4	huki	otro	mea	ka	ki te mea huki ka huki
+Bv5	42	6	huki	verbal	ka	-	ki te mea huki ka huki
+Bv5	46	5	toki	nominal	te	-	mai tae rere te toki
+Bv5	49	2	vero	verbal	kua	te	kua vero te tagata
+Bv6	7	3	huki	verbal	kua	-	koia kua huki
+Bv6	32	1	ihe	inicio	-	vero	ihe vero hia
+Bv6	32	2	vero	otro	ihe	hia	ihe vero hia
+Bv6	36	4	huki	otro	mau	-	e tagata mau huki
+Bv7	5	2	hokohuki	verbal	ku	ia	ku hokohuki ia
+Bv7	14	2	vero	verbal	kua	koia	kua vero koia
+Bv7	19	8	hokohuki	otro	tae	-	ka mau i te maro mai tae hokohuki
+Bv7	29	2	vero	verbal	ku	-	ku vero
+Bv7	36	1	ihe	inicio	-	mama	ihe mama ia
+Bv7	40	3	huki	nominal	to	-	i to huki
+Bv7	47	3	huki	nominal	to	o	i to huki o to maro
+Bv7	49	3	huki	nominal	to	-	ma to huki
+Bv7	51	3	huki	nominal	to	kua	i to huki kua haga
+Bv7	54	2	huki	verbal	kua	koe	kua huki koe
+Bv8	3	3	huki	nominal	to	e	e to huki e
+Bv8	7	3	tuu	otro	tae	mai	mai tae tuu mai ki te pa
+Bv8	15	2	huki	verbal	kua	-	kua huki
+Bv8	26	3	huki	otro	i	-	koia i huki
+Bv8	30	3	ua	otro	hou	-	ku hou ua
+Bv8	55	3	ua	nominal	to	-	ki to ua
+Bv8	57	3	hokohuki	nominal	te	-	i te hokohuki
+Bv8	61	2	tuu	verbal	ka	i	ka tuu i te toga
+Bv9	9	3	huki	nominal	to	-	ki to huki
+Bv9	14	2	huki	verbal	kua	-	kua huki
+Bv9	17	3	hokohuki	nominal	te	-	ma te hokohuki
+Bv9	27	3	hokohuki	nominal	te	-	ma te hokohuki
+Bv9	35	3	huki	nominal	to	-	ki to huki
+Bv9	36	3	huki	nominal	to	ka	ko to huki ka to ihe
+Bv9	36	6	ihe	nominal	to	-	ko to huki ka to ihe
+Bv9	42	5	toki	otro	rere	-	eaha te manu rere toki
+Bv9	45	3	hokohuki	nominal	te	-	ki te hokohuki
+Bv9	62	4	hokohuki	nominal	te	-	mau i te hokohuki
+Bv10	3	6	huki	otro	tara	-	kua moe ma te tara huki
+Bv10	8	6	hokohuki	nominal	te	ku	eko te maitaki ma te hokohuki ku hura hia
+Bv10	17	1	ihe	inicio	-	hokohuki	ihe hokohuki ka rere te manu
+Bv10	17	2	hokohuki	otro	ihe	ka	ihe hokohuki ka rere te manu
+Bv10	19	3	hokohuki	nominal	te	ka	i te hokohuki ka tara ia
+Bv10	20	3	hokohuki	nominal	te	-	ma te hokohuki
+Bv10	26	12	hokohuki	nominal	te	-	ka oho ka rere ki te manu vaero rua ma te hokohuki
+Bv10	31	3	ua	nominal	to	o	ma to ua o te inoino ma te hatu huri
+Bv10	37	4	huki	otro	vage	-	e rei vage huki
+Bv10	38	3	tuu	otro	tagata	ra	e tagata tuu ra i te toga
+Bv10	39	1	ihe	inicio	-	amo	ihe amo hia
+Bv10	40	2	tuu	verbal	ka	i	ka tuu i to rima
+Bv11	1	2	huki	verbal	kua	-	kua huki
+Bv11	5	2	tuu	verbal	kua	ko	kua tuu ko te toga
+Bv11	12	3	ihe	nominal	to	-	ma to ihe
+Bv11	32	4	huki	otro	tara	hia	mai tae tara huki hia erua
+Bv11	46	3	hokohuki	nominal	te	-	ma te hokohuki
+Bv11	47	3	ua	nominal	te	-	ma te ua
+Bv11	49	3	hokohuki	nominal	te	ma	ma te hokohuki ma te ua
+Bv11	49	6	ua	nominal	te	-	ma te hokohuki ma te ua
+Bv11	50	1	ihe	inicio	-	haki	ihe haki tua pu
+Bv11	53	1	vero	inicio	-	-	vero
+Bv12	1	2	vero	verbal	kua	-	kua vero
+Bv12	10	3	ihe	nominal	to	-	ma to ihe
+Bv12	18	3	ihe	nominal	to	-	ki to ihe
+Bv12	33	2	hokohuki	otro	erua	mau	erua hokohuki mau a ana
+Er1	3	3	toki	nominal	te	rere	rere te toki rere ki uta
+Er1	5	3	toki	nominal	te	-	rere te toki
+Er1	7	3	toki	nominal	te	-	eko te toki
+Er1	13	2	huki	verbal	ka	koe	ka huki koe
+Er1	14	3	huki	otro	tae	hia	mai tae huki hia
+Er1	15	4	vero	otro	tagata	ki	ko te tagata vero ki tai
+Er1	18	4	toki	nominal	te	-	kua rere te toki
+Er1	25	2	huki	verbal	kua	-	kua huki
+Er1	27	2	huki	verbal	kua	-	kua huki
+Er1	28	4	huki	verbal	ku	hia	ku rei ku huki hia mai
+Er1	30	4	toki	nominal	te	-	kua rere te toki
+Er1	36	3	huki	otro	tae	hia	mai tae huki hia
+Er1	38	2	huki	verbal	kua	-	kua huki
+Er2	2	4	toki	nominal	te	-	e rere te toki
+Er2	4	3	toki	nominal	te	rere	rere te toki rere ki te vao
+Er2	5	2	hokohuki	otro	e	rere	e hokohuki rere te toki
+Er2	5	5	toki	nominal	te	-	e hokohuki rere te toki
+Er2	7	3	toki	nominal	te	-	rere te toki
+Er2	13	1	ihe	inicio	-	hokohuki	ihe hokohuki
+Er2	13	2	hokohuki	otro	ihe	-	ihe hokohuki
+Er2	18	2	toki	otro	rere	-	rere toki
+Er2	20	4	toki	otro	hakakaikai	-	e tagata hakakaikai toki
+Er2	22	3	toki	nominal	te	-	ko te toki
+Er2	24	4	toki	nominal	te	-	e rere te toki
+Er2	31	3	hokohuki	nominal	te	-	ma te hokohuki
+Er2	34	7	toki	nominal	te	-	e tagata tu ara i te toki
+Er2	36	5	toki	otro	e	erua	e tagata mau e toki erua e
+Er2	37	4	toki	nominal	te	-	ka rere te toki
+Er2	39	3	toki	nominal	te	-	rere te toki
+Er2	41	3	toki	nominal	te	rere	rere te toki rere ki te henua e tagata tagi karaga era e
+Er2	46	2	hokohuki	nominal	te	-	te hokohuki
+Er3	1	4	toki	nominal	te	-	e rere te toki
+Er3	4	1	toki	inicio	-	-	toki
+Er3	7	2	toki	nominal	te	-	te toki
+Er3	9	2	toki	nominal	te	-	te toki
+Er3	10	1	toki	inicio	-	hakakaikai	toki hakakaikai
+Er3	15	2	hokohuki	nominal	te	-	te hokohuki
+Er3	17	2	hokohuki	nominal	te	-	te hokohuki
+Er3	19	3	toki	otro	mau	-	tagata mau toki
+Er3	21	1	toki	inicio	-	-	toki
+Er3	23	1	toki	inicio	-	-	toki
+Er3	25	1	hokohuki	inicio	-	-	hokohuki
+Er3	27	3	toki	otro	rere	-	tagata rere toki
+Er3	29	1	toki	inicio	-	-	toki
+Er3	31	1	toki	inicio	-	i	toki i te henua ku tutu raua
+Er3	36	1	hokohuki	inicio	-	-	hokohuki
+Er3	38	1	hokohuki	inicio	-	-	hokohuki
+Er3	41	4	toki	nominal	te	-	tagata rere te toki
+Er3	43	2	toki	nominal	te	-	te toki
+Er3	45	1	toki	inicio	-	-	toki
+Er4	7	2	hokohuki	nominal	te	-	te hokohuki
+Er4	9	1	hokohuki	inicio	-	-	hokohuki
+Er4	17	2	ua	nominal	te	-	te ua
+Er4	28	2	ua	nominal	te	-	te ua
+Er4	29	2	hokohuki	nominal	te	-	te hokohuki
+Er4	31	1	hokohuki	inicio	-	-	hokohuki
+Er4	37	1	hokohuki	inicio	-	-	hokohuki
+Er5	28	2	hokohuki	nominal	te	-	te hokohuki
+Er5	33	2	hokohuki	nominal	te	-	te hokohuki
+Er5	35	1	huki	inicio	-	-	huki
+Er5	50	1	hokohuki	inicio	-	-	hokohuki
+Er6	1	5	hokohuki	verbal	kua	mai	kua oho mai kua hokohuki mai
+Er6	7	2	tuu	verbal	kua	ko	kua tuu ko raua
+Er6	22	1	hokohuki	inicio	-	-	hokohuki
+Er6	42	1	hokohuki	inicio	-	-	hokohuki
+Er6	44	1	hokohuki	inicio	-	-	hokohuki
+Er7	1	2	hokohuki	nominal	te	-	te hokohuki
+Er7	2	2	ua	nominal	te	-	te ua
+Er7	3	2	huki	verbal	ka	raua	ka huki raua
+Er7	4	2	huki	verbal	ka	ia	ka huki ia
+Er7	25	2	tuu	verbal	kua	-	kua tuu
+Er7	36	1	hokohuki	inicio	-	-	hokohuki
+Er7	38	2	hokohuki	nominal	te	-	te hokohuki
+Er7	40	2	hokohuki	nominal	te	-	te hokohuki
+Er8	9	2	tuu	verbal	kua	te	kua tuu te hokohuki
+Er8	9	4	hokohuki	nominal	te	-	kua tuu te hokohuki
+Er8	11	2	hokohuki	nominal	te	-	te hokohuki
+Er8	19	2	hokohuki	nominal	te	-	te hokohuki
+Er8	21	2	hokohuki	nominal	te	-	te hokohuki
+Er8	30	2	hokohuki	nominal	te	-	te hokohuki
+Er8	32	2	hokohuki	nominal	te	-	te hokohuki
+Er8	40	2	hokohuki	nominal	te	-	te hokohuki
+Er8	42	2	hokohuki	nominal	te	-	te hokohuki
+Er9	13	1	tuu	inicio	-	no	tuu no te moko
+Er9	22	1	hokohuki	inicio	-	-	hokohuki
+Er9	24	1	hokohuki	inicio	-	-	hokohuki
+Er9	30	1	hokohuki	inicio	-	-	hokohuki
+Ev1	15	1	hokohuki	inicio	-	-	hokohuki
+Ev1	25	2	toki	nominal	te	-	te toki
+Ev1	27	1	toki	inicio	-	-	toki
+Ev2	8	2	tuu	verbal	kua	-	kua tuu
+Ev2	13	1	hokohuki	inicio	-	-	hokohuki
+Ev2	15	1	hokohuki	inicio	-	-	hokohuki
+Ev2	41	1	ihe	inicio	-	tara	ihe tara huki
+Ev2	41	3	huki	otro	tara	-	ihe tara huki
+Ev2	43	2	huki	nominal	te	-	te huki
+Ev3	15	4	ihe	nominal	to	-	ka pipiri to ihe
+Ev3	24	2	huki	otro	e	-	e huki
+Ev3	46	1	ihe	inicio	-	vage	ihe vage rei
+Ev4	5	2	ua	otro	e	-	e ua
+Ev4	8	2	hokohuki	verbal	ka	-	ka hokohuki
+Ev4	51	2	vero	nominal	te	-	te vero
+Ev5	17	1	ihe	inicio	-	romi	ihe romi hia
+Ev5	25	2	ua	nominal	te	-	te ua
+Ev6	5	1	ua	inicio	-	-	ua
+Ev6	7	2	huki	verbal	kua	-	kua huki
+Ev6	10	2	huki	verbal	kua	-	kua huki
+Ev6	11	2	ihe	otro	e	hio	e ihe hio rua te hokohuki
+Ev6	11	6	hokohuki	nominal	te	-	e ihe hio rua te hokohuki
+Ev6	12	1	ihe	inicio	-	hoko	ihe hoko
+Ev6	14	6	huki	nominal	te	-	te hoi hatu ma te huki
+Ev6	27	2	ihe	nominal	te	-	te ihe
+Ev6	35	2	ihe	nominal	to	-	to ihe
+Ev6	41	1	ihe	inicio	-	rei	ihe rei
+Ev6	44	2	ihe	nominal	to	-	to ihe
+Ev7	2	2	hokohuki	nominal	te	-	te hokohuki
+Ev7	4	3	hokohuki	nominal	te	-	ma te hokohuki
+Ev7	13	2	hokohuki	nominal	te	-	te hokohuki
+Ev8	5	1	ihe	inicio	-	mama	ihe mama ia
+Ev8	7	3	ua	otro	hou	-	te hou ua
+Ev8	8	1	ihe	inicio	-	rima	ihe rima
+Ev8	11	1	hokohuki	inicio	-	-	hokohuki
+Ev8	23	1	ihe	inicio	-	tapamea	ihe tapamea
+Ev8	26	4	ua	otro	hakatu	-	te rima hakatu ua
+Ev8	32	1	hokohuki	inicio	-	erua	hokohuki erua
+Ev8	33	1	huki	inicio	-	ma	huki ma te papamea
+Ev8	34	2	ua	otro	e	-	e ua
+Ev8	39	3	ua	otro	tu	-	ku tu ua
+Ev8	41	4	ua	otro	tu	-	te rima tu ua
