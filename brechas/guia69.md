@@ -81,3 +81,4 @@
 
 - [B833 · Separar 062 de 003 y contrastar los verbos de atar y llevar](plan062.md) — Se distinguen los catálogos y se reservan Bv12 como origen y los demás pasajes como contraste. Se incluye la hipótesis alternativa de 059.
 - [B834 · Distinguir la mano de 202 de la de 405 en Bv12](pares062.md) — RRC registra 13 grupos con 62.3. Las seis réplicas exactas de las figuras fuera de B carecen de recitado en M22. Para Barthel 405 tiene mano 010.
+- [B835 · Comparar 059, 062 y 010 con hahau y mau fuera de Bv12](voz062.md) — En RRC, 059 está en cuatro de las cinco líneas con 81, y 062 en una. La excepción de 059 es Ab3, la única que añade maro al verbo.
