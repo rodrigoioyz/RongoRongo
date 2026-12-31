@@ -69,3 +69,4 @@
 - [B823 · Distinguir un 003 separado de una omisión en H, P y Q](separacion3.md) — La posición se conserva en 33 componentes seguidos. P y Q cambian la agrupación en dos puntos de los mismos 38 componentes.
 - [B824 · Separar cambios de figura, desplazamientos y ausencias de 003](cambios3.md) — En RRC hay cuatro aparentes pérdidas tras tres grupos idénticos. En las cuatro, 003 abre el grupo siguiente. El contraste de G y E ante tres grupos comunes sí persiste.
 - [B825 · Medir la repetición de 003 manteniendo fijas la línea y la base](serie3.md) — En RRC hay 43 pares con doble terminación frente a 27,12 esperados. Sin A, C y H/P/Q quedan 11 frente a 8,31. Los dos finales buscados están aislados.
+- [B826 · Situar 003 en Bv3 sin usar maro como extremo](reparto3.md) — Una de siete distribuciones da a 003 su propio segmento con maro. Es la única que coloca 405 frente a manu y requiere reunir 405 con 071.
