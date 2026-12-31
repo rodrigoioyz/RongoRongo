@@ -98,6 +98,7 @@
 - [B747 · El arco de 19–20 y los controles 8–18 y 13–21](brechas/paresAH.md) · [Parejas](brechas/paresAH.tsv) · [Control E](brechas/vocabularioE.tsv) · [Programa](brechas/paresAH.cjs)
 - [B748 · El orden de dos fórmulas de A131 frente a la glosa 20](brechas/bloquesA.md) · [Resultados](brechas/bloquesA.tsv) · [Programa](brechas/bloquesA.cjs)
 - [B749 · Dos ediciones del pasaje agrícola y el inventario de plátanos](brechas/edicionesA131.md)
+- [B750 · El matador, la víctima y la separación de H10–11](brechas/limiteH11.md)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

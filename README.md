@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B750 · Una expresión de cinco palabras en H11](brechas/limiteH11.md)**
+
+El ejemplo de Englert citado por Barthel explica H11 como una referencia al matador de una víctima. La fórmula de canto al final de H10 refuerza el límite. La variante A11 conserva cuatro de las cinco palabras en posición.
+
 **[B749 · Dos ediciones de las frases agrícolas de Atan](brechas/edicionesA131.md)**
 
 El escaneo de la edición de Fiódorova de 1972 conserva ambas grafías *kuni* y el mismo orden de las dos frases. La lista contigua comienza por *korotea*, término de la glosa 19. Falta el facsímil de la figura 131.
