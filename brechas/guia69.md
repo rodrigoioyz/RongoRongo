@@ -41,3 +41,7 @@
 - [B801 · Contrastar en R las continuaciones de la figura humana y del ave](comparar74.md) — Entre familias, solo dos compuestos con 074 repiten un sucesor diferente del centro. R comparte 004 con A y 050 con B. En N se encadenan las dos formas de la mano en alto.
 - [B802 · Recorrer el catálogo RRC desde los 130 finales 74](revision74.md) — Entre 126 vecinos etiquetados hay cuatro 4 y dos 50 aislados. El cuarto 4 sigue a 74.74 en S con confianza 1 en el centro. RRC clasifica de dos maneras las figuras anteriores a 50.
 - [B803 · Separar el gesto, el vecino y la lectura en rapanui](balance74.md) — Balance de B790–B802 y predicción para un nuevo 606.74f. Se han verificado 36 tablas. No se identifica un cambio regular de nombre a verbo.
+
+## El signo que sigue al compuesto con 074
+
+- [B804 · Separar el efecto de la figura del efecto de 074](plan450.md) — Se reservan los hallazgos ya conocidos y se fijan comparaciones sin 074, con el centro oculto y con dos cambios simultáneos.
