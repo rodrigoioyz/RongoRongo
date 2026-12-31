@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B760.** [Barthel, pp. 288–289, en especial la nota 9 de p. 289](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=31) y [dibujos de los lugares de I 11](../brechas/dibujos205H11.tsv).
 - **B759.** [Mateo Veriveri en Englert, 1939, relato 46, oraciones 16 y 18](https://rapanui.polycorpora.org/costumbres46), [Barthel, pp. 286–287](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=28) y [correspondencia de las dos series](../brechas/dibujosSerieH11.tsv).
 - **B758.** [Barthel, p. 163](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=173) sobre el elemento que ocupa el lugar de la cabeza, [índice 598](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=151) y [dibujos del contraste](../brechas/dibujos009H11.tsv).
 - **B757.** [Barthel, pp. 63–64](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=73), [transcripción de las tablillas](https://github.com/jgregoriods/rongopy/blob/f7f6e80de273d756f68215b351c05df986e1fa70/ga_lstm/tablets/tablets.json) y [correspondencia con los dibujos de H, P y Q](../brechas/dibujosHPQH11.tsv).

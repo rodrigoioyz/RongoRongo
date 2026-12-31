@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B760 · Dos pasajes de I 11 con 205 seguido del pez](brechas/entorno205H11.md)** · [Censo](brechas/entorno205H11.tsv) · [Balance de H11](brechas/serieH11.md)
+
+Solo uno termina en 066.009x. El otro termina en 670. Los demás componentes también cambian, por lo que la comparación no permite identificar a un matador ni a una víctima.
+
 **[B759 · H11 y la relación entre matador y víctima](brechas/serieH11.md)** · [Modelo en I 13:2](brechas/localizarH11.md) · [Calco de la figura](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/I/Ia13-002.png)
 
 La glosa admite esa relación. Los otros lugares de la madera no la confirman. En Tahua y en un pasaje de H, P y Q alternan 009 y 006 con la misma base. I 11, con 009x, sigue otro patrón.
