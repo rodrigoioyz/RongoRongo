@@ -86,3 +86,11 @@
 - [B837 · Delimitar hua y maro entre ika y vae en Mamari](hua062.md) — Las únicas dos transiciones orales hua a maro de M22 están en Aa7 y Cb12. En RRC hay cuatro 62–3 sin esa transición y en Cb13 hay 062 sin hua.
 - [B838 · Situar las expresiones de atar sin puntuar el centro](extremos062.md) — Br2 W35 y Bv10 W22 favorecen 059 por los vecinos. Ninguna solución con 81 cae en 062. Seis de ocho segmentos quedan sin posición.
 - [B839 · Enumerar cortes de Bv12 y excluir el puño inicial de Ab3 W10](tramosHau.md) — Cuatro repartos de RRC respetan las dos figuras. Todos conservan 003 en W30 y W32. En Ab3, 062 queda en W1 en los 21 repartos del inicio.
+- [B840 · Separar los verbos junto a maro y la alternancia te/to](verbosMaro.md) — Los índices 64 y 801 reúnen 15 segmentos con maro. Dos testimonios externos respaldan la construcción verbal de W32.
+- [B841 · Sustituir solo 062 y controlar el entorno](cambiar062.md) — Ninguno de los 393 pares con 003 conserva los dos grupos vecinos. En Gr2 la mano sigue visible cuando falta el número 062.
+- [B842 · Tres variantes de la persona en Aruku Kurenga](personasMaro.md) — Se comparan Br2, Bv8 y Bv12 con y sin cruces de grupo y se conserva la duda sobre Cb4.
+- [B843 · Dos pasajes de Tahua delimitados por estrella, ave y luna](estrellasMaro.md) — Las cuatro posiciones breves contienen maro. La ampliación hasta rei revela los límites del reparto.
+- [B844 · El entorno de maro a ambos lados de 040](lunasMaro.md) — En RRC hay cinco casos próximos entre siete lunas con tira posterior. Los cinco tienen también tira anterior.
+- [B845 · La posición de kihikihi al mover 003 en Mamari](tirasLuna.md) — Cb10 y Cb12 presentan dos órdenes distintos. El control incluye 030 y los 33 segmentos con kihikihi.
+- [B846 · Invertir el interior de los grupos en Keiti](ordenKeiti.md) — Con la inversión completa se recuperan Ev1 W13 y Ev2 W36, pero disminuye la cobertura en los demás segmentos.
+- [B847 · Balance sobre el puño y el verbo de atar](valor062.md) — La expresión de Metoro es plausible. El gesto 062 no tiene un valor verbal demostrado. El contraste más específico de 059 es con hahau hia.
