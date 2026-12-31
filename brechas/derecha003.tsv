@@ -1,0 +1,13 @@
+c	tipo	x	total	casos	refs
+RRC	estricto	4	185	0	-
+RRC	estricto	50	66	2	Bb3-005,Rv5-019
+RRC	variante	4	185	1	Ar1-011
+RRC	variante	50	66	2	Bb3-005,Rv5-019
+RRC	final	4	185	4	Ar1-011,Av3-003,Hr3-028,Qr3-016
+RRC	final	50	66	5	Bb3-005,Hv11-054,Hv7-019,Pv8-055,Rv5-019
+T	dos componentes	4	153	0	-
+T	dos componentes	50	65	2	Bv3#5,Hv7#19
+D1	dos componentes	4	153	0	-
+D1	dos componentes	50	65	2	Hv7#19,Bv3#5
+D2	dos componentes	4	166	0	-
+D2	dos componentes	50	63	3	Bb3#5,Hb7#19,Pb8#55

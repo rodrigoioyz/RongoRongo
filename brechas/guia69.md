@@ -50,3 +50,4 @@
 - [B807 · Revisar la duda de Aa8 y los dos cambios de catálogo](revisar450.md) — Barthel imprime 50? en Aa8 y RRC clasifica el supuesto 004 de Sb6 como 22. Al partir de RRC surge el par 760 y 2b en C y E.
 - [B808 · El contorno de 760 en C, E y P](cortes760.md) — El impreso distingue V760 en E. P comparte cuatro componentes con E al separar las uniones.
 - [B809 · Precedentes a ambos lados y control por línea](precedentes450.md) — Al ocultar las cuatro respuestas queda un tercer signo en N. La ventaja de contar la línea depende de incluir las variantes.
+- [B810 · El elemento 003 al otro lado de 050](derecha003.md) — Los dos lugares de B y R son los únicos entre 66 con X.3 en RRC. T deja R en duda e incorpora H si se permiten variantes.
