@@ -1,0 +1,111 @@
+c	id	x	modo	G	raw	n	W	menos2	menos1	centro	mas1	mas2
+D2	Aa3	605	libres	57	605	1	62	ma to ihe	ko te nuku hoi	ka hahaa	ma te hokohuki	e kua rere ko te mau
+D2	Aa3	605	libres	59	605	1	64	ka hahaa	ma te hokohuki	e kua rere ko te mau	ki mua kia ia	ko te manu kua rere
+D2	Aa3	605	libres	61/62	605 605	2	67	ki mua kia ia	ko te manu kua rere	hakaganagana	e ka rere te manu	te huki hoi ko te manu
+D2	Aa5	745	libres	26	745	1	29	kua rere ko te manu	e te tagata vae ihi	e kua tupu te pua	i te henua	mai tae tuu
+D2	Aa5	745	libres	45	745	1	51	i te henua	ka hahaa	ko te tagata ka kai tona mea	ma te nuku rua	mai hiti rua a neva
+D2	Aa5	745	libres	1/2	745 745	2	2		erua agaagata	i te henua	i te hau tea	kua hura te tagata
+D2	Aa6	420	libres	50	420	1	52	kua hakanaganagana gagata	e kua rere te manu	mai tae tuki te tagata mau	i te toga	rere te toki
+D2	Aa6	420	libres	5/6	420 420	2	6	kua mau i tona hau tea	eaha te manu pao	i te ihe	ma to ua	kua rere te moa erua
+D2	Aa6	70	libres	68	70	1	70	ko te tagata kua ui	ki te vaha kai	i to moa	ko te vai hopu o te moa	e he goe kua moe
+D2	Aa6	70	libres	78/79	70 70	2	81	ko te kai hagai o te ariki	ma to ua	mai tae tagi te vai	tagi hoti mai ai i te vai	ma iko
+D2	Aa7	2	libres	24	2	1	30	e tagata nuku tui	i te maro	ko te tagata	tui i te ika	i te maitaki
+D2	Aa7	2	libres	10/11	2 2	2	13	mau i te heheu ana	o te maitaki	o te maharoga	kua noho ia	kua rere ki to manu
+D2	Aa7	2	libres	17/18	2 2	2	22	ma te tagata vae ihi	kua tui i tana ika	i te maitaki	i te maharoga	ka pipiri te hetu
+D2	Aa7	2	libres	35/36	2 2	2	44	kua oho te tagata	tui ika	te maitaki	te maharoga	ka pipiri te hetu
+D2	Aa7	2	libres	47/48	2 2	2	59	i te maitaki	i te maharoga	ka pipiri te hetu	ma to ihe	ko te ariki moa
+D2	Aa7	20	libres	8	20	1	10	moa kai hia ki te tagata	ki te maitaki oona	tagata	mau i te heheu ana	o te maitaki
+D2	Aa7	20	libres	25	20	1	31	i te maro	ko te tagata	tui i te ika	i te maitaki	i te maharoga
+D2	Aa7	20	libres	57/58	20 20	2	71	kua oho te vae o te tagata	tui ika	e maitaki	e pipiri te hetu	ihe ihe tau
+D2	Aa7	20	dentro	8	20	1	10	moa kai hia ki te tagata	ki te maitaki oona	tagata	mau i te heheu ana	o te maitaki
+D2	Aa7	20	dentro	25	20	1	31	i te maro	ko te tagata	tui i te ika	i te maitaki	i te maharoga
+D2	Aa7	20	dentro	69	20.20	2	86	pipiri te hetu	ihe ihe tau	e nuku	ma pure	i te henua
+D2	Aa7	20	dentro	77	20.20	2	96	maitaki	to heu kua iri te rima	ko te henua	kua oho te rima	ma to ihe
+D2	Aa8	22	libres	43	22	1	53	ki tona tamaiti	kua oho ia ki tona henua	o te tapamea	i to vai	kua hua ia
+D2	Aa8	22	libres	28/29	22 22	2	35	kua viri	i to vero hia	e tapamea	ma te hokohuki	ku puhi i te ahi i te toga nui
+D2	Ab1	741	libres	59	741	1	59	te ika	mo hagai te ariki	ihe tara tuu	e haha kai	i haha kai nuku nui
+D2	Ab1	741	libres	74	741	1	74	mo te ariki	e huki hoi	no te moa	ihe heha hia	ki te nuku
+D2	Ab1	741	libres	47/48	741 741	2	48	mo te ariki	e haha ia	e haha kai ia	e haha ia	e hiki hakauru
+D2	Ab3	22	libres	77	22	1	100	ka  i te tao	ki te vai	rere o te manu	ki te ragi	e henua ui ki te vai
+D2	Ab3	22	libres	66/67	22 22	2	86	e te mauga hakavari	o te kanarega	ma te kai	kana mea	te rei
+D2	Ab3	4	dentro	3	4	1	4	i haga te maro	o te moa tea	i haga te maro	no te hokohuki	ki te manu
+D2	Ab3	4	dentro	68	4.4	2	88	ma te kai	kana mea	te rei	ma te tarahoi	te tagata haga
+D2	Ab5	2	libres	7	2	1	9	ma te rei ia	ta ku maitaki	ta ku maharoga	ma te ganagana	i ihe manu ka rere
+D2	Ab5	2	libres	9	2	1	11	ta ku maharoga	ma te ganagana	i ihe manu ka rere	ki tona maro	ihe ihe tau
+D2	Ab5	2	libres	37	2	1	46	ko te tagata ariga moe ki raro	mau i te maro	o te ariki	ko te manu tiaki i te ariki	ihe maro
+D2	Ab5	2	libres	39	2	1	49	ko te manu tiaki i te ariki	ihe maro	mau rei	ma te manu	vero huki
+D2	Ab5	2	libres	41	2	1	51	mau rei	ma te manu	vero huki	ki te tagata	noho huki
+D2	Ab5	2	libres	48	2	1	60	ma te henua	ma te matariki	ma te tagata noho i ruga	tiaki i te hetuu	ko te tagata
+D2	Ab5	2	libres	50	2	1	62	ma te tagata noho i ruga	tiaki i te hetuu	ko te tagata	mau i tana ika	ko te tagata
+D2	Ab5	2	libres	52	2	1	65	mau i tana ika	ko te tagata	ka hoko	te maro	ma te inoino
+D2	Ab5	2	libres	55	2	1	68	te maro	ma te inoino	ka hoko te taoraha	ma te matariki	ka noho ariki matua
+D2	Ab5	2	libres	58	2	1	72	ka noho ariki matua	i te matariki	ka noho te ariki	i tana moa	ma te inoino
+D2	Ab5	2	libres	81	2	1	101	ma te ua roa	ki te ragi	ma te maitaki		
+D2	Ab5	2	libres	67/68	2 2	2	84	ihe hakaua	koia	ko te tupu haki	ma te hahe ia	ma te matariki
+D2	Ca5	22	libres	17	22	1	16	kua haga te mea ke	manu puoko i tona ahi	kua heu te huki	hakahagana te honu	tagata moe hakarava hia
+D2	Ca5	22	libres	10/11	22 22	2	10	ihe tamaiti	erua mago	te hokohuki erua	te marama	te maitaki
+D2	Ca6	5	libres	4	5	1	3	erua hau tea	i te henua i te rima	kua hau te hau o to hau tea	kua hipu koia etoru hipu	te henua ma te rima
+D2	Ca6	5	libres	1/2	5 5	2	1			erua hau tea	i te henua i te rima	kua hau te hau o to hau tea
+D2	Ca7	40	libres	12	40	1	11	kua hua	ki te marama	ku hahau hia	te marama noho i te nohoga	tagata
+D2	Ca7	40	libres	15	40	1	13	ku hahau hia	te marama noho i te nohoga	tagata	marama	tagata
+D2	Ca7	40	libres	23	40	1	20	rave i te ika	te kava	erua marama	e marama noho i tona nohoga	te hare pure e tagata noho ki roto
+D2	Ca7	40	libres	32/33	40 40	2	29	te ahi i te rima aueue	te ika	erua marama		
+D2	Ca9	2	libres	24	2	1	23	ka iri ka hua i te inoino	te hau tea	te inoino	kua iri kua puo	te inoino
+D2	Ca9	2	libres	26	2	1	25	te inoino	kua iri kua puo	te inoino	etoru gagata hakaariki kia raua	
+D2	Ca9	2	libres	18/19	2 2	2	18	koia ku honui	erua maitaki	ko koe ra	ka mau	i te inoino
+D2	Ca10	2	libres	28	2	1	30	manu kara etahi	te mauga pu hia	te inoino	te tagata	
+D2	Ca10	2	libres	1/2	2 2	2	2		erua inoino	kua hua te vai	te kiore	te inoino
+D2	Ca10	2	libres	20/21	2 2	2	22	te marama	te kava	manu rere	te inoino erua	tupu te raau i vai oka hia
+D2	Ca11	2	libres	14	2	1	12	etoru inoino	hakahagana hia to rima	te inoino	tupu toona rakau i te vai	te moko
+D2	Ca11	2	libres	21	2	1	19	ihe manu kara etahi	te mauga e hiku hia	te inoino	te hokohuki	te moko
+D2	Ca11	2	libres	32	2	1	28	te hokohuki	kua haga te mata o te moko	te inoino	te rakau i to vai	
+D2	Ca11	2	libres	1/2	2 2	2	1			e inoino	te inoino	kua haga
+D2	Ca11	2	libres	24/25	2 2	2	22	te hokohuki	te moko	te inoino erua	te hokohuki	te moko
+D2	Cb1	95	dentro	24	95	1	25	manu moe ra	ki to mata	e nuku mata	hoea	ko te rima
+D2	Cb1	95	dentro	17	95.95	2	18	eaha te nuku erua	koia kua huki	e niu tu	ki te ariki	e ka hua ra tona rima
+D2	Cb9	95	dentro	29	95	1	31	ki te manu	e manu piri rua	o te nuku	erua nuku	tagata oho maitaki
+D2	Cb9	95	dentro	30	95.95	2	32	e manu piri rua	o te nuku	erua nuku	tagata oho maitaki	
+D2	Cb11	1	libres	18	1	1	19	moko moe	tagata ka tomo i roto	i tona mea	tona mea	kua kake te tagata
+D2	Cb11	1	libres	21	1	1	22	tona mea	kua kake te tagata	ki tona rona	e ika	tagata
+D2	Cb11	1	libres	7/8	1 1	2	8	te henua	te inoino	te henua	te henua	tagata hua hakahitihiti
+D2	Bv2	40	libres	9	40	1	11	eaha te marama	kua moe te goe ra	ki te ika hiku raverave	kua tuu te moa	i to ika
+D2	Bv2	40	libres	33	40	1	40	vaero rua	i haga	te hihoga	ika	i hoki ki te tagata
+D2	Bv2	40	libres	6/7	40 40	2	8	ki te marama etahi rua kokore	ku ihi a mai	ki te marama	eaha te marama	kua moe te goe ra
+D2	Bv6	1	libres	11	1	1	13	koia i te matagi	ki te henua	ku haga ia ko to nuku	e nuku haga e	kua motu te pito o te fenua
+D2	Bv6	1	libres	1/2	1 1	2	2		ki te henua	ko te henua	kua tu ko te hei	tona maitaki
+D2	Er1	40	libres	18	40	1	21	ki te marama	koia ra	kua oho ki toona o te marama	e agaagata era e	ka oho koe
+D2	Er1	40	libres	28/29	40 40	2	34	ko te vere a tai kua vere	ko te marama	kua oho i mua kia ia	i te vai	mai tae huki hia
+D2	Er2	40	libres	10	40	1	11	koia ra	kua oho ki te marama	e tagata oho era	ki roto o to vai e	ihe hokohuki
+D2	Er2	40	libres	21	40	1	24	ko te toki	kua ko ki te vai	e rere te toki	e rere ki te hatu huri	ko te marama ku tikea
+D2	Er2	40	libres	23	40	1	26	e rere te toki	e rere ki te hatu huri	ko te marama ku tikea	e tagata oho era	ki te marama e
+D2	Er2	40	libres	37/38	40 40	2	42	rere ki te verega	rere te toki rere ki te henua e tagata tagi karaga era e	kua tagi te karaga ki te marama	e tagata	oho ki to vai
+D2	Er3	63	libres	16	63	1	19	te hokohuki	kiore kikiu	tagata mau toki	ko te vae	toki
+D2	Er3	63	libres	18	63	1	22	ko te vae	toki	henua	toki	kiore
+D2	Er3	63	libres	23	63	1	28	kiore tupu	tagata rere toki	manu puo pouo	toki	mauga
+D2	Er3	63	libres	25	63	1	30	manu puo pouo	toki	mauga	toki i te henua ku tutu raua	marama
+D2	Er3	63	libres	35	63	1	42	kiore kikiu	tagata rere te toki	kua tua ko te tino	te toki	marama
+D2	Er3	63	libres	37	63	1	45	te toki	marama	toki		
+D2	Er3	63	libres	7/8	63 63	2	9	te toki	te kihikihi	te toki	toki hakakaikai	te marama
+D2	Er3	41	libres	9	41	1	11	te toki	toki hakakaikai	te marama	te marama	kua oho
+D2	Er3	41	libres	36	41	1	44	kua tua ko te tino	te toki	marama	toki	
+D2	Er3	41	libres	27/28	41 41	2	33	toki i te henua ku tutu raua	marama	marama	tagata	te vai
+D2	Er9	770	libres	2	770	1	2		kava	e kea	oho te vae	te kea
+D2	Er9	770	libres	9/10	770 770	2	11	ka pu te kea	ka pu te honu	takaure	kea	tuu no te moko
+D2	Er9	700	libres	32	700	1	36	ki te henua	erua age ra manu poo pouo	ika	honu noho	te henua
+D2	Er9	700	libres	16/17	700 700	2	18	tagata vaha	kua viri	tagata vaha	ragi	tagata
+D2	Ev4	1	libres	13	1	1	38	ko te hoea	te rakau	te kiore	te henua	te henua
+D2	Ev4	1	libres	11	1	1	41	te henua	te henua	te maitaki	te honu paka	te henua
+D2	Ev4	1	libres	8	1	1	44	te honu paka	te henua	te honu	te henua	te kiore
+D2	Ev4	1	libres	3	1	1	50	te henua	toko tokoga	te henua	te vero	te kiore
+D2	Ev4	1	libres	31/30	1 1	2	17	te henua	te henua	ku hakapau hia	te henua te kiore	te tagata
+D2	Ev4	1	libres	16/15	1 1	2	35	te rakau	te rakau	te henua	ko te hoea	te rakau
+D2	Ev6	4	dentro	18	4	1	25	kiore	henua	hakapeka hia te tagata	ka hakatu ma te rima	te ihe
+D2	Ev6	4	dentro	11	4	1	33	hau hia	te manu	te kai	te ariki	to ihe
+D2	Ev6	4	dentro	3	4	1	43	ihe rei	tara	te maro	to ihe	ko te mata no te henua
+D2	Ev6	4	dentro	16	4.4	2	27	hakapeka hia te tagata	ka hakatu ma te rima	te ihe	kua tupu te kihikihi	hakatu i te toga
+D2	Ev7	1	libres	27	1	1	18	te kihikihi	tagata	te vaha	te henua	te veveke
+D2	Ev7	1	libres	19	1	1	27	te ragi	te takaure	te henua	te takaure	te ragi
+D2	Ev7	1	libres	44/43	1 1	2	2		ku pipiri ko te henua	te hokohuki	kua vere koia	ma te hokohuki
+D2	Ev8	22	libres	21	22	1	21	tara hoi	te henua	tagata rere ragi	te rima to kava	ihe tapamea
+D2	Ev8	22	libres	12/11	22 22	2	31	he tara hoe	e ariki	te tara hoi	hokohuki erua	huki ma te papamea
+D2	Ev8	22	libres	8/7	22 22	2	35	huki ma te papamea	e ua	koia	kua oho ku tutu	te kahi
