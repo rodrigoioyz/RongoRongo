@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B768 · Prueba de conservación de 006 y 009 fuera de los ejemplos conocidos](brechas/planOmisiones.md)**
+
+Criterios previos para buscar huecos entre los mismos vecinos sin depender de las líneas donde se formuló la hipótesis.
+
 **[B767 · Dos manos que varían y una punta que se conserva en HPQ4](brechas/dosManos009.md)** · [Calcos](brechas/calcosDosManos009.tsv) · [Balance de 009x](brechas/techo009.md)
 
 Pr4 lleva una mano en 065 y otra en 700 donde Hr4 deja los cuerpos sin ella. Más adelante H, P y Q coinciden en 700.009. El contraste distingue la presencia de un añadido de la sucesión fija que cierra las listas.
