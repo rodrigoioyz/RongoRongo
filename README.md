@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B753 · Qué se puede sostener en las 21 posiciones de A y H](brechas/balanceAH.md)** · [Prueba de fragmentos](brechas/cotejoAH.md) · [Tori 4 frente a Jaussen](brechas/contrasteE.md)
+
+Se conserva provisionalmente *poki take* en A15. La referencia a personas iniciadas se documenta antes de la publicación de las fotografías. La lectura de las expresiones en alfabeto latino no identifica aún el valor de los dibujos.
+
 **[B752 · ¿Es numeral la segunda palabra de 19 y 20?](brechas/ruaAH.md)** · [Concordancias](brechas/formasRua.tsv)
 
 La distinción entre *e rua* y *he rua* impide dar por segura una cantidad idéntica. La glosa 20 admite también una construcción ordinal o una expresión agrícola. Se actualizan las notas de B747 y B748.

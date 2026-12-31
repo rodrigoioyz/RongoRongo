@@ -101,6 +101,7 @@
 - [B750 · El matador, la víctima y la separación de H10–11](brechas/limiteH11.md)
 - [B751 · Cotejo externo de las 42 versiones de A y H](brechas/cotejoAH.md) · [Resultados](brechas/tramosAH.tsv) · [Cortes](brechas/divisionesAH.tsv) · [Programa](brechas/cotejoAH.cjs)
 - [B752 · El contraste entre e rua y he rua y el contenido de las cestas](brechas/ruaAH.md) · [Concordancias](brechas/formasRua.tsv)
+- [B753 · Revisión de take y tane, controles de 11 y 18, balance de las 21 posiciones](brechas/balanceAH.md)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
