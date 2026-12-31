@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B739 · Fotografía del segundo Tori 4](brechas/fotoTori4.md)** · [Lámina, arriba a la derecha](https://www.readkong.com/static/21/42/21424504af331f41658fdc8bb34fd3ba/i-5.jpg) · [Extracción de los cinco renglones](brechas/fotoTori4.cjs)
+
+La figura 7 de Solsvik muestra los cinco renglones y el rótulo inferior de E. Se distingue la posición física de cada fila de la numeración que emplean los investigadores.
+
 **[B738 · El dibujo de Tori 4 frente a las barras del Bastón](brechas/pruebaTori4.md)** · [Resultados](brechas/tori4Resumen.tsv) · [97 barras](brechas/tori4Cobertura.tsv) · [Verificación](brechas/tori4.cjs)
 
 En 71 de las 97 barras se pudo probar al menos un sentido. Ninguna de las 127 ventanas legibles reproduce las dos repeticiones del dibujo. Sin la condición de barra aparecen ejemplos en Mamari y en el Bastón. La procedencia de la tercera línea sigue abierta.

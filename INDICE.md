@@ -87,6 +87,7 @@
 - [B736 · Entorno de E 97 y contraste con Tori 8](brechas/vakaE.md) · [Once posiciones](brechas/vakaE.tsv) · [Programa](brechas/vakaE.cjs)
 - [B737 · El renglón central de Tori 4 y los límites de las atribuciones](brechas/tori4.md) · [Jaussen, pp. 23, 29 y 32](brechas/kiore.jpg) · [Programa](brechas/kiore.cjs)
 - [B738 · Las dos repeticiones junto a la barra de Tori 4](brechas/pruebaTori4.md) · [Resultados](brechas/tori4Resumen.tsv) · [Cobertura](brechas/tori4Cobertura.tsv) · [Programa](brechas/tori4.cjs)
+- [B739 · Fotografía del segundo Tori 4, identificación y coordenadas](brechas/fotoTori4.md) · [Programa](brechas/fotoTori4.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

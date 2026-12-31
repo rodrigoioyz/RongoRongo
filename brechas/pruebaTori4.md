@@ -2,6 +2,8 @@
 
 30 de diciembre de 2026 · [Fragmento y límites de atribución](tori4.md) · [Resumen numérico](tori4Resumen.tsv) · [Programa](tori4.cjs) · [Índice](../INDICE.md)
 
+**Actualización B739.** Se recuperó [la fotografía publicada de Tori 4](fotoTori4.md), con los cinco renglones. También se localizó una referencia de 2021 a las líneas 4–5. Las limitaciones de acceso indicadas abajo corresponden a la etapa anterior.
+
 **En torno a 71 barras comprobables del Bastón, ninguna ventana de seis componentes reproduce las dos repeticiones del fragmento.** En cambio, cuando se prescinde de la barra se obtienen ejemplos en varias tablillas. El resultado descarta una coincidencia exacta bajo las condiciones de esta prueba. La procedencia de la línea 3 sigue abierta.
 
 ## Una pregunta comprobable sin traducir

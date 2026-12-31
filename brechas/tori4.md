@@ -2,6 +2,8 @@
 
 30 de diciembre de 2026 · [Contexto de E](vakaE.md) · [Dependencia de Jaussen](jaussen.md) · [Lámina](kiore.jpg) · [Índice](../INDICE.md)
 
+**Actualización B739.** Se recuperó [la fotografía publicada de Tori 4](fotoTori4.md), con los cinco renglones. También se localizó una referencia de 2021 a las líneas 4–5. Las limitaciones de acceso indicadas abajo corresponden a la etapa anterior.
+
 **Prueba en el corpus.** [B738](pruebaTori4.md) compara el dibujo con las 97 barras de la transcripción del Bastón y busca su estructura sin barra en las demás piezas.
 
 **Se puede cotejar un fragmento de la línea central.** Conservamos un dibujo publicado que el autor atribuye a la línea 3 del segundo Tori 4 del manuscrito E. Las líneas 4 y 5 que el mismo artículo presenta a continuación corresponden a otro pasaje. Sigue sin determinarse si las tres líneas de Tori 4 contienen material independiente de los impresos y de otros cuadernos.

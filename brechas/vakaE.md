@@ -2,6 +2,8 @@
 
 30 de diciembre de 2026 · [Once posiciones](vakaE.tsv) · [Programa](vakaE.cjs) · [Control gráfico de C](ordenC.md) · [Índice](../INDICE.md)
 
+**Actualización B739.** Se recuperó [la fotografía publicada de Tori 4](fotoTori4.md), con los cinco renglones. También se localizó una referencia de 2021 a las líneas 4–5. Las limitaciones de acceso indicadas abajo corresponden a la etapa anterior.
+
 **Continuación.** [B737](tori4.md) recupera un dibujo del renglón central del segundo Tori 4 y separa los fragmentos del bloque inferior de Tori 8.
 
 **La mejor pista para buscar E 97 en una imagen sin número es el tramo de Rovi, Hare Pu Rangi y Miru.** Es una predicción de ubicación. No se ha verificado la hoja. Hay un segundo pasaje casi idéntico que se distingue por Hare Moa Viviri y Hotu Iti.
