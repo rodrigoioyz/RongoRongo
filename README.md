@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B749 · Dos ediciones de las frases agrícolas de Atan](brechas/edicionesA131.md)**
+
+El escaneo de la edición de Fiódorova de 1972 conserva ambas grafías *kuni* y el mismo orden de las dos frases. La lista contigua comienza por *korotea*, término de la glosa 19. Falta el facsímil de la figura 131.
+
 **[B748 · Dos finales de frase reaparecen en la glosa 20 de A](brechas/bloquesA.md)** · [Resultados](brechas/bloquesA.tsv) · [Programa](brechas/bloquesA.cjs)
 
 Diez de las doce palabras de la glosa pueden recomponerse invirtiendo dos fragmentos atribuidos a otra mano del mismo cuaderno. El cotejo depende de una transcripción secundaria de la figura 131. No establece una lectura del dibujo.
