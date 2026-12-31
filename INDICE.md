@@ -83,6 +83,8 @@
 - [B732 · Gastón Bejarano, las fotos de E de 1956 y la búsqueda de correspondencia en Washington y Oslo](brechas/procedencia.md)
 - [B733 · Dependencia de Jaussen por pasaje](brechas/jaussen.md) · [Lámina de las pp. 20–22](brechas/lamina.jpg) · [Programa](brechas/lamina.cjs)
 - [B734 · Dos recorridos por los mismos cuatro lugares en E](brechas/pasajesE.md) · [Recuento por renglón](brechas/pasajesE.tsv) · [Programa](brechas/pasajesE.cjs)
+- [B735 · Orden de las formas 16–23 de Jaussen en C](brechas/ordenC.md) · [Lámina](brechas/ordenC.jpg) · [Rótulos](brechas/ordenC.tsv) · [Programa](brechas/ordenC.cjs)
+- [B736 · Entorno de E 97 y contraste con Tori 8](brechas/vakaE.md) · [Once posiciones](brechas/vakaE.tsv) · [Programa](brechas/vakaE.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

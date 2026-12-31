@@ -2,6 +2,8 @@
 
 30 de diciembre de 2026 · [Procedencia de las fotografías](procedencia.md) · [Facsímil de 1893](../articulos/metoro/Jaussen_1893_CSIC.pdf) · [Índice](../INDICE.md)
 
+**Ampliaciones.** [B735 mide el orden de las figuras de C](ordenC.md) y [B736 delimita dónde buscar E 97](vakaE.md). Se pudo consultar el dibujo publicado de C y sigue pendiente la fotografía de E 97.
+
 **La dependencia se evalúa por pasaje.** La p. 20 ofrece un control especialmente útil. Algunas figuras de esa página reaparecen en el manuscrito C según la comparación publicada. En el impreso están fuera del repertorio y no llevan equivalencias en rapanui. Identificar una de esas series demostraría circulación de dibujos y por sí solo no permitiría leer una tablilla.
 
 ![Tres zonas del impreso de Jaussen. Tres hileras sin glosas en la página 20, seis entradas en la 21 y dos glosas francesas junto a cinco dibujos en la 22.](lamina.jpg)

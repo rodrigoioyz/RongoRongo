@@ -12,6 +12,14 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B736 · Cómo localizar el entorno de E 97](brechas/vakaE.md)** · [Once posiciones](brechas/vakaE.tsv) · [Verificación](brechas/vakaE.cjs)
+
+En el texto normalizado de E, una frase sobre Hotu y su hijo se repite tras dos rótulos iguales. Un pasaje menciona a Rovi, Hare Pu Rangi y Miru. El otro contiene Hare Moa Viviri y Hotu Iti. El primero es el candidato para buscar E 97. Falta verificar la fotografía y la conclusión de Horley de 2021 sobre esa página.
+
+**[B735 · Dos pares cambian de orden en el manuscrito C](brechas/ordenC.md)** · [Lámina ampliada](brechas/ordenC.jpg) · [Datos](brechas/ordenC.tsv) · [Programa](brechas/ordenC.cjs)
+
+En el dibujo publicado de C, ocho figuras contiguas de Jaussen conservan 26 de las 28 relaciones de orden. Las dos inversiones permiten comparar futuras fotografías con el impreso y con C por separado.
+
 **[B734 · Cómo distinguir dos pasajes del manuscrito E](brechas/pasajesE.md)** · [Datos y renglones](brechas/pasajesE.tsv) · [Verificación](brechas/pasajesE.cjs)
 
 La foto publicada en *Moe Varua* y dos pasajes transcritos comparten cuatro nombres de lugar en el mismo orden. La fórmula *a Hau Maka o Hiva* cierra los cuatro grupos en la foto y en uno de los pasajes. En el otro no cierra ninguno. El resultado localiza el relato escrito en alfabeto latino. Las 34 copias del Smithsonian siguen sin identificar.

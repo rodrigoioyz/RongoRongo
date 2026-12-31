@@ -2,6 +2,8 @@
 
 30 de diciembre de 2026 · [Datos](ordenC.tsv) · [Programa](ordenC.cjs) · [Jaussen, pp. 20–22](jaussen.md) · [Índice](../INDICE.md)
 
+[Continuación en B736 · Cómo distinguir el entorno candidato de E 97 de un pasaje similar](vakaE.md)
+
 **En el dibujo publicado de C se reconocen las ocho figuras 16 a 23 de Jaussen, con dos pares intercambiados.** En la página impresa, el lazo alto precede al peine y la figura dentada precede a la de arcos oblicuos. En el dibujo atribuido a C sucede al revés en ambos casos. Los otros cuatro elementos conservan sus posiciones. Esta combinación permite examinar si otra copia comparte las dos modificaciones.
 
 ![Detalle de la segunda fila de Jaussen. Cambian de lugar el 16 con el 17 y el 20 con el 21.](ordenC.jpg)
