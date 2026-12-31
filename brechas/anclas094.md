@@ -2,7 +2,7 @@
 
 [Programa](anclas094.cjs) · [Vecinos en todo el corpus](vecinos094.tsv) · [Ventanas orales](voz094.tsv) · [Cuatro registros](anclas094.tsv) · [Casos con 094](controles094.tsv)
 
-La competencia entre palabras detectó un único W con ambas, Ab8 W73 *toga rima*. [B879 y su tabla de Ab8](sieteAb8.tsv) ya relacionaban el grupo anterior con *ihe*. El paso nuevo consiste en extender la comparación a la otra cara, fijar las posiciones por lo que precede a *toga* y revisar todos los 094.
+La competencia entre palabras detectó un único W con ambas, Ab8 W73 *toga rima*. [B876 y su tabla de Ab8](sieteAb8.tsv) ya relacionaban el grupo anterior con *ihe*. El paso nuevo consiste en extender la comparación a la otra cara, fijar las posiciones por lo que precede a *toga* y revisar todos los 094.
 
 ## Dos secuencias de cuatro posiciones
 

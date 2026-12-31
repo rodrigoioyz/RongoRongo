@@ -1,0 +1,19 @@
+c	id	puesto	G	ref	forma	confianza	W	centro	segmento
+T	Ev7	1	21	Ev7#21	9	-	25	24	te ragi
+T	Ev7	2	20	Ev7#20	92	-	26	25	te takaure
+T	Ev7	3	19	Ev7#19	1	-	27	26	te henua
+T	Ev7	4	18	Ev7#18	92	-	28	27	te takaure
+T	Ev7	5	17	Ev7#17	9	-	29	28	te ragi
+T	Ev7	6	16	Ev7#16	62?.4?	-	30	29	te toga
+D1	Ev7	1	21	Ev7#21	9	-	25	24	te ragi
+D1	Ev7	2	20	Ev7#20	92	-	26	25	te takaure
+D1	Ev7	3	19	Ev7#19	1	-	27	26	te henua
+D1	Ev7	4	18	Ev7#18	92	-	28	27	te takaure
+D1	Ev7	5	17	Ev7#17	9	-	29	28	te ragi
+D1	Ev7	6	16	Ev7#16	0.0	-	30	29	te toga
+RRC	Ev7	1	21	Ev7-021	9		25	25	te ragi
+RRC	Ev7	2	20	Ev7-020	92	2	26	26	te takaure
+RRC	Ev7	3	19	Ev7-019	1		27	27	te henua
+RRC	Ev7	4	18	Ev7-018	92		28	28	te takaure
+RRC	Ev7	5	17	Ev7-017	9		29	29	te ragi
+RRC	Ev7	6	16	Ev7-016	62.94a	2	30	30	te toga
