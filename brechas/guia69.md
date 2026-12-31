@@ -59,3 +59,4 @@
 - [B816 · Dos 004 entre inoino en las líneas Cb8 y Cb11](ancla002.md) — En la misma secuencia de cinco grupos el segundo 004 coincide una vez con hokohuki y otra con henua.
 - [B817 · Acotar el 050 de Aruku Kurenga entre tara huki y maro](entre755.md) — Con un segmento por componente, 206, 074 y 050 caen sobre tagata, hua y henua. Si se permite una distribución más libre hay alternativas.
 - [B818 · Situar las dos aves de Bv4 entre dos menciones de vae oho](dobleVae.md) — Tres repartos mantienen las dos aves frente a manu. Solo el que divide 022.600 mantiene también 022 junto a hoko huki.
+- [B819 · Qué representan 004 y 050 después de las figuras con 074](valor450.md) — Balance B804–B818. La figura sola no determina el vecino. Se distinguen descripción, posición en la voz y lectura pendiente.
