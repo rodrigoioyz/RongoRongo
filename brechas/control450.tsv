@@ -1,0 +1,13 @@
+c	modo	x	n	lineaDecide	ambosDeciden	lineas	aciertosLinea	aciertosPieza	siempre4
+T	numero	ambos	233	165	162	57	129	117	121
+T	numero	4	156	124	121	45	107	108	121
+T	numero	50	77	41	41	24	22	9	0
+T	sinLetras	ambos	199	136	136	49	108	112	110
+T	sinLetras	4	145	110	110	41	96	108	110
+T	sinLetras	50	54	26	26	15	12	4	0
+D1	numero	ambos	233	165	162	57	129	117	121
+D1	numero	4	156	124	121	45	107	108	121
+D1	numero	50	77	41	41	24	22	9	0
+D2	numero	ambos	256	185	180	64	149	135	136
+D2	numero	4	177	141	136	50	124	126	136
+D2	numero	50	79	44	44	27	25	9	0
