@@ -105,6 +105,7 @@
 - [B754 · De la lámina de Philippi a I 13, segundo grupo](brechas/localizarH11.md)
 - [B755 · Censo de 406 y controles desde 700, 065 y 066](brechas/censoH11.md) · [Capas](brechas/capasH11.tsv)
 - [B756 · Los siete lugares de I y la distinción visual 404/406](brechas/calcosH11.md) · [Concordancia](brechas/calcosH11.tsv)
+- [B757 · Un solo contexto compartido por 406 y 624](brechas/paralelosH11.md) · [Programa](brechas/paralelosH11.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B757 · La posición de 406s en P frente a 624 en H y Q](brechas/paralelosH11.md)** · [Resultados](brechas/paralelosH11.tsv)
+
+Solo comparten los dos vecinos inmediatos en un pasaje, entre 007 y 001. Ningún ejemplo del Bastón participa en esa alternancia.
+
 **[B756 · La mano de 406 y el apéndice de H11](brechas/calcosH11.md)** · [Dibujos por posición](brechas/calcosH11.tsv)
 
 De los tres 404.076 digitales de I 6, el central tiene un trazo adicional que favorece la distinción de Barthel. Incluirlo con 406 tampoco aporta un segundo 406s.009x.
