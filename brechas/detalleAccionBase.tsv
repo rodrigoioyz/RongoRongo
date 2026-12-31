@@ -1,0 +1,154 @@
+id	ref	forma	raw	W	centro	r	tipo	h
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	0	marca	0
+Aa4	Ar4-040	D	1.6	45	ko te henua	0	marca	0
+Ab1	Av1-030	D	1.6	30	mo te manu	0	marca	0
+Ab5	Av5-070	D	1.6	87	ma te inoino	0	marca	0
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	0	marca	1
+Ab6	Av6-047	B	1.6b	59	i te henua	0	marca	0
+Ab6	Av6-049	B	1.6b	61	kua vaha	0	marca	1
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	0	marca	0
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	0	marca	1
+Ca6	Cr6-007	D	1.6	6	etoru kiore	0	marca	0
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	0	marca	1
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	0	marca	0
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	0	marca	1
+Br5	Ba5-021	B	62.6	16	i te atua mago	0	marca	0
+Ev3	Ev3-013	D	62.6	34	te rima	0	marca	0
+Aa1	Ar1-047	B	65.6b	52	i te fenua	0	marca	0
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	0	marca	0
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	0	mov	0
+Aa4	Ar4-040	D	1.6	45	ko te henua	0	mov	0
+Ab1	Av1-030	D	1.6	30	mo te manu	0	mov	0
+Ab5	Av5-070	D	1.6	87	ma te inoino	0	mov	0
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	0	mov	0
+Ab6	Av6-047	B	1.6b	59	i te henua	0	mov	0
+Ab6	Av6-049	B	1.6b	61	kua vaha	0	mov	0
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	0	mov	0
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	0	mov	0
+Ca6	Cr6-007	D	1.6	6	etoru kiore	0	mov	0
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	0	mov	0
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	0	mov	1
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	0	mov	0
+Br5	Ba5-021	B	62.6	16	i te atua mago	0	mov	0
+Ev3	Ev3-013	D	62.6	34	te rima	0	mov	0
+Aa1	Ar1-047	B	65.6b	52	i te fenua	0	mov	0
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	0	mov	0
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	0	det	1
+Aa4	Ar4-040	D	1.6	45	ko te henua	0	det	1
+Ab1	Av1-030	D	1.6	30	mo te manu	0	det	1
+Ab5	Av5-070	D	1.6	87	ma te inoino	0	det	1
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	0	det	1
+Ab6	Av6-047	B	1.6b	59	i te henua	0	det	1
+Ab6	Av6-049	B	1.6b	61	kua vaha	0	det	0
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	0	det	1
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	0	det	1
+Ca6	Cr6-007	D	1.6	6	etoru kiore	0	det	0
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	0	det	1
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	0	det	0
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	0	det	1
+Br5	Ba5-021	B	62.6	16	i te atua mago	0	det	1
+Ev3	Ev3-013	D	62.6	34	te rima	0	det	1
+Aa1	Ar1-047	B	65.6b	52	i te fenua	0	det	1
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	0	det	1
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	1	marca	1
+Aa4	Ar4-040	D	1.6	45	ko te henua	1	marca	0
+Ab1	Av1-030	D	1.6	30	mo te manu	1	marca	0
+Ab5	Av5-070	D	1.6	87	ma te inoino	1	marca	1
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	1	marca	1
+Ab6	Av6-047	B	1.6b	59	i te henua	1	marca	0
+Ab6	Av6-049	B	1.6b	61	kua vaha	1	marca	1
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	1	marca	0
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	1	marca	1
+Ca6	Cr6-007	D	1.6	6	etoru kiore	1	marca	0
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	1	marca	1
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	1	marca	0
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	1	marca	1
+Br5	Ba5-021	B	62.6	16	i te atua mago	1	marca	1
+Ev3	Ev3-013	D	62.6	34	te rima	1	marca	1
+Aa1	Ar1-047	B	65.6b	52	i te fenua	1	marca	0
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	1	marca	0
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	1	mov	0
+Aa4	Ar4-040	D	1.6	45	ko te henua	1	mov	0
+Ab1	Av1-030	D	1.6	30	mo te manu	1	mov	1
+Ab5	Av5-070	D	1.6	87	ma te inoino	1	mov	0
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	1	mov	0
+Ab6	Av6-047	B	1.6b	59	i te henua	1	mov	0
+Ab6	Av6-049	B	1.6b	61	kua vaha	1	mov	0
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	1	mov	0
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	1	mov	0
+Ca6	Cr6-007	D	1.6	6	etoru kiore	1	mov	0
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	1	mov	0
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	1	mov	1
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	1	mov	0
+Br5	Ba5-021	B	62.6	16	i te atua mago	1	mov	0
+Ev3	Ev3-013	D	62.6	34	te rima	1	mov	0
+Aa1	Ar1-047	B	65.6b	52	i te fenua	1	mov	0
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	1	mov	0
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	1	det	1
+Aa4	Ar4-040	D	1.6	45	ko te henua	1	det	1
+Ab1	Av1-030	D	1.6	30	mo te manu	1	det	1
+Ab5	Av5-070	D	1.6	87	ma te inoino	1	det	1
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	1	det	1
+Ab6	Av6-047	B	1.6b	59	i te henua	1	det	1
+Ab6	Av6-049	B	1.6b	61	kua vaha	1	det	1
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	1	det	1
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	1	det	1
+Ca6	Cr6-007	D	1.6	6	etoru kiore	1	det	1
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	1	det	1
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	1	det	1
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	1	det	1
+Br5	Ba5-021	B	62.6	16	i te atua mago	1	det	1
+Ev3	Ev3-013	D	62.6	34	te rima	1	det	1
+Aa1	Ar1-047	B	65.6b	52	i te fenua	1	det	1
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	1	det	1
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	2	marca	1
+Aa4	Ar4-040	D	1.6	45	ko te henua	2	marca	1
+Ab1	Av1-030	D	1.6	30	mo te manu	2	marca	0
+Ab5	Av5-070	D	1.6	87	ma te inoino	2	marca	1
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	2	marca	1
+Ab6	Av6-047	B	1.6b	59	i te henua	2	marca	1
+Ab6	Av6-049	B	1.6b	61	kua vaha	2	marca	1
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	2	marca	0
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	2	marca	1
+Ca6	Cr6-007	D	1.6	6	etoru kiore	2	marca	1
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	2	marca	1
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	2	marca	1
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	2	marca	1
+Br5	Ba5-021	B	62.6	16	i te atua mago	2	marca	1
+Ev3	Ev3-013	D	62.6	34	te rima	2	marca	1
+Aa1	Ar1-047	B	65.6b	52	i te fenua	2	marca	0
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	2	marca	0
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	2	mov	0
+Aa4	Ar4-040	D	1.6	45	ko te henua	2	mov	0
+Ab1	Av1-030	D	1.6	30	mo te manu	2	mov	1
+Ab5	Av5-070	D	1.6	87	ma te inoino	2	mov	0
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	2	mov	0
+Ab6	Av6-047	B	1.6b	59	i te henua	2	mov	0
+Ab6	Av6-049	B	1.6b	61	kua vaha	2	mov	0
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	2	mov	0
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	2	mov	0
+Ca6	Cr6-007	D	1.6	6	etoru kiore	2	mov	0
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	2	mov	0
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	2	mov	1
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	2	mov	0
+Br5	Ba5-021	B	62.6	16	i te atua mago	2	mov	1
+Ev3	Ev3-013	D	62.6	34	te rima	2	mov	0
+Aa1	Ar1-047	B	65.6b	52	i te fenua	2	mov	0
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	2	mov	0
+Aa1	Ar1-087	D	1.6	97	ki tona henua amoamo hia	2	det	1
+Aa4	Ar4-040	D	1.6	45	ko te henua	2	det	1
+Ab1	Av1-030	D	1.6	30	mo te manu	2	det	1
+Ab5	Av5-070	D	1.6	87	ma te inoino	2	det	1
+Ab6	Av6-045	B	1.6b	56	kua noho i te henua	2	det	1
+Ab6	Av6-047	B	1.6b	59	i te henua	2	det	1
+Ab6	Av6-049	B	1.6b	61	kua vaha	2	det	1
+Ab8	Av8-082	D	1.6	92	ki te henua amo hia	2	det	1
+Ca6	Cr6-003	D	1.6	3	kua hau te hau o to hau tea	2	det	1
+Ca6	Cr6-007	D	1.6	6	etoru kiore	2	det	1
+Ca6	Cr6-011	D	1.6	9	te niu kua huri	2	det	1
+Ca6	Cr6-018	D	1.6	15	tagata oho rima	2	det	1
+Bv4	Bb4-023	D	1.6	29	ki te kava e kua huri ko to hatu	2	det	1
+Br5	Ba5-021	B	62.6	16	i te atua mago	2	det	1
+Ev3	Ev3-013	D	62.6	34	te rima	2	det	1
+Aa1	Ar1-047	B	65.6b	52	i te fenua	2	det	1
+Aa1	Ar1-049	D	65.6	54	ma te hokohuki	2	det	1

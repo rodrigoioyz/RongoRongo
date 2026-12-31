@@ -1,0 +1,42 @@
+c	id	ref	raw	base	fin	literal	linea	centro	W	marca
+T	Aa2	Aa2#13	073.064	73	64	1	1	13	ka tetea	1
+T	Aa2	Aa2#24	073.006	73	6	1	1	25	koia	0
+T	Aa2	Aa2#27	073.006	73	6	1	1	28	ka rogo ia	1
+T	Ca2	Ca2#13	73.6	73	6	1	0	13	tagata oho	0
+T	Br5	Br5#21	62.64	62	64	1	0	16	i te atua mago	0
+T	Bv10	Bv10#37	73.6	73	6	1	0	40	ka tuu i to rima	1
+T	Bv11	Bv11#41	73.6	73	6	1	0	50	ihe haki tua pu	0
+T	Bv12	Bv12#12	73.6	73	6	1	0	17	mai tae oho te rima	0
+T	Bv12	Bv12#20	73.6	73	6	1	0	28	e rima oho	0
+T	Ev3	Ev3#12	62.6	62	6	1	0	35	kua tuo te tino	1
+T	Ev5	Ev5#17	73.6	73	6	1	0	24	te henua	0
+T	Ev8	Ev8#18	73.6	73	6	1	0	25	te ariki	0
+T	Ev8	Ev8#5	73.6	73	6	1	0	38	ku rave te rima	1
+T	Ev8	Ev8#2	73.6	73	6	1	0	41	te rima tu ua	0
+D1	Aa2	Aa2#13	73.64	73	64	1	1	13	ka tetea	1
+D1	Aa2	Aa2#24	73.6	73	6	1	1	25	koia	0
+D1	Aa2	Aa2#27	73.6	73	6	1	1	28	ka rogo ia	1
+D1	Ca2	Ca2#13	73.6	73	6	1	0	13	tagata oho	0
+D1	Br5	Br5#21	62.64	62	64	1	0	16	i te atua mago	0
+D1	Bv10	Bv10#37	73.6	73	6	1	0	40	ka tuu i to rima	1
+D1	Bv11	Bv11#41	73.6	73	6	1	0	50	ihe haki tua pu	0
+D1	Bv12	Bv12#12	73.6	73	6	1	0	17	mai tae oho te rima	0
+D1	Bv12	Bv12#20	73.6	73	6	1	0	28	e rima oho	0
+D1	Ev3	Ev3#12	62.6	62	6	1	0	35	kua tuo te tino	1
+D1	Ev5	Ev5#17	73.6	73	6	1	0	24	te henua	0
+D1	Ev8	Ev8#18	73.6	73	6	1	0	25	te ariki	0
+D1	Ev8	Ev8#5	73.6	73	6	1	0	38	ku rave te rima	1
+D1	Ev8	Ev8#2	73.6	73	6	1	0	41	te rima tu ua	0
+D2	Aa2	Aa2#13	73.64	73	64	1	1	13	ka tetea	1
+D2	Aa2	Aa2#24	73.6	73	6	1	1	25	koia	0
+D2	Aa2	Aa2#27	73.6	73	6	1	1	28	ka rogo ia	1
+D2	Ca2	Ca2#14	73.6	73	6	1	0	14	ki te vai	0
+D2	Br5	Ba5#21	62.64	62	64	1	0	16	i te atua mago	0
+D2	Bv10	Bb10#37	73.6	73	6	1	0	40	ka tuu i to rima	1
+D2	Bv12	Bb12#12	73.6	73	6	1	0	16	mai tae rutu hia i te pahu	0
+D2	Bv12	Bb12#20	73.6	73	6	1	0	27	mai tae rutu hia te pahu	0
+D2	Ev3	Eb3#13	62.6	62	6	1	0	34	te rima	0
+D2	Ev5	Eb5#16	73.6	73	6	1	0	25	te ua	0
+D2	Ev8	Eb8#18	73.6	73	6	1	0	24	te henua	0
+D2	Ev8	Eb8#5	73.6	73	6	1	0	38	ku rave te rima	1
+D2	Ev8	Eb8#2	73.6	73	6	1	0	41	te rima tu ua	0
