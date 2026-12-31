@@ -64,3 +64,4 @@
 ## La tercera secuencia y la función de 003
 
 - [B820 · Criterios para buscar la tercera aparición de 206.074 y 050](planTercera.md) — Se separan los límites de grupo, la continuidad entre líneas y las lagunas. Se reservan B y R y se definen controles para 003.
+- [B821 · Buscar los cinco componentes a través de uniones y cortes de línea](tercera003.md) — RRC conserva B y R entre 12 605 ventanas interiores y 638 de borde. El final libre de cuatro componentes no añade otra pieza.
