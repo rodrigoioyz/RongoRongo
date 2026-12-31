@@ -1,0 +1,17 @@
+c	clase	total30_sin_filtro	validos	marcos	algun_otro	objetivo	otra_familia	misma_union
+T	todos	24	22	19	6	0	0	0
+T	asimetricos	24	20	17	4	0	0	0
+T	simetricos	24	2	2	2	0	0	0
+T	sin_HPQ	24	7	7	2	0	0	0
+D1	todos	24	22	19	6	0	0	0
+D1	asimetricos	24	20	17	4	0	0	0
+D1	simetricos	24	2	2	2	0	0	0
+D1	sin_HPQ	24	7	7	2	0	0	0
+D2	todos	25	23	20	6	0	0	0
+D2	asimetricos	25	21	18	4	0	0	0
+D2	simetricos	25	2	2	2	0	0	0
+D2	sin_HPQ	25	7	7	2	0	0	0
+RRC	todos	41	34	26	20	1	0	1
+RRC	asimetricos	41	29	23	15	0	0	0
+RRC	simetricos	41	5	3	5	1	0	1
+RRC	sin_HPQ	41	13	13	5	0	0	0
