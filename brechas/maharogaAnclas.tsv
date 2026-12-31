@@ -1,0 +1,25 @@
+c	k	id	previo	grupos	G	ancla	siguiente	W	menos2	menos1	centro	mas1	maharoga	ihe_siguiente
+T	1	Aa7	002a 002a	2	18	080	004a	24	i te maitaki	i te maharoga	ka pipiri te hetu	ka tau avaga	1	0
+T	2	Aa7	002a 020by	2	25	080	004a	34	i te maitaki	i te maharoga	pipiri te hetu	tau avaga	1	0
+T	3	Aa7	002a 002a	2	37	080	004	46	te maitaki	te maharoga	ka pipiri te hetu	te ihe tau	1	1
+T	4	Aa7	002a 002a	2	49	080	004a	59	i te maitaki	i te maharoga	ka pipiri te hetu	ma to ihe	1	1
+T	5	Aa7	020b 020by	2	59	080	004	72	tui ika	e maitaki	e pipiri te hetu	ihe ihe tau	0	2
+T	6	Aa7	020b 020by	2	71	080	004	84	ki toona herehua	maitaki	pipiri te hetu	ihe ihe tau	0	2
+D1	1	Aa7	2 2	2	18	80	4	24	i te maitaki	i te maharoga	ka pipiri te hetu	ka tau avaga	1	0
+D1	2	Aa7	2 20	2	25	80	4	34	i te maitaki	i te maharoga	pipiri te hetu	tau avaga	1	0
+D1	3	Aa7	2 2	2	37	80	4	46	te maitaki	te maharoga	ka pipiri te hetu	te ihe tau	1	1
+D1	4	Aa7	2 2	2	49	80	4	59	i te maitaki	i te maharoga	ka pipiri te hetu	ma to ihe	1	1
+D1	5	Aa7	20 20	2	59	80	4	72	tui ika	e maitaki	e pipiri te hetu	ihe ihe tau	0	2
+D1	6	Aa7	20 20	2	71	80	4	84	ki toona herehua	maitaki	pipiri te hetu	ihe ihe tau	0	2
+D2	1	Aa7	2 2	2	19	80	4	24	i te maitaki	i te maharoga	ka pipiri te hetu	ka tau avaga	1	0
+D2	2	Aa7	2 20	2	26	80	4	34	i te maitaki	i te maharoga	pipiri te hetu	tau avaga	1	0
+D2	3	Aa7	2 2	2	37	80	4	46	te maitaki	te maharoga	ka pipiri te hetu	te ihe tau	1	1
+D2	4	Aa7	2 2	2	49	80	4	59	i te maitaki	i te maharoga	ka pipiri te hetu	ma to ihe	1	1
+D2	5	Aa7	20 20	2	59	80	4	72	tui ika	e maitaki	e pipiri te hetu	ihe ihe tau	0	2
+D2	6	Aa7	20.20	1	70	80	4	84	ki toona herehua	maitaki	pipiri te hetu	ihe ihe tau	0	2
+RRC	1	Aa7	2b 2b	2	19	8.8	4	24	i te maitaki	i te maharoga	ka pipiri te hetu	ka tau avaga	1	0
+RRC	2	Aa7	2b f.2b	2	26	8.8	4	34	i te maitaki	i te maharoga	pipiri te hetu	tau avaga	1	0
+RRC	3	Aa7	2b 2b	2	37	8.8	4	46	te maitaki	te maharoga	ka pipiri te hetu	te ihe tau	1	1
+RRC	4	Aa7	2b 2b	2	49	8.8	4	59	i te maitaki	i te maharoga	ka pipiri te hetu	ma to ihe	1	1
+RRC	5	Aa7	2b.2b	1	59	8.8	4	72	tui ika	e maitaki	e pipiri te hetu	ihe ihe tau	0	2
+RRC	6	Aa7	2b.2b	1	70	8.8	4	84	ki toona herehua	maitaki	pipiri te hetu	ihe ihe tau	0	2
