@@ -1,0 +1,11 @@
+primera	segunda	ambas700	ladosOpuestos	fijaI13	fijaLineas	fijaBases	ambosVecinos	observado
+Ia11#10	Ia11#34	1	0	0	0	0	1	0
+Ia11#10	Ia10#123	0	0	0	0	0	1	0
+Ia11#34	Ia10#123	0	0	0	0	0	1	0
+Ia11#10	Ia13#2	1	1	1	1	1	1	1
+Ia11#34	Ia13#2	1	1	1	1	0	1	0
+Ia10#123	Ia13#2	0	0	1	0	0	1	0
+Ia11#10	Ia12#77	0	0	0	0	0	0	0
+Ia11#34	Ia12#77	0	0	0	0	0	0	0
+Ia10#123	Ia12#77	0	0	0	0	0	0	0
+Ia13#2	Ia12#77	0	0	1	0	0	0	0

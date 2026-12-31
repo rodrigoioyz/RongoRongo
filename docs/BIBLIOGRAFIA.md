@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B764.** [De Souza, archivo I.csv, revisión ac2f977](https://github.com/jgregoriods/santiago-staff/blob/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). [Inventario de los remates con el mismo filtro](../brechas/otrosFinales009.tsv).
 - **B763.** [RRC digital, gpblaney, versión 9311a34](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/corpus_transliterations.json), [Bv8](https://www.kohaumotu.org/rongorongo_org/b/bv0708.html), [Sa6](https://kohaumotu.org/rongorongo_org/s/sa0506.html) y [tablilla K, reproducción de Chauvet](https://commons.wikimedia.org/wiki/File:Rongorongo_K-r_Small_London.jpg).
 - **B762.** [Barthel, 1958, p. 270, A5](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=12) e [I. y K. Pozdniakov, *Rapanui Writing and the Rapanui Language*, p. 107](https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf#page=19), sobre el brazo de 406. [Dibujos cotejados](../brechas/calcosMano009.tsv).
 - **B761.** [P. Horley, 2013, Rapa Nui Journal 27(1), pp. 37–61, fig. 12 y p. 57](https://doczz.net/doc/2709033/the-large-rongorongo-tablet-from-the-collections-of-the-s...), [paralelos de Sproat](https://richardsproat.com/ror/matches/Pr05_Qr05.html) y [Barthel, p. 287](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=29).

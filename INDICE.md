@@ -112,6 +112,7 @@
 - [B761 · Detectar el cierre de las series sin leer 009 ni 006](brechas/cierre009.md) · [Programa](brechas/cierre009.cjs)
 - [B762 · Qué se invierte en I 13](brechas/mano009.md) · [Casos](brechas/uniones009.tsv)
 - [B763 · Inversión local, paralelos de H/P/Q y el caso de Londres](brechas/marcos009.md) · [Ventanas](brechas/anclas009.tsv)
+- [B764 · La posición tras 076 y las diez asignaciones de la inversión](brechas/posicion009.md) · [Controles](brechas/otrasPosiciones009.tsv)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

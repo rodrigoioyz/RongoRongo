@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B764 · Los cinco finales X.009 del Bastón siguen a un campo acabado en 076](brechas/posicion009.md)** · [Diez asignaciones](brechas/permutaciones009.tsv)
+
+El pez no permite decidir cuál de las dos puntas de I 11 se invierte. Al mantener una inversión en I 11 y otra en I 13, las dos asignaciones posibles conservan el contacto con 700 por lados opuestos.
+
 **[B763 · La punta cambia de orientación dentro de un mismo renglón](brechas/marcos009.md)** · [Comparación de los contextos](brechas/marcos009.tsv)
 
 En H y P se conserva la inversión antes de una cadena paralela y más adelante el propio pez lleva la punta hacia arriba. No hay una pareja recta e invertida con el mismo resto del campo y un vecino idéntico. El candidato de Londres está incompleto.
