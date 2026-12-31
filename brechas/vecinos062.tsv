@@ -1,0 +1,15 @@
+origen	grupo	pos	destino	otro	cambio	con3	conf1	conf2	mismaPieza	mismaFamilia	izq	der	voz1	voz2	antes	despues
+Gr2-009	226.62	2	Gr2-005	226	vacio	0	5	4	1	1	1	1	-	-	4a.6	4a.6
+Hr11-031	5.62	2	Qv2-034	5	vacio	0	5	-	0	1	3	5	-	-	5.62.59	200
+Hr3-022	62.6	1	Ev3-015	6	vacio	0	5	-	0	0	2	1	-	Ev3	1	1
+Hv10-034	50a.62	2	Bb2-015	50a	vacio	0	1	4	0	0	1	2	-	Bv2	22	22
+Pr3-014	62.6	1	Ev3-015	6	vacio	0	5	-	0	0	2	1	-	Ev3	1	1
+Pr3-016	62.6	1	Ev3-015	6	vacio	0	5	-	0	0	2	1	-	Ev3	1	1
+Pr4-060	290.62	2	Hr5-018	290	vacio	0	4	4	0	1	12	1	-	-	200.62	200.8
+Pr4-060	290.62	2	Qr5-008	290	vacio	0	4	4	0	1	5	1	-	-	200.62	200.8
+Pv11-048	50a.62	2	Bb2-015	50a	vacio	0	1	4	0	0	1	2	-	Bv2	22	22
+Qr3-008	62.6	1	Ev3-015	6	vacio	0	5	-	0	0	2	1	-	Ev3	1	1
+Qr3-010	62.6	1	Ev3-015	6	vacio	0	5	-	0	0	2	1	-	Ev3	1	1
+Sv3-027	62.6	1	Ev3-015	6	vacio	0	4	-	0	0	2	1	-	Ev3	1	1
+Sv3-029	62.6	1	Pr3-018	2b.6	2b	0	4	3	0	0	4	1	-	-	1	200.62.3
+Sv3-029	62.6	1	Qr3-012	2b.6	2b	0	4	3	0	0	4	1	-	-	1	200.62.3
