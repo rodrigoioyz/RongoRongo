@@ -15,3 +15,4 @@
 - [B778 · Prueba de una función común del brazo en 600, 230 y 027](planAccion.md) — Se reserva una figura completa por turno y se separan la postura, la codificación y la función en la oración.
 - [B779 · Quince grupos simples con brazo en tres familias](basesAccion.md) — En las figuras humanas y las aves cambia una postura. En 027 se incorpora una extremidad que la figura sencilla no muestra. Barthel separa las manos de 405 y 606.
 - [B780 · Prueba de predicción entre figuras distintas](predecirAccion.md) — La predicción del brazo de 600 queda cerca del azar. Solo entran dos positivos de 027 y en la prueba estricta ninguno de 230. No se identifica un entorno compartido de acción.
+- [B781 · Qué se conserva al retirar solo una mano](quitarBrazo.md) — Un único contraste exacto conserva ambos grupos vecinos. En el Bastón hay dos coincidencias parciales y el componente 076 se mantiene con la mano y sin ella.
