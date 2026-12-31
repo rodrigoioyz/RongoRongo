@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B756 · La mano de 406 y el apéndice de H11](brechas/calcosH11.md)** · [Dibujos por posición](brechas/calcosH11.tsv)
+
+De los tres 404.076 digitales de I 6, el central tiene un trazo adicional que favorece la distinción de Barthel. Incluirlo con 406 tampoco aporta un segundo 406s.009x.
+
 **[B755 · Un solo 406s.009x y cinco casos más de la base en el Bastón](brechas/censoH11.md)** · [Censo](brechas/censoH11.tsv)
 
 El vecino 700 solo se encuentra junto al modelo de H11. El núcleo 064.700.071 también ocurre en I 1 sin el personaje transcrito. Se mantiene abierto el caso 404/406 de I 6.
