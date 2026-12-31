@@ -33,3 +33,4 @@
 - [B793 · Controlar todos los demás componentes al ocultar la mano](cuerpos64.md) — En T, nueve de 35 tipos repetidos admiten 006 y 064. Solo dos alternan en una misma línea y ambos incluyen 073.
 - [B794 · Predecir la mano dejando fuera toda la familia del testigo](retirar64.md) — La ventaja en aciertos desaparece sin 004. En T solo se pueden evaluar 222 de 324 compuestos.
 - [B795 · Separar la cabeza y la vertical en los once dibujos 600.65](cotejo65.md) — Solo tres mantienen 600.65 en T. En Cb2 la vertical del compuesto y dos verticales sueltas pasan de 064 en T a 65 en RRC.
+- [B796 · Localizar la unión de 65 en dos paralelos con los mismos vecinos](fronteras65.md) — De 71 comparaciones solo la de H y P conserva dos vecinos por lado. Se une la vertical a 004. El paralelo del ave depende de un dibujo incompleto de N.
