@@ -1,0 +1,29 @@
+c	G	raw	antes	despues	centro	W	dif	voz	sigue
+T	41	038:004	755	067.027fx	48	45	3	ihe tau	e i te tahiri
+T	44	004.064a	040a	005j	52	49	3	iheihe tuu ma te toga	te hau tea
+T	63	004	046	094b	74	72	2	ma te ihe tau	toga rima
+T	65	004.755a	094b	004.600	76	74	2	ihe ihe tau	ma te tara tua
+T	66	004.600	004.755a	461b	78	76	2	ihe ihe tau	i te manu rere
+T	74	004.631a	630	048	87	85	2	ihe ihe tau	e moa uha pu
+T	77	004.053ay	005j.631a	001.006y	91	90	1	ihe ihe tau	ma te ua roa
+D1	41	38.4	755	67.27	48	45	3	ihe tau	e i te tahiri
+D1	44	4.64	40	5	52	49	3	iheihe tuu ma te toga	te hau tea
+D1	63	4	46	94	74	72	2	ma te ihe tau	toga rima
+D1	65	4.755	94	4.600	76	74	2	ihe ihe tau	ma te tara tua
+D1	66	4.600	4.755	461	78	76	2	ihe ihe tau	i te manu rere
+D1	74	4.631	630	48	87	85	2	ihe ihe tau	e moa uha pu
+D1	77	4.53	5.631	1.6	91	90	1	ihe ihe tau	ma te ua roa
+D2	43	4	38	67.27	48	45	3	ihe tau	e i te tahiri
+D2	46	4.64	40	5	51	49	2	iheihe tuu ma te toga	te hau tea
+D2	65	4	46	94	73	72	1	ma te ihe tau	toga rima
+D2	67	4	94	755	75	74	1	ihe ihe tau	ma te tara tua
+D2	69	4.600	755	461	77	76	1	ihe ihe tau	i te manu rere
+D2	77	4	630	631	86	85	1	ihe ihe tau	e moa uha pu
+D2	81	4.53	5.631	1.6	91	90	1	ihe ihe tau	ma te ua roa
+RRC	43	4	38	67.59	48	45	3	ihe tau	e i te tahiri
+RRC	46	4.6	40	5	51	49	2	iheihe tuu ma te toga	te hau tea
+RRC	65	4	45	94a	73	72	1	ma te ihe tau	toga rima
+RRC	67	4	94a	755	75	74	1	ihe ihe tau	ma te tara tua
+RRC	69	4.600	755	spoon.103.461	77	76	1	ihe ihe tau	i te manu rere
+RRC	77	4	430	430	86	85	1	ihe ihe tau	e moa uha pu
+RRC	81	4.53	5.430	1.6	91	90	1	ihe ihe tau	ma te ua roa
