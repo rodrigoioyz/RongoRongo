@@ -47,3 +47,4 @@
 - [B804 · Separar el efecto de la figura del efecto de 074](plan450.md) — Se reservan los hallazgos ya conocidos y se fijan comparaciones sin 074, con el centro oculto y con dos cambios simultáneos.
 - [B805 · Comparar la figura sin 074 y localizar el cambio en Ra3](sin074.md) — En R, 206.075 precede a 004 y 206.074f a 050. Al omitir 074, ninguna de las 68 continuaciones de 606 o 206 da el signo previsto por el cuerpo solo.
 - [B806 · Ocultar 004 y 050 entre los mismos vecinos](alternar450.md) — Las cinco sustituciones numéricas cortas dependen de dos formas con sufijo. El único cambio doble con ambos bordes fijos en T está entre dos 280 y desaparece en D2.
+- [B807 · Revisar la duda de Aa8 y los dos cambios de catálogo](revisar450.md) — Barthel imprime 50? en Aa8 y RRC clasifica el supuesto 004 de Sb6 como 22. Al partir de RRC surge el par 760 y 2b en C y E.
