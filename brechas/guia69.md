@@ -51,3 +51,4 @@
 - [B808 · El contorno de 760 en C, E y P](cortes760.md) — El impreso distingue V760 en E. P comparte cuatro componentes con E al separar las uniones.
 - [B809 · Precedentes a ambos lados y control por línea](precedentes450.md) — Al ocultar las cuatro respuestas queda un tercer signo en N. La ventaja de contar la línea depende de incluir las variantes.
 - [B810 · El elemento 003 al otro lado de 050](derecha003.md) — Los dos lugares de B y R son los únicos entre 66 con X.3 en RRC. T deja R en duda e incorpora H si se permiten variantes.
+- [B811 · El 004 de Qv3 y la propuesta de ahu](distancia74.md) — Un desplazamiento fijo de 004 ante el cambio de 606 a 607 falla en Qr8. El grupo intermedio contiene 578.
