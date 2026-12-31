@@ -1,0 +1,10 @@
+grupo	total	vecino700	mismoCampo700	conDudaEnAlgunLado	casosVecinos
+T_009	181	5	4	20	Ab1#34.1,Br6#6.2,Ia11#10.2,Ia11#34.2,Ia13#2.2
+T_009x	3	2	0	0	Ia11#10.2,Ia13#2.2
+T_009tx	1	0	0	1	-
+T_009_final_compuesto	75	4	4	8	Br6#6.2,Ia11#10.2,Ia11#34.2,Ia13#2.2
+I_009x	2	2	0	0	Ia11#10.2,Ia13#2.2
+I_009_sin_sufijo	14	1	0	3	Ia11#34.2
+I_009_sin_sufijo_final_compuesto	3	1	0	0	Ia11#34.2
+I_009x_mas_598x	3	2	0	0	Ia11#10.2,Ia13#2.2
+I_590_a_599_separados	9	0	0	1	-

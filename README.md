@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B758 · En I 11 y en I 13 el pez cambia de lado respecto de 009x](brechas/apendiceH11.md)** · [Recuentos](brechas/contactosH11.tsv)
+
+El vecino se repite sin la figura 406. También hay un caso sin inversión. Al admitir la variante de cabeza 598x de I 2, solo dos de los tres motivos invertidos tienen un 700 al lado.
+
 **[B757 · La posición de 406s en P frente a 624 en H y Q](brechas/paralelosH11.md)** · [Resultados](brechas/paralelosH11.tsv)
 
 Solo comparten los dos vecinos inmediatos en un pasaje, entre 007 y 001. Ningún ejemplo del Bastón participa en esa alternancia.
