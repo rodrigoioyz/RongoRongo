@@ -1,0 +1,47 @@
+c	id	ref	centro	segmento	percusion
+T	Aa2	Aa2#24	25	koia	-
+T	Aa2	Aa2#27	28	ka rogo ia	-
+T	Ca2	Ca2#13	13	tagata oho	-
+T	Bv10	Bv10#37	40	ka tuu i to rima	-
+T	Bv11	Bv11#41	50	ihe haki tua pu	51
+T	Bv12	Bv12#12	17	mai tae oho te rima	16
+T	Bv12	Bv12#20	28	e rima oho	27
+T	Ev5	Ev5#17	24	te henua	-
+T	Ev8	Ev8#18	25	te ariki	-
+T	Ev8	Ev8#5	38	ku rave te rima	-
+T	Ev8	Ev8#2	41	te rima tu ua	-
+D1	Aa2	Aa2#24	25	koia	-
+D1	Aa2	Aa2#27	28	ka rogo ia	-
+D1	Ca2	Ca2#13	13	tagata oho	-
+D1	Bv10	Bv10#37	40	ka tuu i to rima	-
+D1	Bv11	Bv11#41	50	ihe haki tua pu	51
+D1	Bv12	Bv12#12	17	mai tae oho te rima	16
+D1	Bv12	Bv12#20	28	e rima oho	27
+D1	Ev5	Ev5#17	24	te henua	-
+D1	Ev8	Ev8#18	25	te ariki	-
+D1	Ev8	Ev8#5	38	ku rave te rima	-
+D1	Ev8	Ev8#2	41	te rima tu ua	-
+D2	Aa2	Aa2#24	25	koia	-
+D2	Aa2	Aa2#27	28	ka rogo ia	-
+D2	Ca2	Ca2#14	14	ki te vai	-
+D2	Bv10	Bb10#37	40	ka tuu i to rima	-
+D2	Bv12	Bb12#12	16	mai tae rutu hia i te pahu	16
+D2	Bv12	Bb12#20	27	mai tae rutu hia te pahu	27
+D2	Ev5	Eb5#16	25	te ua	-
+D2	Ev8	Eb8#18	24	te henua	-
+D2	Ev8	Eb8#5	38	ku rave te rima	-
+D2	Ev8	Eb8#2	41	te rima tu ua	-
+RRC	Aa2	Ar2-013	13	ka tetea	-
+RRC	Aa2	Ar2-025	26	ko te tuu o te toga	-
+RRC	Aa2	Ar2-028	29	ki toga	-
+RRC	Aa4	Ar4-039	44	ki uta ki te pito o te henua	-
+RRC	Ca2	Cr2-014	14	ki te vai	-
+RRC	Bv10	Bb10-037	40	ka tuu i to rima	-
+RRC	Bv11	Bb11-041	50	ihe haki tua pu	51
+RRC	Bv12	Bb12-013	17	mai tae oho te rima	16
+RRC	Bv12	Bb12-021	28	e rima oho	27
+RRC	Ev5	Ev5-016	25	te ua	-
+RRC	Ev8	Ev8-018	25	te ariki	-
+RRC	Ev8	Ev8-005	38	ku rave te rima	-
+RRC	Ev8	Ev8-003	40	te henua	-
+RRC	Ev8	Ev8-002	41	te rima tu ua	-

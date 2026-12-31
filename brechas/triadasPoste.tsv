@@ -1,0 +1,14 @@
+c	id	refs	centros	intervalos	solucionesCorpus	desvioLocal	palabras
+T	Aa2	Aa2#13 Aa2#24 Aa2#27	13 25 28	12 3	Aa2#14 Ev8#26	1	rima toga toga
+T	Bv10	Bv10#37 Bv10#39 Bv10#41	40 42 44	2 2	Bv10#38 Bv10#40 Ev3#34	-2 0	toga rima toga / rima toga toga
+T	Ev8	Ev8#18 Ev8#5 Ev8#2	25 38 41	13 3	-	-	-
+D1	Aa2	Aa2#13 Aa2#24 Aa2#27	13 25 28	12 3	Aa2#14 Ev8#26	1	rima toga toga
+D1	Bv10	Bv10#37 Bv10#39 Bv10#41	40 42 44	2 2	Bv10#38 Bv10#40 Ev3#34	-2 0	toga rima toga / rima toga toga
+D1	Ev8	Ev8#18 Ev8#5 Ev8#2	25 38 41	13 3	-	-	-
+D2	Aa2	Aa2#13 Aa2#24 Aa2#27	13 25 28	12 3	Aa2#14 Ev8#26	1	rima toga toga
+D2	Bv10	Bb10#37 Bb10#39 Bb10#41	40 42 44	2 2	Bv10#38 Bv10#40 Ev3#34	-2 0	toga rima toga / rima toga toga
+D2	Ev8	Eb8#18 Eb8#5 Eb8#2	24 38 41	14 3	Bv12#11	-	-
+RRC	Aa2	Ar2-013 Ar2-025 Ar2-028	13 26 29	13 3	-	-	-
+RRC	Bv10	Bb10-037 Bb10-039 Bb10-041	40 42 44	2 2	Bv10#38 Bv10#40 Ev3#34	-2 0	toga rima toga / rima toga toga
+RRC	Ev8	Ev8-018 Ev8-005 Ev8-003	25 38 40	13 2	-	-	-
+RRC	Ev8	Ev8-005 Ev8-003 Ev8-002	38 40 41	2 1	Cb2#22	-	-

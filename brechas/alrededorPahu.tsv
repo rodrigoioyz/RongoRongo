@@ -1,0 +1,33 @@
+c	id	W	texto	sigue	cerca	desvio
+T	Ab1	2	rutua te pahu	rutua te maeva	-	-
+T	Ab1	3	rutua te maeva	atua rerorero	-	-
+T	Cb1	6	rutua	te pahu	-	-
+T	Cb1	7	te pahu	rutua te maeva	-	-
+T	Cb1	8	rutua te maeva	atua rerorero	-	-
+T	Bv11	51	ma to rutu	ko te tagata	Bv11#41	1
+T	Bv12	16	mai tae rutu hia i te pahu	mai tae oho te rima	Bv12#12	-1
+T	Bv12	27	mai tae rutu hia te pahu	e rima oho	Bv12#20	-1
+D1	Ab1	2	rutua te pahu	rutua te maeva	-	-
+D1	Ab1	3	rutua te maeva	atua rerorero	-	-
+D1	Cb1	6	rutua	te pahu	-	-
+D1	Cb1	7	te pahu	rutua te maeva	-	-
+D1	Cb1	8	rutua te maeva	atua rerorero	-	-
+D1	Bv11	51	ma to rutu	ko te tagata	Bv11#41	1
+D1	Bv12	16	mai tae rutu hia i te pahu	mai tae oho te rima	Bv12#12	-1
+D1	Bv12	27	mai tae rutu hia te pahu	e rima oho	Bv12#20	-1
+D2	Ab1	2	rutua te pahu	rutua te maeva	-	-
+D2	Ab1	3	rutua te maeva	atua rerorero	-	-
+D2	Cb1	6	rutua	te pahu	-	-
+D2	Cb1	7	te pahu	rutua te maeva	-	-
+D2	Cb1	8	rutua te maeva	atua rerorero	-	-
+D2	Bv11	51	ma to rutu	ko te tagata	-	-
+D2	Bv12	16	mai tae rutu hia i te pahu	mai tae oho te rima	Bb12#12	0
+D2	Bv12	27	mai tae rutu hia te pahu	e rima oho	Bb12#20	0
+RRC	Ab1	2	rutua te pahu	rutua te maeva	-	-
+RRC	Ab1	3	rutua te maeva	atua rerorero	-	-
+RRC	Cb1	6	rutua	te pahu	-	-
+RRC	Cb1	7	te pahu	rutua te maeva	-	-
+RRC	Cb1	8	rutua te maeva	atua rerorero	-	-
+RRC	Bv11	51	ma to rutu	ko te tagata	Bb11-041	1
+RRC	Bv12	16	mai tae rutu hia i te pahu	mai tae oho te rima	Bb12-013	-1
+RRC	Bv12	27	mai tae rutu hia te pahu	e rima oho	Bb12-021	-1
