@@ -1,0 +1,17 @@
+c	vecinos_por_lado	z	evaluables_unidos	evaluables_abiertos	pares	unidos	abiertos	entre_familias	codigos
+T	1	todos	33	226	0	0	0	0	
+T	1	puros	15	145	0	0	0	0	
+T	2	todos	33	226	0	0	0	0	
+T	2	puros	15	145	0	0	0	0	
+D1	1	todos	34	229	0	0	0	0	
+D1	1	puros	16	145	0	0	0	0	
+D1	2	todos	34	229	0	0	0	0	
+D1	2	puros	16	145	0	0	0	0	
+D2	1	todos	51	225	1	1	1	0	71
+D2	1	puros	26	142	1	1	1	0	71
+D2	2	todos	51	225	0	0	0	0	
+D2	2	puros	26	142	0	0	0	0	
+RRC	1	todos	227	272	7	5	7	0	2/76/79/83/600
+RRC	1	puros	132	132	3	1	3	0	2
+RRC	2	todos	227	272	1	1	1	0	83
+RRC	2	puros	132	132	0	0	0	0	
