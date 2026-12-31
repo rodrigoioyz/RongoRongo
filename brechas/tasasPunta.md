@@ -25,7 +25,7 @@ Se indica la diferencia en puntos porcentuales entre la tasa observada y la de r
 | *hokohuki* con determinante | 48 / 29,53 | +15,7 | +4,2 | +24,3 | +36,1 |
 | *huki* verbal | 6 / 6,64 | −1,1 | +9,7 | +13,0 | +17,3 |
 | *vero* verbal | 2 / 2,37 | −1,7 | −8,4 | +15,8 | +30,3 |
-| *tuu* verbal | 17 / 8,44 | +11,4 | −2,0 | −7,3 | +1,1 |
+| *tuu* verbal | 17 / 8,44 | +11,4 | −2,0 | −7,3 | −10,2 |
 
 **El grupo con 004 aparece cerca del marco nominal de *ihe* en 39 de 97 posiciones gráficas.** El denominador abarca las 20 líneas que tienen tanto ese marco como 004. Para *hokohuki* con determinante son 48/118. En los tres casos de *hokohuki* tras marcador verbal hay pocos datos. Para *huki* verbal se reúnen 59 grupos con 004 y el resultado queda cerca de la referencia.
 
