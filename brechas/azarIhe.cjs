@@ -1,4 +1,4 @@
-+'use strict'
+'use strict'
 // B876. Repetir la selección del mejor código en cada desplazamiento, sin cambiar los signos.
 const {tabla,assert}=require('./base.cjs')
 const {ed,ok}=require('./tercera003.cjs')

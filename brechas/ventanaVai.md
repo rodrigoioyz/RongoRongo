@@ -1,4 +1,4 @@
-+# B878 · Localizar *maitaki* y *maharoga* en Ab6 mediante el intervalo de *vai*
+# B878 · Localizar *maitaki* y *maharoga* en Ab6 mediante el intervalo de *vai*
 
 31 de diciembre de 2026 · [Programa](puentesAa7.cjs) · [Cadencias](alternanciasVai.tsv) · [Primer tramo](ventanaVai.tsv) · [Serie siguiente](seriesAb6.tsv) · [Cotejo de once posiciones](segundaAb6.tsv)
 

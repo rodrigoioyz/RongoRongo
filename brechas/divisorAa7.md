@@ -1,4 +1,4 @@
-+# B877 · Divisor vertical, unión y forma de 004
+# B877 · Divisor vertical, unión y forma de 004
 
 31 de diciembre de 2026 · [Plan](planAa7.md) · [Lectura visual numerada](lecturaRasgosAa7.tsv) · [Programa y verificación](divisorAa7.cjs) · [Concordancia por W](divisorVoz.tsv) · [Sensibilidad](divisorResumen.tsv)
 

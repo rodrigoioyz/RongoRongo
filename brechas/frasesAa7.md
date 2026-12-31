@@ -1,4 +1,4 @@
-+# B874 · Una pareja de palabras y un cambio de extensión en Aa7
+# B874 · Una pareja de palabras y un cambio de extensión en Aa7
 
 31 de diciembre de 2026 · [Plan](planAa7.md) · [Programa](frasesAa7.cjs) · [Seis fórmulas](frasesAa7.tsv) · [Páginas](paginasAa7.tsv) · [Cortes](cortesAa7.tsv)
 

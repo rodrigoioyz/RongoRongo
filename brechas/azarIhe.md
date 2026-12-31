@@ -1,4 +1,4 @@
-+# B876 · ¿Qué parte de *ihe ihe tau* se relaciona con 004?
+# B876 · ¿Qué parte de *ihe ihe tau* se relaciona con 004?
 
 31 de diciembre de 2026 · [Programa](azarIhe.cjs) · [Máximo entre todos los candidatos](azarIhe.tsv) · [Controles léxicos](partesIhe.tsv) · [Ab8 completa para las siete posiciones](sieteAb8.tsv)
 

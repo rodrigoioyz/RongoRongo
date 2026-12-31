@@ -1,4 +1,4 @@
-+# B873 · ¿Pasa una repetición de un lado al otro de las estrellas?
+# B873 · ¿Pasa una repetición de un lado al otro de las estrellas?
 
 31 de diciembre de 2026 · [Balance anterior](guia72.md) · [Seis posiciones conocidas](maharogaAnclas.tsv) · [Comparación previa de las ocho parejas](maharoga.md)
 

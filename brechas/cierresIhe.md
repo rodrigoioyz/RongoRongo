@@ -1,4 +1,4 @@
-+# B875 · ¿Qué hay junto a *ihe ihe tau* fuera de Aa7?
+# B875 · ¿Qué hay junto a *ihe ihe tau* fuera de Aa7?
 
 31 de diciembre de 2026 · [Plan](planAa7.md) · [Programa](cierresIhe.cjs) · [Cada ocurrencia](cierresIhe.tsv) · [Rivales](rivalesIhe.tsv) · Ventanas de [T](ventanasIheT.tsv), [D1](ventanasIheD1.tsv), [D2](ventanasIheD2.tsv) y [RRC](ventanasIheRRC.tsv)
 

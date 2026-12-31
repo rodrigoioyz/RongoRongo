@@ -1,4 +1,4 @@
-+'use strict'
+'use strict'
 // B874. W y vocabulario de M22. División de las páginas indicada por Barthel, sección XV.
 const {tabla,assert}=require('./base.cjs')
 const {filas,glosa}=require('./tupu.cjs')

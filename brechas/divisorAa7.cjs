@@ -1,4 +1,4 @@
-+'use strict'
+'use strict'
 // B877. El recuento visual de los calcos es un dato de entrada.
 const {tabla,assert}=require('./base.cjs')
 const {datos}=require('./cierresIhe.cjs')

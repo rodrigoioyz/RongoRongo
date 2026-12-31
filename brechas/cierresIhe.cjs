@@ -1,4 +1,4 @@
-+'use strict'
+'use strict'
 // B875. Proyectar cada G sin mirar palabras. Un G se consume una sola vez por contraste.
 const {tabla,assert}=require('./base.cjs')
 const {filas,glosa}=require('./tupu.cjs')

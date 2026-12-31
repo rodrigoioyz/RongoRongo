@@ -1,4 +1,4 @@
-+'use strict'
+'use strict'
 // B878–B879. Buscar intervalos por anclas, conservando el orden de la voz.
 // Para Ev se invierten solo los grupos, como en B867.
 const {tabla,assert}=require('./base.cjs')
