@@ -14,3 +14,4 @@
 - [B777 · Dos manos junto a 600 en P y una mano adicional en Q](tres69.md) — En 19 de 21 marcos H, P y Q conservan 006. Los dos contrastes involucran al ave 600. En Pr11 y Qv2 es Q la que muestra el brazo levantado en otra figura.
 - [B778 · Prueba de una función común del brazo en 600, 230 y 027](planAccion.md) — Se reserva una figura completa por turno y se separan la postura, la codificación y la función en la oración.
 - [B779 · Quince grupos simples con brazo en tres familias](basesAccion.md) — En las figuras humanas y las aves cambia una postura. En 027 se incorpora una extremidad que la figura sencilla no muestra. Barthel separa las manos de 405 y 606.
+- [B780 · Prueba de predicción entre figuras distintas](predecirAccion.md) — La predicción del brazo de 600 queda cerca del azar. Solo entran dos positivos de 027 y en la prueba estricta ninguno de 230. No se identifica un entorno compartido de acción.
