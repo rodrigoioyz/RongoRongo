@@ -52,3 +52,4 @@
 - [B809 · Precedentes a ambos lados y control por línea](precedentes450.md) — Al ocultar las cuatro respuestas queda un tercer signo en N. La ventaja de contar la línea depende de incluir las variantes.
 - [B810 · El elemento 003 al otro lado de 050](derecha003.md) — Los dos lugares de B y R son los únicos entre 66 con X.3 en RRC. T deja R en duda e incorpora H si se permiten variantes.
 - [B811 · El 004 de Qv3 y la propuesta de ahu](distancia74.md) — Un desplazamiento fijo de 004 ante el cambio de 606 a 607 falla en Qr8. El grupo intermedio contiene 578.
+- [B812 · El 004 de P y Q ante una continuación compartida](ancla070.md) — En las dos versiones 004 queda dos grupos antes del 070, pero la figura doble pasa de un lado al otro. H comienza en 070.
