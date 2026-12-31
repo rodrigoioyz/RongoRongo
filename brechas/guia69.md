@@ -17,3 +17,4 @@
 - [B780 · Prueba de predicción entre figuras distintas](predecirAccion.md) — La predicción del brazo de 600 queda cerca del azar. Solo entran dos positivos de 027 y en la prueba estricta ninguno de 230. No se identifica un entorno compartido de acción.
 - [B781 · Qué se conserva al retirar solo una mano](quitarBrazo.md) — Un único contraste exacto conserva ambos grupos vecinos. En el Bastón hay dos coincidencias parciales y el componente 076 se mantiene con la mano y sin ella.
 - [B782 · Un brazo visible sin 6 en la transcripción](ocultarI.md) — En el Bastón, Ia14-057 muestra los dedos, aunque se etiqueta 600.76. El lugar corresponde a Ia12:56, 606.076 en T. Se cotejaron otras 38 posiciones sin usar la figura central para alinearlas.
+- [B783 · Tres figuras en U ante los mismos siete componentes](campo77.md) — La continuación de E, H y R admite 027 con o sin mano. En otra serie 027.006 alterna con 005j. La glosa histórica haŋa no decide la función.
