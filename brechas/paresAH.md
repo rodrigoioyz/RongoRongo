@@ -1,12 +1,14 @@
 # B747 · Dos glosas sobre plátanos y una prueba de las 210 parejas
 
+> [Revisión B752](ruaAH.md). La segunda palabra coincide en forma. La cantidad «dos» es plausible en 19 y sigue abierta en 20 por la diferencia entre *e* y *he*.
+
 31 de diciembre de 2026 · [H, foto de la p. 8](https://evols.library.manoa.hawaii.edu/bitstreams/8c5ad8ee-578a-4829-b6c3-86e8d50e9b4c/download#page=5) · [A y H, tabla 1](https://evols.library.manoa.hawaii.edu/bitstreams/c162b71e-9758-43f4-93d1-d2f718261fc9/download#page=4) · [210 parejas](paresAH.tsv) · [Contraste con E](vocabularioE.tsv) · [Programa](paresAH.cjs)
 
 **Las posiciones 19 y 20 forman una de las dos parejas con más vocabulario compartido bajo dos criterios distintos.** Es la única que se mantiene entre las primeras con ambos criterios en el recuento base. El tema de las explicaciones es reconocible. Lo que representa la parte compartida de los dibujos sigue sin aislarse.
 
 ## De la foto a la pregunta
 
-En H 8, renglones 4 y 5, la figura doblemente arqueada de 19 se parece a la primera parte de 20. La segunda continúa con otros trazos. [Horley y López Labbé, 2015, pp. 24–26](https://hdl.handle.net/10524/75827) ya relacionan ambas explicaciones con plátanos. Si se conservara una lectura literal del dibujo simple al principio del compuesto, esperaríamos que el arranque de las glosas se mantuviera al ampliar el dibujo. La cantidad coincide, pero el resto se reorganiza.
+En H 8, renglones 4 y 5, la figura doblemente arqueada de 19 se parece a la primera parte de 20. La segunda continúa con otros trazos. [Horley y López Labbé, 2015, pp. 24–26](https://hdl.handle.net/10524/75827) ya relacionan ambas explicaciones con plátanos. Si se conservara una lectura literal del dibujo simple al principio del compuesto, esperaríamos que el arranque de las glosas se mantuviera al ampliar el dibujo. La segunda palabra coincide, pero el resto se reorganiza.
 
 La posición de cada signo se toma de la figura 1 del estudio. **19 y 20 son puestos de la lista y no números de Barthel.** En la atribución propuesta por los autores, 19 remite a XI y 20 a XIII de Philippi. Tampoco son dos signos consecutivos sobre la madera por el hecho de aparecer juntos en la lista.
 

@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B752 · ¿Es numeral la segunda palabra de 19 y 20?](brechas/ruaAH.md)** · [Concordancias](brechas/formasRua.tsv)
+
+La distinción entre *e rua* y *he rua* impide dar por segura una cantidad idéntica. La glosa 20 admite también una construcción ordinal o una expresión agrícola. Se actualizan las notas de B747 y B748.
+
 **[B751 · Las demás glosas frente a nueve textos y E](brechas/cotejoAH.md)** · [Resultados](brechas/tramosAH.tsv) · [Cortes](brechas/divisionesAH.tsv) · [Programa](brechas/cotejoAH.cjs)
 
 A3 se puede recomponer en el relato de Oroi solo si se divide una palabra y se invierten dos tramos breves. Ninguna de las trece versiones evaluables para dos fragmentos de tres o más palabras cumplió ese criterio en la muestra.

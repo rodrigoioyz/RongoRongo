@@ -1,5 +1,7 @@
 # B748 · La glosa 20 de A y dos fórmulas de otra mano
 
+> [B749](edicionesA131.md) confirma ambos finales en una edición de 1972. [B752](ruaAH.md) retira la identificación automática de *rua* con un numeral en A20. Se conserva la prueba de orden.
+
 31 de diciembre de 2026 · [Prueba](bloquesA.cjs) · [Resultados](bloquesA.tsv) · [Las 210 parejas](paresAH.md) · [Las manos de A](transmisionAHE.md)
 
 **Una transcripción secundaria de la figura 131 permite recomponer las últimas diez palabras de la glosa 20 de A uniendo dos finales de frase en orden inverso.** Las doce palabras completas no se recuperan. Es un indicio de que el redactor de la glosa pudo reunir expresiones en circulación. La dirección del préstamo y la lectura de las letras en la figura 131 quedan abiertas.
@@ -14,7 +16,7 @@
 
 | En A20, contado desde 1 | En los dos enunciados de la figura 131 | Longitud |
 |---|---|---:|
-| Palabras 1–2, comienzo con numeral | No se reproduce el par. Falta *rua* en estos dos enunciados. | 2 |
+| Palabras 1–2, comienzo con *he rua* | No se reproduce el par. Falta *rua* en estos dos enunciados. | 2 |
 | Palabras 3–6, *maika mo te koro* | Final del segundo, palabras 7–10 | 4 |
 | Palabras 7–12, *i kuni i kuni te kahui* | Final del primero, palabras 8–13 | 6 |
 
@@ -30,7 +32,7 @@ Se quitaron las comas y los puntos y se unificaron mayúsculas. Se usaron identi
 | Tras retirar el arranque de dos palabras | 6 de 10 | 7 de 10 | Una, con los dos bloques invertidos |
 | Mismo tramo cambiando las dos ocurrencias de *kuni* a *kumi* solo en el objetivo | 4 de 10 | 5 de 10 | Ninguna |
 
-El último ensayo mide cuánto depende la coincidencia de una consonante. Es una modificación artificial, no una transcripción de H. La selección de los enunciados y la exclusión del arranque se hicieron tras detectar la semejanza. La unicidad del corte se refiere únicamente a este par de enunciados. No se estima una probabilidad, no se afirma que el patrón sea único en la tradición y no se presupone que el numeral pertenezca a la parte arqueada del dibujo.
+El último ensayo mide cuánto depende la coincidencia de una consonante. Es una modificación artificial, no una transcripción de H. La selección de los enunciados y la exclusión del arranque se hicieron tras detectar la semejanza. La unicidad del corte se refiere únicamente a este par de enunciados. No se estima una probabilidad, no se afirma que el patrón sea único en la tradición y no se presupone que *rua* pertenezca a la parte arqueada del dibujo.
 
 ## Consecuencia para la dirección de copia
 

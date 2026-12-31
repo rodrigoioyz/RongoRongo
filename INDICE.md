@@ -100,6 +100,7 @@
 - [B749 · Dos ediciones del pasaje agrícola y el inventario de plátanos](brechas/edicionesA131.md)
 - [B750 · El matador, la víctima y la separación de H10–11](brechas/limiteH11.md)
 - [B751 · Cotejo externo de las 42 versiones de A y H](brechas/cotejoAH.md) · [Resultados](brechas/tramosAH.tsv) · [Cortes](brechas/divisionesAH.tsv) · [Programa](brechas/cotejoAH.cjs)
+- [B752 · El contraste entre e rua y he rua y el contenido de las cestas](brechas/ruaAH.md) · [Concordancias](brechas/formasRua.tsv)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
