@@ -1,0 +1,40 @@
+id	ini	fin	nombre	dir	voz	candidatos
+Aa2	85	85	ihe	antes	e ihe tau ma to manu	Ar2-081
+Aa3	5	6	ihe	despues	e manu / ma to ihe	-
+Aa3	6	7	ihe	antes	ma to ihe / e manu tuu taga	-
+Aa3	59	60	ihe	despues	ka huki te manu / ma to ihe	-
+Aa4	3	4	ihe	antes	ma to ihe / e manu rere	-
+Aa4	63	64	ihe	despues	kua rere ki te manu / ki te ihe	-
+Aa4	64	65	ihe	antes	ki te ihe / kua rere te manu	Ar4-057
+Aa4	67	68	ihe	despues	ko te manu kua agau / ki te ihe	Ar4-059
+Aa4	71	72	ihe	antes	ki to ihe / te manu kua rere	Ar4-062
+Aa4	76	77	ihe	despues	ko te manu kua moe / ki to ihe	-
+Aa4	90	91	ihe	antes	e ihe / to manu	Ar4-081
+Aa4	93	94	ihe	antes	ko te ihe / kua agau e te manu	Ar4-081|Ar4-083
+Aa5	92	93	ihe	despues	e manu pao / i tona ihe	-
+Aa6	5	6	ihe	despues	eaha te manu pao / i te ihe	-
+Aa6	36	37	ihe	despues	e kua huki te gutu o te manu / ma to ihe	-
+Aa6	37	38	ihe	antes	ma to ihe / te manu ariga piri erua	-
+Aa6	62	63	ihe	antes	e ihe tagata kua toki / o te manu	-
+Ab3	5	6	hokohuki	antes	no te hokohuki / ki te manu	-
+Ab5	3	4	ihe	antes	ma te ihe / ma te manu moe	Av5-003
+Ab5	11	11	ihe	antes	i ihe manu ka rere	-
+Ab5	47	48	ihe	despues	ko te manu tiaki i te ariki / ihe maro	-
+Ab6	109	110	ihe	antes	ma te ihe tau / o tona manu	-
+Ab8	76	77	ihe	antes	ihe ihe tau / i te manu rere	Av8-069
+Ca11	17	17	ihe	antes	ihe manu kara etahi	-
+Cb2	16	16	ihe	antes	ihe manu ra	-
+Cb5	10	11	hokohuki	antes	te hokohuki / kua kake te manu puoko erua	-
+Cb7	4	5	hokohuki	antes	te hokohuki / rere te manu	-
+Cb7	8	9	hokohuki	antes	te hokohuki / rere te manu	-
+Cb7	9	10	hokohuki	despues	rere te manu / te hokohuki	-
+Cb8	10	11	hokohuki	antes	te hokohuki ma te maro / ka ke te manu ki te maro	-
+Cb10	26	27	hokohuki	antes	te hokohuki / manu rere	Cv10-019
+Cb12	12	13	hokohuki	antes	te hokohuki / manu rere	Cv12-012
+Bv4	23	24	hokohuki	antes	ma te hokohuki / kua rere te manu	-
+Bv9	44	45	hokohuki	despues	eaha te manu rere / ki te hokohuki	-
+Bv9	61	62	hokohuki	despues	eaha te manu iti pepepepe / mau i te hokohuki	-
+Bv10	17	17	ihe	antes	ihe hokohuki ka rere te manu	-
+Bv10	17	17	hokohuki	antes	ihe hokohuki ka rere te manu	-
+Bv10	26	26	hokohuki	despues	ka oho ka rere ki te manu vaero rua ma te hokohuki	-
+Ev2	15	16	hokohuki	antes	hokohuki / manu	-

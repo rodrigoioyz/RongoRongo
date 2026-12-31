@@ -1,0 +1,56 @@
+c	id	ref	G	dibujo	forma	centro	dir	W1	W2	texto	inverso	W3	W4
+T	Aa2	Aa2#81	81	004.600	4.600	84	antes	85-85 ihe	85-85 ihe	e ihe tau ma to manu	-	85-85 ihe	85-85 ihe
+T	Aa3	Aa3#51	51	400o.004	400.4	56	despues	-	-	-	-	-	59-60 ihe
+T	Aa4	Aa4#57	57	004.660	4.660	64	antes	64-65 ihe	64-65 ihe	ki te ihe / kua rere te manu	63-64 ihe	64-65 ihe	64-65 ihe
+T	Aa4	Aa4#59	59	600.004	600.4	67	despues	67-68 ihe	67-68 ihe	ko te manu kua agau / ki te ihe	-	67-68 ihe	63-64 ihe|67-68 ihe
+T	Aa4	Aa4#62	62	004.600	4.600	70	antes	-	71-72 ihe	ki to ihe / te manu kua rere	-	71-72 ihe	71-72 ihe
+T	Aa4	Aa4#81	81	004.600	4.600	92	antes	-	90-91 ihe|93-94 ihe	e ihe / to manu | ko te ihe / kua agau e te manu	-	90-91 ihe|93-94 ihe	90-91 ihe|93-94 ihe
+T	Aa4	Aa4#83	83	004.600	4.600	94	antes	93-94 ihe	93-94 ihe	ko te ihe / kua agau e te manu	-	93-94 ihe	90-91 ihe|93-94 ihe
+T	Ab5	Ab5#4	4	004.660	4.660	5	antes	-	3-4 ihe	ma te ihe / ma te manu moe	-	3-4 ihe	3-4 ihe
+T	Ab5	Ab5#14	14	600.004	600.4	17	despues	-	-	-	-	-	-
+T	Ab8	Ab8#66	66	004.600	4.600	78	antes	-	76-77 ihe	ihe ihe tau / i te manu rere	-	76-77 ihe	76-77 ihe
+T	Cb10	Cb10#19	19	4.600	4.600	26	antes	26-27 hokohuki	26-27 hokohuki	te hokohuki / manu rere	-	26-27 hokohuki	26-27 hokohuki
+T	Cb12	Cb12#12	12	4.400	4.400	13	antes	12-13 hokohuki	12-13 hokohuki	te hokohuki / manu rere	-	12-13 hokohuki	12-13 hokohuki
+T	Bv9	Bv9#9	9	400.4	400.4	11	despues	-	-	-	-	-	-
+T	Ev2	Ev2#17	17	400.4	400.4	20	despues	-	-	-	-	-	-
+D1	Aa2	Aa2#81	81	4.600	4.600	84	antes	85-85 ihe	85-85 ihe	e ihe tau ma to manu	-	85-85 ihe	85-85 ihe
+D1	Aa3	Aa3#51	51	400.4	400.4	56	despues	-	-	-	-	-	59-60 ihe
+D1	Aa4	Aa4#57	57	4.660	4.660	64	antes	64-65 ihe	64-65 ihe	ki te ihe / kua rere te manu	63-64 ihe	64-65 ihe	64-65 ihe
+D1	Aa4	Aa4#59	59	600.4	600.4	67	despues	67-68 ihe	67-68 ihe	ko te manu kua agau / ki te ihe	-	67-68 ihe	63-64 ihe|67-68 ihe
+D1	Aa4	Aa4#62	62	4.600	4.600	70	antes	-	71-72 ihe	ki to ihe / te manu kua rere	-	71-72 ihe	71-72 ihe
+D1	Aa4	Aa4#81	81	4.600	4.600	92	antes	-	90-91 ihe|93-94 ihe	e ihe / to manu | ko te ihe / kua agau e te manu	-	90-91 ihe|93-94 ihe	90-91 ihe|93-94 ihe
+D1	Aa4	Aa4#83	83	4.600	4.600	94	antes	93-94 ihe	93-94 ihe	ko te ihe / kua agau e te manu	-	93-94 ihe	90-91 ihe|93-94 ihe
+D1	Ab5	Ab5#4	4	4.660	4.660	5	antes	-	3-4 ihe	ma te ihe / ma te manu moe	-	3-4 ihe	3-4 ihe
+D1	Ab5	Ab5#14	14	600.4	600.4	17	despues	-	-	-	-	-	-
+D1	Ab8	Ab8#66	66	4.600	4.600	78	antes	-	76-77 ihe	ihe ihe tau / i te manu rere	-	76-77 ihe	76-77 ihe
+D1	Cb10	Cb10#19	19	4.600	4.600	26	antes	26-27 hokohuki	26-27 hokohuki	te hokohuki / manu rere	-	26-27 hokohuki	26-27 hokohuki
+D1	Cb12	Cb12#12	12	4.400	4.400	13	antes	12-13 hokohuki	12-13 hokohuki	te hokohuki / manu rere	-	12-13 hokohuki	12-13 hokohuki
+D1	Bv9	Bv9#9	9	400.4	400.4	11	despues	-	-	-	-	-	-
+D1	Ev2	Ev2#17	17	400.4	400.4	20	despues	-	-	-	-	-	-
+D2	Aa2	Aa2#81	81	4.600	4.600	84	antes	85-85 ihe	85-85 ihe	e ihe tau ma to manu	-	85-85 ihe	85-85 ihe
+D2	Aa3	Aa3#51	51	400.4	400.4	56	despues	-	-	-	-	-	59-60 ihe
+D2	Aa4	Aa4#57	57	4.660	4.660	64	antes	64-65 ihe	64-65 ihe	ki te ihe / kua rere te manu	63-64 ihe	64-65 ihe	64-65 ihe
+D2	Aa4	Aa4#59	59	600.4	600.4	67	despues	67-68 ihe	67-68 ihe	ko te manu kua agau / ki te ihe	-	67-68 ihe	63-64 ihe|67-68 ihe
+D2	Aa4	Aa4#62	62	4.600	4.600	70	antes	-	71-72 ihe	ki to ihe / te manu kua rere	-	71-72 ihe	71-72 ihe
+D2	Aa4	Aa4#81	81	4.600	4.600	92	antes	-	90-91 ihe|93-94 ihe	e ihe / to manu | ko te ihe / kua agau e te manu	-	90-91 ihe|93-94 ihe	90-91 ihe|93-94 ihe
+D2	Ab5	Ab5#3	3	4.660	4.660	4	antes	3-4 ihe	3-4 ihe	ma te ihe / ma te manu moe	-	3-4 ihe	3-4 ihe
+D2	Ab5	Ab5#13	13	600.4	600.4	16	despues	-	-	-	-	-	-
+D2	Ab8	Ab8#69	69	4.600	4.600	77	antes	76-77 ihe	76-77 ihe	ihe ihe tau / i te manu rere	-	76-77 ihe	76-77 ihe
+D2	Cb10	Cb10#19	19	4.600	4.600	26	antes	26-27 hokohuki	26-27 hokohuki	te hokohuki / manu rere	-	26-27 hokohuki	26-27 hokohuki
+D2	Cb12	Cb12#12	12	4.400	4.400	13	antes	12-13 hokohuki	12-13 hokohuki	te hokohuki / manu rere	-	12-13 hokohuki	12-13 hokohuki
+D2	Bv9	Bb9#8	8	400.4	400.4	10	despues	-	-	-	-	-	-
+D2	Ev2	Eb2#16	16	400.4	400.4	21	despues	-	-	-	-	-	-
+RRC	Aa2	Ar2-081	81	4.600	4.600	84	antes	85-85 ihe	85-85 ihe	e ihe tau ma to manu	-	85-85 ihe	85-85 ihe
+RRC	Aa3	Ar3-052	52	600.4	600.4	56	despues	-	-	-	-	-	59-60 ihe
+RRC	Aa4	Ar4-057	57	4.660	4.660	64	antes	64-65 ihe	64-65 ihe	ki te ihe / kua rere te manu	63-64 ihe	64-65 ihe	64-65 ihe
+RRC	Aa4	Ar4-059	59	600.4	600.4	67	despues	67-68 ihe	67-68 ihe	ko te manu kua agau / ki te ihe	-	67-68 ihe	63-64 ihe|67-68 ihe
+RRC	Aa4	Ar4-062	62	4.600	4.600	70	antes	-	71-72 ihe	ki to ihe / te manu kua rere	-	71-72 ihe	71-72 ihe
+RRC	Aa4	Ar4-081	81	4.600	4.600	92	antes	-	90-91 ihe|93-94 ihe	e ihe / to manu | ko te ihe / kua agau e te manu	-	90-91 ihe|93-94 ihe	90-91 ihe|93-94 ihe
+RRC	Aa4	Ar4-083	83	4.600	4.600	94	antes	93-94 ihe	93-94 ihe	ko te ihe / kua agau e te manu	-	93-94 ihe	90-91 ihe|93-94 ihe
+RRC	Ab5	Av5-003	3	4.660	4.660	4	antes	3-4 ihe	3-4 ihe	ma te ihe / ma te manu moe	-	3-4 ihe	3-4 ihe
+RRC	Ab5	Av5-013	13	600.4	600.4	16	despues	-	-	-	-	-	-
+RRC	Ab8	Av8-069	69	4.600	4.600	77	antes	76-77 ihe	76-77 ihe	ihe ihe tau / i te manu rere	-	76-77 ihe	76-77 ihe
+RRC	Cb10	Cv10-019	19	4.600	4.600	26	antes	26-27 hokohuki	26-27 hokohuki	te hokohuki / manu rere	-	26-27 hokohuki	26-27 hokohuki
+RRC	Cb12	Cv12-012	12	4.600	4.600	13	antes	12-13 hokohuki	12-13 hokohuki	te hokohuki / manu rere	-	12-13 hokohuki	12-13 hokohuki
+RRC	Bv9	Bb9-008	8	400v.4	400.4	10	despues	-	-	-	-	-	-
+RRC	Ev2	Ev2-016	16	600.4	600.4	21	despues	-	-	-	-	-	-
