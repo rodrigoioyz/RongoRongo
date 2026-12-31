@@ -1,0 +1,6 @@
+capa	ochos	arcos	pares	con9	conLosTres	arcoCon9	arcoCon8
+RRC	8	40	11093	542	5	2	4
+T_literal	8	40	8821	326	0	0	0
+T_Mamari	81	42	8821	326	1	1	0
+T_P	8	43	8821	326	1	0	1
+T_amplia	8,81	40,41,42,43	8821	326	3	2	2

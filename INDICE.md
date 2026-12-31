@@ -114,6 +114,7 @@
 - [B763 · Inversión local, paralelos de H/P/Q y el caso de Londres](brechas/marcos009.md) · [Ventanas](brechas/anclas009.tsv)
 - [B764 · La posición tras 076 y las diez asignaciones de la inversión](brechas/posicion009.md) · [Controles](brechas/otrasPosiciones009.tsv)
 - [B765 · Los siete finales adicionales de RRC y el caso de I 14](brechas/limite076.md) · [Contextos](brechas/limite076.tsv)
+- [B766 · El arco junto a 009, la propuesta raŋi y el balance de la inversión](brechas/techo009.md) · [Ventanas](brechas/distribucion009.tsv)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

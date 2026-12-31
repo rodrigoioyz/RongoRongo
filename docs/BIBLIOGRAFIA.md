@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B766.** [Valério, 2024, pp. 221–222](https://doi.org/10.1093/oso/9780198908746.003.0011), [POLLEX, LAGI.2](https://pollex.eva.mpg.de/entry/lagi.2/) y [RRC, transcripción digital](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/corpus_transliterations.json).
 - **B765.** [Barthel, p. 163, elementos en posición de cabeza](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=173) y [comienzo de I 14](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=84), cotejados con [RRC](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/corpus_transliterations.json).
 - **B764.** [De Souza, archivo I.csv, revisión ac2f977](https://github.com/jgregoriods/santiago-staff/blob/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv). [Inventario de los remates con el mismo filtro](../brechas/otrosFinales009.tsv).
 - **B763.** [RRC digital, gpblaney, versión 9311a34](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/corpus_transliterations.json), [Bv8](https://www.kohaumotu.org/rongorongo_org/b/bv0708.html), [Sa6](https://kohaumotu.org/rongorongo_org/s/sa0506.html) y [tablilla K, reproducción de Chauvet](https://commons.wikimedia.org/wiki/File:Rongorongo_K-r_Small_London.jpg).

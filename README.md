@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B766 · Qué cambia al invertir 009 y qué admite la lectura raŋi](brechas/techo009.md)** · [Los dibujos y contextos](brechas/marcos009.md) · [El control de I 11](brechas/posicion009.md)
+
+En los dibujos cotejados, al bajar la punta el enlace llega por arriba. La vecindad del pez no decide el giro. La serie de A, H, P y Q cierra con dos entradas sucesivas. La comparación con Mamari muestra que el arco cambia de figura y no permite trasladar una lectura al Bastón.
+
 **[B765 · Cinco de cinco y siete de doce según cómo se divida la figura](brechas/limite076.md)** · [Concordancia](brechas/calcosLimite076.tsv)
 
 RRC confirma la posición de los cinco remates de T. Añade cabezas, duplicaciones y órdenes distintos. En I 14 una punta recta precede a dos figuras 724, rotuladas 700w en RRC.
