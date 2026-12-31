@@ -1,0 +1,13 @@
+capa	signo	uso	marcos	vacio	cambioUnion
+T	6	soloUnido	8	1	0
+T	6	soloSuelto	0	0	0
+T	6	ambos	0	0	0
+T	9	soloUnido	3	0	1
+T	9	soloSuelto	0	0	0
+T	9	ambos	0	0	0
+RRC	6	soloUnido	46	9	2
+RRC	6	soloSuelto	2	1	0
+RRC	6	ambos	1	0	1
+RRC	9	soloUnido	5	0	1
+RRC	9	soloSuelto	2	0	0
+RRC	9	ambos	2	0	2

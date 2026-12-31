@@ -1,0 +1,70 @@
+capa	signo	marco	uso	ausencia	cambioUnion	sitios	muestra
+T	6	600.27|700.11	soloUnido	1	0	Bv6#21.1_Bv6#22.1=final Qv4#15.1_Qv4#16.1=vacioSeparado Pv3#30.1_Pv3#31.1=vacioSeparado Hv1#24.1_Hv1#25.1=vacioSeparado	600 027.006 700 011 / 600 027 700 011 / 600 027 700c 011 / 600 027 700 011
+T	6	1.62|1.20	soloUnido	0	0	Qr3#10.1_Qr3#11.1=final Pr3#16.1_Pr3#17.1=final	001 062.006 001 020Vay / 001t 062y.006 001t 020
+T	6	600.4|42.3	soloUnido	0	0	Qr3#16.1_Qr3#17.2=inicio Hr3#28.1_Hr3#29.2=inicio	600a 004 006.042.003a / 600 004 006.042.003a
+T	6	206.73|200.73	soloUnido	0	0	Gr2#6.1_Gr2#7.1=final Kr2#16.1_Kr2#17.1=final	206s 073.006 200 073 / 206s 073.006 200 073
+T	6	200.73|222.73	soloUnido	0	0	Gr2#8.1_Gr2#9.1=final Kr2#18.1_Kr2#19.1=final	200 073.006 222 073V / 200 073.006 222 073V
+T	6	222.73|451.73	soloUnido	0	0	Gr2#10.1_Gr2#11.1=final Kr2#20.1_Kr2#21.1=final	222 073V.006 451 073 / 222 073V.006 451 073
+T	6	3.5|10.380	soloUnido	0	0	Gr4#5.1_Gr4#5.3=interior Kr5#2.1_Kr5#2.3=interior	003 005.006.010 380 / 003 005.006.010 380
+T	6	3.200|3.180	soloUnido	0	0	Pv8#59.1_Pv8#60.2=inicio Hv7#23.1_Hv7#24.2=inicio	003a 200 006x.003a 180f / 003a 200 006x.003a 180f
+T	9	45.61|260.1	soloUnido	0	0	Bv9#27.2_Bv9#28.1=final Gr1#6.2_Gr1#7.1=final Kr1#4.2_Kr1#5.1=final	045.061.009 260.001 / 045.061.009 260.001 / 045.061.009 260.001
+T	9	3.1|5.74	soloUnido	0	1	Pr1#28.1_Pr1#28.3=interior Hr1#30.1_Hr1#31.2=inicio	003a 001.009.005 006.074f / 003a 001a 009.005k 006.074af
+T	9	5.246|244.244	soloUnido	0	0	Pr1#34.1_Pr1#35.1=final Hr1#43.1_Hr1#44.1=final	005j 246.009 244 009a.244 / 005j 246.009 244 009a 244
+RRC	6	62.600|4.600	soloUnido	1	0	Ba10#7.1_Ba10#8.1=vacioSeparado Pr8#36.1_Pr8#37.1=final	62 600 4 600 / 62 600.6 4.600
+RRC	6	63.4|670.700	soloUnido	0	0	Ba10#21.2_Ba10#22.1=final Hr9#24.1_Hr9#25.1=final Qr9#20.1_Qr9#21.1=final	63.4.6 670 700 / 63 4.6 670 700 / 63 4.6 670 700
+RRC	6	256.4|50.4	soloUnido	0	0	Bb10#35.2_Bb10#36.1=final Rv5#24.2_Rv5#25.1=final	256.4.6 50 4a / 256.4.6 50 4a
+RRC	6	62.1|1.3	soloSuelto	1	0	Ev3#14.1_Ev3#16.1=suelto Kv2#8.2_Kv2#9.1=vacioSeparado	62.6 1 6 1 6.3 / 62.1 1.3
+RRC	6	670.2|22.62	soloUnido	1	0	Ev6#29.1_Ev6#30.1=final Gr1#21.1_Gr1#22.1=vacioSeparado	670 2b.6u 22.62 / 670 2b 22 62
+RRC	6	200.4|226.62	soloUnido	0	0	Gr2#8.1_Gr2#9.1=final Kr2#18.1_Kr2#19.1=final	200 4a.6 226.62 / 200 4.6 226.62
+RRC	6	62.4|451.4	soloUnido	0	0	Gr2#10.1_Gr2#11.1=final Kr2#20.1_Kr2#21.1=final	62 4a.6 451 4a / 62 4a.6 451 4
+RRC	6	59.4|700.56	soloUnido	0	0	Gr2#24.1_Gr2#25.1=final Kr3#12.1_Kr3#13.1=final	59 4a.6 700.6 56 / 59 4.6 700.6 56
+RRC	6	4.700|56.7	soloUnido	0	0	Gr2#25.1_Gr2#26.1=final Kr3#13.1_Kr3#14.1=final	4a.6 700.6 56 7 / 4.6 700.6 56 7
+RRC	6	3.5|10.381	soloUnido	0	0	Gr4#5.1_Gr4#5.3=interior Kr5#2.1_Kr5#2.3=interior	3u 5.6.10 381 / 3u 5.6.10 381
+RRC	6	200.3|381.1	soloUnido	0	0	Gr4#15.4_Gr4#16.1=final Kr5#12.4_Kr5#13.1=final	200.3.6 381.1 / 200.3.6 381.1
+RRC	6	1.200|76.200	soloUnido	0	0	Gv8#14.2_Gv8#14.4=interior Ia1#90.1_Ia1#90.3=interior	1 6.200.6.76 200 / 1 200.6.76 200
+RRC	6	3.200|3.56	soloUnido	0	0	Hr1#19.1_Hr1#19.3=interior Pr1#18.1_Pr1#18.3=interior Qr1#13.1_Qr1#13.3=interior	3 200.6.3 56 / 3 200.6.3 56 / 3 200.6.3 56
+RRC	6	3.200|3.1	soloUnido	0	0	Hr1#27.1_Hr1#27.3=interior Pr1#27.1_Pr1#27.3=interior Qr1#20.1_Qr1#20.3=interior	3 200.6.3 1 / 3 200.6.3 1 / 3 200.6.3 1
+RRC	6	256.4|2.200	ambos	0	1	Hr1#32.1_Hr1#33.1=final Pr1#31.1_Pr1#33.1=suelto Qr1#24.1_Qr1#26.1=suelto	256 4.6 2 200 / 256 4 6 2 200 / 256 4 6 2 200
+RRC	6	451.10|2.90	soloUnido	0	0	Hr11#17.2_Hr11#18.1=final Qv2#20.2_Qv2#21.1=final	451.10.6u 2b 90a / 451.10.6u 2b 90a
+RRC	6	522.79|74.200	soloUnido	0	0	Hr2#40.3_Hr2#41.2=inicio Pr2#35.1_Pr2#36.2=inicio Qr2#15.3_Qr2#16.2=inicio	522.9.79 6.74 200 / 522.9 79 6.74 200 / 522.9.79 6.74 200
+RRC	6	1.62|1.2	soloUnido	0	1	Hr3#24.1_Hr3#24.3=interior Pr3#16.1_Pr3#17.1=final Qr3#10.1_Qr3#11.1=final	1 62.6.1 2b / 1 62.6 1 2b / 1 62.6 1 2b
+RRC	6	1.2|200.62	soloUnido	0	0	Hr3#25.1_Hr3#26.1=final Pr3#18.1_Pr3#19.1=final Qr3#12.1_Qr3#13.1=final	1 2b.6 200.62 / 1 2b.6 200.62 / 1 2b.6 200.62
+RRC	6	4.40|3.50	soloUnido	0	0	Hr3#29.1_Hr3#29.3=interior Pr3#22.1_Pr3#22.3=interior Qr3#17.1_Qr3#17.3=interior	4 40.6.3 50 / 4 40.6.3 50 / 4 40.6.3 50
+RRC	6	3.600|3.381	soloUnido	1	0	Hr3#48.1_Hr3#48.2=vacioUnido Pr3#39.1_Pr3#39.3=interior Qr3#36.1_Qr3#36.2=vacioUnido	3 600.3 381 / 3 600.6.3 381 / 3 600.3 381
+RRC	6	3.200|76.700	soloUnido	0	0	Hr6#52.1_Hr6#52.3=interior Pr6#16.1_Pr6#16.3=interior Qr6#17.1_Qr6#17.3=interior	3u 200.6.76 700 / 3u 200.6.76 700 / 3u 200.6.76 700
+RRC	6	76.700|381.270	soloUnido	0	0	Hr6#53.1_Hr6#54.2=inicio Pr6#17.1_Pr6#18.2=inicio Qr6#18.1_Qr6#19.2=inicio	76 700 6a.381 270 / 76 700 6a.381 270 / 76 700 6a.381 270
+RRC	6	461.4|87.420	soloUnido	0	0	Hr6#58.1_Hr6#59.1=final Pr6#22.1_Pr6#23.1=final Qr6#23.1_Qr6#24.1=final	461 4.6 87 420 / 461 4a.6 87 420 / 461 4.6 87 420
+RRC	6	87.420|200.2	soloUnido	0	0	Hr6#60.1_Hr6#61.2=inicio Pr6#24.1_Pr6#25.2=inicio Qr6#25.1_Qr6#26.2=inicio	87 420 6.200.6 2 / 87 420 6.200.6 2 / 87 420 6.200.6 2
+RRC	6	420.200|2.200	soloUnido	0	0	Hr6#61.2_Hr6#62.1=final Pr6#25.2_Pr6#26.1=final Qr6#26.2_Qr6#27.1=final	420 6.200.6 2 200 / 420 6.200.6 2 200 / 420 6.200.6 2 200
+RRC	6	40.50|200.1	soloUnido	0	0	Hr7#8.1_Hr7#9.2=inicio Pr6#38.1_Pr6#39.2=inicio Qr6#39.1_Qr6#40.2=inicio	40 50 6.200.6 1v / 40 50 6.200.6 1v / 40 50 6.200.6 1v
+RRC	6	50.200|1.430	soloUnido	0	0	Hr7#9.2_Hr7#10.1=final Pr6#39.2_Pr6#40.1=final	50 6.200.6 1v 430 / 50 6.200.6 1v 430
+RRC	6	1.430|76.200	soloUnido	0	0	Hr7#11.1_Hr7#11.3=interior Pr6#41.1_Pr6#41.3=interior	1v 430.6.76 200 / 1v 430.6.76 200
+RRC	6	90.226|200.774	soloUnido	1	0	Hr7#14.1_Hr7#15.1=vacioSeparado Pr6#44.1_Pr6#44.3=interior	90a 226 200 774 / 90a 226.6.200.6 774
+RRC	6	71.200|3.28	soloUnido	0	0	Hr7#33.1_Hr7#33.3=interior Qr7#20.1_Qr7#20.3=interior	71 200.6.3 28 / 71 200.6.3 28
+RRC	6	50.77|200.90	soloUnido	0	0	Hr8#14.1_Hr8#15.2=inicio Pr7#34.1_Pr7#35.2=inicio	50a 77 6.200.90 / 50a 77 6.200.90
+RRC	6	1.200|1.600	soloUnido	0	1	Hr9#39.2_Hr9#39.4=interior Pr9#8.2_Pr9#9.1=final Qr9#34.2_Qr9#35.1=final	1.6 6.200.6.1 600 / 1.6 6.200.6 1 6.600 / 1.6 6.200.6 1 600
+RRC	6	200.1|600.755	soloUnido	1	0	Hr9#39.4_Hr9#40.1=vacioSeparado Pr9#9.1_Pr9#10.2=inicio Qr9#35.1_Qr9#36.1=vacioSeparado	200.6.1 600 755 / 200.6 1 6.600.755 / 200.6 1 600.755
+RRC	6	600.755|770.60	soloUnido	0	0	Hr9#41.1_Hr9#42.1=final Pr9#10.3_Pr9#11.1=final Qr9#36.2_Qr9#37.1=final	600 755.6 770 60 / 600.755.6 770 60 / 600.755.6 770 60
+RRC	6	48.8|200.600	soloUnido	1	0	Hv1#16.1_Hv1#17.1=vacioSeparado Pv3#25.2_Pv3#26.2=inicio	48 8 200.6 600 / 48.8 6u.200.6.6u 600
+RRC	6	34.600|79.57	soloUnido	0	0	Hv1#41.1_Hv1#41.3=interior Pv4#10.1_Pv4#10.3=interior	34 600.6.79 57 / 34 600.6.79 57
+RRC	6	730.381|74.226	soloUnido	0	0	Hv10#42.1_Hv10#42.3=interior Pv11#55.1_Pv11#55.3=interior	730 381.6.74 226 / 730 381.6.74 226
+RRC	6	226.4|4.200	soloUnido	0	0	Hv2#28.1_Hv2#29.1=final Pv4#38.1_Pv4#39.1=final Qv5#12.1_Qv5#13.1=final	226 4.6 4.6 200 / 226 4.6 4.6 200 / 226 4.6 4.6 200
+RRC	6	451.200|256.730	soloUnido	0	0	Hv3#23.1_Hv3#23.3=interior Pv5#28.1_Pv5#28.3=interior	451 200.6.256 730 / 451 200.6.256.730
+RRC	6	10.200|8.420	soloUnido	1	0	Hv4#10.2_Hv4#11.1=final Pv5#16.2_Pv5#16.3=vacioUnido	10 6.200.6 8 420 / 10.200.8 420
+RRC	6	59.26|710.8	soloSuelto	0	0	Hv4#44.1_Hv4#46.1=suelto Pv6#43.1_Pv6#45.1=suelto Qv7#35.1_Qv7#37.1=suelto	59 26 6 710 8 / 59 26 6 710 8 / 59 26 6 710 8
+RRC	6	381.200|381.10	soloUnido	0	0	Hv5#3.1_Hv5#4.1=final Pv6#54.1_Pv6#55.1=final	381 200.6 381.10 / 381 200.6 381.10
+RRC	6	670.4|4.1	soloUnido	0	0	Hv6#35.1_Hv6#36.1=final Pv8#12.1_Pv8#13.1=final	670 4.6 4.6 1 / 670 4.6 4.6 1
+RRC	6	280.600|75.5	soloUnido	0	0	Hv7#11.1_Hv7#11.3=interior Rr8#12.1_Rr8#12.3=interior	280 600.6.75 5 / 280 600.6.75 5
+RRC	6	200.2|3.59	soloUnido	0	0	Hv7#20.2_Hv7#20.4=interior Pv8#56.2_Pv8#56.4=interior	200.2b.6.3 59 / 200.2b.6.3 59
+RRC	6	3.200|3.226	soloUnido	0	0	Hv7#23.1_Hv7#24.2=inicio Pv8#59.1_Pv8#60.2=inicio	3 200 6u.3 226 / 3 200 6u.3 226
+RRC	6	10.290|256.200	soloUnido	1	0	Hv8#51.1_Hv8#52.1=vacioSeparado Pv10#19.1_Pv10#19.3=interior	10 290 256 200 / 10 290.6.256 200
+RRC	6	450.230|67.14	soloUnido	1	0	Pr11#18.1_Pr11#19.1=vacioSeparado Qv2#7.1_Qv2#8.1=final	450 230 67 14 / 450 230.6 67 14
+RRC	9	522.381|260.1	ambos	0	1	Bb8#12.1_Bb8#13.1=final Kr1#4.2_Kr1#6.1=suelto	522 381.9 260.1 / 522 6.381 9 260.1
+RRC	9	45.381|260.1	soloUnido	0	0	Bb9#26.2_Bb9#27.1=final Gr1#6.2_Gr1#7.1=final	45.381.9 260.1 / 45.381.9 260.1
+RRC	9	600.62|230.62	soloUnido	0	0	Gr3#7.2_Gr3#8.1=final Sv4#47.1_Sv4#48.1=final	600.62.9 230.62 / 600 62.9 230.62
+RRC	9	256.5|256.56	soloUnido	0	0	Hr1#43.1_Hr1#44.1=final Pr1#41.1_Pr1#42.1=final	256 5.9 256 56 / 256 5.9 256 56
+RRC	9	200.522|79.74	soloUnido	0	1	Hr2#40.1_Hr2#40.3=interior Pr2#34.1_Pr2#35.1=final Qr2#15.1_Qr2#15.3=interior	200 522.9.79 6.74 / 200 522.9 79 6.74 / 200 522.9.79 6.74
+RRC	9	670.532|200.63	ambos	0	1	Hr7#18.1_Hr7#19.1=final Qr7#5.1_Qr7#7.1=suelto	670 532.9 200.63 / 670 532 9 200.63
+RRC	9	10.451|2.760	soloUnido	0	0	Hr8#26.1_Hr8#27.1=final Pr7#48.1_Pr7#49.1=final	10 451.9 2b 760 / 10 451.9 2b 760
+RRC	9	200.5|4.2	soloSuelto	0	0	Hr8#40.1_Hr8#42.1=suelto Pr8#7.1_Pr8#9.1=suelto Qr8#14.1_Qr8#16.1=suelto	200 5 9 4 2b / 200 5 9 4 2b / 200 5 9 4 2b
+RRC	9	10.59|670.8	soloSuelto	0	0	Hv3#15.1_Hv3#17.1=suelto Qv6#4.1_Qv6#6.1=suelto	10 59 9 670 8 / 10 59 9 670 8
