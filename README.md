@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B745 · Las manos de A y la dirección de copia](brechas/transmisionAHE.md)**
+
+El calendario de 1936, la serie de signos y el texto sobre Tori pertenecen a tres manos de A según el estudio paleográfico. El lugar de Hetuke en H impide explicar la diferencia con un simple traslado de Hau Moana. La corrección final de H no establece por sí sola qué cuaderno sirvió de modelo.
+
 **[B744 · Las siete entradas de H y las diez de E](brechas/sucesionE.md)** · [Coordenadas](brechas/sucesionE.tsv) · [Programa](brechas/sucesionE.cjs)
 
 El relato de E separa los nombres también en entregas sucesivas de la insignia real. Nueve enlaces y siete periodos mantienen el orden de su lista. La divergencia entre H y E rebasa la numeración. La dirección de copia sigue abierta.

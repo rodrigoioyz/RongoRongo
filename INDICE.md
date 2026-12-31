@@ -93,6 +93,7 @@
 - [B742 · F3, F4 y F5 frente a Jaussen](brechas/contrasteE.md) · [Diez comparaciones y coordenadas](brechas/contrasteE.tsv)
 - [B743 · Las primeras glosas de H frente a tres episodios del manuscrito E](brechas/contextoH.md) · [Coordenadas](brechas/entornoE.tsv) · [Programa](brechas/entornoE.cjs)
 - [B744 · Sucesión de Hiva y las tres entregas en E](brechas/sucesionE.md) · [Datos](brechas/sucesionE.tsv) · [Programa](brechas/sucesionE.cjs)
+- [B745 · Tres manos de A, dos estados de H y el corte de página frente a E](brechas/transmisionAHE.md)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
