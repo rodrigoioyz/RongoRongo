@@ -1,0 +1,16 @@
+# B864 · ¿Qué cambia al duplicar un motivo?
+
+31 de diciembre de 2026 · [Etapa anterior](guia71.md) · [Antecedente del Bastón](ejesTreinta.md)
+
+## Qué sabemos al iniciar el contraste
+
+[B858](ejesBaston.tsv) ya cotejó los cuatro sitios de 129 en I y vio algunos ejemplos en G. [R182, R205 y R212](../iteraciones/hitos.md) trataron 095 y *nuku* y la cercanía de numerales a grupos repetidos. [R205](../mamari/numerales.md) desplazó el recitado. [V30](../iteraciones/historico.md) ensayó el conteo por repetición. No se vuelve a presentar ninguno como hallazgo. Se conocen la serie de Ca11, los contrastes de Ca4 y Ca5, Cb1 y Cb9, el ejemplo de Bv6 y la propuesta de Valério (2024, fig. 10.8). Estos casos son exploratorios. Se revisaron el vocabulario y los identificadores RRC antes de calcular las pruebas de conjunto.
+
+## Pruebas y condiciones de rechazo
+
+1. Tomar todos los grupos RRC que contienen el componente exacto 030a o 032a. Añadir como controles los grupos simples 030 y 032. Son 70 calcos en orden de SHA-256 del texto B865/ seguido de la referencia. Dos evaluaciones asistidas por IA ven solo los dibujos numerados. Anotan los ejes dentados y si están unidos. Conservar dudas y desacuerdos. En la comparación principal retirar I, contar por grupo y separar el caso de dos componentes 032a explícitos. Hipótesis estricta para una unidad 032a, un eje, y para una 030a, dos ejes unidos. Contrastar con la hipótesis más débil de al menos dos. Presentar H/P/Q como textos relacionados y apartar G y H/P/Q en una sensibilidad. Un contraejemplo claro basta contra la identidad universal. No confundir acertar el código de RRC con predecir la lectura.
+2. Buscar pares mínimos gráficos entre un componente y su doble, conservando ambos vecinos legibles y los límites entre grupos. Comparar el doble interior con dos grupos aislados. Conservar los extremos desconocidos como exclusiones. No contar copias H/P/Q ni G/K como confirmaciones independientes. Buscar en particular si 129 tiene control simple y doble en un mismo entorno y si el doble 032a de RRC se anota necesariamente como 030a.
+3. En M22 separar la repetición de un componente dentro de un grupo de la repetición de grupos simples. Contrastar **dentro de la misma línea y la misma familia numérica** las posiciones sencillas y las dobles. Conservar Ev en orden de recitación invirtiendo los grupos completos. Usar W proporcional más próximo y sensibilidad de uno y dos W a cada lado. Comparar *erua*, plural o dual explícito, *tupu* y sus derivados por separado. Sensibilidad a las grafías separadas *e rua* y *e toru*. Sin lectura segura, el conteo por posición es un indicador. No usarlo como traducción.
+4. Revisar por orden los nombres *tamaiti*, *mago* y *nuku* frente a sus signos propuestos, incluyendo casos negativos. Distinguir una mención con numeral de dos menciones del nombre. Evaluar cantidad concreta, pluralidad y crecimiento por separado. Para proponer multiplicación aritmética exigir factores, resultado y repetición de la operación con valores distintos. No asumir que dos figuras realizan una operación.
+
+Se usa una sola voz por línea en las cuatro ediciones. Las hipótesis dependen de calcos y de segmentaciones editoriales. El protocolo registra las decisiones de trabajo y no convierte los datos conocidos en una validación prospectiva.
