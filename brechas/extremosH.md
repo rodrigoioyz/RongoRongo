@@ -2,7 +2,7 @@
 
 31 de diciembre de 2026 · [Código](extremosH.cjs) · [Todos los finales](extremosH.tsv) · [Todos los inicios](iniciosH.tsv) · [Barrido continuo](tercera003.md)
 
-**Hv11 es el mejor paralelo ampliado de los examinados.** En una comparación estricta fallan el cuerpo, la adyacencia y la estructura del final. El parecido entre H y R ya fue propuesto por [Dieter Schürr, § G III, Hv 11 y Ra 4](https://www.academia.edu/41301304/Rekonstruktionen_fr%C3%BCher_Rapanui_Texte). Se comprueba aquí su distribución y el vínculo con B.
+**Hv11 es el mejor paralelo ampliado de los examinados.** En una comparación estricta fallan el cuerpo, la adyacencia y la estructura del final. El parecido entre H y R ya fue propuesto por [Diether Schürr, § G III, Hv 11 y Ra 4](https://www.academia.edu/41301304/Rekonstruktionen_fr%C3%BCher_Rapanui_Texte). Se comprueba aquí su distribución y el vínculo con B.
 
 ## Dos extremos, sin exigir el centro
 

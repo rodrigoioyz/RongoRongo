@@ -66,3 +66,4 @@
 - [B820 · Criterios para buscar la tercera aparición de 206.074 y 050](planTercera.md) — Se separan los límites de grupo, la continuidad entre líneas y las lagunas. Se reservan B y R y se definen controles para 003.
 - [B821 · Buscar los cinco componentes a través de uniones y cortes de línea](tercera003.md) — RRC conserva B y R entre 12 605 ventanas interiores y 638 de borde. El final libre de cuatro componentes no añade otra pieza.
 - [B822 · Distinguir el final de Hv11 de la secuencia de B y R](extremosH.md) — Cinco líneas de RRC terminan un grupo con 050, X y 003 contiguos. Solo H y R tienen también el inicio señalado por Schürr. H intercala otra figura y repite 050.
+- [B823 · Distinguir un 003 separado de una omisión en H, P y Q](separacion3.md) — La posición se conserva en 33 componentes seguidos. P y Q cambian la agrupación en dos puntos de los mismos 38 componentes.
