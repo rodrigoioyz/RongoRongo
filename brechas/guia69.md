@@ -73,3 +73,4 @@
 - [B827 · Comparar 202.003 y 405.003 por las menciones de persona y ave](figurasMaro.md) — Bv12 da una pareja única a distancia dos. A cada figura le sigue una frase con hahaú y maro. Ambas tienen 062 y 003 en RRC.
 - [B828 · Localizar cuatro 003 de Bv12 a partir de dos aves repetidas](avesMaro.md) — Cuatro posiciones tienen maro y los otros doce vecinos no. El resultado persiste sin el brazo 062 y cae a cero al desplazar la voz un lugar.
 - [B829 · Situar 003 fuera de B y cotejar el testimonio aislado de Mamari](fueraB3.md) — Con posición única, 7 de 18 y 6 de 17 corresponden a maro. En Cb2, el segundo 280 lleva 003 y el cuarto segmento contiene únicamente maro.
+- [B830 · Probar la asociación con maro en los dos sentidos](desdeMaro.md) — Siete posiciones recíprocas coinciden en ambas matrices. Solo en Cb2 W4 la palabra está sola y se recupera en ambos sentidos. El criterio general no resuelve Bv3 W8.
