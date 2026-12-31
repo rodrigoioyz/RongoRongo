@@ -1,0 +1,49 @@
+radio	id	W	voz	ref	forma	centro	distancia
+0	Aa3	81	ka pipiri te hetuu tau				-
+0	Aa4	2	pipiri i te hetuu	Ar4-002	unidos	2	0
+0	Aa7	24	ka pipiri te hetu	Ar7-019	unidos	24	0
+0	Aa7	34	pipiri te hetu				-
+0	Aa7	46	ka pipiri te hetu	Ar7-037	unidos	46	0
+0	Aa7	59	ka pipiri te hetu				-
+0	Aa7	72	e pipiri te hetu				-
+0	Aa7	84	pipiri te hetu				-
+0	Ab5	5	ka pipiri te hetuu	Av5-004	unidos	5	0
+0	Ab8	4	ku pipiri te hetuu				-
+0	Ab8	6	kua tau i te hetu e ku pipiri	Av8-005	intercalados	6	0
+0	Ev5	1	kua pipiri te hetu	Ev5-037	unidos	1	0
+1	Aa3	81	ka pipiri te hetuu tau	Ar3-074	unidos	80	1
+1	Aa4	2	pipiri i te hetuu	Ar4-002	unidos	2	0
+1	Aa7	24	ka pipiri te hetu	Ar7-019	unidos	24	0
+1	Aa7	34	pipiri te hetu				-
+1	Aa7	46	ka pipiri te hetu	Ar7-037	unidos	46	0
+1	Aa7	59	ka pipiri te hetu				-
+1	Aa7	72	e pipiri te hetu	Ar7-059	unidos	73	1
+1	Aa7	84	pipiri te hetu				-
+1	Ab5	5	ka pipiri te hetuu	Av5-004	unidos	5	0
+1	Ab8	4	ku pipiri te hetuu				-
+1	Ab8	6	kua tau i te hetu e ku pipiri	Av8-005	intercalados	6	0
+1	Ev5	1	kua pipiri te hetu	Ev5-037	unidos	1	0
+2	Aa3	81	ka pipiri te hetuu tau	Ar3-074	unidos	80	1
+2	Aa4	2	pipiri i te hetuu	Ar4-002	unidos	2	0
+2	Aa7	24	ka pipiri te hetu	Ar7-019	unidos	24	0
+2	Aa7	34	pipiri te hetu	Ar7-026	unidos	32	2
+2	Aa7	46	ka pipiri te hetu	Ar7-037	unidos	46	0
+2	Aa7	59	ka pipiri te hetu	Ar7-049	unidos	61	2
+2	Aa7	72	e pipiri te hetu	Ar7-059	unidos	73	1
+2	Aa7	84	pipiri te hetu				-
+2	Ab5	5	ka pipiri te hetuu	Av5-004	unidos	5	0
+2	Ab8	4	ku pipiri te hetuu	Av8-005	intercalados	6	2
+2	Ab8	6	kua tau i te hetu e ku pipiri	Av8-007	intercalados	8	2
+2	Ev5	1	kua pipiri te hetu	Ev5-037	unidos	1	0
+3	Aa3	81	ka pipiri te hetuu tau	Ar3-074	unidos	80	1
+3	Aa4	2	pipiri i te hetuu	Ar4-002	unidos	2	0
+3	Aa7	24	ka pipiri te hetu	Ar7-019	unidos	24	0
+3	Aa7	34	pipiri te hetu	Ar7-026	unidos	32	2
+3	Aa7	46	ka pipiri te hetu	Ar7-037	unidos	46	0
+3	Aa7	59	ka pipiri te hetu	Ar7-049	unidos	61	2
+3	Aa7	72	e pipiri te hetu	Ar7-059	unidos	73	1
+3	Aa7	84	pipiri te hetu	Ar7-070	unidos	87	3
+3	Ab5	5	ka pipiri te hetuu	Av5-004	unidos	5	0
+3	Ab8	4	ku pipiri te hetuu	Av8-005	intercalados	6	2
+3	Ab8	6	kua tau i te hetu e ku pipiri	Av8-007	intercalados	8	2
+3	Ev5	1	kua pipiri te hetu	Ev5-037	unidos	1	0
