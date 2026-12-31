@@ -1,0 +1,92 @@
+c	id	g	forma	centro	opcion	opciones	W	desvio	voz	segmento	porBase	porFin
+T	Aa1	31	004.064a	35	1	1	-	-	-	-	toga	toga
+T	Aa2	13	073.064	13	1	1	14	1	rima	ki te rima	rima	toga
+T	Aa2	24	073.006	25	1	1	26	1	toga	ko te tuu o te toga	rima	rima
+T	Aa2	27	073.006	28	1	1	29	1	toga	ki toga	rima	rima
+T	Aa6	62	004a.064a	63	1	1	64	1	toga	ko te henua kua tuu i te toga	toga	toga
+T	Ab2	35	004.064a	37	1	1	37	0	toga	i e toga hahe hia	toga	toga
+T	Ab6	34	004.064	43	1	1	-	-	-	-	toga	toga
+T	Ab8	44	004.064a	52	1	1	-	-	-	-	toga	toga
+T	Ca2	13	73.6	13	1	1	12	-1	rima	kua hua te rima	rima	rima
+T	Br3	24	4.64	25	1	1	-	-	-	-	toga	toga
+T	Br6	15	4.64	19	1	1	18	-1	toga	e kua tuu i te toga	toga	toga
+T	Br6	46	4.64	57	1	1	57	0	toga	kua tuu huki ia ki te toga	toga	toga
+T	Br7	22	4.64	25	1	1	-	-	-	-	toga	toga
+T	Br8	26	4.64	28	1	1	27	-1	toga	kua tu ko to toga	toga	toga
+T	Br10	33	4.64	35	1	1	35	0	toga	kua tu ki to toga	toga	toga
+T	Bv8	43	4.64	61	1	1	61	0	toga	ka tuu i te toga	toga	toga
+T	Bv9	39	4.64	46	1	1	47	1	toga	ki te tuuga o to toga	toga	toga
+T	Bv9	41	4.64	49	1	1	-	-	-	-	toga	toga
+T	Bv10	37	73.6	40	1	1	40	0	rima	ka tuu i to rima	rima	rima
+T	Bv10	39	4.64	42	1	1	42	0	toga	mai tae oho ki to toga	toga	toga
+T	Bv10	41	4.64	44	1	1	44	0	toga	ki to toga nui	toga	toga
+T	Bv11	6	4.64	7	1	1	5	-2	toga	kua tuu ko te toga	toga	toga
+T	Bv11	41	73.6	50	1	1	-	-	-	-	rima	rima
+T	Bv12	12	73.6	17	1	1	17	0	rima	mai tae oho te rima	rima	rima
+T	Bv12	20	73.6	28	1	1	28	0	rima	e rima oho	rima	rima
+T	Ev1	40	4.64	4	1	1	5	1	rima	te rima	toga	toga
+T	Ev5	17	73.6	24	1	1	26	2	rima	te rima kua tu	rima	rima
+T	Ev8	18	73.6	25	1	1	26	1	rima	te rima hakatu ua	rima	rima
+T	Ev8	5	73.6	38	1	1	38	0	rima	ku rave te rima	rima	rima
+T	Ev8	2	73.6	41	1	1	41	0	rima	te rima tu ua	rima	rima
+D1	Aa1	31	4.64	35	1	1	-	-	-	-	toga	toga
+D1	Aa2	13	73.64	13	1	1	14	1	rima	ki te rima	rima	toga
+D1	Aa2	24	73.6	25	1	1	26	1	toga	ko te tuu o te toga	rima	rima
+D1	Aa2	27	73.6	28	1	1	29	1	toga	ki toga	rima	rima
+D1	Aa6	62	4.64	63	1	1	64	1	toga	ko te henua kua tuu i te toga	toga	toga
+D1	Ab2	35	4.64	37	1	1	37	0	toga	i e toga hahe hia	toga	toga
+D1	Ab6	34	4.64	43	1	1	-	-	-	-	toga	toga
+D1	Ab8	44	4.64	52	1	1	-	-	-	-	toga	toga
+D1	Ca2	13	73.6	13	1	1	12	-1	rima	kua hua te rima	rima	rima
+D1	Br3	24	4.64	25	1	1	-	-	-	-	toga	toga
+D1	Br6	15	4.64	19	1	1	18	-1	toga	e kua tuu i te toga	toga	toga
+D1	Br6	46	4.64	57	1	1	57	0	toga	kua tuu huki ia ki te toga	toga	toga
+D1	Br7	22	4.64	25	1	1	-	-	-	-	toga	toga
+D1	Br8	26	4.64	28	1	1	27	-1	toga	kua tu ko to toga	toga	toga
+D1	Br10	33	4.64	35	1	1	35	0	toga	kua tu ki to toga	toga	toga
+D1	Bv8	43	4.64	61	1	1	61	0	toga	ka tuu i te toga	toga	toga
+D1	Bv9	39	4.64	46	1	1	47	1	toga	ki te tuuga o to toga	toga	toga
+D1	Bv9	41	4.64	49	1	1	-	-	-	-	toga	toga
+D1	Bv10	37	73.6	40	1	1	40	0	rima	ka tuu i to rima	rima	rima
+D1	Bv10	39	4.64	42	1	1	42	0	toga	mai tae oho ki to toga	toga	toga
+D1	Bv10	41	4.64	44	1	1	44	0	toga	ki to toga nui	toga	toga
+D1	Bv11	6	4.64	7	1	1	5	-2	toga	kua tuu ko te toga	toga	toga
+D1	Bv11	41	73.6	50	1	1	-	-	-	-	rima	rima
+D1	Bv12	12	73.6	17	1	1	17	0	rima	mai tae oho te rima	rima	rima
+D1	Bv12	20	73.6	28	1	1	28	0	rima	e rima oho	rima	rima
+D1	Ev1	40	4.64	4	1	1	5	1	rima	te rima	toga	toga
+D1	Ev5	17	73.6	24	1	1	26	2	rima	te rima kua tu	rima	rima
+D1	Ev8	18	73.6	25	1	1	26	1	rima	te rima hakatu ua	rima	rima
+D1	Ev8	5	73.6	38	1	1	38	0	rima	ku rave te rima	rima	rima
+D1	Ev8	2	73.6	41	1	1	41	0	rima	te rima tu ua	rima	rima
+D2	Aa1	33	4.64	37	1	1	38	1	toga	ma te toga tu	toga	toga
+D2	Aa2	13	73.64	13	1	1	14	1	rima	ki te rima	rima	toga
+D2	Aa2	24	73.6	25	1	1	26	1	toga	ko te tuu o te toga	rima	rima
+D2	Aa2	27	73.6	28	1	1	29	1	toga	ki toga	rima	rima
+D2	Aa3	6	4.64	7	1	1	-	-	-	-	toga	toga
+D2	Ab2	34	4.64	36	1	2	35	-1	toga	ki te toga	toga	toga
+D2	Ab2	34	4.64	36	2	2	37	1	toga	i e toga hahe hia	toga	toga
+D2	Ab6	35	4.64	44	1	1	46	2	rima	i tona rima	toga	toga
+D2	Ab8	46	4.64	51	1	1	49	-2	toga	iheihe tuu ma te toga	toga	toga
+D2	Ca2	14	73.6	14	1	1	12	-2	rima	kua hua te rima	rima	rima
+D2	Br3	24	4.64	25	1	1	-	-	-	-	toga	toga
+D2	Br6	14	4.64	18	1	1	18	0	toga	e kua tuu i te toga	toga	toga
+D2	Br6	45	4.64	57	1	1	57	0	toga	kua tuu huki ia ki te toga	toga	toga
+D2	Br7	23	4.64	26	1	1	-	-	-	-	toga	toga
+D2	Br8	26	4.64	28	1	1	27	-1	toga	kua tu ko to toga	toga	toga
+D2	Bv9	38	4.64	47	1	1	47	0	toga	ki te tuuga o to toga	toga	toga
+D2	Bv9	40	4.64	49	1	1	-	-	-	-	toga	toga
+D2	Bv10	37	73.6	40	1	1	40	0	rima	ka tuu i to rima	rima	rima
+D2	Bv10	39	4.64	42	1	1	42	0	toga	mai tae oho ki to toga	toga	toga
+D2	Bv10	41	4.64	44	1	1	44	0	toga	ki to toga nui	toga	toga
+D2	Bv11	6	4.64	7	1	1	5	-2	toga	kua tuu ko te toga	toga	toga
+D2	Bv12	12	73.6	16	1	1	17	1	rima	mai tae oho te rima	rima	rima
+D2	Bv12	20	73.6	27	1	1	28	1	rima	e rima oho	rima	rima
+D2	Ev1	38	4.64	3	1	1	2	-1	rima	i te rima	toga	toga
+D2	Ev5	16	73.6	25	1	1	26	1	rima	te rima kua tu	rima	rima
+D2	Ev8	18	73.6	24	1	2	22	-2	rima	te rima to kava	rima	rima
+D2	Ev8	5	73.6	38	1	2	38	0	rima	ku rave te rima	rima	rima
+D2	Ev8	2	73.6	41	1	2	41	0	rima	te rima tu ua	rima	rima
+D2	Ev8	18	73.6	24	2	2	26	2	rima	te rima hakatu ua	rima	rima
+D2	Ev8	5	73.6	38	2	2	38	0	rima	ku rave te rima	rima	rima
+D2	Ev8	2	73.6	41	2	2	41	0	rima	te rima tu ua	rima	rima
