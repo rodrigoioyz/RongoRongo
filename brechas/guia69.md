@@ -24,3 +24,7 @@
 - [B787 · Predicción del grupo anterior al ave en Sr8](prediceSr8.md) — En A, H, P y R los siete ejemplos interiores de dos combinaciones del ave van tras 280. Se fija qué se espera en el borde de S y cómo contar una laguna.
 - [B788 · Falla la predicción en S y se acota el papel de 280](borde280.md) — Sr7 acaba en 27 en RRC y 24 dudoso en Barthel. En la misma línea, 280 precede a siete combinaciones concretas y a ninguna de las otras 62 con 600 y 6. Seis de las siete tienen confianza 1.
 - [B789 · Qué significan el ave, la persona y la figura en U](lecturaAccion.md) — Balance de B778–B788. La lengua documentada permite predicados nominales y nombres de acciones. No se ha identificado una función verbal común para la mano.
+
+## Dos formas de mano y la posición del brazo
+
+- [B790 · Prueba de 006 y 064 como componentes explícitos](plan64.md) — Se excluyen las terminaciones integradas. Se compararán los contextos de alternancia con lo esperado por pieza y por posición dentro de la figura.
