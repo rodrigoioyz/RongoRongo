@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B741.** [Control visual](../brechas/controlFilas.md) con siete resúmenes numéricos de los dibujos publicados en [Rjabchikov, pp. 36, 40, 45 y 47](https://www.researchgate.net/publication/359342057_The_Rongorongo_Script_Ten_Papers) y la copia reducida de la figura 7 de Solsvik.
 - **E frente a A y H, B740.** [R. Solsvik (2016), pp. 91–92, fig. 7](https://hdl.handle.net/10524/75879). [P. Horley y L. López Labbé (2015), pp. 23–26, fig. 1](https://hdl.handle.net/10524/75827). [Posiciones de los dibujos en la foto de E](../brechas/fuenteE.md). Se consultaron ambos PDF en eVols, Universidad de Hawái.
 - **Fotografía de E, B739.** [Ficha y coordenadas](../brechas/fotoTori4.md). R. Solsvik, [2016, p. 92, fig. 7](https://www.readkong.com/page/correspondence-between-thor-heyerdahl-and-max-puelma-8619469), lámina fotográfica de la correspondencia Puelma–Heyerdahl. Se enlaza la publicación y se incluye un extractor para uso local.
 - **Segundo Tori 4, B738.** [Cotejo estructural](../brechas/pruebaTori4.md) de las figuras de las pp. 40 y 45 de Rjabchikov con [las transcripciones y versiones del proyecto](../signo028/metodo.md). Las dos agrupaciones propuestas por T. Popova se prueban por separado y se enlazan en el informe.

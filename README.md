@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B741 · Control de la comparación automática de filas](brechas/controlFilas.md)** · [Resultados](brechas/filasE.tsv) · [Programa](brechas/filasE.cjs)
+
+La máxima semejanza entre cuadrículas confunde dos filas incluso cuando la posición se reconoce por la secuencia de contornos. Se conserva el resultado negativo.
+
 **[B740 · La figura 7 en resolución editorial y los dos órdenes de las filas](brechas/fuenteE.md)** · [PDF de 2016](https://evols.library.manoa.hawaii.edu/bitstreams/23805d30-cd30-48cb-8abf-9cc7f0bf6eaf/download#page=8) · [PDF de 2015](https://evols.library.manoa.hawaii.edu/bitstreams/c162b71e-9758-43f4-93d1-d2f718261fc9/download#page=3) · [Extracción sin recompresión](brechas/extraerE.py)
 
 El segundo renglón de Rjabchikov coincide con la cuarta fila física girada. La secuencia compartida con A y H se reconoce arriba. El JPEG del artículo mide 934 × 1199 píxeles.

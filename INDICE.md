@@ -89,6 +89,7 @@
 - [B738 · Las dos repeticiones junto a la barra de Tori 4](brechas/pruebaTori4.md) · [Resultados](brechas/tori4Resumen.tsv) · [Cobertura](brechas/tori4Cobertura.tsv) · [Programa](brechas/tori4.cjs)
 - [B739 · Fotografía del segundo Tori 4, identificación y coordenadas](brechas/fotoTori4.md) · [Programa](brechas/fotoTori4.cjs)
 - [B740 · Imagen editorial de E y numeración de las filas frente a A y H](brechas/fuenteE.md) · [Extracción del JPEG](brechas/extraerE.py)
+- [B741 · Control con siete fragmentos y dos orientaciones por fila](brechas/controlFilas.md) · [Datos](brechas/filasE.tsv) · [Programa](brechas/filasE.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
