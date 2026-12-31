@@ -35,3 +35,4 @@
 - [B795 · Separar la cabeza y la vertical en los once dibujos 600.65](cotejo65.md) — Solo tres mantienen 600.65 en T. En Cb2 la vertical del compuesto y dos verticales sueltas pasan de 064 en T a 65 en RRC.
 - [B796 · Localizar la unión de 65 en dos paralelos con los mismos vecinos](fronteras65.md) — De 71 comparaciones solo la de H y P conserva dos vecinos por lado. Se une la vertical a 004. El paralelo del ave depende de un dibujo incompleto de N.
 - [B797 · Contrastar en Keiti la vertical del ave con la mano de la U](keiti65.md) — Los cinco 065 claros de T en E corresponden a 66 en P&P. El apéndice de 027 recibe 6 en la propia Ev6. Los dos V13 presentan contextos de tres filas diferentes.
+- [B798 · Buscar el reemplazo de 65 por 6 con todos los demás componentes fijos](sustituir65.md) — Los 69 pares de las figuras de partida cruzan piezas distintas. La primera comparación dentro de B exige admitir 6u, que en ese dibujo termina abajo.

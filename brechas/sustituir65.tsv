@@ -1,0 +1,7 @@
+modo	tipo	mascarasMixtas	pares	mismaPieza	conVecinos	ambos	cuatro	marcosRepetidos	enMascarasMixtas	enMixtasValidas	enPiezaConAmbas	solo65	solo6	mixtos	entreFamilias	mixtosEntreFamilias
+literal	solo	1	9000	406	6204	1	0	18	18	18	13	13	4	1	5	1
+literal	compuesto	14	242	11	217	0	0	66	8	8	3	8	58	0	3	0
+literal	tresBases	3	69	0	69	0	0	5	1	1	0	0	5	0	1	0
+letras	solo	1	9888	436	6693	2	0	18	18	18	14	13	4	1	5	1
+letras	compuesto	17	279	18	252	0	0	70	10	10	5	8	62	0	3	0
+letras	tresBases	3	70	1	70	0	0	5	1	1	0	0	5	0	1	0
