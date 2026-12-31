@@ -13,3 +13,4 @@
 - [B776 · Qué permite inferir el rapanui histórico](gramatica69.md) — Dos cláusulas sobre el horno de tierra conservan el verbo, el nombre y dos marcas gramaticales mientras cambia la marca de objeto. La permanencia de 009 no decide su categoría.
 - [B777 · Dos manos junto a 600 en P y una mano adicional en Q](tres69.md) — En 19 de 21 marcos H, P y Q conservan 006. Los dos contrastes involucran al ave 600. En Pr11 y Qv2 es Q la que muestra el brazo levantado en otra figura.
 - [B778 · Prueba de una función común del brazo en 600, 230 y 027](planAccion.md) — Se reserva una figura completa por turno y se separan la postura, la codificación y la función en la oración.
+- [B779 · Quince grupos simples con brazo en tres familias](basesAccion.md) — En las figuras humanas y las aves cambia una postura. En 027 se incorpora una extremidad que la figura sencilla no muestra. Barthel separa las manos de 405 y 606.
