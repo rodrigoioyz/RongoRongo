@@ -1,0 +1,9 @@
+serie	calco	rrc	conf	perfilManual	T	formaT	D2	formaD2	acuerdoNumerico	alrededorRRC
+apertura	Pr4-052	4.6	4	abanico	Pr4#60	4.64a	Pa4#52	4.6	0	200.1 4.6 44 4
+apertura	Hr5-010	4.6	NA	horquilla	Hr5#10	4.64a	Ha5#10	4.64	1	200.1 4.6 44 4
+cierre	Pr4-058	4.6	4	horquilla	Pr4#66	4.64a	Pa4#58	4.64	1	44 4.6 200.62 290.62
+cierre	Hr5-016	4.6	NA	horquilla	Hr5#16	4.64a	Ha5#16	4.64	1	44 4.6 200.62 290
+ante7	Pr7-057	5.6	5	horquilla	Pr7#58	5j.64	Pa7#56	5.64	1	9 5.6 7 95
+ante7	Qr8-002	5.6	5	abanico	Qr8#2	5j.6	Qa8#2	5.6	1	9 5.6 7 95
+control	Gr2-024	4a.6	4	abanico	Gr2#24	4.6	Ga2#24	4.6	1	59 4a.6 700.6 56
+control	Kr3-012	4.6	NA	horquilla	Kr3#12	004.064	Ka3#12	4.64	1	59 4.6 700.6 56
