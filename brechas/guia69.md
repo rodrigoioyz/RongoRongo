@@ -31,3 +31,4 @@
 - [B791 · Conservación de las manos en contextos comparables](alternancias64.md) — En T alternan 006 y 064 en uno de 19 contextos estrictos. Solo uno de los 19 cruza familias diferentes. En D2 se añade una discrepancia en P y H.
 - [B792 · Cotejar los dedos en los extremos de la serie de P y H](pasajes64.md) — Los dos perfiles aparecen en Pr4 con el brazo arriba. En Qr8 la coincidencia larga depende de la edición.
 - [B793 · Controlar todos los demás componentes al ocultar la mano](cuerpos64.md) — En T, nueve de 35 tipos repetidos admiten 006 y 064. Solo dos alternan en una misma línea y ambos incluyen 073.
+- [B794 · Predecir la mano dejando fuera toda la familia del testigo](retirar64.md) — La ventaja en aciertos desaparece sin 004. En T solo se pueden evaluar 222 de 324 compuestos.
