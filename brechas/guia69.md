@@ -12,3 +12,4 @@
 - [B775 · Qué explica la unión de la mano al resto del dibujo](union69.md) — En RRC hay 9 vacíos en 46 marcos de 006 unido. El único vacío ante un 006 suelto tiene vecinos dudosos. También se conserva 009 cuando la agrupación cambia.
 - [B776 · Qué permite inferir el rapanui histórico](gramatica69.md) — Dos cláusulas sobre el horno de tierra conservan el verbo, el nombre y dos marcas gramaticales mientras cambia la marca de objeto. La permanencia de 009 no decide su categoría.
 - [B777 · Dos manos junto a 600 en P y una mano adicional en Q](tres69.md) — En 19 de 21 marcos H, P y Q conservan 006. Los dos contrastes involucran al ave 600. En Pr11 y Qv2 es Q la que muestra el brazo levantado en otra figura.
+- [B778 · Prueba de una función común del brazo en 600, 230 y 027](planAccion.md) — Se reserva una figura completa por turno y se separan la postura, la codificación y la función en la oración.
