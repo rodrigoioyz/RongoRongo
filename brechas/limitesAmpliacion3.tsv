@@ -1,0 +1,13 @@
+c	limite	caminos	extremos	lineas
+T	2	2	2	Ab3,Bv3
+T	4	2	2	Ab3,Bv3
+T	8	4	3	Ab3,Bv3
+D1	2	2	2	Ab3,Bv3
+D1	4	2	2	Ab3,Bv3
+D1	8	4	3	Ab3,Bv3
+D2	2	2	2	Ab3,Bb3
+D2	4	2	2	Ab3,Bb3
+D2	8	4	3	Ab3,Bb3
+RRC	2	4	3	Bb3,Hv11,Rv5
+RRC	4	4	3	Bb3,Hv11,Rv5
+RRC	8	4	3	Bb3,Hv11,Rv5
