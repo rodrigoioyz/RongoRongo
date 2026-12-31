@@ -1,0 +1,13 @@
+base	n	D	cerca	observado	aciertos	asignaciones
+1	13	10	6	6	3	20
+1	13	10	6	6	4	105
+1	13	10	6	6	5	126
+1	13	10	6	6	6	35
+62	2	1	1	1	0	1
+62	2	1	1	1	1	1
+65	2	1	0	0	0	2
+total	-	-	-	7	3	40
+total	-	-	-	7	4	250
+total	-	-	-	7	5	462
+total	-	-	-	7	6	322
+total	-	-	-	7	7	70
