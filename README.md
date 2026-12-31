@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B754 · H11 corresponde a I 13, segundo grupo del Bastón](brechas/localizarH11.md)**
+
+La figura de XII-d se localiza por sus vecinos. Barthel registra `406s.9x`. El pez 700 aparece en el grupo siguiente y queda fuera del contorno señalado.
+
 **[B753 · Qué se puede sostener en las 21 posiciones de A y H](brechas/balanceAH.md)** · [Prueba de fragmentos](brechas/cotejoAH.md) · [Tori 4 frente a Jaussen](brechas/contrasteE.md)
 
 Se conserva provisionalmente *poki take* en A15. La referencia a personas iniciadas se documenta antes de la publicación de las fotografías. La lectura de las expresiones en alfabeto latino no identifica aún el valor de los dibujos.
