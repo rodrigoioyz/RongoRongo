@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B751 · Las demás glosas frente a nueve textos y E](brechas/cotejoAH.md)** · [Resultados](brechas/tramosAH.tsv) · [Cortes](brechas/divisionesAH.tsv) · [Programa](brechas/cotejoAH.cjs)
+
+A3 se puede recomponer en el relato de Oroi solo si se divide una palabra y se invierten dos tramos breves. Ninguna de las trece versiones evaluables para dos fragmentos de tres o más palabras cumplió ese criterio en la muestra.
+
 **[B750 · Una expresión de cinco palabras en H11](brechas/limiteH11.md)**
 
 El ejemplo de Englert citado por Barthel explica H11 como una referencia al matador de una víctima. La fórmula de canto al final de H10 refuerza el límite. La variante A11 conserva cuatro de las cinco palabras en posición.

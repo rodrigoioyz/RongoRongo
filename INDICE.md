@@ -99,6 +99,7 @@
 - [B748 · El orden de dos fórmulas de A131 frente a la glosa 20](brechas/bloquesA.md) · [Resultados](brechas/bloquesA.tsv) · [Programa](brechas/bloquesA.cjs)
 - [B749 · Dos ediciones del pasaje agrícola y el inventario de plátanos](brechas/edicionesA131.md)
 - [B750 · El matador, la víctima y la separación de H10–11](brechas/limiteH11.md)
+- [B751 · Cotejo externo de las 42 versiones de A y H](brechas/cotejoAH.md) · [Resultados](brechas/tramosAH.tsv) · [Cortes](brechas/divisionesAH.tsv) · [Programa](brechas/cotejoAH.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
