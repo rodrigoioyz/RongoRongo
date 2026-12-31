@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B755 · Un solo 406s.009x y cinco casos más de la base en el Bastón](brechas/censoH11.md)** · [Censo](brechas/censoH11.tsv)
+
+El vecino 700 solo se encuentra junto al modelo de H11. El núcleo 064.700.071 también ocurre en I 1 sin el personaje transcrito. Se mantiene abierto el caso 404/406 de I 6.
+
 **[B754 · H11 corresponde a I 13, segundo grupo del Bastón](brechas/localizarH11.md)**
 
 La figura de XII-d se localiza por sus vecinos. Barthel registra `406s.9x`. El pez 700 aparece en el grupo siguiente y queda fuera del contorno señalado.

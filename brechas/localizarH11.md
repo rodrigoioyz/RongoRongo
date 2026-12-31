@@ -16,7 +16,7 @@
 | [I.csv, Ia13](https://github.com/jgregoriods/santiago-staff/blob/ac2f977e5a2216f9dcff2699b19578f9e9ac85fc/data/I.csv#L13) | 606.076 – **406s.009x** – 064.700.071.076 – 055a – 280 |
 | [Otro visor, I r13](https://rongorongo.top/line/I/r/13), números sin sufijos separados | 606 – 076.**406** – **009**.064 – 700.071.076.055a – 280 |
 
-Las diez bases numéricas aparecen en el mismo orden. El visor reparte 406 y 009 entre dos grupos. Buscar solo la segunda casilla del visor cambiaría el objeto de la prueba. En [la notación de Barthel, pp. 40–41](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=50), *s* señala un adorno que cuelga del codo y *x* la inversión de un signo respecto de su posición habitual. El punto indica unión horizontal. Esa convención gráfica no fija una palabra ni la relación sintáctica entre dos participantes.
+Las diez bases numéricas aparecen en el mismo orden. El visor reparte 406 y 009 entre dos grupos. Buscar solo la segunda casilla del visor cambiaría el objeto de la prueba. En [la notación de Barthel, pp. 41–42](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=51), *s* señala un adorno que cuelga del codo y *x* la inversión de un signo respecto de su posición habitual. El punto indica unión horizontal. Esa convención gráfica no fija una palabra ni la relación sintáctica entre dos participantes.
 
 ## Qué queda por probar
 
