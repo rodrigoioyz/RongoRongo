@@ -1,0 +1,17 @@
+c	id	G	centro	forma	voz	limpia
+T	Aa3	74	81	004	ta ku maitaki / e ahine poopouo / ka pipiri te hetuu tau / avaga / to tino hakahanau	0
+T	Aa4	48	54	004	kua hua te maitaki / te hau tea / to tino to tino / ka hanau / ki to ariki	1
+T	Ab5	37	45	004	maro / ko te tagata ariga moe ki raro / mau i te maro / o te ariki / ko te manu tiaki i te ariki	1
+T	Ab5	39	48	004	o te ariki / ko te manu tiaki i te ariki / ihe maro / mau rei / ma te manu	0
+D1	Aa3	74	81	4	ta ku maitaki / e ahine poopouo / ka pipiri te hetuu tau / avaga / to tino hakahanau	0
+D1	Aa4	48	54	4	kua hua te maitaki / te hau tea / to tino to tino / ka hanau / ki to ariki	1
+D1	Ab5	37	45	4	maro / ko te tagata ariga moe ki raro / mau i te maro / o te ariki / ko te manu tiaki i te ariki	1
+D1	Ab5	39	48	4	o te ariki / ko te manu tiaki i te ariki / ihe maro / mau rei / ma te manu	0
+D2	Aa3	74	81	4	ta ku maitaki / e ahine poopouo / ka pipiri te hetuu tau / avaga / to tino hakahanau	0
+D2	Aa4	48	54	4	kua hua te maitaki / te hau tea / to tino to tino / ka hanau / ki to ariki	1
+D2	Ab5	36	45	4	maro / ko te tagata ariga moe ki raro / mau i te maro / o te ariki / ko te manu tiaki i te ariki	1
+D2	Ab5	38	47	4	mau i te maro / o te ariki / ko te manu tiaki i te ariki / ihe maro / mau rei	0
+RRC	Aa3	75	81	4	ta ku maitaki / e ahine poopouo / ka pipiri te hetuu tau / avaga / to tino hakahanau	0
+RRC	Aa4	48	54	4	kua hua te maitaki / te hau tea / to tino to tino / ka hanau / ki to ariki	1
+RRC	Ab5	36	45	4	maro / ko te tagata ariga moe ki raro / mau i te maro / o te ariki / ko te manu tiaki i te ariki	1
+RRC	Ab5	38	47	4	mau i te maro / o te ariki / ko te manu tiaki i te ariki / ihe maro / mau rei	0
