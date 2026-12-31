@@ -45,3 +45,4 @@
 ## El signo que sigue al compuesto con 074
 
 - [B804 · Separar el efecto de la figura del efecto de 074](plan450.md) — Se reservan los hallazgos ya conocidos y se fijan comparaciones sin 074, con el centro oculto y con dos cambios simultáneos.
+- [B805 · Comparar la figura sin 074 y localizar el cambio en Ra3](sin074.md) — En R, 206.075 precede a 004 y 206.074f a 050. Al omitir 074, ninguna de las 68 continuaciones de 606 o 206 da el signo previsto por el cuerpo solo.
