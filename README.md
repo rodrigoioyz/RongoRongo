@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B743 · Las glosas de H en los episodios de Ira, Oroi y Oti](brechas/contextoH.md)** · [17 consultas](brechas/entornoE.tsv) · [Programa](brechas/entornoE.cjs)
+
+En el pasaje de Ira aparecen expresiones de las posiciones 1 y 3 de H. Falta el verbo de las posiciones 2 y 4. Dos partes de la quinta glosa se encuentran en el episodio de Oroi. Las explicaciones no se recuperan como una traducción literal continua junto a los signos de Tori 4.
+
 **[B742 · Tori 4 frente al repertorio de Jaussen](brechas/contrasteE.md)** · [Diez comparaciones y coordenadas](brechas/contrasteE.tsv)
 
 En las tres filas inferiores de la foto se observan parecidos aislados. No se identificó un pasaje copiado en el mismo orden y con los mismos detalles. La independencia de las tres filas sigue sin demostrarse. No se usan para validar traducciones.
