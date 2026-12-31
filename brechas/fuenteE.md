@@ -2,6 +2,8 @@
 
 30 de diciembre de 2026 · [PDF de Solsvik, p. 92](https://evols.library.manoa.hawaii.edu/bitstreams/23805d30-cd30-48cb-8abf-9cc7f0bf6eaf/download#page=8) · [PDF de Horley y López Labbé, p. 25](https://evols.library.manoa.hawaii.edu/bitstreams/c162b71e-9758-43f4-93d1-d2f718261fc9/download#page=3) · [Extracción](extraerE.py) · [Índice](../INDICE.md)
 
+[B742 · Cotejo de las tres filas con Jaussen](contrasteE.md)
+
 **El renglón 2 de Rjabchikov encaja en la cuarta fila física, girada media vuelta.** El comienzo de la serie que Solsvik compara con A y H se reconoce arriba. Mezclar sus numeraciones desplazaría el examen de las dos filas inferiores a las dos superiores.
 
 ## La mejor reproducción recuperada

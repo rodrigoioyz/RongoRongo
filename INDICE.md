@@ -90,6 +90,7 @@
 - [B739 · Fotografía del segundo Tori 4, identificación y coordenadas](brechas/fotoTori4.md) · [Programa](brechas/fotoTori4.cjs)
 - [B740 · Imagen editorial de E y numeración de las filas frente a A y H](brechas/fuenteE.md) · [Extracción del JPEG](brechas/extraerE.py)
 - [B741 · Control con siete fragmentos y dos orientaciones por fila](brechas/controlFilas.md) · [Datos](brechas/filasE.tsv) · [Programa](brechas/filasE.cjs)
+- [B742 · F3, F4 y F5 frente a Jaussen](brechas/contrasteE.md) · [Diez comparaciones y coordenadas](brechas/contrasteE.tsv)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

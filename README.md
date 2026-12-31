@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B742 · Tori 4 frente al repertorio de Jaussen](brechas/contrasteE.md)** · [Diez comparaciones y coordenadas](brechas/contrasteE.tsv)
+
+En las tres filas inferiores de la foto se observan parecidos aislados. No se identificó un pasaje copiado en el mismo orden y con los mismos detalles. La independencia de las tres filas sigue sin demostrarse. No se usan para validar traducciones.
+
 **[B741 · Control de la comparación automática de filas](brechas/controlFilas.md)** · [Resultados](brechas/filasE.tsv) · [Programa](brechas/filasE.cjs)
 
 La máxima semejanza entre cuadrículas confunde dos filas incluso cuando la posición se reconoce por la secuencia de contornos. Se conserva el resultado negativo.
