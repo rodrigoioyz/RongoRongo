@@ -1,0 +1,59 @@
+id	W	tipo	voz	dist	refs	formas	rasgo
+Aa4	51	maitaki	ki te maitaki	9	Ar4-053	2b	1
+Aa4	52	maitaki	kua hua te maitaki	8	Ar4-053	2b	1
+Aa4	60	maitaki	ki te maitaki	0	Ar4-053	2b	1
+Aa4	81	matariki	ko te matariki	3	Ar4-069	2	0
+Aa4	84	maitaki	i te maitaki	6	Ar4-069	2	0
+Aa7	9	maitaki	ki te maitaki oona	1	Ar7-008	f.2b	h
+Aa7	12	maitaki	o te maitaki	0	Ar7-010	2b	1
+Aa7	13	maharoga	o te maharoga	1	Ar7-010/Ar7-011	2b/2b	1
+Aa7	22	maitaki	i te maitaki	0	Ar7-018	2b	1
+Aa7	23	maharoga	i te maharoga	1	Ar7-018	2b	1
+Aa7	32	maitaki	i te maitaki	1	Ar7-025	f.2b	h
+Aa7	33	maharoga	i te maharoga	2	Ar7-025	f.2b	h
+Aa7	44	maitaki	te maitaki	1	Ar7-035/Ar7-036	2b/2b	1
+Aa7	45	maharoga	te maharoga	0	Ar7-036	2b	1
+Aa7	57	maitaki	i te maitaki	1	Ar7-047	2b	1
+Aa7	58	maharoga	i te maharoga	0	Ar7-047	2b	1
+Aa7	71	maitaki	e maitaki	1	Ar7-058	2b.2b	2
+Aa7	83	maitaki	maitaki	3	Ar7-069	2b.2b	2
+Aa7	94	maitaki	maitaki	2	Ar7-077	2b.2b	2
+Aa7	100	maitaki	maitaki	4	Ar7-077	2b.2b	2
+Aa7	109	maitaki	maitaki	13	Ar7-077	2b.2b	2
+Ab1	9	maitaki	ko te maitaki	1	Av1-008	2b	1
+Ab1	10	maharoga	ko te maharoga	2	Av1-008	2b	1
+Ab5	8	maitaki	ta ku maitaki	1	Av5-007	2	0
+Ab5	9	maharoga	ta ku maharoga	0	Av5-007	2	0
+Ab5	55	inoino	e inoino	4	Av5-041	2	0
+Ab5	57	matariki	ko te matariki	3	Av5-048	2	0
+Ab5	59	matariki	ma te matariki	1	Av5-048	2	0
+Ab5	67	inoino	ma te inoino	1	Av5-055	2	0
+Ab5	69	matariki	ma te matariki	1	Av5-055	2	0
+Ab5	71	matariki	i te matariki	1	Av5-058	2	0
+Ab5	74	inoino	ma te inoino	2	Av5-058	2	0
+Ab5	77	inoino	ma te inoino	5	Av5-058	2	0
+Ab5	86	matariki	ma te matariki	1	Av5-068	2	0
+Ab5	87	inoino	ma te inoino	2	Av5-068	2	0
+Ab5	101	maitaki	ma te maitaki	0	Av5-081	2	0
+Ab6	2	maitaki	maitaki	0	Av6-002	2	0
+Ab6	33	maitaki	ko te maitaki	17	Av6-040	2	0
+Ab6	45	inoino	te inoino	5	Av6-040	2	0
+Ab6	47	maitaki	maitaki o te inoino	3	Av6-040	2	0
+Ab6	47	inoino	maitaki o te inoino	3	Av6-040	2	0
+Ab6	79	maitaki	ta ku maitaki	1	Av6-064	2b	1
+Ab6	81	maharoga	ta ku maharoga	1	Av6-064/Av6-066	2b/2b	1
+Ab6	83	matariki	i te matariki	1	Av6-066	2b	1
+Ab6	84	inoino	tona inoino	2	Av6-066	2b	1
+Ab6	86	matariki	o te matariki	1	Av6-070	2	0
+Ab6	87	matariki	ko te matariki	0	Av6-070	2	0
+Ab6	90	matariki	ko te matariki	1	Av6-073	2	0
+Ab6	91	inoino	ko te inoino	0	Av6-073	2	0
+Ab6	94	matariki	ko te matariki	1	Av6-075	2	0
+Ab6	95	inoino	ko te inoino	2	Av6-075	2	0
+Ab6	112	matariki	uhi amu i te matariki	1	Av6-089/Av6-091	2/2	0
+Ab6	114	inoino	ka ui ki te inoino	1	Av6-091	2	0
+Bv4	8	maitaki	i te maitaki o to maro	4	Bb4-010	2b	1
+Bv4	9	maharoga	i te maharoga o to maro	3	Bb4-010	2b	1
+Bv4	14	maitaki	i te maitaki	2	Bb4-010	2b	1
+Bv4	33	maitaki	kua hua ki te verega o te maitaki	21	Bb4-010	2b	1
+Bv4	50	inoino	te inoino	38	Bb4-010	2b	1
