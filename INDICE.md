@@ -111,6 +111,7 @@
 - [B760 · Qué conserva el segundo entorno de 205 y 700 en I 11](brechas/entorno205H11.md) · [Resultados](brechas/pares205H11.tsv)
 - [B761 · Detectar el cierre de las series sin leer 009 ni 006](brechas/cierre009.md) · [Programa](brechas/cierre009.cjs)
 - [B762 · Qué se invierte en I 13](brechas/mano009.md) · [Casos](brechas/uniones009.tsv)
+- [B763 · Inversión local, paralelos de H/P/Q y el caso de Londres](brechas/marcos009.md) · [Ventanas](brechas/anclas009.tsv)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

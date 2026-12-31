@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B763 · La punta cambia de orientación dentro de un mismo renglón](brechas/marcos009.md)** · [Comparación de los contextos](brechas/marcos009.tsv)
+
+En H y P se conserva la inversión antes de una cadena paralela y más adelante el propio pez lleva la punta hacia arriba. No hay una pareja recta e invertida con el mismo resto del campo y un vecino idéntico. El candidato de Londres está incompleto.
+
 **[B762 · Mano y punta invertida en la misma figura](brechas/mano009.md)** · [Recuento](brechas/mano009.tsv)
 
 En I 13:2 el brazo de 406 es del tipo 006 según Barthel y los Pozdniakov. En I 13:52 el pez está entre dos 006x. Los dos 009x del Bastón están en campos distintos del pez.
