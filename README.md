@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B765 · Cinco de cinco y siete de doce según cómo se divida la figura](brechas/limite076.md)** · [Concordancia](brechas/calcosLimite076.tsv)
+
+RRC confirma la posición de los cinco remates de T. Añade cabezas, duplicaciones y órdenes distintos. En I 14 una punta recta precede a dos figuras 724, rotuladas 700w en RRC.
+
 **[B764 · Los cinco finales X.009 del Bastón siguen a un campo acabado en 076](brechas/posicion009.md)** · [Diez asignaciones](brechas/permutaciones009.tsv)
 
 El pez no permite decidir cuál de las dos puntas de I 11 se invierte. Al mantener una inversión en I 11 y otra en I 13, las dos asignaciones posibles conservan el contacto con 700 por lados opuestos.
