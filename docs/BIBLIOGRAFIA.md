@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B761.** [P. Horley, 2013, Rapa Nui Journal 27(1), pp. 37–61, fig. 12 y p. 57](https://doczz.net/doc/2709033/the-large-rongorongo-tablet-from-the-collections-of-the-s...), [paralelos de Sproat](https://richardsproat.com/ror/matches/Pr05_Qr05.html) y [Barthel, p. 287](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=29).
 - **B760.** [Barthel, pp. 288–289, en especial la nota 9 de p. 289](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=31) y [dibujos de los lugares de I 11](../brechas/dibujos205H11.tsv).
 - **B759.** [Mateo Veriveri en Englert, 1939, relato 46, oraciones 16 y 18](https://rapanui.polycorpora.org/costumbres46), [Barthel, pp. 286–287](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=28) y [correspondencia de las dos series](../brechas/dibujosSerieH11.tsv).
 - **B758.** [Barthel, p. 163](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=173) sobre el elemento que ocupa el lugar de la cabeza, [índice 598](https://kohaumotu.org/Rongorongo/Barthel/Barthel_complete.pdf#page=151) y [dibujos del contraste](../brechas/dibujos009H11.tsv).

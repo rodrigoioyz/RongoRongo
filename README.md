@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B761 · El cierre 009–006 se recupera ocultando ambos signos](brechas/cierre009.md)** · [Sensibilidad](brechas/sensibilidad009.tsv)
+
+En A y P son los remates de las posiciones novena y décima. En H y Q también cierran el tramo legible. El Bastón no muestra esa serie en I 11 ni I 13.
+
 **[B760 · Dos pasajes de I 11 con 205 seguido del pez](brechas/entorno205H11.md)** · [Censo](brechas/entorno205H11.tsv) · [Balance de H11](brechas/serieH11.md)
 
 Solo uno termina en 066.009x. El otro termina en 670. Los demás componentes también cambian, por lo que la comparación no permite identificar a un matador ni a una víctima.
