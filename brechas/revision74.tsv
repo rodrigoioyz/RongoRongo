@@ -1,0 +1,15 @@
+filtro	centro	n	disponibles	sig4	sig50	otrosCon4	refs4	refs50
+todos	*	130	126	4	2	2	Av7-012,Bb11-011,Rr7-025,Sr1-010	Bb3-004,Rv5-018
+todos	600.6.74	2	2	2	0	0	Av7-012,Rr7-025	-
+todos	600.w.74	2	2	0	0	0	-	-
+todos	200.74	7	7	0	1	0	-	Bb3-004
+todos	226.74	3	3	0	1	0	-	Rv5-018
+todos	10.290.55.74	1	1	1	0	0	Bb11-011	-
+todos	74.74	1	1	1	0	0	Sr1-010	-
+centro3	*	80	80	3	2	2	Av7-012,Bb11-011,Rr7-025	Bb3-004,Rv5-018
+centro3	600.6.74	2	2	2	0	0	Av7-012,Rr7-025	-
+centro3	600.w.74	2	2	0	0	0	-	-
+centro3	200.74	7	7	0	1	0	-	Bb3-004
+centro3	226.74	3	3	0	1	0	-	Rv5-018
+centro3	10.290.55.74	1	1	1	0	0	Bb11-011	-
+centro3	74.74	0	0	0	0	0	-	-
