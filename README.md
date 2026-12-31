@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B746 · Siete cambios de línea en la selección de Philippi](brechas/ordenPhilippi.md)** · [Resultados](brechas/ordenPhilippi.tsv) · [Programa](brechas/ordenPhilippi.cjs)
+
+En las primeras quince posiciones de A/H, ninguna de 144 combinaciones recorre las tres líneas impresas una sola vez. La pertinencia para F1 depende del cotejo gráfico. Se mantiene abierta la procedencia de F3–F5.
+
 **[B745 · Las manos de A y la dirección de copia](brechas/transmisionAHE.md)**
 
 El calendario de 1936, la serie de signos y el texto sobre Tori pertenecen a tres manos de A según el estudio paleográfico. El lugar de Hetuke en H impide explicar la diferencia con un simple traslado de Hau Moana. La corrección final de H no establece por sí sola qué cuaderno sirvió de modelo.

@@ -94,6 +94,7 @@
 - [B743 · Las primeras glosas de H frente a tres episodios del manuscrito E](brechas/contextoH.md) · [Coordenadas](brechas/entornoE.tsv) · [Programa](brechas/entornoE.cjs)
 - [B744 · Sucesión de Hiva y las tres entregas en E](brechas/sucesionE.md) · [Datos](brechas/sucesionE.tsv) · [Programa](brechas/sucesionE.cjs)
 - [B745 · Tres manos de A, dos estados de H y el corte de página frente a E](brechas/transmisionAHE.md)
+- [B746 · El orden de la lista frente a las líneas XI–XIII de Philippi](brechas/ordenPhilippi.md) · [Resultados](brechas/ordenPhilippi.tsv) · [Programa](brechas/ordenPhilippi.cjs)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 
