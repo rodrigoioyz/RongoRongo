@@ -117,6 +117,7 @@
 - [B766 · El arco junto a 009, la propuesta raŋi y el balance de la inversión](brechas/techo009.md) · [Ventanas](brechas/distribucion009.tsv)
 - [B767 · Las dos manos de Pr4 y el pez con punta de H, P y Q](brechas/dosManos009.md) · [Tramo íntegro](brechas/tramo009.tsv)
 - [B768 · Prueba de conservación de 006 y 009 fuera de los ejemplos conocidos](brechas/planOmisiones.md)
+- [B769 · Fuera de las líneas conocidas, una diferencia en ocho marcos de 006](brechas/huecos69.md)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

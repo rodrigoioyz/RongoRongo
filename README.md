@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B769 · Fuera de las líneas conocidas, una diferencia en ocho marcos de 006](brechas/huecos69.md)**
+
+Bv6 tiene 027.006 ante 700 donde H, P y Q tienen 027. Los tres marcos de 009 conservan el signo. Al exigir tres vecinos por lado no queda una diferencia de conservación.
+
 **[B768 · Prueba de conservación de 006 y 009 fuera de los ejemplos conocidos](brechas/planOmisiones.md)**
 
 Criterios previos para buscar huecos entre los mismos vecinos sin depender de las líneas donde se formuló la hipótesis.
