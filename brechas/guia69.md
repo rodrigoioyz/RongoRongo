@@ -54,3 +54,4 @@
 - [B811 · El 004 de Qv3 y la propuesta de ahu](distancia74.md) — Un desplazamiento fijo de 004 ante el cambio de 606 a 607 falla en Qr8. El grupo intermedio contiene 578.
 - [B812 · El 004 de P y Q ante una continuación compartida](ancla070.md) — En las dos versiones 004 queda dos grupos antes del 070, pero la figura doble pasa de un lado al otro. H comienza en 070.
 - [B813 · Hua y henua en los pasajes de A y B](voz450.md) — En D1 ambos pares se proyectan sobre hua seguido de henua. En D2 se pierde A. Fuera de las dos líneas, ki te henua coincide con ambos signos.
+- [B814 · Los tres 004 de Ab7 contados desde los dos crecientes](anclaKokore.md) — Con Kokore como referencia ambas matrices sitúan un 004 en henua y los dos siguientes en hokohuki.
