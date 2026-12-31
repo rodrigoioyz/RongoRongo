@@ -68,3 +68,4 @@
 - [B822 · Distinguir el final de Hv11 de la secuencia de B y R](extremosH.md) — Cinco líneas de RRC terminan un grupo con 050, X y 003 contiguos. Solo H y R tienen también el inicio señalado por Schürr. H intercala otra figura y repite 050.
 - [B823 · Distinguir un 003 separado de una omisión en H, P y Q](separacion3.md) — La posición se conserva en 33 componentes seguidos. P y Q cambian la agrupación en dos puntos de los mismos 38 componentes.
 - [B824 · Separar cambios de figura, desplazamientos y ausencias de 003](cambios3.md) — En RRC hay cuatro aparentes pérdidas tras tres grupos idénticos. En las cuatro, 003 abre el grupo siguiente. El contraste de G y E ante tres grupos comunes sí persiste.
+- [B825 · Medir la repetición de 003 manteniendo fijas la línea y la base](serie3.md) — En RRC hay 43 pares con doble terminación frente a 27,12 esperados. Sin A, C y H/P/Q quedan 11 frente a 8,31. Los dos finales buscados están aislados.
