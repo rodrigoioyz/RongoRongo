@@ -1,0 +1,33 @@
+c	id	puesto	G	ref	forma	centro	W	desvio	texto
+T	Aa8	1	21	Aa8#21	242.001c	25	26	1	ira te henua
+T	Aa8	2	22	Aa8#22	046a	27	27	0	ma te hokohuki
+T	Aa8	3	23	Aa8#23	004	28	28	0	ma to ihe
+T	Aa8	4	24	Aa8#24	094c.711	29	29	0	ka tuu i te toga
+T	Ab8	1	61	Ab8#61	001	72	70	-2	i tona henua
+T	Ab8	2	62	Ab8#62	046	73	71	-2	e haki pu
+T	Ab8	3	63	Ab8#63	004	74	72	-2	ma te ihe tau
+T	Ab8	4	64	Ab8#64	094b	75	73	-2	toga rima
+D1	Aa8	1	21	Aa8#21	242.1	25	26	1	ira te henua
+D1	Aa8	2	22	Aa8#22	46	27	27	0	ma te hokohuki
+D1	Aa8	3	23	Aa8#23	4	28	28	0	ma to ihe
+D1	Aa8	4	24	Aa8#24	94.711	29	29	0	ka tuu i te toga
+D1	Ab8	1	61	Ab8#61	1	72	70	-2	i tona henua
+D1	Ab8	2	62	Ab8#62	46	73	71	-2	e haki pu
+D1	Ab8	3	63	Ab8#63	4	74	72	-2	ma te ihe tau
+D1	Ab8	4	64	Ab8#64	94	75	73	-2	toga rima
+D2	Aa8	1	21	Aa8#21	242.1	26	26	0	ira te henua
+D2	Aa8	2	22	Aa8#22	45	27	27	0	ma te hokohuki
+D2	Aa8	3	23	Aa8#23	4	28	28	0	ma to ihe
+D2	Aa8	4	24	Aa8#24	94.711	30	29	-1	ka tuu i te toga
+D2	Ab8	1	63	Ab8#63	1	71	70	-1	i tona henua
+D2	Ab8	2	64	Ab8#64	46	72	71	-1	e haki pu
+D2	Ab8	3	65	Ab8#65	4	73	72	-1	ma te ihe tau
+D2	Ab8	4	66	Ab8#66	94	74	73	-1	toga rima
+RRC	Aa8	1	22	Ar8-022	256.1	27	26	-1	ira te henua
+RRC	Aa8	2	23	Ar8-023	45	28	27	-1	ma te hokohuki
+RRC	Aa8	3	24	Ar8-024	4	29	28	-1	ma to ihe
+RRC	Aa8	4	25	Ar8-025	94a.711	30	29	-1	ka tuu i te toga
+RRC	Ab8	1	63	Av8-063	1	71	70	-1	i tona henua
+RRC	Ab8	2	64	Av8-064	45	72	71	-1	e haki pu
+RRC	Ab8	3	65	Av8-065	4	73	72	-1	ma te ihe tau
+RRC	Ab8	4	66	Av8-066	94a	74	73	-1	toga rima

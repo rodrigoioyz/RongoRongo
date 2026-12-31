@@ -1,0 +1,19 @@
+c	id	ref	G	centro	W	segmentos
+T	Aa8	Aa8#24	094c.711	29	29	ka tuu i te toga
+T	Ab8	Ab8#64	094b	75	73	toga rima
+T	Ca12	Ca12#19	383.94b	20	-	-
+T	Cb5	Cb5#5	94a	5	7	ihe toga maa
+D1	Aa8	Aa8#24	94.711	29	29	ka tuu i te toga
+D1	Ab8	Ab8#64	94	75	73	toga rima
+D1	Ca12	Ca12#19	383.94	20	-	-
+D1	Cb5	Cb5#5	94	5	7	ihe toga maa
+D2	Aa8	Aa8#24	94.711	30	29	ka tuu i te toga
+D2	Ab8	Ab8#66	94	74	73	toga rima
+D2	Ca12	Ca12#19	383.94	20	-	-
+D2	Cb5	Cb5#5	94	5	7	ihe toga maa
+RRC	Aa1	Ar1-017	8.94a	19	-	-
+RRC	Aa7	Ar7-090	94a.9.9a	112	-	-
+RRC	Aa8	Ar8-025	94a.711	30	29	ka tuu i te toga
+RRC	Ab7	Av7-054	crab1.94a.770	61	-	-
+RRC	Ab8	Av8-066	94a	74	73	toga rima
+RRC	Ev7	Ev7-016	62.94a	30	30	te toga
