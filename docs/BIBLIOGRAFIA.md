@@ -6,6 +6,7 @@ Las referencias están ordenadas alfabéticamente en estilo APA 7. Las citas de 
 
 ## Atribución de los materiales
 
+- **B762.** [Barthel, 1958, p. 270, A5](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=12) e [I. y K. Pozdniakov, *Rapanui Writing and the Rapanui Language*, p. 107](https://anthropologie.kunstkamera.ru/files/pdf/eng003/eng3_pozdniakovs.pdf#page=19), sobre el brazo de 406. [Dibujos cotejados](../brechas/calcosMano009.tsv).
 - **B761.** [P. Horley, 2013, Rapa Nui Journal 27(1), pp. 37–61, fig. 12 y p. 57](https://doczz.net/doc/2709033/the-large-rongorongo-tablet-from-the-collections-of-the-s...), [paralelos de Sproat](https://richardsproat.com/ror/matches/Pr05_Qr05.html) y [Barthel, p. 287](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=29).
 - **B760.** [Barthel, pp. 288–289, en especial la nota 9 de p. 289](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=31) y [dibujos de los lugares de I 11](../brechas/dibujos205H11.tsv).
 - **B759.** [Mateo Veriveri en Englert, 1939, relato 46, oraciones 16 y 18](https://rapanui.polycorpora.org/costumbres46), [Barthel, pp. 286–287](https://kohaumotu.org/Rongorongo/Barthel/Barthel_259-291.pdf#page=28) y [correspondencia de las dos series](../brechas/dibujosSerieH11.tsv).

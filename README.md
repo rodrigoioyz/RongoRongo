@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B762 · Mano y punta invertida en la misma figura](brechas/mano009.md)** · [Recuento](brechas/mano009.tsv)
+
+En I 13:2 el brazo de 406 es del tipo 006 según Barthel y los Pozdniakov. En I 13:52 el pez está entre dos 006x. Los dos 009x del Bastón están en campos distintos del pez.
+
 **[B761 · El cierre 009–006 se recupera ocultando ambos signos](brechas/cierre009.md)** · [Sensibilidad](brechas/sensibilidad009.tsv)
 
 En A y P son los remates de las posiciones novena y décima. En H y Q también cierran el tramo legible. El Bastón no muestra esa serie en I 11 ni I 13.
