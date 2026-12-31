@@ -1,0 +1,561 @@
+c	id	W	segmento	X	ref
+T	Br1	23	ko te matua i ruga o to pepe	pepe	-
+T	Br2	4	ki to ona o te hau	ona	-
+T	Br2	6	ka rere ki to manu kahua auroaroa	manu	-
+T	Br2	19	i to manu rere	manu	-
+T	Br2	27	ki to moa	moa	-
+T	Br2	29	ki to maro	maro	-
+T	Br2	34	ki to maitaki	maitaki	-
+T	Br2	37	ma to humu	humu	-
+T	Br3	11	i to ihe e to o tahina	ihe o	-
+T	Br3	32	kua moe koe i to ihe	ihe	-
+T	Br3	41	ki to ou	ou	-
+T	Br4	2	ki to mata	mata	-
+T	Br4	3	o to rima	rima	-
+T	Br4	5	ki to pepe	pepe	-
+T	Br4	9	ki to tama	tama	-
+T	Br4	10	e ko manu huki ki to toki	toki	-
+T	Br4	13	ki to pua	pua	-
+T	Br4	22	ki to kihikihi	kihikihi	-
+T	Br5	10	kua rere te toki i ruga o to manu	manu	-
+T	Br5	12	o to toa	toa	-
+T	Br5	30	ki te ragi kua o ki to pure	pure	-
+T	Br6	5	ia ki to nuku	nuku	-
+T	Br6	6	e to ika kua mau	ika	-
+T	Br6	7	i to ihe	ihe	-
+T	Br6	13	i to pare	pare	-
+T	Br6	15	ki to toki	toki	-
+T	Br6	36	o to hura mea	hura	-
+T	Br6	38	i to mata	mata	-
+T	Br6	54	o to toki	toki	-
+T	Br7	10	ki to ahi e	ahi	-
+T	Br7	11	e ka ati mai koe i to tauuru	tauuru	-
+T	Br7	13	ki to hatu e	hatu	-
+T	Br7	24	o to hau tea	hau	-
+T	Br7	25	e kua haati ia to kava	kava	Br7#22
+T	Br7	31	ma to ihe kua tuu ki te toga	ihe	-
+T	Br7	32	ko to ihe kua tuu	ihe	-
+T	Br7	34	ko to vae kua rei	vae	-
+T	Br8	23	o to pure	pure	-
+T	Br8	24	kua oho to vae	vae	-
+T	Br8	27	kua tu ko to toga	toga	Br8#26
+T	Br8	35	ki to io	io	-
+T	Br9	3	kua hati ia i to toa	toa	-
+T	Br9	11	o to vaha	vaha	-
+T	Br9	17	o to kava	kava	-
+T	Br9	18	kua huri ko to hatu	hatu	-
+T	Br9	19	kua tupu ko to toa	toa	-
+T	Br9	25	ki to toa ko to toa	toa toa	-
+T	Br9	31	ki to hatu	hatu	-
+T	Br9	37	e kua rave i to haga	haga	-
+T	Br9	41	o to ua	ua	-
+T	Br9	42	to inoino o to hure	inoino hure	-
+T	Br9	47	ki te verega o to kava	kava	-
+T	Br9	48	kua hati hia mai ko to kava	kava	-
+T	Br9	49	e kua haga hia i to topa	topa	-
+T	Br10	8	ki to ihe	ihe	-
+T	Br10	13	ma to koe tagata ora ra ko to ihe	koe ihe	-
+T	Br10	14	kua rere ki to ragi	ragi	-
+T	Br10	25	ki to ika	ika	-
+T	Br10	30	e kua hatu ko to toa	toa	-
+T	Br10	32	i to ua e kua koti ko te henua	ua	-
+T	Br10	34	koia ra kua hoki to rarahoi	rarahoi	-
+T	Br10	35	kua tu ki to toga	toga	Br10#33
+T	Bv1	1	koia kua here i to reva ika	reva	-
+T	Bv1	3	i to maro	maro	-
+T	Bv1	5	ki to haga	haga	-
+T	Bv1	24	ki to ahi	ahi	-
+T	Bv1	33	ki to vero	vero	-
+T	Bv2	13	i to ika	ika	-
+T	Bv2	28	ki to rei	rei	-
+T	Bv2	34	eie to tahiri mo tahiri	tahiri	-
+T	Bv2	50	ki to heke	heke	-
+T	Bv3	8	kua hoki to maro	maro	-
+T	Bv3	13	mai tae tuki to tauuru	tauuru	-
+T	Bv3	19	ki to toa	toa	-
+T	Bv3	22	e tagata hakatu ki to ika e vaha te ika	ika	-
+T	Bv3	25	kua tere ko to haga	haga	-
+T	Bv3	33	koia kua haga i to kava	kava	-
+T	Bv3	43	ki to maro	maro	-
+T	Bv3	44	ma to kava	kava	-
+T	Bv3	51	i ruga o to maro	maro	-
+T	Bv4	7	kua here to maro	maro	-
+T	Bv4	8	i te maitaki o to maro	maro	-
+T	Bv4	9	i te maharoga o to maro	maro	-
+T	Bv4	17	to ihe	ihe	-
+T	Bv4	19	ki to vae oho	vae	-
+T	Bv4	22	ki to vaha kai	vaha	-
+T	Bv4	29	ki te kava e kua huri ko to hatu	hatu	-
+T	Bv4	46	i to maro	maro	-
+T	Bv5	10	mai tae tuki to haga	haga	-
+T	Bv5	13	ko te rima e oho ki to kava	kava	-
+T	Bv5	31	ki to maro	maro	-
+T	Bv5	32	e tagata ui ki to maitaki	maitaki	-
+T	Bv6	6	ki to maro	maro	-
+T	Bv6	8	ki to maitaki	maitaki	-
+T	Bv6	13	ku haga ia ko to nuku	nuku	-
+T	Bv6	23	i ruga o to manu	manu	-
+T	Bv6	35	i to maro	maro	-
+T	Bv7	8	o to haga mama ia	haga	-
+T	Bv7	10	ki to maitaki	maitaki	-
+T	Bv7	22	o to maitaki	maitaki	-
+T	Bv7	26	i to hou	hou	-
+T	Bv7	28	i to maro	maro	-
+T	Bv7	40	i to huki	huki	-
+T	Bv7	41	o to maro	maro	-
+T	Bv7	45	ki to manu e	manu	-
+T	Bv7	47	i to huki o to maro	huki maro	-
+T	Bv7	49	ma to huki	huki	-
+T	Bv7	51	i to huki kua haga	huki	-
+T	Bv7	52	i to maro	maro	-
+T	Bv8	2	ki to inoino	inoino	-
+T	Bv8	3	e to huki e	huki	-
+T	Bv8	19	ki to ragi	ragi	-
+T	Bv8	55	ki to ua	ua	-
+T	Bv9	2	ki to vae	vae	-
+T	Bv9	7	ku oho mai ki to rima	rima	-
+T	Bv9	9	ki to huki	huki	-
+T	Bv9	25	ma to ragi	ragi	-
+T	Bv9	32	ma to rima	rima	-
+T	Bv9	35	ki to huki	huki	-
+T	Bv9	36	ko to huki ka to ihe	huki ihe	-
+T	Bv9	47	ki te tuuga o to toga	toga	Bv9#39
+T	Bv10	18	i te inoino a to hato	hato	-
+T	Bv10	25	kua rave i to henua te moa gutu pikopiko	henua	-
+T	Bv10	31	ma to ua o te inoino ma te hatu huri	ua	-
+T	Bv10	40	ka tuu i to rima	rima	-
+T	Bv10	42	mai tae oho ki to toga	toga	Bv10#39
+T	Bv10	44	ki to toga nui	toga	Bv10#41
+T	Bv11	3	tere ki to vai	vai	-
+T	Bv11	12	ma to ihe	ihe	-
+T	Bv11	15	ko to rei	rei	-
+T	Bv11	19	ki to kava e	kava	-
+T	Bv11	22	ma to kava	kava	-
+T	Bv11	42	kua haga ki to mea	mea	-
+T	Bv11	51	ma to rutu	rutu	-
+T	Bv11	54	i to ia	ia	-
+T	Bv12	2	i to ia	ia	-
+T	Bv12	10	ma to ihe	ihe	-
+T	Bv12	18	ki to ihe	ihe	-
+T	Bv12	30	hahau i to maro	maro	-
+T	Bv12	57	o to hau	hau	-
+D1	Br1	23	ko te matua i ruga o to pepe	pepe	-
+D1	Br2	4	ki to ona o te hau	ona	-
+D1	Br2	6	ka rere ki to manu kahua auroaroa	manu	-
+D1	Br2	19	i to manu rere	manu	-
+D1	Br2	27	ki to moa	moa	-
+D1	Br2	29	ki to maro	maro	-
+D1	Br2	34	ki to maitaki	maitaki	-
+D1	Br2	37	ma to humu	humu	-
+D1	Br3	11	i to ihe e to o tahina	ihe o	-
+D1	Br3	32	kua moe koe i to ihe	ihe	-
+D1	Br3	41	ki to ou	ou	-
+D1	Br4	2	ki to mata	mata	-
+D1	Br4	3	o to rima	rima	-
+D1	Br4	5	ki to pepe	pepe	-
+D1	Br4	9	ki to tama	tama	-
+D1	Br4	10	e ko manu huki ki to toki	toki	-
+D1	Br4	13	ki to pua	pua	-
+D1	Br4	22	ki to kihikihi	kihikihi	-
+D1	Br5	10	kua rere te toki i ruga o to manu	manu	-
+D1	Br5	12	o to toa	toa	-
+D1	Br5	30	ki te ragi kua o ki to pure	pure	-
+D1	Br6	5	ia ki to nuku	nuku	-
+D1	Br6	6	e to ika kua mau	ika	-
+D1	Br6	7	i to ihe	ihe	-
+D1	Br6	13	i to pare	pare	-
+D1	Br6	15	ki to toki	toki	-
+D1	Br6	36	o to hura mea	hura	-
+D1	Br6	38	i to mata	mata	-
+D1	Br6	54	o to toki	toki	-
+D1	Br7	10	ki to ahi e	ahi	-
+D1	Br7	11	e ka ati mai koe i to tauuru	tauuru	-
+D1	Br7	13	ki to hatu e	hatu	-
+D1	Br7	24	o to hau tea	hau	-
+D1	Br7	25	e kua haati ia to kava	kava	Br7#22
+D1	Br7	31	ma to ihe kua tuu ki te toga	ihe	-
+D1	Br7	32	ko to ihe kua tuu	ihe	-
+D1	Br7	34	ko to vae kua rei	vae	-
+D1	Br8	23	o to pure	pure	-
+D1	Br8	24	kua oho to vae	vae	-
+D1	Br8	27	kua tu ko to toga	toga	Br8#26
+D1	Br8	35	ki to io	io	-
+D1	Br9	3	kua hati ia i to toa	toa	-
+D1	Br9	11	o to vaha	vaha	-
+D1	Br9	17	o to kava	kava	-
+D1	Br9	18	kua huri ko to hatu	hatu	-
+D1	Br9	19	kua tupu ko to toa	toa	-
+D1	Br9	25	ki to toa ko to toa	toa toa	-
+D1	Br9	31	ki to hatu	hatu	-
+D1	Br9	37	e kua rave i to haga	haga	-
+D1	Br9	41	o to ua	ua	-
+D1	Br9	42	to inoino o to hure	inoino hure	-
+D1	Br9	47	ki te verega o to kava	kava	-
+D1	Br9	48	kua hati hia mai ko to kava	kava	-
+D1	Br9	49	e kua haga hia i to topa	topa	-
+D1	Br10	8	ki to ihe	ihe	-
+D1	Br10	13	ma to koe tagata ora ra ko to ihe	koe ihe	-
+D1	Br10	14	kua rere ki to ragi	ragi	-
+D1	Br10	25	ki to ika	ika	-
+D1	Br10	30	e kua hatu ko to toa	toa	-
+D1	Br10	32	i to ua e kua koti ko te henua	ua	-
+D1	Br10	34	koia ra kua hoki to rarahoi	rarahoi	-
+D1	Br10	35	kua tu ki to toga	toga	Br10#33
+D1	Bv1	1	koia kua here i to reva ika	reva	-
+D1	Bv1	3	i to maro	maro	-
+D1	Bv1	5	ki to haga	haga	-
+D1	Bv1	24	ki to ahi	ahi	-
+D1	Bv1	33	ki to vero	vero	-
+D1	Bv2	13	i to ika	ika	-
+D1	Bv2	28	ki to rei	rei	-
+D1	Bv2	34	eie to tahiri mo tahiri	tahiri	-
+D1	Bv2	50	ki to heke	heke	-
+D1	Bv3	8	kua hoki to maro	maro	-
+D1	Bv3	13	mai tae tuki to tauuru	tauuru	-
+D1	Bv3	19	ki to toa	toa	-
+D1	Bv3	22	e tagata hakatu ki to ika e vaha te ika	ika	-
+D1	Bv3	25	kua tere ko to haga	haga	-
+D1	Bv3	33	koia kua haga i to kava	kava	-
+D1	Bv3	43	ki to maro	maro	-
+D1	Bv3	44	ma to kava	kava	-
+D1	Bv3	51	i ruga o to maro	maro	-
+D1	Bv4	7	kua here to maro	maro	-
+D1	Bv4	8	i te maitaki o to maro	maro	-
+D1	Bv4	9	i te maharoga o to maro	maro	-
+D1	Bv4	17	to ihe	ihe	-
+D1	Bv4	19	ki to vae oho	vae	-
+D1	Bv4	22	ki to vaha kai	vaha	-
+D1	Bv4	29	ki te kava e kua huri ko to hatu	hatu	-
+D1	Bv4	46	i to maro	maro	-
+D1	Bv5	10	mai tae tuki to haga	haga	-
+D1	Bv5	13	ko te rima e oho ki to kava	kava	-
+D1	Bv5	31	ki to maro	maro	-
+D1	Bv5	32	e tagata ui ki to maitaki	maitaki	-
+D1	Bv6	6	ki to maro	maro	-
+D1	Bv6	8	ki to maitaki	maitaki	-
+D1	Bv6	13	ku haga ia ko to nuku	nuku	-
+D1	Bv6	23	i ruga o to manu	manu	-
+D1	Bv6	35	i to maro	maro	-
+D1	Bv7	8	o to haga mama ia	haga	-
+D1	Bv7	10	ki to maitaki	maitaki	-
+D1	Bv7	22	o to maitaki	maitaki	-
+D1	Bv7	26	i to hou	hou	-
+D1	Bv7	28	i to maro	maro	-
+D1	Bv7	40	i to huki	huki	-
+D1	Bv7	41	o to maro	maro	-
+D1	Bv7	45	ki to manu e	manu	-
+D1	Bv7	47	i to huki o to maro	huki maro	-
+D1	Bv7	49	ma to huki	huki	-
+D1	Bv7	51	i to huki kua haga	huki	-
+D1	Bv7	52	i to maro	maro	-
+D1	Bv8	2	ki to inoino	inoino	-
+D1	Bv8	3	e to huki e	huki	-
+D1	Bv8	19	ki to ragi	ragi	-
+D1	Bv8	55	ki to ua	ua	-
+D1	Bv9	2	ki to vae	vae	-
+D1	Bv9	7	ku oho mai ki to rima	rima	-
+D1	Bv9	9	ki to huki	huki	-
+D1	Bv9	25	ma to ragi	ragi	-
+D1	Bv9	32	ma to rima	rima	-
+D1	Bv9	35	ki to huki	huki	-
+D1	Bv9	36	ko to huki ka to ihe	huki ihe	-
+D1	Bv9	47	ki te tuuga o to toga	toga	Bv9#39
+D1	Bv10	18	i te inoino a to hato	hato	-
+D1	Bv10	25	kua rave i to henua te moa gutu pikopiko	henua	-
+D1	Bv10	31	ma to ua o te inoino ma te hatu huri	ua	-
+D1	Bv10	40	ka tuu i to rima	rima	-
+D1	Bv10	42	mai tae oho ki to toga	toga	Bv10#39
+D1	Bv10	44	ki to toga nui	toga	Bv10#41
+D1	Bv11	3	tere ki to vai	vai	-
+D1	Bv11	12	ma to ihe	ihe	-
+D1	Bv11	15	ko to rei	rei	-
+D1	Bv11	19	ki to kava e	kava	-
+D1	Bv11	22	ma to kava	kava	-
+D1	Bv11	42	kua haga ki to mea	mea	-
+D1	Bv11	51	ma to rutu	rutu	-
+D1	Bv11	54	i to ia	ia	-
+D1	Bv12	2	i to ia	ia	-
+D1	Bv12	10	ma to ihe	ihe	-
+D1	Bv12	18	ki to ihe	ihe	-
+D1	Bv12	30	hahau i to maro	maro	-
+D1	Bv12	57	o to hau	hau	-
+D2	Br1	23	ko te matua i ruga o to pepe	pepe	-
+D2	Br2	4	ki to ona o te hau	ona	-
+D2	Br2	6	ka rere ki to manu kahua auroaroa	manu	-
+D2	Br2	19	i to manu rere	manu	-
+D2	Br2	27	ki to moa	moa	-
+D2	Br2	29	ki to maro	maro	-
+D2	Br2	34	ki to maitaki	maitaki	-
+D2	Br2	37	ma to humu	humu	-
+D2	Br3	11	i to ihe e to o tahina	ihe o	-
+D2	Br3	32	kua moe koe i to ihe	ihe	-
+D2	Br3	41	ki to ou	ou	-
+D2	Br4	2	ki to mata	mata	-
+D2	Br4	3	o to rima	rima	-
+D2	Br4	5	ki to pepe	pepe	-
+D2	Br4	9	ki to tama	tama	-
+D2	Br4	10	e ko manu huki ki to toki	toki	-
+D2	Br4	13	ki to pua	pua	-
+D2	Br4	22	ki to kihikihi	kihikihi	-
+D2	Br5	10	kua rere te toki i ruga o to manu	manu	-
+D2	Br5	12	o to toa	toa	-
+D2	Br5	30	ki te ragi kua o ki to pure	pure	-
+D2	Br6	5	ia ki to nuku	nuku	-
+D2	Br6	6	e to ika kua mau	ika	-
+D2	Br6	7	i to ihe	ihe	-
+D2	Br6	13	i to pare	pare	-
+D2	Br6	15	ki to toki	toki	-
+D2	Br6	36	o to hura mea	hura	-
+D2	Br6	38	i to mata	mata	-
+D2	Br6	54	o to toki	toki	-
+D2	Br7	10	ki to ahi e	ahi	-
+D2	Br7	11	e ka ati mai koe i to tauuru	tauuru	-
+D2	Br7	13	ki to hatu e	hatu	-
+D2	Br7	24	o to hau tea	hau	-
+D2	Br7	25	e kua haati ia to kava	kava	Ba7#23
+D2	Br7	31	ma to ihe kua tuu ki te toga	ihe	-
+D2	Br7	32	ko to ihe kua tuu	ihe	-
+D2	Br7	34	ko to vae kua rei	vae	-
+D2	Br8	23	o to pure	pure	-
+D2	Br8	24	kua oho to vae	vae	-
+D2	Br8	27	kua tu ko to toga	toga	Ba8#26
+D2	Br8	35	ki to io	io	-
+D2	Br9	3	kua hati ia i to toa	toa	-
+D2	Br9	11	o to vaha	vaha	-
+D2	Br9	17	o to kava	kava	-
+D2	Br9	18	kua huri ko to hatu	hatu	-
+D2	Br9	19	kua tupu ko to toa	toa	-
+D2	Br9	25	ki to toa ko to toa	toa toa	-
+D2	Br9	31	ki to hatu	hatu	-
+D2	Br9	37	e kua rave i to haga	haga	-
+D2	Br9	41	o to ua	ua	-
+D2	Br9	42	to inoino o to hure	inoino hure	-
+D2	Br9	47	ki te verega o to kava	kava	-
+D2	Br9	48	kua hati hia mai ko to kava	kava	-
+D2	Br9	49	e kua haga hia i to topa	topa	-
+D2	Br10	8	ki to ihe	ihe	-
+D2	Br10	13	ma to koe tagata ora ra ko to ihe	koe ihe	-
+D2	Br10	14	kua rere ki to ragi	ragi	-
+D2	Br10	25	ki to ika	ika	-
+D2	Br10	30	e kua hatu ko to toa	toa	-
+D2	Br10	32	i to ua e kua koti ko te henua	ua	-
+D2	Br10	34	koia ra kua hoki to rarahoi	rarahoi	-
+D2	Br10	35	kua tu ki to toga	toga	-
+D2	Bv1	1	koia kua here i to reva ika	reva	-
+D2	Bv1	3	i to maro	maro	-
+D2	Bv1	5	ki to haga	haga	-
+D2	Bv1	24	ki to ahi	ahi	-
+D2	Bv1	33	ki to vero	vero	-
+D2	Bv2	13	i to ika	ika	-
+D2	Bv2	28	ki to rei	rei	-
+D2	Bv2	34	eie to tahiri mo tahiri	tahiri	-
+D2	Bv2	50	ki to heke	heke	-
+D2	Bv3	8	kua hoki to maro	maro	-
+D2	Bv3	13	mai tae tuki to tauuru	tauuru	-
+D2	Bv3	19	ki to toa	toa	-
+D2	Bv3	22	e tagata hakatu ki to ika e vaha te ika	ika	-
+D2	Bv3	25	kua tere ko to haga	haga	-
+D2	Bv3	33	koia kua haga i to kava	kava	-
+D2	Bv3	43	ki to maro	maro	-
+D2	Bv3	44	ma to kava	kava	-
+D2	Bv3	51	i ruga o to maro	maro	-
+D2	Bv4	7	kua here to maro	maro	-
+D2	Bv4	8	i te maitaki o to maro	maro	-
+D2	Bv4	9	i te maharoga o to maro	maro	-
+D2	Bv4	17	to ihe	ihe	-
+D2	Bv4	19	ki to vae oho	vae	-
+D2	Bv4	22	ki to vaha kai	vaha	-
+D2	Bv4	29	ki te kava e kua huri ko to hatu	hatu	-
+D2	Bv4	46	i to maro	maro	-
+D2	Bv5	10	mai tae tuki to haga	haga	-
+D2	Bv5	13	ko te rima e oho ki to kava	kava	-
+D2	Bv5	31	ki to maro	maro	-
+D2	Bv5	32	e tagata ui ki to maitaki	maitaki	-
+D2	Bv6	6	ki to maro	maro	-
+D2	Bv6	8	ki to maitaki	maitaki	-
+D2	Bv6	13	ku haga ia ko to nuku	nuku	-
+D2	Bv6	23	i ruga o to manu	manu	-
+D2	Bv6	35	i to maro	maro	-
+D2	Bv7	8	o to haga mama ia	haga	-
+D2	Bv7	10	ki to maitaki	maitaki	-
+D2	Bv7	22	o to maitaki	maitaki	-
+D2	Bv7	26	i to hou	hou	-
+D2	Bv7	28	i to maro	maro	-
+D2	Bv7	40	i to huki	huki	-
+D2	Bv7	41	o to maro	maro	-
+D2	Bv7	45	ki to manu e	manu	-
+D2	Bv7	47	i to huki o to maro	huki maro	-
+D2	Bv7	49	ma to huki	huki	-
+D2	Bv7	51	i to huki kua haga	huki	-
+D2	Bv7	52	i to maro	maro	-
+D2	Bv8	2	ki to inoino	inoino	-
+D2	Bv8	3	e to huki e	huki	-
+D2	Bv8	19	ki to ragi	ragi	-
+D2	Bv8	55	ki to ua	ua	-
+D2	Bv9	2	ki to vae	vae	-
+D2	Bv9	7	ku oho mai ki to rima	rima	-
+D2	Bv9	9	ki to huki	huki	-
+D2	Bv9	25	ma to ragi	ragi	-
+D2	Bv9	32	ma to rima	rima	-
+D2	Bv9	35	ki to huki	huki	-
+D2	Bv9	36	ko to huki ka to ihe	huki ihe	-
+D2	Bv9	47	ki te tuuga o to toga	toga	Bb9#38
+D2	Bv10	18	i te inoino a to hato	hato	-
+D2	Bv10	25	kua rave i to henua te moa gutu pikopiko	henua	-
+D2	Bv10	31	ma to ua o te inoino ma te hatu huri	ua	-
+D2	Bv10	40	ka tuu i to rima	rima	-
+D2	Bv10	42	mai tae oho ki to toga	toga	Bb10#39
+D2	Bv10	44	ki to toga nui	toga	Bb10#41
+D2	Bv11	3	tere ki to vai	vai	-
+D2	Bv11	12	ma to ihe	ihe	-
+D2	Bv11	15	ko to rei	rei	-
+D2	Bv11	19	ki to kava e	kava	-
+D2	Bv11	22	ma to kava	kava	-
+D2	Bv11	42	kua haga ki to mea	mea	-
+D2	Bv11	51	ma to rutu	rutu	-
+D2	Bv11	54	i to ia	ia	-
+D2	Bv12	2	i to ia	ia	-
+D2	Bv12	10	ma to ihe	ihe	-
+D2	Bv12	18	ki to ihe	ihe	-
+D2	Bv12	30	hahau i to maro	maro	-
+D2	Bv12	57	o to hau	hau	-
+RRC	Br1	23	ko te matua i ruga o to pepe	pepe	-
+RRC	Br2	4	ki to ona o te hau	ona	-
+RRC	Br2	6	ka rere ki to manu kahua auroaroa	manu	-
+RRC	Br2	19	i to manu rere	manu	-
+RRC	Br2	27	ki to moa	moa	-
+RRC	Br2	29	ki to maro	maro	-
+RRC	Br2	34	ki to maitaki	maitaki	-
+RRC	Br2	37	ma to humu	humu	-
+RRC	Br3	11	i to ihe e to o tahina	ihe o	-
+RRC	Br3	32	kua moe koe i to ihe	ihe	-
+RRC	Br3	41	ki to ou	ou	-
+RRC	Br4	2	ki to mata	mata	-
+RRC	Br4	3	o to rima	rima	-
+RRC	Br4	5	ki to pepe	pepe	-
+RRC	Br4	9	ki to tama	tama	-
+RRC	Br4	10	e ko manu huki ki to toki	toki	-
+RRC	Br4	13	ki to pua	pua	-
+RRC	Br4	22	ki to kihikihi	kihikihi	-
+RRC	Br5	10	kua rere te toki i ruga o to manu	manu	-
+RRC	Br5	12	o to toa	toa	-
+RRC	Br5	30	ki te ragi kua o ki to pure	pure	-
+RRC	Br6	5	ia ki to nuku	nuku	-
+RRC	Br6	6	e to ika kua mau	ika	-
+RRC	Br6	7	i to ihe	ihe	-
+RRC	Br6	13	i to pare	pare	-
+RRC	Br6	15	ki to toki	toki	-
+RRC	Br6	36	o to hura mea	hura	-
+RRC	Br6	38	i to mata	mata	-
+RRC	Br6	54	o to toki	toki	-
+RRC	Br7	10	ki to ahi e	ahi	-
+RRC	Br7	11	e ka ati mai koe i to tauuru	tauuru	-
+RRC	Br7	13	ki to hatu e	hatu	-
+RRC	Br7	24	o to hau tea	hau	-
+RRC	Br7	25	e kua haati ia to kava	kava	Ba7-023
+RRC	Br7	31	ma to ihe kua tuu ki te toga	ihe	-
+RRC	Br7	32	ko to ihe kua tuu	ihe	-
+RRC	Br7	34	ko to vae kua rei	vae	-
+RRC	Br8	23	o to pure	pure	-
+RRC	Br8	24	kua oho to vae	vae	-
+RRC	Br8	27	kua tu ko to toga	toga	Ba8-026
+RRC	Br8	35	ki to io	io	-
+RRC	Br9	3	kua hati ia i to toa	toa	-
+RRC	Br9	11	o to vaha	vaha	-
+RRC	Br9	17	o to kava	kava	-
+RRC	Br9	18	kua huri ko to hatu	hatu	-
+RRC	Br9	19	kua tupu ko to toa	toa	-
+RRC	Br9	25	ki to toa ko to toa	toa toa	-
+RRC	Br9	31	ki to hatu	hatu	-
+RRC	Br9	37	e kua rave i to haga	haga	-
+RRC	Br9	41	o to ua	ua	-
+RRC	Br9	42	to inoino o to hure	inoino hure	-
+RRC	Br9	47	ki te verega o to kava	kava	-
+RRC	Br9	48	kua hati hia mai ko to kava	kava	-
+RRC	Br9	49	e kua haga hia i to topa	topa	-
+RRC	Br10	8	ki to ihe	ihe	-
+RRC	Br10	13	ma to koe tagata ora ra ko to ihe	koe ihe	-
+RRC	Br10	14	kua rere ki to ragi	ragi	-
+RRC	Br10	25	ki to ika	ika	-
+RRC	Br10	30	e kua hatu ko to toa	toa	-
+RRC	Br10	32	i to ua e kua koti ko te henua	ua	-
+RRC	Br10	34	koia ra kua hoki to rarahoi	rarahoi	-
+RRC	Br10	35	kua tu ki to toga	toga	Ba10-032
+RRC	Bv1	1	koia kua here i to reva ika	reva	-
+RRC	Bv1	3	i to maro	maro	-
+RRC	Bv1	5	ki to haga	haga	-
+RRC	Bv1	24	ki to ahi	ahi	-
+RRC	Bv1	33	ki to vero	vero	-
+RRC	Bv2	13	i to ika	ika	-
+RRC	Bv2	28	ki to rei	rei	-
+RRC	Bv2	34	eie to tahiri mo tahiri	tahiri	-
+RRC	Bv2	50	ki to heke	heke	-
+RRC	Bv3	8	kua hoki to maro	maro	-
+RRC	Bv3	13	mai tae tuki to tauuru	tauuru	-
+RRC	Bv3	19	ki to toa	toa	-
+RRC	Bv3	22	e tagata hakatu ki to ika e vaha te ika	ika	-
+RRC	Bv3	25	kua tere ko to haga	haga	-
+RRC	Bv3	33	koia kua haga i to kava	kava	-
+RRC	Bv3	43	ki to maro	maro	-
+RRC	Bv3	44	ma to kava	kava	-
+RRC	Bv3	51	i ruga o to maro	maro	-
+RRC	Bv4	7	kua here to maro	maro	-
+RRC	Bv4	8	i te maitaki o to maro	maro	-
+RRC	Bv4	9	i te maharoga o to maro	maro	-
+RRC	Bv4	17	to ihe	ihe	-
+RRC	Bv4	19	ki to vae oho	vae	-
+RRC	Bv4	22	ki to vaha kai	vaha	-
+RRC	Bv4	29	ki te kava e kua huri ko to hatu	hatu	-
+RRC	Bv4	46	i to maro	maro	-
+RRC	Bv5	10	mai tae tuki to haga	haga	-
+RRC	Bv5	13	ko te rima e oho ki to kava	kava	-
+RRC	Bv5	31	ki to maro	maro	-
+RRC	Bv5	32	e tagata ui ki to maitaki	maitaki	-
+RRC	Bv6	6	ki to maro	maro	-
+RRC	Bv6	8	ki to maitaki	maitaki	-
+RRC	Bv6	13	ku haga ia ko to nuku	nuku	-
+RRC	Bv6	23	i ruga o to manu	manu	-
+RRC	Bv6	35	i to maro	maro	-
+RRC	Bv7	8	o to haga mama ia	haga	-
+RRC	Bv7	10	ki to maitaki	maitaki	-
+RRC	Bv7	22	o to maitaki	maitaki	-
+RRC	Bv7	26	i to hou	hou	-
+RRC	Bv7	28	i to maro	maro	-
+RRC	Bv7	40	i to huki	huki	-
+RRC	Bv7	41	o to maro	maro	-
+RRC	Bv7	45	ki to manu e	manu	-
+RRC	Bv7	47	i to huki o to maro	huki maro	-
+RRC	Bv7	49	ma to huki	huki	-
+RRC	Bv7	51	i to huki kua haga	huki	-
+RRC	Bv7	52	i to maro	maro	-
+RRC	Bv8	2	ki to inoino	inoino	-
+RRC	Bv8	3	e to huki e	huki	-
+RRC	Bv8	19	ki to ragi	ragi	-
+RRC	Bv8	55	ki to ua	ua	-
+RRC	Bv9	2	ki to vae	vae	-
+RRC	Bv9	7	ku oho mai ki to rima	rima	-
+RRC	Bv9	9	ki to huki	huki	-
+RRC	Bv9	25	ma to ragi	ragi	-
+RRC	Bv9	32	ma to rima	rima	-
+RRC	Bv9	35	ki to huki	huki	-
+RRC	Bv9	36	ko to huki ka to ihe	huki ihe	-
+RRC	Bv9	47	ki te tuuga o to toga	toga	Bb9-040 Bb9-038
+RRC	Bv10	18	i te inoino a to hato	hato	-
+RRC	Bv10	25	kua rave i to henua te moa gutu pikopiko	henua	-
+RRC	Bv10	31	ma to ua o te inoino ma te hatu huri	ua	-
+RRC	Bv10	40	ka tuu i to rima	rima	-
+RRC	Bv10	42	mai tae oho ki to toga	toga	Bb10-039
+RRC	Bv10	44	ki to toga nui	toga	Bb10-041
+RRC	Bv11	3	tere ki to vai	vai	-
+RRC	Bv11	12	ma to ihe	ihe	-
+RRC	Bv11	15	ko to rei	rei	-
+RRC	Bv11	19	ki to kava e	kava	-
+RRC	Bv11	22	ma to kava	kava	-
+RRC	Bv11	42	kua haga ki to mea	mea	-
+RRC	Bv11	51	ma to rutu	rutu	-
+RRC	Bv11	54	i to ia	ia	-
+RRC	Bv12	2	i to ia	ia	-
+RRC	Bv12	10	ma to ihe	ihe	-
+RRC	Bv12	18	ki to ihe	ihe	-
+RRC	Bv12	30	hahau i to maro	maro	-
+RRC	Bv12	57	o to hau	hau	-
