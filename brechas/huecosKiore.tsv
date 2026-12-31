@@ -1,0 +1,37 @@
+c	id	G	primero	segundo	x	z	W	delta	uno	dos	tres	cuatro	kiore1	kiore2
+T	Er3	14	4.430y	22.380y	430	380	15	-1	te hokohuki	te kiore kikiu	te hokohuki	kiore kikiu	1	1
+T	Er3	32	4.430	22.380y	430	380	36	-1	hokohuki	kiore	hokohuki	kiore	1	1
+T	Er4	5	4.430	22	430	-	7	0	te hokohuki	moa ia	hokohuki	kua te ariki	0	0
+T	Er4	22	4.430	22.380y	430	380	29	-1	te hokohuki	kiore kikiu	hokohuki	koia ra	1	0
+T	Er8	7	4.430	22.380y	430	380	9	0	kua tuu te hokohuki	te kiore	te hokohuki	te kiore	1	1
+T	Er8	15	4.430	22.380y	430	380	19	-1	te hokohuki	kiore	te hokohuki	kiore	1	1
+T	Er8	23	4.430	22.380y	430	380	30	-1	te hokohuki	kiore	te hokohuki	kiore	1	1
+T	Er8	31	4.670	22.380y	670	380	40	-1	te hokohuki	rero roa ki raro	te hokohuki	kiore	0	1
+T	Er9	23	4.670	22.430y	670	430	22	-3	hokohuki	ku hakarava	hokohuki	koia kua moe	0	0
+D1	Er3	14	4.430	22.380	430	380	15	-1	te hokohuki	te kiore kikiu	te hokohuki	kiore kikiu	1	1
+D1	Er3	32	4.430	22.380	430	380	36	-1	hokohuki	kiore	hokohuki	kiore	1	1
+D1	Er4	5	4.430	22	430	-	7	0	te hokohuki	moa ia	hokohuki	kua te ariki	0	0
+D1	Er4	22	4.430	22.380	430	380	29	-1	te hokohuki	kiore kikiu	hokohuki	koia ra	1	0
+D1	Er8	7	4.430	22.380	430	380	9	0	kua tuu te hokohuki	te kiore	te hokohuki	te kiore	1	1
+D1	Er8	15	4.430	22.380	430	380	19	-1	te hokohuki	kiore	te hokohuki	kiore	1	1
+D1	Er8	23	4.430	22.380	430	380	30	-1	te hokohuki	kiore	te hokohuki	kiore	1	1
+D1	Er8	31	4.670	22.380	670	380	40	-1	te hokohuki	rero roa ki raro	te hokohuki	kiore	0	1
+D1	Er9	23	4.670	22.430	670	430	22	-3	hokohuki	ku hakarava	hokohuki	koia kua moe	0	0
+D2	Er3	12	4.430	22.380	430	380	15	1	te hokohuki	te kiore kikiu	te hokohuki	kiore kikiu	1	1
+D2	Er3	30	4.430	22.380	430	380	36	0	hokohuki	kiore	hokohuki	kiore	1	1
+D2	Er4	5	4.430	22	430	-	7	0	te hokohuki	moa ia	hokohuki	kua te ariki	0	0
+D2	Er4	23	4.430	22.380	430	380	29	-2	te hokohuki	kiore kikiu	hokohuki	koia ra	1	0
+D2	Er8	7	4.430	22.380	430	380	9	0	kua tuu te hokohuki	te kiore	te hokohuki	te kiore	1	1
+D2	Er8	14	4.430	22.380	430	380	19	0	te hokohuki	kiore	te hokohuki	kiore	1	1
+D2	Er8	22	4.430	22.380	430	380	30	0	te hokohuki	kiore	te hokohuki	kiore	1	1
+D2	Er8	30	4.670	22.380	670	380	40	-1	te hokohuki	rero roa ki raro	te hokohuki	kiore	0	1
+D2	Er9	23	4.670	22.430	670	430	22	-4	hokohuki	ku hakarava	hokohuki	koia kua moe	0	0
+RRC	Er3	12	4.430	22.381	430	381	15	1	te hokohuki	te kiore kikiu	te hokohuki	kiore kikiu	1	1
+RRC	Er3	30	4.430	22.381	430	381	36	0	hokohuki	kiore	hokohuki	kiore	1	1
+RRC	Er4	5	4.430	22	430	-	7	0	te hokohuki	moa ia	hokohuki	kua te ariki	0	0
+RRC	Er4	23	4.430	22.381	430	381	29	-2	te hokohuki	kiore kikiu	hokohuki	koia ra	1	0
+RRC	Er8	7	4.430	22.381	430	381	9	0	kua tuu te hokohuki	te kiore	te hokohuki	te kiore	1	1
+RRC	Er8	14	4.430	22.381	430	381	19	0	te hokohuki	kiore	te hokohuki	kiore	1	1
+RRC	Er8	22	4.430	22.381	430	381	30	0	te hokohuki	kiore	te hokohuki	kiore	1	1
+RRC	Er8	30	4.670	22.381	670	381	40	-1	te hokohuki	rero roa ki raro	te hokohuki	kiore	0	1
+RRC	Er9	23	4.670	22.381	670	381	22	-4	hokohuki	ku hakarava	hokohuki	koia kua moe	0	0
