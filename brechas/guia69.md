@@ -76,3 +76,7 @@
 - [B830 · Probar la asociación con maro en los dos sentidos](desdeMaro.md) — Siete posiciones recíprocas coinciden en ambas matrices. Solo en Cb2 W4 la palabra está sola y se recupera en ambos sentidos. El criterio general no resuelve Bv3 W8.
 - [B831 · Buscar inserciones y cotejar la variante de Tahua con V745](ampliaciones3.md) — La búsqueda ampliada en RRC conserva B, R y H. En Ab3 de Tahua la presencia de 074 depende de la descomposición de V745.
 - [B832 · Distinguir el nombre maro, la señal de serie y la lectura pendiente](valor003.md) — Cb2 es el control oral más claro. No aparece una tercera secuencia independiente y sigue abierta la lectura de los dos finales aislados.
+
+## El brazo 062, la tira 003 y el verbo de atar
+
+- [B833 · Separar 062 de 003 y contrastar los verbos de atar y llevar](plan062.md) — Se distinguen los catálogos y se reservan Bv12 como origen y los demás pasajes como contraste. Se incluye la hipótesis alternativa de 059.
