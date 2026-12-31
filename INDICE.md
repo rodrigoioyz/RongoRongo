@@ -107,6 +107,7 @@
 - [B756 · Los siete lugares de I y la distinción visual 404/406](brechas/calcosH11.md) · [Concordancia](brechas/calcosH11.tsv)
 - [B757 · Un solo contexto compartido por 406 y 624](brechas/paralelosH11.md) · [Programa](brechas/paralelosH11.cjs)
 - [B758 · 009x, 009 y el control de 598x](brechas/apendiceH11.md) · [Datos](brechas/contactosH11.tsv)
+- [B759 · La alternancia 009–006 con 065 y 066 y el balance de H11](brechas/serieH11.md) · [Pares](brechas/serieH11.tsv)
 
 ## La fórmula de Tahua y Q tras 306 y 003
 

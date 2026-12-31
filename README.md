@@ -12,6 +12,10 @@ El modelo reconoce 78 de 83 líneas en cada una de las dos transcripciones. Al [
 
 ## Estado de la investigación
 
+**[B759 · H11 y la relación entre matador y víctima](brechas/serieH11.md)** · [Modelo en I 13:2](brechas/localizarH11.md) · [Calco de la figura](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/I/Ia13-002.png)
+
+La glosa admite esa relación. Los otros lugares de la madera no la confirman. En Tahua y en un pasaje de H, P y Q alternan 009 y 006 con la misma base. I 11, con 009x, sigue otro patrón.
+
 **[B758 · En I 11 y en I 13 el pez cambia de lado respecto de 009x](brechas/apendiceH11.md)** · [Recuentos](brechas/contactosH11.tsv)
 
 El vecino se repite sin la figura 406. También hay un caso sin inversión. Al admitir la variante de cabeza 598x de I 2, solo dos de los tres motivos invertidos tienen un 700 al lado.
