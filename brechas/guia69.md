@@ -75,3 +75,4 @@
 - [B829 · Situar 003 fuera de B y cotejar el testimonio aislado de Mamari](fueraB3.md) — Con posición única, 7 de 18 y 6 de 17 corresponden a maro. En Cb2, el segundo 280 lleva 003 y el cuarto segmento contiene únicamente maro.
 - [B830 · Probar la asociación con maro en los dos sentidos](desdeMaro.md) — Siete posiciones recíprocas coinciden en ambas matrices. Solo en Cb2 W4 la palabra está sola y se recupera en ambos sentidos. El criterio general no resuelve Bv3 W8.
 - [B831 · Buscar inserciones y cotejar la variante de Tahua con V745](ampliaciones3.md) — La búsqueda ampliada en RRC conserva B, R y H. En Ab3 de Tahua la presencia de 074 depende de la descomposición de V745.
+- [B832 · Distinguir el nombre maro, la señal de serie y la lectura pendiente](valor003.md) — Cb2 es el control oral más claro. No aparece una tercera secuencia independiente y sigue abierta la lectura de los dos finales aislados.
