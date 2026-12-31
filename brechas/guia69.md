@@ -85,3 +85,4 @@
 - [B836 · Aislar la inserción de 062 en Aa7 por dos pares a distancia nueve](posicion062.md) — W101 contiene kua hua te hue. El componente 003 conserva maro en W102 y W110. El alineamiento usa henua y maitaki.
 - [B837 · Delimitar hua y maro entre ika y vae en Mamari](hua062.md) — Las únicas dos transiciones orales hua a maro de M22 están en Aa7 y Cb12. En RRC hay cuatro 62–3 sin esa transición y en Cb13 hay 062 sin hua.
 - [B838 · Situar las expresiones de atar sin puntuar el centro](extremos062.md) — Br2 W35 y Bv10 W22 favorecen 059 por los vecinos. Ninguna solución con 81 cae en 062. Seis de ocho segmentos quedan sin posición.
+- [B839 · Enumerar cortes de Bv12 y excluir el puño inicial de Ab3 W10](tramosHau.md) — Cuatro repartos de RRC respetan las dos figuras. Todos conservan 003 en W30 y W32. En Ab3, 062 queda en W1 en los 21 repartos del inicio.
