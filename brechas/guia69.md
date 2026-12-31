@@ -8,3 +8,4 @@
 - [B771 · Dos diferencias de 006 entre ocho vecinos coincidentes](reservaRRC.md) — En una edición cambia el número de componentes y en otra cambia la clasificación de la figura. Un caso de conservación de 009 depende de cómo se codifica 089a.
 - [B772 · Control del estilo de P frente a H](estilo69.md) — En 30 de 36 marcos ambas versiones incluyen 006. Cinco lo tienen solo en P y uno solo en H. Los detalles de los peces también varían entre ambas piezas.
 - [B773 · La punta de Londres entre dos secuencias repetidas](islas69.md) — Entre Gr6 y Kv3 aparece una sustitución 066/009 en T. La segunda edición propone 065/069 y reduce el último grupo. El lugar sigue ocupado.
+- [B774 · Dos repeticiones en P y una revisión 3D de D](serieTres.md) — Solo una de seis aves muestra la mano. Un catálogo la descompone y el otro distingue 606 de 600. En Db6 la revisión de 006 a 055 ocurre sobre la misma madera.
