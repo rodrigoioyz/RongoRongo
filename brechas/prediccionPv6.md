@@ -1,0 +1,15 @@
+# B917 · La predicción del calco reservado de San Petersburgo
+
+La [predicción registrada antes de traer el dibujo](https://github.com/rodrigoioyz/RongoRongo/blob/982ae0660b26c8700fa22a4820645039dcc4d716/brechas/vecinosMoko.md) fue que **Pv6-007 tendría las piernas curvadas hacia dentro**. Se conocía su etiqueta de catálogo y la imagen de Pv6-008. El aspecto de Pv6-007 quedó fuera de las láminas iniciales.
+
+| Pv6-006 | Pv6-007 | Pv6-008 | Pv6-009 |
+|---|---|---|---|
+| [![Pv6-006](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv6-006.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv6-006.png) | [![Pv6-007](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv6-007.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv6-007.png) | [![Pv6-008](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv6-008.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv6-008.png) | [![Pv6-009](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv6-009.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv6-009.png) |
+| 200.600.70 | 10.200.6 | 6.200.6 | 8 |
+| D2 200.600.70 | D2 214 | D2 316 | D2 8 |
+
+**Acierto visual.** El segundo dibujo, de cabeza con dos lazos, tiene las rodillas separadas y los extremos dirigidos hacia el eje. Su identificador Git es `a0049fa59498f7a0aec9cbd163aa1808ff5daa0b`. Sigue fuera de la matriz original de B916.
+
+Se ve además una limitación de la regla. El tercer dibujo tiene la misma postura de piernas y en D2 recibe 316. Hay cambios de cabeza y extremos superiores. Por tanto, J sirve para distinguir 214 frente a 760 en el conjunto comparado y no para asignar 214 frente a cualquier signo. Este par es un ejemplo directo de la diferencia entre reconocer una postura e identificar un número único de catálogo. La tablilla P carece de los recitados de Metoro utilizados aquí.
+
+En el otro pasaje discutido, entre las alternativas del Bastón [![Ia4-123](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/I/Ia4-123.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/I/Ia4-123.png) y [![Ia4-124](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/I/Ia4-124.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/I/Ia4-124.png), solo la primera tiene el contorno completo de la figura de Ca5. Esta comprobación visual es posterior a la alineación de B915 y no altera las abstenciones del análisis automático.
