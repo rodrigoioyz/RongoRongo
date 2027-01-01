@@ -1,0 +1,121 @@
+c	modo	id	W	voz	orden	posibles
+T	1	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+T	1	Ab2	24	na rima tuhi henua	RH	-
+T	1	Ca6	2	i te henua i te rima	HR	Ca6#3=1.6
+T	1	Ca6	5	te henua ma te rima	HR	-
+T	1	Ca6	7	te henua te rima	HR	Ca6#8=1.6
+T	1	Ca6	14	i te henua ma te rima	HR	Ca6#18=1.6
+T	1	Ca9	15	e rima ki te henua	RH	-
+T	1	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+T	1	Bv8	35	kua oho te rima ki te henua	RH	-
+T	1	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+T	11	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+T	11	Ab2	24	na rima tuhi henua	RH	-
+T	11	Ca6	2	i te henua i te rima	HR	-
+T	11	Ca6	5	te henua ma te rima	HR	-
+T	11	Ca6	7	te henua te rima	HR	-
+T	11	Ca6	14	i te henua ma te rima	HR	-
+T	11	Ca9	15	e rima ki te henua	RH	Ca9#16=6.11
+T	11	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+T	11	Bv8	35	kua oho te rima ki te henua	RH	-
+T	11	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+T	1y11	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+T	1y11	Ab2	24	na rima tuhi henua	RH	-
+T	1y11	Ca6	2	i te henua i te rima	HR	Ca6#3=1.6
+T	1y11	Ca6	5	te henua ma te rima	HR	-
+T	1y11	Ca6	7	te henua te rima	HR	Ca6#8=1.6
+T	1y11	Ca6	14	i te henua ma te rima	HR	Ca6#18=1.6
+T	1y11	Ca9	15	e rima ki te henua	RH	Ca9#16=6.11
+T	1y11	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+T	1y11	Bv8	35	kua oho te rima ki te henua	RH	-
+T	1y11	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+D1	1	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+D1	1	Ab2	24	na rima tuhi henua	RH	-
+D1	1	Ca6	2	i te henua i te rima	HR	Ca6#3=1.6
+D1	1	Ca6	5	te henua ma te rima	HR	-
+D1	1	Ca6	7	te henua te rima	HR	Ca6#8=1.6
+D1	1	Ca6	14	i te henua ma te rima	HR	Ca6#18=1.6
+D1	1	Ca9	15	e rima ki te henua	RH	-
+D1	1	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+D1	1	Bv8	35	kua oho te rima ki te henua	RH	-
+D1	1	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+D1	11	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+D1	11	Ab2	24	na rima tuhi henua	RH	-
+D1	11	Ca6	2	i te henua i te rima	HR	-
+D1	11	Ca6	5	te henua ma te rima	HR	-
+D1	11	Ca6	7	te henua te rima	HR	-
+D1	11	Ca6	14	i te henua ma te rima	HR	-
+D1	11	Ca9	15	e rima ki te henua	RH	Ca9#16=6.11
+D1	11	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+D1	11	Bv8	35	kua oho te rima ki te henua	RH	-
+D1	11	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+D1	1y11	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+D1	1y11	Ab2	24	na rima tuhi henua	RH	-
+D1	1y11	Ca6	2	i te henua i te rima	HR	Ca6#3=1.6
+D1	1y11	Ca6	5	te henua ma te rima	HR	-
+D1	1y11	Ca6	7	te henua te rima	HR	Ca6#8=1.6
+D1	1y11	Ca6	14	i te henua ma te rima	HR	Ca6#18=1.6
+D1	1y11	Ca9	15	e rima ki te henua	RH	Ca9#16=6.11
+D1	1y11	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+D1	1y11	Bv8	35	kua oho te rima ki te henua	RH	-
+D1	1y11	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+D2	1	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+D2	1	Ab2	24	na rima tuhi henua	RH	-
+D2	1	Ca6	2	i te henua i te rima	HR	Ca6#3=1.6
+D2	1	Ca6	5	te henua ma te rima	HR	-
+D2	1	Ca6	7	te henua te rima	HR	Ca6#11=1.6
+D2	1	Ca6	14	i te henua ma te rima	HR	Ca6#18=1.6
+D2	1	Ca9	15	e rima ki te henua	RH	-
+D2	1	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+D2	1	Bv8	35	kua oho te rima ki te henua	RH	-
+D2	1	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+D2	11	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+D2	11	Ab2	24	na rima tuhi henua	RH	-
+D2	11	Ca6	2	i te henua i te rima	HR	-
+D2	11	Ca6	5	te henua ma te rima	HR	-
+D2	11	Ca6	7	te henua te rima	HR	-
+D2	11	Ca6	14	i te henua ma te rima	HR	-
+D2	11	Ca9	15	e rima ki te henua	RH	Ca9#16=6.11
+D2	11	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+D2	11	Bv8	35	kua oho te rima ki te henua	RH	-
+D2	11	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+D2	1y11	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+D2	1y11	Ab2	24	na rima tuhi henua	RH	-
+D2	1y11	Ca6	2	i te henua i te rima	HR	Ca6#3=1.6
+D2	1y11	Ca6	5	te henua ma te rima	HR	-
+D2	1y11	Ca6	7	te henua te rima	HR	Ca6#11=1.6
+D2	1y11	Ca6	14	i te henua ma te rima	HR	Ca6#18=1.6
+D2	1y11	Ca9	15	e rima ki te henua	RH	Ca9#16=6.11
+D2	1y11	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+D2	1y11	Bv8	35	kua oho te rima ki te henua	RH	-
+D2	1y11	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+RRC	1	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+RRC	1	Ab2	24	na rima tuhi henua	RH	-
+RRC	1	Ca6	2	i te henua i te rima	HR	Cr6-003=1.6
+RRC	1	Ca6	5	te henua ma te rima	HR	Cr6-007=1.6
+RRC	1	Ca6	7	te henua te rima	HR	Cr6-011=1.6
+RRC	1	Ca6	14	i te henua ma te rima	HR	Cr6-018=1.6
+RRC	1	Ca9	15	e rima ki te henua	RH	Cr9-016=6.1.hh
+RRC	1	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+RRC	1	Bv8	35	kua oho te rima ki te henua	RH	-
+RRC	1	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+RRC	11	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+RRC	11	Ab2	24	na rima tuhi henua	RH	-
+RRC	11	Ca6	2	i te henua i te rima	HR	-
+RRC	11	Ca6	5	te henua ma te rima	HR	-
+RRC	11	Ca6	7	te henua te rima	HR	-
+RRC	11	Ca6	14	i te henua ma te rima	HR	-
+RRC	11	Ca9	15	e rima ki te henua	RH	-
+RRC	11	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+RRC	11	Bv8	35	kua oho te rima ki te henua	RH	-
+RRC	11	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
+RRC	1y11	Aa8	10	ko te tagata rima oho ki te henua	RH	-
+RRC	1y11	Ab2	24	na rima tuhi henua	RH	-
+RRC	1y11	Ca6	2	i te henua i te rima	HR	Cr6-003=1.6
+RRC	1y11	Ca6	5	te henua ma te rima	HR	Cr6-007=1.6
+RRC	1y11	Ca6	7	te henua te rima	HR	Cr6-011=1.6
+RRC	1y11	Ca6	14	i te henua ma te rima	HR	Cr6-018=1.6
+RRC	1y11	Ca9	15	e rima ki te henua	RH	Cr9-016=6.1.hh
+RRC	1y11	Br5	20	e tagata rima e tahi kua noho oia ki te henua	RH	-
+RRC	1y11	Bv8	35	kua oho te rima ki te henua	RH	-
+RRC	1y11	Ev5	30	te rima kua haga i te henua kaoa o te heke	RH	-
