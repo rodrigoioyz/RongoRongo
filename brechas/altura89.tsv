@@ -1,0 +1,15 @@
+filtro	clase	n	derecha	bajo	unoBajo	unoSinT	bajoUnido	bajoEnOtro	formas
+todos	063	24	22	1	0	2	0	1	045ft(1)
+todos	mano3	17	17	8	3	0	1	7	001t(3) 005kt(2) 021et(1) 045ft(1) 090ft(1)
+todos	460/470	22	21	8	3	0	0	8	001t(3) 005t(1) 021ft(1) 050bt(1) 070t(2)
+todos	otros	8224	7648	54	5	402	25	29	001t(5) 004t(1) 005t(2) 009tx(1) 015t(1) 020et(1) 020t(1) 021t(12) 022t(1) 042t(3) 043t(2) 061tx(1) 064t(1) 064tx(1) 076t(9) 090ft(1) 109t(1) 450ty(1) 549t(3) 710t(3) 711t(3)
+todos	203+303	9	9	3	0	0	1	2	021et(1) 045ft(1) 090ft(1)
+todos	243+343	6	6	5	3	0	0	5	001t(3) 005kt(2)
+todos	mano3resto	2	2	0	0	0	0	0	-
+sinHPQ	063	9	7	0	0	2	0	0	-
+sinHPQ	mano3	4	4	0	0	0	0	0	-
+sinHPQ	460/470	16	15	5	3	0	0	5	001t(3) 070t(2)
+sinHPQ	otros	4558	4158	14	1	239	2	12	001t(1) 004t(1) 005t(2) 021t(8) 043t(1) 076t(1)
+sinHPQ	203+303	3	3	0	0	0	0	0	-
+sinHPQ	243+343	1	1	0	0	0	0	0	-
+sinHPQ	mano3resto	0	0	0	0	0	0	0	-
