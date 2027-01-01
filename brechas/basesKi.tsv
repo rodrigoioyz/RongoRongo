@@ -1,0 +1,637 @@
+c	zona	x	llave	con	sin	pos	neg	refs	control
+T	linea	kiTe	8a/Aa1	1	2	1	0	Aa1#28	Aa1#30 Aa1#57
+T	linea	kiTe	1/Aa4	1	4	0	1	Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+T	linea	kiTe	1/Ab1	1	6	0	1	Ab1#28	Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74
+T	linea	kiTe	1/Ab5	1	1	0	0	Ab5#71	Ab5#77
+T	linea	kiTe	9/Br5	1	2	1	0	Br5#37	Br5#10 Br5#16
+T	linea	kiTe	28/Br5	1	1	0	0	Br5#38	Br5#39
+T	linea	kiTe	1/Bv4	2	2	1	0	Bv4#2 Bv4#24	Bv4#6 Bv4#27
+T	linea	kiTe	27/Bv5	1	1	0	0	Bv5#9	Bv5#13
+T	linea	kiTe	11/Bv5	1	1	1	0	Bv5#10	Bv5#38
+T	linea	kiTe	27/Bv6	1	1	0	0	Bv6#21	Bv6#25
+T	linea	kiTe	1/Bv8	1	2	0	2	Bv8#22	Bv8#25 Bv8#32
+T	linea	kiTe	1/Ev6	2	1	0	0	Ev6#39 Ev6#38	Ev6#25
+T	linea	kiTe	1/Ev8	1	1	0	0	Ev8#3	Ev8#16
+T	linea	rima	8a/Aa1	1	2	0	0	Aa1#28	Aa1#30 Aa1#57
+T	linea	rima	1/Aa4	1	4	0	0	Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+T	linea	rima	1/Ab1	1	6	0	0	Ab1#28	Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74
+T	linea	rima	1/Ab5	1	1	0	0	Ab5#71	Ab5#77
+T	linea	rima	9/Br5	1	2	0	0	Br5#37	Br5#10 Br5#16
+T	linea	rima	28/Br5	1	1	1	1	Br5#38	Br5#39
+T	linea	rima	1/Bv4	2	2	0	0	Bv4#2 Bv4#24	Bv4#6 Bv4#27
+T	linea	rima	27/Bv5	1	1	1	0	Bv5#9	Bv5#13
+T	linea	rima	11/Bv5	1	1	0	0	Bv5#10	Bv5#38
+T	linea	rima	27/Bv6	1	1	0	0	Bv6#21	Bv6#25
+T	linea	rima	1/Bv8	1	2	0	1	Bv8#22	Bv8#25 Bv8#32
+T	linea	rima	1/Ev6	2	1	1	0	Ev6#39 Ev6#38	Ev6#25
+T	linea	rima	1/Ev8	1	1	0	0	Ev8#3	Ev8#16
+T	linea	asir	8a/Aa1	1	2	0	0	Aa1#28	Aa1#30 Aa1#57
+T	linea	asir	1/Aa4	1	4	0	0	Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+T	linea	asir	1/Ab1	1	6	0	0	Ab1#28	Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74
+T	linea	asir	1/Ab5	1	1	0	0	Ab5#71	Ab5#77
+T	linea	asir	9/Br5	1	2	0	0	Br5#37	Br5#10 Br5#16
+T	linea	asir	28/Br5	1	1	0	0	Br5#38	Br5#39
+T	linea	asir	1/Bv4	2	2	0	0	Bv4#2 Bv4#24	Bv4#6 Bv4#27
+T	linea	asir	27/Bv5	1	1	0	0	Bv5#9	Bv5#13
+T	linea	asir	11/Bv5	1	1	0	0	Bv5#10	Bv5#38
+T	linea	asir	27/Bv6	1	1	1	0	Bv6#21	Bv6#25
+T	linea	asir	1/Bv8	1	2	0	0	Bv8#22	Bv8#25 Bv8#32
+T	linea	asir	1/Ev6	2	1	0	0	Ev6#39 Ev6#38	Ev6#25
+T	linea	asir	1/Ev8	1	1	0	0	Ev8#3	Ev8#16
+T	pieza	kiTe	8a/A	1	8	1	1	Aa1#28	Aa1#30 Aa1#57 Aa3#23 Aa3#47 Aa5#45 Ab4#57 Ab8#12 Ab8#19
+T	pieza	kiTe	1/A	3	39	0	4	Aa4#40 Ab1#28 Ab5#71	Aa1#41 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#31 Aa5#33 Aa5#35 Aa5#38 Aa6#24 Aa7#77 Aa7#83 Aa7#89 Aa8#74 Aa8#88 Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74 Ab2#18 Ab2#36 Ab2#50 Ab2#62 Ab4#79 Ab5#77 Ab6#77 Ab6#79 Ab6#82 Ab7#9 Ab7#23 Ab7#76 Ab8#21 Ab8#57 Ab8#61 Ab8#72
+T	pieza	kiTe	45/A	1	2	0	1	Aa2#74	Aa6#23 Ab2#69
+T	pieza	kiTe	69/A	1	1	0	0	Aa3#75	Aa6#40
+T	pieza	kiTe	1/C	4	26	2	1	Ca6#3 Ca6#8 Ca6#12 Ca6#18	Ca1#1 Ca1#11 Ca1#15 Ca1#17 Ca1#27 Ca3#24 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#3 Ca14#11 Ca14#15 Ca14#18 Ca14#23 Ca14#26 Cb1#1 Cb1#4 Cb1#7 Cb2#13 Cb3#12 Cb4#4 Cb5#15 Cb11#7 Cb11#8 Cb13#5
+T	pieza	kiTe	59f/C	1	1	0	0	Cb10#9	Ca7#14
+T	pieza	kiTe	11/C	1	1	1	0	Ca9#16	Cb6#32
+T	pieza	kiTe	1/B	3	20	1	9	Bv4#2 Bv4#24 Bv8#22	Br1#2 Br1#51 Br3#36 Br4#6 Br4#36 Br4#40 Br5#7 Br5#40 Br7#39 Br8#8 Br8#10 Br8#27 Br9#45 Bv4#6 Bv4#27 Bv6#1 Bv6#11 Bv8#25 Bv8#32 Bv11#15
+T	pieza	kiTe	69/B	1	2	0	0	Br8#37	Br1#53 Bv1#30
+T	pieza	kiTe	9/B	1	4	1	1	Br5#37	Br5#10 Br5#16 Br9#2 Bv12#3
+T	pieza	kiTe	28/B	1	1	0	0	Br5#38	Br5#39
+T	pieza	kiTe	11/B	1	2	1	0	Bv5#10	Br7#21 Bv5#38
+T	pieza	kiTe	27/B	2	3	0	0	Bv5#9 Bv6#21	Bv1#4 Bv5#13 Bv6#25
+T	pieza	kiTe	739/E	1	7	0	0	Ev8#29	Er1#4 Er4#17 Er4#19 Er6#2 Er6#4 Er8#35 Ev7#28
+T	pieza	kiTe	1/E	3	25	0	1	Ev6#39 Ev6#38 Ev8#3	Er2#15 Er3#19 Er4#28 Er4#38 Er5#2 Er5#12 Er5#19 Er5#29 Er9#31 Ev1#16 Ev1#5 Ev3#13 Ev3#3 Ev4#29 Ev4#15 Ev4#11 Ev4#8 Ev4#3 Ev5#6 Ev6#25 Ev7#43 Ev7#42 Ev7#27 Ev7#19 Ev8#16
+T	pieza	kiTe	3/E	1	1	0	0	Ev3#16	Er3#8
+T	pieza	kiTe	27/E	1	1	0	0	Ev6#8	Er4#18
+T	pieza	kiTe	50/E	3	4	0	0	Er7#9 Er7#12 Er7#15	Ev1#41 Ev3#38 Ev3#35 Ev8#20
+T	pieza	kiTe	77/E	1	1	0	0	Ev8#27	Ev2#6
+T	pieza	rima	8a/A	1	8	0	0	Aa1#28	Aa1#30 Aa1#57 Aa3#23 Aa3#47 Aa5#45 Ab4#57 Ab8#12 Ab8#19
+T	pieza	rima	1/A	3	39	0	1	Aa4#40 Ab1#28 Ab5#71	Aa1#41 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#31 Aa5#33 Aa5#35 Aa5#38 Aa6#24 Aa7#77 Aa7#83 Aa7#89 Aa8#74 Aa8#88 Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74 Ab2#18 Ab2#36 Ab2#50 Ab2#62 Ab4#79 Ab5#77 Ab6#77 Ab6#79 Ab6#82 Ab7#9 Ab7#23 Ab7#76 Ab8#21 Ab8#57 Ab8#61 Ab8#72
+T	pieza	rima	45/A	1	2	1	0	Aa2#74	Aa6#23 Ab2#69
+T	pieza	rima	69/A	1	1	0	0	Aa3#75	Aa6#40
+T	pieza	rima	1/C	4	26	1	0	Ca6#3 Ca6#8 Ca6#12 Ca6#18	Ca1#1 Ca1#11 Ca1#15 Ca1#17 Ca1#27 Ca3#24 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#3 Ca14#11 Ca14#15 Ca14#18 Ca14#23 Ca14#26 Cb1#1 Cb1#4 Cb1#7 Cb2#13 Cb3#12 Cb4#4 Cb5#15 Cb11#7 Cb11#8 Cb13#5
+T	pieza	rima	59f/C	1	1	0	0	Cb10#9	Ca7#14
+T	pieza	rima	11/C	1	1	1	0	Ca9#16	Cb6#32
+T	pieza	rima	1/B	3	20	0	1	Bv4#2 Bv4#24 Bv8#22	Br1#2 Br1#51 Br3#36 Br4#6 Br4#36 Br4#40 Br5#7 Br5#40 Br7#39 Br8#8 Br8#10 Br8#27 Br9#45 Bv4#6 Bv4#27 Bv6#1 Bv6#11 Bv8#25 Bv8#32 Bv11#15
+T	pieza	rima	69/B	1	2	1	0	Br8#37	Br1#53 Bv1#30
+T	pieza	rima	9/B	1	4	0	0	Br5#37	Br5#10 Br5#16 Br9#2 Bv12#3
+T	pieza	rima	28/B	1	1	1	1	Br5#38	Br5#39
+T	pieza	rima	11/B	1	2	0	0	Bv5#10	Br7#21 Bv5#38
+T	pieza	rima	27/B	2	3	1	0	Bv5#9 Bv6#21	Bv1#4 Bv5#13 Bv6#25
+T	pieza	rima	739/E	1	7	0	0	Ev8#29	Er1#4 Er4#17 Er4#19 Er6#2 Er6#4 Er8#35 Ev7#28
+T	pieza	rima	1/E	3	25	1	1	Ev6#39 Ev6#38 Ev8#3	Er2#15 Er3#19 Er4#28 Er4#38 Er5#2 Er5#12 Er5#19 Er5#29 Er9#31 Ev1#16 Ev1#5 Ev3#13 Ev3#3 Ev4#29 Ev4#15 Ev4#11 Ev4#8 Ev4#3 Ev5#6 Ev6#25 Ev7#43 Ev7#42 Ev7#27 Ev7#19 Ev8#16
+T	pieza	rima	3/E	1	1	0	0	Ev3#16	Er3#8
+T	pieza	rima	27/E	1	1	0	0	Ev6#8	Er4#18
+T	pieza	rima	50/E	3	4	1	0	Er7#9 Er7#12 Er7#15	Ev1#41 Ev3#38 Ev3#35 Ev8#20
+T	pieza	rima	77/E	1	1	0	0	Ev8#27	Ev2#6
+T	pieza	asir	8a/A	1	8	0	0	Aa1#28	Aa1#30 Aa1#57 Aa3#23 Aa3#47 Aa5#45 Ab4#57 Ab8#12 Ab8#19
+T	pieza	asir	1/A	3	39	0	1	Aa4#40 Ab1#28 Ab5#71	Aa1#41 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#31 Aa5#33 Aa5#35 Aa5#38 Aa6#24 Aa7#77 Aa7#83 Aa7#89 Aa8#74 Aa8#88 Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74 Ab2#18 Ab2#36 Ab2#50 Ab2#62 Ab4#79 Ab5#77 Ab6#77 Ab6#79 Ab6#82 Ab7#9 Ab7#23 Ab7#76 Ab8#21 Ab8#57 Ab8#61 Ab8#72
+T	pieza	asir	45/A	1	2	0	0	Aa2#74	Aa6#23 Ab2#69
+T	pieza	asir	69/A	1	1	0	0	Aa3#75	Aa6#40
+T	pieza	asir	1/C	4	26	0	0	Ca6#3 Ca6#8 Ca6#12 Ca6#18	Ca1#1 Ca1#11 Ca1#15 Ca1#17 Ca1#27 Ca3#24 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#3 Ca14#11 Ca14#15 Ca14#18 Ca14#23 Ca14#26 Cb1#1 Cb1#4 Cb1#7 Cb2#13 Cb3#12 Cb4#4 Cb5#15 Cb11#7 Cb11#8 Cb13#5
+T	pieza	asir	59f/C	1	1	0	0	Cb10#9	Ca7#14
+T	pieza	asir	11/C	1	1	0	0	Ca9#16	Cb6#32
+T	pieza	asir	1/B	3	20	0	0	Bv4#2 Bv4#24 Bv8#22	Br1#2 Br1#51 Br3#36 Br4#6 Br4#36 Br4#40 Br5#7 Br5#40 Br7#39 Br8#8 Br8#10 Br8#27 Br9#45 Bv4#6 Bv4#27 Bv6#1 Bv6#11 Bv8#25 Bv8#32 Bv11#15
+T	pieza	asir	69/B	1	2	0	0	Br8#37	Br1#53 Bv1#30
+T	pieza	asir	9/B	1	4	0	0	Br5#37	Br5#10 Br5#16 Br9#2 Bv12#3
+T	pieza	asir	28/B	1	1	0	0	Br5#38	Br5#39
+T	pieza	asir	11/B	1	2	0	0	Bv5#10	Br7#21 Bv5#38
+T	pieza	asir	27/B	2	3	1	0	Bv5#9 Bv6#21	Bv1#4 Bv5#13 Bv6#25
+T	pieza	asir	739/E	1	7	0	0	Ev8#29	Er1#4 Er4#17 Er4#19 Er6#2 Er6#4 Er8#35 Ev7#28
+T	pieza	asir	1/E	3	25	0	0	Ev6#39 Ev6#38 Ev8#3	Er2#15 Er3#19 Er4#28 Er4#38 Er5#2 Er5#12 Er5#19 Er5#29 Er9#31 Ev1#16 Ev1#5 Ev3#13 Ev3#3 Ev4#29 Ev4#15 Ev4#11 Ev4#8 Ev4#3 Ev5#6 Ev6#25 Ev7#43 Ev7#42 Ev7#27 Ev7#19 Ev8#16
+T	pieza	asir	3/E	1	1	0	0	Ev3#16	Er3#8
+T	pieza	asir	27/E	1	1	0	0	Ev6#8	Er4#18
+T	pieza	asir	50/E	3	4	0	0	Er7#9 Er7#12 Er7#15	Ev1#41 Ev3#38 Ev3#35 Ev8#20
+T	pieza	asir	77/E	1	1	0	0	Ev8#27	Ev2#6
+D1	linea	kiTe	8/Aa1	1	2	1	0	Aa1#28	Aa1#30 Aa1#57
+D1	linea	kiTe	65/Aa1	1	3	0	0	Aa1#46	Aa1#38 Aa1#40 Aa1#42
+D1	linea	kiTe	1/Aa1	1	1	0	0	Aa1#84	Aa1#41
+D1	linea	kiTe	1/Aa4	2	4	0	1	Aa4#32 Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+D1	linea	kiTe	1/Aa7	1	3	0	0	Aa7#81	Aa7#77 Aa7#83 Aa7#89
+D1	linea	kiTe	1/Ab1	1	6	0	1	Ab1#28	Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74
+D1	linea	kiTe	1/Ab5	1	1	0	0	Ab5#71	Ab5#77
+D1	linea	kiTe	2/Ab6	2	8	0	0	Ab6#38 Ab6#40	Ab6#2 Ab6#39 Ab6#63 Ab6#68 Ab6#71 Ab6#73 Ab6#87 Ab6#89
+D1	linea	kiTe	1/Ab8	1	4	1	1	Ab8#78	Ab8#21 Ab8#57 Ab8#61 Ab8#72
+D1	linea	kiTe	9/Br5	1	2	1	0	Br5#37	Br5#10 Br5#16
+D1	linea	kiTe	730/Br5	1	3	1	1	Br5#26	Br5#18 Br5#30 Br5#34
+D1	linea	kiTe	28/Br5	1	1	0	0	Br5#38	Br5#39
+D1	linea	kiTe	1/Bv4	2	2	1	0	Bv4#2 Bv4#24	Bv4#6 Bv4#27
+D1	linea	kiTe	27/Bv5	1	2	0	0	Bv5#9	Bv5#13 Bv5#35
+D1	linea	kiTe	11/Bv5	1	1	1	0	Bv5#10	Bv5#38
+D1	linea	kiTe	27/Bv6	1	1	0	0	Bv6#21	Bv6#25
+D1	linea	kiTe	1/Bv8	1	2	0	2	Bv8#22	Bv8#25 Bv8#32
+D1	linea	kiTe	73/Bv12	2	1	0	0	Bv12#12 Bv12#20	Bv12#25
+D1	linea	kiTe	59/Bv12	1	2	0	0	Bv12#39	Bv12#16 Bv12#19
+D1	linea	kiTe	1/Ev6	2	1	0	0	Ev6#39 Ev6#38	Ev6#25
+D1	linea	kiTe	1/Ev8	1	1	0	0	Ev8#3	Ev8#16
+D1	linea	rima	8/Aa1	1	2	0	0	Aa1#28	Aa1#30 Aa1#57
+D1	linea	rima	65/Aa1	1	3	0	0	Aa1#46	Aa1#38 Aa1#40 Aa1#42
+D1	linea	rima	1/Aa1	1	1	0	0	Aa1#84	Aa1#41
+D1	linea	rima	1/Aa4	2	4	0	0	Aa4#32 Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+D1	linea	rima	1/Aa7	1	3	1	0	Aa7#81	Aa7#77 Aa7#83 Aa7#89
+D1	linea	rima	1/Ab1	1	6	0	0	Ab1#28	Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74
+D1	linea	rima	1/Ab5	1	1	0	0	Ab5#71	Ab5#77
+D1	linea	rima	2/Ab6	2	8	1	0	Ab6#38 Ab6#40	Ab6#2 Ab6#39 Ab6#63 Ab6#68 Ab6#71 Ab6#73 Ab6#87 Ab6#89
+D1	linea	rima	1/Ab8	1	4	0	0	Ab8#78	Ab8#21 Ab8#57 Ab8#61 Ab8#72
+D1	linea	rima	9/Br5	1	2	0	0	Br5#37	Br5#10 Br5#16
+D1	linea	rima	730/Br5	1	3	1	0	Br5#26	Br5#18 Br5#30 Br5#34
+D1	linea	rima	28/Br5	1	1	1	1	Br5#38	Br5#39
+D1	linea	rima	1/Bv4	2	2	0	0	Bv4#2 Bv4#24	Bv4#6 Bv4#27
+D1	linea	rima	27/Bv5	1	2	1	0	Bv5#9	Bv5#13 Bv5#35
+D1	linea	rima	11/Bv5	1	1	0	0	Bv5#10	Bv5#38
+D1	linea	rima	27/Bv6	1	1	0	0	Bv6#21	Bv6#25
+D1	linea	rima	1/Bv8	1	2	0	1	Bv8#22	Bv8#25 Bv8#32
+D1	linea	rima	73/Bv12	2	1	2	0	Bv12#12 Bv12#20	Bv12#25
+D1	linea	rima	59/Bv12	1	2	0	0	Bv12#39	Bv12#16 Bv12#19
+D1	linea	rima	1/Ev6	2	1	1	0	Ev6#39 Ev6#38	Ev6#25
+D1	linea	rima	1/Ev8	1	1	0	0	Ev8#3	Ev8#16
+D1	linea	asir	8/Aa1	1	2	0	0	Aa1#28	Aa1#30 Aa1#57
+D1	linea	asir	65/Aa1	1	3	0	0	Aa1#46	Aa1#38 Aa1#40 Aa1#42
+D1	linea	asir	1/Aa1	1	1	0	0	Aa1#84	Aa1#41
+D1	linea	asir	1/Aa4	2	4	0	0	Aa4#32 Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+D1	linea	asir	1/Aa7	1	3	0	0	Aa7#81	Aa7#77 Aa7#83 Aa7#89
+D1	linea	asir	1/Ab1	1	6	0	0	Ab1#28	Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74
+D1	linea	asir	1/Ab5	1	1	0	0	Ab5#71	Ab5#77
+D1	linea	asir	2/Ab6	2	8	0	0	Ab6#38 Ab6#40	Ab6#2 Ab6#39 Ab6#63 Ab6#68 Ab6#71 Ab6#73 Ab6#87 Ab6#89
+D1	linea	asir	1/Ab8	1	4	1	0	Ab8#78	Ab8#21 Ab8#57 Ab8#61 Ab8#72
+D1	linea	asir	9/Br5	1	2	0	0	Br5#37	Br5#10 Br5#16
+D1	linea	asir	730/Br5	1	3	0	0	Br5#26	Br5#18 Br5#30 Br5#34
+D1	linea	asir	28/Br5	1	1	0	0	Br5#38	Br5#39
+D1	linea	asir	1/Bv4	2	2	0	0	Bv4#2 Bv4#24	Bv4#6 Bv4#27
+D1	linea	asir	27/Bv5	1	2	0	0	Bv5#9	Bv5#13 Bv5#35
+D1	linea	asir	11/Bv5	1	1	0	0	Bv5#10	Bv5#38
+D1	linea	asir	27/Bv6	1	1	1	0	Bv6#21	Bv6#25
+D1	linea	asir	1/Bv8	1	2	0	0	Bv8#22	Bv8#25 Bv8#32
+D1	linea	asir	73/Bv12	2	1	0	0	Bv12#12 Bv12#20	Bv12#25
+D1	linea	asir	59/Bv12	1	2	0	0	Bv12#39	Bv12#16 Bv12#19
+D1	linea	asir	1/Ev6	2	1	0	0	Ev6#39 Ev6#38	Ev6#25
+D1	linea	asir	1/Ev8	1	1	0	0	Ev8#3	Ev8#16
+D1	pieza	kiTe	8/A	1	14	1	1	Aa1#28	Aa1#30 Aa1#57 Aa3#23 Aa3#47 Aa5#45 Aa5#76 Ab4#55 Ab4#57 Ab5#44 Ab5#74 Ab5#78 Ab8#12 Ab8#19 Ab8#32
+D1	pieza	kiTe	65/A	1	4	0	1	Aa1#46	Aa1#38 Aa1#40 Aa1#42 Ab4#45
+D1	pieza	kiTe	1/A	7	43	1	4	Aa1#84 Aa4#32 Aa4#40 Aa7#81 Ab1#28 Ab5#71 Ab8#78	Aa1#41 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#31 Aa5#33 Aa5#35 Aa5#38 Aa5#43 Aa5#84 Aa6#24 Aa7#77 Aa7#83 Aa7#89 Aa8#33 Aa8#74 Aa8#88 Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74 Ab2#18 Ab2#36 Ab2#50 Ab2#62 Ab4#19 Ab4#79 Ab5#77 Ab6#77 Ab6#79 Ab6#82 Ab7#9 Ab7#23 Ab7#76 Ab8#21 Ab8#57 Ab8#61 Ab8#72
+D1	pieza	kiTe	2/A	2	64	0	5	Ab6#38 Ab6#40	Aa1#51 Aa1#76 Aa3#39 Aa3#66 Aa3#71 Aa4#53 Aa4#69 Aa5#7 Aa5#10 Aa5#12 Aa5#40 Aa5#47 Aa6#35 Aa6#72 Aa6#86 Aa7#9 Aa7#10 Aa7#16 Aa7#17 Aa7#23 Aa7#35 Aa7#36 Aa7#47 Aa7#48 Aa7#90 Aa8#50 Aa8#52 Aa8#56 Aa8#73 Aa8#80 Ab1#8 Ab2#73 Ab3#51 Ab4#40 Ab5#8 Ab5#10 Ab5#38 Ab5#40 Ab5#42 Ab5#49 Ab5#51 Ab5#53 Ab5#56 Ab5#59 Ab5#68 Ab5#69 Ab5#82 Ab6#2 Ab6#39 Ab6#63 Ab6#68 Ab6#71 Ab6#73 Ab6#87 Ab6#89 Ab7#26 Ab7#29 Ab7#31 Ab7#35 Ab7#61 Ab8#8 Ab8#36 Ab8#56 Ab8#70
+D1	pieza	kiTe	73/A	2	2	0	2	Aa2#24 Aa2#27	Aa4#58 Aa4#60
+D1	pieza	kiTe	45/A	1	2	0	1	Aa2#74	Aa6#23 Ab2#69
+D1	pieza	kiTe	69/A	1	2	0	0	Aa3#75	Aa6#38 Aa6#40
+D1	pieza	kiTe	1/C	4	31	2	2	Ca6#3 Ca6#8 Ca6#12 Ca6#18	Ca1#1 Ca1#11 Ca1#15 Ca1#17 Ca1#27 Ca3#8 Ca3#24 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#3 Ca14#11 Ca14#15 Ca14#18 Ca14#23 Ca14#26 Cb1#1 Cb1#4 Cb1#7 Cb1#9 Cb2#13 Cb3#12 Cb4#4 Cb5#15 Cb8#24 Cb11#7 Cb11#8 Cb11#18 Cb11#21 Cb13#5
+D1	pieza	kiTe	59/C	1	1	0	0	Cb10#9	Ca7#14
+D1	pieza	kiTe	11/C	1	1	1	0	Ca9#16	Cb6#32
+D1	pieza	kiTe	1/B	3	24	1	9	Bv4#2 Bv4#24 Bv8#22	Br1#2 Br1#51 Br3#36 Br4#6 Br4#36 Br4#40 Br5#7 Br5#40 Br6#26 Br7#39 Br8#8 Br8#10 Br8#27 Br9#45 Br10#3 Bv4#6 Bv4#27 Bv6#1 Bv6#2 Bv6#11 Bv8#25 Bv8#32 Bv9#35 Bv11#15
+D1	pieza	kiTe	69/B	1	2	0	0	Br8#37	Br1#53 Bv1#30
+D1	pieza	kiTe	59/B	1	12	0	0	Bv12#39	Br2#2 Br2#4 Br2#7 Br2#11 Br2#16 Br2#20 Br2#31 Bv2#20 Bv9#30 Bv10#19 Bv12#16 Bv12#19
+D1	pieza	kiTe	20/B	2	1	1	0	Br4#2 Br6#34	Bv12#5
+D1	pieza	kiTe	700/B	1	8	0	1	Bv12#27	Br4#35 Br6#5 Br7#25 Br9#10 Br10#11 Bv1#1 Bv2#33 Bv6#22
+D1	pieza	kiTe	9/B	1	4	1	1	Br5#37	Br5#10 Br5#16 Br9#2 Bv12#3
+D1	pieza	kiTe	730/B	1	3	1	1	Br5#26	Br5#18 Br5#30 Br5#34
+D1	pieza	kiTe	28/B	1	1	0	0	Br5#38	Br5#39
+D1	pieza	kiTe	11/B	1	2	1	0	Bv5#10	Br7#21 Bv5#38
+D1	pieza	kiTe	27/B	2	6	0	0	Bv5#9 Bv6#21	Br9#30 Bv1#4 Bv5#13 Bv5#35 Bv6#25 Bv9#21
+D1	pieza	kiTe	73/B	4	1	0	0	Bv10#37 Bv11#41 Bv12#12 Bv12#20	Bv12#25
+D1	pieza	kiTe	739/E	1	7	0	0	Ev8#29	Er1#4 Er4#17 Er4#19 Er6#2 Er6#4 Er8#35 Ev7#28
+D1	pieza	kiTe	1/E	3	29	0	1	Ev6#39 Ev6#38 Ev8#3	Er2#15 Er3#19 Er4#28 Er4#38 Er5#2 Er5#12 Er5#19 Er5#29 Er9#31 Ev1#16 Ev1#5 Ev3#23 Ev3#13 Ev3#3 Ev4#30 Ev4#29 Ev4#16 Ev4#15 Ev4#13 Ev4#11 Ev4#8 Ev4#3 Ev5#6 Ev6#25 Ev7#43 Ev7#42 Ev7#27 Ev7#19 Ev8#16
+D1	pieza	kiTe	3/E	1	1	0	0	Ev3#16	Er3#8
+D1	pieza	kiTe	27/E	1	1	0	0	Ev6#8	Er4#18
+D1	pieza	kiTe	50/E	3	4	0	0	Er7#9 Er7#12 Er7#15	Ev1#41 Ev3#38 Ev3#35 Ev8#20
+D1	pieza	kiTe	77/E	1	1	0	0	Ev8#27	Ev2#6
+D1	pieza	rima	8/A	1	14	0	0	Aa1#28	Aa1#30 Aa1#57 Aa3#23 Aa3#47 Aa5#45 Aa5#76 Ab4#55 Ab4#57 Ab5#44 Ab5#74 Ab5#78 Ab8#12 Ab8#19 Ab8#32
+D1	pieza	rima	65/A	1	4	0	0	Aa1#46	Aa1#38 Aa1#40 Aa1#42 Ab4#45
+D1	pieza	rima	1/A	7	43	1	1	Aa1#84 Aa4#32 Aa4#40 Aa7#81 Ab1#28 Ab5#71 Ab8#78	Aa1#41 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#31 Aa5#33 Aa5#35 Aa5#38 Aa5#43 Aa5#84 Aa6#24 Aa7#77 Aa7#83 Aa7#89 Aa8#33 Aa8#74 Aa8#88 Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74 Ab2#18 Ab2#36 Ab2#50 Ab2#62 Ab4#19 Ab4#79 Ab5#77 Ab6#77 Ab6#79 Ab6#82 Ab7#9 Ab7#23 Ab7#76 Ab8#21 Ab8#57 Ab8#61 Ab8#72
+D1	pieza	rima	2/A	2	64	1	1	Ab6#38 Ab6#40	Aa1#51 Aa1#76 Aa3#39 Aa3#66 Aa3#71 Aa4#53 Aa4#69 Aa5#7 Aa5#10 Aa5#12 Aa5#40 Aa5#47 Aa6#35 Aa6#72 Aa6#86 Aa7#9 Aa7#10 Aa7#16 Aa7#17 Aa7#23 Aa7#35 Aa7#36 Aa7#47 Aa7#48 Aa7#90 Aa8#50 Aa8#52 Aa8#56 Aa8#73 Aa8#80 Ab1#8 Ab2#73 Ab3#51 Ab4#40 Ab5#8 Ab5#10 Ab5#38 Ab5#40 Ab5#42 Ab5#49 Ab5#51 Ab5#53 Ab5#56 Ab5#59 Ab5#68 Ab5#69 Ab5#82 Ab6#2 Ab6#39 Ab6#63 Ab6#68 Ab6#71 Ab6#73 Ab6#87 Ab6#89 Ab7#26 Ab7#29 Ab7#31 Ab7#35 Ab7#61 Ab8#8 Ab8#36 Ab8#56 Ab8#70
+D1	pieza	rima	73/A	2	2	0	0	Aa2#24 Aa2#27	Aa4#58 Aa4#60
+D1	pieza	rima	45/A	1	2	1	0	Aa2#74	Aa6#23 Ab2#69
+D1	pieza	rima	69/A	1	2	0	0	Aa3#75	Aa6#38 Aa6#40
+D1	pieza	rima	1/C	4	31	1	0	Ca6#3 Ca6#8 Ca6#12 Ca6#18	Ca1#1 Ca1#11 Ca1#15 Ca1#17 Ca1#27 Ca3#8 Ca3#24 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#3 Ca14#11 Ca14#15 Ca14#18 Ca14#23 Ca14#26 Cb1#1 Cb1#4 Cb1#7 Cb1#9 Cb2#13 Cb3#12 Cb4#4 Cb5#15 Cb8#24 Cb11#7 Cb11#8 Cb11#18 Cb11#21 Cb13#5
+D1	pieza	rima	59/C	1	1	0	0	Cb10#9	Ca7#14
+D1	pieza	rima	11/C	1	1	1	0	Ca9#16	Cb6#32
+D1	pieza	rima	1/B	3	24	0	1	Bv4#2 Bv4#24 Bv8#22	Br1#2 Br1#51 Br3#36 Br4#6 Br4#36 Br4#40 Br5#7 Br5#40 Br6#26 Br7#39 Br8#8 Br8#10 Br8#27 Br9#45 Br10#3 Bv4#6 Bv4#27 Bv6#1 Bv6#2 Bv6#11 Bv8#25 Bv8#32 Bv9#35 Bv11#15
+D1	pieza	rima	69/B	1	2	1	0	Br8#37	Br1#53 Bv1#30
+D1	pieza	rima	59/B	1	12	0	0	Bv12#39	Br2#2 Br2#4 Br2#7 Br2#11 Br2#16 Br2#20 Br2#31 Bv2#20 Bv9#30 Bv10#19 Bv12#16 Bv12#19
+D1	pieza	rima	20/B	2	1	0	0	Br4#2 Br6#34	Bv12#5
+D1	pieza	rima	700/B	1	8	0	0	Bv12#27	Br4#35 Br6#5 Br7#25 Br9#10 Br10#11 Bv1#1 Bv2#33 Bv6#22
+D1	pieza	rima	9/B	1	4	0	0	Br5#37	Br5#10 Br5#16 Br9#2 Bv12#3
+D1	pieza	rima	730/B	1	3	1	0	Br5#26	Br5#18 Br5#30 Br5#34
+D1	pieza	rima	28/B	1	1	1	1	Br5#38	Br5#39
+D1	pieza	rima	11/B	1	2	0	0	Bv5#10	Br7#21 Bv5#38
+D1	pieza	rima	27/B	2	6	1	0	Bv5#9 Bv6#21	Br9#30 Bv1#4 Bv5#13 Bv5#35 Bv6#25 Bv9#21
+D1	pieza	rima	73/B	4	1	3	0	Bv10#37 Bv11#41 Bv12#12 Bv12#20	Bv12#25
+D1	pieza	rima	739/E	1	7	0	0	Ev8#29	Er1#4 Er4#17 Er4#19 Er6#2 Er6#4 Er8#35 Ev7#28
+D1	pieza	rima	1/E	3	29	1	1	Ev6#39 Ev6#38 Ev8#3	Er2#15 Er3#19 Er4#28 Er4#38 Er5#2 Er5#12 Er5#19 Er5#29 Er9#31 Ev1#16 Ev1#5 Ev3#23 Ev3#13 Ev3#3 Ev4#30 Ev4#29 Ev4#16 Ev4#15 Ev4#13 Ev4#11 Ev4#8 Ev4#3 Ev5#6 Ev6#25 Ev7#43 Ev7#42 Ev7#27 Ev7#19 Ev8#16
+D1	pieza	rima	3/E	1	1	0	0	Ev3#16	Er3#8
+D1	pieza	rima	27/E	1	1	0	0	Ev6#8	Er4#18
+D1	pieza	rima	50/E	3	4	1	0	Er7#9 Er7#12 Er7#15	Ev1#41 Ev3#38 Ev3#35 Ev8#20
+D1	pieza	rima	77/E	1	1	0	0	Ev8#27	Ev2#6
+D1	pieza	asir	8/A	1	14	0	0	Aa1#28	Aa1#30 Aa1#57 Aa3#23 Aa3#47 Aa5#45 Aa5#76 Ab4#55 Ab4#57 Ab5#44 Ab5#74 Ab5#78 Ab8#12 Ab8#19 Ab8#32
+D1	pieza	asir	65/A	1	4	0	0	Aa1#46	Aa1#38 Aa1#40 Aa1#42 Ab4#45
+D1	pieza	asir	1/A	7	43	1	1	Aa1#84 Aa4#32 Aa4#40 Aa7#81 Ab1#28 Ab5#71 Ab8#78	Aa1#41 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#31 Aa5#33 Aa5#35 Aa5#38 Aa5#43 Aa5#84 Aa6#24 Aa7#77 Aa7#83 Aa7#89 Aa8#33 Aa8#74 Aa8#88 Ab1#19 Ab1#26 Ab1#33 Ab1#37 Ab1#59 Ab1#74 Ab2#18 Ab2#36 Ab2#50 Ab2#62 Ab4#19 Ab4#79 Ab5#77 Ab6#77 Ab6#79 Ab6#82 Ab7#9 Ab7#23 Ab7#76 Ab8#21 Ab8#57 Ab8#61 Ab8#72
+D1	pieza	asir	2/A	2	64	0	5	Ab6#38 Ab6#40	Aa1#51 Aa1#76 Aa3#39 Aa3#66 Aa3#71 Aa4#53 Aa4#69 Aa5#7 Aa5#10 Aa5#12 Aa5#40 Aa5#47 Aa6#35 Aa6#72 Aa6#86 Aa7#9 Aa7#10 Aa7#16 Aa7#17 Aa7#23 Aa7#35 Aa7#36 Aa7#47 Aa7#48 Aa7#90 Aa8#50 Aa8#52 Aa8#56 Aa8#73 Aa8#80 Ab1#8 Ab2#73 Ab3#51 Ab4#40 Ab5#8 Ab5#10 Ab5#38 Ab5#40 Ab5#42 Ab5#49 Ab5#51 Ab5#53 Ab5#56 Ab5#59 Ab5#68 Ab5#69 Ab5#82 Ab6#2 Ab6#39 Ab6#63 Ab6#68 Ab6#71 Ab6#73 Ab6#87 Ab6#89 Ab7#26 Ab7#29 Ab7#31 Ab7#35 Ab7#61 Ab8#8 Ab8#36 Ab8#56 Ab8#70
+D1	pieza	asir	73/A	2	2	0	0	Aa2#24 Aa2#27	Aa4#58 Aa4#60
+D1	pieza	asir	45/A	1	2	0	0	Aa2#74	Aa6#23 Ab2#69
+D1	pieza	asir	69/A	1	2	0	0	Aa3#75	Aa6#38 Aa6#40
+D1	pieza	asir	1/C	4	31	0	1	Ca6#3 Ca6#8 Ca6#12 Ca6#18	Ca1#1 Ca1#11 Ca1#15 Ca1#17 Ca1#27 Ca3#8 Ca3#24 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#3 Ca14#11 Ca14#15 Ca14#18 Ca14#23 Ca14#26 Cb1#1 Cb1#4 Cb1#7 Cb1#9 Cb2#13 Cb3#12 Cb4#4 Cb5#15 Cb8#24 Cb11#7 Cb11#8 Cb11#18 Cb11#21 Cb13#5
+D1	pieza	asir	59/C	1	1	0	0	Cb10#9	Ca7#14
+D1	pieza	asir	11/C	1	1	0	0	Ca9#16	Cb6#32
+D1	pieza	asir	1/B	3	24	0	0	Bv4#2 Bv4#24 Bv8#22	Br1#2 Br1#51 Br3#36 Br4#6 Br4#36 Br4#40 Br5#7 Br5#40 Br6#26 Br7#39 Br8#8 Br8#10 Br8#27 Br9#45 Br10#3 Bv4#6 Bv4#27 Bv6#1 Bv6#2 Bv6#11 Bv8#25 Bv8#32 Bv9#35 Bv11#15
+D1	pieza	asir	69/B	1	2	0	0	Br8#37	Br1#53 Bv1#30
+D1	pieza	asir	59/B	1	12	0	0	Bv12#39	Br2#2 Br2#4 Br2#7 Br2#11 Br2#16 Br2#20 Br2#31 Bv2#20 Bv9#30 Bv10#19 Bv12#16 Bv12#19
+D1	pieza	asir	20/B	2	1	0	0	Br4#2 Br6#34	Bv12#5
+D1	pieza	asir	700/B	1	8	1	1	Bv12#27	Br4#35 Br6#5 Br7#25 Br9#10 Br10#11 Bv1#1 Bv2#33 Bv6#22
+D1	pieza	asir	9/B	1	4	0	0	Br5#37	Br5#10 Br5#16 Br9#2 Bv12#3
+D1	pieza	asir	730/B	1	3	0	0	Br5#26	Br5#18 Br5#30 Br5#34
+D1	pieza	asir	28/B	1	1	0	0	Br5#38	Br5#39
+D1	pieza	asir	11/B	1	2	0	0	Bv5#10	Br7#21 Bv5#38
+D1	pieza	asir	27/B	2	6	1	0	Bv5#9 Bv6#21	Br9#30 Bv1#4 Bv5#13 Bv5#35 Bv6#25 Bv9#21
+D1	pieza	asir	73/B	4	1	0	0	Bv10#37 Bv11#41 Bv12#12 Bv12#20	Bv12#25
+D1	pieza	asir	739/E	1	7	0	0	Ev8#29	Er1#4 Er4#17 Er4#19 Er6#2 Er6#4 Er8#35 Ev7#28
+D1	pieza	asir	1/E	3	29	0	0	Ev6#39 Ev6#38 Ev8#3	Er2#15 Er3#19 Er4#28 Er4#38 Er5#2 Er5#12 Er5#19 Er5#29 Er9#31 Ev1#16 Ev1#5 Ev3#23 Ev3#13 Ev3#3 Ev4#30 Ev4#29 Ev4#16 Ev4#15 Ev4#13 Ev4#11 Ev4#8 Ev4#3 Ev5#6 Ev6#25 Ev7#43 Ev7#42 Ev7#27 Ev7#19 Ev8#16
+D1	pieza	asir	3/E	1	1	0	0	Ev3#16	Er3#8
+D1	pieza	asir	27/E	1	1	0	0	Ev6#8	Er4#18
+D1	pieza	asir	50/E	3	4	0	0	Er7#9 Er7#12 Er7#15	Ev1#41 Ev3#38 Ev3#35 Ev8#20
+D1	pieza	asir	77/E	1	1	0	0	Ev8#27	Ev2#6
+D2	linea	kiTe	8/Aa1	1	2	0	1	Aa1#30	Aa1#32 Aa1#59
+D2	linea	kiTe	65/Aa1	1	3	0	0	Aa1#48	Aa1#40 Aa1#42 Aa1#44
+D2	linea	kiTe	1/Aa1	1	1	0	0	Aa1#86	Aa1#43
+D2	linea	kiTe	1/Aa4	2	4	0	1	Aa4#32 Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+D2	linea	kiTe	1/Aa7	1	2	0	0	Aa7#79	Aa7#76 Aa7#87
+D2	linea	kiTe	1/Ab1	1	6	0	1	Ab1#30	Ab1#19 Ab1#27 Ab1#35 Ab1#40 Ab1#62 Ab1#77
+D2	linea	kiTe	700/Ab2	1	2	0	1	Ab2#49	Ab2#32 Ab2#68
+D2	linea	kiTe	1/Ab5	1	1	0	0	Ab5#70	Ab5#76
+D2	linea	kiTe	2/Ab6	2	9	0	0	Ab6#39 Ab6#41	Ab6#2 Ab6#40 Ab6#64 Ab6#66 Ab6#70 Ab6#73 Ab6#75 Ab6#89 Ab6#91
+D2	linea	kiTe	1/Ab8	1	5	1	0	Ab8#82	Ab8#21 Ab8#34 Ab8#59 Ab8#63 Ab8#75
+D2	linea	kiTe	9/Br5	1	2	1	0	Ba5#37	Ba5#10 Ba5#16
+D2	linea	kiTe	28/Br5	1	1	0	0	Ba5#38	Ba5#39
+D2	linea	kiTe	1/Bv4	2	2	0	0	Bb4#2 Bb4#23	Bb4#6 Bb4#26
+D2	linea	kiTe	27/Bv5	1	2	0	0	Bb5#9	Bb5#13 Bb5#35
+D2	linea	kiTe	11/Bv5	1	1	1	0	Bb5#10	Bb5#38
+D2	linea	kiTe	27/Bv6	1	1	0	0	Bb6#21	Bb6#25
+D2	linea	kiTe	1/Bv8	1	2	0	1	Bb8#22	Bb8#25 Bb8#32
+D2	linea	kiTe	73/Bv12	2	1	0	0	Bb12#12 Bb12#20	Bb12#25
+D2	linea	kiTe	59/Bv12	1	2	0	0	Bb12#40	Bb12#16 Bb12#19
+D2	linea	kiTe	1/Ev6	1	1	0	0	Eb6#37	Eb6#24
+D2	linea	kiTe	1/Ev8	1	1	0	0	Eb8#3	Eb8#16
+D2	linea	rima	8/Aa1	1	2	0	0	Aa1#30	Aa1#32 Aa1#59
+D2	linea	rima	65/Aa1	1	3	0	0	Aa1#48	Aa1#40 Aa1#42 Aa1#44
+D2	linea	rima	1/Aa1	1	1	0	0	Aa1#86	Aa1#43
+D2	linea	rima	1/Aa4	2	4	0	0	Aa4#32 Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+D2	linea	rima	1/Aa7	1	2	0	0	Aa7#79	Aa7#76 Aa7#87
+D2	linea	rima	1/Ab1	1	6	0	0	Ab1#30	Ab1#19 Ab1#27 Ab1#35 Ab1#40 Ab1#62 Ab1#77
+D2	linea	rima	700/Ab2	1	2	0	0	Ab2#49	Ab2#32 Ab2#68
+D2	linea	rima	1/Ab5	1	1	0	0	Ab5#70	Ab5#76
+D2	linea	rima	2/Ab6	2	9	0	0	Ab6#39 Ab6#41	Ab6#2 Ab6#40 Ab6#64 Ab6#66 Ab6#70 Ab6#73 Ab6#75 Ab6#89 Ab6#91
+D2	linea	rima	1/Ab8	1	5	0	0	Ab8#82	Ab8#21 Ab8#34 Ab8#59 Ab8#63 Ab8#75
+D2	linea	rima	9/Br5	1	2	0	0	Ba5#37	Ba5#10 Ba5#16
+D2	linea	rima	28/Br5	1	1	1	1	Ba5#38	Ba5#39
+D2	linea	rima	1/Bv4	2	2	0	0	Bb4#2 Bb4#23	Bb4#6 Bb4#26
+D2	linea	rima	27/Bv5	1	2	1	0	Bb5#9	Bb5#13 Bb5#35
+D2	linea	rima	11/Bv5	1	1	0	0	Bb5#10	Bb5#38
+D2	linea	rima	27/Bv6	1	1	0	0	Bb6#21	Bb6#25
+D2	linea	rima	1/Bv8	1	2	0	0	Bb8#22	Bb8#25 Bb8#32
+D2	linea	rima	73/Bv12	2	1	0	0	Bb12#12 Bb12#20	Bb12#25
+D2	linea	rima	59/Bv12	1	2	0	0	Bb12#40	Bb12#16 Bb12#19
+D2	linea	rima	1/Ev6	1	1	1	0	Eb6#37	Eb6#24
+D2	linea	rima	1/Ev8	1	1	0	1	Eb8#3	Eb8#16
+D2	linea	asir	8/Aa1	1	2	0	0	Aa1#30	Aa1#32 Aa1#59
+D2	linea	asir	65/Aa1	1	3	0	0	Aa1#48	Aa1#40 Aa1#42 Aa1#44
+D2	linea	asir	1/Aa1	1	1	0	0	Aa1#86	Aa1#43
+D2	linea	asir	1/Aa4	2	4	0	0	Aa4#32 Aa4#40	Aa4#17 Aa4#34 Aa4#38 Aa4#42
+D2	linea	asir	1/Aa7	1	2	0	0	Aa7#79	Aa7#76 Aa7#87
+D2	linea	asir	1/Ab1	1	6	0	0	Ab1#30	Ab1#19 Ab1#27 Ab1#35 Ab1#40 Ab1#62 Ab1#77
+D2	linea	asir	700/Ab2	1	2	0	1	Ab2#49	Ab2#32 Ab2#68
+D2	linea	asir	1/Ab5	1	1	0	0	Ab5#70	Ab5#76
+D2	linea	asir	2/Ab6	2	9	0	1	Ab6#39 Ab6#41	Ab6#2 Ab6#40 Ab6#64 Ab6#66 Ab6#70 Ab6#73 Ab6#75 Ab6#89 Ab6#91
+D2	linea	asir	1/Ab8	1	5	1	0	Ab8#82	Ab8#21 Ab8#34 Ab8#59 Ab8#63 Ab8#75
+D2	linea	asir	9/Br5	1	2	0	0	Ba5#37	Ba5#10 Ba5#16
+D2	linea	asir	28/Br5	1	1	0	0	Ba5#38	Ba5#39
+D2	linea	asir	1/Bv4	2	2	1	0	Bb4#2 Bb4#23	Bb4#6 Bb4#26
+D2	linea	asir	27/Bv5	1	2	0	0	Bb5#9	Bb5#13 Bb5#35
+D2	linea	asir	11/Bv5	1	1	0	0	Bb5#10	Bb5#38
+D2	linea	asir	27/Bv6	1	1	1	0	Bb6#21	Bb6#25
+D2	linea	asir	1/Bv8	1	2	0	0	Bb8#22	Bb8#25 Bb8#32
+D2	linea	asir	73/Bv12	2	1	0	0	Bb12#12 Bb12#20	Bb12#25
+D2	linea	asir	59/Bv12	1	2	0	0	Bb12#40	Bb12#16 Bb12#19
+D2	linea	asir	1/Ev6	1	1	0	0	Eb6#37	Eb6#24
+D2	linea	asir	1/Ev8	1	1	0	0	Eb8#3	Eb8#16
+D2	pieza	kiTe	8/A	2	15	0	3	Aa1#30 Aa8#30	Aa1#32 Aa1#59 Aa3#23 Aa3#47 Aa5#42 Aa5#73 Ab4#55 Ab4#57 Ab5#43 Ab5#73 Ab5#77 Ab8#1 Ab8#12 Ab8#19 Ab8#32
+D2	pieza	kiTe	65/A	1	5	0	0	Aa1#48	Aa1#40 Aa1#42 Aa1#44 Aa7#84 Ab4#45
+D2	pieza	kiTe	1/A	7	41	1	6	Aa1#86 Aa4#32 Aa4#40 Aa7#79 Ab1#30 Ab5#70 Ab8#82	Aa1#43 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#35 Aa5#40 Aa5#81 Aa6#23 Aa7#76 Aa7#87 Aa8#32 Aa8#71 Aa8#86 Ab1#19 Ab1#27 Ab1#35 Ab1#40 Ab1#62 Ab1#77 Ab2#1 Ab2#18 Ab2#35 Ab2#48 Ab2#60 Ab4#19 Ab4#80 Ab5#76 Ab6#79 Ab6#81 Ab6#84 Ab7#10 Ab7#24 Ab7#77 Ab8#21 Ab8#34 Ab8#59 Ab8#63 Ab8#75
+D2	pieza	kiTe	2/A	2	63	0	4	Ab6#39 Ab6#41	Aa1#53 Aa1#78 Aa3#39 Aa3#66 Aa3#71 Aa4#53 Aa4#69 Aa5#7 Aa5#10 Aa5#12 Aa5#37 Aa5#44 Aa6#34 Aa6#71 Aa6#85 Aa7#10 Aa7#11 Aa7#17 Aa7#18 Aa7#24 Aa7#35 Aa7#36 Aa7#47 Aa7#48 Aa8#53 Aa8#70 Aa8#77 Aa8#82 Ab1#8 Ab2#71 Ab3#53 Ab4#40 Ab5#7 Ab5#9 Ab5#37 Ab5#39 Ab5#41 Ab5#48 Ab5#50 Ab5#52 Ab5#55 Ab5#58 Ab5#67 Ab5#68 Ab5#81 Ab6#2 Ab6#40 Ab6#64 Ab6#66 Ab6#70 Ab6#73 Ab6#75 Ab6#89 Ab6#91 Ab7#27 Ab7#30 Ab7#32 Ab7#36 Ab7#62 Ab8#8 Ab8#37 Ab8#58 Ab8#73
+D2	pieza	kiTe	73/A	2	2	0	2	Aa2#24 Aa2#27	Aa4#58 Aa4#60
+D2	pieza	kiTe	45/A	1	3	0	0	Aa2#74	Aa6#22 Aa8#22 Ab2#67
+D2	pieza	kiTe	700/A	1	16	0	3	Ab2#49	Aa3#13 Aa3#27 Aa4#41 Aa6#76 Aa6#82 Ab1#38 Ab2#32 Ab2#68 Ab4#77 Ab4#79 Ab5#45 Ab5#60 Ab6#5 Ab6#10 Ab8#56 Ab8#71
+D2	pieza	kiTe	69/A	1	2	0	0	Aa3#75	Aa6#37 Aa6#39
+D2	pieza	kiTe	1/C	3	29	0	2	Ca6#3 Ca6#11 Ca6#18	Ca1#10 Ca1#14 Ca1#24 Ca2#5 Ca3#8 Ca3#27 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#11 Ca14#17 Ca14#20 Ca14#25 Ca14#28 Cb1#1 Cb1#4 Cb1#7 Cb2#13 Cb3#12 Cb3#23 Cb4#4 Cb5#15 Cb8#24 Cb11#7 Cb11#8 Cb11#18 Cb11#21 Cb13#5
+D2	pieza	kiTe	59/C	1	1	0	0	Cb10#9	Ca7#14
+D2	pieza	kiTe	11/C	1	1	1	0	Ca9#16	Cb6#31
+D2	pieza	kiTe	10/C	1	1	0	0	Cb10#17	Ca11#33
+D2	pieza	kiTe	1/B	3	26	0	8	Bb4#2 Bb4#23 Bb8#22	Ba1#2 Ba1#47 Ba3#36 Ba4#6 Ba4#23 Ba4#36 Ba4#40 Ba5#7 Ba5#40 Ba6#25 Ba7#22 Ba7#40 Ba8#8 Ba8#10 Ba8#27 Ba9#45 Ba10#3 Bb4#6 Bb4#26 Bb6#1 Bb6#2 Bb6#11 Bb8#25 Bb8#32 Bb9#34 Bb11#15
+D2	pieza	kiTe	59/B	1	12	0	0	Bb12#40	Ba2#4 Ba2#7 Ba2#11 Ba2#16 Ba2#20 Ba2#27 Ba2#32 Bb2#20 Bb9#29 Bb10#19 Bb12#16 Bb12#19
+D2	pieza	kiTe	20/B	2	1	1	0	Ba4#2 Ba6#33	Bb12#5
+D2	pieza	kiTe	700/B	1	9	1	2	Bb12#27	Ba4#35 Ba6#5 Ba7#26 Ba9#10 Ba10#11 Bb1#1 Bb2#35 Bb2#49 Bb6#22
+D2	pieza	kiTe	9/B	2	5	2	1	Ba5#37 Bb4#24	Ba5#10 Ba5#16 Ba9#2 Bb10#42 Bb12#3
+D2	pieza	kiTe	84/B	1	1	1	0	Ba5#26	Bb2#46
+D2	pieza	kiTe	28/B	1	1	0	0	Ba5#38	Ba5#39
+D2	pieza	kiTe	69/B	1	1	0	0	Ba8#37	Bb1#30
+D2	pieza	kiTe	27/B	2	6	0	0	Bb5#9 Bb6#21	Ba9#30 Bb1#4 Bb5#13 Bb5#35 Bb6#25 Bb9#20
+D2	pieza	kiTe	11/B	1	1	1	0	Bb5#10	Bb5#38
+D2	pieza	kiTe	73/B	3	1	0	0	Bb10#37 Bb12#12 Bb12#20	Bb12#25
+D2	pieza	kiTe	1/E	2	28	0	0	Eb6#37 Eb8#3	Ea2#15 Ea3#17 Ea4#29 Ea4#38 Ea5#2 Ea5#12 Ea5#19 Ea5#29 Eb1#16 Eb1#5 Eb3#24 Eb3#14 Eb3#3 Eb4#31 Eb4#30 Eb4#16 Eb4#15 Eb4#13 Eb4#11 Eb4#8 Eb4#3 Eb5#6 Eb6#24 Eb7#44 Eb7#43 Eb7#27 Eb7#19 Eb8#16
+D2	pieza	kiTe	3/E	1	5	0	0	Eb3#17	Ea4#10 Eb1#26 Eb4#27 Eb6#4 Eb7#30
+D2	pieza	kiTe	739/E	1	6	0	0	Eb8#28	Ea4#18 Ea4#20 Ea6#2 Ea6#4 Ea8#34 Eb7#28
+D2	pieza	kiTe	27/E	1	1	0	0	Eb6#9	Ea4#19
+D2	pieza	kiTe	50/E	3	3	0	0	Ea7#8 Ea7#11 Ea7#14	Eb3#39 Eb3#36 Eb8#20
+D2	pieza	rima	8/A	2	15	0	0	Aa1#30 Aa8#30	Aa1#32 Aa1#59 Aa3#23 Aa3#47 Aa5#42 Aa5#73 Ab4#55 Ab4#57 Ab5#43 Ab5#73 Ab5#77 Ab8#1 Ab8#12 Ab8#19 Ab8#32
+D2	pieza	rima	65/A	1	5	0	0	Aa1#48	Aa1#40 Aa1#42 Aa1#44 Aa7#84 Ab4#45
+D2	pieza	rima	1/A	7	41	0	1	Aa1#86 Aa4#32 Aa4#40 Aa7#79 Ab1#30 Ab5#70 Ab8#82	Aa1#43 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#35 Aa5#40 Aa5#81 Aa6#23 Aa7#76 Aa7#87 Aa8#32 Aa8#71 Aa8#86 Ab1#19 Ab1#27 Ab1#35 Ab1#40 Ab1#62 Ab1#77 Ab2#1 Ab2#18 Ab2#35 Ab2#48 Ab2#60 Ab4#19 Ab4#80 Ab5#76 Ab6#79 Ab6#81 Ab6#84 Ab7#10 Ab7#24 Ab7#77 Ab8#21 Ab8#34 Ab8#59 Ab8#63 Ab8#75
+D2	pieza	rima	2/A	2	63	0	1	Ab6#39 Ab6#41	Aa1#53 Aa1#78 Aa3#39 Aa3#66 Aa3#71 Aa4#53 Aa4#69 Aa5#7 Aa5#10 Aa5#12 Aa5#37 Aa5#44 Aa6#34 Aa6#71 Aa6#85 Aa7#10 Aa7#11 Aa7#17 Aa7#18 Aa7#24 Aa7#35 Aa7#36 Aa7#47 Aa7#48 Aa8#53 Aa8#70 Aa8#77 Aa8#82 Ab1#8 Ab2#71 Ab3#53 Ab4#40 Ab5#7 Ab5#9 Ab5#37 Ab5#39 Ab5#41 Ab5#48 Ab5#50 Ab5#52 Ab5#55 Ab5#58 Ab5#67 Ab5#68 Ab5#81 Ab6#2 Ab6#40 Ab6#64 Ab6#66 Ab6#70 Ab6#73 Ab6#75 Ab6#89 Ab6#91 Ab7#27 Ab7#30 Ab7#32 Ab7#36 Ab7#62 Ab8#8 Ab8#37 Ab8#58 Ab8#73
+D2	pieza	rima	73/A	2	2	0	0	Aa2#24 Aa2#27	Aa4#58 Aa4#60
+D2	pieza	rima	45/A	1	3	1	0	Aa2#74	Aa6#22 Aa8#22 Ab2#67
+D2	pieza	rima	700/A	1	16	0	2	Ab2#49	Aa3#13 Aa3#27 Aa4#41 Aa6#76 Aa6#82 Ab1#38 Ab2#32 Ab2#68 Ab4#77 Ab4#79 Ab5#45 Ab5#60 Ab6#5 Ab6#10 Ab8#56 Ab8#71
+D2	pieza	rima	69/A	1	2	0	0	Aa3#75	Aa6#37 Aa6#39
+D2	pieza	rima	1/C	3	29	1	0	Ca6#3 Ca6#11 Ca6#18	Ca1#10 Ca1#14 Ca1#24 Ca2#5 Ca3#8 Ca3#27 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#11 Ca14#17 Ca14#20 Ca14#25 Ca14#28 Cb1#1 Cb1#4 Cb1#7 Cb2#13 Cb3#12 Cb3#23 Cb4#4 Cb5#15 Cb8#24 Cb11#7 Cb11#8 Cb11#18 Cb11#21 Cb13#5
+D2	pieza	rima	59/C	1	1	0	0	Cb10#9	Ca7#14
+D2	pieza	rima	11/C	1	1	1	0	Ca9#16	Cb6#31
+D2	pieza	rima	10/C	1	1	0	0	Cb10#17	Ca11#33
+D2	pieza	rima	1/B	3	26	0	0	Bb4#2 Bb4#23 Bb8#22	Ba1#2 Ba1#47 Ba3#36 Ba4#6 Ba4#23 Ba4#36 Ba4#40 Ba5#7 Ba5#40 Ba6#25 Ba7#22 Ba7#40 Ba8#8 Ba8#10 Ba8#27 Ba9#45 Ba10#3 Bb4#6 Bb4#26 Bb6#1 Bb6#2 Bb6#11 Bb8#25 Bb8#32 Bb9#34 Bb11#15
+D2	pieza	rima	59/B	1	12	0	0	Bb12#40	Ba2#4 Ba2#7 Ba2#11 Ba2#16 Ba2#20 Ba2#27 Ba2#32 Bb2#20 Bb9#29 Bb10#19 Bb12#16 Bb12#19
+D2	pieza	rima	20/B	2	1	0	0	Ba4#2 Ba6#33	Bb12#5
+D2	pieza	rima	700/B	1	9	1	0	Bb12#27	Ba4#35 Ba6#5 Ba7#26 Ba9#10 Ba10#11 Bb1#1 Bb2#35 Bb2#49 Bb6#22
+D2	pieza	rima	9/B	2	5	0	0	Ba5#37 Bb4#24	Ba5#10 Ba5#16 Ba9#2 Bb10#42 Bb12#3
+D2	pieza	rima	84/B	1	1	1	0	Ba5#26	Bb2#46
+D2	pieza	rima	28/B	1	1	1	1	Ba5#38	Ba5#39
+D2	pieza	rima	69/B	1	1	1	0	Ba8#37	Bb1#30
+D2	pieza	rima	27/B	2	6	1	0	Bb5#9 Bb6#21	Ba9#30 Bb1#4 Bb5#13 Bb5#35 Bb6#25 Bb9#20
+D2	pieza	rima	11/B	1	1	0	0	Bb5#10	Bb5#38
+D2	pieza	rima	73/B	3	1	1	0	Bb10#37 Bb12#12 Bb12#20	Bb12#25
+D2	pieza	rima	1/E	2	28	1	1	Eb6#37 Eb8#3	Ea2#15 Ea3#17 Ea4#29 Ea4#38 Ea5#2 Ea5#12 Ea5#19 Ea5#29 Eb1#16 Eb1#5 Eb3#24 Eb3#14 Eb3#3 Eb4#31 Eb4#30 Eb4#16 Eb4#15 Eb4#13 Eb4#11 Eb4#8 Eb4#3 Eb5#6 Eb6#24 Eb7#44 Eb7#43 Eb7#27 Eb7#19 Eb8#16
+D2	pieza	rima	3/E	1	5	0	0	Eb3#17	Ea4#10 Eb1#26 Eb4#27 Eb6#4 Eb7#30
+D2	pieza	rima	739/E	1	6	0	1	Eb8#28	Ea4#18 Ea4#20 Ea6#2 Ea6#4 Ea8#34 Eb7#28
+D2	pieza	rima	27/E	1	1	0	0	Eb6#9	Ea4#19
+D2	pieza	rima	50/E	3	3	2	1	Ea7#8 Ea7#11 Ea7#14	Eb3#39 Eb3#36 Eb8#20
+D2	pieza	asir	8/A	2	15	0	0	Aa1#30 Aa8#30	Aa1#32 Aa1#59 Aa3#23 Aa3#47 Aa5#42 Aa5#73 Ab4#55 Ab4#57 Ab5#43 Ab5#73 Ab5#77 Ab8#1 Ab8#12 Ab8#19 Ab8#32
+D2	pieza	asir	65/A	1	5	0	0	Aa1#48	Aa1#40 Aa1#42 Aa1#44 Aa7#84 Ab4#45
+D2	pieza	asir	1/A	7	41	1	0	Aa1#86 Aa4#32 Aa4#40 Aa7#79 Ab1#30 Ab5#70 Ab8#82	Aa1#43 Aa3#14 Aa4#17 Aa4#34 Aa4#38 Aa4#42 Aa5#3 Aa5#35 Aa5#40 Aa5#81 Aa6#23 Aa7#76 Aa7#87 Aa8#32 Aa8#71 Aa8#86 Ab1#19 Ab1#27 Ab1#35 Ab1#40 Ab1#62 Ab1#77 Ab2#1 Ab2#18 Ab2#35 Ab2#48 Ab2#60 Ab4#19 Ab4#80 Ab5#76 Ab6#79 Ab6#81 Ab6#84 Ab7#10 Ab7#24 Ab7#77 Ab8#21 Ab8#34 Ab8#59 Ab8#63 Ab8#75
+D2	pieza	asir	2/A	2	63	0	2	Ab6#39 Ab6#41	Aa1#53 Aa1#78 Aa3#39 Aa3#66 Aa3#71 Aa4#53 Aa4#69 Aa5#7 Aa5#10 Aa5#12 Aa5#37 Aa5#44 Aa6#34 Aa6#71 Aa6#85 Aa7#10 Aa7#11 Aa7#17 Aa7#18 Aa7#24 Aa7#35 Aa7#36 Aa7#47 Aa7#48 Aa8#53 Aa8#70 Aa8#77 Aa8#82 Ab1#8 Ab2#71 Ab3#53 Ab4#40 Ab5#7 Ab5#9 Ab5#37 Ab5#39 Ab5#41 Ab5#48 Ab5#50 Ab5#52 Ab5#55 Ab5#58 Ab5#67 Ab5#68 Ab5#81 Ab6#2 Ab6#40 Ab6#64 Ab6#66 Ab6#70 Ab6#73 Ab6#75 Ab6#89 Ab6#91 Ab7#27 Ab7#30 Ab7#32 Ab7#36 Ab7#62 Ab8#8 Ab8#37 Ab8#58 Ab8#73
+D2	pieza	asir	73/A	2	2	0	0	Aa2#24 Aa2#27	Aa4#58 Aa4#60
+D2	pieza	asir	45/A	1	3	0	0	Aa2#74	Aa6#22 Aa8#22 Ab2#67
+D2	pieza	asir	700/A	1	16	0	1	Ab2#49	Aa3#13 Aa3#27 Aa4#41 Aa6#76 Aa6#82 Ab1#38 Ab2#32 Ab2#68 Ab4#77 Ab4#79 Ab5#45 Ab5#60 Ab6#5 Ab6#10 Ab8#56 Ab8#71
+D2	pieza	asir	69/A	1	2	0	0	Aa3#75	Aa6#37 Aa6#39
+D2	pieza	asir	1/C	3	29	0	1	Ca6#3 Ca6#11 Ca6#18	Ca1#10 Ca1#14 Ca1#24 Ca2#5 Ca3#8 Ca3#27 Ca4#14 Ca5#3 Ca5#14 Ca5#24 Ca14#11 Ca14#17 Ca14#20 Ca14#25 Ca14#28 Cb1#1 Cb1#4 Cb1#7 Cb2#13 Cb3#12 Cb3#23 Cb4#4 Cb5#15 Cb8#24 Cb11#7 Cb11#8 Cb11#18 Cb11#21 Cb13#5
+D2	pieza	asir	59/C	1	1	0	0	Cb10#9	Ca7#14
+D2	pieza	asir	11/C	1	1	0	0	Ca9#16	Cb6#31
+D2	pieza	asir	10/C	1	1	0	0	Cb10#17	Ca11#33
+D2	pieza	asir	1/B	3	26	1	0	Bb4#2 Bb4#23 Bb8#22	Ba1#2 Ba1#47 Ba3#36 Ba4#6 Ba4#23 Ba4#36 Ba4#40 Ba5#7 Ba5#40 Ba6#25 Ba7#22 Ba7#40 Ba8#8 Ba8#10 Ba8#27 Ba9#45 Ba10#3 Bb4#6 Bb4#26 Bb6#1 Bb6#2 Bb6#11 Bb8#25 Bb8#32 Bb9#34 Bb11#15
+D2	pieza	asir	59/B	1	12	0	0	Bb12#40	Ba2#4 Ba2#7 Ba2#11 Ba2#16 Ba2#20 Ba2#27 Ba2#32 Bb2#20 Bb9#29 Bb10#19 Bb12#16 Bb12#19
+D2	pieza	asir	20/B	2	1	0	0	Ba4#2 Ba6#33	Bb12#5
+D2	pieza	asir	700/B	1	9	0	1	Bb12#27	Ba4#35 Ba6#5 Ba7#26 Ba9#10 Ba10#11 Bb1#1 Bb2#35 Bb2#49 Bb6#22
+D2	pieza	asir	9/B	2	5	0	0	Ba5#37 Bb4#24	Ba5#10 Ba5#16 Ba9#2 Bb10#42 Bb12#3
+D2	pieza	asir	84/B	1	1	0	0	Ba5#26	Bb2#46
+D2	pieza	asir	28/B	1	1	0	0	Ba5#38	Ba5#39
+D2	pieza	asir	69/B	1	1	0	0	Ba8#37	Bb1#30
+D2	pieza	asir	27/B	2	6	1	0	Bb5#9 Bb6#21	Ba9#30 Bb1#4 Bb5#13 Bb5#35 Bb6#25 Bb9#20
+D2	pieza	asir	11/B	1	1	0	0	Bb5#10	Bb5#38
+D2	pieza	asir	73/B	3	1	0	0	Bb10#37 Bb12#12 Bb12#20	Bb12#25
+D2	pieza	asir	1/E	2	28	0	0	Eb6#37 Eb8#3	Ea2#15 Ea3#17 Ea4#29 Ea4#38 Ea5#2 Ea5#12 Ea5#19 Ea5#29 Eb1#16 Eb1#5 Eb3#24 Eb3#14 Eb3#3 Eb4#31 Eb4#30 Eb4#16 Eb4#15 Eb4#13 Eb4#11 Eb4#8 Eb4#3 Eb5#6 Eb6#24 Eb7#44 Eb7#43 Eb7#27 Eb7#19 Eb8#16
+D2	pieza	asir	3/E	1	5	0	0	Eb3#17	Ea4#10 Eb1#26 Eb4#27 Eb6#4 Eb7#30
+D2	pieza	asir	739/E	1	6	0	0	Eb8#28	Ea4#18 Ea4#20 Ea6#2 Ea6#4 Ea8#34 Eb7#28
+D2	pieza	asir	27/E	1	1	0	0	Eb6#9	Ea4#19
+D2	pieza	asir	50/E	3	3	0	0	Ea7#8 Ea7#11 Ea7#14	Eb3#39 Eb3#36 Eb8#20
+RRC	linea	kiTe	4/Aa1	1	5	0	1	Ar1-034	Ar1-011 Ar1-013 Ar1-050 Ar1-051 Ar1-052
+RRC	linea	kiTe	8/Aa1	1	2	0	1	Ar1-031	Ar1-033 Ar1-060
+RRC	linea	kiTe	65/Aa1	1	2	0	0	Ar1-049	Ar1-043 Ar1-045
+RRC	linea	kiTe	1/Aa1	1	1	0	0	Ar1-087	Ar1-044
+RRC	linea	kiTe	200/Aa2	1	3	1	0	Ar2-066	Ar2-053 Ar2-055 Ar2-061
+RRC	linea	kiTe	600.4/Aa3	1	1	0	0	Ar3-008	Ar3-052
+RRC	linea	kiTe	69/Aa3	1	1	0	0	Ar3-076	Ar3-069
+RRC	linea	kiTe	1/Aa4	1	4	0	1	Ar4-040	Ar4-017 Ar4-034 Ar4-038 Ar4-042
+RRC	linea	kiTe	4/Aa6	1	1	0	0	Ar6-061	Ar6-043
+RRC	linea	kiTe	1/Ab1	1	6	0	1	Av1-030	Av1-019 Av1-027 Av1-035 Av1-040 Av1-062 Av1-077
+RRC	linea	kiTe	4/Ab2	1	4	0	2	Av2-034	Av2-007 Av2-031 Av2-052 Av2-069
+RRC	linea	kiTe	700/Ab2	1	2	0	1	Av2-049	Av2-032 Av2-068
+RRC	linea	kiTe	280/Ab4	1	2	0	0	Av4-027	Av4-062 Av4-067
+RRC	linea	kiTe	1/Ab5	1	1	0	0	Av5-070	Av5-076
+RRC	linea	kiTe	2/Ab6	1	7	0	0	Av6-039	Av6-002 Av6-040 Av6-070 Av6-073 Av6-075 Av6-089 Av6-091
+RRC	linea	kiTe	4/Ab6	1	1	0	0	Av6-035	Av6-086
+RRC	linea	kiTe	1/Ab8	1	5	1	0	Av8-082	Av8-021 Av8-034 Av8-059 Av8-063 Av8-075
+RRC	linea	kiTe	4/Ab8	1	4	0	0	Av8-046	Av8-043 Av8-065 Av8-067 Av8-077
+RRC	linea	kiTe	200/Br1	1	1	0	1	Ba1-032	Ba1-014
+RRC	linea	kiTe	230.4/Br3	1	1	0	0	Ba3-005	Ba3-007
+RRC	linea	kiTe	4/Br3	1	1	0	1	Ba3-024	Ba3-028
+RRC	linea	kiTe	9/Br5	1	1	1	0	Ba5-037	Ba5-010
+RRC	linea	kiTe	28/Br5	1	1	0	0	Ba5-038	Ba5-039
+RRC	linea	kiTe	4/Br6	2	1	1	1	Ba6-014 Ba6-045	Ba6-018
+RRC	linea	kiTe	4/Br7	1	2	0	0	Ba7-023	Ba7-024 Ba7-025
+RRC	linea	kiTe	4/Br10	1	1	0	0	Ba10-032	Ba10-008
+RRC	linea	kiTe	1/Bv4	2	1	1	0	Bb4-002 Bb4-023	Bb4-006
+RRC	linea	kiTe	27/Bv5	1	1	0	0	Bb5-009	Bb5-013
+RRC	linea	kiTe	200/Bv6	1	1	0	0	Bb6-036	Bb6-017
+RRC	linea	kiTe	27/Bv6	1	1	0	0	Bb6-021	Bb6-025
+RRC	linea	kiTe	1/Bv8	1	2	0	1	Bb8-022	Bb8-025 Bb8-032
+RRC	linea	kiTe	4/Bv9	2	2	0	0	Bb9-038 Bb9-040	Bb9-012 Bb9-015
+RRC	linea	kiTe	4/Bv11	1	1	0	0	Bb11-006	Bb11-012
+RRC	linea	kiTe	44/Er2	1	1	0	0	Er2-034	Er2-032
+RRC	linea	kiTe	200/Er6	1	1	0	0	Er6-014	Er6-003
+RRC	linea	kiTe	256/Ev2	1	1	0	0	Ev2-022	Ev2-002
+RRC	linea	kiTe	3/Ev3	1	1	0	0	Ev3-017	Ev3-009
+RRC	linea	kiTe	1/Ev6	2	1	0	0	Ev6-038 Ev6-037	Ev6-024
+RRC	linea	kiTe	4/Ev6	1	3	0	0	Ev6-016	Ev6-018 Ev6-011 Ev6-003
+RRC	linea	rima	4/Aa1	1	5	0	0	Ar1-034	Ar1-011 Ar1-013 Ar1-050 Ar1-051 Ar1-052
+RRC	linea	rima	8/Aa1	1	2	0	0	Ar1-031	Ar1-033 Ar1-060
+RRC	linea	rima	65/Aa1	1	2	0	0	Ar1-049	Ar1-043 Ar1-045
+RRC	linea	rima	1/Aa1	1	1	0	0	Ar1-087	Ar1-044
+RRC	linea	rima	200/Aa2	1	3	0	0	Ar2-066	Ar2-053 Ar2-055 Ar2-061
+RRC	linea	rima	600.4/Aa3	1	1	0	0	Ar3-008	Ar3-052
+RRC	linea	rima	69/Aa3	1	1	0	0	Ar3-076	Ar3-069
+RRC	linea	rima	1/Aa4	1	4	0	0	Ar4-040	Ar4-017 Ar4-034 Ar4-038 Ar4-042
+RRC	linea	rima	4/Aa6	1	1	0	0	Ar6-061	Ar6-043
+RRC	linea	rima	1/Ab1	1	6	0	0	Av1-030	Av1-019 Av1-027 Av1-035 Av1-040 Av1-062 Av1-077
+RRC	linea	rima	4/Ab2	1	4	0	0	Av2-034	Av2-007 Av2-031 Av2-052 Av2-069
+RRC	linea	rima	700/Ab2	1	2	0	0	Av2-049	Av2-032 Av2-068
+RRC	linea	rima	280/Ab4	1	2	0	0	Av4-027	Av4-062 Av4-067
+RRC	linea	rima	1/Ab5	1	1	0	0	Av5-070	Av5-076
+RRC	linea	rima	2/Ab6	1	7	0	0	Av6-039	Av6-002 Av6-040 Av6-070 Av6-073 Av6-075 Av6-089 Av6-091
+RRC	linea	rima	4/Ab6	1	1	0	0	Av6-035	Av6-086
+RRC	linea	rima	1/Ab8	1	5	0	0	Av8-082	Av8-021 Av8-034 Av8-059 Av8-063 Av8-075
+RRC	linea	rima	4/Ab8	1	4	0	1	Av8-046	Av8-043 Av8-065 Av8-067 Av8-077
+RRC	linea	rima	200/Br1	1	1	0	0	Ba1-032	Ba1-014
+RRC	linea	rima	230.4/Br3	1	1	0	0	Ba3-005	Ba3-007
+RRC	linea	rima	4/Br3	1	1	0	0	Ba3-024	Ba3-028
+RRC	linea	rima	9/Br5	1	1	0	0	Ba5-037	Ba5-010
+RRC	linea	rima	28/Br5	1	1	1	1	Ba5-038	Ba5-039
+RRC	linea	rima	4/Br6	2	1	0	0	Ba6-014 Ba6-045	Ba6-018
+RRC	linea	rima	4/Br7	1	2	0	0	Ba7-023	Ba7-024 Ba7-025
+RRC	linea	rima	4/Br10	1	1	0	0	Ba10-032	Ba10-008
+RRC	linea	rima	1/Bv4	2	1	0	0	Bb4-002 Bb4-023	Bb4-006
+RRC	linea	rima	27/Bv5	1	1	1	0	Bb5-009	Bb5-013
+RRC	linea	rima	200/Bv6	1	1	0	0	Bb6-036	Bb6-017
+RRC	linea	rima	27/Bv6	1	1	0	0	Bb6-021	Bb6-025
+RRC	linea	rima	1/Bv8	1	2	0	0	Bb8-022	Bb8-025 Bb8-032
+RRC	linea	rima	4/Bv9	2	2	0	0	Bb9-038 Bb9-040	Bb9-012 Bb9-015
+RRC	linea	rima	4/Bv11	1	1	0	0	Bb11-006	Bb11-012
+RRC	linea	rima	44/Er2	1	1	0	0	Er2-034	Er2-032
+RRC	linea	rima	200/Er6	1	1	0	0	Er6-014	Er6-003
+RRC	linea	rima	256/Ev2	1	1	0	0	Ev2-022	Ev2-002
+RRC	linea	rima	3/Ev3	1	1	0	0	Ev3-017	Ev3-009
+RRC	linea	rima	1/Ev6	2	1	1	0	Ev6-038 Ev6-037	Ev6-024
+RRC	linea	rima	4/Ev6	1	3	0	0	Ev6-016	Ev6-018 Ev6-011 Ev6-003
+RRC	linea	asir	4/Aa1	1	5	0	0	Ar1-034	Ar1-011 Ar1-013 Ar1-050 Ar1-051 Ar1-052
+RRC	linea	asir	8/Aa1	1	2	0	0	Ar1-031	Ar1-033 Ar1-060
+RRC	linea	asir	65/Aa1	1	2	0	0	Ar1-049	Ar1-043 Ar1-045
+RRC	linea	asir	1/Aa1	1	1	0	0	Ar1-087	Ar1-044
+RRC	linea	asir	200/Aa2	1	3	0	0	Ar2-066	Ar2-053 Ar2-055 Ar2-061
+RRC	linea	asir	600.4/Aa3	1	1	0	0	Ar3-008	Ar3-052
+RRC	linea	asir	69/Aa3	1	1	0	0	Ar3-076	Ar3-069
+RRC	linea	asir	1/Aa4	1	4	0	0	Ar4-040	Ar4-017 Ar4-034 Ar4-038 Ar4-042
+RRC	linea	asir	4/Aa6	1	1	0	0	Ar6-061	Ar6-043
+RRC	linea	asir	1/Ab1	1	6	0	0	Av1-030	Av1-019 Av1-027 Av1-035 Av1-040 Av1-062 Av1-077
+RRC	linea	asir	4/Ab2	1	4	0	1	Av2-034	Av2-007 Av2-031 Av2-052 Av2-069
+RRC	linea	asir	700/Ab2	1	2	0	1	Av2-049	Av2-032 Av2-068
+RRC	linea	asir	280/Ab4	1	2	0	0	Av4-027	Av4-062 Av4-067
+RRC	linea	asir	1/Ab5	1	1	0	0	Av5-070	Av5-076
+RRC	linea	asir	2/Ab6	1	7	0	0	Av6-039	Av6-002 Av6-040 Av6-070 Av6-073 Av6-075 Av6-089 Av6-091
+RRC	linea	asir	4/Ab6	1	1	0	0	Av6-035	Av6-086
+RRC	linea	asir	1/Ab8	1	5	1	0	Av8-082	Av8-021 Av8-034 Av8-059 Av8-063 Av8-075
+RRC	linea	asir	4/Ab8	1	4	0	0	Av8-046	Av8-043 Av8-065 Av8-067 Av8-077
+RRC	linea	asir	200/Br1	1	1	0	0	Ba1-032	Ba1-014
+RRC	linea	asir	230.4/Br3	1	1	0	0	Ba3-005	Ba3-007
+RRC	linea	asir	4/Br3	1	1	0	0	Ba3-024	Ba3-028
+RRC	linea	asir	9/Br5	1	1	0	0	Ba5-037	Ba5-010
+RRC	linea	asir	28/Br5	1	1	0	0	Ba5-038	Ba5-039
+RRC	linea	asir	4/Br6	2	1	0	0	Ba6-014 Ba6-045	Ba6-018
+RRC	linea	asir	4/Br7	1	2	0	0	Ba7-023	Ba7-024 Ba7-025
+RRC	linea	asir	4/Br10	1	1	0	0	Ba10-032	Ba10-008
+RRC	linea	asir	1/Bv4	2	1	0	0	Bb4-002 Bb4-023	Bb4-006
+RRC	linea	asir	27/Bv5	1	1	0	0	Bb5-009	Bb5-013
+RRC	linea	asir	200/Bv6	1	1	1	0	Bb6-036	Bb6-017
+RRC	linea	asir	27/Bv6	1	1	1	0	Bb6-021	Bb6-025
+RRC	linea	asir	1/Bv8	1	2	0	0	Bb8-022	Bb8-025 Bb8-032
+RRC	linea	asir	4/Bv9	2	2	0	0	Bb9-038 Bb9-040	Bb9-012 Bb9-015
+RRC	linea	asir	4/Bv11	1	1	0	0	Bb11-006	Bb11-012
+RRC	linea	asir	44/Er2	1	1	0	1	Er2-034	Er2-032
+RRC	linea	asir	200/Er6	1	1	0	0	Er6-014	Er6-003
+RRC	linea	asir	256/Ev2	1	1	0	0	Ev2-022	Ev2-002
+RRC	linea	asir	3/Ev3	1	1	0	0	Ev3-017	Ev3-009
+RRC	linea	asir	1/Ev6	2	1	0	0	Ev6-038 Ev6-037	Ev6-024
+RRC	linea	asir	4/Ev6	1	3	0	0	Ev6-016	Ev6-018 Ev6-011 Ev6-003
+RRC	pieza	kiTe	420/A	1	11	0	0	Ar5-076	Ar1-001 Ar1-080 Ar4-031 Ar4-033 Ar4-071 Ar6-005 Ar6-006 Av1-073 Av3-062 Av3-071 Av6-008
+RRC	pieza	kiTe	4/A	5	43	0	4	Ar1-034 Ar6-061 Av2-034 Av6-035 Av8-046	Ar1-011 Ar1-013 Ar1-050 Ar1-051 Ar1-052 Ar3-075 Ar4-003 Ar4-048 Ar4-051 Ar4-066 Ar4-075 Ar5-047 Ar5-055 Ar5-058 Ar5-065 Ar6-043 Ar7-020 Ar7-027 Ar7-038 Ar7-050 Ar7-060 Ar7-071 Ar7-075 Ar7-080 Ar7-086 Ar8-024 Av1-010 Av2-007 Av2-031 Av2-052 Av2-069 Av3-003 Av5-012 Av5-036 Av5-038 Av5-040 Av6-086 Av7-018 Av7-020 Av8-043 Av8-065 Av8-067 Av8-077
+RRC	pieza	kiTe	8/A	1	19	0	4	Ar1-031	Ar1-033 Ar1-060 Ar3-024 Ar3-048 Ar5-043 Ar5-059 Ar5-061 Ar5-066 Ar5-068 Ar5-074 Av4-055 Av4-057 Av5-043 Av5-073 Av5-077 Av8-001 Av8-012 Av8-019 Av8-032
+RRC	pieza	kiTe	65/A	1	6	0	0	Ar1-049	Ar1-043 Ar1-045 Ar7-084 Av2-055 Av4-045 Av8-024
+RRC	pieza	kiTe	1/A	5	41	1	6	Ar1-087 Ar4-040 Av1-030 Av5-070 Av8-082	Ar1-044 Ar3-015 Ar4-017 Ar4-034 Ar4-038 Ar4-042 Ar5-004 Ar5-036 Ar6-023 Ar7-076 Ar7-087 Ar8-033 Ar8-043 Ar8-073 Ar8-088 Av1-019 Av1-027 Av1-035 Av1-040 Av1-062 Av1-077 Av2-001 Av2-018 Av2-035 Av2-048 Av2-060 Av4-019 Av4-081 Av5-076 Av6-079 Av6-081 Av6-084 Av7-004 Av7-010 Av7-024 Av7-077 Av8-021 Av8-034 Av8-059 Av8-063 Av8-075
+RRC	pieza	kiTe	200/A	2	9	1	2	Ar2-066 Ar6-010	Ar1-058 Ar1-063 Ar2-053 Ar2-055 Ar2-061 Ar8-001 Ar8-089 Av6-077 Av8-009
+RRC	pieza	kiTe	461/A	1	1	0	0	Ar1-077	Ar3-004
+RRC	pieza	kiTe	2/A	1	27	0	2	Av6-039	Ar1-079 Ar4-069 Ar5-008 Ar6-086 Ar8-084 Av3-053 Av5-007 Av5-037 Av5-039 Av5-041 Av5-048 Av5-050 Av5-052 Av5-055 Av5-058 Av5-067 Av5-068 Av5-081 Av6-002 Av6-040 Av6-070 Av6-073 Av6-075 Av6-089 Av6-091 Av7-027 Av7-062
+RRC	pieza	kiTe	670.461/A	1	1	0	0	Ar6-028	Ar1-082
+RRC	pieza	kiTe	290/A	1	8	0	0	Ar2-026	Ar3-068 Ar7-052 Av1-006 Av1-045 Av1-056 Av1-068 Av1-081 Av7-007
+RRC	pieza	kiTe	280/A	1	11	0	0	Av4-027	Ar2-067 Ar4-013 Ar7-061 Ar8-063 Ar8-066 Ar8-068 Av1-014 Av2-083 Av4-062 Av4-067 Av6-080
+RRC	pieza	kiTe	200.10/A	1	4	0	1	Ar5-056	Ar2-073 Av1-012 Av5-051 Av7-042
+RRC	pieza	kiTe	45/A	1	9	0	0	Ar2-074	Ar5-012 Ar6-022 Ar8-023 Av2-013 Av2-067 Av3-051 Av3-054 Av7-031 Av8-064
+RRC	pieza	kiTe	600.4/A	1	3	0	0	Ar3-008	Ar3-052 Ar4-059 Av5-013
+RRC	pieza	kiTe	700/A	1	14	0	2	Av2-049	Ar3-014 Ar3-028 Ar4-041 Ar6-077 Av1-038 Av2-032 Av2-068 Av4-077 Av4-079 Av5-045 Av5-060 Av6-005 Av6-010 Av8-056
+RRC	pieza	kiTe	270/A	1	1	0	0	Ar3-017	Ar6-056
+RRC	pieza	kiTe	69/A	1	3	0	0	Ar3-076	Ar3-069 Ar6-037 Ar6-039
+RRC	pieza	kiTe	49.461/A	1	1	0	0	Ar5-078	Av8-016
+RRC	pieza	kiTe	290.45/A	1	1	0	0	Av7-025	Av6-078
+RRC	pieza	kiTe	1/C	4	32	0	2	Cr6-003 Cr6-007 Cr6-011 Cr6-018	Cr1-010 Cr1-014 Cr2-003 Cr2-005 Cr3-008 Cr3-027 Cr4-014 Cr5-003 Cr5-014 Cr5-024 Cr13-021 Cr14-011 Cr14-017 Cr14-020 Cr14-023 Cr14-026 Cr14-029 Cv1-001 Cv1-004 Cv1-007 Cv2-013 Cv3-012 Cv3-023 Cv4-004 Cv5-016 Cv8-019 Cv8-024 Cv11-007 Cv11-008 Cv11-018 Cv11-021 Cv13-005
+RRC	pieza	kiTe	59/C	1	1	0	0	Cv10-009	Cr7-016
+RRC	pieza	kiTe	290/C	1	1	1	0	Cv7-025	Cv14-012
+RRC	pieza	kiTe	200.670/C	1	3	0	0	Cv14-006	Cv11-017 Cv11-020 Cv13-025
+RRC	pieza	kiTe	1/B	3	21	1	8	Bb4-002 Bb4-023 Bb8-022	Ba1-002 Ba1-047 Ba3-036 Ba4-007 Ba4-023 Ba4-036 Ba4-040 Ba5-007 Ba5-040 Ba7-040 Ba8-008 Ba8-010 Ba8-027 Ba9-045 Bb4-006 Bb6-001 Bb6-011 Bb8-025 Bb8-032 Bb9-034 Bb11-015
+RRC	pieza	kiTe	4/B	12	16	2	4	Ba3-024 Ba6-014 Ba6-045 Ba7-023 Ba8-026 Ba10-032 Bb8-042 Bb9-038 Bb9-040 Bb10-039 Bb10-041 Bb11-006	Ba1-004 Ba1-009 Ba1-017 Ba1-022 Ba1-030 Ba3-028 Ba6-018 Ba7-024 Ba7-025 Ba10-008 Bb4-012 Bb9-012 Bb9-015 Bb11-012 Bb12-008 Bb12-014
+RRC	pieza	kiTe	200/B	5	8	1	1	Ba1-032 Bb1-008 Bb6-036 Bb7-007 Bb11-023	Ba1-014 Ba4-044 Ba8-011 Bb3-035 Bb5-017 Bb5-021 Bb5-024 Bb6-017
+RRC	pieza	kiTe	2b/B	2	17	1	0	Ba4-002 Ba6-033	Ba1-040 Ba1-043 Ba8-030 Ba10-030 Bb1-025 Bb2-017 Bb3-040 Bb4-010 Bb5-015 Bb6-004 Bb6-027 Bb6-033 Bb7-006 Bb7-019 Bb10-020 Bb11-044 Bb12-010
+RRC	pieza	kiTe	230.4/B	1	1	0	0	Ba3-005	Ba3-007
+RRC	pieza	kiTe	700/B	1	7	0	1	Bb12-019	Ba4-035 Ba6-005 Ba7-026 Ba9-010 Ba10-023 Bb1-001 Bb2-035
+RRC	pieza	kiTe	9/B	2	2	2	0	Ba5-037 Bb4-024	Ba5-010 Bb12-004
+RRC	pieza	kiTe	28/B	1	2	0	0	Ba5-038	Ba5-039 Bb9-021
+RRC	pieza	kiTe	69/B	1	1	0	0	Ba8-037	Bb1-030
+RRC	pieza	kiTe	27/B	2	5	0	0	Bb5-009 Bb6-021	Ba9-030 Bb1-004 Bb5-013 Bb6-025 Bb9-020
+RRC	pieza	kiTe	200/E	1	9	0	2	Er6-014	Er1-011 Er1-020 Er2-009 Er2-022 Er6-003 Er8-004 Er8-016 Er9-004 Ev4-018
+RRC	pieza	kiTe	200.63/E	2	11	0	0	Er1-015 Er1-024	Er2-014 Er2-016 Er2-018 Er2-027 Er2-029 Er2-031 Er2-033 Er3-001 Er3-014 Er3-021 Er3-032
+RRC	pieza	kiTe	22/E	2	14	0	0	Ev1-032 Ev1-025	Er1-032 Er2-041 Er3-033 Er3-034 Er4-006 Er7-002 Er7-003 Er7-005 Er7-006 Ev7-033 Ev8-012 Ev8-011 Ev8-008 Ev8-007
+RRC	pieza	kiTe	44/E	1	1	0	0	Er2-034	Er2-032
+RRC	pieza	kiTe	4/E	1	5	0	1	Ev6-016	Er2-040 Ev2-018 Ev6-018 Ev6-011 Ev6-003
+RRC	pieza	kiTe	1/E	2	27	0	0	Ev6-038 Ev6-037	Er3-017 Er4-029 Er4-038 Er5-002 Er5-012 Er5-019 Er5-029 Er8-003 Er9-034 Ev1-016 Ev1-005 Ev3-024 Ev3-016 Ev3-014 Ev3-003 Ev4-031 Ev4-015 Ev4-011 Ev4-008 Ev4-003 Ev5-006 Ev5-001 Ev6-024 Ev7-044 Ev7-043 Ev7-027 Ev7-019
+RRC	pieza	kiTe	3/E	1	6	0	0	Ev3-017	Er4-010 Ev1-026 Ev3-009 Ev4-028 Ev6-004 Ev7-030
+RRC	pieza	kiTe	27/E	1	1	0	0	Ev6-009	Er4-019
+RRC	pieza	kiTe	522/E	1	6	0	0	Er4-037	Er7-031 Ev2-003 Ev4-035 Ev4-020 Ev6-012 Ev8-019
+RRC	pieza	kiTe	50/E	3	4	0	0	Er7-008 Er7-011 Er7-014	Ev3-039 Ev3-036 Ev8-020 Ev8-016
+RRC	pieza	kiTe	256/E	1	3	0	0	Ev2-022	Ev1-036 Ev2-002 Ev7-029
+RRC	pieza	rima	420/A	1	11	0	0	Ar5-076	Ar1-001 Ar1-080 Ar4-031 Ar4-033 Ar4-071 Ar6-005 Ar6-006 Av1-073 Av3-062 Av3-071 Av6-008
+RRC	pieza	rima	4/A	5	43	0	2	Ar1-034 Ar6-061 Av2-034 Av6-035 Av8-046	Ar1-011 Ar1-013 Ar1-050 Ar1-051 Ar1-052 Ar3-075 Ar4-003 Ar4-048 Ar4-051 Ar4-066 Ar4-075 Ar5-047 Ar5-055 Ar5-058 Ar5-065 Ar6-043 Ar7-020 Ar7-027 Ar7-038 Ar7-050 Ar7-060 Ar7-071 Ar7-075 Ar7-080 Ar7-086 Ar8-024 Av1-010 Av2-007 Av2-031 Av2-052 Av2-069 Av3-003 Av5-012 Av5-036 Av5-038 Av5-040 Av6-086 Av7-018 Av7-020 Av8-043 Av8-065 Av8-067 Av8-077
+RRC	pieza	rima	8/A	1	19	0	0	Ar1-031	Ar1-033 Ar1-060 Ar3-024 Ar3-048 Ar5-043 Ar5-059 Ar5-061 Ar5-066 Ar5-068 Ar5-074 Av4-055 Av4-057 Av5-043 Av5-073 Av5-077 Av8-001 Av8-012 Av8-019 Av8-032
+RRC	pieza	rima	65/A	1	6	0	0	Ar1-049	Ar1-043 Ar1-045 Ar7-084 Av2-055 Av4-045 Av8-024
+RRC	pieza	rima	1/A	5	41	0	1	Ar1-087 Ar4-040 Av1-030 Av5-070 Av8-082	Ar1-044 Ar3-015 Ar4-017 Ar4-034 Ar4-038 Ar4-042 Ar5-004 Ar5-036 Ar6-023 Ar7-076 Ar7-087 Ar8-033 Ar8-043 Ar8-073 Ar8-088 Av1-019 Av1-027 Av1-035 Av1-040 Av1-062 Av1-077 Av2-001 Av2-018 Av2-035 Av2-048 Av2-060 Av4-019 Av4-081 Av5-076 Av6-079 Av6-081 Av6-084 Av7-004 Av7-010 Av7-024 Av7-077 Av8-021 Av8-034 Av8-059 Av8-063 Av8-075
+RRC	pieza	rima	200/A	2	9	0	0	Ar2-066 Ar6-010	Ar1-058 Ar1-063 Ar2-053 Ar2-055 Ar2-061 Ar8-001 Ar8-089 Av6-077 Av8-009
+RRC	pieza	rima	461/A	1	1	0	0	Ar1-077	Ar3-004
+RRC	pieza	rima	2/A	1	27	0	0	Av6-039	Ar1-079 Ar4-069 Ar5-008 Ar6-086 Ar8-084 Av3-053 Av5-007 Av5-037 Av5-039 Av5-041 Av5-048 Av5-050 Av5-052 Av5-055 Av5-058 Av5-067 Av5-068 Av5-081 Av6-002 Av6-040 Av6-070 Av6-073 Av6-075 Av6-089 Av6-091 Av7-027 Av7-062
+RRC	pieza	rima	670.461/A	1	1	0	0	Ar6-028	Ar1-082
+RRC	pieza	rima	290/A	1	8	0	0	Ar2-026	Ar3-068 Ar7-052 Av1-006 Av1-045 Av1-056 Av1-068 Av1-081 Av7-007
+RRC	pieza	rima	280/A	1	11	0	0	Av4-027	Ar2-067 Ar4-013 Ar7-061 Ar8-063 Ar8-066 Ar8-068 Av1-014 Av2-083 Av4-062 Av4-067 Av6-080
+RRC	pieza	rima	200.10/A	1	4	0	0	Ar5-056	Ar2-073 Av1-012 Av5-051 Av7-042
+RRC	pieza	rima	45/A	1	9	1	0	Ar2-074	Ar5-012 Ar6-022 Ar8-023 Av2-013 Av2-067 Av3-051 Av3-054 Av7-031 Av8-064
+RRC	pieza	rima	600.4/A	1	3	0	0	Ar3-008	Ar3-052 Ar4-059 Av5-013
+RRC	pieza	rima	700/A	1	14	0	2	Av2-049	Ar3-014 Ar3-028 Ar4-041 Ar6-077 Av1-038 Av2-032 Av2-068 Av4-077 Av4-079 Av5-045 Av5-060 Av6-005 Av6-010 Av8-056
+RRC	pieza	rima	270/A	1	1	0	0	Ar3-017	Ar6-056
+RRC	pieza	rima	69/A	1	3	0	0	Ar3-076	Ar3-069 Ar6-037 Ar6-039
+RRC	pieza	rima	49.461/A	1	1	0	0	Ar5-078	Av8-016
+RRC	pieza	rima	290.45/A	1	1	0	0	Av7-025	Av6-078
+RRC	pieza	rima	1/C	4	32	1	0	Cr6-003 Cr6-007 Cr6-011 Cr6-018	Cr1-010 Cr1-014 Cr2-003 Cr2-005 Cr3-008 Cr3-027 Cr4-014 Cr5-003 Cr5-014 Cr5-024 Cr13-021 Cr14-011 Cr14-017 Cr14-020 Cr14-023 Cr14-026 Cr14-029 Cv1-001 Cv1-004 Cv1-007 Cv2-013 Cv3-012 Cv3-023 Cv4-004 Cv5-016 Cv8-019 Cv8-024 Cv11-007 Cv11-008 Cv11-018 Cv11-021 Cv13-005
+RRC	pieza	rima	59/C	1	1	0	0	Cv10-009	Cr7-016
+RRC	pieza	rima	290/C	1	1	0	0	Cv7-025	Cv14-012
+RRC	pieza	rima	200.670/C	1	3	0	0	Cv14-006	Cv11-017 Cv11-020 Cv13-025
+RRC	pieza	rima	1/B	3	21	0	0	Bb4-002 Bb4-023 Bb8-022	Ba1-002 Ba1-047 Ba3-036 Ba4-007 Ba4-023 Ba4-036 Ba4-040 Ba5-007 Ba5-040 Ba7-040 Ba8-008 Ba8-010 Ba8-027 Ba9-045 Bb4-006 Bb6-001 Bb6-011 Bb8-025 Bb8-032 Bb9-034 Bb11-015
+RRC	pieza	rima	4/B	12	16	0	1	Ba3-024 Ba6-014 Ba6-045 Ba7-023 Ba8-026 Ba10-032 Bb8-042 Bb9-038 Bb9-040 Bb10-039 Bb10-041 Bb11-006	Ba1-004 Ba1-009 Ba1-017 Ba1-022 Ba1-030 Ba3-028 Ba6-018 Ba7-024 Ba7-025 Ba10-008 Bb4-012 Bb9-012 Bb9-015 Bb11-012 Bb12-008 Bb12-014
+RRC	pieza	rima	200/B	5	8	0	0	Ba1-032 Bb1-008 Bb6-036 Bb7-007 Bb11-023	Ba1-014 Ba4-044 Ba8-011 Bb3-035 Bb5-017 Bb5-021 Bb5-024 Bb6-017
+RRC	pieza	rima	2b/B	2	17	0	0	Ba4-002 Ba6-033	Ba1-040 Ba1-043 Ba8-030 Ba10-030 Bb1-025 Bb2-017 Bb3-040 Bb4-010 Bb5-015 Bb6-004 Bb6-027 Bb6-033 Bb7-006 Bb7-019 Bb10-020 Bb11-044 Bb12-010
+RRC	pieza	rima	230.4/B	1	1	0	0	Ba3-005	Ba3-007
+RRC	pieza	rima	700/B	1	7	1	0	Bb12-019	Ba4-035 Ba6-005 Ba7-026 Ba9-010 Ba10-023 Bb1-001 Bb2-035
+RRC	pieza	rima	9/B	2	2	0	0	Ba5-037 Bb4-024	Ba5-010 Bb12-004
+RRC	pieza	rima	28/B	1	2	1	1	Ba5-038	Ba5-039 Bb9-021
+RRC	pieza	rima	69/B	1	1	1	0	Ba8-037	Bb1-030
+RRC	pieza	rima	27/B	2	5	1	0	Bb5-009 Bb6-021	Ba9-030 Bb1-004 Bb5-013 Bb6-025 Bb9-020
+RRC	pieza	rima	200/E	1	9	0	1	Er6-014	Er1-011 Er1-020 Er2-009 Er2-022 Er6-003 Er8-004 Er8-016 Er9-004 Ev4-018
+RRC	pieza	rima	200.63/E	2	11	0	0	Er1-015 Er1-024	Er2-014 Er2-016 Er2-018 Er2-027 Er2-029 Er2-031 Er2-033 Er3-001 Er3-014 Er3-021 Er3-032
+RRC	pieza	rima	22/E	2	14	0	0	Ev1-032 Ev1-025	Er1-032 Er2-041 Er3-033 Er3-034 Er4-006 Er7-002 Er7-003 Er7-005 Er7-006 Ev7-033 Ev8-012 Ev8-011 Ev8-008 Ev8-007
+RRC	pieza	rima	44/E	1	1	0	0	Er2-034	Er2-032
+RRC	pieza	rima	4/E	1	5	0	0	Ev6-016	Er2-040 Ev2-018 Ev6-018 Ev6-011 Ev6-003
+RRC	pieza	rima	1/E	2	27	1	0	Ev6-038 Ev6-037	Er3-017 Er4-029 Er4-038 Er5-002 Er5-012 Er5-019 Er5-029 Er8-003 Er9-034 Ev1-016 Ev1-005 Ev3-024 Ev3-016 Ev3-014 Ev3-003 Ev4-031 Ev4-015 Ev4-011 Ev4-008 Ev4-003 Ev5-006 Ev5-001 Ev6-024 Ev7-044 Ev7-043 Ev7-027 Ev7-019
+RRC	pieza	rima	3/E	1	6	0	0	Ev3-017	Er4-010 Ev1-026 Ev3-009 Ev4-028 Ev6-004 Ev7-030
+RRC	pieza	rima	27/E	1	1	0	0	Ev6-009	Er4-019
+RRC	pieza	rima	522/E	1	6	0	0	Er4-037	Er7-031 Ev2-003 Ev4-035 Ev4-020 Ev6-012 Ev8-019
+RRC	pieza	rima	50/E	3	4	2	0	Er7-008 Er7-011 Er7-014	Ev3-039 Ev3-036 Ev8-020 Ev8-016
+RRC	pieza	rima	256/E	1	3	0	1	Ev2-022	Ev1-036 Ev2-002 Ev7-029
+RRC	pieza	asir	420/A	1	11	0	1	Ar5-076	Ar1-001 Ar1-080 Ar4-031 Ar4-033 Ar4-071 Ar6-005 Ar6-006 Av1-073 Av3-062 Av3-071 Av6-008
+RRC	pieza	asir	4/A	5	43	0	3	Ar1-034 Ar6-061 Av2-034 Av6-035 Av8-046	Ar1-011 Ar1-013 Ar1-050 Ar1-051 Ar1-052 Ar3-075 Ar4-003 Ar4-048 Ar4-051 Ar4-066 Ar4-075 Ar5-047 Ar5-055 Ar5-058 Ar5-065 Ar6-043 Ar7-020 Ar7-027 Ar7-038 Ar7-050 Ar7-060 Ar7-071 Ar7-075 Ar7-080 Ar7-086 Ar8-024 Av1-010 Av2-007 Av2-031 Av2-052 Av2-069 Av3-003 Av5-012 Av5-036 Av5-038 Av5-040 Av6-086 Av7-018 Av7-020 Av8-043 Av8-065 Av8-067 Av8-077
+RRC	pieza	asir	8/A	1	19	0	0	Ar1-031	Ar1-033 Ar1-060 Ar3-024 Ar3-048 Ar5-043 Ar5-059 Ar5-061 Ar5-066 Ar5-068 Ar5-074 Av4-055 Av4-057 Av5-043 Av5-073 Av5-077 Av8-001 Av8-012 Av8-019 Av8-032
+RRC	pieza	asir	65/A	1	6	0	0	Ar1-049	Ar1-043 Ar1-045 Ar7-084 Av2-055 Av4-045 Av8-024
+RRC	pieza	asir	1/A	5	41	1	0	Ar1-087 Ar4-040 Av1-030 Av5-070 Av8-082	Ar1-044 Ar3-015 Ar4-017 Ar4-034 Ar4-038 Ar4-042 Ar5-004 Ar5-036 Ar6-023 Ar7-076 Ar7-087 Ar8-033 Ar8-043 Ar8-073 Ar8-088 Av1-019 Av1-027 Av1-035 Av1-040 Av1-062 Av1-077 Av2-001 Av2-018 Av2-035 Av2-048 Av2-060 Av4-019 Av4-081 Av5-076 Av6-079 Av6-081 Av6-084 Av7-004 Av7-010 Av7-024 Av7-077 Av8-021 Av8-034 Av8-059 Av8-063 Av8-075
+RRC	pieza	asir	200/A	2	9	0	0	Ar2-066 Ar6-010	Ar1-058 Ar1-063 Ar2-053 Ar2-055 Ar2-061 Ar8-001 Ar8-089 Av6-077 Av8-009
+RRC	pieza	asir	461/A	1	1	0	0	Ar1-077	Ar3-004
+RRC	pieza	asir	2/A	1	27	0	1	Av6-039	Ar1-079 Ar4-069 Ar5-008 Ar6-086 Ar8-084 Av3-053 Av5-007 Av5-037 Av5-039 Av5-041 Av5-048 Av5-050 Av5-052 Av5-055 Av5-058 Av5-067 Av5-068 Av5-081 Av6-002 Av6-040 Av6-070 Av6-073 Av6-075 Av6-089 Av6-091 Av7-027 Av7-062
+RRC	pieza	asir	670.461/A	1	1	0	0	Ar6-028	Ar1-082
+RRC	pieza	asir	290/A	1	8	0	0	Ar2-026	Ar3-068 Ar7-052 Av1-006 Av1-045 Av1-056 Av1-068 Av1-081 Av7-007
+RRC	pieza	asir	280/A	1	11	0	0	Av4-027	Ar2-067 Ar4-013 Ar7-061 Ar8-063 Ar8-066 Ar8-068 Av1-014 Av2-083 Av4-062 Av4-067 Av6-080
+RRC	pieza	asir	200.10/A	1	4	0	1	Ar5-056	Ar2-073 Av1-012 Av5-051 Av7-042
+RRC	pieza	asir	45/A	1	9	0	1	Ar2-074	Ar5-012 Ar6-022 Ar8-023 Av2-013 Av2-067 Av3-051 Av3-054 Av7-031 Av8-064
+RRC	pieza	asir	600.4/A	1	3	0	0	Ar3-008	Ar3-052 Ar4-059 Av5-013
+RRC	pieza	asir	700/A	1	14	0	1	Av2-049	Ar3-014 Ar3-028 Ar4-041 Ar6-077 Av1-038 Av2-032 Av2-068 Av4-077 Av4-079 Av5-045 Av5-060 Av6-005 Av6-010 Av8-056
+RRC	pieza	asir	270/A	1	1	0	0	Ar3-017	Ar6-056
+RRC	pieza	asir	69/A	1	3	0	0	Ar3-076	Ar3-069 Ar6-037 Ar6-039
+RRC	pieza	asir	49.461/A	1	1	0	0	Ar5-078	Av8-016
+RRC	pieza	asir	290.45/A	1	1	0	0	Av7-025	Av6-078
+RRC	pieza	asir	1/C	4	32	0	1	Cr6-003 Cr6-007 Cr6-011 Cr6-018	Cr1-010 Cr1-014 Cr2-003 Cr2-005 Cr3-008 Cr3-027 Cr4-014 Cr5-003 Cr5-014 Cr5-024 Cr13-021 Cr14-011 Cr14-017 Cr14-020 Cr14-023 Cr14-026 Cr14-029 Cv1-001 Cv1-004 Cv1-007 Cv2-013 Cv3-012 Cv3-023 Cv4-004 Cv5-016 Cv8-019 Cv8-024 Cv11-007 Cv11-008 Cv11-018 Cv11-021 Cv13-005
+RRC	pieza	asir	59/C	1	1	0	0	Cv10-009	Cr7-016
+RRC	pieza	asir	290/C	1	1	0	0	Cv7-025	Cv14-012
+RRC	pieza	asir	200.670/C	1	3	0	0	Cv14-006	Cv11-017 Cv11-020 Cv13-025
+RRC	pieza	asir	1/B	3	21	0	0	Bb4-002 Bb4-023 Bb8-022	Ba1-002 Ba1-047 Ba3-036 Ba4-007 Ba4-023 Ba4-036 Ba4-040 Ba5-007 Ba5-040 Ba7-040 Ba8-008 Ba8-010 Ba8-027 Ba9-045 Bb4-006 Bb6-001 Bb6-011 Bb8-025 Bb8-032 Bb9-034 Bb11-015
+RRC	pieza	asir	4/B	12	16	0	0	Ba3-024 Ba6-014 Ba6-045 Ba7-023 Ba8-026 Ba10-032 Bb8-042 Bb9-038 Bb9-040 Bb10-039 Bb10-041 Bb11-006	Ba1-004 Ba1-009 Ba1-017 Ba1-022 Ba1-030 Ba3-028 Ba6-018 Ba7-024 Ba7-025 Ba10-008 Bb4-012 Bb9-012 Bb9-015 Bb11-012 Bb12-008 Bb12-014
+RRC	pieza	asir	200/B	5	8	1	0	Ba1-032 Bb1-008 Bb6-036 Bb7-007 Bb11-023	Ba1-014 Ba4-044 Ba8-011 Bb3-035 Bb5-017 Bb5-021 Bb5-024 Bb6-017
+RRC	pieza	asir	2b/B	2	17	0	0	Ba4-002 Ba6-033	Ba1-040 Ba1-043 Ba8-030 Ba10-030 Bb1-025 Bb2-017 Bb3-040 Bb4-010 Bb5-015 Bb6-004 Bb6-027 Bb6-033 Bb7-006 Bb7-019 Bb10-020 Bb11-044 Bb12-010
+RRC	pieza	asir	230.4/B	1	1	0	0	Ba3-005	Ba3-007
+RRC	pieza	asir	700/B	1	7	0	1	Bb12-019	Ba4-035 Ba6-005 Ba7-026 Ba9-010 Ba10-023 Bb1-001 Bb2-035
+RRC	pieza	asir	9/B	2	2	0	0	Ba5-037 Bb4-024	Ba5-010 Bb12-004
+RRC	pieza	asir	28/B	1	2	0	0	Ba5-038	Ba5-039 Bb9-021
+RRC	pieza	asir	69/B	1	1	0	0	Ba8-037	Bb1-030
+RRC	pieza	asir	27/B	2	5	1	0	Bb5-009 Bb6-021	Ba9-030 Bb1-004 Bb5-013 Bb6-025 Bb9-020
+RRC	pieza	asir	200/E	1	9	0	0	Er6-014	Er1-011 Er1-020 Er2-009 Er2-022 Er6-003 Er8-004 Er8-016 Er9-004 Ev4-018
+RRC	pieza	asir	200.63/E	2	11	0	0	Er1-015 Er1-024	Er2-014 Er2-016 Er2-018 Er2-027 Er2-029 Er2-031 Er2-033 Er3-001 Er3-014 Er3-021 Er3-032
+RRC	pieza	asir	22/E	2	14	0	0	Ev1-032 Ev1-025	Er1-032 Er2-041 Er3-033 Er3-034 Er4-006 Er7-002 Er7-003 Er7-005 Er7-006 Ev7-033 Ev8-012 Ev8-011 Ev8-008 Ev8-007
+RRC	pieza	asir	44/E	1	1	0	1	Er2-034	Er2-032
+RRC	pieza	asir	4/E	1	5	0	0	Ev6-016	Er2-040 Ev2-018 Ev6-018 Ev6-011 Ev6-003
+RRC	pieza	asir	1/E	2	27	0	0	Ev6-038 Ev6-037	Er3-017 Er4-029 Er4-038 Er5-002 Er5-012 Er5-019 Er5-029 Er8-003 Er9-034 Ev1-016 Ev1-005 Ev3-024 Ev3-016 Ev3-014 Ev3-003 Ev4-031 Ev4-015 Ev4-011 Ev4-008 Ev4-003 Ev5-006 Ev5-001 Ev6-024 Ev7-044 Ev7-043 Ev7-027 Ev7-019
+RRC	pieza	asir	3/E	1	6	0	0	Ev3-017	Er4-010 Ev1-026 Ev3-009 Ev4-028 Ev6-004 Ev7-030
+RRC	pieza	asir	27/E	1	1	0	0	Ev6-009	Er4-019
+RRC	pieza	asir	522/E	1	6	0	0	Er4-037	Er7-031 Ev2-003 Ev4-035 Ev4-020 Ev6-012 Ev8-019
+RRC	pieza	asir	50/E	3	4	0	0	Er7-008 Er7-011 Er7-014	Ev3-039 Ev3-036 Ev8-020 Ev8-016
+RRC	pieza	asir	256/E	1	3	0	0	Ev2-022	Ev1-036 Ev2-002 Ev7-029
