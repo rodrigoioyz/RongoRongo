@@ -1,0 +1,19 @@
+c	base	previa	con3	otra	sinDato	soportes
+RRC	200 6	dos	6	0	0	HPQ
+RRC	200 6	una	0	2	0	PR
+RRC	200 6u	dos	2	0	0	HP
+RRCn	200 6	dos	8	0	0	HPQ
+RRCn	200 6	una	0	5	0	HPQR
+T	200 6	dos	1	0	0	H
+T	200 6	incompleto	1	0	0	P
+T	306	dos	2	0	0	H
+T	306	una	1	0	0	S
+T	306	incompleto	1	0	0	S
+D1	200 6	dos	1	0	0	H
+D1	200 6	incompleto	1	0	0	P
+D1	306	dos	2	0	0	H
+D1	306	una	1	0	0	S
+D1	306	incompleto	1	0	0	S
+D2	306	dos	4	0	0	HP
+D2	306	una	2	0	0	S
+D2	200 6	dos	2	0	0	HP
