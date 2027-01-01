@@ -1,0 +1,361 @@
+c	id	ref	extG	raw	sup	centro	W	extW	interior	nW	nG	unica
+T	Aa1	Aa1#39	065	065.074fx	-	44	43	e ia toa tauuru	ehu	3	1	0
+T	Aa1	Aa1#39	065	065.074fx	-	44	44	ehu	e ia toa tauuru	3	2	0
+T	Aa1	Aa1#39	065	065.074fx	-	44	45	e ia toa tauuru	ehu	3	2	0
+T	Aa1	Aa1#41	065	001	L	46	44	ehu	e ia toa tauuru	3	2	0
+T	Aa1	Aa1#41	065	001	L	46	45	e ia toa tauuru	ehu	3	2	0
+T	Aa1	Aa1#41	065	001	L	46	47	e ia toa tauuru	no te uru nuku	3	1	0
+T	Aa1	Aa1#48	004	004	-	54	52	e ia toa tauuru	i te fenua	1	1	1
+T	Aa2	Aa2#35	090j	011	11	36	37	ihe hakaua	ma te henua	1	1	1
+T	Aa2	Aa2#54	200	011	11	56	56	ko te ariki kua noho	i te henua	1	1	1
+T	Aa4	Aa4#32	430	001.006xy	L	36	37	i tona henua	kua moe ia kua huru ia	1	1	1
+T	Aa5	Aa5#11	002d	046	-	12	10	ko te maitaki	ihe aki pu	1	1	1
+T	Aa5	Aa5#32	001	058	-	35	37	i te henua	ka piripiri	1	4	0
+T	Aa5	Aa5#33	058	001	L	36	37	i te henua	ka piripiri	1	4	0
+T	Aa5	Aa5#34	001	058	-	37	37	i te henua	ka piripiri	1	4	0
+T	Aa5	Aa5#35	058	001	L	38	37	i te henua	ka piripiri	1	4	0
+T	Ab5	Ab5#50	002	739b	-	61	63	ko te tagata	mau i tana ika	1	2	0
+T	Ab5	Ab5#52	002	205	-	64	63	ko te tagata	mau i tana ika	1	2	0
+T	Ab6	Ab6#87	741	002	-	111	112	ko te tagata	uhi amu i te matariki	1	2	0
+T	Ab6	Ab6#88	002	741	-	112	112	ko te tagata	uhi amu i te matariki	1	2	0
+T	Ab7	Ab7#17	040	004	-	19	19	ma te hokohuki	rua kokore	1	2	0
+T	Ab7	Ab7#18	004	040	-	20	19	ma te hokohuki	rua kokore	1	2	0
+T	Ab7	Ab7#44	007	208f	-	49	47	ko te rei	kua oho ki te tagata hanau ia	1	1	1
+T	Ca4	Ca4#11	4	760	-	12	13	te hokohuki	te moko	1	1	1
+T	Ca4	Ca4#16	5	48f.1	L	17	-	-	-	0	0	0
+T	Ca4	Ca4#18	5	10f.1	L	19	-	-	-	0	0	0
+T	Ca5	Ca5#4	1	?	-	4	5	te henua	kua hua	1	1	1
+T	Ca9	Ca9#13	630	54	-	13	12	e moa	haati kava	1	1	1
+T	Ca14	Ca14#18	290	1	L	19	18	te henua	te honu paka	1	1	1
+T	Cb3	Cb3#18	1.62f	1.8	L	26	-	-	-	0	0	0
+T	Cb4	Cb4#14	660.5	064h	-	16	17	kua tu	manu rere ki te hau tea	2	2	0
+T	Cb4	Cb4#14	660.5	064h	-	16	18	manu rere ki te hau tea	kua tu	2	2	0
+T	Cb4	Cb4#16	660.5	64h	-	18	17	kua tu	manu rere ki te hau tea	2	2	0
+T	Cb4	Cb4#16	660.5	64h	-	18	18	manu rere ki te hau tea	kua tu	2	2	0
+T	Cb8	Cb8#14	4	2	-	14	15	te inoino	te hokohuki	1	1	1
+T	Cb9	Cb9#15	2	60	-	16	14	te maitaki	ka hua roa	2	1	0
+T	Cb9	Cb9#15	2	60	-	16	17	oho te vae	te inoino	2	2	0
+T	Cb9	Cb9#17	2	060	-	18	17	oho te vae	te inoino	2	2	0
+T	Cb9	Cb9#17	2	060	-	18	19	oho te vae	e inoino	2	1	0
+T	Cb9	Cb9#24	2	5	-	26	26	te inoino	te hau tea	1	1	1
+T	Br3	Br3#36	745	1	L	37	-	-	-	0	0	0
+T	Br6	Br6#26	63	1f	L	32	-	-	-	0	0	0
+T	Bv3	Bv3#13	66	95x	-	15	17	tagata oho	ki te huaga	1	1	1
+T	Bv8	Bv8#15	4.711	260.1	L	21	-	-	-	0	0	0
+T	Er3	Er3#8	63	3	-	9	8	te toki	te kihikihi	1	1	1
+T	Er3	Er3#19	63	1	L	22	22	toki	henua	1	1	1
+T	Er4	Er4#18	739	27	-	24	22	ragi	inoino	1	1	1
+T	Er5	Er5#7	5	204s	-	8	7	te hau tea	koia ra kua hanaga hia	2	1	0
+T	Er5	Er5#7	5	204s	-	8	9	te hau tea	te tagata	2	2	0
+T	Er5	Er5#9	5	205s	-	11	9	te hau tea	te tagata	1	2	0
+T	Er6	Er6#21	450	730	-	27	26	moa	te honu paka	2	2	0
+T	Er6	Er6#21	450	730	-	27	28	moa	kua kau	2	3	0
+T	Er6	Er6#22	730	450	-	28	26	moa	te honu paka	3	2	0
+T	Er6	Er6#22	730	450	-	28	28	moa	kua kau	3	3	0
+T	Er6	Er6#22	730	450	-	28	30	moa	moe te goe	3	3	0
+T	Er6	Er6#23	450	730	-	30	28	moa	kua kau	4	3	0
+T	Er6	Er6#23	450	730	-	30	30	moa	moe te goe	4	3	0
+T	Er6	Er6#23	450	730	-	30	31	moe te goe	moa	4	2	0
+T	Er6	Er6#23	450	730	-	30	32	moa	moe te goe	4	2	0
+T	Er6	Er6#25	450	407	-	32	30	moa	moe te goe	4	3	0
+T	Er6	Er6#25	450	407	-	32	31	moe te goe	moa	4	2	0
+T	Er6	Er6#25	450	407	-	32	32	moa	moe te goe	4	2	0
+T	Er6	Er6#25	450	407	-	32	34	moa	manu rere	4	2	0
+T	Er6	Er6#27	450	608	-	35	34	moa	manu rere	2	2	0
+T	Er6	Er6#27	450	608	-	35	36	moa	kua oro	2	1	0
+T	Er7	Er7#17	670	2	-	19	19	moe	inoino	2	2	0
+T	Er7	Er7#17	670	2	-	19	21	moe	te inoino	2	4	0
+T	Er7	Er7#18	2	670	-	21	19	moe	inoino	2	2	0
+T	Er7	Er7#18	2	670	-	21	21	moe	te inoino	2	4	0
+T	Er7	Er7#19	670	2	-	22	21	moe	te inoino	1	4	0
+T	Er7	Er7#20	2	670	-	23	21	moe	te inoino	1	4	0
+T	Er9	Er9#19	380.739	141	-	21	23	hokohuki	ku hakarava	1	1	1
+T	Ev1	Ev1#5	2	1	L	37	-	-	-	0	0	0
+T	Ev4	Ev4#8	280	1	L	44	44	te henua	te honu	1	1	1
+T	Ev7	Ev7#25	92	5	-	20	20	te henua	te veveke	1	3	0
+T	Ev7	Ev7#24	5	92	-	21	20	te henua	te veveke	1	3	0
+T	Ev7	Ev7#23	92	5	-	22	20	te henua	te veveke	1	3	0
+T	Ev7	Ev7#19	92	1	L	26	27	te takaure	te henua	1	1	1
+T	Ev8	Ev8#40	19	107	-	2	2	mama mamae hia	ka maramarama	1	2	0
+T	Ev8	Ev8#38	19	57	-	4	2	mama mamae hia	ka maramarama	1	2	0
+D1	Aa1	Aa1#39	65	65.74	-	44	43	e ia toa tauuru	ehu	3	1	0
+D1	Aa1	Aa1#39	65	65.74	-	44	44	ehu	e ia toa tauuru	3	2	0
+D1	Aa1	Aa1#39	65	65.74	-	44	45	e ia toa tauuru	ehu	3	2	0
+D1	Aa1	Aa1#41	65	1	L	46	44	ehu	e ia toa tauuru	3	2	0
+D1	Aa1	Aa1#41	65	1	L	46	45	e ia toa tauuru	ehu	3	2	0
+D1	Aa1	Aa1#41	65	1	L	46	47	e ia toa tauuru	no te uru nuku	3	1	0
+D1	Aa1	Aa1#48	4	4	-	54	52	e ia toa tauuru	i te fenua	1	1	1
+D1	Aa2	Aa2#35	90	11	11	36	37	ihe hakaua	ma te henua	1	1	1
+D1	Aa2	Aa2#54	200	11	11	56	56	ko te ariki kua noho	i te henua	1	1	1
+D1	Aa4	Aa4#32	430	1.6	L	36	37	i tona henua	kua moe ia kua huru ia	1	1	1
+D1	Aa5	Aa5#11	2	46	-	12	10	ko te maitaki	ihe aki pu	1	1	1
+D1	Aa5	Aa5#32	1	58	-	35	37	i te henua	ka piripiri	1	4	0
+D1	Aa5	Aa5#33	58	1	L	36	37	i te henua	ka piripiri	1	4	0
+D1	Aa5	Aa5#34	1	58	-	37	37	i te henua	ka piripiri	1	4	0
+D1	Aa5	Aa5#35	58	1	L	38	37	i te henua	ka piripiri	1	4	0
+D1	Ab5	Ab5#50	2	739	-	61	63	ko te tagata	mau i tana ika	1	2	0
+D1	Ab5	Ab5#52	2	205	-	64	63	ko te tagata	mau i tana ika	1	2	0
+D1	Ab6	Ab6#87	741	2	-	111	112	ko te tagata	uhi amu i te matariki	1	2	0
+D1	Ab6	Ab6#88	2	741	-	112	112	ko te tagata	uhi amu i te matariki	1	2	0
+D1	Ab7	Ab7#17	40	4	-	19	19	ma te hokohuki	rua kokore	1	2	0
+D1	Ab7	Ab7#18	4	40	-	20	19	ma te hokohuki	rua kokore	1	2	0
+D1	Ab7	Ab7#44	7	208	-	49	47	ko te rei	kua oho ki te tagata hanau ia	1	1	1
+D1	Ca1	Ca1#16	1	280	-	14	14	te henua	honu	1	1	1
+D1	Ca4	Ca4#11	4	760	-	12	13	te hokohuki	te moko	1	1	1
+D1	Ca4	Ca4#16	5	48.1	L	17	-	-	-	0	0	0
+D1	Ca4	Ca4#18	5	10.1	L	19	-	-	-	0	0	0
+D1	Ca5	Ca5#4	1	0	-	4	5	te henua	kua hua	1	1	1
+D1	Ca6	Ca6#3	5	1.6	L	3	-	-	-	0	0	0
+D1	Ca9	Ca9#13	630	54	-	13	12	e moa	haati kava	1	1	1
+D1	Ca9	Ca9#25	2	69	-	24	24	te inoino	kua iri kua puo	1	1	1
+D1	Ca12	Ca12#17	60	28	-	18	18	oho te vae	kua pure ia	1	1	1
+D1	Ca14	Ca14#18	290	1	L	19	18	te henua	te honu paka	1	1	1
+D1	Cb3	Cb3#18	1.62	1.8	L	26	-	-	-	0	0	0
+D1	Cb4	Cb4#14	660.5	64	-	16	17	kua tu	manu rere ki te hau tea	2	3	0
+D1	Cb4	Cb4#14	660.5	64	-	16	18	manu rere ki te hau tea	kua tu	2	3	0
+D1	Cb4	Cb4#15	64	660.5	-	17	17	kua tu	manu rere ki te hau tea	2	3	0
+D1	Cb4	Cb4#15	64	660.5	-	17	18	manu rere ki te hau tea	kua tu	2	3	0
+D1	Cb4	Cb4#16	660.5	64	-	18	17	kua tu	manu rere ki te hau tea	2	3	0
+D1	Cb4	Cb4#16	660.5	64	-	18	18	manu rere ki te hau tea	kua tu	2	3	0
+D1	Cb7	Cb7#8	4	608	-	9	9	te hokohuki	rere te manu	2	1	0
+D1	Cb7	Cb7#8	4	608	-	9	11	te hokohuki	te moko tu	2	1	0
+D1	Cb8	Cb8#14	4	2	-	14	15	te inoino	te hokohuki	1	2	0
+D1	Cb8	Cb8#15	2	4	-	15	15	te inoino	te hokohuki	1	2	0
+D1	Cb9	Cb9#10	77	0.3	-	11	10	te kava	hakagana ki te maro	1	1	1
+D1	Cb9	Cb9#15	2	60	-	16	14	te maitaki	ka hua roa	2	1	0
+D1	Cb9	Cb9#15	2	60	-	16	17	oho te vae	te inoino	2	4	0
+D1	Cb9	Cb9#16	60	2	-	17	17	oho te vae	te inoino	2	4	0
+D1	Cb9	Cb9#16	60	2	-	17	19	oho te vae	e inoino	2	3	0
+D1	Cb9	Cb9#17	2	60	-	18	17	oho te vae	te inoino	2	4	0
+D1	Cb9	Cb9#17	2	60	-	18	19	oho te vae	e inoino	2	3	0
+D1	Cb9	Cb9#18	60	2	-	19	17	oho te vae	te inoino	2	4	0
+D1	Cb9	Cb9#18	60	2	-	19	19	oho te vae	e inoino	2	3	0
+D1	Cb9	Cb9#24	2	5	-	26	26	te inoino	te hau tea	1	1	1
+D1	Cb10	Cb10#4	2	480	-	5	3	te inoino	hakarava	1	1	1
+D1	Cb11	Cb11#5	2	4	-	5	7	te henua	te inoino	1	1	1
+D1	Br3	Br3#36	745	1	L	37	-	-	-	0	0	0
+D1	Br6	Br6#26	63	1	L	32	-	-	-	0	0	0
+D1	Bv3	Bv3#13	66	95	-	15	17	tagata oho	ki te huaga	1	1	1
+D1	Bv8	Bv8#15	4.711	260.1	L	21	-	-	-	0	0	0
+D1	Er2	Er2#15	203	1	L	17	-	-	-	0	0	0
+D1	Er3	Er3#8	63	3	-	9	8	te toki	te kihikihi	1	1	1
+D1	Er3	Er3#19	63	1	L	22	22	toki	henua	1	1	1
+D1	Er4	Er4#18	739	27	-	24	22	ragi	inoino	1	1	1
+D1	Er5	Er5#7	5	204	-	8	7	te hau tea	koia ra kua hanaga hia	2	1	0
+D1	Er5	Er5#7	5	204	-	8	9	te hau tea	te tagata	2	2	0
+D1	Er5	Er5#9	5	205	-	11	9	te hau tea	te tagata	1	2	0
+D1	Er6	Er6#4	300	739	-	5	7	kiore	kua tuu ko raua	1	1	1
+D1	Er6	Er6#8	430	300.1	L	10	-	-	-	0	0	0
+D1	Er6	Er6#21	450	730	-	27	26	moa	te honu paka	2	2	0
+D1	Er6	Er6#21	450	730	-	27	28	moa	kua kau	2	3	0
+D1	Er6	Er6#22	730	450	-	28	26	moa	te honu paka	3	2	0
+D1	Er6	Er6#22	730	450	-	28	28	moa	kua kau	3	3	0
+D1	Er6	Er6#22	730	450	-	28	30	moa	moe te goe	3	3	0
+D1	Er6	Er6#23	450	730	-	30	28	moa	kua kau	4	3	0
+D1	Er6	Er6#23	450	730	-	30	30	moa	moe te goe	4	3	0
+D1	Er6	Er6#23	450	730	-	30	31	moe te goe	moa	4	2	0
+D1	Er6	Er6#23	450	730	-	30	32	moa	moe te goe	4	2	0
+D1	Er6	Er6#25	450	407	-	32	30	moa	moe te goe	4	3	0
+D1	Er6	Er6#25	450	407	-	32	31	moe te goe	moa	4	2	0
+D1	Er6	Er6#25	450	407	-	32	32	moa	moe te goe	4	2	0
+D1	Er6	Er6#25	450	407	-	32	34	moa	manu rere	4	2	0
+D1	Er6	Er6#27	450	608	-	35	34	moa	manu rere	2	2	0
+D1	Er6	Er6#27	450	608	-	35	36	moa	kua oro	2	1	0
+D1	Er7	Er7#17	670	2	-	19	19	moe	inoino	2	2	0
+D1	Er7	Er7#17	670	2	-	19	21	moe	te inoino	2	4	0
+D1	Er7	Er7#18	2	670	-	21	19	moe	inoino	2	2	0
+D1	Er7	Er7#18	2	670	-	21	21	moe	te inoino	2	4	0
+D1	Er7	Er7#19	670	2	-	22	21	moe	te inoino	1	4	0
+D1	Er7	Er7#20	2	670	-	23	21	moe	te inoino	1	4	0
+D1	Er9	Er9#19	380.739	141	-	21	23	hokohuki	ku hakarava	1	1	1
+D1	Ev1	Ev1#5	2	1	L	37	-	-	-	0	0	0
+D1	Ev4	Ev4#12	1	380.1	L	39	-	-	-	0	0	0
+D1	Ev4	Ev4#8	280	1	L	44	44	te henua	te honu	1	1	1
+D1	Ev5	Ev5#3	205	308.1	L	41	-	-	-	0	0	0
+D1	Ev7	Ev7#25	92	5	-	20	20	te henua	te veveke	1	3	0
+D1	Ev7	Ev7#24	5	92	-	21	20	te henua	te veveke	1	3	0
+D1	Ev7	Ev7#23	92	5	-	22	20	te henua	te veveke	1	3	0
+D1	Ev7	Ev7#19	92	1	L	26	27	te takaure	te henua	1	1	1
+D1	Ev8	Ev8#40	19	107	-	2	2	mama mamae hia	ka maramarama	1	2	0
+D1	Ev8	Ev8#38	19	57	-	4	2	mama mamae hia	ka maramarama	1	2	0
+D2	Aa1	Aa1#41	65	65.74	-	46	44	ehu	e ia toa tauuru	3	1	0
+D2	Aa1	Aa1#41	65	65.74	-	46	45	e ia toa tauuru	ehu	3	1	0
+D2	Aa1	Aa1#41	65	65.74	-	46	47	e ia toa tauuru	no te uru nuku	3	2	0
+D2	Aa1	Aa1#43	65	1	L	48	47	e ia toa tauuru	no te uru nuku	1	2	0
+D2	Aa2	Aa2#35	90	11	11	36	37	ihe hakaua	ma te henua	1	1	1
+D2	Aa2	Aa2#54	200	11	11	56	56	ko te ariki kua noho	i te henua	1	1	1
+D2	Aa4	Aa4#32	430	1.6	L	36	37	i tona henua	kua moe ia kua huru ia	1	1	1
+D2	Aa5	Aa5#11	2	46	-	12	10	ko te maitaki	ihe aki pu	1	1	1
+D2	Aa5	Aa5#32	1.58	1.58	L	36	37	i te henua	ka piripiri	1	1	1
+D2	Ab5	Ab5#49	2	739	-	61	63	ko te tagata	mau i tana ika	1	2	0
+D2	Ab5	Ab5#51	2	205	-	63	63	ko te tagata	mau i tana ika	1	2	0
+D2	Ab6	Ab6#89	741	2	-	111	112	ko te tagata	uhi amu i te matariki	1	2	0
+D2	Ab6	Ab6#90	2	741	-	112	112	ko te tagata	uhi amu i te matariki	1	2	0
+D2	Ab7	Ab7#18	40	4	-	20	19	ma te hokohuki	rua kokore	1	2	0
+D2	Ab7	Ab7#19	4	40	-	21	19	ma te hokohuki	rua kokore	1	2	0
+D2	Ab8	Ab8#66	4	94	-	74	75	ihe ihe tau	ma te tara tua	1	1	1
+D2	Ca1	Ca1#15	1	280	-	15	14	te henua	honu	1	1	1
+D2	Ca4	Ca4#11	4	760	-	12	13	te hokohuki	te moko	1	1	1
+D2	Ca4	Ca4#16	5	48.1	L	17	-	-	-	0	0	0
+D2	Ca4	Ca4#18	5	10.1	L	19	-	-	-	0	0	0
+D2	Ca5	Ca5#4	1	0	-	4	5	te henua	kua hua	1	1	1
+D2	Ca6	Ca6#3	5	1.6	L	3	-	-	-	0	0	0
+D2	Ca9	Ca9#13	630	54	-	13	12	e moa	haati kava	1	1	1
+D2	Ca9	Ca9#25	2	69	-	24	24	te inoino	kua iri kua puo	1	1	1
+D2	Ca12	Ca12#17	60	28	-	18	18	oho te vae	kua pure ia	1	1	1
+D2	Ca14	Ca14#20	290	1	L	20	18	te henua	te honu paka	1	1	1
+D2	Cb3	Cb3#18	1.62	1.8	L	25	-	-	-	0	0	0
+D2	Cb3	Cb3#23	607	1	L	31	32	manu rere i te taketake	te henua	1	1	1
+D2	Cb7	Cb7#8	4	608	-	9	9	te hokohuki	rere te manu	2	2	0
+D2	Cb7	Cb7#8	4	608	-	9	11	te hokohuki	te moko tu	2	2	0
+D2	Cb7	Cb7#10	4	760	-	11	9	te hokohuki	rere te manu	2	2	0
+D2	Cb7	Cb7#10	4	760	-	11	11	te hokohuki	te moko tu	2	2	0
+D2	Cb8	Cb8#14	4	2	-	14	15	te inoino	te hokohuki	1	2	0
+D2	Cb8	Cb8#15	2	4	-	15	15	te inoino	te hokohuki	1	2	0
+D2	Cb9	Cb9#10	77	0.3	-	11	10	te kava	hakagana ki te maro	1	1	1
+D2	Cb9	Cb9#15	2	60	-	16	14	te maitaki	ka hua roa	2	1	0
+D2	Cb9	Cb9#15	2	60	-	16	17	oho te vae	te inoino	2	4	0
+D2	Cb9	Cb9#16	60	2	-	17	17	oho te vae	te inoino	2	4	0
+D2	Cb9	Cb9#16	60	2	-	17	19	oho te vae	e inoino	2	3	0
+D2	Cb9	Cb9#17	2	60	-	18	17	oho te vae	te inoino	2	4	0
+D2	Cb9	Cb9#17	2	60	-	18	19	oho te vae	e inoino	2	3	0
+D2	Cb9	Cb9#18	60	2	-	19	17	oho te vae	te inoino	2	4	0
+D2	Cb9	Cb9#18	60	2	-	19	19	oho te vae	e inoino	2	3	0
+D2	Cb9	Cb9#25	2	5	-	27	26	te inoino	te hau tea	1	1	1
+D2	Cb10	Cb10#4	2	480	-	5	3	te inoino	hakarava	1	1	1
+D2	Cb11	Cb11#5	2	4	-	5	7	te henua	te inoino	1	1	1
+D2	Br3	Ba3#36	745	1	L	38	-	-	-	0	0	0
+D2	Br6	Ba6#25	63	1	L	32	-	-	-	0	0	0
+D2	Bv2	Bb2#15	22	50	-	18	16	hokohuki	ma te henua	1	1	1
+D2	Bv8	Bb8#15	4.711	260.1	L	22	-	-	-	0	0	0
+D2	Bv8	Bb8#30	54	165	-	43	45	kua haaati hia ko te kava	kava vere ki te henua	1	1	1
+D2	Er2	Ea2#15	203	1	L	17	-	-	-	0	0	0
+D2	Er3	Ea3#17	63	1	L	21	22	toki	henua	1	1	1
+D2	Er5	Ea5#7	5	204	-	8	7	te hau tea	koia ra kua hanaga hia	2	1	0
+D2	Er5	Ea5#7	5	204	-	8	9	te hau tea	te tagata	2	2	0
+D2	Er5	Ea5#9	5	205	-	11	9	te hau tea	te tagata	1	2	0
+D2	Er6	Ea6#4	300	739	-	5	7	kiore	kua tuu ko raua	1	1	1
+D2	Er6	Ea6#20	450	770	-	25	26	moa	te honu paka	1	2	0
+D2	Er6	Ea6#22	450	730	-	28	26	moa	te honu paka	3	2	0
+D2	Er6	Ea6#22	450	730	-	28	28	moa	kua kau	3	3	0
+D2	Er6	Ea6#22	450	730	-	28	30	moa	moe te goe	3	3	0
+D2	Er6	Ea6#23	730	450	-	29	28	moa	kua kau	3	3	0
+D2	Er6	Ea6#23	730	450	-	29	30	moa	moe te goe	3	3	0
+D2	Er6	Ea6#23	730	450	-	29	31	moe te goe	moa	3	3	0
+D2	Er6	Ea6#24	450	730	-	30	28	moa	kua kau	4	3	0
+D2	Er6	Ea6#24	450	730	-	30	30	moa	moe te goe	4	3	0
+D2	Er6	Ea6#24	450	730	-	30	31	moe te goe	moa	4	3	0
+D2	Er6	Ea6#24	450	730	-	30	32	moa	moe te goe	4	2	0
+D2	Er6	Ea6#26	450	407	-	33	31	moe te goe	moa	3	3	0
+D2	Er6	Ea6#26	450	407	-	33	32	moa	moe te goe	3	2	0
+D2	Er6	Ea6#26	450	407	-	33	34	moa	manu rere	3	2	0
+D2	Er6	Ea6#28	450	608	-	35	34	moa	manu rere	2	2	0
+D2	Er6	Ea6#28	450	608	-	35	36	moa	kua oro	2	1	0
+D2	Er7	Ea7#16	670	2	-	19	19	moe	inoino	2	2	0
+D2	Er7	Ea7#16	670	2	-	19	21	moe	te inoino	2	4	0
+D2	Er7	Ea7#17	2	670	-	20	19	moe	inoino	2	2	0
+D2	Er7	Ea7#17	2	670	-	20	21	moe	te inoino	2	4	0
+D2	Er7	Ea7#18	670	2	-	22	21	moe	te inoino	1	4	0
+D2	Er7	Ea7#19	2	670	-	23	21	moe	te inoino	1	4	0
+D2	Er9	Ea9#19	380.739	141	-	21	23	hokohuki	ku hakarava	1	1	1
+D2	Ev1	Eb1#5	2	1	L	37	-	-	-	0	0	0
+D2	Ev4	Eb4#12	1	380.1	L	39	-	-	-	0	0	0
+D2	Ev4	Eb4#8	280	1	L	44	44	te henua	te honu	1	1	1
+D2	Ev5	Eb5#3	205	380.1	L	41	-	-	-	0	0	0
+D2	Ev7	Eb7#25	92	5	-	20	20	te henua	te veveke	1	3	0
+D2	Ev7	Eb7#24	5	92	-	21	20	te henua	te veveke	1	3	0
+D2	Ev7	Eb7#23	92	5	-	22	20	te henua	te veveke	1	3	0
+D2	Ev7	Eb7#21	92	9	-	25	27	te takaure	te henua	1	2	0
+D2	Ev7	Eb7#19	92	1	L	27	27	te takaure	te henua	1	2	0
+D2	Ev8	Eb8#39	19	107	-	2	2	mama mamae hia	ka maramarama	1	2	0
+D2	Ev8	Eb8#37	19	57	-	4	2	mama mamae hia	ka maramarama	1	2	0
+RRC	Aa1	Ar1-044	65	1	L	49	47	e ia toa tauuru	no te uru nuku	1	1	1
+RRC	Aa2	Ar2-036	90	1.h	P	37	37	ihe hakaua	ma te henua	1	1	1
+RRC	Aa2	Ar2-054	200	1.h	P	56	56	ko te ariki kua noho	i te henua	1	1	1
+RRC	Aa4	Ar4-032	420	1.6u	L	36	37	i tona henua	kua moe ia kua huru ia	1	1	1
+RRC	Aa5	Ar5-033	1.75	1.75	L	37	37	i te henua	ka piripiri	1	1	1
+RRC	Ab5	Av5-049	2	56	-	61	63	ko te tagata	mau i tana ika	1	2	0
+RRC	Ab5	Av5-051	2	200.10	-	63	63	ko te tagata	mau i tana ika	1	2	0
+RRC	Ab6	Av6-089	381	2	-	111	112	ko te tagata	uhi amu i te matariki	1	2	0
+RRC	Ab6	Av6-090	2	381	-	112	112	ko te tagata	uhi amu i te matariki	1	2	0
+RRC	Ab7	Av7-018	40	4	-	20	19	ma te hokohuki	rua kokore	1	2	0
+RRC	Ab7	Av7-019	4	40	-	21	19	ma te hokohuki	rua kokore	1	2	0
+RRC	Ab8	Av8-066	4	94a	-	74	75	ihe ihe tau	ma te tara tua	1	1	1
+RRC	Ca1	Cr1-015	1	280	-	15	14	te henua	honu	1	1	1
+RRC	Ca2	Cr2-003	226	1	L	3	-	-	-	0	0	0
+RRC	Ca4	Cr4-011	4	760	-	12	13	te hokohuki	te moko	1	1	1
+RRC	Ca4	Cr4-016	5	49.1	L	17	-	-	-	0	0	0
+RRC	Ca4	Cr4-018	5	10f.1	L	19	-	-	-	0	0	0
+RRC	Ca5	Cr5-004	1	700w	-	4	5	te henua	kua hua	1	1	1
+RRC	Ca9	Cr9-013	430	77	-	13	12	e moa	haati kava	1	1	1
+RRC	Ca9	Cr9-025	2	69	-	24	24	te inoino	kua iri kua puo	1	1	1
+RRC	Ca12	Cr12-017	60	28	-	18	18	oho te vae	kua pure ia	1	1	1
+RRC	Ca14	Cr14-002	381.1	381.1	L	2	4	te kihikihi	te hoea	1	1	1
+RRC	Ca14	Cr14-020	280	1	L	19	18	te henua	te honu paka	1	1	1
+RRC	Cb3	Cv3-018	1.8	1.8	L	25	-	-	-	0	0	0
+RRC	Cb3	Cv3-019	1.8	1.8	L	26	-	-	-	0	0	0
+RRC	Cb3	Cv3-023	600.w	1	L	31	32	manu rere i te taketake	te henua	1	1	1
+RRC	Cb4	Cv4-012	660	381.1	L	12	-	-	-	0	0	0
+RRC	Cb7	Cv7-008	4	633	-	9	9	te hokohuki	rere te manu	2	2	0
+RRC	Cb7	Cv7-008	4	633	-	9	11	te hokohuki	te moko tu	2	2	0
+RRC	Cb7	Cv7-010	4	760	-	11	9	te hokohuki	rere te manu	2	2	0
+RRC	Cb7	Cv7-010	4	760	-	11	11	te hokohuki	te moko tu	2	2	0
+RRC	Cb8	Cv8-014	4	2	-	14	15	te inoino	te hokohuki	1	2	0
+RRC	Cb8	Cv8-015	2	4	-	15	15	te inoino	te hokohuki	1	2	0
+RRC	Cb8	Cv8-019	95	1	L	19	-	-	-	0	0	0
+RRC	Cb9	Cv9-010	77	83.3	-	11	10	te kava	hakagana ki te maro	1	1	1
+RRC	Cb9	Cv9-016	60	2	-	17	17	oho te vae	te inoino	2	3	0
+RRC	Cb9	Cv9-016	60	2	-	17	19	oho te vae	e inoino	2	3	0
+RRC	Cb9	Cv9-017	2	60	-	18	17	oho te vae	te inoino	2	3	0
+RRC	Cb9	Cv9-017	2	60	-	18	19	oho te vae	e inoino	2	3	0
+RRC	Cb9	Cv9-018	60	2	-	19	17	oho te vae	te inoino	2	3	0
+RRC	Cb9	Cv9-018	60	2	-	19	19	oho te vae	e inoino	2	3	0
+RRC	Cb9	Cv9-025	2	5	-	27	26	te inoino	te hau tea	1	1	1
+RRC	Cb10	Cv10-003	381.670	2	-	4	3	te inoino	hakarava	1	2	0
+RRC	Cb10	Cv10-004	2	381.670	-	5	3	te inoino	hakarava	1	2	0
+RRC	Cb11	Cv11-005	2	4	-	5	7	te henua	te inoino	1	1	1
+RRC	Br3	Ba3-030	381	1.hug	L	32	-	-	-	0	0	0
+RRC	Br3	Ba3-036	381.10	1	L	38	-	-	-	0	0	0
+RRC	Br5	Ba5-004	200.63	770.1	L	3	-	-	-	0	0	0
+RRC	Br6	Ba6-020	63	1.hug	L	25	-	-	-	0	0	0
+RRC	Br6	Ba6-025	63	1.f	L	32	-	-	-	0	0	0
+RRC	Bv2	Bb2-015	22	50a	-	18	16	hokohuki	ma te henua	1	1	1
+RRC	Bv8	Bb8-015	4.711	260.1	L	22	-	-	-	0	0	0
+RRC	Bv8	Bb8-030	77	1.770	L	43	45	kua haaati hia ko te kava	kava vere ki te henua	1	1	1
+RRC	Er2	Er2-015	200.63	1v	L	17	-	-	-	0	0	0
+RRC	Er3	Er3-017	63	1	L	21	22	toki	henua	1	1	1
+RRC	Er5	Er5-007	5	226	-	8	7	te hau tea	koia ra kua hanaga hia	2	1	0
+RRC	Er5	Er5-007	5	226	-	8	9	te hau tea	te tagata	2	2	0
+RRC	Er5	Er5-009	5	200.10	-	11	9	te hau tea	te tagata	1	2	0
+RRC	Er6	Er6-020	450	770	-	25	26	moa	te honu paka	1	2	0
+RRC	Er6	Er6-022	450	730	-	28	26	moa	te honu paka	3	2	0
+RRC	Er6	Er6-022	450	730	-	28	28	moa	kua kau	3	3	0
+RRC	Er6	Er6-022	450	730	-	28	30	moa	moe te goe	3	3	0
+RRC	Er6	Er6-023	730	450	-	29	28	moa	kua kau	3	3	0
+RRC	Er6	Er6-023	730	450	-	29	30	moa	moe te goe	3	3	0
+RRC	Er6	Er6-023	730	450	-	29	31	moe te goe	moa	3	3	0
+RRC	Er6	Er6-024	450	730	-	30	28	moa	kua kau	4	3	0
+RRC	Er6	Er6-024	450	730	-	30	30	moa	moe te goe	4	3	0
+RRC	Er6	Er6-024	450	730	-	30	31	moe te goe	moa	4	3	0
+RRC	Er6	Er6-024	450	730	-	30	32	moa	moe te goe	4	2	0
+RRC	Er6	Er6-026	450	amputate.633	-	33	31	moe te goe	moa	3	3	0
+RRC	Er6	Er6-026	450	amputate.633	-	33	32	moa	moe te goe	3	2	0
+RRC	Er6	Er6-026	450	amputate.633	-	33	34	moa	manu rere	3	2	0
+RRC	Er6	Er6-028	450	633	-	35	34	moa	manu rere	2	2	0
+RRC	Er6	Er6-028	450	633	-	35	36	moa	kua oro	2	1	0
+RRC	Er7	Er7-016	670	2	-	19	19	moe	inoino	2	2	0
+RRC	Er7	Er7-016	670	2	-	19	21	moe	te inoino	2	3	0
+RRC	Er7	Er7-017	2	670	-	20	19	moe	inoino	2	2	0
+RRC	Er7	Er7-017	2	670	-	20	21	moe	te inoino	2	3	0
+RRC	Er7	Er7-018	670	2	-	22	21	moe	te inoino	1	3	0
+RRC	Er9	Er9-019	381.739	141	-	21	23	hokohuki	ku hakarava	1	1	1
+RRC	Ev4	Ev4-023	600.w	999	-	27	29	henua	te ariki	1	1	1
+RRC	Ev4	Ev4-008	280	1	L	45	44	te henua	te honu	1	1	1
+RRC	Ev5	Ev5-003	200.10	381.1	L	41	-	-	-	0	0	0
+RRC	Ev6	Ev6-034	600.65	1.w2	L	6	-	-	-	0	0	0
+RRC	Ev7	Ev7-025	92	5	-	20	20	te henua	te veveke	1	3	0
+RRC	Ev7	Ev7-024	5	92	-	21	20	te henua	te veveke	1	3	0
+RRC	Ev7	Ev7-023	92	5	-	22	20	te henua	te veveke	1	3	0
+RRC	Ev7	Ev7-021	92	9	-	25	27	te takaure	te henua	1	2	0
+RRC	Ev7	Ev7-019	92	1	L	27	27	te takaure	te henua	1	2	0
+RRC	Ev8	Ev8-004	4a.6	1.h	P	39	-	-	-	0	0	0
