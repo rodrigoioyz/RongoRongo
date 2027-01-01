@@ -1,0 +1,21 @@
+c	id	ref	raw	base	manos	envuelve	centro	dist	voz	oho
+T	Aa7	Aa7#80	006.001f.006	1	2	1	96	1	ko te henua	97
+T	Ab8	Ab8#29	006.773b.006y	773	2	1	34	26	te hetu	-
+T	Bv8	Bv8#21	6.1.6	1	2	1	30	5	ku hou ua	-
+D1	Aa7	Aa7#80	6.1.6	1	2	1	96	1	ko te henua	97
+D1	Ab8	Ab8#29	6.773.6	773	2	1	34	26	te hetu	-
+D1	Bv8	Bv8#21	6.1.6	1	2	1	30	5	ku hou ua	-
+D2	Aa7	Aa7#78	6.1.6	1	2	1	97	0	kua oho te rima	97
+D2	Ab8	Ab8#29	6.773.6	773	2	1	32	28	ko te manu	-
+D2	Bv8	Bb8#21	6.1.6	1	2	1	30	5	ku hou ua	-
+RRC	Aa3	Ar3-021	6.200.6	200	2	1	22	11	ko te tagata hakahora	-
+RRC	Aa3	Ar3-026	6.200.6	200	2	1	27	6	tau i te rei	-
+RRC	Aa6	Ar6-030	6.730.6	730	2	1	31	1	ki te ika hikuti erua	30
+RRC	Aa7	Ar7-078	6.1.f.6	1	2	1	97	0	kua oho te rima	97
+RRC	Aa8	Ar8-039	6.730.6	730	2	1	47	5	kua moe ki te ravarava	-
+RRC	Ab2	Av2-086	6.200.6	200	2	1	91	81	ki te tagata i mairi a ruga	-
+RRC	Ab8	Av8-029	6.710.6	710	2	1	32	28	ko te manu	-
+RRC	Bv7	Bb7-005	6.6.shells.76.u	76	2	0	7	0	mai tae oho atu ki te rima	7
+RRC	Bv8	Bb8-021	6.1.6.f	1	2	1	30	5	ku hou ua	-
+RRC	Ev2	Ev2-008	6.290.6	290	2	1	34	5	e ariki	-
+RRC	Ev3	Ev3-008	40.6.200.6	40.200	2	0	40	5	tarai hia te vae o te vaka	-
