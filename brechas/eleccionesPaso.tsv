@@ -1,0 +1,1561 @@
+c	id	ref	raw	centro	h	p	incluirRere	r	asignacion	W
+T	Aa2	Aa2#66	306	68	P	B	0	2	-	-
+T	Aa2	Aa2#70	306.003a	72	P	B	0	2	-	-
+T	Aa2	Aa2#66	306	68	P	B	0	1	-	-
+T	Aa2	Aa2#70	306.003a	72	P	B	0	1	-	-
+T	Aa2	Aa2#66	306	68	P	B	0	0	-	-
+T	Aa2	Aa2#70	306.003a	72	P	B	0	0	-	-
+T	Aa2	Aa2#66	306	68	P	B	1	2	-	-
+T	Aa2	Aa2#70	306.003a	72	P	B	1	2	-	-
+T	Aa2	Aa2#66	306	68	P	B	1	1	-	-
+T	Aa2	Aa2#70	306.003a	72	P	B	1	1	-	-
+T	Aa2	Aa2#66	306	68	P	B	1	0	-	-
+T	Aa2	Aa2#70	306.003a	72	P	B	1	0	-	-
+T	Aa3	Aa3#40	206a	44	F	B	0	2	M	42=kua oho ia tona hanau
+T	Aa3	Aa3#40	206a	44	F	B	0	1	-	-
+T	Aa3	Aa3#40	206a	44	F	B	0	0	-	-
+T	Aa3	Aa3#40	206a	44	F	B	1	2	M	42=kua oho ia tona hanau
+T	Aa3	Aa3#40	206a	44	F	B	1	1	-	-
+T	Aa3	Aa3#40	206a	44	F	B	1	0	-	-
+T	Aa5	Aa5#5	306s.108	5	P	B	0	2	-	-
+T	Aa5	Aa5#54	306s.003a	59	P	B	0	2	-	-
+T	Aa5	Aa5#58	306.010	63	P	B	0	2	-	-
+T	Aa5	Aa5#5	306s.108	5	P	B	0	1	-	-
+T	Aa5	Aa5#54	306s.003a	59	P	B	0	1	-	-
+T	Aa5	Aa5#58	306.010	63	P	B	0	1	-	-
+T	Aa5	Aa5#5	306s.108	5	P	B	0	0	-	-
+T	Aa5	Aa5#54	306s.003a	59	P	B	0	0	-	-
+T	Aa5	Aa5#58	306.010	63	P	B	0	0	-	-
+T	Aa5	Aa5#5	306s.108	5	P	B	1	2	-	-
+T	Aa5	Aa5#54	306s.003a	59	P	B	1	2	-	-
+T	Aa5	Aa5#58	306.010	63	P	B	1	2	-	-
+T	Aa5	Aa5#5	306s.108	5	P	B	1	1	-	-
+T	Aa5	Aa5#54	306s.003a	59	P	B	1	1	-	-
+T	Aa5	Aa5#58	306.010	63	P	B	1	1	-	-
+T	Aa5	Aa5#5	306s.108	5	P	B	1	0	-	-
+T	Aa5	Aa5#54	306s.003a	59	P	B	1	0	-	-
+T	Aa5	Aa5#58	306.010	63	P	B	1	0	-	-
+T	Aa6	Aa6#10	306	10	P	B	0	2	-	-
+T	Aa6	Aa6#12	306.074f	12	P	B	0	2	-	-
+T	Aa6	Aa6#45	326	46	P	E	0	2	-	-
+T	Aa6	Aa6#47	226	48	F	E	0	2	R	49=kia ia etahi noho mata
+T	Aa6	Aa6#10	306	10	P	B	0	1	-	-
+T	Aa6	Aa6#12	306.074f	12	P	B	0	1	-	-
+T	Aa6	Aa6#45	326	46	P	E	0	1	-	-
+T	Aa6	Aa6#47	226	48	F	E	0	1	R	49=kia ia etahi noho mata
+T	Aa6	Aa6#10	306	10	P	B	0	0	-	-
+T	Aa6	Aa6#12	306.074f	12	P	B	0	0	-	-
+T	Aa6	Aa6#45	326	46	P	E	0	0	-	-
+T	Aa6	Aa6#47	226	48	F	E	0	0	-	-
+T	Aa6	Aa6#10	306	10	P	B	1	2	M	8=kua rere te moa erua
+T	Aa6	Aa6#12	306.074f	12	P	B	1	2	-	-
+T	Aa6	Aa6#45	326	46	P	E	1	2	-	-
+T	Aa6	Aa6#47	226	48	F	E	1	2	R	49=kia ia etahi noho mata
+T	Aa6	Aa6#10	306	10	P	B	1	1	-	-
+T	Aa6	Aa6#12	306.074f	12	P	B	1	1	-	-
+T	Aa6	Aa6#45	326	46	P	E	1	1	-	-
+T	Aa6	Aa6#47	226	48	F	E	1	1	R	49=kia ia etahi noho mata
+T	Aa6	Aa6#10	306	10	P	B	1	0	-	-
+T	Aa6	Aa6#12	306.074f	12	P	B	1	0	-	-
+T	Aa6	Aa6#45	326	46	P	E	1	0	-	-
+T	Aa6	Aa6#47	226	48	F	E	1	0	-	-
+T	Ab1	Ab1#41	306.711	42	P	B	0	2	-	-
+T	Ab1	Ab1#67	306.711	68	P	B	0	2	-	-
+T	Ab1	Ab1#77	306	78	P	B	0	2	-	-
+T	Ab1	Ab1#41	306.711	42	P	B	0	1	-	-
+T	Ab1	Ab1#67	306.711	68	P	B	0	1	-	-
+T	Ab1	Ab1#77	306	78	P	B	0	1	-	-
+T	Ab1	Ab1#41	306.711	42	P	B	0	0	-	-
+T	Ab1	Ab1#67	306.711	68	P	B	0	0	-	-
+T	Ab1	Ab1#77	306	78	P	B	0	0	-	-
+T	Ab1	Ab1#41	306.711	42	P	B	1	2	-	-
+T	Ab1	Ab1#67	306.711	68	P	B	1	2	-	-
+T	Ab1	Ab1#77	306	78	P	B	1	2	-	-
+T	Ab1	Ab1#41	306.711	42	P	B	1	1	-	-
+T	Ab1	Ab1#67	306.711	68	P	B	1	1	-	-
+T	Ab1	Ab1#77	306	78	P	B	1	1	-	-
+T	Ab1	Ab1#41	306.711	42	P	B	1	0	-	-
+T	Ab1	Ab1#67	306.711	68	P	B	1	0	-	-
+T	Ab1	Ab1#77	306	78	P	B	1	0	-	-
+T	Ab2	Ab2#42	306.003a	44	P	B	0	2	-	-
+T	Ab2	Ab2#77	306	80	P	B	0	2	-	-
+T	Ab2	Ab2#42	306.003a	44	P	B	0	1	-	-
+T	Ab2	Ab2#77	306	80	P	B	0	1	-	-
+T	Ab2	Ab2#42	306.003a	44	P	B	0	0	-	-
+T	Ab2	Ab2#77	306	80	P	B	0	0	-	-
+T	Ab2	Ab2#42	306.003a	44	P	B	1	2	-	-
+T	Ab2	Ab2#77	306	80	P	B	1	2	-	-
+T	Ab2	Ab2#42	306.003a	44	P	B	1	1	-	-
+T	Ab2	Ab2#77	306	80	P	B	1	1	-	-
+T	Ab2	Ab2#42	306.003a	44	P	B	1	0	-	-
+T	Ab2	Ab2#77	306	80	P	B	1	0	-	-
+T	Ab3	Ab3#42	300.021h.306.021t	55	P	B	0	2	-	-
+T	Ab3	Ab3#58	206s	76	F	B	0	2	-	-
+T	Ab3	Ab3#42	300.021h.306.021t	55	P	B	0	1	-	-
+T	Ab3	Ab3#58	206s	76	F	B	0	1	-	-
+T	Ab3	Ab3#42	300.021h.306.021t	55	P	B	0	0	-	-
+T	Ab3	Ab3#58	206s	76	F	B	0	0	-	-
+T	Ab3	Ab3#42	300.021h.306.021t	55	P	B	1	2	-	-
+T	Ab3	Ab3#58	206s	76	F	B	1	2	-	-
+T	Ab3	Ab3#42	300.021h.306.021t	55	P	B	1	1	-	-
+T	Ab3	Ab3#58	206s	76	F	B	1	1	-	-
+T	Ab3	Ab3#42	300.021h.306.021t	55	P	B	1	0	-	-
+T	Ab3	Ab3#58	206s	76	F	B	1	0	-	-
+T	Ab4	Ab4#64	326.003a	78	P	E	0	2	-	-
+T	Ab4	Ab4#73	326.003a	89	P	E	0	2	M	88=tagata oho
+T	Ab4	Ab4#81	306	99	P	B	0	2	-	-
+T	Ab4	Ab4#64	326.003a	78	P	E	0	1	-	-
+T	Ab4	Ab4#73	326.003a	89	P	E	0	1	M	88=tagata oho
+T	Ab4	Ab4#81	306	99	P	B	0	1	-	-
+T	Ab4	Ab4#64	326.003a	78	P	E	0	0	-	-
+T	Ab4	Ab4#73	326.003a	89	P	E	0	0	-	-
+T	Ab4	Ab4#81	306	99	P	B	0	0	-	-
+T	Ab4	Ab4#64	326.003a	78	P	E	1	2	-	-
+T	Ab4	Ab4#73	326.003a	89	P	E	1	2	M	88=tagata oho
+T	Ab4	Ab4#81	306	99	P	B	1	2	-	-
+T	Ab4	Ab4#64	326.003a	78	P	E	1	1	-	-
+T	Ab4	Ab4#73	326.003a	89	P	E	1	1	M	88=tagata oho
+T	Ab4	Ab4#81	306	99	P	B	1	1	-	-
+T	Ab4	Ab4#64	326.003a	78	P	E	1	0	-	-
+T	Ab4	Ab4#73	326.003a	89	P	E	1	0	-	-
+T	Ab4	Ab4#81	306	99	P	B	1	0	-	-
+T	Ab5	Ab5#45	306s	55	P	B	0	2	R	53=noho huki
+T	Ab5	Ab5#76	326	93	P	E	0	2	-	-
+T	Ab5	Ab5#45	306s	55	P	B	0	1	-	-
+T	Ab5	Ab5#76	326	93	P	E	0	1	-	-
+T	Ab5	Ab5#45	306s	55	P	B	0	0	-	-
+T	Ab5	Ab5#76	326	93	P	E	0	0	-	-
+T	Ab5	Ab5#45	306s	55	P	B	1	2	R	53=noho huki
+T	Ab5	Ab5#76	326	93	P	E	1	2	-	-
+T	Ab5	Ab5#45	306s	55	P	B	1	1	-	-
+T	Ab5	Ab5#76	326	93	P	E	1	1	-	-
+T	Ab5	Ab5#45	306s	55	P	B	1	0	-	-
+T	Ab5	Ab5#76	326	93	P	E	1	0	-	-
+T	Ab6	Ab6#28	306s	36	P	B	0	2	-	-
+T	Ab6	Ab6#28	306s	36	P	B	0	1	-	-
+T	Ab6	Ab6#28	306s	36	P	B	0	0	-	-
+T	Ab6	Ab6#28	306s	36	P	B	1	2	-	-
+T	Ab6	Ab6#28	306s	36	P	B	1	1	-	-
+T	Ab6	Ab6#28	306s	36	P	B	1	0	-	-
+T	Ca1	Ca1#18	226.74f	16	F	E	0	2	-	-
+T	Ca1	Ca1#18	226.74f	16	F	E	0	1	-	-
+T	Ca1	Ca1#18	226.74f	16	F	E	0	0	-	-
+T	Ca1	Ca1#18	226.74f	16	F	E	1	2	-	-
+T	Ca1	Ca1#18	226.74f	16	F	E	1	1	-	-
+T	Ca1	Ca1#18	226.74f	16	F	E	1	0	-	-
+T	Ca12	Ca12#11	326	11	P	E	0	2	M	11=kua oho ra
+T	Ca12	Ca12#11	326	11	P	E	0	1	M	11=kua oho ra
+T	Ca12	Ca12#11	326	11	P	E	0	0	M	11=kua oho ra
+T	Ca12	Ca12#11	326	11	P	E	1	2	M	11=kua oho ra
+T	Ca12	Ca12#11	326	11	P	E	1	1	M	11=kua oho ra
+T	Ca12	Ca12#11	326	11	P	E	1	0	M	11=kua oho ra
+T	Ca13	Ca13#4	306.3	5	P	B	0	2	M	5=koia ra kua oho
+T	Ca13	Ca13#5	226.3	6	F	E	0	2	-	-
+T	Ca13	Ca13#6	206s	7	F	B	0	2	R	7=kua moe koia i toona tahoga kua pu
+T	Ca13	Ca13#4	306.3	5	P	B	0	1	M	5=koia ra kua oho
+T	Ca13	Ca13#5	226.3	6	F	E	0	1	-	-
+T	Ca13	Ca13#6	206s	7	F	B	0	1	R	7=kua moe koia i toona tahoga kua pu
+T	Ca13	Ca13#4	306.3	5	P	B	0	0	M	5=koia ra kua oho
+T	Ca13	Ca13#5	226.3	6	F	E	0	0	-	-
+T	Ca13	Ca13#6	206s	7	F	B	0	0	R	7=kua moe koia i toona tahoga kua pu
+T	Ca13	Ca13#4	306.3	5	P	B	1	2	M	5=koia ra kua oho
+T	Ca13	Ca13#5	226.3	6	F	E	1	2	M	6=manu rere
+T	Ca13	Ca13#6	206s	7	F	B	1	2	R	7=kua moe koia i toona tahoga kua pu
+T	Ca13	Ca13#4	306.3	5	P	B	1	1	M	5=koia ra kua oho
+T	Ca13	Ca13#5	226.3	6	F	E	1	1	M	6=manu rere
+T	Ca13	Ca13#6	206s	7	F	B	1	1	R	7=kua moe koia i toona tahoga kua pu
+T	Ca13	Ca13#4	306.3	5	P	B	1	0	M	5=koia ra kua oho
+T	Ca13	Ca13#5	226.3	6	F	E	1	0	M	6=manu rere
+T	Ca13	Ca13#6	206s	7	F	B	1	0	R	7=kua moe koia i toona tahoga kua pu
+T	Cb14	Cb14#14	206.711.711	15	F	B	0	2	-	-
+T	Cb14	Cb14#14	206.711.711	15	F	B	0	1	-	-
+T	Cb14	Cb14#14	206.711.711	15	F	B	0	0	-	-
+T	Cb14	Cb14#14	206.711.711	15	F	B	1	2	-	-
+T	Cb14	Cb14#14	206.711.711	15	F	B	1	1	-	-
+T	Cb14	Cb14#14	206.711.711	15	F	B	1	0	-	-
+T	Br1	Br1#36	306	31	P	B	0	2	-	-
+T	Br1	Br1#36	306	31	P	B	0	1	-	-
+T	Br1	Br1#36	306	31	P	B	0	0	-	-
+T	Br1	Br1#36	306	31	P	B	1	2	-	-
+T	Br1	Br1#36	306	31	P	B	1	1	-	-
+T	Br1	Br1#36	306	31	P	B	1	0	-	-
+T	Bv1	Bv1#8	306	9	P	B	0	2	-	-
+T	Bv1	Bv1#8	306	9	P	B	0	1	-	-
+T	Bv1	Bv1#8	306	9	P	B	0	0	-	-
+T	Bv1	Bv1#8	306	9	P	B	1	2	M	9=manu ka rere ia
+T	Bv1	Bv1#8	306	9	P	B	1	1	M	9=manu ka rere ia
+T	Bv1	Bv1#8	306	9	P	B	1	0	M	9=manu ka rere ia
+T	Bv2	Bv2#21	6.74f.326.77	26	P	E	0	2	-	-
+T	Bv2	Bv2#41	326.76	51	P	E	0	2	-	-
+T	Bv2	Bv2#21	6.74f.326.77	26	P	E	0	1	-	-
+T	Bv2	Bv2#41	326.76	51	P	E	0	1	-	-
+T	Bv2	Bv2#21	6.74f.326.77	26	P	E	0	0	-	-
+T	Bv2	Bv2#41	326.76	51	P	E	0	0	-	-
+T	Bv2	Bv2#21	6.74f.326.77	26	P	E	1	2	-	-
+T	Bv2	Bv2#41	326.76	51	P	E	1	2	M	51=kua rere te tagata
+T	Bv2	Bv2#21	6.74f.326.77	26	P	E	1	1	-	-
+T	Bv2	Bv2#41	326.76	51	P	E	1	1	M	51=kua rere te tagata
+T	Bv2	Bv2#21	6.74f.326.77	26	P	E	1	0	-	-
+T	Bv2	Bv2#41	326.76	51	P	E	1	0	M	51=kua rere te tagata
+T	Bv3	Bv3#4	206.74f	5	F	B	0	2	-	-
+T	Bv3	Bv3#4	206.74f	5	F	B	0	1	-	-
+T	Bv3	Bv3#4	206.74f	5	F	B	0	0	-	-
+T	Bv3	Bv3#4	206.74f	5	F	B	1	2	-	-
+T	Bv3	Bv3#4	206.74f	5	F	B	1	1	-	-
+T	Bv3	Bv3#4	206.74f	5	F	B	1	0	-	-
+T	Bv4	Bv4#23	306s.3	29	P	B	0	2	-	-
+T	Bv4	Bv4#23	306s.3	29	P	B	0	1	-	-
+T	Bv4	Bv4#23	306s.3	29	P	B	0	0	-	-
+T	Bv4	Bv4#23	306s.3	29	P	B	1	2	-	-
+T	Bv4	Bv4#23	306s.3	29	P	B	1	1	-	-
+T	Bv4	Bv4#23	306s.3	29	P	B	1	0	-	-
+T	Bv6	Bv6#36	206	42	F	B	0	2	M	43=kua oho te tagata
+T	Bv6	Bv6#37	326	43	P	E	0	2	M	44=kua oho ki mua kia ia
+T	Bv6	Bv6#38	326	44	P	E	0	2	M	45=kai tae e oho
+T	Bv6	Bv6#36	206	42	F	B	0	1	M	43=kua oho te tagata
+T	Bv6	Bv6#37	326	43	P	E	0	1	M	44=kua oho ki mua kia ia
+T	Bv6	Bv6#38	326	44	P	E	0	1	M	45=kai tae e oho
+T	Bv6	Bv6#36	206	42	F	B	0	0	-	-
+T	Bv6	Bv6#37	326	43	P	E	0	0	M	43=kua oho te tagata
+T	Bv6	Bv6#38	326	44	P	E	0	0	M	44=kua oho ki mua kia ia
+T	Bv6	Bv6#36	206	42	F	B	1	2	M	40=kua rere te manu
+T	Bv6	Bv6#37	326	43	P	E	1	2	M	43=kua oho te tagata
+T	Bv6	Bv6#38	326	44	P	E	1	2	M	44=kua oho ki mua kia ia
+T	Bv6	Bv6#36	206	42	F	B	1	1	M	43=kua oho te tagata
+T	Bv6	Bv6#37	326	43	P	E	1	1	M	44=kua oho ki mua kia ia
+T	Bv6	Bv6#38	326	44	P	E	1	1	M	45=kai tae e oho
+T	Bv6	Bv6#36	206	42	F	B	1	0	-	-
+T	Bv6	Bv6#37	326	43	P	E	1	0	M	43=kua oho te tagata
+T	Bv6	Bv6#38	326	44	P	E	1	0	M	44=kua oho ki mua kia ia
+T	Bv7	Bv7#7	306	9	P	B	0	2	M	7=mai tae oho atu ki te rima
+T	Bv7	Bv7#8	326	11	P	E	0	2	-	-
+T	Bv7	Bv7#9	326	12	P	E	0	2	R	12=kua moe atu te manu
+T	Bv7	Bv7#7	306	9	P	B	0	1	-	-
+T	Bv7	Bv7#8	326	11	P	E	0	1	-	-
+T	Bv7	Bv7#9	326	12	P	E	0	1	R	12=kua moe atu te manu
+T	Bv7	Bv7#7	306	9	P	B	0	0	-	-
+T	Bv7	Bv7#8	326	11	P	E	0	0	-	-
+T	Bv7	Bv7#9	326	12	P	E	0	0	R	12=kua moe atu te manu
+T	Bv7	Bv7#7	306	9	P	B	1	2	M	7=mai tae oho atu ki te rima
+T	Bv7	Bv7#8	326	11	P	E	1	2	-	-
+T	Bv7	Bv7#9	326	12	P	E	1	2	R	12=kua moe atu te manu
+T	Bv7	Bv7#7	306	9	P	B	1	1	-	-
+T	Bv7	Bv7#8	326	11	P	E	1	1	-	-
+T	Bv7	Bv7#9	326	12	P	E	1	1	R	12=kua moe atu te manu
+T	Bv7	Bv7#7	306	9	P	B	1	0	-	-
+T	Bv7	Bv7#8	326	11	P	E	1	0	-	-
+T	Bv7	Bv7#9	326	12	P	E	1	0	R	12=kua moe atu te manu
+T	Bv9	Bv9#50	306s	59	P	B	0	2	-	-
+T	Bv9	Bv9#50	306s	59	P	B	0	1	-	-
+T	Bv9	Bv9#50	306s	59	P	B	0	0	-	-
+T	Bv9	Bv9#50	306s	59	P	B	1	2	-	-
+T	Bv9	Bv9#50	306s	59	P	B	1	1	-	-
+T	Bv9	Bv9#50	306s	59	P	B	1	0	-	-
+T	Bv10	Bv10#21	306s	22	P	B	0	2	M	24=koia kua oho
+T	Bv10	Bv10#21	306s	22	P	B	0	1	-	-
+T	Bv10	Bv10#21	306s	22	P	B	0	0	-	-
+T	Bv10	Bv10#21	306s	22	P	B	1	2	M	24=koia kua oho
+T	Bv10	Bv10#21	306s	22	P	B	1	1	-	-
+T	Bv10	Bv10#21	306s	22	P	B	1	0	-	-
+T	Bv11	Bv11#26	326	32	P	E	0	2	-	-
+T	Bv11	Bv11#27	326	33	P	E	0	2	M	33=kua oho ia i te henua
+T	Bv11	Bv11#26	326	32	P	E	0	1	-	-
+T	Bv11	Bv11#27	326	33	P	E	0	1	M	33=kua oho ia i te henua
+T	Bv11	Bv11#26	326	32	P	E	0	0	-	-
+T	Bv11	Bv11#27	326	33	P	E	0	0	M	33=kua oho ia i te henua
+T	Bv11	Bv11#26	326	32	P	E	1	2	-	-
+T	Bv11	Bv11#27	326	33	P	E	1	2	M	33=kua oho ia i te henua
+T	Bv11	Bv11#26	326	32	P	E	1	1	-	-
+T	Bv11	Bv11#27	326	33	P	E	1	1	M	33=kua oho ia i te henua
+T	Bv11	Bv11#26	326	32	P	E	1	0	-	-
+T	Bv11	Bv11#27	326	33	P	E	1	0	M	33=kua oho ia i te henua
+T	Er1	Er1#16	206.63	18	F	B	0	2	R	17=kua moe ki te ravarava
+T	Er1	Er1#16	206.63	18	F	B	0	1	R	17=kua moe ki te ravarava
+T	Er1	Er1#16	206.63	18	F	B	0	0	-	-
+T	Er1	Er1#16	206.63	18	F	B	1	2	M	18=kua rere te toki
+T	Er1	Er1#16	206.63	18	F	B	1	1	M	18=kua rere te toki
+T	Er1	Er1#16	206.63	18	F	B	1	0	M	18=kua rere te toki
+T	Er5	Er5#28	206s	34	F	B	0	2	-	-
+T	Er5	Er5#28	206s	34	F	B	0	1	-	-
+T	Er5	Er5#28	206s	34	F	B	0	0	-	-
+T	Er5	Er5#28	206s	34	F	B	1	2	-	-
+T	Er5	Er5#28	206s	34	F	B	1	1	-	-
+T	Er5	Er5#28	206s	34	F	B	1	0	-	-
+T	Er6	Er6#14	206	18	F	B	0	2	-	-
+T	Er6	Er6#14	206	18	F	B	0	1	-	-
+T	Er6	Er6#14	206	18	F	B	0	0	-	-
+T	Er6	Er6#14	206	18	F	B	1	2	-	-
+T	Er6	Er6#14	206	18	F	B	1	1	-	-
+T	Er6	Er6#14	206	18	F	B	1	0	-	-
+T	Er8	Er8#13	206s	17	F	B	0	2	-	-
+T	Er8	Er8#14	206s	19	F	B	0	2	-	-
+T	Er8	Er8#25	226	33	F	E	0	2	-	-
+T	Er8	Er8#13	206s	17	F	B	0	1	-	-
+T	Er8	Er8#14	206s	19	F	B	0	1	-	-
+T	Er8	Er8#25	226	33	F	E	0	1	-	-
+T	Er8	Er8#13	206s	17	F	B	0	0	-	-
+T	Er8	Er8#14	206s	19	F	B	0	0	-	-
+T	Er8	Er8#25	226	33	F	E	0	0	-	-
+T	Er8	Er8#13	206s	17	F	B	1	2	-	-
+T	Er8	Er8#14	206s	19	F	B	1	2	-	-
+T	Er8	Er8#25	226	33	F	E	1	2	-	-
+T	Er8	Er8#13	206s	17	F	B	1	1	-	-
+T	Er8	Er8#14	206s	19	F	B	1	1	-	-
+T	Er8	Er8#25	226	33	F	E	1	1	-	-
+T	Er8	Er8#13	206s	17	F	B	1	0	-	-
+T	Er8	Er8#14	206s	19	F	B	1	0	-	-
+T	Er8	Er8#25	226	33	F	E	1	0	-	-
+T	Ev1	Ev1#11	306.3	31	P	B	0	2	-	-
+T	Ev1	Ev1#8	306.3	34	P	B	0	2	-	-
+T	Ev1	Ev1#11	306.3	31	P	B	0	1	-	-
+T	Ev1	Ev1#8	306.3	34	P	B	0	1	-	-
+T	Ev1	Ev1#11	306.3	31	P	B	0	0	-	-
+T	Ev1	Ev1#8	306.3	34	P	B	0	0	-	-
+T	Ev1	Ev1#11	306.3	31	P	B	1	2	-	-
+T	Ev1	Ev1#8	306.3	34	P	B	1	2	-	-
+T	Ev1	Ev1#11	306.3	31	P	B	1	1	-	-
+T	Ev1	Ev1#8	306.3	34	P	B	1	1	-	-
+T	Ev1	Ev1#11	306.3	31	P	B	1	0	-	-
+T	Ev1	Ev1#8	306.3	34	P	B	1	0	-	-
+T	Ev3	Ev3#5	326	44	P	E	0	2	M	45=oho mai kia ia
+T	Ev3	Ev3#5	326	44	P	E	0	1	M	45=oho mai kia ia
+T	Ev3	Ev3#5	326	44	P	E	0	0	-	-
+T	Ev3	Ev3#5	326	44	P	E	1	2	M	45=oho mai kia ia
+T	Ev3	Ev3#5	326	44	P	E	1	1	M	45=oho mai kia ia
+T	Ev3	Ev3#5	326	44	P	E	1	0	-	-
+T	Ev5	Ev5#36	206s	2	F	B	0	2	-	-
+T	Ev5	Ev5#36	206s	2	F	B	0	1	-	-
+T	Ev5	Ev5#36	206s	2	F	B	0	0	-	-
+T	Ev5	Ev5#36	206s	2	F	B	1	2	-	-
+T	Ev5	Ev5#36	206s	2	F	B	1	1	-	-
+T	Ev5	Ev5#36	206s	2	F	B	1	0	-	-
+T	Ev8	Ev8#36	326	6	P	E	0	2	-	-
+T	Ev8	Ev8#36	326	6	P	E	0	1	-	-
+T	Ev8	Ev8#36	326	6	P	E	0	0	-	-
+T	Ev8	Ev8#36	326	6	P	E	1	2	-	-
+T	Ev8	Ev8#36	326	6	P	E	1	1	-	-
+T	Ev8	Ev8#36	326	6	P	E	1	0	-	-
+D1	Aa2	Aa2#66	306	68	P	B	0	2	-	-
+D1	Aa2	Aa2#70	306.3	72	P	B	0	2	-	-
+D1	Aa2	Aa2#66	306	68	P	B	0	1	-	-
+D1	Aa2	Aa2#70	306.3	72	P	B	0	1	-	-
+D1	Aa2	Aa2#66	306	68	P	B	0	0	-	-
+D1	Aa2	Aa2#70	306.3	72	P	B	0	0	-	-
+D1	Aa2	Aa2#66	306	68	P	B	1	2	-	-
+D1	Aa2	Aa2#70	306.3	72	P	B	1	2	-	-
+D1	Aa2	Aa2#66	306	68	P	B	1	1	-	-
+D1	Aa2	Aa2#70	306.3	72	P	B	1	1	-	-
+D1	Aa2	Aa2#66	306	68	P	B	1	0	-	-
+D1	Aa2	Aa2#70	306.3	72	P	B	1	0	-	-
+D1	Aa3	Aa3#40	206	44	F	B	0	2	M	42=kua oho ia tona hanau
+D1	Aa3	Aa3#40	206	44	F	B	0	1	-	-
+D1	Aa3	Aa3#40	206	44	F	B	0	0	-	-
+D1	Aa3	Aa3#40	206	44	F	B	1	2	M	42=kua oho ia tona hanau
+D1	Aa3	Aa3#40	206	44	F	B	1	1	-	-
+D1	Aa3	Aa3#40	206	44	F	B	1	0	-	-
+D1	Aa5	Aa5#5	306.108	5	P	B	0	2	-	-
+D1	Aa5	Aa5#54	306.3	59	P	B	0	2	-	-
+D1	Aa5	Aa5#58	306.10	63	P	B	0	2	-	-
+D1	Aa5	Aa5#5	306.108	5	P	B	0	1	-	-
+D1	Aa5	Aa5#54	306.3	59	P	B	0	1	-	-
+D1	Aa5	Aa5#58	306.10	63	P	B	0	1	-	-
+D1	Aa5	Aa5#5	306.108	5	P	B	0	0	-	-
+D1	Aa5	Aa5#54	306.3	59	P	B	0	0	-	-
+D1	Aa5	Aa5#58	306.10	63	P	B	0	0	-	-
+D1	Aa5	Aa5#5	306.108	5	P	B	1	2	-	-
+D1	Aa5	Aa5#54	306.3	59	P	B	1	2	-	-
+D1	Aa5	Aa5#58	306.10	63	P	B	1	2	-	-
+D1	Aa5	Aa5#5	306.108	5	P	B	1	1	-	-
+D1	Aa5	Aa5#54	306.3	59	P	B	1	1	-	-
+D1	Aa5	Aa5#58	306.10	63	P	B	1	1	-	-
+D1	Aa5	Aa5#5	306.108	5	P	B	1	0	-	-
+D1	Aa5	Aa5#54	306.3	59	P	B	1	0	-	-
+D1	Aa5	Aa5#58	306.10	63	P	B	1	0	-	-
+D1	Aa6	Aa6#10	306	10	P	B	0	2	-	-
+D1	Aa6	Aa6#12	306.74	12	P	B	0	2	-	-
+D1	Aa6	Aa6#45	326	46	P	E	0	2	-	-
+D1	Aa6	Aa6#47	226	48	F	E	0	2	R	49=kia ia etahi noho mata
+D1	Aa6	Aa6#10	306	10	P	B	0	1	-	-
+D1	Aa6	Aa6#12	306.74	12	P	B	0	1	-	-
+D1	Aa6	Aa6#45	326	46	P	E	0	1	-	-
+D1	Aa6	Aa6#47	226	48	F	E	0	1	R	49=kia ia etahi noho mata
+D1	Aa6	Aa6#10	306	10	P	B	0	0	-	-
+D1	Aa6	Aa6#12	306.74	12	P	B	0	0	-	-
+D1	Aa6	Aa6#45	326	46	P	E	0	0	-	-
+D1	Aa6	Aa6#47	226	48	F	E	0	0	-	-
+D1	Aa6	Aa6#10	306	10	P	B	1	2	M	8=kua rere te moa erua
+D1	Aa6	Aa6#12	306.74	12	P	B	1	2	-	-
+D1	Aa6	Aa6#45	326	46	P	E	1	2	-	-
+D1	Aa6	Aa6#47	226	48	F	E	1	2	R	49=kia ia etahi noho mata
+D1	Aa6	Aa6#10	306	10	P	B	1	1	-	-
+D1	Aa6	Aa6#12	306.74	12	P	B	1	1	-	-
+D1	Aa6	Aa6#45	326	46	P	E	1	1	-	-
+D1	Aa6	Aa6#47	226	48	F	E	1	1	R	49=kia ia etahi noho mata
+D1	Aa6	Aa6#10	306	10	P	B	1	0	-	-
+D1	Aa6	Aa6#12	306.74	12	P	B	1	0	-	-
+D1	Aa6	Aa6#45	326	46	P	E	1	0	-	-
+D1	Aa6	Aa6#47	226	48	F	E	1	0	-	-
+D1	Ab1	Ab1#41	306.711	42	P	B	0	2	-	-
+D1	Ab1	Ab1#67	306.711	68	P	B	0	2	-	-
+D1	Ab1	Ab1#77	306	78	P	B	0	2	-	-
+D1	Ab1	Ab1#41	306.711	42	P	B	0	1	-	-
+D1	Ab1	Ab1#67	306.711	68	P	B	0	1	-	-
+D1	Ab1	Ab1#77	306	78	P	B	0	1	-	-
+D1	Ab1	Ab1#41	306.711	42	P	B	0	0	-	-
+D1	Ab1	Ab1#67	306.711	68	P	B	0	0	-	-
+D1	Ab1	Ab1#77	306	78	P	B	0	0	-	-
+D1	Ab1	Ab1#41	306.711	42	P	B	1	2	-	-
+D1	Ab1	Ab1#67	306.711	68	P	B	1	2	-	-
+D1	Ab1	Ab1#77	306	78	P	B	1	2	-	-
+D1	Ab1	Ab1#41	306.711	42	P	B	1	1	-	-
+D1	Ab1	Ab1#67	306.711	68	P	B	1	1	-	-
+D1	Ab1	Ab1#77	306	78	P	B	1	1	-	-
+D1	Ab1	Ab1#41	306.711	42	P	B	1	0	-	-
+D1	Ab1	Ab1#67	306.711	68	P	B	1	0	-	-
+D1	Ab1	Ab1#77	306	78	P	B	1	0	-	-
+D1	Ab2	Ab2#42	306.3	44	P	B	0	2	-	-
+D1	Ab2	Ab2#77	306	80	P	B	0	2	-	-
+D1	Ab2	Ab2#42	306.3	44	P	B	0	1	-	-
+D1	Ab2	Ab2#77	306	80	P	B	0	1	-	-
+D1	Ab2	Ab2#42	306.3	44	P	B	0	0	-	-
+D1	Ab2	Ab2#77	306	80	P	B	0	0	-	-
+D1	Ab2	Ab2#42	306.3	44	P	B	1	2	-	-
+D1	Ab2	Ab2#77	306	80	P	B	1	2	-	-
+D1	Ab2	Ab2#42	306.3	44	P	B	1	1	-	-
+D1	Ab2	Ab2#77	306	80	P	B	1	1	-	-
+D1	Ab2	Ab2#42	306.3	44	P	B	1	0	-	-
+D1	Ab2	Ab2#77	306	80	P	B	1	0	-	-
+D1	Ab3	Ab3#42	300.21.306.21	55	P	B	0	2	-	-
+D1	Ab3	Ab3#58	206	76	F	B	0	2	-	-
+D1	Ab3	Ab3#42	300.21.306.21	55	P	B	0	1	-	-
+D1	Ab3	Ab3#58	206	76	F	B	0	1	-	-
+D1	Ab3	Ab3#42	300.21.306.21	55	P	B	0	0	-	-
+D1	Ab3	Ab3#58	206	76	F	B	0	0	-	-
+D1	Ab3	Ab3#42	300.21.306.21	55	P	B	1	2	-	-
+D1	Ab3	Ab3#58	206	76	F	B	1	2	-	-
+D1	Ab3	Ab3#42	300.21.306.21	55	P	B	1	1	-	-
+D1	Ab3	Ab3#58	206	76	F	B	1	1	-	-
+D1	Ab3	Ab3#42	300.21.306.21	55	P	B	1	0	-	-
+D1	Ab3	Ab3#58	206	76	F	B	1	0	-	-
+D1	Ab4	Ab4#64	326.3	78	P	E	0	2	-	-
+D1	Ab4	Ab4#73	326.3	89	P	E	0	2	M	88=tagata oho
+D1	Ab4	Ab4#81	306	99	P	B	0	2	-	-
+D1	Ab4	Ab4#64	326.3	78	P	E	0	1	-	-
+D1	Ab4	Ab4#73	326.3	89	P	E	0	1	M	88=tagata oho
+D1	Ab4	Ab4#81	306	99	P	B	0	1	-	-
+D1	Ab4	Ab4#64	326.3	78	P	E	0	0	-	-
+D1	Ab4	Ab4#73	326.3	89	P	E	0	0	-	-
+D1	Ab4	Ab4#81	306	99	P	B	0	0	-	-
+D1	Ab4	Ab4#64	326.3	78	P	E	1	2	-	-
+D1	Ab4	Ab4#73	326.3	89	P	E	1	2	M	88=tagata oho
+D1	Ab4	Ab4#81	306	99	P	B	1	2	-	-
+D1	Ab4	Ab4#64	326.3	78	P	E	1	1	-	-
+D1	Ab4	Ab4#73	326.3	89	P	E	1	1	M	88=tagata oho
+D1	Ab4	Ab4#81	306	99	P	B	1	1	-	-
+D1	Ab4	Ab4#64	326.3	78	P	E	1	0	-	-
+D1	Ab4	Ab4#73	326.3	89	P	E	1	0	-	-
+D1	Ab4	Ab4#81	306	99	P	B	1	0	-	-
+D1	Ab5	Ab5#45	306	55	P	B	0	2	R	53=noho huki
+D1	Ab5	Ab5#76	326	93	P	E	0	2	-	-
+D1	Ab5	Ab5#45	306	55	P	B	0	1	-	-
+D1	Ab5	Ab5#76	326	93	P	E	0	1	-	-
+D1	Ab5	Ab5#45	306	55	P	B	0	0	-	-
+D1	Ab5	Ab5#76	326	93	P	E	0	0	-	-
+D1	Ab5	Ab5#45	306	55	P	B	1	2	R	53=noho huki
+D1	Ab5	Ab5#76	326	93	P	E	1	2	-	-
+D1	Ab5	Ab5#45	306	55	P	B	1	1	-	-
+D1	Ab5	Ab5#76	326	93	P	E	1	1	-	-
+D1	Ab5	Ab5#45	306	55	P	B	1	0	-	-
+D1	Ab5	Ab5#76	326	93	P	E	1	0	-	-
+D1	Ab6	Ab6#28	306	36	P	B	0	2	-	-
+D1	Ab6	Ab6#28	306	36	P	B	0	1	-	-
+D1	Ab6	Ab6#28	306	36	P	B	0	0	-	-
+D1	Ab6	Ab6#28	306	36	P	B	1	2	-	-
+D1	Ab6	Ab6#28	306	36	P	B	1	1	-	-
+D1	Ab6	Ab6#28	306	36	P	B	1	0	-	-
+D1	Ca1	Ca1#18	226.74	16	F	E	0	2	-	-
+D1	Ca1	Ca1#18	226.74	16	F	E	0	1	-	-
+D1	Ca1	Ca1#18	226.74	16	F	E	0	0	-	-
+D1	Ca1	Ca1#18	226.74	16	F	E	1	2	-	-
+D1	Ca1	Ca1#18	226.74	16	F	E	1	1	-	-
+D1	Ca1	Ca1#18	226.74	16	F	E	1	0	-	-
+D1	Ca12	Ca12#11	326	11	P	E	0	2	M	11=kua oho ra
+D1	Ca12	Ca12#11	326	11	P	E	0	1	M	11=kua oho ra
+D1	Ca12	Ca12#11	326	11	P	E	0	0	M	11=kua oho ra
+D1	Ca12	Ca12#11	326	11	P	E	1	2	M	11=kua oho ra
+D1	Ca12	Ca12#11	326	11	P	E	1	1	M	11=kua oho ra
+D1	Ca12	Ca12#11	326	11	P	E	1	0	M	11=kua oho ra
+D1	Ca13	Ca13#4	306.3	5	P	B	0	2	M	5=koia ra kua oho
+D1	Ca13	Ca13#5	226.3	6	F	E	0	2	-	-
+D1	Ca13	Ca13#6	206	7	F	B	0	2	R	7=kua moe koia i toona tahoga kua pu
+D1	Ca13	Ca13#4	306.3	5	P	B	0	1	M	5=koia ra kua oho
+D1	Ca13	Ca13#5	226.3	6	F	E	0	1	-	-
+D1	Ca13	Ca13#6	206	7	F	B	0	1	R	7=kua moe koia i toona tahoga kua pu
+D1	Ca13	Ca13#4	306.3	5	P	B	0	0	M	5=koia ra kua oho
+D1	Ca13	Ca13#5	226.3	6	F	E	0	0	-	-
+D1	Ca13	Ca13#6	206	7	F	B	0	0	R	7=kua moe koia i toona tahoga kua pu
+D1	Ca13	Ca13#4	306.3	5	P	B	1	2	M	5=koia ra kua oho
+D1	Ca13	Ca13#5	226.3	6	F	E	1	2	M	6=manu rere
+D1	Ca13	Ca13#6	206	7	F	B	1	2	R	7=kua moe koia i toona tahoga kua pu
+D1	Ca13	Ca13#4	306.3	5	P	B	1	1	M	5=koia ra kua oho
+D1	Ca13	Ca13#5	226.3	6	F	E	1	1	M	6=manu rere
+D1	Ca13	Ca13#6	206	7	F	B	1	1	R	7=kua moe koia i toona tahoga kua pu
+D1	Ca13	Ca13#4	306.3	5	P	B	1	0	M	5=koia ra kua oho
+D1	Ca13	Ca13#5	226.3	6	F	E	1	0	M	6=manu rere
+D1	Ca13	Ca13#6	206	7	F	B	1	0	R	7=kua moe koia i toona tahoga kua pu
+D1	Cb14	Cb14#14	206.711.711	15	F	B	0	2	-	-
+D1	Cb14	Cb14#14	206.711.711	15	F	B	0	1	-	-
+D1	Cb14	Cb14#14	206.711.711	15	F	B	0	0	-	-
+D1	Cb14	Cb14#14	206.711.711	15	F	B	1	2	-	-
+D1	Cb14	Cb14#14	206.711.711	15	F	B	1	1	-	-
+D1	Cb14	Cb14#14	206.711.711	15	F	B	1	0	-	-
+D1	Br1	Br1#36	306	31	P	B	0	2	-	-
+D1	Br1	Br1#36	306	31	P	B	0	1	-	-
+D1	Br1	Br1#36	306	31	P	B	0	0	-	-
+D1	Br1	Br1#36	306	31	P	B	1	2	-	-
+D1	Br1	Br1#36	306	31	P	B	1	1	-	-
+D1	Br1	Br1#36	306	31	P	B	1	0	-	-
+D1	Bv1	Bv1#8	306	9	P	B	0	2	-	-
+D1	Bv1	Bv1#8	306	9	P	B	0	1	-	-
+D1	Bv1	Bv1#8	306	9	P	B	0	0	-	-
+D1	Bv1	Bv1#8	306	9	P	B	1	2	M	9=manu ka rere ia
+D1	Bv1	Bv1#8	306	9	P	B	1	1	M	9=manu ka rere ia
+D1	Bv1	Bv1#8	306	9	P	B	1	0	M	9=manu ka rere ia
+D1	Bv2	Bv2#21	6.74.326.77	26	P	E	0	2	-	-
+D1	Bv2	Bv2#41	326.76	51	P	E	0	2	-	-
+D1	Bv2	Bv2#21	6.74.326.77	26	P	E	0	1	-	-
+D1	Bv2	Bv2#41	326.76	51	P	E	0	1	-	-
+D1	Bv2	Bv2#21	6.74.326.77	26	P	E	0	0	-	-
+D1	Bv2	Bv2#41	326.76	51	P	E	0	0	-	-
+D1	Bv2	Bv2#21	6.74.326.77	26	P	E	1	2	-	-
+D1	Bv2	Bv2#41	326.76	51	P	E	1	2	M	51=kua rere te tagata
+D1	Bv2	Bv2#21	6.74.326.77	26	P	E	1	1	-	-
+D1	Bv2	Bv2#41	326.76	51	P	E	1	1	M	51=kua rere te tagata
+D1	Bv2	Bv2#21	6.74.326.77	26	P	E	1	0	-	-
+D1	Bv2	Bv2#41	326.76	51	P	E	1	0	M	51=kua rere te tagata
+D1	Bv3	Bv3#4	206.74	5	F	B	0	2	-	-
+D1	Bv3	Bv3#4	206.74	5	F	B	0	1	-	-
+D1	Bv3	Bv3#4	206.74	5	F	B	0	0	-	-
+D1	Bv3	Bv3#4	206.74	5	F	B	1	2	-	-
+D1	Bv3	Bv3#4	206.74	5	F	B	1	1	-	-
+D1	Bv3	Bv3#4	206.74	5	F	B	1	0	-	-
+D1	Bv4	Bv4#23	306.3	29	P	B	0	2	-	-
+D1	Bv4	Bv4#23	306.3	29	P	B	0	1	-	-
+D1	Bv4	Bv4#23	306.3	29	P	B	0	0	-	-
+D1	Bv4	Bv4#23	306.3	29	P	B	1	2	-	-
+D1	Bv4	Bv4#23	306.3	29	P	B	1	1	-	-
+D1	Bv4	Bv4#23	306.3	29	P	B	1	0	-	-
+D1	Bv6	Bv6#36	206	42	F	B	0	2	M	43=kua oho te tagata
+D1	Bv6	Bv6#37	326	43	P	E	0	2	M	44=kua oho ki mua kia ia
+D1	Bv6	Bv6#38	326	44	P	E	0	2	M	45=kai tae e oho
+D1	Bv6	Bv6#36	206	42	F	B	0	1	M	43=kua oho te tagata
+D1	Bv6	Bv6#37	326	43	P	E	0	1	M	44=kua oho ki mua kia ia
+D1	Bv6	Bv6#38	326	44	P	E	0	1	M	45=kai tae e oho
+D1	Bv6	Bv6#36	206	42	F	B	0	0	-	-
+D1	Bv6	Bv6#37	326	43	P	E	0	0	M	43=kua oho te tagata
+D1	Bv6	Bv6#38	326	44	P	E	0	0	M	44=kua oho ki mua kia ia
+D1	Bv6	Bv6#36	206	42	F	B	1	2	M	40=kua rere te manu
+D1	Bv6	Bv6#37	326	43	P	E	1	2	M	43=kua oho te tagata
+D1	Bv6	Bv6#38	326	44	P	E	1	2	M	44=kua oho ki mua kia ia
+D1	Bv6	Bv6#36	206	42	F	B	1	1	M	43=kua oho te tagata
+D1	Bv6	Bv6#37	326	43	P	E	1	1	M	44=kua oho ki mua kia ia
+D1	Bv6	Bv6#38	326	44	P	E	1	1	M	45=kai tae e oho
+D1	Bv6	Bv6#36	206	42	F	B	1	0	-	-
+D1	Bv6	Bv6#37	326	43	P	E	1	0	M	43=kua oho te tagata
+D1	Bv6	Bv6#38	326	44	P	E	1	0	M	44=kua oho ki mua kia ia
+D1	Bv7	Bv7#7	306	9	P	B	0	2	M	7=mai tae oho atu ki te rima
+D1	Bv7	Bv7#8	326	11	P	E	0	2	-	-
+D1	Bv7	Bv7#9	326	12	P	E	0	2	R	12=kua moe atu te manu
+D1	Bv7	Bv7#7	306	9	P	B	0	1	-	-
+D1	Bv7	Bv7#8	326	11	P	E	0	1	-	-
+D1	Bv7	Bv7#9	326	12	P	E	0	1	R	12=kua moe atu te manu
+D1	Bv7	Bv7#7	306	9	P	B	0	0	-	-
+D1	Bv7	Bv7#8	326	11	P	E	0	0	-	-
+D1	Bv7	Bv7#9	326	12	P	E	0	0	R	12=kua moe atu te manu
+D1	Bv7	Bv7#7	306	9	P	B	1	2	M	7=mai tae oho atu ki te rima
+D1	Bv7	Bv7#8	326	11	P	E	1	2	-	-
+D1	Bv7	Bv7#9	326	12	P	E	1	2	R	12=kua moe atu te manu
+D1	Bv7	Bv7#7	306	9	P	B	1	1	-	-
+D1	Bv7	Bv7#8	326	11	P	E	1	1	-	-
+D1	Bv7	Bv7#9	326	12	P	E	1	1	R	12=kua moe atu te manu
+D1	Bv7	Bv7#7	306	9	P	B	1	0	-	-
+D1	Bv7	Bv7#8	326	11	P	E	1	0	-	-
+D1	Bv7	Bv7#9	326	12	P	E	1	0	R	12=kua moe atu te manu
+D1	Bv9	Bv9#50	306	59	P	B	0	2	-	-
+D1	Bv9	Bv9#50	306	59	P	B	0	1	-	-
+D1	Bv9	Bv9#50	306	59	P	B	0	0	-	-
+D1	Bv9	Bv9#50	306	59	P	B	1	2	-	-
+D1	Bv9	Bv9#50	306	59	P	B	1	1	-	-
+D1	Bv9	Bv9#50	306	59	P	B	1	0	-	-
+D1	Bv10	Bv10#21	306	22	P	B	0	2	M	24=koia kua oho
+D1	Bv10	Bv10#21	306	22	P	B	0	1	-	-
+D1	Bv10	Bv10#21	306	22	P	B	0	0	-	-
+D1	Bv10	Bv10#21	306	22	P	B	1	2	M	24=koia kua oho
+D1	Bv10	Bv10#21	306	22	P	B	1	1	-	-
+D1	Bv10	Bv10#21	306	22	P	B	1	0	-	-
+D1	Bv11	Bv11#26	326	32	P	E	0	2	-	-
+D1	Bv11	Bv11#27	326	33	P	E	0	2	M	33=kua oho ia i te henua
+D1	Bv11	Bv11#26	326	32	P	E	0	1	-	-
+D1	Bv11	Bv11#27	326	33	P	E	0	1	M	33=kua oho ia i te henua
+D1	Bv11	Bv11#26	326	32	P	E	0	0	-	-
+D1	Bv11	Bv11#27	326	33	P	E	0	0	M	33=kua oho ia i te henua
+D1	Bv11	Bv11#26	326	32	P	E	1	2	-	-
+D1	Bv11	Bv11#27	326	33	P	E	1	2	M	33=kua oho ia i te henua
+D1	Bv11	Bv11#26	326	32	P	E	1	1	-	-
+D1	Bv11	Bv11#27	326	33	P	E	1	1	M	33=kua oho ia i te henua
+D1	Bv11	Bv11#26	326	32	P	E	1	0	-	-
+D1	Bv11	Bv11#27	326	33	P	E	1	0	M	33=kua oho ia i te henua
+D1	Er1	Er1#16	206.63	18	F	B	0	2	R	17=kua moe ki te ravarava
+D1	Er1	Er1#16	206.63	18	F	B	0	1	R	17=kua moe ki te ravarava
+D1	Er1	Er1#16	206.63	18	F	B	0	0	-	-
+D1	Er1	Er1#16	206.63	18	F	B	1	2	M	18=kua rere te toki
+D1	Er1	Er1#16	206.63	18	F	B	1	1	M	18=kua rere te toki
+D1	Er1	Er1#16	206.63	18	F	B	1	0	M	18=kua rere te toki
+D1	Er5	Er5#28	206	34	F	B	0	2	-	-
+D1	Er5	Er5#30	206.0	36	F	B	0	2	-	-
+D1	Er5	Er5#28	206	34	F	B	0	1	-	-
+D1	Er5	Er5#30	206.0	36	F	B	0	1	-	-
+D1	Er5	Er5#28	206	34	F	B	0	0	-	-
+D1	Er5	Er5#30	206.0	36	F	B	0	0	-	-
+D1	Er5	Er5#28	206	34	F	B	1	2	-	-
+D1	Er5	Er5#30	206.0	36	F	B	1	2	-	-
+D1	Er5	Er5#28	206	34	F	B	1	1	-	-
+D1	Er5	Er5#30	206.0	36	F	B	1	1	-	-
+D1	Er5	Er5#28	206	34	F	B	1	0	-	-
+D1	Er5	Er5#30	206.0	36	F	B	1	0	-	-
+D1	Er6	Er6#14	206	18	F	B	0	2	-	-
+D1	Er6	Er6#14	206	18	F	B	0	1	-	-
+D1	Er6	Er6#14	206	18	F	B	0	0	-	-
+D1	Er6	Er6#14	206	18	F	B	1	2	-	-
+D1	Er6	Er6#14	206	18	F	B	1	1	-	-
+D1	Er6	Er6#14	206	18	F	B	1	0	-	-
+D1	Er8	Er8#13	206	17	F	B	0	2	-	-
+D1	Er8	Er8#14	206	19	F	B	0	2	-	-
+D1	Er8	Er8#25	226	33	F	E	0	2	-	-
+D1	Er8	Er8#13	206	17	F	B	0	1	-	-
+D1	Er8	Er8#14	206	19	F	B	0	1	-	-
+D1	Er8	Er8#25	226	33	F	E	0	1	-	-
+D1	Er8	Er8#13	206	17	F	B	0	0	-	-
+D1	Er8	Er8#14	206	19	F	B	0	0	-	-
+D1	Er8	Er8#25	226	33	F	E	0	0	-	-
+D1	Er8	Er8#13	206	17	F	B	1	2	-	-
+D1	Er8	Er8#14	206	19	F	B	1	2	-	-
+D1	Er8	Er8#25	226	33	F	E	1	2	-	-
+D1	Er8	Er8#13	206	17	F	B	1	1	-	-
+D1	Er8	Er8#14	206	19	F	B	1	1	-	-
+D1	Er8	Er8#25	226	33	F	E	1	1	-	-
+D1	Er8	Er8#13	206	17	F	B	1	0	-	-
+D1	Er8	Er8#14	206	19	F	B	1	0	-	-
+D1	Er8	Er8#25	226	33	F	E	1	0	-	-
+D1	Ev1	Ev1#11	306.3	31	P	B	0	2	-	-
+D1	Ev1	Ev1#8	306.3	34	P	B	0	2	-	-
+D1	Ev1	Ev1#11	306.3	31	P	B	0	1	-	-
+D1	Ev1	Ev1#8	306.3	34	P	B	0	1	-	-
+D1	Ev1	Ev1#11	306.3	31	P	B	0	0	-	-
+D1	Ev1	Ev1#8	306.3	34	P	B	0	0	-	-
+D1	Ev1	Ev1#11	306.3	31	P	B	1	2	-	-
+D1	Ev1	Ev1#8	306.3	34	P	B	1	2	-	-
+D1	Ev1	Ev1#11	306.3	31	P	B	1	1	-	-
+D1	Ev1	Ev1#8	306.3	34	P	B	1	1	-	-
+D1	Ev1	Ev1#11	306.3	31	P	B	1	0	-	-
+D1	Ev1	Ev1#8	306.3	34	P	B	1	0	-	-
+D1	Ev3	Ev3#5	326	44	P	E	0	2	M	45=oho mai kia ia
+D1	Ev3	Ev3#5	326	44	P	E	0	1	M	45=oho mai kia ia
+D1	Ev3	Ev3#5	326	44	P	E	0	0	-	-
+D1	Ev3	Ev3#5	326	44	P	E	1	2	M	45=oho mai kia ia
+D1	Ev3	Ev3#5	326	44	P	E	1	1	M	45=oho mai kia ia
+D1	Ev3	Ev3#5	326	44	P	E	1	0	-	-
+D1	Ev5	Ev5#36	206	2	F	B	0	2	-	-
+D1	Ev5	Ev5#36	206	2	F	B	0	1	-	-
+D1	Ev5	Ev5#36	206	2	F	B	0	0	-	-
+D1	Ev5	Ev5#36	206	2	F	B	1	2	-	-
+D1	Ev5	Ev5#36	206	2	F	B	1	1	-	-
+D1	Ev5	Ev5#36	206	2	F	B	1	0	-	-
+D1	Ev8	Ev8#36	326	6	P	E	0	2	-	-
+D1	Ev8	Ev8#36	326	6	P	E	0	1	-	-
+D1	Ev8	Ev8#36	326	6	P	E	0	0	-	-
+D1	Ev8	Ev8#36	326	6	P	E	1	2	-	-
+D1	Ev8	Ev8#36	326	6	P	E	1	1	-	-
+D1	Ev8	Ev8#36	326	6	P	E	1	0	-	-
+D2	Aa2	Aa2#66	306	68	P	B	0	2	-	-
+D2	Aa2	Aa2#70	306.3	72	P	B	0	2	-	-
+D2	Aa2	Aa2#66	306	68	P	B	0	1	-	-
+D2	Aa2	Aa2#70	306.3	72	P	B	0	1	-	-
+D2	Aa2	Aa2#66	306	68	P	B	0	0	-	-
+D2	Aa2	Aa2#70	306.3	72	P	B	0	0	-	-
+D2	Aa2	Aa2#66	306	68	P	B	1	2	-	-
+D2	Aa2	Aa2#70	306.3	72	P	B	1	2	-	-
+D2	Aa2	Aa2#66	306	68	P	B	1	1	-	-
+D2	Aa2	Aa2#70	306.3	72	P	B	1	1	-	-
+D2	Aa2	Aa2#66	306	68	P	B	1	0	-	-
+D2	Aa2	Aa2#70	306.3	72	P	B	1	0	-	-
+D2	Aa3	Aa3#40	206	44	F	B	0	2	M	42=kua oho ia tona hanau
+D2	Aa3	Aa3#40	206	44	F	B	0	1	-	-
+D2	Aa3	Aa3#40	206	44	F	B	0	0	-	-
+D2	Aa3	Aa3#40	206	44	F	B	1	2	M	42=kua oho ia tona hanau
+D2	Aa3	Aa3#40	206	44	F	B	1	1	-	-
+D2	Aa3	Aa3#40	206	44	F	B	1	0	-	-
+D2	Aa5	Aa5#5	306.108	6	P	B	0	2	-	-
+D2	Aa5	Aa5#51	306.3	58	P	B	0	2	-	-
+D2	Aa5	Aa5#55	306.10	62	P	B	0	2	-	-
+D2	Aa5	Aa5#5	306.108	6	P	B	0	1	-	-
+D2	Aa5	Aa5#51	306.3	58	P	B	0	1	-	-
+D2	Aa5	Aa5#55	306.10	62	P	B	0	1	-	-
+D2	Aa5	Aa5#5	306.108	6	P	B	0	0	-	-
+D2	Aa5	Aa5#51	306.3	58	P	B	0	0	-	-
+D2	Aa5	Aa5#55	306.10	62	P	B	0	0	-	-
+D2	Aa5	Aa5#5	306.108	6	P	B	1	2	-	-
+D2	Aa5	Aa5#51	306.3	58	P	B	1	2	-	-
+D2	Aa5	Aa5#55	306.10	62	P	B	1	2	-	-
+D2	Aa5	Aa5#5	306.108	6	P	B	1	1	-	-
+D2	Aa5	Aa5#51	306.3	58	P	B	1	1	-	-
+D2	Aa5	Aa5#55	306.10	62	P	B	1	1	-	-
+D2	Aa5	Aa5#5	306.108	6	P	B	1	0	-	-
+D2	Aa5	Aa5#51	306.3	58	P	B	1	0	-	-
+D2	Aa5	Aa5#55	306.10	62	P	B	1	0	-	-
+D2	Aa6	Aa6#10	306	10	P	B	0	2	-	-
+D2	Aa6	Aa6#12	306.74	12	P	B	0	2	-	-
+D2	Aa6	Aa6#44	326	46	P	E	0	2	-	-
+D2	Aa6	Aa6#46	226	48	F	E	0	2	R	49=kia ia etahi noho mata
+D2	Aa6	Aa6#10	306	10	P	B	0	1	-	-
+D2	Aa6	Aa6#12	306.74	12	P	B	0	1	-	-
+D2	Aa6	Aa6#44	326	46	P	E	0	1	-	-
+D2	Aa6	Aa6#46	226	48	F	E	0	1	R	49=kia ia etahi noho mata
+D2	Aa6	Aa6#10	306	10	P	B	0	0	-	-
+D2	Aa6	Aa6#12	306.74	12	P	B	0	0	-	-
+D2	Aa6	Aa6#44	326	46	P	E	0	0	-	-
+D2	Aa6	Aa6#46	226	48	F	E	0	0	-	-
+D2	Aa6	Aa6#10	306	10	P	B	1	2	M	8=kua rere te moa erua
+D2	Aa6	Aa6#12	306.74	12	P	B	1	2	-	-
+D2	Aa6	Aa6#44	326	46	P	E	1	2	-	-
+D2	Aa6	Aa6#46	226	48	F	E	1	2	R	49=kia ia etahi noho mata
+D2	Aa6	Aa6#10	306	10	P	B	1	1	-	-
+D2	Aa6	Aa6#12	306.74	12	P	B	1	1	-	-
+D2	Aa6	Aa6#44	326	46	P	E	1	1	-	-
+D2	Aa6	Aa6#46	226	48	F	E	1	1	R	49=kia ia etahi noho mata
+D2	Aa6	Aa6#10	306	10	P	B	1	0	-	-
+D2	Aa6	Aa6#12	306.74	12	P	B	1	0	-	-
+D2	Aa6	Aa6#44	326	46	P	E	1	0	-	-
+D2	Aa6	Aa6#46	226	48	F	E	1	0	-	-
+D2	Ab1	Ab1#44	306.711	44	P	B	0	2	-	-
+D2	Ab1	Ab1#70	306.711	70	P	B	0	2	-	-
+D2	Ab1	Ab1#80	306.711	80	P	B	0	2	-	-
+D2	Ab1	Ab1#44	306.711	44	P	B	0	1	-	-
+D2	Ab1	Ab1#70	306.711	70	P	B	0	1	-	-
+D2	Ab1	Ab1#80	306.711	80	P	B	0	1	-	-
+D2	Ab1	Ab1#44	306.711	44	P	B	0	0	-	-
+D2	Ab1	Ab1#70	306.711	70	P	B	0	0	-	-
+D2	Ab1	Ab1#80	306.711	80	P	B	0	0	-	-
+D2	Ab1	Ab1#44	306.711	44	P	B	1	2	-	-
+D2	Ab1	Ab1#70	306.711	70	P	B	1	2	-	-
+D2	Ab1	Ab1#80	306.711	80	P	B	1	2	-	-
+D2	Ab1	Ab1#44	306.711	44	P	B	1	1	-	-
+D2	Ab1	Ab1#70	306.711	70	P	B	1	1	-	-
+D2	Ab1	Ab1#80	306.711	80	P	B	1	1	-	-
+D2	Ab1	Ab1#44	306.711	44	P	B	1	0	-	-
+D2	Ab1	Ab1#70	306.711	70	P	B	1	0	-	-
+D2	Ab1	Ab1#80	306.711	80	P	B	1	0	-	-
+D2	Ab2	Ab2#41	306.3	43	P	B	0	2	R	41=noho
+D2	Ab2	Ab2#76	306	80	P	B	0	2	-	-
+D2	Ab2	Ab2#41	306.3	43	P	B	0	1	-	-
+D2	Ab2	Ab2#76	306	80	P	B	0	1	-	-
+D2	Ab2	Ab2#41	306.3	43	P	B	0	0	-	-
+D2	Ab2	Ab2#76	306	80	P	B	0	0	-	-
+D2	Ab2	Ab2#41	306.3	43	P	B	1	2	R	41=noho
+D2	Ab2	Ab2#76	306	80	P	B	1	2	-	-
+D2	Ab2	Ab2#41	306.3	43	P	B	1	1	-	-
+D2	Ab2	Ab2#76	306	80	P	B	1	1	-	-
+D2	Ab2	Ab2#41	306.3	43	P	B	1	0	-	-
+D2	Ab2	Ab2#76	306	80	P	B	1	0	-	-
+D2	Ab3	Ab3#44	300.21.306.21	57	P	B	0	2	-	-
+D2	Ab3	Ab3#60	206	78	F	B	0	2	-	-
+D2	Ab3	Ab3#44	300.21.306.21	57	P	B	0	1	-	-
+D2	Ab3	Ab3#60	206	78	F	B	0	1	-	-
+D2	Ab3	Ab3#44	300.21.306.21	57	P	B	0	0	-	-
+D2	Ab3	Ab3#60	206	78	F	B	0	0	-	-
+D2	Ab3	Ab3#44	300.21.306.21	57	P	B	1	2	-	-
+D2	Ab3	Ab3#60	206	78	F	B	1	2	-	-
+D2	Ab3	Ab3#44	300.21.306.21	57	P	B	1	1	-	-
+D2	Ab3	Ab3#60	206	78	F	B	1	1	-	-
+D2	Ab3	Ab3#44	300.21.306.21	57	P	B	1	0	-	-
+D2	Ab3	Ab3#60	206	78	F	B	1	0	-	-
+D2	Ab4	Ab4#64	326.3	77	P	E	0	2	-	-
+D2	Ab4	Ab4#74	326.3	89	P	E	0	2	M	88=tagata oho
+D2	Ab4	Ab4#82	306	99	P	B	0	2	-	-
+D2	Ab4	Ab4#64	326.3	77	P	E	0	1	-	-
+D2	Ab4	Ab4#74	326.3	89	P	E	0	1	M	88=tagata oho
+D2	Ab4	Ab4#82	306	99	P	B	0	1	-	-
+D2	Ab4	Ab4#64	326.3	77	P	E	0	0	-	-
+D2	Ab4	Ab4#74	326.3	89	P	E	0	0	-	-
+D2	Ab4	Ab4#82	306	99	P	B	0	0	-	-
+D2	Ab4	Ab4#64	326.3	77	P	E	1	2	-	-
+D2	Ab4	Ab4#74	326.3	89	P	E	1	2	M	88=tagata oho
+D2	Ab4	Ab4#82	306	99	P	B	1	2	-	-
+D2	Ab4	Ab4#64	326.3	77	P	E	1	1	-	-
+D2	Ab4	Ab4#74	326.3	89	P	E	1	1	M	88=tagata oho
+D2	Ab4	Ab4#82	306	99	P	B	1	1	-	-
+D2	Ab4	Ab4#64	326.3	77	P	E	1	0	-	-
+D2	Ab4	Ab4#74	326.3	89	P	E	1	0	-	-
+D2	Ab4	Ab4#82	306	99	P	B	1	0	-	-
+D2	Ab5	Ab5#44	306	55	P	B	0	2	R	53=noho huki
+D2	Ab5	Ab5#75	326	93	P	E	0	2	-	-
+D2	Ab5	Ab5#44	306	55	P	B	0	1	-	-
+D2	Ab5	Ab5#75	326	93	P	E	0	1	-	-
+D2	Ab5	Ab5#44	306	55	P	B	0	0	-	-
+D2	Ab5	Ab5#75	326	93	P	E	0	0	-	-
+D2	Ab5	Ab5#44	306	55	P	B	1	2	R	53=noho huki
+D2	Ab5	Ab5#75	326	93	P	E	1	2	-	-
+D2	Ab5	Ab5#44	306	55	P	B	1	1	-	-
+D2	Ab5	Ab5#75	326	93	P	E	1	1	-	-
+D2	Ab5	Ab5#44	306	55	P	B	1	0	-	-
+D2	Ab5	Ab5#75	326	93	P	E	1	0	-	-
+D2	Ab6	Ab6#9	326.3	11	P	E	0	2	M	9=kua oho ia
+D2	Ab6	Ab6#29	306	36	P	B	0	2	-	-
+D2	Ab6	Ab6#9	326.3	11	P	E	0	1	-	-
+D2	Ab6	Ab6#29	306	36	P	B	0	1	-	-
+D2	Ab6	Ab6#9	326.3	11	P	E	0	0	-	-
+D2	Ab6	Ab6#29	306	36	P	B	0	0	-	-
+D2	Ab6	Ab6#9	326.3	11	P	E	1	2	M	9=kua oho ia
+D2	Ab6	Ab6#29	306	36	P	B	1	2	-	-
+D2	Ab6	Ab6#9	326.3	11	P	E	1	1	-	-
+D2	Ab6	Ab6#29	306	36	P	B	1	1	-	-
+D2	Ab6	Ab6#9	326.3	11	P	E	1	0	-	-
+D2	Ab6	Ab6#29	306	36	P	B	1	0	-	-
+D2	Ca1	Ca1#17	226.74	17	F	E	0	2	-	-
+D2	Ca1	Ca1#17	226.74	17	F	E	0	1	-	-
+D2	Ca1	Ca1#17	226.74	17	F	E	0	0	-	-
+D2	Ca1	Ca1#17	226.74	17	F	E	1	2	-	-
+D2	Ca1	Ca1#17	226.74	17	F	E	1	1	-	-
+D2	Ca1	Ca1#17	226.74	17	F	E	1	0	-	-
+D2	Ca12	Ca12#11	326	12	P	E	0	2	M	11=kua oho ra
+D2	Ca12	Ca12#11	326	12	P	E	0	1	M	11=kua oho ra
+D2	Ca12	Ca12#11	326	12	P	E	0	0	-	-
+D2	Ca12	Ca12#11	326	12	P	E	1	2	M	11=kua oho ra
+D2	Ca12	Ca12#11	326	12	P	E	1	1	M	11=kua oho ra
+D2	Ca12	Ca12#11	326	12	P	E	1	0	-	-
+D2	Ca13	Ca13#4	306.3	5	P	B	0	2	M	5=koia ra kua oho
+D2	Ca13	Ca13#5	226.3	6	F	E	0	2	-	-
+D2	Ca13	Ca13#6	206	7	F	B	0	2	R	7=kua moe koia i toona tahoga kua pu
+D2	Ca13	Ca13#4	306.3	5	P	B	0	1	M	5=koia ra kua oho
+D2	Ca13	Ca13#5	226.3	6	F	E	0	1	-	-
+D2	Ca13	Ca13#6	206	7	F	B	0	1	R	7=kua moe koia i toona tahoga kua pu
+D2	Ca13	Ca13#4	306.3	5	P	B	0	0	M	5=koia ra kua oho
+D2	Ca13	Ca13#5	226.3	6	F	E	0	0	-	-
+D2	Ca13	Ca13#6	206	7	F	B	0	0	R	7=kua moe koia i toona tahoga kua pu
+D2	Ca13	Ca13#4	306.3	5	P	B	1	2	M	5=koia ra kua oho
+D2	Ca13	Ca13#5	226.3	6	F	E	1	2	M	6=manu rere
+D2	Ca13	Ca13#6	206	7	F	B	1	2	R	7=kua moe koia i toona tahoga kua pu
+D2	Ca13	Ca13#4	306.3	5	P	B	1	1	M	5=koia ra kua oho
+D2	Ca13	Ca13#5	226.3	6	F	E	1	1	M	6=manu rere
+D2	Ca13	Ca13#6	206	7	F	B	1	1	R	7=kua moe koia i toona tahoga kua pu
+D2	Ca13	Ca13#4	306.3	5	P	B	1	0	M	5=koia ra kua oho
+D2	Ca13	Ca13#5	226.3	6	F	E	1	0	M	6=manu rere
+D2	Ca13	Ca13#6	206	7	F	B	1	0	R	7=kua moe koia i toona tahoga kua pu
+D2	Cb14	Cb14#14	206.711.711	15	F	B	0	2	-	-
+D2	Cb14	Cb14#14	206.711.711	15	F	B	0	1	-	-
+D2	Cb14	Cb14#14	206.711.711	15	F	B	0	0	-	-
+D2	Cb14	Cb14#14	206.711.711	15	F	B	1	2	-	-
+D2	Cb14	Cb14#14	206.711.711	15	F	B	1	1	-	-
+D2	Cb14	Cb14#14	206.711.711	15	F	B	1	0	-	-
+D2	Br1	Ba1#32	306	31	P	B	0	2	-	-
+D2	Br1	Ba1#32	306	31	P	B	0	1	-	-
+D2	Br1	Ba1#32	306	31	P	B	0	0	-	-
+D2	Br1	Ba1#32	306	31	P	B	1	2	-	-
+D2	Br1	Ba1#32	306	31	P	B	1	1	-	-
+D2	Br1	Ba1#32	306	31	P	B	1	0	-	-
+D2	Bv1	Bb1#8	306	9	P	B	0	2	-	-
+D2	Bv1	Bb1#8	306	9	P	B	0	1	-	-
+D2	Bv1	Bb1#8	306	9	P	B	0	0	-	-
+D2	Bv1	Bb1#8	306	9	P	B	1	2	M	9=manu ka rere ia
+D2	Bv1	Bb1#8	306	9	P	B	1	1	M	9=manu ka rere ia
+D2	Bv1	Bb1#8	306	9	P	B	1	0	M	9=manu ka rere ia
+D2	Bv2	Bb2#22	326.77	26	P	E	0	2	-	-
+D2	Bv2	Bb2#43	326.76	52	P	E	0	2	-	-
+D2	Bv2	Bb2#22	326.77	26	P	E	0	1	-	-
+D2	Bv2	Bb2#43	326.76	52	P	E	0	1	-	-
+D2	Bv2	Bb2#22	326.77	26	P	E	0	0	-	-
+D2	Bv2	Bb2#43	326.76	52	P	E	0	0	-	-
+D2	Bv2	Bb2#22	326.77	26	P	E	1	2	-	-
+D2	Bv2	Bb2#43	326.76	52	P	E	1	2	M	51=kua rere te tagata
+D2	Bv2	Bb2#22	326.77	26	P	E	1	1	-	-
+D2	Bv2	Bb2#43	326.76	52	P	E	1	1	M	51=kua rere te tagata
+D2	Bv2	Bb2#22	326.77	26	P	E	1	0	-	-
+D2	Bv2	Bb2#43	326.76	52	P	E	1	0	-	-
+D2	Bv3	Bb3#4	206.74	5	F	B	0	2	-	-
+D2	Bv3	Bb3#4	206.74	5	F	B	0	1	-	-
+D2	Bv3	Bb3#4	206.74	5	F	B	0	0	-	-
+D2	Bv3	Bb3#4	206.74	5	F	B	1	2	-	-
+D2	Bv3	Bb3#4	206.74	5	F	B	1	1	-	-
+D2	Bv3	Bb3#4	206.74	5	F	B	1	0	-	-
+D2	Bv4	Bb4#22	306.3	29	P	B	0	2	-	-
+D2	Bv4	Bb4#22	306.3	29	P	B	0	1	-	-
+D2	Bv4	Bb4#22	306.3	29	P	B	0	0	-	-
+D2	Bv4	Bb4#22	306.3	29	P	B	1	2	-	-
+D2	Bv4	Bb4#22	306.3	29	P	B	1	1	-	-
+D2	Bv4	Bb4#22	306.3	29	P	B	1	0	-	-
+D2	Bv6	Bb6#36	206	42	F	B	0	2	M	43=kua oho te tagata
+D2	Bv6	Bb6#37	326	43	P	E	0	2	M	44=kua oho ki mua kia ia
+D2	Bv6	Bb6#38	326	44	P	E	0	2	M	45=kai tae e oho
+D2	Bv6	Bb6#36	206	42	F	B	0	1	M	43=kua oho te tagata
+D2	Bv6	Bb6#37	326	43	P	E	0	1	M	44=kua oho ki mua kia ia
+D2	Bv6	Bb6#38	326	44	P	E	0	1	M	45=kai tae e oho
+D2	Bv6	Bb6#36	206	42	F	B	0	0	-	-
+D2	Bv6	Bb6#37	326	43	P	E	0	0	M	43=kua oho te tagata
+D2	Bv6	Bb6#38	326	44	P	E	0	0	M	44=kua oho ki mua kia ia
+D2	Bv6	Bb6#36	206	42	F	B	1	2	M	40=kua rere te manu
+D2	Bv6	Bb6#37	326	43	P	E	1	2	M	43=kua oho te tagata
+D2	Bv6	Bb6#38	326	44	P	E	1	2	M	44=kua oho ki mua kia ia
+D2	Bv6	Bb6#36	206	42	F	B	1	1	M	43=kua oho te tagata
+D2	Bv6	Bb6#37	326	43	P	E	1	1	M	44=kua oho ki mua kia ia
+D2	Bv6	Bb6#38	326	44	P	E	1	1	M	45=kai tae e oho
+D2	Bv6	Bb6#36	206	42	F	B	1	0	-	-
+D2	Bv6	Bb6#37	326	43	P	E	1	0	M	43=kua oho te tagata
+D2	Bv6	Bb6#38	326	44	P	E	1	0	M	44=kua oho ki mua kia ia
+D2	Bv7	Bb7#7	306	9	P	B	0	2	M	7=mai tae oho atu ki te rima
+D2	Bv7	Bb7#8	326	11	P	E	0	2	-	-
+D2	Bv7	Bb7#9	326	12	P	E	0	2	R	12=kua moe atu te manu
+D2	Bv7	Bb7#7	306	9	P	B	0	1	-	-
+D2	Bv7	Bb7#8	326	11	P	E	0	1	-	-
+D2	Bv7	Bb7#9	326	12	P	E	0	1	R	12=kua moe atu te manu
+D2	Bv7	Bb7#7	306	9	P	B	0	0	-	-
+D2	Bv7	Bb7#8	326	11	P	E	0	0	-	-
+D2	Bv7	Bb7#9	326	12	P	E	0	0	R	12=kua moe atu te manu
+D2	Bv7	Bb7#7	306	9	P	B	1	2	M	7=mai tae oho atu ki te rima
+D2	Bv7	Bb7#8	326	11	P	E	1	2	-	-
+D2	Bv7	Bb7#9	326	12	P	E	1	2	R	12=kua moe atu te manu
+D2	Bv7	Bb7#7	306	9	P	B	1	1	-	-
+D2	Bv7	Bb7#8	326	11	P	E	1	1	-	-
+D2	Bv7	Bb7#9	326	12	P	E	1	1	R	12=kua moe atu te manu
+D2	Bv7	Bb7#7	306	9	P	B	1	0	-	-
+D2	Bv7	Bb7#8	326	11	P	E	1	0	-	-
+D2	Bv7	Bb7#9	326	12	P	E	1	0	R	12=kua moe atu te manu
+D2	Bv9	Bb9#49	306	60	P	B	0	2	-	-
+D2	Bv9	Bb9#49	306	60	P	B	0	1	-	-
+D2	Bv9	Bb9#49	306	60	P	B	0	0	-	-
+D2	Bv9	Bb9#49	306	60	P	B	1	2	-	-
+D2	Bv9	Bb9#49	306	60	P	B	1	1	-	-
+D2	Bv9	Bb9#49	306	60	P	B	1	0	-	-
+D2	Bv10	Bb10#21	306	22	P	B	0	2	M	24=koia kua oho
+D2	Bv10	Bb10#21	306	22	P	B	0	1	-	-
+D2	Bv10	Bb10#21	306	22	P	B	0	0	-	-
+D2	Bv10	Bb10#21	306	22	P	B	1	2	M	24=koia kua oho
+D2	Bv10	Bb10#21	306	22	P	B	1	1	-	-
+D2	Bv10	Bb10#21	306	22	P	B	1	0	-	-
+D2	Bv11	Bb11#26	326	32	P	E	0	2	-	-
+D2	Bv11	Bb11#27	326	33	P	E	0	2	M	33=kua oho ia i te henua
+D2	Bv11	Bb11#26	326	32	P	E	0	1	-	-
+D2	Bv11	Bb11#27	326	33	P	E	0	1	M	33=kua oho ia i te henua
+D2	Bv11	Bb11#26	326	32	P	E	0	0	-	-
+D2	Bv11	Bb11#27	326	33	P	E	0	0	M	33=kua oho ia i te henua
+D2	Bv11	Bb11#26	326	32	P	E	1	2	-	-
+D2	Bv11	Bb11#27	326	33	P	E	1	2	M	33=kua oho ia i te henua
+D2	Bv11	Bb11#26	326	32	P	E	1	1	-	-
+D2	Bv11	Bb11#27	326	33	P	E	1	1	M	33=kua oho ia i te henua
+D2	Bv11	Bb11#26	326	32	P	E	1	0	-	-
+D2	Bv11	Bb11#27	326	33	P	E	1	0	M	33=kua oho ia i te henua
+D2	Er1	Ea1#15	206.63	18	F	B	0	2	R	17=kua moe ki te ravarava
+D2	Er1	Ea1#15	206.63	18	F	B	0	1	R	17=kua moe ki te ravarava
+D2	Er1	Ea1#15	206.63	18	F	B	0	0	-	-
+D2	Er1	Ea1#15	206.63	18	F	B	1	2	M	18=kua rere te toki
+D2	Er1	Ea1#15	206.63	18	F	B	1	1	M	18=kua rere te toki
+D2	Er1	Ea1#15	206.63	18	F	B	1	0	M	18=kua rere te toki
+D2	Er5	Ea5#28	206	34	F	B	0	2	-	-
+D2	Er5	Ea5#30	206.0	36	F	B	0	2	-	-
+D2	Er5	Ea5#28	206	34	F	B	0	1	-	-
+D2	Er5	Ea5#30	206.0	36	F	B	0	1	-	-
+D2	Er5	Ea5#28	206	34	F	B	0	0	-	-
+D2	Er5	Ea5#30	206.0	36	F	B	0	0	-	-
+D2	Er5	Ea5#28	206	34	F	B	1	2	-	-
+D2	Er5	Ea5#30	206.0	36	F	B	1	2	-	-
+D2	Er5	Ea5#28	206	34	F	B	1	1	-	-
+D2	Er5	Ea5#30	206.0	36	F	B	1	1	-	-
+D2	Er5	Ea5#28	206	34	F	B	1	0	-	-
+D2	Er5	Ea5#30	206.0	36	F	B	1	0	-	-
+D2	Er6	Ea6#14	206	17	F	B	0	2	-	-
+D2	Er6	Ea6#14	206	17	F	B	0	1	-	-
+D2	Er6	Ea6#14	206	17	F	B	0	0	-	-
+D2	Er6	Ea6#14	206	17	F	B	1	2	-	-
+D2	Er6	Ea6#14	206	17	F	B	1	1	-	-
+D2	Er6	Ea6#14	206	17	F	B	1	0	-	-
+D2	Er8	Ea8#13	206	18	F	B	0	2	-	-
+D2	Er8	Ea8#24	226	33	F	E	0	2	-	-
+D2	Er8	Ea8#13	206	18	F	B	0	1	-	-
+D2	Er8	Ea8#24	226	33	F	E	0	1	-	-
+D2	Er8	Ea8#13	206	18	F	B	0	0	-	-
+D2	Er8	Ea8#24	226	33	F	E	0	0	-	-
+D2	Er8	Ea8#13	206	18	F	B	1	2	-	-
+D2	Er8	Ea8#24	226	33	F	E	1	2	-	-
+D2	Er8	Ea8#13	206	18	F	B	1	1	-	-
+D2	Er8	Ea8#24	226	33	F	E	1	1	-	-
+D2	Er8	Ea8#13	206	18	F	B	1	0	-	-
+D2	Er8	Ea8#24	226	33	F	E	1	0	-	-
+D2	Ev1	Eb1#11	306.3	31	P	B	0	2	-	-
+D2	Ev1	Eb1#8	306.3	34	P	B	0	2	-	-
+D2	Ev1	Eb1#11	306.3	31	P	B	0	1	-	-
+D2	Ev1	Eb1#8	306.3	34	P	B	0	1	-	-
+D2	Ev1	Eb1#11	306.3	31	P	B	0	0	-	-
+D2	Ev1	Eb1#8	306.3	34	P	B	0	0	-	-
+D2	Ev1	Eb1#11	306.3	31	P	B	1	2	-	-
+D2	Ev1	Eb1#8	306.3	34	P	B	1	2	-	-
+D2	Ev1	Eb1#11	306.3	31	P	B	1	1	-	-
+D2	Ev1	Eb1#8	306.3	34	P	B	1	1	-	-
+D2	Ev1	Eb1#11	306.3	31	P	B	1	0	-	-
+D2	Ev1	Eb1#8	306.3	34	P	B	1	0	-	-
+D2	Ev3	Eb3#5	326	44	P	E	0	2	M	45=oho mai kia ia
+D2	Ev3	Eb3#5	326	44	P	E	0	1	M	45=oho mai kia ia
+D2	Ev3	Eb3#5	326	44	P	E	0	0	-	-
+D2	Ev3	Eb3#5	326	44	P	E	1	2	M	45=oho mai kia ia
+D2	Ev3	Eb3#5	326	44	P	E	1	1	M	45=oho mai kia ia
+D2	Ev3	Eb3#5	326	44	P	E	1	0	-	-
+D2	Ev5	Eb5#35	206	2	F	B	0	2	-	-
+D2	Ev5	Eb5#35	206	2	F	B	0	1	-	-
+D2	Ev5	Eb5#35	206	2	F	B	0	0	-	-
+D2	Ev5	Eb5#35	206	2	F	B	1	2	-	-
+D2	Ev5	Eb5#35	206	2	F	B	1	1	-	-
+D2	Ev5	Eb5#35	206	2	F	B	1	0	-	-
+D2	Ev8	Eb8#35	326	6	P	E	0	2	-	-
+D2	Ev8	Eb8#35	326	6	P	E	0	1	-	-
+D2	Ev8	Eb8#35	326	6	P	E	0	0	-	-
+D2	Ev8	Eb8#35	326	6	P	E	1	2	-	-
+D2	Ev8	Eb8#35	326	6	P	E	1	1	-	-
+D2	Ev8	Eb8#35	326	6	P	E	1	0	-	-
+RRC	Aa1	Ar1-003	226.9	3	P	E	0	2	R	3=e tagata noho ana
+RRC	Aa1	Ar1-004	226.9	4	P	E	0	2	-	-
+RRC	Aa1	Ar1-025	226.8	28	P	B	0	2	-	-
+RRC	Aa1	Ar1-072	226	80	P	B	0	2	R	81=ko te tagata kua noho
+RRC	Aa1	Ar1-003	226.9	3	P	E	0	1	R	3=e tagata noho ana
+RRC	Aa1	Ar1-004	226.9	4	P	E	0	1	-	-
+RRC	Aa1	Ar1-025	226.8	28	P	B	0	1	-	-
+RRC	Aa1	Ar1-072	226	80	P	B	0	1	R	81=ko te tagata kua noho
+RRC	Aa1	Ar1-003	226.9	3	P	E	0	0	R	3=e tagata noho ana
+RRC	Aa1	Ar1-004	226.9	4	P	E	0	0	-	-
+RRC	Aa1	Ar1-025	226.8	28	P	B	0	0	-	-
+RRC	Aa1	Ar1-072	226	80	P	B	0	0	-	-
+RRC	Aa1	Ar1-003	226.9	3	P	E	1	2	R	3=e tagata noho ana
+RRC	Aa1	Ar1-004	226.9	4	P	E	1	2	-	-
+RRC	Aa1	Ar1-025	226.8	28	P	B	1	2	-	-
+RRC	Aa1	Ar1-072	226	80	P	B	1	2	R	81=ko te tagata kua noho
+RRC	Aa1	Ar1-003	226.9	3	P	E	1	1	R	3=e tagata noho ana
+RRC	Aa1	Ar1-004	226.9	4	P	E	1	1	-	-
+RRC	Aa1	Ar1-025	226.8	28	P	B	1	1	-	-
+RRC	Aa1	Ar1-072	226	80	P	B	1	1	R	81=ko te tagata kua noho
+RRC	Aa1	Ar1-003	226.9	3	P	E	1	0	R	3=e tagata noho ana
+RRC	Aa1	Ar1-004	226.9	4	P	E	1	0	-	-
+RRC	Aa1	Ar1-025	226.8	28	P	B	1	0	-	-
+RRC	Aa1	Ar1-072	226	80	P	B	1	0	-	-
+RRC	Aa2	Ar2-024	226.37	25	P	B	0	2	R	23=kua moe
+RRC	Aa2	Ar2-024	226.37	25	P	B	0	1	-	-
+RRC	Aa2	Ar2-024	226.37	25	P	B	0	0	-	-
+RRC	Aa2	Ar2-024	226.37	25	P	B	1	2	R	23=kua moe
+RRC	Aa2	Ar2-024	226.37	25	P	B	1	1	-	-
+RRC	Aa2	Ar2-024	226.37	25	P	B	1	0	-	-
+RRC	Aa3	Ar3-037	226.10	39	P	E	0	2	M	39=e rei oho
+RRC	Aa3	Ar3-041	226	44	F	B	0	2	M	42=kua oho ia tona hanau
+RRC	Aa3	Ar3-045	226.9	48	P	E	0	2	-	-
+RRC	Aa3	Ar3-046	226	49	P	B	0	2	R	49=kua tuu kua moe
+RRC	Aa3	Ar3-050	226	53	P	B	0	2	R	51=kua moe ki te ragi
+RRC	Aa3	Ar3-057	226.6u	61	F	B	0	2	-	-
+RRC	Aa3	Ar3-066	226.52u	71	P	E	0	2	M	73=kua oho te harehare matagi
+RRC	Aa3	Ar3-037	226.10	39	P	E	0	1	M	39=e rei oho
+RRC	Aa3	Ar3-041	226	44	F	B	0	1	-	-
+RRC	Aa3	Ar3-045	226.9	48	P	E	0	1	-	-
+RRC	Aa3	Ar3-046	226	49	P	B	0	1	R	49=kua tuu kua moe
+RRC	Aa3	Ar3-050	226	53	P	B	0	1	-	-
+RRC	Aa3	Ar3-057	226.6u	61	F	B	0	1	-	-
+RRC	Aa3	Ar3-066	226.52u	71	P	E	0	1	-	-
+RRC	Aa3	Ar3-037	226.10	39	P	E	0	0	M	39=e rei oho
+RRC	Aa3	Ar3-041	226	44	F	B	0	0	-	-
+RRC	Aa3	Ar3-045	226.9	48	P	E	0	0	-	-
+RRC	Aa3	Ar3-046	226	49	P	B	0	0	R	49=kua tuu kua moe
+RRC	Aa3	Ar3-050	226	53	P	B	0	0	-	-
+RRC	Aa3	Ar3-057	226.6u	61	F	B	0	0	-	-
+RRC	Aa3	Ar3-066	226.52u	71	P	E	0	0	-	-
+RRC	Aa3	Ar3-037	226.10	39	P	E	1	2	M	39=e rei oho
+RRC	Aa3	Ar3-041	226	44	F	B	1	2	M	42=kua oho ia tona hanau
+RRC	Aa3	Ar3-045	226.9	48	P	E	1	2	-	-
+RRC	Aa3	Ar3-046	226	49	P	B	1	2	R	49=kua tuu kua moe
+RRC	Aa3	Ar3-050	226	53	P	B	1	2	R	51=kua moe ki te ragi
+RRC	Aa3	Ar3-057	226.6u	61	F	B	1	2	-	-
+RRC	Aa3	Ar3-066	226.52u	71	P	E	1	2	M	70=te manu rere erua
+RRC	Aa3	Ar3-037	226.10	39	P	E	1	1	M	39=e rei oho
+RRC	Aa3	Ar3-041	226	44	F	B	1	1	-	-
+RRC	Aa3	Ar3-045	226.9	48	P	E	1	1	-	-
+RRC	Aa3	Ar3-046	226	49	P	B	1	1	R	49=kua tuu kua moe
+RRC	Aa3	Ar3-050	226	53	P	B	1	1	-	-
+RRC	Aa3	Ar3-057	226.6u	61	F	B	1	1	-	-
+RRC	Aa3	Ar3-066	226.52u	71	P	E	1	1	M	70=te manu rere erua
+RRC	Aa3	Ar3-037	226.10	39	P	E	1	0	M	39=e rei oho
+RRC	Aa3	Ar3-041	226	44	F	B	1	0	-	-
+RRC	Aa3	Ar3-045	226.9	48	P	E	1	0	-	-
+RRC	Aa3	Ar3-046	226	49	P	B	1	0	R	49=kua tuu kua moe
+RRC	Aa3	Ar3-050	226	53	P	B	1	0	-	-
+RRC	Aa3	Ar3-057	226.6u	61	F	B	1	0	-	-
+RRC	Aa3	Ar3-066	226.52u	71	P	E	1	0	-	-
+RRC	Aa4	Ar4-023	226.69.10	26	X	E	0	2	M	24=te ahine oho
+RRC	Aa4	Ar4-024	226.69.10	27	X	E	0	2	R	29=ko te tagata kua moe mai ki te ragi
+RRC	Aa4	Ar4-023	226.69.10	26	X	E	0	1	-	-
+RRC	Aa4	Ar4-024	226.69.10	27	X	E	0	1	-	-
+RRC	Aa4	Ar4-023	226.69.10	26	X	E	0	0	-	-
+RRC	Aa4	Ar4-024	226.69.10	27	X	E	0	0	-	-
+RRC	Aa4	Ar4-023	226.69.10	26	X	E	1	2	M	24=te ahine oho
+RRC	Aa4	Ar4-024	226.69.10	27	X	E	1	2	R	29=ko te tagata kua moe mai ki te ragi
+RRC	Aa4	Ar4-023	226.69.10	26	X	E	1	1	-	-
+RRC	Aa4	Ar4-024	226.69.10	27	X	E	1	1	-	-
+RRC	Aa4	Ar4-023	226.69.10	26	X	E	1	0	-	-
+RRC	Aa4	Ar4-024	226.69.10	27	X	E	1	0	-	-
+RRC	Aa5	Ar5-052	226.3	58	P	B	0	2	-	-
+RRC	Aa5	Ar5-052	226.3	58	P	B	0	1	-	-
+RRC	Aa5	Ar5-052	226.3	58	P	B	0	0	-	-
+RRC	Aa5	Ar5-052	226.3	58	P	B	1	2	-	-
+RRC	Aa5	Ar5-052	226.3	58	P	B	1	1	-	-
+RRC	Aa5	Ar5-052	226.3	58	P	B	1	0	-	-
+RRC	Aa6	Ar6-002	226.5	2	U	E	0	2	-	-
+RRC	Aa6	Ar6-014	226.76	14	P	E	0	2	-	-
+RRC	Aa6	Ar6-044	226	45	P	E	0	2	-	-
+RRC	Aa6	Ar6-046	226	47	F	E	0	2	R	49=kia ia etahi noho mata
+RRC	Aa6	Ar6-054	226.60	55	U	U	0	2	-	-
+RRC	Aa6	Ar6-059	226.63	60	P	E	0	2	M	59=mai tae pu ia mai tae oho
+RRC	Aa6	Ar6-002	226.5	2	U	E	0	1	-	-
+RRC	Aa6	Ar6-014	226.76	14	P	E	0	1	-	-
+RRC	Aa6	Ar6-044	226	45	P	E	0	1	-	-
+RRC	Aa6	Ar6-046	226	47	F	E	0	1	-	-
+RRC	Aa6	Ar6-054	226.60	55	U	U	0	1	-	-
+RRC	Aa6	Ar6-059	226.63	60	P	E	0	1	M	59=mai tae pu ia mai tae oho
+RRC	Aa6	Ar6-002	226.5	2	U	E	0	0	-	-
+RRC	Aa6	Ar6-014	226.76	14	P	E	0	0	-	-
+RRC	Aa6	Ar6-044	226	45	P	E	0	0	-	-
+RRC	Aa6	Ar6-046	226	47	F	E	0	0	-	-
+RRC	Aa6	Ar6-054	226.60	55	U	U	0	0	-	-
+RRC	Aa6	Ar6-059	226.63	60	P	E	0	0	-	-
+RRC	Aa6	Ar6-002	226.5	2	U	E	1	2	M	1=kua rere ko te manu
+RRC	Aa6	Ar6-014	226.76	14	P	E	1	2	-	-
+RRC	Aa6	Ar6-044	226	45	P	E	1	2	-	-
+RRC	Aa6	Ar6-046	226	47	F	E	1	2	R	49=kia ia etahi noho mata
+RRC	Aa6	Ar6-054	226.60	55	U	U	1	2	M	55=rere ki uta
+RRC	Aa6	Ar6-059	226.63	60	P	E	1	2	M	59=mai tae pu ia mai tae oho
+RRC	Aa6	Ar6-002	226.5	2	U	E	1	1	M	1=kua rere ko te manu
+RRC	Aa6	Ar6-014	226.76	14	P	E	1	1	-	-
+RRC	Aa6	Ar6-044	226	45	P	E	1	1	-	-
+RRC	Aa6	Ar6-046	226	47	F	E	1	1	-	-
+RRC	Aa6	Ar6-054	226.60	55	U	U	1	1	M	55=rere ki uta
+RRC	Aa6	Ar6-059	226.63	60	P	E	1	1	M	59=mai tae pu ia mai tae oho
+RRC	Aa6	Ar6-002	226.5	2	U	E	1	0	-	-
+RRC	Aa6	Ar6-014	226.76	14	P	E	1	0	-	-
+RRC	Aa6	Ar6-044	226	45	P	E	1	0	-	-
+RRC	Aa6	Ar6-046	226	47	F	E	1	0	-	-
+RRC	Aa6	Ar6-054	226.60	55	U	U	1	0	M	55=rere ki uta
+RRC	Aa6	Ar6-059	226.63	60	P	E	1	0	-	-
+RRC	Ab1	Av1-025	226.10	25	P	E	0	2	-	-
+RRC	Ab1	Av1-025	226.10	25	P	E	0	1	-	-
+RRC	Ab1	Av1-025	226.10	25	P	E	0	0	-	-
+RRC	Ab1	Av1-025	226.10	25	P	E	1	2	-	-
+RRC	Ab1	Av1-025	226.10	25	P	E	1	1	-	-
+RRC	Ab1	Av1-025	226.10	25	P	E	1	0	-	-
+RRC	Ab2	Av2-076	226	80	P	E	0	2	-	-
+RRC	Ab2	Av2-079	226.10	84	P	E	0	2	-	-
+RRC	Ab2	Av2-076	226	80	P	E	0	1	-	-
+RRC	Ab2	Av2-079	226.10	84	P	E	0	1	-	-
+RRC	Ab2	Av2-076	226	80	P	E	0	0	-	-
+RRC	Ab2	Av2-079	226.10	84	P	E	0	0	-	-
+RRC	Ab2	Av2-076	226	80	P	E	1	2	-	-
+RRC	Ab2	Av2-079	226.10	84	P	E	1	2	-	-
+RRC	Ab2	Av2-076	226	80	P	E	1	1	-	-
+RRC	Ab2	Av2-079	226.10	84	P	E	1	1	-	-
+RRC	Ab2	Av2-076	226	80	P	E	1	0	-	-
+RRC	Ab2	Av2-079	226.10	84	P	E	1	0	-	-
+RRC	Ab3	Av3-060	226	78	F	B	0	2	-	-
+RRC	Ab3	Av3-060	226	78	F	B	0	1	-	-
+RRC	Ab3	Av3-060	226	78	F	B	0	0	-	-
+RRC	Ab3	Av3-060	226	78	F	B	1	2	-	-
+RRC	Ab3	Av3-060	226	78	F	B	1	1	-	-
+RRC	Ab3	Av3-060	226	78	F	B	1	0	-	-
+RRC	Ab4	Av4-074	226.3	89	P	E	0	2	M	88=tagata oho
+RRC	Ab4	Av4-074	226.3	89	P	E	0	1	M	88=tagata oho
+RRC	Ab4	Av4-074	226.3	89	P	E	0	0	-	-
+RRC	Ab4	Av4-074	226.3	89	P	E	1	2	M	88=tagata oho
+RRC	Ab4	Av4-074	226.3	89	P	E	1	1	M	88=tagata oho
+RRC	Ab4	Av4-074	226.3	89	P	E	1	0	-	-
+RRC	Ab5	Av5-044	226	55	P	B	0	2	R	53=noho huki
+RRC	Ab5	Av5-075	226	93	P	E	0	2	-	-
+RRC	Ab5	Av5-044	226	55	P	B	0	1	-	-
+RRC	Ab5	Av5-075	226	93	P	E	0	1	-	-
+RRC	Ab5	Av5-044	226	55	P	B	0	0	-	-
+RRC	Ab5	Av5-075	226	93	P	E	0	0	-	-
+RRC	Ab5	Av5-044	226	55	P	B	1	2	R	53=noho huki
+RRC	Ab5	Av5-075	226	93	P	E	1	2	-	-
+RRC	Ab5	Av5-044	226	55	P	B	1	1	-	-
+RRC	Ab5	Av5-075	226	93	P	E	1	1	-	-
+RRC	Ab5	Av5-044	226	55	P	B	1	0	-	-
+RRC	Ab5	Av5-075	226	93	P	E	1	0	-	-
+RRC	Ab6	Av6-009	226.3	11	P	E	0	2	M	9=kua oho ia
+RRC	Ab6	Av6-009	226.3	11	P	E	0	1	-	-
+RRC	Ab6	Av6-009	226.3	11	P	E	0	0	-	-
+RRC	Ab6	Av6-009	226.3	11	P	E	1	2	M	9=kua oho ia
+RRC	Ab6	Av6-009	226.3	11	P	E	1	1	-	-
+RRC	Ab6	Av6-009	226.3	11	P	E	1	0	-	-
+RRC	Ab7	Av7-081	226	92	P	E	0	2	-	-
+RRC	Ab7	Av7-081	226	92	P	E	0	1	-	-
+RRC	Ab7	Av7-081	226	92	P	E	0	0	-	-
+RRC	Ab7	Av7-081	226	92	P	E	1	2	-	-
+RRC	Ab7	Av7-081	226	92	P	E	1	1	-	-
+RRC	Ab7	Av7-081	226	92	P	E	1	0	-	-
+RRC	Ca1	Cr1-017	226.74	17	F	E	0	2	-	-
+RRC	Ca1	Cr1-018	226.1.h	18	F	E	0	2	-	-
+RRC	Ca1	Cr1-017	226.74	17	F	E	0	1	-	-
+RRC	Ca1	Cr1-018	226.1.h	18	F	E	0	1	-	-
+RRC	Ca1	Cr1-017	226.74	17	F	E	0	0	-	-
+RRC	Ca1	Cr1-018	226.1.h	18	F	E	0	0	-	-
+RRC	Ca1	Cr1-017	226.74	17	F	E	1	2	-	-
+RRC	Ca1	Cr1-018	226.1.h	18	F	E	1	2	-	-
+RRC	Ca1	Cr1-017	226.74	17	F	E	1	1	-	-
+RRC	Ca1	Cr1-018	226.1.h	18	F	E	1	1	-	-
+RRC	Ca1	Cr1-017	226.74	17	F	E	1	0	-	-
+RRC	Ca1	Cr1-018	226.1.h	18	F	E	1	0	-	-
+RRC	Ca2	Cr2-002	226	2	F	B	0	2	M	4=tagata oho ki tona huaga
+RRC	Ca2	Cr2-004	226	4	F	B	0	2	M	5=kua oho
+RRC	Ca2	Cr2-007	226	7	F	E	0	2	M	8=tagata oho
+RRC	Ca2	Cr2-015	226	14	F	B	0	2	M	13=tagata oho
+RRC	Ca2	Cr2-002	226	2	F	B	0	1	-	-
+RRC	Ca2	Cr2-004	226	4	F	B	0	1	M	4=tagata oho ki tona huaga
+RRC	Ca2	Cr2-007	226	7	F	E	0	1	M	8=tagata oho
+RRC	Ca2	Cr2-015	226	14	F	B	0	1	M	13=tagata oho
+RRC	Ca2	Cr2-002	226	2	F	B	0	0	-	-
+RRC	Ca2	Cr2-004	226	4	F	B	0	0	M	4=tagata oho ki tona huaga
+RRC	Ca2	Cr2-007	226	7	F	E	0	0	-	-
+RRC	Ca2	Cr2-015	226	14	F	B	0	0	-	-
+RRC	Ca2	Cr2-002	226	2	F	B	1	2	M	4=tagata oho ki tona huaga
+RRC	Ca2	Cr2-004	226	4	F	B	1	2	M	5=kua oho
+RRC	Ca2	Cr2-007	226	7	F	E	1	2	M	6=manu rere|8=tagata oho
+RRC	Ca2	Cr2-015	226	14	F	B	1	2	M	13=tagata oho
+RRC	Ca2	Cr2-002	226	2	F	B	1	1	-	-
+RRC	Ca2	Cr2-004	226	4	F	B	1	1	M	4=tagata oho ki tona huaga
+RRC	Ca2	Cr2-007	226	7	F	E	1	1	M	6=manu rere|8=tagata oho
+RRC	Ca2	Cr2-015	226	14	F	B	1	1	M	13=tagata oho
+RRC	Ca2	Cr2-002	226	2	F	B	1	0	-	-
+RRC	Ca2	Cr2-004	226	4	F	B	1	0	M	4=tagata oho ki tona huaga
+RRC	Ca2	Cr2-007	226	7	F	E	1	0	-	-
+RRC	Ca2	Cr2-015	226	14	F	B	1	0	-	-
+RRC	Ca9	Cr9-027	200.200.226	26	U	B	0	2	-	-
+RRC	Ca9	Cr9-027	200.200.226	26	U	B	0	1	-	-
+RRC	Ca9	Cr9-027	200.200.226	26	U	B	0	0	-	-
+RRC	Ca9	Cr9-027	200.200.226	26	U	B	1	2	-	-
+RRC	Ca9	Cr9-027	200.200.226	26	U	B	1	1	-	-
+RRC	Ca9	Cr9-027	200.200.226	26	U	B	1	0	-	-
+RRC	Ca12	Cr12-006	226.62	6	F	E	0	2	-	-
+RRC	Ca12	Cr12-011	226	12	P	E	0	2	M	11=kua oho ra
+RRC	Ca12	Cr12-006	226.62	6	F	E	0	1	-	-
+RRC	Ca12	Cr12-011	226	12	P	E	0	1	M	11=kua oho ra
+RRC	Ca12	Cr12-006	226.62	6	F	E	0	0	-	-
+RRC	Ca12	Cr12-011	226	12	P	E	0	0	-	-
+RRC	Ca12	Cr12-006	226.62	6	F	E	1	2	-	-
+RRC	Ca12	Cr12-011	226	12	P	E	1	2	M	11=kua oho ra
+RRC	Ca12	Cr12-006	226.62	6	F	E	1	1	-	-
+RRC	Ca12	Cr12-011	226	12	P	E	1	1	M	11=kua oho ra
+RRC	Ca12	Cr12-006	226.62	6	F	E	1	0	-	-
+RRC	Ca12	Cr12-011	226	12	P	E	1	0	-	-
+RRC	Ca13	Cr13-004	226.3	4	P	U	0	2	-	-
+RRC	Ca13	Cr13-005	226.3	5	F	E	0	2	M	5=koia ra kua oho
+RRC	Ca13	Cr13-006	226	7	F	B	0	2	R	7=kua moe koia i toona tahoga kua pu
+RRC	Ca13	Cr13-004	226.3	4	P	U	0	1	-	-
+RRC	Ca13	Cr13-005	226.3	5	F	E	0	1	M	5=koia ra kua oho
+RRC	Ca13	Cr13-006	226	7	F	B	0	1	R	7=kua moe koia i toona tahoga kua pu
+RRC	Ca13	Cr13-004	226.3	4	P	U	0	0	-	-
+RRC	Ca13	Cr13-005	226.3	5	F	E	0	0	M	5=koia ra kua oho
+RRC	Ca13	Cr13-006	226	7	F	B	0	0	R	7=kua moe koia i toona tahoga kua pu
+RRC	Ca13	Cr13-004	226.3	4	P	U	1	2	M	5=koia ra kua oho
+RRC	Ca13	Cr13-005	226.3	5	F	E	1	2	M	6=manu rere
+RRC	Ca13	Cr13-006	226	7	F	B	1	2	R	7=kua moe koia i toona tahoga kua pu
+RRC	Ca13	Cr13-004	226.3	4	P	U	1	1	M	5=koia ra kua oho
+RRC	Ca13	Cr13-005	226.3	5	F	E	1	1	M	6=manu rere
+RRC	Ca13	Cr13-006	226	7	F	B	1	1	R	7=kua moe koia i toona tahoga kua pu
+RRC	Ca13	Cr13-004	226.3	4	P	U	1	0	-	-
+RRC	Ca13	Cr13-005	226.3	5	F	E	1	0	M	5=koia ra kua oho
+RRC	Ca13	Cr13-006	226	7	F	B	1	0	R	7=kua moe koia i toona tahoga kua pu
+RRC	Cb1	Cv1-021	10.226.71	21	P	B	0	2	R	23=manu moe ra
+RRC	Cb1	Cv1-021	10.226.71	21	P	B	0	1	-	-
+RRC	Cb1	Cv1-021	10.226.71	21	P	B	0	0	-	-
+RRC	Cb1	Cv1-021	10.226.71	21	P	B	1	2	R	23=manu moe ra
+RRC	Cb1	Cv1-021	10.226.71	21	P	B	1	1	-	-
+RRC	Cb1	Cv1-021	10.226.71	21	P	B	1	0	-	-
+RRC	Cb7	Cv7-028	226	31	P	B	0	2	-	-
+RRC	Cb7	Cv7-028	226	31	P	B	0	1	-	-
+RRC	Cb7	Cv7-028	226	31	P	B	0	0	-	-
+RRC	Cb7	Cv7-028	226	31	P	B	1	2	-	-
+RRC	Cb7	Cv7-028	226	31	P	B	1	1	-	-
+RRC	Cb7	Cv7-028	226	31	P	B	1	0	-	-
+RRC	Br1	Ba1-008	226	8	P	B	0	2	-	-
+RRC	Br1	Ba1-021	226	21	P	B	0	2	M	21=ka oho koe
+RRC	Br1	Ba1-008	226	8	P	B	0	1	-	-
+RRC	Br1	Ba1-021	226	21	P	B	0	1	M	21=ka oho koe
+RRC	Br1	Ba1-008	226	8	P	B	0	0	-	-
+RRC	Br1	Ba1-021	226	21	P	B	0	0	M	21=ka oho koe
+RRC	Br1	Ba1-008	226	8	P	B	1	2	-	-
+RRC	Br1	Ba1-021	226	21	P	B	1	2	M	21=ka oho koe
+RRC	Br1	Ba1-008	226	8	P	B	1	1	-	-
+RRC	Br1	Ba1-021	226	21	P	B	1	1	M	21=ka oho koe
+RRC	Br1	Ba1-008	226	8	P	B	1	0	-	-
+RRC	Br1	Ba1-021	226	21	P	B	1	0	M	21=ka oho koe
+RRC	Br2	Ba2-001	226.w.6	1	X	E	0	2	-	-
+RRC	Br2	Ba2-001	226.w.6	1	X	E	0	1	-	-
+RRC	Br2	Ba2-001	226.w.6	1	X	E	0	0	-	-
+RRC	Br2	Ba2-001	226.w.6	1	X	E	1	2	-	-
+RRC	Br2	Ba2-001	226.w.6	1	X	E	1	1	-	-
+RRC	Br2	Ba2-001	226.w.6	1	X	E	1	0	-	-
+RRC	Br6	Ba6-047	226	60	P	E	0	2	-	-
+RRC	Br6	Ba6-047	226	60	P	E	0	1	-	-
+RRC	Br6	Ba6-047	226	60	P	E	0	0	-	-
+RRC	Br6	Ba6-047	226	60	P	E	1	2	-	-
+RRC	Br6	Ba6-047	226	60	P	E	1	1	-	-
+RRC	Br6	Ba6-047	226	60	P	E	1	0	-	-
+RRC	Br7	Ba7-013	226	14	P	E	0	2	-	-
+RRC	Br7	Ba7-014	226.8.10	16	P	E	0	2	M	17=e tagata oho era
+RRC	Br7	Ba7-013	226	14	P	E	0	1	-	-
+RRC	Br7	Ba7-014	226.8.10	16	P	E	0	1	M	17=e tagata oho era
+RRC	Br7	Ba7-013	226	14	P	E	0	0	-	-
+RRC	Br7	Ba7-014	226.8.10	16	P	E	0	0	-	-
+RRC	Br7	Ba7-013	226	14	P	E	1	2	-	-
+RRC	Br7	Ba7-014	226.8.10	16	P	E	1	2	M	17=e tagata oho era
+RRC	Br7	Ba7-013	226	14	P	E	1	1	-	-
+RRC	Br7	Ba7-014	226.8.10	16	P	E	1	1	M	17=e tagata oho era
+RRC	Br7	Ba7-013	226	14	P	E	1	0	-	-
+RRC	Br7	Ba7-014	226.8.10	16	P	E	1	0	-	-
+RRC	Br9	Ba9-017	226	19	P	B	0	2	-	-
+RRC	Br9	Ba9-031	226	35	P	B	0	2	-	-
+RRC	Br9	Ba9-017	226	19	P	B	0	1	-	-
+RRC	Br9	Ba9-031	226	35	P	B	0	1	-	-
+RRC	Br9	Ba9-017	226	19	P	B	0	0	-	-
+RRC	Br9	Ba9-031	226	35	P	B	0	0	-	-
+RRC	Br9	Ba9-017	226	19	P	B	1	2	-	-
+RRC	Br9	Ba9-031	226	35	P	B	1	2	-	-
+RRC	Br9	Ba9-017	226	19	P	B	1	1	-	-
+RRC	Br9	Ba9-031	226	35	P	B	1	1	-	-
+RRC	Br9	Ba9-017	226	19	P	B	1	0	-	-
+RRC	Br9	Ba9-031	226	35	P	B	1	0	-	-
+RRC	Br10	Ba10-012	226.76	13	P	E	0	2	R	15=kua moe ko hau tea
+RRC	Br10	Ba10-012	226.76	13	P	E	0	1	-	-
+RRC	Br10	Ba10-012	226.76	13	P	E	0	0	-	-
+RRC	Br10	Ba10-012	226.76	13	P	E	1	2	M	14=kua rere ki to ragi
+RRC	Br10	Ba10-012	226.76	13	P	E	1	1	M	14=kua rere ki to ragi
+RRC	Br10	Ba10-012	226.76	13	P	E	1	0	-	-
+RRC	Bv1	Bb1-010	226	11	F	B	0	2	-	-
+RRC	Bv1	Bb1-029	226.22f	33	P	E	0	2	-	-
+RRC	Bv1	Bb1-010	226	11	F	B	0	1	-	-
+RRC	Bv1	Bb1-029	226.22f	33	P	E	0	1	-	-
+RRC	Bv1	Bb1-010	226	11	F	B	0	0	-	-
+RRC	Bv1	Bb1-029	226.22f	33	P	E	0	0	-	-
+RRC	Bv1	Bb1-010	226	11	F	B	1	2	M	11=ka rere ki te huaga
+RRC	Bv1	Bb1-029	226.22f	33	P	E	1	2	-	-
+RRC	Bv1	Bb1-010	226	11	F	B	1	1	M	11=ka rere ki te huaga
+RRC	Bv1	Bb1-029	226.22f	33	P	E	1	1	-	-
+RRC	Bv1	Bb1-010	226	11	F	B	1	0	M	11=ka rere ki te huaga
+RRC	Bv1	Bb1-029	226.22f	33	P	E	1	0	-	-
+RRC	Bv2	Bb2-022	226.79	26	P	E	0	2	-	-
+RRC	Bv2	Bb2-043	226.76	52	P	E	0	2	-	-
+RRC	Bv2	Bb2-022	226.79	26	P	E	0	1	-	-
+RRC	Bv2	Bb2-043	226.76	52	P	E	0	1	-	-
+RRC	Bv2	Bb2-022	226.79	26	P	E	0	0	-	-
+RRC	Bv2	Bb2-043	226.76	52	P	E	0	0	-	-
+RRC	Bv2	Bb2-022	226.79	26	P	E	1	2	-	-
+RRC	Bv2	Bb2-043	226.76	52	P	E	1	2	M	51=kua rere te tagata
+RRC	Bv2	Bb2-022	226.79	26	P	E	1	1	-	-
+RRC	Bv2	Bb2-043	226.76	52	P	E	1	1	M	51=kua rere te tagata
+RRC	Bv2	Bb2-022	226.79	26	P	E	1	0	-	-
+RRC	Bv2	Bb2-043	226.76	52	P	E	1	0	-	-
+RRC	Bv6	Bb6-037	226	43	P	E	0	2	M	43=kua oho te tagata
+RRC	Bv6	Bb6-038	226	44	P	E	0	2	M	44=kua oho ki mua kia ia
+RRC	Bv6	Bb6-041	226.amputate	48	P	B	0	2	-	-
+RRC	Bv6	Bb6-037	226	43	P	E	0	1	M	43=kua oho te tagata
+RRC	Bv6	Bb6-038	226	44	P	E	0	1	M	44=kua oho ki mua kia ia
+RRC	Bv6	Bb6-041	226.amputate	48	P	B	0	1	-	-
+RRC	Bv6	Bb6-037	226	43	P	E	0	0	M	43=kua oho te tagata
+RRC	Bv6	Bb6-038	226	44	P	E	0	0	M	44=kua oho ki mua kia ia
+RRC	Bv6	Bb6-041	226.amputate	48	P	B	0	0	-	-
+RRC	Bv6	Bb6-037	226	43	P	E	1	2	M	43=kua oho te tagata
+RRC	Bv6	Bb6-038	226	44	P	E	1	2	M	44=kua oho ki mua kia ia
+RRC	Bv6	Bb6-041	226.amputate	48	P	B	1	2	M	46=ka rere te manu
+RRC	Bv6	Bb6-037	226	43	P	E	1	1	M	43=kua oho te tagata
+RRC	Bv6	Bb6-038	226	44	P	E	1	1	M	44=kua oho ki mua kia ia
+RRC	Bv6	Bb6-041	226.amputate	48	P	B	1	1	-	-
+RRC	Bv6	Bb6-037	226	43	P	E	1	0	M	43=kua oho te tagata
+RRC	Bv6	Bb6-038	226	44	P	E	1	0	M	44=kua oho ki mua kia ia
+RRC	Bv6	Bb6-041	226.amputate	48	P	B	1	0	-	-
+RRC	Bv7	Bb7-008	226	11	P	E	0	2	-	-
+RRC	Bv7	Bb7-009	226	12	P	E	0	2	R	12=kua moe atu te manu
+RRC	Bv7	Bb7-025	226.48	33	P	E	0	2	-	-
+RRC	Bv7	Bb7-027	226.48	36	P	E	0	2	-	-
+RRC	Bv7	Bb7-029	226.48	39	P	E	0	2	-	-
+RRC	Bv7	Bb7-033	226.45	44	P	B	0	2	R	44=e tagata noho
+RRC	Bv7	Bb7-008	226	11	P	E	0	1	-	-
+RRC	Bv7	Bb7-009	226	12	P	E	0	1	R	12=kua moe atu te manu
+RRC	Bv7	Bb7-025	226.48	33	P	E	0	1	-	-
+RRC	Bv7	Bb7-027	226.48	36	P	E	0	1	-	-
+RRC	Bv7	Bb7-029	226.48	39	P	E	0	1	-	-
+RRC	Bv7	Bb7-033	226.45	44	P	B	0	1	R	44=e tagata noho
+RRC	Bv7	Bb7-008	226	11	P	E	0	0	-	-
+RRC	Bv7	Bb7-009	226	12	P	E	0	0	R	12=kua moe atu te manu
+RRC	Bv7	Bb7-025	226.48	33	P	E	0	0	-	-
+RRC	Bv7	Bb7-027	226.48	36	P	E	0	0	-	-
+RRC	Bv7	Bb7-029	226.48	39	P	E	0	0	-	-
+RRC	Bv7	Bb7-033	226.45	44	P	B	0	0	R	44=e tagata noho
+RRC	Bv7	Bb7-008	226	11	P	E	1	2	-	-
+RRC	Bv7	Bb7-009	226	12	P	E	1	2	R	12=kua moe atu te manu
+RRC	Bv7	Bb7-025	226.48	33	P	E	1	2	M	34=koia kua rere
+RRC	Bv7	Bb7-027	226.48	36	P	E	1	2	M	35=ki ruga o rere te taketake
+RRC	Bv7	Bb7-029	226.48	39	P	E	1	2	-	-
+RRC	Bv7	Bb7-033	226.45	44	P	B	1	2	R	44=e tagata noho
+RRC	Bv7	Bb7-008	226	11	P	E	1	1	-	-
+RRC	Bv7	Bb7-009	226	12	P	E	1	1	R	12=kua moe atu te manu
+RRC	Bv7	Bb7-025	226.48	33	P	E	1	1	M	34=koia kua rere
+RRC	Bv7	Bb7-027	226.48	36	P	E	1	1	M	35=ki ruga o rere te taketake
+RRC	Bv7	Bb7-029	226.48	39	P	E	1	1	-	-
+RRC	Bv7	Bb7-033	226.45	44	P	B	1	1	R	44=e tagata noho
+RRC	Bv7	Bb7-008	226	11	P	E	1	0	-	-
+RRC	Bv7	Bb7-009	226	12	P	E	1	0	R	12=kua moe atu te manu
+RRC	Bv7	Bb7-025	226.48	33	P	E	1	0	-	-
+RRC	Bv7	Bb7-027	226.48	36	P	E	1	0	-	-
+RRC	Bv7	Bb7-029	226.48	39	P	E	1	0	-	-
+RRC	Bv7	Bb7-033	226.45	44	P	B	1	0	R	44=e tagata noho
+RRC	Bv9	Bb9-049	226	59	P	B	0	2	-	-
+RRC	Bv9	Bb9-049	226	59	P	B	0	1	-	-
+RRC	Bv9	Bb9-049	226	59	P	B	0	0	-	-
+RRC	Bv9	Bb9-049	226	59	P	B	1	2	-	-
+RRC	Bv9	Bb9-049	226	59	P	B	1	1	-	-
+RRC	Bv9	Bb9-049	226	59	P	B	1	0	-	-
+RRC	Bv10	Bb10-021	226	22	P	B	0	2	M	24=koia kua oho
+RRC	Bv10	Bb10-021	226	22	P	B	0	1	-	-
+RRC	Bv10	Bb10-021	226	22	P	B	0	0	-	-
+RRC	Bv10	Bb10-021	226	22	P	B	1	2	M	24=koia kua oho
+RRC	Bv10	Bb10-021	226	22	P	B	1	1	-	-
+RRC	Bv10	Bb10-021	226	22	P	B	1	0	-	-
+RRC	Bv11	Bb11-016	226.40.48	20	X	U	0	2	M	20=ka oho te rei
+RRC	Bv11	Bb11-026	226	32	P	E	0	2	-	-
+RRC	Bv11	Bb11-027	226	33	P	E	0	2	M	33=kua oho ia i te henua
+RRC	Bv11	Bb11-016	226.40.48	20	X	U	0	1	M	20=ka oho te rei
+RRC	Bv11	Bb11-026	226	32	P	E	0	1	-	-
+RRC	Bv11	Bb11-027	226	33	P	E	0	1	M	33=kua oho ia i te henua
+RRC	Bv11	Bb11-016	226.40.48	20	X	U	0	0	M	20=ka oho te rei
+RRC	Bv11	Bb11-026	226	32	P	E	0	0	-	-
+RRC	Bv11	Bb11-027	226	33	P	E	0	0	M	33=kua oho ia i te henua
+RRC	Bv11	Bb11-016	226.40.48	20	X	U	1	2	M	20=ka oho te rei
+RRC	Bv11	Bb11-026	226	32	P	E	1	2	-	-
+RRC	Bv11	Bb11-027	226	33	P	E	1	2	M	33=kua oho ia i te henua
+RRC	Bv11	Bb11-016	226.40.48	20	X	U	1	1	M	20=ka oho te rei
+RRC	Bv11	Bb11-026	226	32	P	E	1	1	-	-
+RRC	Bv11	Bb11-027	226	33	P	E	1	1	M	33=kua oho ia i te henua
+RRC	Bv11	Bb11-016	226.40.48	20	X	U	1	0	M	20=ka oho te rei
+RRC	Bv11	Bb11-026	226	32	P	E	1	0	-	-
+RRC	Bv11	Bb11-027	226	33	P	E	1	0	M	33=kua oho ia i te henua
+RRC	Bv12	Bb12-018	226.4.6	24	P	E	0	2	-	-
+RRC	Bv12	Bb12-018	226.4.6	24	P	E	0	1	-	-
+RRC	Bv12	Bb12-018	226.4.6	24	P	E	0	0	-	-
+RRC	Bv12	Bb12-018	226.4.6	24	P	E	1	2	M	23=ka rere koe
+RRC	Bv12	Bb12-018	226.4.6	24	P	E	1	1	M	23=ka rere koe
+RRC	Bv12	Bb12-018	226.4.6	24	P	E	1	0	-	-
+RRC	Er4	Er4-030	226.40.48.egghead	41	X	E	0	2	-	-
+RRC	Er4	Er4-030	226.40.48.egghead	41	X	E	0	1	-	-
+RRC	Er4	Er4-030	226.40.48.egghead	41	X	E	0	0	-	-
+RRC	Er4	Er4-030	226.40.48.egghead	41	X	E	1	2	M	42=tagata rere
+RRC	Er4	Er4-030	226.40.48.egghead	41	X	E	1	1	M	42=tagata rere
+RRC	Er4	Er4-030	226.40.48.egghead	41	X	E	1	0	-	-
+RRC	Er5	Er5-001	226	1	F	B	0	2	M	1=tagata oho
+RRC	Er5	Er5-004	226	5	F	U	0	2	-	-
+RRC	Er5	Er5-007	226	8	F	U	0	2	-	-
+RRC	Er5	Er5-028	226	34	F	U	0	2	-	-
+RRC	Er5	Er5-001	226	1	F	B	0	1	M	1=tagata oho
+RRC	Er5	Er5-004	226	5	F	U	0	1	-	-
+RRC	Er5	Er5-007	226	8	F	U	0	1	-	-
+RRC	Er5	Er5-028	226	34	F	U	0	1	-	-
+RRC	Er5	Er5-001	226	1	F	B	0	0	M	1=tagata oho
+RRC	Er5	Er5-004	226	5	F	U	0	0	-	-
+RRC	Er5	Er5-007	226	8	F	U	0	0	-	-
+RRC	Er5	Er5-028	226	34	F	U	0	0	-	-
+RRC	Er5	Er5-001	226	1	F	B	1	2	M	1=tagata oho
+RRC	Er5	Er5-004	226	5	F	U	1	2	-	-
+RRC	Er5	Er5-007	226	8	F	U	1	2	-	-
+RRC	Er5	Er5-028	226	34	F	U	1	2	-	-
+RRC	Er5	Er5-001	226	1	F	B	1	1	M	1=tagata oho
+RRC	Er5	Er5-004	226	5	F	U	1	1	-	-
+RRC	Er5	Er5-007	226	8	F	U	1	1	-	-
+RRC	Er5	Er5-028	226	34	F	U	1	1	-	-
+RRC	Er5	Er5-001	226	1	F	B	1	0	M	1=tagata oho
+RRC	Er5	Er5-004	226	5	F	U	1	0	-	-
+RRC	Er5	Er5-007	226	8	F	U	1	0	-	-
+RRC	Er5	Er5-028	226	34	F	U	1	0	-	-
+RRC	Er7	Er7-036	226	43	F	B	0	2	-	-
+RRC	Er7	Er7-036	226	43	F	B	0	1	-	-
+RRC	Er7	Er7-036	226	43	F	B	0	0	-	-
+RRC	Er7	Er7-036	226	43	F	B	1	2	M	42=ka rere
+RRC	Er7	Er7-036	226	43	F	B	1	1	M	42=ka rere
+RRC	Er7	Er7-036	226	43	F	B	1	0	-	-
+RRC	Er8	Er8-024	226	33	F	E	0	2	-	-
+RRC	Er8	Er8-024	226	33	F	E	0	1	-	-
+RRC	Er8	Er8-024	226	33	F	E	0	0	-	-
+RRC	Er8	Er8-024	226	33	F	E	1	2	-	-
+RRC	Er8	Er8-024	226	33	F	E	1	1	-	-
+RRC	Er8	Er8-024	226	33	F	E	1	0	-	-
+RRC	Er9	Er9-005	226	6	U	E	0	2	M	5=kua oho te vae
+RRC	Er9	Er9-005	226	6	U	E	0	1	M	5=kua oho te vae
+RRC	Er9	Er9-005	226	6	U	E	0	0	-	-
+RRC	Er9	Er9-005	226	6	U	E	1	2	M	5=kua oho te vae
+RRC	Er9	Er9-005	226	6	U	E	1	1	M	5=kua oho te vae
+RRC	Er9	Er9-005	226	6	U	E	1	0	-	-
+RRC	Ev1	Ev1-021	226	20	F	B	0	2	-	-
+RRC	Ev1	Ev1-008	226.3	34	P	B	0	2	-	-
+RRC	Ev1	Ev1-021	226	20	F	B	0	1	-	-
+RRC	Ev1	Ev1-008	226.3	34	P	B	0	1	-	-
+RRC	Ev1	Ev1-021	226	20	F	B	0	0	-	-
+RRC	Ev1	Ev1-008	226.3	34	P	B	0	0	-	-
+RRC	Ev1	Ev1-021	226	20	F	B	1	2	-	-
+RRC	Ev1	Ev1-008	226.3	34	P	B	1	2	-	-
+RRC	Ev1	Ev1-021	226	20	F	B	1	1	-	-
+RRC	Ev1	Ev1-008	226.3	34	P	B	1	1	-	-
+RRC	Ev1	Ev1-021	226	20	F	B	1	0	-	-
+RRC	Ev1	Ev1-008	226.3	34	P	B	1	0	-	-
+RRC	Ev2	Ev2-013	47.226	26	U	B	0	2	R	26=noho maitaki
+RRC	Ev2	Ev2-013	47.226	26	U	B	0	1	R	26=noho maitaki
+RRC	Ev2	Ev2-013	47.226	26	U	B	0	0	R	26=noho maitaki
+RRC	Ev2	Ev2-013	47.226	26	U	B	1	2	R	26=noho maitaki
+RRC	Ev2	Ev2-013	47.226	26	U	B	1	1	R	26=noho maitaki
+RRC	Ev2	Ev2-013	47.226	26	U	B	1	0	R	26=noho maitaki
+RRC	Ev3	Ev3-005	226	44	P	E	0	2	M	45=oho mai kia ia
+RRC	Ev3	Ev3-001	226	49	F	B	0	2	-	-
+RRC	Ev3	Ev3-005	226	44	P	E	0	1	M	45=oho mai kia ia
+RRC	Ev3	Ev3-001	226	49	F	B	0	1	-	-
+RRC	Ev3	Ev3-005	226	44	P	E	0	0	-	-
+RRC	Ev3	Ev3-001	226	49	F	B	0	0	-	-
+RRC	Ev3	Ev3-005	226	44	P	E	1	2	M	45=oho mai kia ia
+RRC	Ev3	Ev3-001	226	49	F	B	1	2	-	-
+RRC	Ev3	Ev3-005	226	44	P	E	1	1	M	45=oho mai kia ia
+RRC	Ev3	Ev3-001	226	49	F	B	1	1	-	-
+RRC	Ev3	Ev3-005	226	44	P	E	1	0	-	-
+RRC	Ev3	Ev3-001	226	49	F	B	1	0	-	-
+RRC	Ev5	Ev5-036	226	2	F	B	0	2	-	-
+RRC	Ev5	Ev5-033	226	6	F	E	0	2	-	-
+RRC	Ev5	Ev5-036	226	2	F	B	0	1	-	-
+RRC	Ev5	Ev5-033	226	6	F	E	0	1	-	-
+RRC	Ev5	Ev5-036	226	2	F	B	0	0	-	-
+RRC	Ev5	Ev5-033	226	6	F	E	0	0	-	-
+RRC	Ev5	Ev5-036	226	2	F	B	1	2	-	-
+RRC	Ev5	Ev5-033	226	6	F	E	1	2	-	-
+RRC	Ev5	Ev5-036	226	2	F	B	1	1	-	-
+RRC	Ev5	Ev5-033	226	6	F	E	1	1	-	-
+RRC	Ev5	Ev5-036	226	2	F	B	1	0	-	-
+RRC	Ev5	Ev5-033	226	6	F	E	1	0	-	-
+RRC	Ev6	Ev6-015	226	28	P	E	0	2	-	-
+RRC	Ev6	Ev6-015	226	28	P	E	0	1	-	-
+RRC	Ev6	Ev6-015	226	28	P	E	0	0	-	-
+RRC	Ev6	Ev6-015	226	28	P	E	1	2	-	-
+RRC	Ev6	Ev6-015	226	28	P	E	1	1	-	-
+RRC	Ev6	Ev6-015	226	28	P	E	1	0	-	-
+RRC	Ev7	Ev7-012	226.76	34	F	U	0	2	-	-
+RRC	Ev7	Ev7-012	226.76	34	F	U	0	1	-	-
+RRC	Ev7	Ev7-012	226.76	34	F	U	0	0	-	-
+RRC	Ev7	Ev7-012	226.76	34	F	U	1	2	-	-
+RRC	Ev7	Ev7-012	226.76	34	F	U	1	1	-	-
+RRC	Ev7	Ev7-012	226.76	34	F	U	1	0	-	-
+RRC	Ev8	Ev8-036	226	8	P	E	0	2	M	10=kua oho mai
+RRC	Ev8	Ev8-036	226	8	P	E	0	1	-	-
+RRC	Ev8	Ev8-036	226	8	P	E	0	0	-	-
+RRC	Ev8	Ev8-036	226	8	P	E	1	2	M	10=kua oho mai
+RRC	Ev8	Ev8-036	226	8	P	E	1	1	-	-
+RRC	Ev8	Ev8-036	226	8	P	E	1	0	-	-
