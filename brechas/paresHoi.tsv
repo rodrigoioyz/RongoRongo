@@ -1,0 +1,145 @@
+c	zona	norm	signo	r	par	lin	h	ids	pares	comparables	superan	empatan	mismoN	superanN	empatanN
+RRC	todo	0	62	1	hoi hatu	4	1	Ca3	2667	358	4	14	102	1	13
+RRC	todo	0	62	1	hoi haatu	2	2	Ca12 Cb13	2667	904	0	2	370	0	2
+RRC	todo	0	62	2	hoi hatu	4	2	Ca2 Ca3	2667	358	0	2	102	0	2
+RRC	todo	0	62	2	hoi haatu	2	2	Ca12 Cb13	2667	904	0	3	370	0	3
+RRC	todo	0	62	3	hoi hatu	4	3	Ca2 Ca3 Ev6	2667	358	0	1	102	0	1
+RRC	todo	0	62	3	hoi haatu	2	2	Ca12 Cb13	2667	904	0	4	370	0	4
+RRC	todo	0	6	1	hoi hatu	4	0	-	2667	358	255	103	102	59	43
+RRC	todo	0	6	1	hoi haatu	2	0	-	2667	904	429	475	370	100	270
+RRC	todo	0	6	2	hoi hatu	4	2	Ca2 Ev6	2667	358	30	31	102	8	24
+RRC	todo	0	6	2	hoi haatu	2	0	-	2667	904	535	369	370	142	228
+RRC	todo	0	6	3	hoi hatu	4	2	Ca2 Ev6	2667	358	58	52	102	14	32
+RRC	todo	0	6	3	hoi haatu	2	0	-	2667	904	620	284	370	184	186
+RRC	todo	0	74	1	hoi hatu	4	0	-	2667	358	104	254	102	18	84
+RRC	todo	0	74	1	hoi haatu	2	0	-	2667	904	157	747	370	32	338
+RRC	todo	0	74	2	hoi hatu	4	1	Ca2	2667	358	20	20	102	6	18
+RRC	todo	0	74	2	hoi haatu	2	0	-	2667	904	206	698	370	47	323
+RRC	todo	0	74	3	hoi hatu	4	2	Ca2 Ca3	2667	358	3	7	102	1	6
+RRC	todo	0	74	3	hoi haatu	2	0	-	2667	904	255	649	370	60	310
+RRC	todo	1	62	1	hoi hatu	6	3	Ca3 Ca12 Cb13	2623	203	0	1	36	0	1
+RRC	todo	1	62	2	hoi hatu	6	4	Ca2 Ca3 Ca12 Cb13	2623	203	0	1	36	0	1
+RRC	todo	1	62	3	hoi hatu	6	5	Ca2 Ca3 Ca12 Cb13 Ev6	2623	203	0	1	36	0	1
+RRC	todo	1	6	1	hoi hatu	6	0	-	2623	203	171	32	36	26	10
+RRC	todo	1	6	2	hoi hatu	6	2	Ca2 Ev6	2623	203	72	18	36	4	13
+RRC	todo	1	6	3	hoi hatu	6	2	Ca2 Ev6	2623	203	104	21	36	11	15
+RRC	todo	1	74	1	hoi hatu	6	0	-	2623	203	86	117	36	11	25
+RRC	todo	1	74	2	hoi hatu	6	1	Ca2	2623	203	26	11	36	2	11
+RRC	todo	1	74	3	hoi hatu	6	2	Ca2 Ca3	2623	203	6	7	36	0	7
+RRC	sinCa2	0	62	1	hoi hatu	3	1	Ca3	2659	531	3	20	175	2	20
+RRC	sinCa2	0	62	1	hoi haatu	2	2	Ca12 Cb13	2659	899	0	2	368	0	2
+RRC	sinCa2	0	62	2	hoi hatu	3	1	Ca3	2659	531	4	28	175	2	26
+RRC	sinCa2	0	62	2	hoi haatu	2	2	Ca12 Cb13	2659	899	0	3	368	0	3
+RRC	sinCa2	0	62	3	hoi hatu	3	2	Ca3 Ev6	2659	531	0	4	175	0	4
+RRC	sinCa2	0	62	3	hoi haatu	2	2	Ca12 Cb13	2659	899	0	4	368	0	4
+RRC	sinCa2	0	6	1	hoi hatu	3	0	-	2659	531	328	203	175	73	102
+RRC	sinCa2	0	6	1	hoi haatu	2	0	-	2659	899	427	472	368	99	269
+RRC	sinCa2	0	6	2	hoi hatu	3	1	Ev6	2659	531	138	98	175	18	79
+RRC	sinCa2	0	6	2	hoi haatu	2	0	-	2659	899	533	366	368	142	226
+RRC	sinCa2	0	6	3	hoi hatu	3	1	Ev6	2659	531	202	111	175	30	90
+RRC	sinCa2	0	6	3	hoi haatu	2	0	-	2659	899	618	281	368	184	184
+RRC	sinCa2	0	74	1	hoi hatu	3	0	-	2659	531	124	407	175	20	155
+RRC	sinCa2	0	74	1	hoi haatu	2	0	-	2659	899	156	743	368	32	336
+RRC	sinCa2	0	74	2	hoi hatu	3	0	-	2659	531	155	376	175	22	153
+RRC	sinCa2	0	74	2	hoi haatu	2	0	-	2659	899	201	698	368	46	322
+RRC	sinCa2	0	74	3	hoi hatu	3	1	Ca3	2659	531	18	31	175	5	25
+RRC	sinCa2	0	74	3	hoi haatu	2	0	-	2659	899	251	648	368	59	309
+RRC	sinCa2	1	62	1	hoi hatu	5	3	Ca3 Ca12 Cb13	2615	255	0	2	53	0	2
+RRC	sinCa2	1	62	2	hoi hatu	5	3	Ca3 Ca12 Cb13	2615	255	0	2	53	0	2
+RRC	sinCa2	1	62	3	hoi hatu	5	4	Ca3 Ca12 Cb13 Ev6	2615	255	0	1	53	0	1
+RRC	sinCa2	1	6	1	hoi hatu	5	0	-	2615	255	197	58	53	26	27
+RRC	sinCa2	1	6	2	hoi hatu	5	1	Ev6	2615	255	154	25	53	18	22
+RRC	sinCa2	1	6	3	hoi hatu	5	1	Ev6	2615	255	179	23	53	24	21
+RRC	sinCa2	1	74	1	hoi hatu	5	0	-	2615	255	88	167	53	2	51
+RRC	sinCa2	1	74	2	hoi hatu	5	0	-	2615	255	111	144	53	4	49
+RRC	sinCa2	1	74	3	hoi hatu	5	1	Ca3	2615	255	37	7	53	2	7
+RRC	sinC	0	62	1	hoi hatu	2	0	-	2395	778	156	622	325	30	295
+RRC	sinC	0	62	2	hoi hatu	2	0	-	2395	778	206	572	325	41	284
+RRC	sinC	0	62	3	hoi hatu	2	1	Ev6	2395	778	7	65	325	3	61
+RRC	sinC	0	6	1	hoi hatu	2	0	-	2395	778	375	403	325	92	233
+RRC	sinC	0	6	2	hoi hatu	2	1	Ev6	2395	778	76	144	325	24	112
+RRC	sinC	0	6	3	hoi hatu	2	1	Ev6	2395	778	130	187	325	39	133
+RRC	sinC	0	74	1	hoi hatu	2	0	-	2395	778	138	640	325	29	296
+RRC	sinC	0	74	2	hoi hatu	2	0	-	2395	778	174	604	325	38	287
+RRC	sinC	0	74	3	hoi hatu	2	0	-	2395	778	218	560	325	49	276
+RRC	sinC	1	62	1	hoi hatu	2	0	-	2356	772	156	616	317	29	288
+RRC	sinC	1	62	2	hoi hatu	2	0	-	2356	772	204	568	317	40	277
+RRC	sinC	1	62	3	hoi hatu	2	1	Ev6	2356	772	7	65	317	2	61
+RRC	sinC	1	6	1	hoi hatu	2	0	-	2356	772	375	397	317	93	224
+RRC	sinC	1	6	2	hoi hatu	2	1	Ev6	2356	772	76	142	317	24	112
+RRC	sinC	1	6	3	hoi hatu	2	1	Ev6	2356	772	132	181	317	40	130
+RRC	sinC	1	74	1	hoi hatu	2	0	-	2356	772	138	634	317	29	288
+RRC	sinC	1	74	2	hoi hatu	2	0	-	2356	772	176	596	317	37	280
+RRC	sinC	1	74	3	hoi hatu	2	0	-	2356	772	218	554	317	47	270
+T	todo	0	62	1	hoi hatu	4	0	-	2667	358	71	287	102	9	93
+T	todo	0	62	1	hoi haatu	2	1	Cb13	2667	904	1	11	370	0	11
+T	todo	0	62	2	hoi hatu	4	1	Ca2	2667	358	2	18	102	0	18
+T	todo	0	62	2	hoi haatu	2	1	Cb13	2667	904	2	20	370	0	20
+T	todo	0	62	3	hoi hatu	4	1	Ca2	2667	358	3	22	102	1	21
+T	todo	0	62	3	hoi haatu	2	1	Cb13	2667	904	2	28	370	0	27
+T	todo	0	6	1	hoi hatu	4	0	-	2667	358	195	163	102	37	65
+T	todo	0	6	1	hoi haatu	2	0	-	2667	904	287	617	370	53	317
+T	todo	0	6	2	hoi hatu	4	0	-	2667	358	250	108	102	54	48
+T	todo	0	6	2	hoi haatu	2	0	-	2667	904	389	515	370	83	287
+T	todo	0	6	3	hoi hatu	4	1	Ca2	2667	358	99	54	102	20	43
+T	todo	0	6	3	hoi haatu	2	1	Ca12	2667	904	35	108	370	11	92
+T	todo	0	74	1	hoi hatu	4	0	-	2667	358	102	256	102	17	85
+T	todo	0	74	1	hoi haatu	2	0	-	2667	904	158	746	370	33	337
+T	todo	0	74	2	hoi hatu	4	1	Ca2	2667	358	27	20	102	9	18
+T	todo	0	74	2	hoi haatu	2	0	-	2667	904	234	670	370	48	322
+T	todo	0	74	3	hoi hatu	4	1	Ca2	2667	358	32	33	102	9	25
+T	todo	0	74	3	hoi haatu	2	0	-	2667	904	281	623	370	61	309
+T	todo	1	62	1	hoi hatu	6	1	Cb13	2623	203	1	4	36	0	4
+T	todo	1	62	2	hoi hatu	6	2	Ca2 Cb13	2623	203	0	2	36	0	2
+T	todo	1	62	3	hoi hatu	6	2	Ca2 Cb13	2623	203	0	2	36	0	2
+T	todo	1	6	1	hoi hatu	6	0	-	2623	203	136	67	36	17	19
+T	todo	1	6	2	hoi hatu	6	0	-	2623	203	165	38	36	22	14
+T	todo	1	6	3	hoi hatu	6	2	Ca2 Ca12	2623	203	28	12	36	2	7
+T	todo	1	74	1	hoi hatu	6	0	-	2623	203	85	118	36	10	26
+T	todo	1	74	2	hoi hatu	6	1	Ca2	2623	203	35	17	36	1	14
+T	todo	1	74	3	hoi hatu	6	1	Ca2	2623	203	52	18	36	2	15
+T	sinCa2	0	62	1	hoi hatu	3	0	-	2659	531	77	454	175	7	168
+T	sinCa2	0	62	1	hoi haatu	2	1	Cb13	2659	899	1	11	368	0	11
+T	sinCa2	0	62	2	hoi hatu	3	0	-	2659	531	110	421	175	10	165
+T	sinCa2	0	62	2	hoi haatu	2	1	Cb13	2659	899	1	21	368	0	21
+T	sinCa2	0	62	3	hoi hatu	3	0	-	2659	531	141	390	175	19	156
+T	sinCa2	0	62	3	hoi haatu	2	1	Cb13	2659	899	1	28	368	0	27
+T	sinCa2	0	6	1	hoi hatu	3	0	-	2659	531	233	298	175	38	137
+T	sinCa2	0	6	1	hoi haatu	2	0	-	2659	899	287	612	368	54	314
+T	sinCa2	0	6	2	hoi hatu	3	0	-	2659	531	302	229	175	54	121
+T	sinCa2	0	6	2	hoi haatu	2	0	-	2659	899	386	513	368	84	284
+T	sinCa2	0	6	3	hoi hatu	3	0	-	2659	531	341	190	175	74	101
+T	sinCa2	0	6	3	hoi haatu	2	1	Ca12	2659	899	35	108	368	12	92
+T	sinCa2	0	74	1	hoi hatu	3	0	-	2659	531	124	407	175	22	153
+T	sinCa2	0	74	1	hoi haatu	2	0	-	2659	899	158	741	368	34	334
+T	sinCa2	0	74	2	hoi hatu	3	0	-	2659	531	182	349	175	33	142
+T	sinCa2	0	74	2	hoi haatu	2	0	-	2659	899	230	669	368	48	320
+T	sinCa2	0	74	3	hoi hatu	3	0	-	2659	531	215	316	175	39	136
+T	sinCa2	0	74	3	hoi haatu	2	0	-	2659	899	276	623	368	61	307
+T	sinCa2	1	62	1	hoi hatu	5	1	Cb13	2615	255	1	4	53	1	4
+T	sinCa2	1	62	2	hoi hatu	5	1	Cb13	2615	255	3	6	53	1	5
+T	sinCa2	1	62	3	hoi hatu	5	1	Cb13	2615	255	5	11	53	1	9
+T	sinCa2	1	6	1	hoi hatu	5	0	-	2615	255	159	96	53	23	30
+T	sinCa2	1	6	2	hoi hatu	5	0	-	2615	255	194	61	53	30	23
+T	sinCa2	1	6	3	hoi hatu	5	1	Ca12	2615	255	105	24	53	16	16
+T	sinCa2	1	74	1	hoi hatu	5	0	-	2615	255	87	168	53	2	51
+T	sinCa2	1	74	2	hoi hatu	5	0	-	2615	255	123	132	53	5	48
+T	sinCa2	1	74	3	hoi hatu	5	0	-	2615	255	142	113	53	10	43
+T	sinC	0	62	1	hoi hatu	2	0	-	2395	778	67	711	325	9	316
+T	sinC	0	62	2	hoi hatu	2	0	-	2395	778	105	673	325	17	308
+T	sinC	0	62	3	hoi hatu	2	0	-	2395	778	134	644	325	22	303
+T	sinC	0	6	1	hoi hatu	2	0	-	2395	778	236	542	325	44	281
+T	sinC	0	6	2	hoi hatu	2	0	-	2395	778	320	458	325	67	258
+T	sinC	0	6	3	hoi hatu	2	0	-	2395	778	368	410	325	85	240
+T	sinC	0	74	1	hoi hatu	2	0	-	2395	778	142	636	325	31	294
+T	sinC	0	74	2	hoi hatu	2	0	-	2395	778	210	568	325	44	281
+T	sinC	0	74	3	hoi hatu	2	0	-	2395	778	254	524	325	58	267
+T	sinC	1	62	1	hoi hatu	2	0	-	2356	772	67	705	317	8	309
+T	sinC	1	62	2	hoi hatu	2	0	-	2356	772	105	667	317	16	301
+T	sinC	1	62	3	hoi hatu	2	0	-	2356	772	134	638	317	21	296
+T	sinC	1	6	1	hoi hatu	2	0	-	2356	772	236	536	317	46	271
+T	sinC	1	6	2	hoi hatu	2	0	-	2356	772	320	452	317	67	250
+T	sinC	1	6	3	hoi hatu	2	0	-	2356	772	369	403	317	85	232
+T	sinC	1	74	1	hoi hatu	2	0	-	2356	772	144	628	317	33	284
+T	sinC	1	74	2	hoi hatu	2	0	-	2356	772	211	561	317	45	272
+T	sinC	1	74	3	hoi hatu	2	0	-	2356	772	255	517	317	59	258

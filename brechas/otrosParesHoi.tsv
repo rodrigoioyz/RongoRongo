@@ -1,0 +1,188 @@
+c	zona	norm	signo	r	orden	par	lin	h	ids
+RRC	todo	1	62	1	1	hoi hatu	6	3	Ca3 Ca12 Cb13
+RRC	todo	1	62	1	2	e ihe	7	2	Aa4 Ev6
+RRC	todo	1	62	1	3	te goe	7	2	Aa5 Ev8
+RRC	todo	1	62	1	4	to maro	11	3	Aa7 Bv7 Bv12
+RRC	todo	1	62	1	5	vai o	8	2	Cb9 Cb12
+RRC	todo	1	62	1	6	i haga	9	2	Ab3 Ev5
+RRC	todo	1	62	1	7	ma te	38	8	Aa7 Ab3 Ab4 Ab6 Ab7 Cb1 Cb12 Er2
+RRC	todo	1	62	1	8	te mea	15	3	Ab7 Bv1 Bv5
+RRC	todo	1	62	1	9	to manu	10	2	Ab6 Ev7
+RRC	todo	1	62	1	10	ki te	71	12	Aa4 Aa7 Ab3 Ab6 Ab7 Ca3 Cb9 Bv1 Bv5 Bv6 Bv12 Er2
+RRC	todo	1	62	2	1	hoi hatu	6	4	Ca2 Ca3 Ca12 Cb13
+RRC	todo	1	62	2	2	to maro	11	4	Aa7 Bv6 Bv7 Bv12
+RRC	todo	1	62	2	3	ki uta	6	2	Br5 Er2
+RRC	todo	1	62	2	4	te rakau	6	2	Ev4 Ev7
+RRC	todo	1	62	2	5	to manu	10	3	Aa4 Ab6 Ev7
+RRC	todo	1	62	2	6	ki te	71	21	Aa4 Aa5 Aa7 Ab3 Ab4 Ab6 Ab7 Ab8 Ca2 Ca3 Ca12 Cb1 Cb9 Br5 Br9 Bv1 Bv5 Bv6 Bv9 Bv12 Er2
+RRC	todo	1	62	2	7	e ihe	7	2	Aa4 Ev6
+RRC	todo	1	62	2	8	te goe	7	2	Aa5 Ev8
+RRC	todo	1	62	2	9	te ravarava	7	2	Ab4 Br5
+RRC	todo	1	62	2	10	vai o	8	2	Cb9 Cb12
+RRC	todo	1	62	3	1	hoi hatu	6	5	Ca2 Ca3 Ca12 Cb13 Ev6
+RRC	todo	1	62	3	2	te mea	15	6	Ab7 Br5 Bv1 Bv5 Bv9 Ev6
+RRC	todo	1	62	3	3	ui ki	8	3	Ab6 Ab7 Ab8
+RRC	todo	1	62	3	4	to maro	11	4	Aa7 Bv6 Bv7 Bv12
+RRC	todo	1	62	3	5	ki te	71	25	Aa2 Aa4 Aa5 Aa7 Ab3 Ab4 Ab6 Ab7 Ab8 Ca2 Ca3 Ca12 Cb1 Cb9 Cb11 Br4 Br5 Br9 Bv1 Bv5 Bv6 Bv9 Bv12 Er2 Ev7
+RRC	todo	1	62	3	6	hia te	6	2	Bv12 Ev3
+RRC	todo	1	62	3	7	ki uta	6	2	Br5 Er2
+RRC	todo	1	62	3	8	te rakau	6	2	Ev4 Ev7
+RRC	todo	1	62	3	9	te nuku	26	8	Aa5 Aa7 Ab3 Ab6 Ab7 Ab8 Cb1 Cb12
+RRC	todo	1	62	3	10	to manu	10	3	Aa4 Ab6 Ev7
+RRC	sinCa2	1	62	1	1	hoi hatu	5	3	Ca3 Ca12 Cb13
+RRC	sinCa2	1	62	1	2	mauga tu	5	3	Aa5 Ab6 Ca12
+RRC	sinCa2	1	62	1	3	e ihe	7	2	Aa4 Ev6
+RRC	sinCa2	1	62	1	4	te goe	7	2	Aa5 Ev8
+RRC	sinCa2	1	62	1	5	to maro	11	3	Aa7 Bv7 Bv12
+RRC	sinCa2	1	62	1	6	vai o	8	2	Cb9 Cb12
+RRC	sinCa2	1	62	1	7	i haga	9	2	Ab3 Ev5
+RRC	sinCa2	1	62	1	8	ma te	38	8	Aa7 Ab3 Ab4 Ab6 Ab7 Cb1 Cb12 Er2
+RRC	sinCa2	1	62	1	9	te mea	15	3	Ab7 Bv1 Bv5
+RRC	sinCa2	1	62	1	10	to manu	10	2	Ab6 Ev7
+RRC	sinCa2	1	62	2	1	hoi hatu	5	3	Ca3 Ca12 Cb13
+RRC	sinCa2	1	62	2	2	mauga tu	5	3	Aa5 Ab6 Ca12
+RRC	sinCa2	1	62	2	3	to maro	11	4	Aa7 Bv6 Bv7 Bv12
+RRC	sinCa2	1	62	2	4	ki uta	6	2	Br5 Er2
+RRC	sinCa2	1	62	2	5	te rakau	6	2	Ev4 Ev7
+RRC	sinCa2	1	62	2	6	to manu	10	3	Aa4 Ab6 Ev7
+RRC	sinCa2	1	62	2	7	ki te	70	20	Aa4 Aa5 Aa7 Ab3 Ab4 Ab6 Ab7 Ab8 Ca3 Ca12 Cb1 Cb9 Br5 Br9 Bv1 Bv5 Bv6 Bv9 Bv12 Er2
+RRC	sinCa2	1	62	2	8	e ihe	7	2	Aa4 Ev6
+RRC	sinCa2	1	62	2	9	te goe	7	2	Aa5 Ev8
+RRC	sinCa2	1	62	2	10	te ravarava	7	2	Ab4 Br5
+RRC	sinCa2	1	62	3	1	hoi hatu	5	4	Ca3 Ca12 Cb13 Ev6
+RRC	sinCa2	1	62	3	2	mauga tu	5	3	Aa5 Ab6 Ca12
+RRC	sinCa2	1	62	3	3	te mea	15	6	Ab7 Br5 Bv1 Bv5 Bv9 Ev6
+RRC	sinCa2	1	62	3	4	henua kua	5	2	Br4 Br9
+RRC	sinCa2	1	62	3	5	to ragi	5	2	Aa5 Aa7
+RRC	sinCa2	1	62	3	6	ui ki	8	3	Ab6 Ab7 Ab8
+RRC	sinCa2	1	62	3	7	to maro	11	4	Aa7 Bv6 Bv7 Bv12
+RRC	sinCa2	1	62	3	8	ki te	70	24	Aa2 Aa4 Aa5 Aa7 Ab3 Ab4 Ab6 Ab7 Ab8 Ca3 Ca12 Cb1 Cb9 Cb11 Br4 Br5 Br9 Bv1 Bv5 Bv6 Bv9 Bv12 Er2 Ev7
+RRC	sinCa2	1	62	3	9	hia te	6	2	Bv12 Ev3
+RRC	sinCa2	1	62	3	10	ki uta	6	2	Br5 Er2
+RRC	sinC	1	62	1	1	mai kia	3	2	Bv9 Ev8
+RRC	sinC	1	62	1	2	mauga tu	3	2	Aa5 Ab6
+RRC	sinC	1	62	1	3	to nuku	4	2	Ab8 Bv6
+RRC	sinC	1	62	1	4	e mai	2	1	Bv6
+RRC	sinC	1	62	1	5	e tahina	2	1	Bv5
+RRC	sinC	1	62	1	6	ihe hoko	2	1	Ev6
+RRC	sinC	1	62	1	7	ka ui	2	1	Ab3
+RRC	sinC	1	62	1	8	ka viri	2	1	Ev1
+RRC	sinC	1	62	1	9	kake ko	2	1	Bv5
+RRC	sinC	1	62	1	10	kia iri	2	1	Ev8
+RRC	sinC	1	62	1	535	hoi hatu	2	0	-
+RRC	sinC	1	62	2	1	te veveke	2	2	Bv1 Ev7
+RRC	sinC	1	62	2	2	mai kia	3	2	Bv9 Ev8
+RRC	sinC	1	62	2	3	mauga tu	3	2	Aa5 Ab6
+RRC	sinC	1	62	2	4	te rakau	3	2	Ev4 Ev7
+RRC	sinC	1	62	2	5	to nuku	4	2	Ab8 Bv6
+RRC	sinC	1	62	2	6	a ia	2	1	Aa5
+RRC	sinC	1	62	2	7	e mai	2	1	Bv6
+RRC	sinC	1	62	2	8	e tahina	2	1	Bv5
+RRC	sinC	1	62	2	9	huaga o	2	1	Bv5
+RRC	sinC	1	62	2	10	ia koia	2	1	Bv1
+RRC	sinC	1	62	2	545	hoi hatu	2	0	-
+RRC	sinC	1	62	3	1	te veveke	2	2	Bv1 Ev7
+RRC	sinC	1	62	3	2	vari koia	2	2	Br4 Bv7
+RRC	sinC	1	62	3	3	mai kia	3	2	Bv9 Ev8
+RRC	sinC	1	62	3	4	mauga tu	3	2	Aa5 Ab6
+RRC	sinC	1	62	3	5	te rakau	3	2	Ev4 Ev7
+RRC	sinC	1	62	3	6	tona manu	3	2	Ab6 Ab7
+RRC	sinC	1	62	3	7	te mea	11	6	Ab7 Br5 Bv1 Bv5 Bv9 Ev6
+RRC	sinC	1	62	3	8	henua kua	4	2	Br4 Br9
+RRC	sinC	1	62	3	9	ia ko	4	2	Ab4 Bv6
+RRC	sinC	1	62	3	10	kua vari	4	2	Br4 Bv7
+RRC	sinC	1	62	3	19	hoi hatu	2	1	Ev6
+T	todo	1	62	1	1	to maro	11	2	Aa7 Bv7
+T	todo	1	62	1	2	haga te	6	1	Ab3
+T	todo	1	62	1	3	hoi hatu	6	1	Cb13
+T	todo	1	62	1	4	ia mai	6	1	Bv9
+T	todo	1	62	1	5	kua ka	6	1	Cb3
+T	todo	1	62	1	6	e ihe	7	1	Aa4
+T	todo	1	62	1	7	moe te	7	1	Aa5
+T	todo	1	62	1	8	te goe	7	1	Aa5
+T	todo	1	62	1	9	te mauga	15	2	Aa5 Ab6
+T	todo	1	62	1	10	te toki	15	2	Br5 Er2
+T	todo	1	62	2	1	hoi hatu	6	2	Ca2 Cb13
+T	todo	1	62	2	2	ki uta	6	2	Br5 Er2
+T	todo	1	62	2	3	oho ki	17	4	Ab6 Br5 Bv5 Er2
+T	todo	1	62	2	4	to manu	10	2	Aa4 Ab6
+T	todo	1	62	2	5	to maro	11	2	Aa7 Bv7
+T	todo	1	62	2	6	haga te	6	1	Ab3
+T	todo	1	62	2	7	ia mai	6	1	Bv9
+T	todo	1	62	2	8	kua ka	6	1	Cb3
+T	todo	1	62	2	9	noho ki	6	1	Br5
+T	todo	1	62	2	10	tae tu	6	1	Aa5
+T	todo	1	62	3	1	hoi hatu	6	2	Ca2 Cb13
+T	todo	1	62	3	2	ki uta	6	2	Br5 Er2
+T	todo	1	62	3	3	ui ki	8	2	Ab6 Ab8
+T	todo	1	62	3	4	oho ki	17	4	Ab6 Br5 Bv5 Er2
+T	todo	1	62	3	5	te mea	15	3	Br5 Bv5 Bv9
+T	todo	1	62	3	6	hua te	10	2	Aa4 Aa7
+T	todo	1	62	3	7	to manu	10	2	Aa4 Ab6
+T	todo	1	62	3	8	te nuku	26	5	Aa5 Ab6 Ab8 Cb1 Cb12
+T	todo	1	62	3	9	kua hua	27	5	Aa4 Aa7 Br5 Bv5 Bv9
+T	todo	1	62	3	10	to maro	11	2	Aa7 Bv7
+T	sinCa2	1	62	1	1	mauga tu	5	2	Aa5 Ab6
+T	sinCa2	1	62	1	2	henua kua	5	1	Cb3
+T	sinCa2	1	62	1	3	hoi atu	5	1	Ev4
+T	sinCa2	1	62	1	4	hoi hatu	5	1	Cb13
+T	sinCa2	1	62	1	5	to henua	5	1	Bv10
+T	sinCa2	1	62	1	6	to maro	11	2	Aa7 Bv7
+T	sinCa2	1	62	1	7	haga te	6	1	Ab3
+T	sinCa2	1	62	1	8	ia mai	6	1	Bv9
+T	sinCa2	1	62	1	9	kua ka	6	1	Cb3
+T	sinCa2	1	62	1	10	e ihe	7	1	Aa4
+T	sinCa2	1	62	2	1	mauga tu	5	2	Aa5 Ab6
+T	sinCa2	1	62	2	2	ki uta	6	2	Br5 Er2
+T	sinCa2	1	62	2	3	oho ki	16	4	Ab6 Br5 Bv5 Er2
+T	sinCa2	1	62	2	4	to manu	10	2	Aa4 Ab6
+T	sinCa2	1	62	2	5	e rua	5	1	Br5
+T	sinCa2	1	62	2	6	henua kua	5	1	Cb3
+T	sinCa2	1	62	2	7	hoi atu	5	1	Ev4
+T	sinCa2	1	62	2	8	hoi hatu	5	1	Cb13
+T	sinCa2	1	62	2	9	to henua	5	1	Bv10
+T	sinCa2	1	62	2	10	to maro	11	2	Aa7 Bv7
+T	sinCa2	1	62	3	1	mauga tu	5	2	Aa5 Ab6
+T	sinCa2	1	62	3	2	ki uta	6	2	Br5 Er2
+T	sinCa2	1	62	3	3	oho ki	16	4	Ab6 Br5 Bv5 Er2
+T	sinCa2	1	62	3	4	ui ki	8	2	Ab6 Ab8
+T	sinCa2	1	62	3	5	hua te	9	2	Aa4 Aa7
+T	sinCa2	1	62	3	6	te mea	15	3	Br5 Bv5 Bv9
+T	sinCa2	1	62	3	7	to manu	10	2	Aa4 Ab6
+T	sinCa2	1	62	3	8	e rua	5	1	Br5
+T	sinCa2	1	62	3	9	hatu huri	5	1	Bv10
+T	sinCa2	1	62	3	10	henua kua	5	1	Cb3
+T	sinCa2	1	62	3	12	hoi hatu	5	1	Cb13
+T	sinC	1	62	1	1	mauga tu	3	2	Aa5 Ab6
+T	sinC	1	62	1	2	gutu pikopiko	2	1	Bv10
+T	sinC	1	62	1	3	henua te	2	1	Bv10
+T	sinC	1	62	1	4	kua topa	2	1	Aa4
+T	sinC	1	62	1	5	moe i	2	1	Bv9
+T	sinC	1	62	1	6	te atua	2	1	Br5
+T	sinC	1	62	1	7	te hue	2	1	Aa7
+T	sinC	1	62	1	8	te kahui	2	1	Aa4
+T	sinC	1	62	1	9	te ui	2	1	Ab8
+T	sinC	1	62	1	10	atua mago	3	1	Br5
+T	sinC	1	62	1	514	hoi hatu	2	0	-
+T	sinC	1	62	2	1	mauga tu	3	2	Aa5 Ab6
+T	sinC	1	62	2	2	a ia	2	1	Aa5
+T	sinC	1	62	2	3	gutu pikopiko	2	1	Bv10
+T	sinC	1	62	2	4	hahau hia	2	1	Bv10
+T	sinC	1	62	2	5	henua te	2	1	Bv10
+T	sinC	1	62	2	6	huaga o	2	1	Bv5
+T	sinC	1	62	2	7	kua maga	2	1	Bv7
+T	sinC	1	62	2	8	kua topa	2	1	Aa4
+T	sinC	1	62	2	9	moe i	2	1	Bv9
+T	sinC	1	62	2	10	nuku rua	2	1	Aa5
+T	sinC	1	62	2	520	hoi hatu	2	0	-
+T	sinC	1	62	3	1	mauga tu	3	2	Aa5 Ab6
+T	sinC	1	62	3	2	a ia	2	1	Aa5
+T	sinC	1	62	3	3	ariki ra	2	1	Bv5
+T	sinC	1	62	3	4	e hokohuki	2	1	Er2
+T	sinC	1	62	3	5	gutu pikopiko	2	1	Bv10
+T	sinC	1	62	3	6	haga ko	2	1	Bv9
+T	sinC	1	62	3	7	hahau hia	2	1	Bv10
+T	sinC	1	62	3	8	henua te	2	1	Bv10
+T	sinC	1	62	3	9	huaga o	2	1	Bv5
+T	sinC	1	62	3	10	kua maga	2	1	Bv7
+T	sinC	1	62	3	522	hoi hatu	2	0	-
