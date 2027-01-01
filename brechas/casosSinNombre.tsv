@@ -1,0 +1,117 @@
+c	k	id	W	voz	ref	maxLinea
+T	una	Ab6	9	kua oho ia	Ab6#6	1
+T	una	Ca2	13	tagata oho	Ca2#13	1
+T	una	Ca6	17	koia kua oho	Ca6#18	1
+T	una	Ca10	19	te moko oho mai	Ca10#18	1
+T	una	Br3	18	kua oho kua ara	Br3#17	1
+T	una	Br5	18	rere ki uta eko te toki kua oho ki te ravarava	Br5#26	1
+T	una	Br6	44	ko te tagata oho	Br6#34	1
+T	una	Bv3	16	tagata oho	Bv3#16	1
+T	una	Bv3	18	tagata oho	Bv3#16	1
+T	una	Bv5	37	ko te vai kua oho ki te mea 	Bv5#30	1
+T	una	Bv5	38	ko te tagata kua oho	Bv5#30	1
+T	una	Bv9	11	ko te tagata kua oho	Bv9#8	1
+T	una	Bv10	42	mai tae oho ki to toga	Bv10#37	1
+T	una	Bv11	11	e tagata rua kua oho kua hua	Bv11#11	1
+T	una	Er1	10	kua oho ki te marama	Er1#8	1
+T	una	Ev1	6	oho hukiga	Ev1#36	1
+T	una	Ev8	36	kua oho ku tutu	Ev8#5	1
+T	pie	Aa3	3	kua oho koia	Aa3#2|Aa3#4	1
+T	pie	Ca12	11	kua oho ra	Ca12#9|Ca12#13	1
+T	pie	Cb12	8	tagata oho	Cb12#6	1
+T	pie	Br8	25	ki te tagata oho i mua	Br8#23	1
+T	pieSolo	Ca12	11	kua oho ra	Ca12#9|Ca12#13	1
+T	pieSolo	Cb12	8	tagata oho	Cb12#6	1
+T	pieSolo	Br8	25	ki te tagata oho i mua	Br8#23	1
+T	manoSola	Ab6	9	kua oho ia	Ab6#6	1
+T	manoSola	Ca10	19	te moko oho mai	Ca10#18	1
+T	manoSola	Bv9	11	ko te tagata kua oho	Bv9#8	1
+T	manoSola	Ev1	6	oho hukiga	Ev1#36	1
+D1	una	Ab6	9	kua oho ia	Ab6#6	1
+D1	una	Ca2	13	tagata oho	Ca2#13	1
+D1	una	Ca6	17	koia kua oho	Ca6#18	1
+D1	una	Ca10	19	te moko oho mai	Ca10#18	1
+D1	una	Cb3	2	ka oho	Cb3#2	1
+D1	una	Br3	18	kua oho kua ara	Br3#17	1
+D1	una	Br5	18	rere ki uta eko te toki kua oho ki te ravarava	Br5#26	1
+D1	una	Br6	44	ko te tagata oho	Br6#34	1
+D1	una	Bv3	16	tagata oho	Bv3#16	1
+D1	una	Bv3	18	tagata oho	Bv3#16	1
+D1	una	Bv5	37	ko te vai kua oho ki te mea 	Bv5#30	1
+D1	una	Bv5	38	ko te tagata kua oho	Bv5#30	1
+D1	una	Bv9	11	ko te tagata kua oho	Bv9#8	1
+D1	una	Bv10	42	mai tae oho ki to toga	Bv10#37	1
+D1	una	Bv11	11	e tagata rua kua oho kua hua	Bv11#11	1
+D1	una	Er1	10	kua oho ki te marama	Er1#8	1
+D1	una	Ev1	6	oho hukiga	Ev1#36	1
+D1	una	Ev8	36	kua oho ku tutu	Ev8#5	1
+D1	pie	Aa3	3	kua oho koia	Aa3#2|Aa3#4	1
+D1	pie	Ca12	11	kua oho ra	Ca12#9|Ca12#13	1
+D1	pie	Cb12	8	tagata oho	Cb12#6	1
+D1	pie	Br8	25	ki te tagata oho i mua	Br8#23	1
+D1	pieSolo	Ca12	11	kua oho ra	Ca12#9|Ca12#13	1
+D1	pieSolo	Cb12	8	tagata oho	Cb12#6	1
+D1	pieSolo	Br8	25	ki te tagata oho i mua	Br8#23	1
+D1	manoSola	Ab6	9	kua oho ia	Ab6#6	1
+D1	manoSola	Ca10	19	te moko oho mai	Ca10#18	1
+D1	manoSola	Bv9	11	ko te tagata kua oho	Bv9#8	1
+D1	manoSola	Ev1	6	oho hukiga	Ev1#36	1
+D2	una	Ab6	9	kua oho ia	Ab6#6	1
+D2	una	Ca2	13	tagata oho	Ca2#14	1
+D2	una	Ca6	17	koia kua oho	Ca6#18	1
+D2	una	Ca10	19	te moko oho mai	Ca10#18	1
+D2	una	Cb3	2	ka oho	Cb3#2	1
+D2	una	Br3	18	kua oho kua ara	Ba3#15|Ba3#17	1
+D2	una	Br5	18	rere ki uta eko te toki kua oho ki te ravarava	Ba5#26	1
+D2	una	Br6	44	ko te tagata oho	Ba6#33	1
+D2	una	Bv3	16	tagata oho	Bb3#14	1
+D2	una	Bv3	18	tagata oho	Bb3#14	1
+D2	una	Bv5	37	ko te vai kua oho ki te mea 	Bb5#30	1
+D2	una	Bv5	38	ko te tagata kua oho	Bb5#30	1
+D2	una	Bv9	11	ko te tagata kua oho	Bb9#7	1
+D2	una	Bv10	42	mai tae oho ki to toga	Bb10#37	1
+D2	una	Bv11	11	e tagata rua kua oho kua hua	Bb11#11	1
+D2	una	Bv12	14	ko te tagata kua oho	Bb12#12	1
+D2	una	Er1	10	kua oho ki te marama	Ea1#7	1
+D2	una	Ev1	6	oho hukiga	Eb1#35	1
+D2	una	Ev8	36	kua oho ku tutu	Eb8#5	1
+D2	pie	Aa3	3	kua oho koia	Aa3#2|Aa3#4	1
+D2	pie	Ca12	11	kua oho ra	Ca12#9	1
+D2	pie	Cb12	8	tagata oho	Cb12#6	1
+D2	pie	Br8	25	ki te tagata oho i mua	Ba8#23	1
+D2	pieSolo	Ca12	11	kua oho ra	Ca12#9	1
+D2	pieSolo	Cb12	8	tagata oho	Cb12#6	1
+D2	pieSolo	Br8	25	ki te tagata oho i mua	Ba8#23	1
+D2	manoSola	Ab6	9	kua oho ia	Ab6#6	1
+D2	manoSola	Ca10	19	te moko oho mai	Ca10#18	1
+D2	manoSola	Bv9	11	ko te tagata kua oho	Bb9#7	1
+RRC	lados	Aa6	30	mai tae oho mai	Ar6-030	1
+RRC	una	Aa1	101	kua oho	Ar1-090	1
+RRC	una	Aa6	12	kua rere kua oho mai	Ar6-010	2
+RRC	una	Aa6	30	mai tae oho mai	Ar6-028	2
+RRC	una	Ab6	9	kua oho ia	Av6-006	1
+RRC	una	Ca2	13	tagata oho	Cr2-014	1
+RRC	una	Ca6	17	koia kua oho	Cr6-018	1
+RRC	una	Br3	18	kua oho kua ara	Ba3-015|Ba3-017	1
+RRC	una	Br5	18	rere ki uta eko te toki kua oho ki te ravarava	Ba5-021|Ba5-024	1
+RRC	una	Br6	44	ko te tagata oho	Ba6-033	1
+RRC	una	Bv3	16	tagata oho	Bb3-014	1
+RRC	una	Bv3	18	tagata oho	Bb3-014	1
+RRC	una	Bv5	37	ko te vai kua oho ki te mea 	Bb5-029|Bb5-030	2
+RRC	una	Bv5	38	ko te tagata kua oho	Bb5-029|Bb5-030	2
+RRC	una	Bv6	43	kua oho te tagata	Bb6-036	1
+RRC	una	Bv6	44	kua oho ki mua kia ia	Bb6-036	1
+RRC	una	Bv10	42	mai tae oho ki to toga	Bb10-037|Bb10-039|Bb10-041	1
+RRC	una	Er1	10	kua oho ki te marama	Er1-007	1
+RRC	una	Er6	9	oho	Er6-006	1
+RRC	una	Ev8	36	kua oho ku tutu	Ev8-005	1
+RRC	pie	Aa3	3	kua oho koia	Ar3-003|Ar3-005	1
+RRC	pie	Ca12	11	kua oho ra	Cr12-009	1
+RRC	pie	Cb12	8	tagata oho	Cv12-006	1
+RRC	pie	Br4	6	e tagata oho	Ba4-008	1
+RRC	pie	Br8	25	ki te tagata oho i mua	Ba8-023	1
+RRC	pie	Bv10	42	mai tae oho ki to toga	Bb10-038	1
+RRC	pieSolo	Ca12	11	kua oho ra	Cr12-009	1
+RRC	pieSolo	Cb12	8	tagata oho	Cv12-006	1
+RRC	pieSolo	Br8	25	ki te tagata oho i mua	Ba8-023	1
+RRC	manoSola	Ab6	9	kua oho ia	Av6-006	1
