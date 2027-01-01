@@ -1,0 +1,27 @@
+c	inicio	fin	n	formas	solo3	union	antes	despues
+RRC	Da6-003:1	Da6-003:2	2	3 3	1	inicial+interior	59 670	52u 50a 1 63
+RRC	Gr6-026:3	Gr6-027:2	3	3u 3 3	0	final+inicial+interior	1 65 381 1	4 10 200 10
+RRC	Hv9-014:1	Hv9-015:1	2	3 3	1	suelto+suelto	200 60 10 230	5
+RRC	Kr5-008:3	Kr5-008:4	2	3u 3u	0	interior+final	381 1	90 1 381 1
+RRC	Kv3-006:3	Kv3-007:1	2	3u 3u	0	final+inicial	53 381 1	256 3 381 1
+RRC	Pr3-029:5	Pr3-030:1	2	3 3	1	final+inicial	95 3 256 95	10 200 72 450
+RRC	Pv10-026:1	Pv10-027:1	2	3 3	1	suelto+suelto	200 60 10 230	5
+RRC	Pv7-011:3	Pv7-011:4	2	3 3	1	interior+final	200 2b	200 72 45 4
+RRC	Rr5-015:1	Rr5-015:2	2	3 3	1	inicial+final	2b 62 256 79	-
+RRC	Rr6-006:1	Rr6-006:2	2	3 3	1	inicial+final	90a 90a 74 1	200 95 2 430
+T	Gr6#26:3	Gr6#27:2	3	3 3 3	1	final+inicial+interior	1 66 380 1	4 215 380 1
+T	Pr3#30:3	Pr3#31:1	2	3 3	1	final+inicial	95 3 247 95	205 117 450 10
+T	Pv7#10:1	Pv7#10:2	2	3 3	1	inicial+final	10 200 49 400	200 710 45 4
+T	Kv3#6:3	Kv3#7:1	2	3 3	1	final+inicial	376 53 380 1	246 3 380 1
+T	Kv4#1:1	Kv4#1:2	2	3 3	1	inicial+interior	-	4 215 380 1
+T	Nb3#5:1	Nb3#6:1	2	3 3	1	suelto+suelto	64 324 6 700	-
+D1	Pr3#30:3	Pr3#31:1	2	3 3	1	final+inicial	95 3 247 95	205 117 450 10
+D1	Pv7#10:1	Pv7#10:2	2	3 3	1	inicial+final	10 200 49 400	200 710 45 4
+D1	Gr6#26:3	Gr6#27:2	3	3 3 3	1	final+inicial+interior	1 66 380 1	4 215 380 1
+D1	Kv3#6:3	Kv3#7:1	2	3 3	1	final+inicial	376 53 380 1	246 3 380 1
+D1	Kv4#1:1	Kv4#1:2	2	3 3	1	inicial+interior	-	4 215 380 1
+D1	Nb3#5:1	Nb3#6:1	2	3 3	1	suelto+suelto	64 324 6 700	-
+D2	Ga6#26:3	Ga6#27:2	3	3 3 3	1	final+inicial+interior	1 66 380 1	4 215 380
+D2	Kb3#6:3	Kb3#7:1	2	3 3	1	final+inicial	376 53 380 1	246 3 380 1
+D2	Pa3#29:5	Pa3#30:1	2	3 3	1	final+inicial	95 3 247 95	205 117 450 10
+D2	Pb7#10:3	Pb7#10:4	2	3 3	1	interior+final	49 400 200 21	200 710 45 4
