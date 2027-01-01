@@ -1,0 +1,64 @@
+marco	A	B	x	y	enteros	ambos	oho	textoA	textoB
+_ ki te henua	Aa1#31	Ab4#55	hakaturou	kake	0	0	0	hakaturou / ki te henua	kake ki te henua
+_ ki te henua	Aa1#31	Ab4#57	hakaturou	kake	0	0	0	hakaturou / ki te henua	kake ki te henua
+_ ki te henua	Aa7#65	Ab4#55	tapamea	kake	0	0	0	tapamea / ki te henua	kake ki te henua
+_ ki te henua	Aa7#65	Ab4#57	tapamea	kake	0	0	0	tapamea / ki te henua	kake ki te henua
+_ ki te henua	Ab2#55	Ab4#55	ui	kake	1	0	0	ui ki te henua	kake ki te henua
+_ ki te henua	Ab2#55	Ab4#57	ui	kake	1	0	0	ui ki te henua	kake ki te henua
+_ ki te henua	Ab4#55	Ab7#87	kake	ui	1	0	0	kake ki te henua	ui ki te henua
+_ ki te henua	Ab4#55	Ca1#17	kake	koia	1	0	0	kake ki te henua	koia ki te henua
+_ ki te henua	Ab4#55	Ca3#6	kake	kiore	1	0	0	kake ki te henua	kiore ki te henua
+_ ki te henua	Ab4#55	Br8#28	kake	koia	1	0	0	kake ki te henua	koia ki te henua
+_ ki te henua	Ab4#57	Ab7#87	kake	ui	1	0	0	kake ki te henua	ui ki te henua
+_ ki te henua	Ab4#57	Ca1#17	kake	koia	1	0	0	kake ki te henua	koia ki te henua
+_ ki te henua	Ab4#57	Ca3#6	kake	kiore	1	0	0	kake ki te henua	kiore ki te henua
+_ ki te henua	Ab4#57	Br8#28	kake	koia	1	0	0	kake ki te henua	koia ki te henua
+kua _ ki te ragi	Aa3#51	Br9#2	moe	rere	1	1	0	kua moe ki te ragi	kua rere ki te ragi
+kua _ ia ki te maitaki	Aa4#50	Aa8#58	kake	viri	0	0	0	kua kake ia / ki te maitaki	kua viri ia / ki te maitaki
+kua _ ia ki te maitaki	Aa4#50	Er5#25	kake	tupu	0	0	0	kua kake ia / ki te maitaki	kua tupu ia / ki te maitaki
+mai tae _ ki te marama	Aa6#86	Br7#23	oho	atu	1	0	1	mai tae oho ki te marama	mai tae atu ki te marama
+kua _ ki te henua	Aa7#18	Bv4#31	noho	vere	1	0	0	kua noho ki te henua	kua vere ki te henua
+kua _ ki te henua	Aa7#18	Bv11#16	noho	oho	1	1	1	kua noho ki te henua	kua oho ki te henua
+kua _ ki te henua	Aa7#18	Er9#33	noho	hua	0	0	0	kua noho ki te henua	kua hua / ki te henua
+kua _ ki te henua	Bv4#31	Bv11#16	vere	oho	1	0	1	kua vere ki te henua	kua oho ki te henua
+kua _ ki te henua	Bv11#16	Er9#33	oho	hua	0	0	1	kua oho ki te henua	kua hua / ki te henua
+kua _ ki te ariki	Aa7#111	Bv8#38	hau	noho	0	0	0	kua hau / ki te ariki	kua noho ki te ariki
+_ ki te marama	Aa8#1	Er2#8	koia	rere	1	0	0	koia ki te marama	rere ki te marama
+_ ki te marama	Ab7#3	Er2#8	uhi	rere	0	0	0	uhi / ki te marama	rere ki te marama
+_ ki te ragi	Aa8#12	Ab1#63	oho	noho	1	1	1	oho ki te ragi	noho ki te ragi
+_ ki te ragi	Aa8#12	Ab1#78	oho	huki	0	0	1	oho ki te ragi	huki / ki te ragi
+_ ki te ragi	Aa8#12	Ab2#5	oho	kamaroa	0	0	1	oho ki te ragi	kamaroa / ki te ragi
+_ ki te ragi	Aa8#12	Ev5#15	oho	hetu	1	0	1	oho ki te ragi	hetu ki te ragi
+_ ki te ragi	Ab1#63	Ab1#78	noho	huki	0	0	0	noho ki te ragi	huki / ki te ragi
+_ ki te ragi	Ab1#63	Ab2#5	noho	kamaroa	0	0	0	noho ki te ragi	kamaroa / ki te ragi
+_ ki te ragi	Ab1#63	Ev5#15	noho	hetu	1	0	0	noho ki te ragi	hetu ki te ragi
+kua _ ki te marama	Ca7#9	Ca9#9	hua	rere	0	0	0	kua hua / ki te marama	kua rere / ki te marama
+kua _ ki te marama	Ca7#9	Cb9#2	hua	tere	0	0	0	kua hua / ki te marama	kua tere / ki te marama
+kua _ ki te marama	Ca7#9	Cb13#15	hua	moe	0	0	0	kua hua / ki te marama	kua moe ki te marama
+kua _ ki te marama	Ca7#9	Er1#8	hua	rere	0	0	0	kua hua / ki te marama	kua rere ki te marama
+kua _ ki te marama	Ca7#9	Er1#10	hua	oho	0	0	1	kua hua / ki te marama	kua oho ki te marama
+kua _ ki te marama	Ca7#9	Er2#10	hua	oho	0	0	1	kua hua / ki te marama	kua oho ki te marama
+kua _ ki te marama	Ca9#9	Cb9#2	rere	tere	0	1	0	kua rere / ki te marama	kua tere / ki te marama
+kua _ ki te marama	Ca9#9	Cb13#15	rere	moe	0	1	0	kua rere / ki te marama	kua moe ki te marama
+kua _ ki te marama	Ca9#9	Br9#26	rere	haga	0	0	0	kua rere / ki te marama	kua haga ki te marama
+kua _ ki te marama	Ca9#9	Er1#10	rere	oho	0	1	1	kua rere / ki te marama	kua oho ki te marama
+kua _ ki te marama	Ca9#9	Er2#10	rere	oho	0	1	1	kua rere / ki te marama	kua oho ki te marama
+kua _ ki te marama	Cb9#2	Cb13#15	tere	moe	0	1	0	kua tere / ki te marama	kua moe ki te marama
+kua _ ki te marama	Cb9#2	Br9#26	tere	haga	0	0	0	kua tere / ki te marama	kua haga ki te marama
+kua _ ki te marama	Cb9#2	Er1#8	tere	rere	0	1	0	kua tere / ki te marama	kua rere ki te marama
+kua _ ki te marama	Cb9#2	Er1#10	tere	oho	0	1	1	kua tere / ki te marama	kua oho ki te marama
+kua _ ki te marama	Cb9#2	Er2#10	tere	oho	0	1	1	kua tere / ki te marama	kua oho ki te marama
+kua _ ki te marama	Cb13#15	Br9#26	moe	haga	1	0	0	kua moe ki te marama	kua haga ki te marama
+kua _ ki te marama	Cb13#15	Er1#8	moe	rere	1	1	0	kua moe ki te marama	kua rere ki te marama
+kua _ ki te marama	Cb13#15	Er1#10	moe	oho	1	1	1	kua moe ki te marama	kua oho ki te marama
+kua _ ki te marama	Cb13#15	Er2#10	moe	oho	1	1	1	kua moe ki te marama	kua oho ki te marama
+kua _ ki te marama	Br9#26	Er1#8	haga	rere	1	0	0	kua haga ki te marama	kua rere ki te marama
+kua _ ki te marama	Br9#26	Er1#10	haga	oho	1	0	1	kua haga ki te marama	kua oho ki te marama
+kua _ ki te marama	Br9#26	Er2#10	haga	oho	1	0	1	kua haga ki te marama	kua oho ki te marama
+kua _ ki te marama	Er1#8	Er1#10	rere	oho	1	1	1	kua rere ki te marama	kua oho ki te marama
+kua _ ki te marama	Er1#8	Er2#10	rere	oho	1	1	1	kua rere ki te marama	kua oho ki te marama
+kua _ ki te vai	Cb1#28	Er3#13	oo	oho	0	0	1	kua oo ki te vai	kua oho / ki te vai
+kua _ ki te vai	Er2#23	Er3#13	ko	oho	0	0	1	kua ko ki te vai	kua oho / ki te vai
+ko te tagata kua _ ki te huaga o te poporo	Bv4#35	Bv5#38	hua	oho	0	0	1	ko te tagata kua hua ki te huaga o te poporo	ko te tagata kua oho / ki te huaga o te poporo
+koia kua _ ki te henua	Bv8#36	Er9#25	oho	moe	0	1	1	koia kua oho ki te henua	koia kua moe / ki te henua
+_ ki to vai	Bv11#3	Er2#44	tere	oho	1	1	1	tere ki to vai	oho ki to vai
