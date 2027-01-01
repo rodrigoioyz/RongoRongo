@@ -1,0 +1,18 @@
+o	refs	formas	estados	terceroCon	conDoble	tresMarcadores3	todoTramo3	bajosODesconocidos
+G	Gr3-006 Gr3-010 Gr3-017	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr3-011=2 Gr3-014=2
+G	Gr3-010 Gr3-017 Gr3-020	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr3-011=2 Gr3-014=2 Gr3-018=- Gr3-019=-
+G	Gr4-009 Gr4-011 Gr4-014	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr4-012=- Gr4-013=-
+G	Gr4-011 Gr4-014 Gr4-016	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr4-012=- Gr4-013=- Gr4-015=1
+G	Gr4-014 Gr4-016 Gr4-020	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr4-015=1 Gr4-018=-
+G	Gr4-016 Gr4-020 Gr4-023	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr4-018=- Gr4-021=-
+G	Gr5-003 Gr5-009 Gr5-016	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr5-004=2 Gr5-006=- Gr5-012=- Gr5-013=- Gr5-014=- Gr5-015=-
+G	Gr5-009 Gr5-016 Gr5-021	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr5-012=- Gr5-013=- Gr5-014=- Gr5-015=- Gr5-018=- Gr5-019=- Gr5-020=-
+G	Gr5-016 Gr5-021 Gr5-029	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr5-018=- Gr5-019=- Gr5-020=- Gr5-022=- Gr5-023=- Gr5-025=- Gr5-026=- Gr5-028=-
+G	Gr6-016 Gr6-018 Gr6-020	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	1	-
+G	Gr6-018 Gr6-020 Gr6-023	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr6-021=- Gr6-022=-
+G	Gr6-020 Gr6-023 Gr6-026	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr6-021=- Gr6-022=- Gr6-025=-
+G	Gr6-023 Gr6-026 Gr6-029	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Gr6-025=- Gr6-027=2 Gr6-028=2
+K	Kr5-001 Kr5-003 Kr5-005	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Kr5-004=2
+K	Kr5-008 Kr5-011 Kr5-013	381.1.3u.3u 381.1.3u 381.1	doble ligada sin	0	1	0	0	Kr5-008=2 Kr5-009=- Kr5-010=- Kr5-012=1
+K	Kv3-006 Kv3-008 Kv3-010	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	1	-
+K	Kv3-008 Kv3-010 Kv3-013	381.1.3u 381.1.3u 381.1.3u	ligada ligada ligada	1	0	1	0	Kv3-011=- Kv3-012=-
