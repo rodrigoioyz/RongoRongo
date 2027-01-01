@@ -1,0 +1,386 @@
+c	id	ref	raw	clase	banda	radio	q	extremos	antes	despues	voz	hua	huaga	huaaga	kahui	hipu	hue	ipu	kiTe	rima	familia	ambas	calabaza
+T	Aa1	Aa1#39	065.074fx	letras	4	1	46.02	1	0/0/0	7/50/59	e ia toa tauuru / no te uru nuku	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa2	Aa2#83	626.074x	letras	4	1	86.625	1	7/80/84	0/88/91	koia / kua rere ia	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa3	Aa3#33	007.074x	letras	4	1	38.5	2	5/32/38	7/34/39	ma te hau tea / e rei oho	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa4	Aa4#25	074af.700.069	letras	4	1	27.313	2	5/18/19	1/34/38	ko koe ra e te ahine e / kua hia	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa4	Aa4#26	575.074af	letras	4	1	28.5	2	5/18/19	1/34/38	kua hia / ko te tagata kua moe mai ki te ragi	0	0	0	0	0	0	0	1	0	0	0	0
+T	Aa4	Aa4#63	007.010.074f	fOtros	4	1	72.813	2	5/54/61	5/70/82	te manu kua rere / i to rei	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa4	Aa4#73	064.074af	letras	4	1	84.1	2	5/70/82	40/80/89	i te maitaki / to matou hanau	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa4	Aa4#78	064.074	lisoOtros	4	1	87.6	2	5/70/82	40/80/89	i te henua / e kua topa te kahui	0	0	0	1	0	0	0	0	0	0	0	0
+T	Aa4	Aa4#79	001.062.074a	letras	4	1	88.3	2	5/70/82	40/80/89	e kua topa te kahui / ki te marama	0	0	0	1	0	0	0	1	0	0	0	0
+T	Aa5	Aa5#6	079	79	4	1	5	2	5/4/3	600/15/14	kua hura te tagata / tona hura i roto i te pa / eaha te huri	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa6	Aa6#12	306.074f	fOtros	4	1	14.333	2	53/7/9	7/22/25	ma to hua / e te tagata kua rave kua mau i te ika	1	0	0	0	0	0	0	0	0	1	0	0
+T	Aa6	Aa6#17	074x.050.010	letras	4	1	19.667	2	53/7/9	7/22/25	i to henua / ku tutu koe	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa7	Aa7#45	009:005i.074hy	letras	4	1	55.091	2	280/39/48	280/61/74	ka piri te ragi ura te ragi kaa / ku hanau ki tona ika	0	0	0	0	0	0	0	0	0	0	0	0
+T	Aa8	Aa8#27	079	79	4	1	31.875	2	53/17/20	1/33/39	te hura / mau uau	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab1	Ab1#1	079	79	4	1	1.077	1	0/0/0	7/13/14	te hoea / rutua te pahu	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab1	Ab1#12	300.074fhx	letras	4	1	12.923	1	0/0/0	7/13/14	e ragi huhuki / eaha ia	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab1	Ab1#23	005j.037x	37	4	1	25.588	2	280/14/15	5/31/35	mo tui no te ariki / nuku hakapiri te aha	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab1	Ab1#25	005.037x	37	4	1	27.941	2	280/14/15	5/31/35	no te ariki / e hau tui ika	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab2	Ab2#44	300.074fy	letras	4	1	45.647	2	700/33/34	1/50/52	ki te vai i puna rua / ihe hoi atu	0	0	0	0	0	0	0	1	0	0	0	0
+T	Ab2	Ab2#66	734.074hx	letras	4	1	67.667	2	7/64/65	700/70/73	vero / ki te ika e vaha mea	0	0	0	0	0	0	0	1	0	0	0	0
+T	Ab2	Ab2#80	325.074x	letras	4	1	83.357	1	600/75/78	0/89/93	o te manu / i te tagata tutu	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab2	Ab2#81	001.074x	letras	4	1	84.429	1	600/75/78	0/89/93	i te tagata tutu / i te fenua	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab2	Ab2#82	001.074x	letras	4	1	85.5	1	600/75/78	0/89/93	i te fenua / hakataa hia	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab2	Ab2#83	053ay.074x	letras	4	1	86.571	1	600/75/78	0/89/93	hakataa hia / na te nuku nui	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab3	Ab3#43	740.074hx	letras	4	1	54.522	2	600/28/33	70/74/99	 i te henua / ki te ragi	0	0	0	0	0	0	0	1	0	0	0	0
+T	Ab3	Ab3#69	730.074x	letras	4	1	91.826	2	600/28/33	70/74/99	i te kana / ka pipiri	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab4	Ab4#22	008b.079a	79	4	1	23.818	2	1/19/20	53/41/48	tai / ki te hetu ukaa	0	0	0	0	0	0	0	1	0	0	0	0
+T	Ab4	Ab4#35	029y.074a	letras	4	1	40.364	2	1/19/20	53/41/48	mai marae hea tau ua i hao ai te maro / kake kua kake te tagata	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab4	Ab4#42	074xy.007.095	letras	4	1	49.333	2	53/41/48	5/50/60	ki te rei tau / ma te nuku rei	0	0	0	0	0	0	0	1	0	0	0	0
+T	Ab5	Ab5#1	079.074	lisoOtros	4	1	1	1	0/0/0	7/7/7	ko te tuhuga / na te pare tuu	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab5	Ab5#43	745.074hx	letras	4	1	55	2	7/7/7	700/61/79	i tona kona / e inoino / ihe hoko	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab5	Ab5#79	600s.074hx	letras	4	1	97.2	1	8/78/96	0/83/102	ko te manu / ki te tagata moe	0	0	0	0	0	0	0	1	0	0	0	0
+T	Ab6	Ab6#26	745a.074hx	letras	4	1	29.2	2	53/25/28	600/30/34	ko te tagata / kua ui ki tona rei	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab6	Ab6#51	074	aislado	4	1	62.875	2	600/30/34	70/62/78	hakaturou / ki te hue	0	0	0	0	0	1	0	1	0	0	0	1
+T	Ab6	Ab6#53	074	aislado	4	1	65.625	2	600/30/34	70/62/78	ma te hue / i te nuku rua	0	0	0	0	0	1	0	0	0	0	0	1
+T	Ab6	Ab6#59	070.037	37	4	1	73.875	2	600/30/34	70/62/78	ka iho / te vai	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab7	Ab7#11	606.074af	letras	4	1	12	2	1/9/10	600/13/14	i te ragi / i te manu hua / o tona henua	1	0	0	0	0	0	0	0	0	1	0	0
+T	Ab7	Ab7#14	004ax.074a	letras	4	1	15.6	2	600/13/14	40/18/22	kua hua ia / ku io vero ia	1	0	0	0	0	0	0	0	0	1	0	0
+T	Ab7	Ab7#15	450.074a	letras	4	1	17.2	2	600/13/14	40/18/22	tahi kokore / ma te hokohuki	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ab7	Ab7#25	079	79	4	1	27	2	1/23/25	600/34/36	kua mau ia / i tona hue / i te vaha	0	0	0	0	0	1	0	0	0	0	0	1
+T	Ab7	Ab7#57	079.010f	79	4	1	62.429	2	600/49/51	5/63/71	ki tona henua / kua oho te rima	0	0	0	0	0	0	0	0	1	0	0	0
+T	Ab7	Ab7#58	079.052	79	4	1	63.857	2	600/49/51	5/63/71	kua oho te rima / kua hua ia	1	0	0	0	0	0	0	0	1	1	0	0
+T	Ca1	Ca1#4	50.10.37	37	4	1	5.143	2	1/1/3	700/8/8	haga i te mea ke / ki te henua	0	0	0	0	0	0	0	1	0	0	0	0
+T	Ca1	Ca1#5	005.37	37	4	1	5.857	2	1/1/3	700/8/8	haga i te mea ke / ki te henua	0	0	0	0	0	0	0	1	0	0	0	0
+T	Ca1	Ca1#18	226.74f	fOtros	4	1	15.8	2	1/17/15	1/27/23	te henua / koia ka hua	1	0	0	0	0	0	0	0	0	1	0	0
+T	Ca2	Ca2#18	74.62	lisoOtros	4	1	16.4	2	70/15/14	70/20/18	ki te huaga o te hoi hatu / e tagata poo pouo	0	1	0	0	0	0	0	1	0	1	0	0
+T	Ca3	Ca3#21	79	79	4	1	23.438	2	1/8/8	1/24/27	te kava / te kiore i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ca7	Ca7#13	74f.40	fOtros	4	1	11.333	2	40/12/10	40/15/14	ku hahau hia / te marama noho i te nohoga	0	0	0	0	0	0	0	0	0	0	0	0
+T	Cb5	Cb5#20	6.74f	manoF	4	1	22.375	1	1/15/18	0/23/25	erua rima noho i te harepure / rima ma te hua	1	0	0	0	0	0	0	0	1	1	0	0
+T	Cb8	Cb8#28	006.74f	manoF	4	1	28	2	700/26/26	755/29/29	te ahine poo pouo / ki te huaga / ma te tara huki	0	1	0	0	0	0	0	1	0	1	0	0
+T	Cb12	Cb12#23	37.86	37	4	1	25	1	700/21/23	0/26/28	mata hia mai / haga ko to vero / e ariki noho i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+T	Br1	Br1#49	305.74f	fOtros	4	1	42.2	2	600/31/26	1/51/44	ka vero ia / ki te hua rae	1	0	0	0	0	0	0	1	0	1	0	0
+T	Br3	Br3#17	6.74f	manoF	4	1	17.944	1	0/0/0	1/36/38	mai tae topa te kovare / kua oho kua ara	0	0	0	0	0	0	0	0	0	0	0	0
+T	Br5	Br5#6	79	79	4	1	3.6	2	95/2/2	1/7/4	kua tere ko te toki / toki te henua	0	0	0	0	0	0	0	0	0	0	0	0
+T	Br6	Br6#32	63.37	37	4	1	38.087	1	1/26/30	0/49/61	i to mata / i te rima	0	0	0	0	0	0	0	0	1	0	0	0
+T	Br6	Br6#41	200.22.77.74f	fOtros	4	1	50.217	1	1/26/30	0/49/61	ki te hokohuki / kua ati ia mai ko te kava	0	0	0	0	0	0	0	1	0	0	0	0
+T	Br8	Br8#41	6.74f	manoF	4	1	43	2	8/39/41	600/42/44	kua haga i tona mea ke / mai tae hua ia / kua rere ko te manu	1	0	0	0	0	0	0	0	0	1	0	0
+T	Br9	Br9#7	286.74f	fOtros	4	1	9.8	1	0/0/0	700/10/14	hua ia / e tara tuu	1	0	0	0	0	0	0	0	0	1	0	0
+T	Br9	Br9#18	6.74f	manoF	4	1	23.316	2	95/15/20	53/34/41	ki te huaga / kua rere ko te manu	0	1	0	0	0	0	0	1	0	1	0	0
+T	Bv1	Bv1#9	6.74f	manoF	4	1	9.941	2	700/1/1	600/18/20	manu ka rere ia / ki te tagata	0	0	0	0	0	0	0	1	0	0	0	0
+T	Bv2	Bv2#21	6.74f.326.77	fOtros	4	1	23	2	7/19/20	700/33/41	kua hao te kahui / e tagata hati kava era e / kua haati ia e kava	0	0	0	1	0	0	0	0	0	0	0	0
+T	Bv2	Bv2#42	6.74f	manoF	4	1	52.25	2	700/33/41	7/45/56	ki te huaga / o te kahui	0	1	0	1	0	0	0	1	0	1	0	0
+T	Bv2	Bv2#43	374y.74	lisoOtros	4	1	53.5	2	700/33/41	7/45/56	o te kahui / e tagata hua era e	1	0	0	1	0	0	0	0	0	1	0	0
+T	Bv3	Bv3#4	206.74f	fOtros	4	1	4.182	2	755/2/2	95/13/14	mai tae te tagata / hua ra	1	0	0	0	0	0	0	0	0	1	0	0
+T	Bv3	Bv3#16	6.74f	manoF	4	1	17	2	95/13/14	53/22/23	tagata oho / ki te huaga / tagata oho	0	1	0	0	0	0	0	1	0	1	0	0
+T	Bv3	Bv3#34	300.79	79	4	1	37.857	2	53/22/23	95/43/49	o te kava kua haati ke / mai tae tu	0	0	0	0	0	0	0	0	0	0	0	0
+T	Bv5	Bv5#29	582.74	lisoOtros	4	1	35.757	1	600/4/4	0/41/51	e kua oho te rima / ki te vai	0	0	0	0	0	0	0	1	1	0	0	0
+T	Bv8	Bv8#5	490.79.10.3	79	4	1	7	1	0/0/0	1/25/35	mau maro / mai tae tuu mai ki te pa / maro	0	0	0	0	0	0	0	1	0	0	0	0
+T	Bv8	Bv8#9	45.9.37	37	4	1	12.6	1	0/0/0	1/25/35	e mauga / rere ragi	0	0	0	0	0	0	0	0	0	0	0	0
+T	Bv8	Bv8#41	6.74f	manoF	4	1	58.4	1	8/39/56	0/44/62	ka hua ia / mai tae atu ki te tagata	1	0	0	0	0	0	0	1	0	1	0	0
+T	Bv9	Bv9#18	79	79	4	1	20.05	2	7/15/16	1/35/43	mai i haga ia / koia	0	0	0	0	0	0	0	0	0	0	0	0
+T	Bv9	Bv9#23	45.9.37	37	4	1	26.8	2	7/15/16	1/35/43	kua hua ia i raro / ma te hokohuki	1	0	0	0	0	0	0	0	0	1	0	0
+T	Bv10	Bv10#6	2.10.37	37	4	1	6.429	1	0/0/0	5/28/30	ko te kava ma te hatu huri / i vai o amo hia	0	0	0	0	0	0	0	0	0	0	0	0
+T	Bv11	Bv11#11	395.6.74	lisoOtros	4	1	11	1	0/0/0	8/13/13	kua haaati ia a kava / e tagata rua kua oho kua hua / ma to ihe	1	0	0	0	0	0	0	0	0	1	0	0
+T	Bv11	Bv11#32	79.275a	79	4	1	37.412	1	755/28/32	0/45/55	ka hopu / e tagata hakarau hia era	0	0	0	0	0	0	0	0	0	0	0	0
+T	Bv11	Bv11#33	79.275a	79	4	1	38.765	1	755/28/32	0/45/55	e tagata hakarau hia era / ka oho korua	0	0	0	0	0	0	0	0	0	0	0	0
+T	Er4	Er4#24	305.47.74f	fOtros	4	1	35.125	2	8/11/14	7/27/40	mauga / kua hua	1	0	0	0	0	0	0	0	0	1	0	0
+T	Er4	Er4#36	74	aislado	4	1	50	2	7/32/46	1/38/52	ravaraga ika / erua age ra manu / te hipuga e ariki puo hau ra	0	0	0	0	1	0	0	0	0	0	0	1
+T	Er8	Er8#30	79	79	4	1	39.882	1	8/2/2	0/36/48	te ipu gutu hua / te hokohuki	1	0	0	0	0	0	1	0	0	1	0	1
+T	Ev1	Ev1#43	5.37	37	4	1	1	1	0/0/0	5/18/18	kua vare / i te rima	0	0	0	0	0	0	0	0	1	0	0	0
+T	Ev7	Ev7#41	79.10	79	4	1	3.333	2	1/1/1	755/7/8	kua vere koia / ma te hokohuki	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ev7	Ev7#40	79.10	79	4	1	4.5	2	1/1/1	755/7/8	ma te hokohuki / tagata vere	0	0	0	0	0	0	0	0	0	0	0	0
+T	Ev7	Ev7#36	386.74	lisoOtros	4	1	9.1	2	755/7/8	1/17/19	kua oho mai kua hua / te takaure	1	0	0	0	0	0	0	0	0	1	0	0
+T	Ev7	Ev7#2	74	aislado	4	1	44	1	70/40/42	0/44/46	ka tu te rakau / kua hua te hipu / te tagata puo pouo	1	0	0	0	1	0	0	0	0	1	0	1
+D1	Aa1	Aa1#39	65.74	lisoOtros	4	1	46.02	1	0/0/0	7/50/59	e ia toa tauuru / no te uru nuku	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa2	Aa2#83	626.74	lisoOtros	4	1	86.625	1	7/80/84	0/88/91	koia / kua rere ia	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa3	Aa3#33	7.74	lisoOtros	4	1	38.5	2	5/32/38	7/34/39	ma te hau tea / e rei oho	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa4	Aa4#25	74.700.69	lisoOtros	4	1	27.313	2	5/18/19	1/34/38	ko koe ra e te ahine e / kua hia	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa4	Aa4#26	575.74	lisoOtros	4	1	28.5	2	5/18/19	1/34/38	kua hia / ko te tagata kua moe mai ki te ragi	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Aa4	Aa4#63	7.10.74	lisoOtros	4	1	72.813	2	5/54/61	5/70/82	te manu kua rere / i to rei	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa4	Aa4#73	64.74	lisoOtros	4	1	84.1	2	5/70/82	40/80/89	i te maitaki / to matou hanau	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa4	Aa4#78	64.74	lisoOtros	4	1	87.6	2	5/70/82	40/80/89	i te henua / e kua topa te kahui	0	0	0	1	0	0	0	0	0	0	0	0
+D1	Aa4	Aa4#79	1.62.74	lisoOtros	4	1	88.3	2	5/70/82	40/80/89	e kua topa te kahui / ki te marama	0	0	0	1	0	0	0	1	0	0	0	0
+D1	Aa5	Aa5#6	79	79	4	1	5	2	5/4/3	600/15/14	kua hura te tagata / tona hura i roto i te pa / eaha te huri	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa6	Aa6#12	306.74	lisoOtros	4	1	14.333	2	53/7/9	7/22/25	ma to hua / e te tagata kua rave kua mau i te ika	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Aa6	Aa6#17	74.50.10	lisoOtros	4	1	19.667	2	53/7/9	7/22/25	i to henua / ku tutu koe	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa7	Aa7#45	9.5.74	lisoOtros	4	1	55.091	2	280/39/48	280/61/74	ka piri te ragi ura te ragi kaa / ku hanau ki tona ika	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Aa8	Aa8#27	79	79	4	1	31.875	2	53/17/20	1/33/39	te hura / mau uau	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab1	Ab1#1	79	79	4	1	1.077	1	0/0/0	7/13/14	te hoea / rutua te pahu	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab1	Ab1#12	300.74	lisoOtros	4	1	12.923	1	0/0/0	7/13/14	e ragi huhuki / eaha ia	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab1	Ab1#23	5.37	37	4	1	25.588	2	280/14/15	5/31/35	mo tui no te ariki / nuku hakapiri te aha	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab1	Ab1#25	5.37	37	4	1	27.941	2	280/14/15	5/31/35	no te ariki / e hau tui ika	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab2	Ab2#44	300.74	lisoOtros	4	1	45.647	2	700/33/34	1/50/52	ki te vai i puna rua / ihe hoi atu	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Ab2	Ab2#66	734.74	lisoOtros	4	1	67.667	2	7/64/65	700/70/73	vero / ki te ika e vaha mea	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Ab2	Ab2#80	325.74	lisoOtros	4	1	83.357	1	600/75/78	0/89/93	o te manu / i te tagata tutu	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab2	Ab2#81	1.74	lisoOtros	4	1	84.429	1	600/75/78	0/89/93	i te tagata tutu / i te fenua	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab2	Ab2#82	1.74	lisoOtros	4	1	85.5	1	600/75/78	0/89/93	i te fenua / hakataa hia	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab2	Ab2#83	53.74	lisoOtros	4	1	86.571	1	600/75/78	0/89/93	hakataa hia / na te nuku nui	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab3	Ab3#43	740.74	lisoOtros	4	1	54.522	2	600/28/33	70/74/99	 i te henua / ki te ragi	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Ab3	Ab3#69	730.74	lisoOtros	4	1	91.826	2	600/28/33	70/74/99	i te kana / ka pipiri	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab4	Ab4#22	8.79	79	4	1	23.818	2	1/19/20	53/41/48	tai / ki te hetu ukaa	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Ab4	Ab4#35	29.74	lisoOtros	4	1	40.364	2	1/19/20	53/41/48	mai marae hea tau ua i hao ai te maro / kake kua kake te tagata	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab4	Ab4#42	74.7.95	lisoOtros	4	1	49.333	2	53/41/48	5/50/60	ki te rei tau / ma te nuku rei	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Ab5	Ab5#1	79.74	lisoOtros	4	1	1	1	0/0/0	7/7/7	ko te tuhuga / na te pare tuu	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab5	Ab5#43	745.74	lisoOtros	4	1	55	2	7/7/7	700/61/79	i tona kona / e inoino / ihe hoko	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab5	Ab5#79	600.74	lisoOtros	4	1	97.2	1	8/78/96	0/83/102	ko te manu / ki te tagata moe	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Ab6	Ab6#26	745.74	lisoOtros	4	1	29.2	2	53/25/28	600/30/34	ko te tagata / kua ui ki tona rei	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab6	Ab6#51	74	aislado	4	1	62.875	2	600/30/34	70/62/78	hakaturou / ki te hue	0	0	0	0	0	1	0	1	0	0	0	1
+D1	Ab6	Ab6#53	74	aislado	4	1	65.625	2	600/30/34	70/62/78	ma te hue / i te nuku rua	0	0	0	0	0	1	0	0	0	0	0	1
+D1	Ab6	Ab6#59	70.37	37	4	1	73.875	2	600/30/34	70/62/78	ka iho / te vai	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab7	Ab7#11	606.74	lisoOtros	4	1	12	2	1/9/10	600/13/14	i te ragi / i te manu hua / o tona henua	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Ab7	Ab7#14	4.74	lisoOtros	4	1	15.6	2	600/13/14	40/18/22	kua hua ia / ku io vero ia	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Ab7	Ab7#15	450.74	lisoOtros	4	1	17.2	2	600/13/14	40/18/22	tahi kokore / ma te hokohuki	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ab7	Ab7#25	79	79	4	1	27	2	1/23/25	600/34/36	kua mau ia / i tona hue / i te vaha	0	0	0	0	0	1	0	0	0	0	0	1
+D1	Ab7	Ab7#57	79.10	79	4	1	62.429	2	600/49/51	5/63/71	ki tona henua / kua oho te rima	0	0	0	0	0	0	0	0	1	0	0	0
+D1	Ab7	Ab7#58	79.52	79	4	1	63.857	2	600/49/51	5/63/71	kua oho te rima / kua hua ia	1	0	0	0	0	0	0	0	1	1	0	0
+D1	Ca1	Ca1#4	50.10.37	37	4	1	5.143	2	1/1/3	700/8/8	haga i te mea ke / ki te henua	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Ca1	Ca1#5	5.37	37	4	1	5.857	2	1/1/3	700/8/8	haga i te mea ke / ki te henua	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Ca1	Ca1#18	226.74	lisoOtros	4	1	15.8	2	1/17/15	1/27/23	te henua / koia ka hua	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Ca2	Ca2#18	74.62	lisoOtros	4	1	16.4	2	70/15/14	70/20/18	ki te huaga o te hoi hatu / e tagata poo pouo	0	1	0	0	0	0	0	1	0	1	0	0
+D1	Ca3	Ca3#21	79	79	4	1	23.438	2	1/8/8	1/24/27	te kava / te kiore i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ca7	Ca7#13	74.40	lisoOtros	4	1	11.333	2	40/12/10	40/15/14	ku hahau hia / te marama noho i te nohoga	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Cb5	Cb5#20	6.74	mano	4	1	22.375	1	1/15/18	0/23/25	erua rima noho i te harepure / rima ma te hua	1	0	0	0	0	0	0	0	1	1	0	0
+D1	Cb8	Cb8#28	6.74	mano	4	1	28	2	700/26/26	755/29/29	te ahine poo pouo / ki te huaga / ma te tara huki	0	1	0	0	0	0	0	1	0	1	0	0
+D1	Cb12	Cb12#23	37.86	37	4	1	25	1	700/21/23	0/26/28	mata hia mai / haga ko to vero / e ariki noho i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Br1	Br1#49	305.74	lisoOtros	4	1	42.2	2	600/31/26	1/51/44	ka vero ia / ki te hua rae	1	0	0	0	0	0	0	1	0	1	0	0
+D1	Br3	Br3#17	6.74	mano	4	1	17.944	1	0/0/0	1/36/38	mai tae topa te kovare / kua oho kua ara	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Br5	Br5#6	79	79	4	1	3.6	2	95/2/2	1/7/4	kua tere ko te toki / toki te henua	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Br6	Br6#32	63.37	37	4	1	38.087	1	1/26/30	0/49/61	i to mata / i te rima	0	0	0	0	0	0	0	0	1	0	0	0
+D1	Br6	Br6#41	200.22.77.74	lisoOtros	4	1	50.217	1	1/26/30	0/49/61	ki te hokohuki / kua ati ia mai ko te kava	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Br8	Br8#41	6.74	mano	4	1	43	2	8/39/41	600/42/44	kua haga i tona mea ke / mai tae hua ia / kua rere ko te manu	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Br9	Br9#7	286.74	lisoOtros	4	1	9.8	1	0/0/0	700/10/14	hua ia / e tara tuu	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Br9	Br9#18	6.74	mano	4	1	23.316	2	95/15/20	53/34/41	ki te huaga / kua rere ko te manu	0	1	0	0	0	0	0	1	0	1	0	0
+D1	Bv1	Bv1#9	6.74	mano	4	1	9.941	2	700/1/1	600/18/20	manu ka rere ia / ki te tagata	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Bv2	Bv2#21	6.74.326.77	lisoOtros	4	1	23	2	7/19/20	700/33/41	kua hao te kahui / e tagata hati kava era e / kua haati ia e kava	0	0	0	1	0	0	0	0	0	0	0	0
+D1	Bv2	Bv2#42	6.74	mano	4	1	52.25	2	700/33/41	7/45/56	ki te huaga / o te kahui	0	1	0	1	0	0	0	1	0	1	0	0
+D1	Bv2	Bv2#43	374.74	lisoOtros	4	1	53.5	2	700/33/41	7/45/56	o te kahui / e tagata hua era e	1	0	0	1	0	0	0	0	0	1	0	0
+D1	Bv3	Bv3#4	206.74	lisoOtros	4	1	4.182	2	755/2/2	95/13/14	mai tae te tagata / hua ra	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Bv3	Bv3#16	6.74	mano	4	1	17	2	95/13/14	53/22/23	tagata oho / ki te huaga / tagata oho	0	1	0	0	0	0	0	1	0	1	0	0
+D1	Bv3	Bv3#34	300.79	79	4	1	37.857	2	53/22/23	95/43/49	o te kava kua haati ke / mai tae tu	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Bv5	Bv5#29	582.74	lisoOtros	4	1	35.757	1	600/4/4	0/41/51	e kua oho te rima / ki te vai	0	0	0	0	0	0	0	1	1	0	0	0
+D1	Bv8	Bv8#5	490.79.10.3	79	4	1	7	1	0/0/0	1/25/35	mau maro / mai tae tuu mai ki te pa / maro	0	0	0	0	0	0	0	1	0	0	0	0
+D1	Bv8	Bv8#9	45.9.37	37	4	1	12.6	1	0/0/0	1/25/35	e mauga / rere ragi	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Bv8	Bv8#41	6.74	mano	4	1	58.4	1	8/39/56	0/44/62	ka hua ia / mai tae atu ki te tagata	1	0	0	0	0	0	0	1	0	1	0	0
+D1	Bv9	Bv9#18	79	79	4	1	20.05	2	7/15/16	1/35/43	mai i haga ia / koia	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Bv9	Bv9#23	45.9.37	37	4	1	26.8	2	7/15/16	1/35/43	kua hua ia i raro / ma te hokohuki	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Bv10	Bv10#6	2.10.37	37	4	1	6.429	1	0/0/0	5/28/30	ko te kava ma te hatu huri / i vai o amo hia	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Bv11	Bv11#11	395.6.74	lisoOtros	4	1	11	1	0/0/0	8/13/13	kua haaati ia a kava / e tagata rua kua oho kua hua / ma to ihe	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Bv11	Bv11#32	79.275	79	4	1	37.412	1	755/28/32	0/45/55	ka hopu / e tagata hakarau hia era	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Bv11	Bv11#33	79.275	79	4	1	38.765	1	755/28/32	0/45/55	e tagata hakarau hia era / ka oho korua	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Er4	Er4#24	305.47.74	lisoOtros	4	1	35.125	2	8/11/14	7/27/40	mauga / kua hua	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Er4	Er4#36	74	aislado	4	1	50	2	7/32/46	1/38/52	ravaraga ika / erua age ra manu / te hipuga e ariki puo hau ra	0	0	0	0	1	0	0	0	0	0	0	1
+D1	Er8	Er8#30	79	79	4	1	39.882	1	8/2/2	0/36/48	te ipu gutu hua / te hokohuki	1	0	0	0	0	0	1	0	0	1	0	1
+D1	Ev1	Ev1#43	5.37	37	4	1	1	1	0/0/0	5/18/18	kua vare / i te rima	0	0	0	0	0	0	0	0	1	0	0	0
+D1	Ev1	Ev1#28	79.0	79	4	1	16	1	0/0/0	5/18/18	hokohuki / kava haaati / tapamea	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ev1	Ev1#27	79.0	79	4	1	17	1	0/0/0	5/18/18	kava haaati / tapamea / te hau tea	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ev7	Ev7#41	79.10	79	4	1	3.333	2	1/1/1	755/7/8	kua vere koia / ma te hokohuki	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ev7	Ev7#40	79.10	79	4	1	4.5	2	1/1/1	755/7/8	ma te hokohuki / tagata vere	0	0	0	0	0	0	0	0	0	0	0	0
+D1	Ev7	Ev7#36	386.74	lisoOtros	4	1	9.1	2	755/7/8	1/17/19	kua oho mai kua hua / te takaure	1	0	0	0	0	0	0	0	0	1	0	0
+D1	Ev7	Ev7#2	74	aislado	4	1	44	1	70/40/42	0/44/46	ka tu te rakau / kua hua te hipu / te tagata puo pouo	1	0	0	0	1	0	0	0	0	1	0	1
+D2	Aa1	Aa1#41	65.74	lisoOtros	4	1	49.561	2	40/2/2	1/43/52	e tauuru papagete / e ia toa bauuruuru raara	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Aa3	Aa3#33	7.74	lisoOtros	4	1	38.5	2	5/32/38	7/34/39	ma te hau tea / e rei oho	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Aa4	Aa4#25	74.700.69	lisoOtros	4	1	27.313	2	5/18/19	1/34/38	ko koe ra e te ahine e / kua hia	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Aa4	Aa4#26	575.74	lisoOtros	4	1	28.5	2	5/18/19	1/34/38	kua hia / ko te tagata kua moe mai ki te ragi	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Aa4	Aa4#63	7.10.74	lisoOtros	4	1	72.813	2	5/54/61	5/70/82	te manu kua rere / i to rei	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Aa4	Aa4#73	64.74	lisoOtros	4	1	84.1	2	5/70/82	40/80/89	i te maitaki / to matou hanau	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Aa4	Aa4#78	64.74	lisoOtros	4	1	87.6	2	5/70/82	40/80/89	i te henua / e kua topa te kahui	0	0	0	1	0	0	0	0	0	0	0	0
+D2	Aa4	Aa4#79	1.62.74	lisoOtros	4	1	88.3	2	5/70/82	40/80/89	e kua topa te kahui / ki te marama	0	0	0	1	0	0	0	1	0	0	0	0
+D2	Aa5	Aa5#6	79	79	4	1	5	2	5/4/3	600/15/14	kua hura te tagata / tona hura i roto i te pa / eaha te huri	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Aa6	Aa6#12	306.74	lisoOtros	4	1	14.714	2	53/7/9	7/21/25	ma to hua / e te tagata kua rave kua mau i te ika	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Aa6	Aa6#16	17.17.74.50.10	lisoOtros	4	1	19.286	2	53/7/9	7/21/25	i to henua / ku tutu koe	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Aa7	Aa7#45	9.5.74	lisoOtros	4	1	55.091	2	280/39/48	280/61/74	ka piri te ragi ura te ragi kaa / ku hanau ki tona ika	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Aa8	Aa8#26	79	79	4	1	31.4	2	53/17/20	1/32/39	te hura / mau uau	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab1	Ab1#1	79	79	4	1	1.077	1	0/0/0	7/13/14	te hoea / rutua te pahu	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab1	Ab1#12	300.74	lisoOtros	4	1	12.923	1	0/0/0	7/13/14	e ragi huhuki / eaha ia	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab1	Ab1#23	5.37	37	4	1	24.474	2	280/14/15	5/33/35	ki te ika / mo tui no te ariki	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Ab1	Ab1#26	5.37	37	4	1	27.632	2	280/14/15	5/33/35	no te ariki / e hau tui ika	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab2	Ab2#43	300.74.21	lisoOtros	4	1	45.688	2	700/32/34	1/48/51	ki te vai i puna rua / ihe hoi atu	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Ab2	Ab2#64	734.74	lisoOtros	4	1	67.667	2	7/62/65	700/68/73	vero / ki te ika e vaha mea	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Ab2	Ab2#79	325.74	lisoOtros	4	1	83.4	1	600/73/77	0/88/93	o te manu / i te tagata tutu	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab2	Ab2#80	1.74	lisoOtros	4	1	84.467	1	600/73/77	0/88/93	i te tagata tutu / i te fenua	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab2	Ab2#81	1.74	lisoOtros	4	1	85.533	1	600/73/77	0/88/93	i te fenua / hakataa hia	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab2	Ab2#82	53.74	lisoOtros	4	1	86.6	1	600/73/77	0/88/93	hakataa hia / na te nuku nui	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab3	Ab3#45	740.74	lisoOtros	4	1	61.667	2	600/30/43	70/75/99	o te manu / gahu o te maro	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab3	Ab3#70	730.74	lisoOtros	4	1	92.778	2	600/30/43	70/75/99	ka pipiri / ma te vae rei	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab4	Ab4#22	8.79	79	4	1	23.818	2	1/19/20	53/41/48	tai / ki te hetu ukaa	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Ab4	Ab4#35	29.74	lisoOtros	4	1	40.364	2	1/19/20	53/41/48	mai marae hea tau ua i hao ai te maro / kake kua kake te tagata	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab4	Ab4#42	74.7.95	lisoOtros	4	1	49.333	2	53/41/48	5/50/60	ki te rei tau / ma te nuku rei	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Ab5	Ab5#1	79.74	lisoOtros	4	1	1.167	1	0/0/0	7/6/7	ko te tuhuga / na te pare tuu	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab5	Ab5#42	745.74	lisoOtros	4	1	51	2	600/33/37	700/60/79	ma te manu / vero huki / ki te tagata	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Ab5	Ab5#78	600.74	lisoOtros	4	1	97.2	1	8/77/96	0/82/102	ko te manu / ki te tagata moe	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Ab6	Ab6#27	745.74	lisoOtros	4	1	29.351	2	53/26/28	70/63/78	ko te tagata / kua ui ki tona rei	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab6	Ab6#52	74	aislado	4	1	63.135	2	53/26/28	70/63/78	ki te hue / kua hakaturou	0	0	0	0	0	1	0	1	0	0	0	1
+D2	Ab6	Ab6#54	74	aislado	4	1	65.838	2	53/26/28	70/63/78	ma te hue / i te nuku rua	0	0	0	0	0	1	0	0	0	0	0	1
+D2	Ab6	Ab6#60	70.37	37	4	1	73.946	2	53/26/28	70/63/78	ka iho / te vai	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab7	Ab7#12	606.74	lisoOtros	4	1	12	2	1/10/10	600/14/14	i te ragi / i te manu hua / o tona henua	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Ab7	Ab7#15	84.74	lisoOtros	4	1	15.6	2	600/14/14	40/19/22	kua hua ia / ku io vero ia	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Ab7	Ab7#16	450.74	lisoOtros	4	1	17.2	2	600/14/14	40/19/22	tahi kokore / ma te hokohuki	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab7	Ab7#26	79	79	4	1	27	2	1/24/25	600/35/36	kua mau ia / i tona hue / i te vaha	0	0	0	0	0	1	0	0	0	0	0	1
+D2	Ab7	Ab7#58	79.10	79	4	1	65.857	2	600/50/59	5/64/71	harehare matagi / ko te henua	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ab7	Ab7#59	79.52	79	4	1	66.714	2	600/50/59	5/64/71	ko te henua / ma te ragi	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ca1	Ca1#3	50.10.37	37	4	1	3.429	1	0/0/0	700/7/8	ki te henua / te rima te hau tea	0	0	0	0	0	0	0	1	1	0	0	0
+D2	Ca1	Ca1#4	5.37	37	4	1	4.571	1	0/0/0	700/7/8	te rima te hau tea / haga i te mea ke	0	0	0	0	0	0	0	0	1	0	0	0
+D2	Ca1	Ca1#17	226.74	lisoOtros	4	1	16	2	1/16/15	1/24/23	te henua / koia ka hua / koia ki te henua	1	0	0	0	0	0	0	1	0	1	0	0
+D2	Ca2	Ca2#19	74.62	lisoOtros	4	1	16.4	2	70/16/14	70/21/18	ki te huaga o te hoi hatu / e tagata poo pouo	0	1	0	0	0	0	0	1	0	1	0	0
+D2	Ca3	Ca3#23	79	79	4	1	23	2	1/8/8	1/27/27	te henua te hokohuki / te kava / te kiore i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ca7	Ca7#13	74.40	lisoOtros	4	1	10.667	2	40/12/10	40/15/12	ki te marama / ku hahau hia	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Cb5	Cb5#20	6.74	mano	4	1	22.375	1	1/15/18	0/23/25	erua rima noho i te harepure / rima ma te hua	1	0	0	0	0	0	0	0	1	1	0	0
+D2	Cb8	Cb8#28	6.74	mano	4	1	28	2	700/26/26	755/29/29	te ahine poo pouo / ki te huaga / ma te tara huki	0	1	0	0	0	0	0	1	0	1	0	0
+D2	Cb12	Cb12#23	37.86	37	4	1	25	1	700/21/23	0/26/28	mata hia mai / haga ko to vero / e ariki noho i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Br1	Ba1#45	305.74	lisoOtros	4	1	42.2	2	600/27/26	1/47/44	ka vero ia / ki te hua rae	1	0	0	0	0	0	0	1	0	1	0	0
+D2	Br3	Ba3#17	6.74	mano	4	1	17.944	1	0/0/0	1/36/38	mai tae topa te kovare / kua oho kua ara	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Br5	Ba5#6	79	79	4	1	3.6	2	95/2/2	1/7/4	kua tere ko te toki / toki te henua	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Br6	Ba6#31	63.37	37	4	1	38.087	1	1/25/30	0/48/61	i to mata / i te rima	0	0	0	0	0	0	0	0	1	0	0	0
+D2	Br6	Ba6#40	200.22.77.74	lisoOtros	4	1	50.217	1	1/25/30	0/48/61	ki te hokohuki / kua ati ia mai ko te kava	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Br8	Ba8#41	6.74	mano	4	1	43	2	8/39/41	600/42/44	kua haga i tona mea ke / mai tae hua ia / kua rere ko te manu	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Br9	Ba9#7	286.74	lisoOtros	4	1	9.8	1	0/0/0	700/10/14	hua ia / e tara tuu	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Br9	Ba9#18	6.74	mano	4	1	23.316	2	95/15/20	53/34/41	ki te huaga / kua rere ko te manu	0	1	0	0	0	0	0	1	0	1	0	0
+D2	Bv2	Bb2#21	6.74	mano	4	1	22.625	2	7/19/20	700/35/41	kua hao te kahui / e tagata hati kava era e	0	0	0	1	0	0	0	0	0	0	0	0
+D2	Bv2	Bb2#44	6.74	mano	4	1	52.25	2	700/35/41	7/47/56	ki te huaga / o te kahui	0	1	0	1	0	0	0	1	0	1	0	0
+D2	Bv2	Bb2#45	374.74	lisoOtros	4	1	53.5	2	700/35/41	7/47/56	o te kahui / e tagata hua era e	1	0	0	1	0	0	0	0	0	1	0	0
+D2	Bv3	Bb3#4	206.74	lisoOtros	4	1	4.667	2	755/2/2	95/11/14	mai tae te tagata / hua ra	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Bv3	Bb3#14	6.74	mano	4	1	17	2	95/11/14	53/20/23	tagata oho / ki te huaga / tagata oho	0	1	0	0	0	0	0	1	0	1	0	0
+D2	Bv3	Bb3#32	300.79	79	4	1	37.857	2	53/20/23	95/41/49	o te kava kua haati ke / mai tae tu	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Bv5	Bb5#29	582.74	lisoOtros	4	1	35.757	1	600/4/4	0/41/51	e kua oho te rima / ki te vai	0	0	0	0	0	0	0	1	1	0	0	0
+D2	Bv8	Bb8#5	79.490.10.3	79	4	1	7.2	1	0/0/0	1/25/36	mai tae tuu mai ki te pa / maro	0	0	0	0	0	0	0	1	0	0	0	0
+D2	Bv8	Bb8#9	45.9.37	37	4	1	12.96	1	0/0/0	1/25/36	e mauga / rere ragi	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Bv8	Bb8#40	22.6.74	lisoOtros	4	1	57.5	1	8/39/56	0/43/62	i te hokohuki / ka hua ia	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Bv9	Bb9#17	79	79	4	1	20.05	2	7/14/16	1/34/43	mai i haga ia / koia	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Bv9	Bb9#22	45.9.37	37	4	1	26.8	2	7/14/16	1/34/43	kua hua ia i raro / ma te hokohuki	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Bv10	Bb10#6	2.10.37	37	4	1	6.429	1	0/0/0	5/28/30	ko te kava ma te hatu huri / i vai o amo hia	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Bv11	Bb11#11	395.6.74	lisoOtros	4	1	11	1	0/0/0	8/13/13	kua haaati ia a kava / e tagata rua kua oho kua hua / ma to ihe	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Bv11	Bb11#32	79.275	79	4	1	37.412	1	755/28/32	0/45/55	ka hopu / e tagata hakarau hia era	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Bv11	Bb11#33	79.275	79	4	1	38.765	1	755/28/32	0/45/55	e tagata hakarau hia era / ka oho korua	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Er4	Ea4#25	305.47.74	lisoOtros	4	1	35.125	2	8/12/14	7/28/40	mauga / kua hua	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Er4	Ea4#36	74	aislado	4	1	50	2	7/32/46	1/38/52	ravaraga ika / erua age ra manu / te hipuga e ariki puo hau ra	0	0	0	0	1	0	0	0	0	0	0	1
+D2	Er8	Ea8#29	79	79	4	1	39.636	1	8/2/2	0/35/48	te ipu gutu hua / te hokohuki	1	0	0	0	0	0	1	0	0	1	0	1
+D2	Ev1	Eb1#28	79.0	79	4	1	11.143	1	0/0/0	5/14/12	ka viri ka taka / te hau tea	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ev7	Eb7#42	79.10	79	4	1	3.333	2	1/1/1	755/7/8	kua vere koia / ma te hokohuki	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ev7	Eb7#41	79.10	79	4	1	4.5	2	1/1/1	755/7/8	ma te hokohuki / tagata vere	0	0	0	0	0	0	0	0	0	0	0	0
+D2	Ev7	Eb7#37	386.74	lisoOtros	4	1	9	2	755/7/8	1/18/19	te tara hoi / kua oho mai kua hua / te takaure	1	0	0	0	0	0	0	0	0	1	0	0
+D2	Ev7	Eb7#2	74	aislado	4	1	44	1	70/41/42	0/45/46	ka tu te rakau / kua hua te hipu / te tagata puo pouo	1	0	0	0	1	0	0	0	0	1	0	1
+RRC	Aa2	Ar2-007	74.200.w2.amputate	lisoOtros	4	1	7.226	1	0/0/0	95/31/32	ka pu te ipu / ka pu	0	0	0	0	0	0	1	0	0	0	0	1
+RRC	Aa2	Ar2-024	226.37	37	4	1	24.774	1	0/0/0	95/31/32	ku hakarava / koia	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa3	Ar3-077	99.6.79a	79	4	1	83.08	1	95/52/61	0/77/84	to tino hakahanau	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa4	Ar4-008	256.79	79	4	1	8.615	1	0/0/0	280/13/14	oona / kua taha kua moe	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa4	Ar4-025	74.700.69	lisoOtros	4	1	27.313	2	5/18/19	1/34/38	ko koe ra e te ahine e / kua hia	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa4	Ar4-026	200.69.10.74	lisoOtros	4	1	28.5	2	5/18/19	1/34/38	kua hia / ko te tagata kua moe mai ki te ragi	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Aa4	Ar4-036	1.79.256	79	4	1	40.5	2	1/34/38	1/38/43	ku totohu / i tona henua	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa4	Ar4-037	1.79	79	4	1	41.75	2	1/34/38	1/38/43	i tona henua / e mai tae kake hia	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa4	Ar4-063	7.74	lisoOtros	4	1	72.813	2	5/54/61	5/70/82	te manu kua rere / i to rei	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa4	Ar4-073	6.74	mano	4	1	84.1	2	5/70/82	40/80/89	i te maitaki / to matou hanau	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa4	Ar4-078	6.74	mano	4	1	87.6	2	5/70/82	40/80/89	i te henua / e kua topa te kahui	0	0	0	1	0	0	0	0	0	0	0	0
+RRC	Aa4	Ar4-079	1.62.74	lisoOtros	4	1	88.3	2	5/70/82	40/80/89	e kua topa te kahui / ki te marama	0	0	0	1	0	0	0	1	0	0	0	0
+RRC	Aa5	Ar5-007	79a	79	4	1	5	2	5/5/3	600/16/14	kua hura te tagata / tona hura i roto i te pa / eaha te huri	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa5	Ar5-020	4.79	79	4	1	19.143	2	600/16/14	7/23/23	kua ihi te vae / ki to ragi	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa6	Ar6-012	200.74	lisoOtros	4	1	14.714	2	53/7/9	7/21/25	ma to hua / e te tagata kua rave kua mau i te ika	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Aa6	Ar6-082	1.h.79	79	4	1	83.6	2	70/80/82	40/85/86	ma iko / mai a here tura koia ko te manu	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa8	Ar8-027	79a	79	4	1	31.4	2	53/18/20	1/33/39	te hura / mau uau	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Aa8	Ar8-046	74.6	lisoOtros	4	1	55.667	2	1/43/52	5/52/63	kua hua ia / ma te aa	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Aa8	Ar8-049	79.u	79	4	1	59.333	2	1/43/52	5/52/63	ki te maitaki / tanu hia e te tau moko o tona pure	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Aa8	Ar8-075	57.79	79	4	1	90.5	2	1/72/87	95/76/94	ma te maitaki / i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab1	Av1-001	79a	79	4	1	1.077	1	0/0/0	7/13/14	te hoea / rutua te pahu	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab1	Av1-023	5.37	37	4	1	24.474	2	280/14/15	5/33/35	ki te ika / mo tui no te ariki	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Ab1	Av1-026	5.37	37	4	1	27.632	2	280/14/15	5/33/35	no te ariki / e hau tui ika	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab1	Av1-031	1.79	79	4	1	32.895	2	280/14/15	5/33/35	e paia / mamaketu	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab2	Av2-043	200.10.37	37	4	1	45.688	2	700/32/34	1/48/51	ki te vai i puna rua / ihe hoi atu	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Ab2	Av2-063	290a.69.6.37.109.h	37	4	1	66.333	2	7/62/65	700/68/73	no te tagata / vero	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab2	Av2-065	600.600.86.37	37	4	1	69	2	7/62/65	700/68/73	ki te ika e vaha mea / ko te manu piri e rua / ki te ragi	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Ab2	Av2-066	600.10.37	37	4	1	70.333	2	7/62/65	700/68/73	ki te ragi / ka rere te manu	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Ab3	Av3-002	600.10.37.3	37	4	1	2.867	1	0/0/0	600/30/43	i haga te maro / o te moa tea	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab3	Av3-024	420.37.10.3	37	4	1	34.4	1	0/0/0	600/30/43	kua haga i te maro / ko te marama	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab3	Av3-027	600.10.37.3	37	4	1	38.7	1	0/0/0	600/30/43	kua huki i te maro / e tagata vae kore	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab3	Av3-044	200.37.200.37.6	37	4	1	60.667	2	600/30/43	40/72/96	eko te maro / o te manu	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab4	Av4-022	8.79.u	79	4	1	23.818	2	1/19/20	53/41/48	tai / ki te hetu ukaa	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Ab4	Av4-035	29.74	lisoOtros	4	1	40.364	2	1/19/20	53/41/48	mai marae hea tau ua i hao ai te maro / kake kua kake te tagata	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab5	Av5-001	7.74	lisoOtros	4	1	1.167	1	0/0/0	7/6/7	ko te tuhuga / na te pare tuu	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab6	Av6-052	74	aislado	4	1	63.135	2	53/26/28	70/63/78	ki te hue / kua hakaturou	0	0	0	0	0	1	0	1	0	0	0	1
+RRC	Ab6	Av6-054	74	aislado	4	1	65.838	2	53/26/28	70/63/78	ma te hue / i te nuku rua	0	0	0	0	0	1	0	0	0	0	0	1
+RRC	Ab6	Av6-060	70.37	37	4	1	73.946	2	53/26/28	70/63/78	ka iho / te vai	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab7	Av7-012	600.6.74	lisoOtros	4	1	12.667	2	1/10/10	40/19/22	i te manu hua / o tona henua	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Ab7	Av7-015	6.74	mano	4	1	16.667	2	1/10/10	40/19/22	ku io vero ia / tahi kokore	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab7	Av7-016	62.74	lisoOtros	4	1	18	2	1/10/10	40/19/22	tahi kokore / ma te hokohuki / rua kokore	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ab7	Av7-026	79a	79	4	1	27	2	1/24/25	600/35/36	kua mau ia / i tona hue / i te vaha	0	0	0	0	0	1	0	0	0	0	0	1
+RRC	Ab7	Av7-041	4.79	79	4	1	42.667	2	600/35/36	7/44/46	te ihe tau / ma te vaha	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ca1	Cr1-003	50.10.37	37	4	1	3.429	1	0/0/0	700/7/8	ki te henua / te rima te hau tea	0	0	0	0	0	0	0	1	1	0	0	0
+RRC	Ca1	Cr1-004	5.37	37	4	1	4.571	1	0/0/0	700/7/8	te rima te hau tea / haga i te mea ke	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Ca1	Cr1-017	226.74	lisoOtros	4	1	16.083	1	1/16/15	0/28/28	koia ka hua / koia ki te henua	1	0	0	0	0	0	0	1	0	1	0	0
+RRC	Ca2	Cr2-019	74.62	lisoOtros	4	1	16.4	2	70/16/14	70/21/18	ki te huaga o te hoi hatu / e tagata poo pouo	0	1	0	0	0	0	0	1	0	1	0	0
+RRC	Ca3	Cr3-014	74	aislado	4	1	14	2	1/8/8	1/27/27	kua hua / ki te kotiga / kiore i te henua	1	0	0	0	0	0	0	1	0	1	0	0
+RRC	Ca3	Cr3-023	79.u	79	4	1	23	2	1/8/8	1/27/27	te henua te hokohuki / te kava / te kiore i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ca3	Cr3-029	290.37	37	4	1	29	1	7/28/28	0/30/30	rei hata ia / tagata rogo	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ca5	Cr5-001	74.?.10	lisoOtros	4	1	1.5	1	0/0/0	5/2/3	e hua ki te henua / ka huki	1	0	0	0	0	0	0	1	0	1	0	0
+RRC	Ca6	Cr6-024	79.711	79	4	1	19	2	40/21/16	40/26/21	ki te marama kua moe / kua ka te ahi i te rima aueue / te ika	0	0	0	0	0	0	0	1	1	0	0	0
+RRC	Ca7	Cr7-002	79	79	4	1	1.333	1	0/0/0	40/3/2	kua rei te vae / o te marama eono	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ca7	Cr7-013	8.79.711	79	4	1	11.333	2	40/11/10	40/14/12	ku hahau hia / te marama noho i te nohoga	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ca7	Cr7-015	74.40	lisoOtros	4	1	12.667	2	40/14/12	40/17/14	te marama noho i te nohoga / tagata	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ca7	Cr7-023	79.711	79	4	1	20.6	2	40/20/20	40/25/21	erua marama / e marama noho i tona nohoga	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ca7	Cr7-033	79.711.u	79	4	1	27.4	2	40/30/25	40/35/29	te ahi i te rima aueue / te ika	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Ca8	Cr8-008	8.79.711.u	79	4	1	8.333	2	40/6/7	40/9/9	te kihikihi / te marama	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ca8	Cr8-016	8.79.711.u	79	4	1	14.667	2	40/14/12	600/17/16	te ahi ka i te rima kaueue / te ika	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Ca8	Cr8-027	8.79.711.u	79	4	1	22	1	40/25/20	0/31/26	ku hakarava / te ahi ki te rima aueue / te ika	0	0	0	0	0	0	0	1	1	0	0	0
+RRC	Ca12	Cr12-027	49.79	79	4	1	28.929	1	70/14/15	0/28/30	oho te rima o te niu / a hagahaga	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Cb2	Cv2-026	w2.381.1.37	37	4	1	32.333	1	600/19/23	0/28/35	te henua / tagata tua ivi	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Cb3	Cv3-001	670.79	79	4	1	1.5	1	0/0/0	1/12/18	e vae ra / ka oho	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Cb3	Cv3-009	u.74.420	lisoOtros	4	1	13.5	1	0/0/0	1/12/18	ko te maro / ko te tagata	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Cb5	Cv5-018	10.200.6.79	79	4	1	19.75	1	1/16/18	0/24/25	e gagata tu / ki te huaga	0	1	0	0	0	0	0	1	0	1	0	0
+RRC	Cb5	Cv5-021	6.74	mano	4	1	22.375	1	1/16/18	0/24/25	erua rima noho i te harepure / rima ma te hua	1	0	0	0	0	0	0	0	1	1	0	0
+RRC	Cb7	Cv7-019	4.37	37	4	1	20.75	2	760/10/11	760/22/24	te hokohuki / ma te huaga	0	1	0	0	0	0	0	0	0	1	0	0
+RRC	Cb8	Cv8-028	6.74	mano	4	1	28	2	700/26/26	755/29/29	te ahine poo pouo / ki te huaga / ma te tara huki	0	1	0	0	0	0	0	1	0	1	0	0
+RRC	Cb11	Cv11-009	55.10.79	79	4	1	10	2	1/8/9	70/11/12	te henua / tagata hua hakahitihiti / koia kua tu	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Cb12	Cv12-023	37.86	37	4	1	25	1	700/21/23	0/26/28	mata hia mai / haga ko to vero / e ariki noho i te henua	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Br1	Ba1-027	37.600	37	4	1	25.333	2	1/2/2	1/47/44	e kua koakoa ia ki te ragi / kua rere te manu	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Br1	Ba1-033	260.430.79	79	4	1	30.933	2	1/2/2	1/47/44	ko te tagata / haga	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Br1	Ba1-045	200.74	lisoOtros	4	1	42.133	2	1/2/2	1/47/44	ka vero ia / ki te hua rae	1	0	0	0	0	0	0	1	0	1	0	0
+RRC	Br3	Ba3-014	37	37	4	1	14.778	1	0/0/0	1/36/38	ki te mea ke mai ruga / ku hanau ia mai tae tuki te henua	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Br3	Ba3-017	6.74	mano	4	1	17.944	1	0/0/0	1/36/38	mai tae topa te kovare / kua oho kua ara	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Br3	Ba3-038	37	37	4	1	40	1	1/36/38	0/40/42	ko te tagata kua oho ki tona agaaga / e tagata e rae ka hoko / ki to ou	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Br3	Ba3-039	381.37	37	4	1	41	1	1/36/38	0/40/42	e tagata e rae ka hoko / ki to ou	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Br5	Ba5-006	79a	79	4	1	3.429	1	0/0/0	1/7/4	kua tere ko te toki / toki te henua	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Br6	Ba6-030	37	37	4	1	38.5	1	755/12/16	0/48/61	i to mata / i te rima	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Br6	Ba6-031	63.37	37	4	1	39.75	1	755/12/16	0/48/61	i te rima / kua rere te toki	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Br6	Ba6-037	37	37	4	1	47.25	1	755/12/16	0/48/61	eko te tagata kua oho / ki te hokohuki kua hua ia i raro	1	0	0	0	0	0	0	1	0	1	0	0
+RRC	Br6	Ba6-040	200.22.68.74	lisoOtros	4	1	51	1	755/12/16	0/48/61	ki te hokohuki / kua ati ia mai ko te kava / ko te tagata kua oho	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Br7	Ba7-018	5.79	79	4	1	24.111	2	40/17/23	700/26/33	o to hau tea / e kua haati ia to kava	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Br8	Ba8-041	6.74	mano	4	1	43	2	8/38/41	600/41/44	kua haga i tona mea ke / mai tae hua ia / kua rere ko te manu	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Br9	Ba9-003	65.37	37	4	1	4.2	1	0/0/0	700/10/14	i rapue / ko te tagata kua haga	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Br9	Ba9-007	290.74	lisoOtros	4	1	9.8	1	0/0/0	700/10/14	hua ia / e tara tuu	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Br9	Ba9-012	74	aislado	4	1	16.13	2	600/11/15	53/34/41	ki te huaaga / o to kava	0	0	1	0	0	0	0	1	0	0	0	0
+RRC	Br9	Ba9-018	6.74	mano	4	1	22.913	2	600/11/15	53/34/41	e tagata ui ra / ki te huaga	0	1	0	0	0	0	0	1	0	1	0	0
+RRC	Br9	Ba9-044	10.74	lisoOtros	4	1	50.091	2	53/34/41	1/45/51	koia ra kua hakavari / ki te henua	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Bv1	Bb1-009	6.74	mano	4	1	9.941	2	700/1/1	600/18/20	manu ka rere ia / ki te tagata	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Bv2	Bb2-021	6.74	mano	4	1	22.625	2	7/19/20	700/35/41	kua hao te kahui / e tagata hati kava era e	0	0	0	1	0	0	0	0	0	0	0	0
+RRC	Bv2	Bb2-022	226.79	79	4	1	23.938	2	7/19/20	700/35/41	e tagata hati kava era e / kua haati ia e kava	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Bv2	Bb2-024	79	79	4	1	26.563	2	7/19/20	700/35/41	ka ki raua / ka rotu i te rima	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Bv2	Bb2-044	6.74	mano	4	1	52.25	2	700/35/41	7/47/56	ki te huaga / o te kahui	0	1	0	1	0	0	0	1	0	1	0	0
+RRC	Bv2	Bb2-045	270.6.74	lisoOtros	4	1	53.5	2	700/35/41	7/47/56	o te kahui / e tagata hua era e	1	0	0	1	0	0	0	0	0	1	0	0
+RRC	Bv3	Bb3-004	200.74	lisoOtros	4	1	4.333	2	755/2/2	53/20/23	mai tae te tagata / hua ra	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Bv3	Bb3-014	6.74	mano	4	1	16	2	755/2/2	53/20/23	te uru papageti / tagata oho / ki te huaga	0	1	0	0	0	0	0	1	0	1	0	0
+RRC	Bv3	Bb3-033	200.79a	79	4	1	38.364	2	53/20/23	95/42/49	mai tae tu / ki te hipu	0	0	0	0	1	0	0	1	0	0	0	1
+RRC	Bv4	Bb4-037	256.79	79	4	1	48.462	2	95/27/36	5/40/54	kua hakaroa / ki te tagata haga i tona ohoga	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Bv4	Bb4-038	2.79	79	4	1	49.846	2	95/27/36	5/40/54	ki te tagata haga i tona ohoga / te inoino	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Bv5	Bb5-011	79.200.200	79	4	1	13.683	0	0/0/0	0/41/51	ko te rima e oho ki to kava / eko te tagata kua hakahonui	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Bv5	Bb5-029	70.69.6.74	lisoOtros	4	1	36.073	0	0/0/0	0/41/51	ki te vai / ko te vai kua oho ki te mea 	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Bv8	Bb8-005	79a.10.3	79	4	1	7.2	1	0/0/0	1/25/36	mai tae tuu mai ki te pa / maro	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Bv8	Bb8-009	45.9.37	37	4	1	12.96	1	0/0/0	1/25/36	e mauga / rere ragi	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Bv8	Bb8-040	22.6.74	lisoOtros	4	1	57.5	1	8/39/56	0/43/62	i te hokohuki / ka hua ia	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Bv9	Bb9-001	79.461	79	4	1	1.182	1	0/0/0	7/11/13	i te tagata moe / ki to vae	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Bv9	Bb9-013	37.70	37	4	1	15	2	7/11/13	7/14/16	kua huki / ku hoti i te vai / mai ai i te rei	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Bv9	Bb9-017	79a	79	4	1	20.05	2	7/14/16	1/34/43	mai i haga ia / koia	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Bv9	Bb9-022	45.9.37	37	4	1	26.8	2	7/14/16	1/34/43	kua hua ia i raro / ma te hokohuki	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Bv10	Bb10-006	2b.10.37	37	4	1	6.429	1	0/0/0	5/28/30	ko te kava ma te hatu huri / i vai o amo hia	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Bv11	Bb11-011	10.290.55.74	lisoOtros	4	1	11	1	0/0/0	8/13/13	kua haaati ia a kava / e tagata rua kua oho kua hua / ma to ihe	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Bv11	Bb11-022	74	aislado	4	1	25.333	2	7/18/20	8/24/28	kua oho / ki te rima	0	0	0	0	0	0	0	1	1	0	0	0
+RRC	Bv11	Bb11-032	79a.w2.381.10.200	79	4	1	37.412	1	755/28/32	0/45/55	ka hopu / e tagata hakarau hia era	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Bv11	Bb11-033	79a.w2.381.10.200	79	4	1	38.765	1	755/28/32	0/45/55	e tagata hakarau hia era / ka oho korua	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Er2	Er2-028	79.62	79	4	1	33	2	40/23/28	40/37/42	e te moa e / ka mau koe i te tao / e tagata tu ara i te toki	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Er2	Er2-036	79.670	79	4	1	41	2	40/23/28	40/37/42	rere ki te verega / rere te toki rere ki te henua e tagata tagi karaga era e / kua tagi te karaga ki te marama	0	0	0	0	0	0	0	1	0	0	0	0
+RRC	Er4	Er4-025	10.200.47.74	lisoOtros	4	1	35.125	2	8/12/14	7/28/40	mauga / kua hua	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Er4	Er4-036	74	aislado	4	1	50	2	7/32/46	1/38/52	ravaraga ika / erua age ra manu / te hipuga e ariki puo hau ra	0	0	0	0	1	0	0	0	0	0	0	1
+RRC	Er6	Er6-036	200.6.79	79	4	1	45.25	2	40/31/39	700/39/49	kiore / tagata hakareva	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Er8	Er8-029	79a	79	4	1	39.923	1	95/9/13	0/35/48	te ipu gutu hua / te hokohuki	1	0	0	0	0	0	1	0	0	1	0	1
+RRC	Er9	Er9-028	5.37	37	4	1	31	2	755/26/28	1/30/34	hokohuki / te hau tea / popoi koia	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev1	Ev1-040	5.37	37	4	1	0.857	1	0/0/0	5/14/12	kua vare	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev1	Ev1-035	55.10.74	lisoOtros	4	1	5.143	1	0/0/0	5/14/12	te rima / oho hukiga	0	0	0	0	0	0	0	0	1	0	0	0
+RRC	Ev1	Ev1-029	79a.62	79	4	1	10.286	1	0/0/0	5/14/12	ka viri e taka / ka viri ka taka	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev1	Ev1-028	79a.62	79	4	1	11.143	1	0/0/0	5/14/12	ka viri ka taka / te hau tea	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev2	Ev2-023	79	79	4	1	8.909	1	0/0/0	700/11/14	kua tuu / te hagahaga	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev6	Ev6-020	256.10.79	79	4	1	24.667	2	1/15/20	7/33/41	henua / hakapeka hia te tagata	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev7	Ev7-042	79a.10	79	4	1	3.333	2	1/1/1	755/7/8	kua vere koia / ma te hokohuki	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev7	Ev7-041	79a.10	79	4	1	4.5	2	1/1/1	755/7/8	ma te hokohuki / tagata vere	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev7	Ev7-037	381.74	lisoOtros	4	1	9	2	755/7/8	1/18/19	te tara hoi / kua oho mai kua hua / te takaure	1	0	0	0	0	0	0	0	0	1	0	0
+RRC	Ev7	Ev7-002	74	aislado	4	1	44	1	70/41/42	0/45/46	ka tu te rakau / kua hua te hipu / te tagata puo pouo	1	0	0	0	1	0	0	0	0	1	0	1
+RRC	Ev8	Ev8-033	79.256	79	4	1	10.45	1	0/0/0	755/20/19	kua oho mai / hokohuki	0	0	0	0	0	0	0	0	0	0	0	0
+RRC	Ev8	Ev8-026	w2.381.79	79	4	1	17.1	1	0/0/0	755/20/19	hakavari hia mai kia iri / te goe	0	0	0	0	0	0	0	0	0	0	0	0
