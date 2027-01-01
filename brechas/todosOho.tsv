@@ -1,0 +1,179 @@
+id	W	pos	marco	X	texto	siguiente
+Aa1	101	2	-	-	kua oho	-
+Aa3	3	2	-	-	kua oho koia	ki te vae ma to maro
+Aa3	33	1	-	-	oho rei	ka oho
+Aa3	34	2	-	-	ka oho	te rei
+Aa3	36	3	-	-	koia ka oho	te rei
+Aa3	39	3	-	-	e rei oho	ki te hipu
+Aa3	42	2	-	-	kua oho ia tona hanau	ko tona tamaiti kua iri
+Aa3	56	3	-	-	a ika oho	ki te tagata
+Aa3	73	2	VS	harehare	kua oho te harehare matagi	e ku maitaki
+Aa4	22	2	-	-	kua oho oia	kua oho
+Aa4	23	2	-	-	kua oho	te ahine oho
+Aa4	24	3	-	-	te ahine oho	e ahine rogo
+Aa4	39	2	VS	vae	kua oho te vae	ku totohu
+Aa5	60	4	-	-	kua moe kua oho	ki to ihe
+Aa5	76	5	-	-	kua here ia kua oho	ki to hakarava
+Aa6	12	4	-	-	kua rere kua oho mai	ki te pepe
+Aa6	30	3	-	-	mai tae oho mai	ki te ika hikuti erua
+Aa6	59	7	-	-	mai tae pu ia mai tae oho	ki to ua
+Aa6	86	3	-	-	mai tae oho ki te marama	ihe hoi atu
+Aa7	1	2	-	-	kua oho kia ia	ki te mauga
+Aa7	42	2	VS	tagata	kua oho te tagata	tui ika
+Aa7	69	2	VS	vae	kua oho te vae o te tagata	tui ika
+Aa7	97	2	VS	rima	kua oho te rima	ma to ihe
+Aa7	105	2	-	-	kua oho ia	ki te tao mau
+Aa8	10	5	-	-	ko te tagata rima oho ki te henua	e henua
+Aa8	12	1	-	-	oho ki te ragi	e ua roa
+Aa8	52	2	-	-	kua oho ia ki tona henua	o te tapamea
+Aa8	61	2	-	-	kua oho ia te maitaki	te banuga o te tau moko o tona pure
+Aa8	102	5	SV	vae	ko te vae kua oho	ki to hatu huri
+Aa8	106	2	VS	tagata	kua oho te tagata	ki te henua
+Ab1	14	4	-	-	ko te rei oho ia mai	e honu paka
+Ab1	31	2	-	-	rima oho	e paia
+Ab2	10	3	-	-	te ura oho	ka pu
+Ab4	88	2	-	-	tagata oho	ki te maro
+Ab5	26	4	-	-	ko te vae oho	ko te maro
+Ab6	9	2	-	-	kua oho ia	ma tona maro
+Ab6	20	4	-	-	e tagata kua oho	ki tona manu
+Ab6	26	2	-	-	kua oho ki te ua roa	ko te tagata
+Ab7	47	2	-	-	kua oho ki te tagata hanau ia	ko te rei
+Ab7	49	2	-	-	kua oho ki tona moa	ko agaagata
+Ab7	63	2	VS	rima	kua oho te rima	kua hua ia
+Ab8	60	2	-	-	ka oho mai koe ki te ika	o te manu
+Ca2	4	2	-	-	tagata oho ki tona huaga	kua oho
+Ca2	5	2	-	-	kua oho	manu rere
+Ca2	8	2	-	-	tagata oho	ki te kea
+Ca2	10	2	-	-	tagata oho ki roto o to vai	kua noho te kea
+Ca2	13	2	-	-	tagata oho	ki te vai
+Ca6	15	2	-	-	tagata oho rima	ki te marama
+Ca6	17	3	-	-	koia kua oho	ki te marama kua moe
+Ca8	2	2	-	-	tagata oho marama	kua pau koia
+Ca8	10	2	-	-	tagata oho marama	koia ra
+Ca9	2	3	-	-	koia kua oho	ki te vai
+Ca10	5	2	VS	rima	kua oho te rima kua kai	ihe nuku hoi
+Ca10	19	3	-	-	te moko oho mai	te marama
+Ca12	9	1	-	-	oho te vae	ki hukiga o te raa
+Ca12	11	2	-	-	kua oho ra	kua ere te tagata
+Ca12	14	1	-	-	oho te vae	te vai okahia
+Ca12	17	1	-	-	oho te vae	kua pure ia
+Ca12	19	1	-	-	oho te vae	koia ra kua haga hia
+Ca12	28	1	-	-	oho te rima o te niu	a hagahaga
+Ca13	5	4	-	-	koia ra kua oho	manu rere
+Ca13	20	1	-	-	oho te vae	tagata puoko erua
+Cb3	2	2	-	-	ka oho	ki te henua
+Cb7	27	3	-	-	tagata rima oho ki te kihikihi	ki te ragi
+Cb9	4	2	-	-	kua oho	ki te rei
+Cb9	16	1	-	-	oho te vae	te inoino
+Cb9	18	1	-	-	oho te vae	e inoino
+Cb9	20	1	-	-	oho te vae	e mago vaha ia
+Cb9	33	2	-	-	tagata oho maitaki	-
+Cb10	11	5	SV	rima	ko te rima kua oho	ku hahau
+Cb10	15	2	-	-	ka oho te kihikihi o te henua	te moa nui
+Cb12	6	1	-	-	oho te vae	kua ku moe mai
+Cb12	8	2	-	-	tagata oho	te hau tea ka oho te tagata
+Cb12	9	5	-	-	te hau tea ka oho te tagata	ka moe te ravarava hiku haga hia
+Cb13	27	1	-	-	oho te vae	ku tutu te inoino
+Br1	19	2	-	-	kua oho ia ki te henua	e tagata era e
+Br1	21	2	-	-	ka oho koe	ka noho au
+Br2	16	5	SV	rima	ko te rima kua oho	ki te moa
+Br2	38	2	VS	rima	kua oho te rima	ki te ariki
+Br3	12	3	-	-	e kua oho tona tahina ki mua	o te henua eko te tagata kua mau
+Br3	18	2	-	-	kua oho kua ara	te mata
+Br3	34	7	-	-	ki vai tagi rua koia kua oho	ki te henua
+Br3	36	5	SV	tagata	ko te tagata kua oho	ki te tauuru ko te tagata kua oho
+Br3	37	8	SV	tagata	ki te tauuru ko te tagata kua oho	ki te henua
+Br3	39	5	SV	tagata	ko te tagata kua oho ki tona agaaga	e tagata e rae ka hoko
+Br4	6	3	-	-	e tagata oho	ki toona mea
+Br4	11	5	-	-	eko te tagata kua oho	kua rama
+Br4	14	9	-	-	e tagata aha e rua mai tae e oho ki te tagata	tuu i te kihikihi
+Br4	21	8	SV	vaero	e kua tuu ko te vaero kua oho	ki to kihikihi
+Br5	13	5	-	-	eko te manu kua oho ki te toa	e rua manu noho ki te ragi
+Br5	18	8	-	-	rere ki uta eko te toki kua oho ki te ravarava	kua hua ia ki te mea ke
+Br5	23	3	-	-	mai tae oho te manu rere	toki kia atua mago ka tutu te niu
+Br5	31	2	VS	rima	kua oho te rima ki te hare pure	kua tomo te pure ki te hare ko te tagata kia hiti ki te purega
+Br6	44	4	-	-	ko te tagata oho	ki te raa
+Br6	46	2	-	-	kua oho koe ki te raa e ki te va roa	eko te tagata kua oho
+Br6	47	5	-	-	eko te tagata kua oho	ki te hokohuki kua hua ia i raro
+Br6	52	5	SV	tagata	ko te tagata kua oho	ki te haga
+Br7	9	3	-	-	e manu oho era	ki to ahi e
+Br7	17	3	-	-	e tagata oho era	ki te raa e
+Br7	46	3	-	-	e tagata oho era	hakatupuaki era ki te raa
+Br8	1	2	-	-	kua oho ki te nuku honu	mai tae huri ia
+Br8	24	2	-	-	kua oho to vae	ki te tagata oho i mua
+Br8	25	4	-	-	ki te tagata oho i mua	koia ra kua vaha ia
+Br8	39	5	-	-	eko te tagata rima oho	mai tae atu i te tagata vero i te puoko
+Bv1	4	5	-	-	na te tagata kua oho	ki to haga
+Bv1	30	2	-	-	vae oho	ku pepepepe te manu kukurutou
+Bv2	29	4	-	-	e tagata rima oho	ki te honu e
+Bv2	31	2	-	-	ka oho mai te vae	mai tae tu mai
+Bv2	36	1	-	-	oho mai te vae	mai tae tuu mai te tagata hura
+Bv3	16	2	-	-	tagata oho	ki te huaga
+Bv3	18	2	-	-	tagata oho	ki to toa
+Bv3	28	2	-	-	kua oho koia ki te haga	mai moe koia ki te mago
+Bv4	13	2	-	-	kua oho mai i te maro	i te maitaki
+Bv4	19	4	-	-	ki to vae oho	ma te tara huki
+Bv4	25	2	-	-	vae oho	mai tae atu ki te tagata puo pouo
+Bv5	11	3	-	-	mai tae oho te rima	mai tae te vere ki te henua
+Bv5	13	5	-	-	ko te rima e oho ki to kava	eko te tagata kua hakahonui
+Bv5	21	2	-	-	kua oho ia	ki tona maro
+Bv5	25	4	-	-	koia ra kua oho ki tona mea hakavari oona	e tahina
+Bv5	28	4	-	-	mai tae e oho ki te vaha toga	kua huki ra te tagata
+Bv5	30	3	-	-	mai tae oho te tagata	ki to maro
+Bv5	35	3	VS	rima	e kua oho te rima	ki te vai
+Bv5	37	5	SV	vai	ko te vai kua oho ki te mea [801]	ko te tagata kua oho
+Bv5	38	5	SV	tagata	ko te tagata kua oho	ki te huaga o te poporo
+Bv5	41	3	-	-	e tagata oho e	ki te mea huki ka huki
+Bv5	47	5	SV	tagata	ko te tagata kua oho kua hakapura ia	ki te henua
+Bv6	37	2	VS	tagata	kua oho te tagata	mau veveke
+Bv6	43	2	VS	tagata	kua oho te tagata	kua oho ki mua kia ia
+Bv6	44	2	-	-	kua oho ki mua kia ia	kai tae e oho
+Bv6	45	4	-	-	kai tae e oho	ka rere te manu
+Bv7	7	3	-	-	mai tae oho atu ki te rima	o to haga mama ia
+Bv7	17	4	-	-	ko te tagata oho ia	ka oho oia
+Bv7	18	2	-	-	ka oho oia	ka mau i te maro mai tae hokohuki
+Bv7	39	2	-	-	kua oho kua moe	i to huki
+Bv8	35	2	VS	rima	kua oho te rima ki te henua	koia kua oho ki te henua
+Bv8	36	3	-	-	koia kua oho ki te henua	ko korua ra ku pipiri
+Bv9	7	2	-	-	ku oho mai ki to rima	e manu rere
+Bv9	11	5	SV	tagata	ko te tagata kua oho	kua tagi mai ki te vai
+Bv10	24	3	-	-	koia kua oho	kua rave i to henua te moa gutu pikopiko
+Bv10	26	2	-	-	ka oho ka rere ki te manu vaero rua ma te hokohuki	ki te ika
+Bv10	42	3	-	-	mai tae oho ki to toga	kua moe koe
+Bv11	11	5	-	-	e tagata rua kua oho kua hua	ma to ihe
+Bv11	16	2	-	-	kua oho ki te henua	kua tupu ia i mua i te aro
+Bv11	18	3	-	-	e tagata oho era	ki to kava e
+Bv11	20	2	-	-	ka oho te rei	tagata itiiti
+Bv11	25	2	-	-	kua oho	ki te rima
+Bv11	33	2	-	-	kua oho ia i te henua	eko te matagi
+Bv11	36	2	-	-	ka oho	ka hopu
+Bv11	39	2	-	-	ka oho korua	ki te niu e tutu mai ena
+Bv12	14	5	SV	tagata	ko te tagata kua oho	ki haga o rave hia
+Bv12	17	3	-	-	mai tae oho te rima	ki to ihe
+Bv12	28	3	-	-	e rima oho	ki te tagata
+Bv12	36	4	-	-	e tagata vae oho	ki te rima
+Er1	10	2	-	-	kua oho ki te marama	ko agaagata aro huri a hiva
+Er1	21	2	-	-	kua oho ki toona o te marama	e agaagata era e
+Er1	23	2	-	-	ka oho koe	ki roto o to hare pure
+Er1	34	2	-	-	kua oho i mua kia ia	i te vai
+Er2	10	2	-	-	kua oho ki te marama	e tagata oho era
+Er2	11	3	-	-	e tagata oho era	ki roto o to vai e
+Er2	27	3	-	-	e tagata oho era	ki te marama e
+Er2	29	2	-	-	kua oho koe	ki haga o tere hia
+Er2	44	1	-	-	oho ki to vai	ki te henua
+Er3	13	2	-	-	kua oho	ki te vai
+Er4	5	2	-	-	kua oho	vai taketake
+Er5	1	2	-	-	tagata oho	te henua
+Er5	29	3	-	-	tagata rima oho	henua
+Er6	1	2	-	-	kua oho mai kua hokohuki mai	kua moe
+Er6	9	1	-	-	oho	te henua
+Er9	3	1	-	-	oho te vae	te kea
+Er9	5	2	VS	vae	kua oho te vae	tagata kupega
+Ev1	6	1	-	-	oho hukiga	tagata puoko kore
+Ev2	21	2	-	-	tagata oho	ki moto vaero tae
+Ev2	39	2	-	-	kua oho	moa rere ragi
+Ev3	45	1	-	-	oho mai kia ia	ihe vage rei
+Ev5	39	2	-	-	kua oho mai koe	kiore
+Ev7	9	2	-	-	kua oho mai kua hua	te takaure
+Ev8	10	2	-	-	kua oho mai	hokohuki
+Ev8	36	2	-	-	kua oho ku tutu	te kahi
