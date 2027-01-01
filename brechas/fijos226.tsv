@@ -1,0 +1,197 @@
+c	signo	id	W	fin	voz	v	participante	total	min	dentro	linea	vecinos
+T	226	Aa6	86	86	mai tae oho ki te marama	oho	-	1	38	-	Aa6#47@48	Aa6#82=011.077|Aa6#83=700bx|Aa6#84=524afs|Aa6#85=041a|Aa6#86=002Vc
+T	326	Aa6	86	86	mai tae oho ki te marama	oho	-	1	40	-	Aa6#45@46	Aa6#82=011.077|Aa6#83=700bx|Aa6#84=524afs|Aa6#85=041a|Aa6#86=002Vc
+T	226	Br7	23	23	mai tae atu ki te marama	atu	-	0	-	-	-	Br7#18=638.291|Br7#19=300:42.722|Br7#20=54|Br7#21=11|Br7#22=4.64
+T	326	Br7	23	23	mai tae atu ki te marama	atu	-	0	-	-	-	Br7#18=638.291|Br7#19=300:42.722|Br7#20=54|Br7#21=11|Br7#22=4.64
+T	226	Aa7	18	18	kua noho ki te henua	noho	-	0	-	-	-	Aa7#13=522Vfy|Aa7#14=025a.009:005j|Aa7#15=254.711|Aa7#16=002a|Aa7#17=002a
+T	326	Aa7	18	18	kua noho ki te henua	noho	-	0	-	-	-	Aa7#13=522Vfy|Aa7#14=025a.009:005j|Aa7#15=254.711|Aa7#16=002a|Aa7#17=002a
+T	226	Bv11	16	16	kua oho ki te henua	oho	-	0	-	-	-	Bv11#12=4|Bv11#13=8|Bv11#14=49f.7|Bv11#15=1
+T	326	Bv11	16	16	kua oho ki te henua	oho	-	2	16	-	Bv11#26@32|Bv11#27@33	Bv11#12=4|Bv11#13=8|Bv11#14=49f.7|Bv11#15=1
+T	226	Bv4	31	31	kua vere ki te henua	vere	-	0	-	-	-	Bv4#23=306s.3|Bv4#24=1.6|Bv4#25=9.6|Bv4#26=5.6
+T	326	Bv4	31	31	kua vere ki te henua	vere	-	0	-	-	-	Bv4#23=306s.3|Bv4#24=1.6|Bv4#25=9.6|Bv4#26=5.6
+T	226	Er9	33	34	kua hua / ki te henua	hua	-	0	-	-	-	Er9#29=37?|Er9#30=45?|Er9#31=1|Er9#32=561|Er9#33=700
+T	326	Er9	33	34	kua hua / ki te henua	hua	-	0	-	-	-	Er9#29=37?|Er9#30=45?|Er9#31=1|Er9#32=561|Er9#33=700
+T	226	Aa8	12	12	oho ki te ragi	oho	-	0	-	-	-	Aa8#8=386|Aa8#9=011|Aa8#10=025a.009:005jt|Aa8#11=053a|Aa8#12=730
+T	326	Aa8	12	12	oho ki te ragi	oho	-	0	-	-	-	Aa8#8=386|Aa8#9=011|Aa8#10=025a.009:005jt|Aa8#11=053a|Aa8#12=730
+T	226	Ab1	63	63	noho ki te ragi	noho	-	0	-	-	-	Ab1#60=009a|Ab1#61=660|Ab1#62=660|Ab1#63=305.020efhy|Ab1#64=600.007
+T	326	Ab1	63	63	noho ki te ragi	noho	-	0	-	-	-	Ab1#60=009a|Ab1#61=660|Ab1#62=660|Ab1#63=305.020efhy|Ab1#64=600.007
+T	226	Ab1	78	79	huki / ki te ragi	huki	-	0	-	-	-	Ab1#75=009a|Ab1#76=607|Ab1#77=306|Ab1#78=711|Ab1#79=000!|Ab1#80=000!
+T	326	Ab1	78	79	huki / ki te ragi	huki	-	0	-	-	-	Ab1#75=009a|Ab1#76=607|Ab1#77=306|Ab1#78=711|Ab1#79=000!|Ab1#80=000!
+T	226	Ab2	5	6	kamaroa / ki te ragi	kamaroa	-	0	-	-	-	Ab2#3=170|Ab2#4=500|Ab2#5=305f.020ehy|Ab2#6=080|Ab2#7=004|Ab2#8=001.009:005t
+T	326	Ab2	5	6	kamaroa / ki te ragi	kamaroa	-	0	-	-	-	Ab2#3=170|Ab2#4=500|Ab2#5=305f.020ehy|Ab2#6=080|Ab2#7=004|Ab2#8=001.009:005t
+T	226	Ev5	15	15	hetu ki te ragi	hetu	-	0	-	-	-	Ev5#27=91|Ev5#26=380.1|Ev5#25=9:8|Ev5#24=631|Ev5#23=172
+T	326	Ev5	15	15	hetu ki te ragi	hetu	-	0	-	-	-	Ev5#27=91|Ev5#26=380.1|Ev5#25=9:8|Ev5#24=631|Ev5#23=172
+T	226	Ca7	9	10	kua hua / ki te marama	hua	-	0	-	-	-	Ca7#8=378|Ca7#9=041|Ca7#10=670|Ca7#11=8.78.711|Ca7#12=40|Ca7#13=74f.40
+T	326	Ca7	9	10	kua hua / ki te marama	hua	-	0	-	-	-	Ca7#8=378|Ca7#9=041|Ca7#10=670|Ca7#11=8.78.711|Ca7#12=40|Ca7#13=74f.40
+T	226	Er1	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er1#7=208.63y|Er1#8=200.6x.63|Er1#9=5.63y|Er1#10=40.300
+T	326	Er1	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er1#7=208.63y|Er1#8=200.6x.63|Er1#9=5.63y|Er1#10=40.300
+T	226	Er2	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er2#7=62.1.63|Er2#8=41|Er2#9=300|Er2#10=40|Er2#11=300.28x
+T	326	Er2	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er2#7=62.1.63|Er2#8=41|Er2#9=300|Er2#10=40|Er2#11=300.28x
+T	226	Ca9	9	10	kua rere / ki te marama	rere	-	0	-	-	-	Ca9#7=637|Ca9#8=34V|Ca9#9=017|Ca9#10=325y|Ca9#11=41|Ca9#12=630
+T	326	Ca9	9	10	kua rere / ki te marama	rere	-	0	-	-	-	Ca9#7=637|Ca9#8=34V|Ca9#9=017|Ca9#10=325y|Ca9#11=41|Ca9#12=630
+T	226	Cb9	2	3	kua tere / ki te marama	tere	-	0	-	-	-	Cb9#1=22f|Cb9#2=302|Cb9#3=40|Cb9#4=302|Cb9#5=7
+T	326	Cb9	2	3	kua tere / ki te marama	tere	-	0	-	-	-	Cb9#1=22f|Cb9#2=302|Cb9#3=40|Cb9#4=302|Cb9#5=7
+T	226	Cb13	15	15	kua moe ki te marama	moe	-	0	-	-	-	Cb13#13=7|Cb13#14=20|Cb13#15=670|Cb13#16=40|Cb13#17=40|Cb13#18=40
+T	326	Cb13	15	15	kua moe ki te marama	moe	-	0	-	-	-	Cb13#13=7|Cb13#14=20|Cb13#15=670|Cb13#16=40|Cb13#17=40|Cb13#18=40
+T	226	Br9	26	26	kua haga ki te marama	haga	-	0	-	-	-	Br9#21=22f|Br9#22=66|Br9#23=300.66|Br9#24=54
+T	326	Br9	26	26	kua haga ki te marama	haga	-	0	-	-	-	Br9#21=22f|Br9#22=66|Br9#23=300.66|Br9#24=54
+T	226	Er1	8	8	kua rere ki te marama	rere	-	0	-	-	-	Er1#5=200.22|Er1#6=63|Er1#7=208.63y|Er1#8=200.6x.63|Er1#9=5.63y
+T	326	Er1	8	8	kua rere ki te marama	rere	-	0	-	-	-	Er1#5=200.22|Er1#6=63|Er1#7=208.63y|Er1#8=200.6x.63|Er1#9=5.63y
+T	226	Cb1	28	28	kua oo ki te vai	oo	-	0	-	-	-	Cb1#27=755?|Cb1#28=6|Cb1#29=?|Cb1#30=53?
+T	326	Cb1	28	28	kua oo ki te vai	oo	-	0	-	-	-	Cb1#27=755?|Cb1#28=6|Cb1#29=?|Cb1#30=53?
+T	226	Er3	13	14	kua oho / ki te vai	oho	-	0	-	-	-	Er3#10=63|Er3#11=41|Er3#12=40|Er3#13=300.28x|Er3#14=4.430y
+T	326	Er3	13	14	kua oho / ki te vai	oho	-	0	-	-	-	Er3#10=63|Er3#11=41|Er3#12=40|Er3#13=300.28x|Er3#14=4.430y
+T	226	Er2	23	23	kua ko ki te vai	ko	-	0	-	-	-	Er2#19=70t|Er2#20=63|Er2#21=118|Er2#22=40
+T	326	Er2	23	23	kua ko ki te vai	ko	-	0	-	-	-	Er2#19=70t|Er2#20=63|Er2#21=118|Er2#22=40
+T	226	Bv4	35	35	ko te tagata kua hua ki te huaga o te poporo	hua	tagata	0	-	-	-	Bv4#26=5.6|Bv4#27=1|Bv4#28=200.3|Bv4#29=95f
+T	326	Bv4	35	35	ko te tagata kua hua ki te huaga o te poporo	hua	tagata	0	-	-	-	Bv4#26=5.6|Bv4#27=1|Bv4#28=200.3|Bv4#29=95f
+T	226	Bv5	38	39	ko te tagata kua oho / ki te huaga o te poporo	oho	tagata	0	-	-	-	Bv5#29=582.74|Bv5#30=6.24.62|Bv5#31=291|Bv5#32=34|Bv5#33=208
+T	326	Bv5	38	39	ko te tagata kua oho / ki te huaga o te poporo	oho	tagata	0	-	-	-	Bv5#29=582.74|Bv5#30=6.24.62|Bv5#31=291|Bv5#32=34|Bv5#33=208
+T	226	Bv8	36	36	koia kua oho ki te henua	oho	koia	0	-	-	-	Bv8#24=208.16|Bv8#25=1|Bv8#26=8|Bv8#27=22
+T	326	Bv8	36	36	koia kua oho ki te henua	oho	koia	0	-	-	-	Bv8#24=208.16|Bv8#25=1|Bv8#26=8|Bv8#27=22
+T	226	Er9	25	26	koia kua moe / ki te henua	moe	koia	0	-	-	-	Er9#21=9|Er9#22=380.17|Er9#23=4.670|Er9#24=22.430y|Er9#25=1.9|Er9#26=755
+T	326	Er9	25	26	koia kua moe / ki te henua	moe	koia	0	-	-	-	Er9#21=9|Er9#22=380.17|Er9#23=4.670|Er9#24=22.430y|Er9#25=1.9|Er9#26=755
+T	226	Bv11	3	3	tere ki to vai	tere	-	0	-	-	-	Bv11#1=384?|Bv11#2=266?|Bv11#3=27|Bv11#4=470
+T	326	Bv11	3	3	tere ki to vai	tere	-	2	29	-	Bv11#26@32|Bv11#27@33	Bv11#1=384?|Bv11#2=266?|Bv11#3=27|Bv11#4=470
+T	226	Er2	44	44	oho ki to vai	oho	-	0	-	-	-	Er2#38=40|Er2#39=300.28x|Er2#40=4|Er2#41=22
+T	326	Er2	44	44	oho ki to vai	oho	-	0	-	-	-	Er2#38=40|Er2#39=300.28x|Er2#40=4|Er2#41=22
+D1	226	Aa6	86	86	mai tae oho ki te marama	oho	-	1	38	-	Aa6#47@48	Aa6#82=11.77|Aa6#83=-700|Aa6#84=524|Aa6#85=41|Aa6#86=2
+D1	326	Aa6	86	86	mai tae oho ki te marama	oho	-	1	40	-	Aa6#45@46	Aa6#82=11.77|Aa6#83=-700|Aa6#84=524|Aa6#85=41|Aa6#86=2
+D1	226	Br7	23	23	mai tae atu ki te marama	atu	-	0	-	-	-	Br7#18=638.291|Br7#19=300.42.722|Br7#20=54|Br7#21=11|Br7#22=4.64
+D1	326	Br7	23	23	mai tae atu ki te marama	atu	-	0	-	-	-	Br7#18=638.291|Br7#19=300.42.722|Br7#20=54|Br7#21=11|Br7#22=4.64
+D1	226	Aa7	18	18	kua noho ki te henua	noho	-	0	-	-	-	Aa7#13=522|Aa7#14=25.9.5|Aa7#15=254.711|Aa7#16=2|Aa7#17=2
+D1	326	Aa7	18	18	kua noho ki te henua	noho	-	0	-	-	-	Aa7#13=522|Aa7#14=25.9.5|Aa7#15=254.711|Aa7#16=2|Aa7#17=2
+D1	226	Bv11	16	16	kua oho ki te henua	oho	-	0	-	-	-	Bv11#12=4|Bv11#13=8|Bv11#14=49.7|Bv11#15=1
+D1	326	Bv11	16	16	kua oho ki te henua	oho	-	2	16	-	Bv11#26@32|Bv11#27@33	Bv11#12=4|Bv11#13=8|Bv11#14=49.7|Bv11#15=1
+D1	226	Bv4	31	31	kua vere ki te henua	vere	-	0	-	-	-	Bv4#23=306.3|Bv4#24=1.6|Bv4#25=9.6|Bv4#26=5.6
+D1	326	Bv4	31	31	kua vere ki te henua	vere	-	0	-	-	-	Bv4#23=306.3|Bv4#24=1.6|Bv4#25=9.6|Bv4#26=5.6
+D1	226	Er9	33	34	kua hua / ki te henua	hua	-	0	-	-	-	Er9#29=0|Er9#30=0|Er9#31=1|Er9#32=561|Er9#33=700
+D1	326	Er9	33	34	kua hua / ki te henua	hua	-	0	-	-	-	Er9#29=0|Er9#30=0|Er9#31=1|Er9#32=561|Er9#33=700
+D1	226	Aa8	12	12	oho ki te ragi	oho	-	0	-	-	-	Aa8#8=386|Aa8#9=11|Aa8#10=25.9.5|Aa8#11=53|Aa8#12=730
+D1	326	Aa8	12	12	oho ki te ragi	oho	-	0	-	-	-	Aa8#8=386|Aa8#9=11|Aa8#10=25.9.5|Aa8#11=53|Aa8#12=730
+D1	226	Ab1	63	63	noho ki te ragi	noho	-	0	-	-	-	Ab1#60=9|Ab1#61=660|Ab1#62=660|Ab1#63=305.20|Ab1#64=600.7
+D1	326	Ab1	63	63	noho ki te ragi	noho	-	0	-	-	-	Ab1#60=9|Ab1#61=660|Ab1#62=660|Ab1#63=305.20|Ab1#64=600.7
+D1	226	Ab1	78	79	huki / ki te ragi	huki	-	0	-	-	-	Ab1#75=9|Ab1#76=607|Ab1#77=306|Ab1#78=711|Ab1#79=0|Ab1#80=0
+D1	326	Ab1	78	79	huki / ki te ragi	huki	-	0	-	-	-	Ab1#75=9|Ab1#76=607|Ab1#77=306|Ab1#78=711|Ab1#79=0|Ab1#80=0
+D1	226	Ab2	5	6	kamaroa / ki te ragi	kamaroa	-	0	-	-	-	Ab2#3=170|Ab2#4=500|Ab2#5=305.20|Ab2#6=80|Ab2#7=4|Ab2#8=1.9.5
+D1	326	Ab2	5	6	kamaroa / ki te ragi	kamaroa	-	0	-	-	-	Ab2#3=170|Ab2#4=500|Ab2#5=305.20|Ab2#6=80|Ab2#7=4|Ab2#8=1.9.5
+D1	226	Ev5	15	15	hetu ki te ragi	hetu	-	0	-	-	-	Ev5#27=91|Ev5#26=380.1|Ev5#25=9.8|Ev5#24=631|Ev5#23=172
+D1	326	Ev5	15	15	hetu ki te ragi	hetu	-	0	-	-	-	Ev5#27=91|Ev5#26=380.1|Ev5#25=9.8|Ev5#24=631|Ev5#23=172
+D1	226	Ca7	9	10	kua hua / ki te marama	hua	-	0	-	-	-	Ca7#8=378|Ca7#9=41|Ca7#10=670|Ca7#11=8.78.711|Ca7#12=40|Ca7#13=74.40
+D1	326	Ca7	9	10	kua hua / ki te marama	hua	-	0	-	-	-	Ca7#8=378|Ca7#9=41|Ca7#10=670|Ca7#11=8.78.711|Ca7#12=40|Ca7#13=74.40
+D1	226	Er1	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er1#7=208.63|Er1#8=200.6.63|Er1#9=5.63|Er1#10=40.300
+D1	326	Er1	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er1#7=208.63|Er1#8=200.6.63|Er1#9=5.63|Er1#10=40.300
+D1	226	Er2	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er2#7=62.1.63|Er2#8=41|Er2#9=300|Er2#10=40|Er2#11=300.28
+D1	326	Er2	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er2#7=62.1.63|Er2#8=41|Er2#9=300|Er2#10=40|Er2#11=300.28
+D1	226	Ca9	9	10	kua rere / ki te marama	rere	-	0	-	-	-	Ca9#7=637|Ca9#8=34|Ca9#9=17|Ca9#10=325|Ca9#11=41|Ca9#12=630
+D1	326	Ca9	9	10	kua rere / ki te marama	rere	-	0	-	-	-	Ca9#7=637|Ca9#8=34|Ca9#9=17|Ca9#10=325|Ca9#11=41|Ca9#12=630
+D1	226	Cb9	2	3	kua tere / ki te marama	tere	-	0	-	-	-	Cb9#1=22|Cb9#2=302|Cb9#3=40|Cb9#4=302|Cb9#5=7
+D1	326	Cb9	2	3	kua tere / ki te marama	tere	-	0	-	-	-	Cb9#1=22|Cb9#2=302|Cb9#3=40|Cb9#4=302|Cb9#5=7
+D1	226	Cb13	15	15	kua moe ki te marama	moe	-	0	-	-	-	Cb13#13=7|Cb13#14=20|Cb13#15=670|Cb13#16=40|Cb13#17=40|Cb13#18=40
+D1	326	Cb13	15	15	kua moe ki te marama	moe	-	0	-	-	-	Cb13#13=7|Cb13#14=20|Cb13#15=670|Cb13#16=40|Cb13#17=40|Cb13#18=40
+D1	226	Br9	26	26	kua haga ki te marama	haga	-	0	-	-	-	Br9#21=22|Br9#22=66|Br9#23=300.66|Br9#24=54
+D1	326	Br9	26	26	kua haga ki te marama	haga	-	0	-	-	-	Br9#21=22|Br9#22=66|Br9#23=300.66|Br9#24=54
+D1	226	Er1	8	8	kua rere ki te marama	rere	-	0	-	-	-	Er1#5=200.22|Er1#6=63|Er1#7=208.63|Er1#8=200.6.63|Er1#9=5.63
+D1	326	Er1	8	8	kua rere ki te marama	rere	-	0	-	-	-	Er1#5=200.22|Er1#6=63|Er1#7=208.63|Er1#8=200.6.63|Er1#9=5.63
+D1	226	Cb1	28	28	kua oo ki te vai	oo	-	0	-	-	-	Cb1#27=0|Cb1#28=6|Cb1#29=0|Cb1#30=0
+D1	326	Cb1	28	28	kua oo ki te vai	oo	-	0	-	-	-	Cb1#27=0|Cb1#28=6|Cb1#29=0|Cb1#30=0
+D1	226	Er3	13	14	kua oho / ki te vai	oho	-	0	-	-	-	Er3#10=63|Er3#11=41|Er3#12=40|Er3#13=300.28|Er3#14=4.430
+D1	326	Er3	13	14	kua oho / ki te vai	oho	-	0	-	-	-	Er3#10=63|Er3#11=41|Er3#12=40|Er3#13=300.28|Er3#14=4.430
+D1	226	Er2	23	23	kua ko ki te vai	ko	-	0	-	-	-	Er2#19=70|Er2#20=63|Er2#21=118|Er2#22=40
+D1	326	Er2	23	23	kua ko ki te vai	ko	-	0	-	-	-	Er2#19=70|Er2#20=63|Er2#21=118|Er2#22=40
+D1	226	Bv4	35	35	ko te tagata kua hua ki te huaga o te poporo	hua	tagata	0	-	-	-	Bv4#26=5.6|Bv4#27=1|Bv4#28=200.3|Bv4#29=95
+D1	326	Bv4	35	35	ko te tagata kua hua ki te huaga o te poporo	hua	tagata	0	-	-	-	Bv4#26=5.6|Bv4#27=1|Bv4#28=200.3|Bv4#29=95
+D1	226	Bv5	38	39	ko te tagata kua oho / ki te huaga o te poporo	oho	tagata	0	-	-	-	Bv5#29=582.74|Bv5#30=6.24.62|Bv5#31=291|Bv5#32=34|Bv5#33=208
+D1	326	Bv5	38	39	ko te tagata kua oho / ki te huaga o te poporo	oho	tagata	0	-	-	-	Bv5#29=582.74|Bv5#30=6.24.62|Bv5#31=291|Bv5#32=34|Bv5#33=208
+D1	226	Bv8	36	36	koia kua oho ki te henua	oho	koia	0	-	-	-	Bv8#24=208.16|Bv8#25=1|Bv8#26=8|Bv8#27=22
+D1	326	Bv8	36	36	koia kua oho ki te henua	oho	koia	0	-	-	-	Bv8#24=208.16|Bv8#25=1|Bv8#26=8|Bv8#27=22
+D1	226	Er9	25	26	koia kua moe / ki te henua	moe	koia	0	-	-	-	Er9#21=9|Er9#22=380.17|Er9#23=4.670|Er9#24=22.430|Er9#25=1.9|Er9#26=755
+D1	326	Er9	25	26	koia kua moe / ki te henua	moe	koia	0	-	-	-	Er9#21=9|Er9#22=380.17|Er9#23=4.670|Er9#24=22.430|Er9#25=1.9|Er9#26=755
+D1	226	Bv11	3	3	tere ki to vai	tere	-	0	-	-	-	Bv11#1=0|Bv11#2=0|Bv11#3=27|Bv11#4=470
+D1	326	Bv11	3	3	tere ki to vai	tere	-	2	29	-	Bv11#26@32|Bv11#27@33	Bv11#1=0|Bv11#2=0|Bv11#3=27|Bv11#4=470
+D1	226	Er2	44	44	oho ki to vai	oho	-	0	-	-	-	Er2#38=40|Er2#39=300.28|Er2#40=4|Er2#41=22
+D1	326	Er2	44	44	oho ki to vai	oho	-	0	-	-	-	Er2#38=40|Er2#39=300.28|Er2#40=4|Er2#41=22
+D2	226	Aa6	86	86	mai tae oho ki te marama	oho	-	1	38	-	Aa6#46@48	Aa6#81=11.77|Aa6#82=700|Aa6#83=524|Aa6#84=41|Aa6#85=2
+D2	326	Aa6	86	86	mai tae oho ki te marama	oho	-	1	40	-	Aa6#44@46	Aa6#81=11.77|Aa6#82=700|Aa6#83=524|Aa6#84=41|Aa6#85=2
+D2	226	Br7	23	23	mai tae atu ki te marama	atu	-	0	-	-	-	Ba7#19=638.291|Ba7#20=42.300.722|Ba7#21=54|Ba7#22=1
+D2	326	Br7	23	23	mai tae atu ki te marama	atu	-	0	-	-	-	Ba7#19=638.291|Ba7#20=42.300.722|Ba7#21=54|Ba7#22=1
+D2	226	Aa7	18	18	kua noho ki te henua	noho	-	0	-	-	-	Aa7#13=605.7|Aa7#14=522|Aa7#15=25.9.5|Aa7#16=254.711
+D2	326	Aa7	18	18	kua noho ki te henua	noho	-	0	-	-	-	Aa7#13=605.7|Aa7#14=522|Aa7#15=25.9.5|Aa7#16=254.711
+D2	226	Bv11	16	16	kua oho ki te henua	oho	-	0	-	-	-	Bb11#12=4|Bb11#13=8|Bb11#14=49.7|Bb11#15=1
+D2	326	Bv11	16	16	kua oho ki te henua	oho	-	2	16	-	Bb11#26@32|Bb11#27@33	Bb11#12=4|Bb11#13=8|Bb11#14=49.7|Bb11#15=1
+D2	226	Bv4	31	31	kua vere ki te henua	vere	-	0	-	-	-	Bb4#22=306.3|Bb4#23=1.6|Bb4#24=9.6|Bb4#25=5.6
+D2	326	Bv4	31	31	kua vere ki te henua	vere	-	0	-	-	-	Bb4#22=306.3|Bb4#23=1.6|Bb4#24=9.6|Bb4#25=5.6
+D2	226	Er9	33	34	kua hua / ki te henua	hua	-	0	-	-	-	Ea9#28=5.0|Ea9#29=0|Ea9#30=1|Ea9#31=561|Ea9#32=700
+D2	326	Er9	33	34	kua hua / ki te henua	hua	-	0	-	-	-	Ea9#28=5.0|Ea9#29=0|Ea9#30=1|Ea9#31=561|Ea9#32=700
+D2	226	Aa8	12	12	oho ki te ragi	oho	-	0	-	-	-	Aa8#8=386|Aa8#9=11|Aa8#10=25.9.5|Aa8#11=53
+D2	326	Aa8	12	12	oho ki te ragi	oho	-	0	-	-	-	Aa8#8=386|Aa8#9=11|Aa8#10=25.9.5|Aa8#11=53
+D2	226	Ab1	63	63	noho ki te ragi	noho	-	0	-	-	-	Ab1#61=600|Ab1#62=1|Ab1#63=9|Ab1#64=660|Ab1#65=660
+D2	326	Ab1	63	63	noho ki te ragi	noho	-	0	-	-	-	Ab1#61=600|Ab1#62=1|Ab1#63=9|Ab1#64=660|Ab1#65=660
+D2	226	Ab1	78	79	huki / ki te ragi	huki	-	0	-	-	-	Ab1#76=600|Ab1#77=1|Ab1#78=9|Ab1#79=607|Ab1#80=306.711|Ab1#81=0
+D2	326	Ab1	78	79	huki / ki te ragi	huki	-	0	-	-	-	Ab1#76=600|Ab1#77=1|Ab1#78=9|Ab1#79=607|Ab1#80=306.711|Ab1#81=0
+D2	226	Ab2	5	6	kamaroa / ki te ragi	kamaroa	-	0	-	-	-	Ab2#3=170|Ab2#4=500|Ab2#5=305.20|Ab2#6=80|Ab2#7=4|Ab2#8=1.9.5
+D2	326	Ab2	5	6	kamaroa / ki te ragi	kamaroa	-	0	-	-	-	Ab2#3=170|Ab2#4=500|Ab2#5=305.20|Ab2#6=80|Ab2#7=4|Ab2#8=1.9.5
+D2	226	Ev5	15	15	hetu ki te ragi	hetu	-	0	-	-	-	Eb5#26=91|Eb5#25=380.1|Eb5#24=8.9|Eb5#23=631
+D2	326	Ev5	15	15	hetu ki te ragi	hetu	-	0	-	-	-	Eb5#26=91|Eb5#25=380.1|Eb5#24=8.9|Eb5#23=631
+D2	226	Ca7	9	10	kua hua / ki te marama	hua	-	0	-	-	-	Ca7#8=41.378|Ca7#9=41|Ca7#10=670|Ca7#11=8.78.711|Ca7#12=40|Ca7#13=74.40|Ca7#14=59
+D2	326	Ca7	9	10	kua hua / ki te marama	hua	-	0	-	-	-	Ca7#8=41.378|Ca7#9=41|Ca7#10=670|Ca7#11=8.78.711|Ca7#12=40|Ca7#13=74.40|Ca7#14=59
+D2	226	Er1	10	10	kua oho ki te marama	oho	-	0	-	-	-	Ea1#7=200.6.63|Ea1#8=5.63|Ea1#9=40.300|Ea1#10=41
+D2	326	Er1	10	10	kua oho ki te marama	oho	-	0	-	-	-	Ea1#7=200.6.63|Ea1#8=5.63|Ea1#9=40.300|Ea1#10=41
+D2	226	Er2	10	10	kua oho ki te marama	oho	-	0	-	-	-	Ea2#7=62.1.63|Ea2#8=41|Ea2#9=300|Ea2#10=40|Ea2#11=300.28
+D2	326	Er2	10	10	kua oho ki te marama	oho	-	0	-	-	-	Ea2#7=62.1.63|Ea2#8=41|Ea2#9=300|Ea2#10=40|Ea2#11=300.28
+D2	226	Ca9	9	10	kua rere / ki te marama	rere	-	0	-	-	-	Ca9#7=637|Ca9#8=34|Ca9#9=17|Ca9#10=325|Ca9#11=41|Ca9#12=630
+D2	326	Ca9	9	10	kua rere / ki te marama	rere	-	0	-	-	-	Ca9#7=637|Ca9#8=34|Ca9#9=17|Ca9#10=325|Ca9#11=41|Ca9#12=630
+D2	226	Cb9	2	3	kua tere / ki te marama	tere	-	0	-	-	-	Cb9#1=22|Cb9#2=302|Cb9#3=40|Cb9#4=302|Cb9#5=7
+D2	326	Cb9	2	3	kua tere / ki te marama	tere	-	0	-	-	-	Cb9#1=22|Cb9#2=302|Cb9#3=40|Cb9#4=302|Cb9#5=7
+D2	226	Cb13	15	15	kua moe ki te marama	moe	-	0	-	-	-	Cb13#13=7|Cb13#14=20|Cb13#15=670|Cb13#16=40|Cb13#17=40|Cb13#18=40
+D2	326	Cb13	15	15	kua moe ki te marama	moe	-	0	-	-	-	Cb13#13=7|Cb13#14=20|Cb13#15=670|Cb13#16=40|Cb13#17=40|Cb13#18=40
+D2	226	Br9	26	26	kua haga ki te marama	haga	-	0	-	-	-	Ba9#21=22|Ba9#22=66|Ba9#23=300.66|Ba9#24=54
+D2	326	Br9	26	26	kua haga ki te marama	haga	-	0	-	-	-	Ba9#21=22|Ba9#22=66|Ba9#23=300.66|Ba9#24=54
+D2	226	Er1	8	8	kua rere ki te marama	rere	-	0	-	-	-	Ea1#5=63|Ea1#6=208.63|Ea1#7=200.6.63|Ea1#8=5.63
+D2	326	Er1	8	8	kua rere ki te marama	rere	-	0	-	-	-	Ea1#5=63|Ea1#6=208.63|Ea1#7=200.6.63|Ea1#8=5.63
+D2	226	Cb1	28	28	kua oo ki te vai	oo	-	0	-	-	-	Cb1#25=0|Cb1#26=6|Cb1#27=0|Cb1#28=0
+D2	326	Cb1	28	28	kua oo ki te vai	oo	-	0	-	-	-	Cb1#25=0|Cb1#26=6|Cb1#27=0|Cb1#28=0
+D2	226	Er3	13	14	kua oho / ki te vai	oho	-	0	-	-	-	Ea3#9=41|Ea3#10=40|Ea3#11=300.28|Ea3#12=4.430|Ea3#13=22.380
+D2	326	Er3	13	14	kua oho / ki te vai	oho	-	0	-	-	-	Ea3#9=41|Ea3#10=40|Ea3#11=300.28|Ea3#12=4.430|Ea3#13=22.380
+D2	226	Er2	23	23	kua ko ki te vai	ko	-	0	-	-	-	Ea2#19=70|Ea2#20=63.118|Ea2#21=40|Ea2#22=300
+D2	326	Er2	23	23	kua ko ki te vai	ko	-	0	-	-	-	Ea2#19=70|Ea2#20=63.118|Ea2#21=40|Ea2#22=300
+D2	226	Bv4	35	35	ko te tagata kua hua ki te huaga o te poporo	hua	tagata	0	-	-	-	Bb4#25=5.6|Bb4#26=1|Bb4#27=200.32|Bb4#28=95
+D2	326	Bv4	35	35	ko te tagata kua hua ki te huaga o te poporo	hua	tagata	0	-	-	-	Bb4#25=5.6|Bb4#26=1|Bb4#27=200.32|Bb4#28=95
+D2	226	Bv5	38	39	ko te tagata kua oho / ki te huaga o te poporo	oho	tagata	0	-	-	-	Bb5#29=582.74|Bb5#30=6.24.62|Bb5#31=291|Bb5#32=34|Bb5#33=208
+D2	326	Bv5	38	39	ko te tagata kua oho / ki te huaga o te poporo	oho	tagata	0	-	-	-	Bb5#29=582.74|Bb5#30=6.24.62|Bb5#31=291|Bb5#32=34|Bb5#33=208
+D2	226	Bv8	36	36	koia kua oho ki te henua	oho	koia	0	-	-	-	Bb8#24=208.16|Bb8#25=1|Bb8#26=8
+D2	326	Bv8	36	36	koia kua oho ki te henua	oho	koia	0	-	-	-	Bb8#24=208.16|Bb8#25=1|Bb8#26=8
+D2	226	Er9	25	26	koia kua moe / ki te henua	moe	koia	0	-	-	-	Ea9#21=9|Ea9#22=380.17|Ea9#23=4.670|Ea9#24=22.430|Ea9#25=1.9
+D2	326	Er9	25	26	koia kua moe / ki te henua	moe	koia	0	-	-	-	Ea9#21=9|Ea9#22=380.17|Ea9#23=4.670|Ea9#24=22.430|Ea9#25=1.9
+D2	226	Bv11	3	3	tere ki to vai	tere	-	0	-	-	-	Bb11#1=0|Bb11#2=264|Bb11#3=27|Bb11#4=470
+D2	326	Bv11	3	3	tere ki to vai	tere	-	2	29	-	Bb11#26@32|Bb11#27@33	Bb11#1=0|Bb11#2=264|Bb11#3=27|Bb11#4=470
+D2	226	Er2	44	44	oho ki to vai	oho	-	0	-	-	-	Ea2#38=40|Ea2#39=300.28|Ea2#40=4|Ea2#41=22
+D2	326	Er2	44	44	oho ki to vai	oho	-	0	-	-	-	Ea2#38=40|Ea2#39=300.28|Ea2#40=4|Ea2#41=22
+RRC	226	Aa6	86	86	mai tae oho ki te marama	oho	-	6	26	-	Ar6-002@2|Ar6-014@14|Ar6-044@45|Ar6-046@47|Ar6-054@55|Ar6-059@60	Ar6-082=1.h.79|Ar6-083=710|Ar6-084=522.381|Ar6-085=40|Ar6-086=2
+RRC	226	Br7	23	23	mai tae atu ki te marama	atu	-	2	7	-	Ba7-013@14|Ba7-014@16	Ba7-019=381.600.290|Ba7-020=40.200.720a|Ba7-021=77|Ba7-022=1.h
+RRC	226	Aa7	18	18	kua noho ki te henua	noho	-	0	-	-	-	Ar7-013=600.7|Ar7-014=290.522|Ar7-015=1.5.9|Ar7-016=381.256.711
+RRC	226	Bv11	16	16	kua oho ki te henua	oho	-	3	4	-	Bb11-016@20|Bb11-026@32|Bb11-027@33	Bb11-012=4|Bb11-013=8|Bb11-014=49.7|Bb11-015=1
+RRC	226	Bv4	31	31	kua vere ki te henua	vere	-	0	-	-	-	Bb4-023=1.6|Bb4-024=9.6|Bb4-025=5.6|Bb4-026=1
+RRC	226	Er9	33	34	kua hua / ki te henua	hua	-	1	27	-	Er9-005@6	Er9-028=5.37|Er9-029=45|Er9-030=1|Er9-031=w.600.69.600.69.w|Er9-032=700
+RRC	226	Aa8	12	12	oho ki te ragi	oho	-	0	-	-	-	Ar8-008=1.5.9|Ar8-009=381|Ar8-010=1.h|Ar8-011=1.5.9|Ar8-012=53
+RRC	226	Ab1	63	63	noho ki te ragi	noho	-	1	38	-	Av1-025@25	Av1-061=600|Av1-062=1|Av1-063=5.9|Av1-064=660|Av1-065=660
+RRC	226	Ab1	78	79	huki / ki te ragi	huki	-	1	53	-	Av1-025@25	Av1-076=600|Av1-077=1|Av1-078=5.9|Av1-079=600.w|Av1-080=200.6.711|Av1-081=290
+RRC	226	Ab2	5	6	kamaroa / ki te ragi	kamaroa	-	2	74	-	Av2-076@80|Av2-079@84	Av2-003=chiton.381|Av2-004=200.2b|Av2-005=532.10.2b|Av2-006=8.8|Av2-007=4|Av2-008=1.5.9
+RRC	226	Ev5	15	15	hetu ki te ragi	hetu	-	2	9	-	Ev5-036@2|Ev5-033@6	Ev5-027=774|Ev5-026=65a.90|Ev5-025=381.1|Ev5-024=8.9|Ev5-023=430
+RRC	226	Ca7	9	10	kua hua / ki te marama	hua	-	0	-	-	-	Cr7-008=40|Cr7-009=290.40|Cr7-010=381.10.200|Cr7-011=40|Cr7-012=670|Cr7-013=8.79.711|Cr7-014=40
+RRC	226	Er1	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er1-007=200.63.6u.63|Er1-008=5.63|Er1-009=40.200|Er1-010=40
+RRC	226	Er2	10	10	kua oho ki te marama	oho	-	0	-	-	-	Er2-007=62.1.63|Er2-008=40|Er2-009=200|Er2-010=40|Er2-011=200.28
+RRC	226	Ca9	9	10	kua rere / ki te marama	rere	-	1	16	-	Cr9-027@26	Cr9-007=461|Cr9-008=34|Cr9-009=shells|Cr9-010=381.10.200|Cr9-011=40|Cr9-012=430
+RRC	226	Cb9	2	3	kua tere / ki te marama	tere	-	0	-	-	-	Cv9-001=22f|Cv9-002=200.62|Cv9-003=40|Cv9-004=200.62|Cv9-005=7
+RRC	226	Cb13	15	15	kua moe ki te marama	moe	-	0	-	-	-	Cv13-013=7|Cv13-014=2b|Cv13-015=381.10.670|Cv13-016=40|Cv13-017=40|Cv13-018=40
+RRC	226	Br9	26	26	kua haga ki te marama	haga	-	2	7	-	Ba9-017@19|Ba9-031@35	Ba9-021=22f|Ba9-022=65|Ba9-023=200.65|Ba9-024=77
+RRC	226	Er1	8	8	kua rere ki te marama	rere	-	0	-	-	-	Er1-005=63|Er1-006=200.200.63|Er1-007=200.63.6u.63|Er1-008=5.63
+RRC	226	Cb1	28	28	kua oo ki te vai	oo	-	1	7	-	Cv1-021@21	Cv1-026=55|Cv1-027=55|Cv1-028=55|Cv1-029=55
+RRC	226	Er3	13	14	kua oho / ki te vai	oho	-	0	-	-	-	Er3-009=40|Er3-010=40|Er3-011=200.28|Er3-012=4.430|Er3-013=22.381
+RRC	226	Er2	23	23	kua ko ki te vai	ko	-	0	-	-	-	Er2-019=70|Er2-020=63.2.39|Er2-021=40|Er2-022=200
+RRC	226	Bv4	35	35	ko te tagata kua hua ki te huaga o te poporo	hua	tagata	0	-	-	-	Bb4-026=1|Bb4-027=200.32|Bb4-028=95f|Bb4-029=32
+RRC	226	Bv5	38	39	ko te tagata kua oho / ki te huaga o te poporo	oho	tagata	0	-	-	-	Bb5-029=70.69.6.74|Bb5-030=6.28.62|Bb5-031=290|Bb5-032=34|Bb5-033=200.200
+RRC	226	Bv8	36	36	koia kua oho ki te henua	oho	koia	0	-	-	-	Bb8-024=200.200.16|Bb8-025=1|Bb8-026=8
+RRC	226	Er9	25	26	koia kua moe / ki te henua	moe	koia	1	19	-	Er9-005@6	Er9-021=9|Er9-022=381.shells|Er9-023=4.670|Er9-024=22.381|Er9-025=1.9
+RRC	226	Bv11	3	3	tere ki to vai	tere	-	3	17	-	Bb11-016@20|Bb11-026@32|Bb11-027@33	Bb11-001=760.381|Bb11-002=260.760|Bb11-003=27|Bb11-004=670
+RRC	226	Er2	44	44	oho ki to vai	oho	-	0	-	-	-	Er2-038=40|Er2-039=200.28|Er2-040=4|Er2-041=22
