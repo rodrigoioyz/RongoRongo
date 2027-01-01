@@ -1,0 +1,24 @@
+id	ref	raw	n	direccion	centro	entorno
+Aa1	Ar1-061	1.8	12	?	68	66=ka uga ki te ahi / 67=i to henua / 68=kua mau / 69=i tona o te ahi / 70=kua tute ki tona poki
+Aa1	Ar1-087	1.6	-	-	97	95=ko te tagata / 96=kua ui / 97=ki tona henua amoamo hia / 98=ka tere koe / 99=e ahine poopouo
+Aa4	Ar4-040	1.6	-	-	45	43=ki te henua / 44=ki uta ki te pito o te henua / 45=ko te henua / 46=ma to rima / 47=kua mau i te ika
+Ab1	Av1-030	1.6	-	-	30	28=e hau tui ika / 29=mo te rangi / 30=mo te manu / 31=rima oho / 32=e paia
+Ab5	Av5-070	1.6	-	-	87	85=ma te hahe ia / 86=ma te matariki / 87=ma te inoino / 88=ka hora te poporo ka maraga te poporo / 89=i toona o te henua
+Ab8	Av8-082	1.6	-	-	92	90=ihe ihe tau / 91=ma te ua roa / 92=ki te henua amo hia / 93=ki te tagata ariga erua
+Ca6	Cr6-003	1.6	14	D	3	1=erua hau tea / 2=i te henua i te rima / 3=kua hau te hau o to hau tea / 4=kua hipu koia etoru hipu / 5=te henua ma te rima
+Ca6	Cr6-007	1.6	5	D	6	4=kua hipu koia etoru hipu / 5=te henua ma te rima / 6=etoru kiore / 7=te henua te rima / 8=te heheu ke
+Ca6	Cr6-011	1.6	28	D	9	7=te henua te rima / 8=te heheu ke / 9=te niu kua huri / 10=ki te vai / 11=manu teketeke ki ruga
+Ca6	Cr6-018	1.6	27	D	15	13=kua aha te takaure / 14=i te henua ma te rima / 15=tagata oho rima / 16=ki te marama / 17=koia kua oho
+Cb1	Cv1-013	1.62	25	P	13	11=hiko o tea / 12=ka higa te ao ko te henua ra ma te hoi atua / 13=manu rere / 14=kua rere ga manu / 15=ki te ragi
+Cb3	Cv3-017	1.8	3	S	23	21=manu rere / 22=tagata hanau hia / 23=kiore / 24=henua / 25=henua kua hoi
+Cb3	Cv3-018	1.8	1	I	25	23=kiore / 24=henua / 25=henua kua hoi / 26=kua ka te ahi o te henua / 27=o te henua kua hoi
+Cb3	Cv3-019	1.8	23	S	26	24=henua / 25=henua kua hoi / 26=kua ka te ahi o te henua / 27=o te henua kua hoi / 28=ko te henua kua vero te ahi
+Cb3	Cv3-020	1.8	33	I	27	25=henua kua hoi / 26=kua ka te ahi o te henua / 27=o te henua kua hoi / 28=ko te henua kua vero te ahi / 29=kiore
+Cb12	Cv12-004	1.62	17	P	4	2=te ua / 3=te ika / 4=te henua ma te hua / 5=vai o maro hia / 6=oho te vae
+Bv4	Bb4-002	6.1	-	-	1	1=kua huki / 2=ko te maro / 3=ko te vere
+Bv4	Bb4-023	1.6	-	-	29	27=koia kua mau i te maro / 28=e tagata haati era / 29=ki te kava e kua huri ko to hatu / 30=e tagata mau i te maro e / 31=kua vere ki te henua
+Bv8	Bb8-022	6.1	-	-	32	30=ku hou ua / 31=ma te hoko / 32=kua pu te ariki / 33=i mua kia ia / 34=mai tae puhi i te ahi
+Bv9	Bb9-044	62.1	31	P	53	51=o tagata itiiti / 52=kua moe mai kia ia / 53=kua moe i te ragi / 54=kua hua ia mai / 55=ki te henua
+Ev4	Ev4-019	1.62	15	P	32	30=henua / 31=hoi atu / 32=tagata / 33=te rakau / 34=te rakau
+Ev6	Ev6-038	6.1	-	-	1	1=te henua / 2=kua vere te rima / 3=rima
+Ev6	Ev6-037	6.1	-	-	2	1=te henua / 2=kua vere te rima / 3=rima / 4=henua
