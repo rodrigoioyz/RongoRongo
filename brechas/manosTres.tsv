@@ -1,0 +1,9 @@
+c	id	ref	fin	mano	bases	distintas	raw	voz
+T	Bv4	Bv4#24	Bv4#26	2	1 9 5	3	1.6 9.6 5.6	Bv4
+D1	Bv4	Bv4#24	Bv4#26	2	1 9 5	3	1.6 9.6 5.6	Bv4
+D2	Bb4	Bb4#23	Bb4#25	2	1 9 5	3	1.6 9.6 5.6	Bv4
+RRC	Bb4	Bb4-023	Bb4-025	2	1 9 5	3	1.6 9.6 5.6	Bv4
+RRC	Hv6	Hv6-035	Hv6-037	2	4 4 1	2	4.6 4.6 1.6	-
+RRC	Kr2	Kr2-014	Kr2-016	2	4 200 4	2	4.6 200.6 4.6	-
+RRC	Nr1	Nr1-009	Nr1-011	2	4 34 4	2	4.6 34.6 4.6	-
+RRC	Pv8	Pv8-012	Pv8-014	2	4 4 1	2	4.6 4.6 1.6	-
