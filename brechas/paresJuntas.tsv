@@ -1,0 +1,661 @@
+c	f	modo	r	id	ruta	total	ref	raw	centro	a	b	graf	oral	ok	ki	texto
+T	0	base	1	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	base	1	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	base	1	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	base	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	base	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	base	1	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	0	base	2	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	base	2	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	base	2	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	base	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	base	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	0	base	2	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	0	base	3	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	base	3	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	base	3	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	base	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	base	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	0	base	3	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	0	amplio	1	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	amplio	1	Aa7	1	1	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	0	amplio	1	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	amplio	1	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	amplio	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	amplio	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	amplio	1	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	0	amplio	2	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	amplio	2	Aa7	1	1	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	0	amplio	2	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	amplio	2	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	amplio	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	amplio	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	0	amplio	2	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	0	amplio	3	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	amplio	3	Aa7	1	1	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	0	amplio	3	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	amplio	3	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	amplio	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	amplio	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	0	amplio	3	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	0	manos	1	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	manos	1	Aa7	1	3	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	0	manos	1	Aa7	2	3	Aa7#80	006.001f.006	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+T	0	manos	1	Aa7	3	3	Aa7#80	006.001f.006	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+T	0	manos	1	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	manos	1	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	manos	1	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	manos	1	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+T	0	manos	1	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+T	0	manos	1	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+T	0	manos	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	manos	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	manos	1	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+T	0	manos	1	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	0	manos	2	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	manos	2	Aa7	1	3	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	0	manos	2	Aa7	2	3	Aa7#80	006.001f.006	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+T	0	manos	2	Aa7	3	3	Aa7#80	006.001f.006	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+T	0	manos	2	Ab4	1	1	Ab4#36	006	44	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+T	0	manos	2	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	manos	2	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	manos	2	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	manos	2	Er7	1	1	Er7#9	50.6	10	8	9	-	BM	-	0	te henua / te rima
+T	0	manos	2	Er7	1	1	Er7#12	50.6	14	12	13	-	BM	-	0	te henua / te rima
+T	0	manos	2	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+T	0	manos	2	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+T	0	manos	2	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+T	0	manos	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	manos	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	0	manos	2	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+T	0	manos	2	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	0	manos	3	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	0	manos	3	Aa7	1	3	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	0	manos	3	Aa7	2	3	Aa7#80	006.001f.006	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+T	0	manos	3	Aa7	3	3	Aa7#80	006.001f.006	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+T	0	manos	3	Ab4	1	1	Ab4#36	006	44	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+T	0	manos	3	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	manos	3	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	0	manos	3	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+T	0	manos	3	Er7	1	1	Er7#9	50.6	10	8	9	-	BM	-	0	te henua / te rima
+T	0	manos	3	Er7	1	1	Er7#12	50.6	14	12	13	-	BM	-	0	te henua / te rima
+T	0	manos	3	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+T	0	manos	3	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+T	0	manos	3	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+T	0	manos	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	0	manos	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	0	manos	3	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+T	0	manos	3	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	base	1	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	base	1	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	base	1	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	base	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	base	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	base	1	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	base	2	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	base	2	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	base	2	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	base	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	base	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	1	base	2	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	base	3	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	base	3	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	base	3	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	base	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	base	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	1	base	3	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	amplio	1	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	amplio	1	Aa7	1	1	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	1	amplio	1	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	amplio	1	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	amplio	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	amplio	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	amplio	1	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	amplio	2	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	amplio	2	Aa7	1	1	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	1	amplio	2	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	amplio	2	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	amplio	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	amplio	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	1	amplio	2	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	amplio	3	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	amplio	3	Aa7	1	1	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	1	amplio	3	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	amplio	3	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	amplio	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	amplio	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	1	amplio	3	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	manos	1	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	manos	1	Aa7	1	3	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	1	manos	1	Aa7	2	3	Aa7#80	006.001f.006	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+T	1	manos	1	Aa7	3	3	Aa7#80	006.001f.006	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+T	1	manos	1	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	manos	1	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	manos	1	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	manos	1	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+T	1	manos	1	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+T	1	manos	1	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+T	1	manos	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	manos	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	manos	1	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+T	1	manos	1	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	manos	2	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	manos	2	Aa7	1	3	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	1	manos	2	Aa7	2	3	Aa7#80	006.001f.006	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+T	1	manos	2	Aa7	3	3	Aa7#80	006.001f.006	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+T	1	manos	2	Ab4	1	1	Ab4#36	006	44	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+T	1	manos	2	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	manos	2	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	manos	2	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	manos	2	Er7	1	1	Er7#9	50.6	10	8	9	-	BM	-	0	te henua / te rima
+T	1	manos	2	Er7	1	1	Er7#12	50.6	14	12	13	-	BM	-	0	te henua / te rima
+T	1	manos	2	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+T	1	manos	2	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+T	1	manos	2	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+T	1	manos	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	manos	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	1	manos	2	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+T	1	manos	2	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+T	1	manos	3	Aa4	1	1	Aa4#40	001.006	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+T	1	manos	3	Aa7	1	3	Aa7#81	001bf.006	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+T	1	manos	3	Aa7	2	3	Aa7#80	006.001f.006	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+T	1	manos	3	Aa7	3	3	Aa7#80	006.001f.006	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+T	1	manos	3	Ab4	1	1	Ab4#36	006	44	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+T	1	manos	3	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	manos	3	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+T	1	manos	3	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+T	1	manos	3	Er7	1	1	Er7#9	50.6	10	8	9	-	BM	-	0	te henua / te rima
+T	1	manos	3	Er7	1	1	Er7#12	50.6	14	12	13	-	BM	-	0	te henua / te rima
+T	1	manos	3	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+T	1	manos	3	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+T	1	manos	3	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+T	1	manos	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+T	1	manos	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+T	1	manos	3	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+T	1	manos	3	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	base	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	base	1	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	base	1	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	base	1	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	base	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	base	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	base	1	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	base	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	base	2	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	base	2	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	base	2	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	base	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	base	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	0	base	2	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	base	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	base	3	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	base	3	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	base	3	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	base	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	base	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	0	base	3	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	amplio	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	amplio	1	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	amplio	1	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	amplio	1	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	amplio	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	amplio	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	amplio	1	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	amplio	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	amplio	2	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	amplio	2	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	amplio	2	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	amplio	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	amplio	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	0	amplio	2	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	amplio	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	amplio	3	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	amplio	3	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	amplio	3	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	amplio	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	amplio	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	0	amplio	3	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	manos	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	manos	1	Aa7	1	3	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	manos	1	Aa7	2	3	Aa7#80	6.1.6	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+D1	0	manos	1	Aa7	3	3	Aa7#80	6.1.6	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D1	0	manos	1	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	manos	1	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	manos	1	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	manos	1	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D1	0	manos	1	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D1	0	manos	1	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D1	0	manos	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	manos	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	manos	1	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D1	0	manos	1	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	manos	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	manos	2	Aa7	1	3	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	manos	2	Aa7	2	3	Aa7#80	6.1.6	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+D1	0	manos	2	Aa7	3	3	Aa7#80	6.1.6	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D1	0	manos	2	Ab4	1	1	Ab4#36	6	44	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D1	0	manos	2	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	manos	2	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	manos	2	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	manos	2	Er7	1	1	Er7#9	50.6	10	8	9	-	BM	-	0	te henua / te rima
+D1	0	manos	2	Er7	1	1	Er7#12	50.6	14	12	13	-	BM	-	0	te henua / te rima
+D1	0	manos	2	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D1	0	manos	2	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D1	0	manos	2	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D1	0	manos	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	manos	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	0	manos	2	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D1	0	manos	2	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	0	manos	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	0	manos	3	Aa7	1	3	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	0	manos	3	Aa7	2	3	Aa7#80	6.1.6	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+D1	0	manos	3	Aa7	3	3	Aa7#80	6.1.6	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D1	0	manos	3	Ab4	1	1	Ab4#36	6	44	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D1	0	manos	3	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	manos	3	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	0	manos	3	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	0	manos	3	Er7	1	1	Er7#9	50.6	10	8	9	-	BM	-	0	te henua / te rima
+D1	0	manos	3	Er7	1	1	Er7#12	50.6	14	12	13	-	BM	-	0	te henua / te rima
+D1	0	manos	3	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D1	0	manos	3	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D1	0	manos	3	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D1	0	manos	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	0	manos	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	0	manos	3	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D1	0	manos	3	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	base	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	base	1	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	base	1	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	base	1	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	base	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	base	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	base	1	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	base	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	base	2	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	base	2	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	base	2	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	base	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	base	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	1	base	2	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	base	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	base	3	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	base	3	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	base	3	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	base	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	base	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	1	base	3	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	amplio	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	amplio	1	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	amplio	1	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	amplio	1	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	amplio	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	amplio	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	amplio	1	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	amplio	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	amplio	2	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	amplio	2	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	amplio	2	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	amplio	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	amplio	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	1	amplio	2	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	amplio	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	amplio	3	Aa7	1	1	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	amplio	3	Bv5	1	2	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	amplio	3	Bv5	2	2	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	amplio	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	amplio	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	1	amplio	3	Ev8	1	1	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	manos	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	manos	1	Aa7	1	3	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	manos	1	Aa7	2	3	Aa7#80	6.1.6	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+D1	1	manos	1	Aa7	3	3	Aa7#80	6.1.6	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D1	1	manos	1	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	manos	1	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	manos	1	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	manos	1	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D1	1	manos	1	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D1	1	manos	1	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D1	1	manos	1	Ev6	1	2	Ev6#38	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	manos	1	Ev6	2	2	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	manos	1	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D1	1	manos	1	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	manos	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	manos	2	Aa7	1	3	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	manos	2	Aa7	2	3	Aa7#80	6.1.6	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+D1	1	manos	2	Aa7	3	3	Aa7#80	6.1.6	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D1	1	manos	2	Ab4	1	1	Ab4#36	6	44	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D1	1	manos	2	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	manos	2	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	manos	2	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	manos	2	Er7	1	1	Er7#9	50.6	10	8	9	-	BM	-	0	te henua / te rima
+D1	1	manos	2	Er7	1	1	Er7#12	50.6	14	12	13	-	BM	-	0	te henua / te rima
+D1	1	manos	2	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D1	1	manos	2	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D1	1	manos	2	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D1	1	manos	2	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	manos	2	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	1	manos	2	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D1	1	manos	2	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D1	1	manos	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D1	1	manos	3	Aa7	1	3	Aa7#81	1.6	97	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D1	1	manos	3	Aa7	2	3	Aa7#80	6.1.6	96	95	96	-	MB	-	0	to heu kua iri te rima / ko te henua
+D1	1	manos	3	Aa7	3	3	Aa7#80	6.1.6	96	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D1	1	manos	3	Ab4	1	1	Ab4#36	6	44	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D1	1	manos	3	Bv5	1	3	Bv5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	manos	3	Bv5	2	3	Bv5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D1	1	manos	3	Bv5	3	3	Bv5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D1	1	manos	3	Er7	1	1	Er7#9	50.6	10	8	9	-	BM	-	0	te henua / te rima
+D1	1	manos	3	Er7	1	1	Er7#12	50.6	14	12	13	-	BM	-	0	te henua / te rima
+D1	1	manos	3	Er7	1	1	Er7#15	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D1	1	manos	3	Er8	1	1	Er8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D1	1	manos	3	Ev2	1	1	Ev2#27	600.591.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D1	1	manos	3	Ev6	1	1	Ev6#39	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+D1	1	manos	3	Ev6	1	1	Ev6#38	6.1	2	3	4	MB	MB	1	0	rima / henua
+D1	1	manos	3	Ev8	1	2	Ev8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D1	1	manos	3	Ev8	2	2	Ev8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	base	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	base	1	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	base	1	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	base	1	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	0	base	1	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	base	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	base	2	Aa7	1	1	Aa7#79	1.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D2	0	base	2	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	base	2	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	base	2	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	0	base	2	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	base	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	base	3	Aa7	1	1	Aa7#79	1.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D2	0	base	3	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	base	3	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	base	3	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	0	base	3	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	amplio	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	amplio	1	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	amplio	1	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	amplio	1	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	0	amplio	1	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	amplio	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	amplio	2	Aa7	1	1	Aa7#79	1.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D2	0	amplio	2	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	amplio	2	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	amplio	2	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	0	amplio	2	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	amplio	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	amplio	3	Aa7	1	1	Aa7#79	1.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D2	0	amplio	3	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	amplio	3	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	amplio	3	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	0	amplio	3	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	manos	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	manos	1	Aa7	1	1	Aa7#78	6.1.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D2	0	manos	1	Ab4	1	1	Ab4#36	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D2	0	manos	1	Bv5	1	3	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	manos	1	Bv5	2	3	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	manos	1	Bv5	3	3	Bb5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	manos	1	Er7	1	1	Ea7#11	50.6	13	12	13	-	BM	-	0	te henua / te rima
+D2	0	manos	1	Er7	1	1	Ea7#14	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D2	0	manos	1	Er8	1	1	Ea8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D2	0	manos	1	Ev6	1	2	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	0	manos	1	Ev6	2	2	Eb6#38	6	1	1	2	-	BM	-	0	te henua / kua vere te rima
+D2	0	manos	1	Ev8	1	2	Eb8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D2	0	manos	1	Ev8	2	2	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	manos	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	manos	2	Aa7	1	1	Aa7#78	6.1.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D2	0	manos	2	Ab4	1	1	Ab4#36	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D2	0	manos	2	Bv5	1	3	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	manos	2	Bv5	2	3	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	manos	2	Bv5	3	3	Bb5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	manos	2	Er7	1	1	Ea7#8	50.6	10	8	9	-	BM	-	0	te henua / te rima
+D2	0	manos	2	Er7	1	1	Ea7#11	50.6	13	12	13	-	BM	-	0	te henua / te rima
+D2	0	manos	2	Er7	1	1	Ea7#14	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D2	0	manos	2	Er8	1	1	Ea8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D2	0	manos	2	Ev2	1	1	Eb2#26	600.591.6	5	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D2	0	manos	2	Ev6	1	1	Eb6#38	6	1	1	2	-	BM	-	0	te henua / kua vere te rima
+D2	0	manos	2	Ev6	1	1	Eb6#37	6.1	2	3	4	MB	MB	1	0	rima / henua
+D2	0	manos	2	Ev8	1	2	Eb8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D2	0	manos	2	Ev8	2	2	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	0	manos	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	0	manos	3	Aa7	1	1	Aa7#78	6.1.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D2	0	manos	3	Ab4	1	1	Ab4#36	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D2	0	manos	3	Bv5	1	3	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	manos	3	Bv5	2	3	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	0	manos	3	Bv5	3	3	Bb5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	0	manos	3	Er7	1	1	Ea7#8	50.6	10	8	9	-	BM	-	0	te henua / te rima
+D2	0	manos	3	Er7	1	1	Ea7#11	50.6	13	12	13	-	BM	-	0	te henua / te rima
+D2	0	manos	3	Er7	1	1	Ea7#14	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D2	0	manos	3	Er8	1	1	Ea8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D2	0	manos	3	Ev2	1	1	Eb2#26	600.591.6	5	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D2	0	manos	3	Ev6	1	1	Eb6#38	6	1	1	2	-	BM	-	0	te henua / kua vere te rima
+D2	0	manos	3	Ev6	1	1	Eb6#37	6.1	2	3	4	MB	MB	1	0	rima / henua
+D2	0	manos	3	Ev8	1	2	Eb8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D2	0	manos	3	Ev8	2	2	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	base	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	base	1	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	base	1	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	base	1	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	1	base	1	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	base	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	base	2	Aa7	1	1	Aa7#79	1.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D2	1	base	2	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	base	2	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	base	2	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	1	base	2	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	base	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	base	3	Aa7	1	1	Aa7#79	1.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D2	1	base	3	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	base	3	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	base	3	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	1	base	3	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	amplio	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	amplio	1	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	amplio	1	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	amplio	1	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	1	amplio	1	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	amplio	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	amplio	2	Aa7	1	1	Aa7#79	1.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D2	1	amplio	2	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	amplio	2	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	amplio	2	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	1	amplio	2	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	amplio	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	amplio	3	Aa7	1	1	Aa7#79	1.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+D2	1	amplio	3	Bv5	1	2	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	amplio	3	Bv5	2	2	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	amplio	3	Ev6	1	1	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	1	amplio	3	Ev8	1	1	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	manos	1	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	manos	1	Aa7	1	1	Aa7#78	6.1.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D2	1	manos	1	Ab4	1	1	Ab4#36	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D2	1	manos	1	Bv5	1	3	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	manos	1	Bv5	2	3	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	manos	1	Bv5	3	3	Bb5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	manos	1	Er7	1	1	Ea7#11	50.6	13	12	13	-	BM	-	0	te henua / te rima
+D2	1	manos	1	Er7	1	1	Ea7#14	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D2	1	manos	1	Er8	1	1	Ea8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D2	1	manos	1	Ev6	1	2	Eb6#37	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+D2	1	manos	1	Ev6	2	2	Eb6#38	6	1	1	2	-	BM	-	0	te henua / kua vere te rima
+D2	1	manos	1	Ev8	1	2	Eb8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D2	1	manos	1	Ev8	2	2	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	manos	2	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	manos	2	Aa7	1	1	Aa7#78	6.1.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D2	1	manos	2	Ab4	1	1	Ab4#36	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D2	1	manos	2	Bv5	1	3	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	manos	2	Bv5	2	3	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	manos	2	Bv5	3	3	Bb5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	manos	2	Er7	1	1	Ea7#8	50.6	10	8	9	-	BM	-	0	te henua / te rima
+D2	1	manos	2	Er7	1	1	Ea7#11	50.6	13	12	13	-	BM	-	0	te henua / te rima
+D2	1	manos	2	Er7	1	1	Ea7#14	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D2	1	manos	2	Er8	1	1	Ea8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D2	1	manos	2	Ev2	1	1	Eb2#26	600.591.6	5	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D2	1	manos	2	Ev6	1	1	Eb6#38	6	1	1	2	-	BM	-	0	te henua / kua vere te rima
+D2	1	manos	2	Ev6	1	1	Eb6#37	6.1	2	3	4	MB	MB	1	0	rima / henua
+D2	1	manos	2	Ev8	1	2	Eb8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D2	1	manos	2	Ev8	2	2	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+D2	1	manos	3	Aa4	1	1	Aa4#40	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+D2	1	manos	3	Aa7	1	1	Aa7#78	6.1.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+D2	1	manos	3	Ab4	1	1	Ab4#36	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+D2	1	manos	3	Bv5	1	3	Bb5#10	11.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	manos	3	Bv5	2	3	Bb5#10	11.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+D2	1	manos	3	Bv5	3	3	Bb5#9	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+D2	1	manos	3	Er7	1	1	Ea7#8	50.6	10	8	9	-	BM	-	0	te henua / te rima
+D2	1	manos	3	Er7	1	1	Ea7#11	50.6	13	12	13	-	BM	-	0	te henua / te rima
+D2	1	manos	3	Er7	1	1	Ea7#14	50.6	17	16	17	-	BM	-	0	te henua / te rima
+D2	1	manos	3	Er8	1	1	Ea8#12	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+D2	1	manos	3	Ev2	1	1	Eb2#26	600.591.6	5	3	4	-	MB	-	0	manu ragi rima / kiore henua
+D2	1	manos	3	Ev6	1	1	Eb6#38	6	1	1	2	-	BM	-	0	te henua / kua vere te rima
+D2	1	manos	3	Ev6	1	1	Eb6#37	6.1	2	3	4	MB	MB	1	0	rima / henua
+D2	1	manos	3	Ev8	1	2	Eb8#2	73.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+D2	1	manos	3	Ev8	2	2	Eb8#3	1.6	40	40	41	BM	BM	1	0	te henua / te rima tu ua
+RRC	0	base	1	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	base	1	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	base	1	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	base	1	Ev6	1	2	Ev6-037	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	base	1	Ev6	2	2	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	base	2	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	base	2	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	base	2	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	base	2	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	base	2	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	0	base	3	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	base	3	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	base	3	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	base	3	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	base	3	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	0	amplio	1	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	amplio	1	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	amplio	1	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	amplio	1	Ev6	1	2	Ev6-037	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	amplio	1	Ev6	2	2	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	amplio	2	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	amplio	2	Aa7	1	1	Ar7-079	1.f.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+RRC	0	amplio	2	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	amplio	2	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	amplio	2	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	amplio	2	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	0	amplio	3	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	amplio	3	Aa7	1	1	Ar7-079	1.f.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+RRC	0	amplio	3	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	amplio	3	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	amplio	3	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	amplio	3	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	0	manos	1	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	manos	1	Aa7	1	1	Ar7-078	6.1.f.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+RRC	0	manos	1	Ab4	1	1	Av4-036	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+RRC	0	manos	1	Bv5	1	3	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	manos	1	Bv5	2	3	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	manos	1	Bv5	3	3	Bb5-009	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	manos	1	Er7	1	1	Er7-011	50.6	13	12	13	-	BM	-	0	te henua / te rima
+RRC	0	manos	1	Er7	1	1	Er7-014	50.6	17	16	17	-	BM	-	0	te henua / te rima
+RRC	0	manos	1	Er8	1	1	Er8-012	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+RRC	0	manos	1	Ev2	1	1	Ev2-027	600.w.9.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+RRC	0	manos	1	Ev6	1	2	Ev6-037	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	manos	1	Ev6	2	2	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	manos	1	Ev8	1	2	Ev8-002	4a.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	0	manos	1	Ev8	2	2	Ev8-003	4a.6	40	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	0	manos	2	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	manos	2	Aa7	1	1	Ar7-078	6.1.f.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+RRC	0	manos	2	Ab4	1	1	Av4-036	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+RRC	0	manos	2	Bv5	1	3	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	manos	2	Bv5	2	3	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	manos	2	Bv5	3	3	Bb5-009	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	manos	2	Er7	1	1	Er7-008	50.6	10	8	9	-	BM	-	0	te henua / te rima
+RRC	0	manos	2	Er7	1	1	Er7-011	50.6	13	12	13	-	BM	-	0	te henua / te rima
+RRC	0	manos	2	Er7	1	1	Er7-014	50.6	17	16	17	-	BM	-	0	te henua / te rima
+RRC	0	manos	2	Er8	1	1	Er8-012	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+RRC	0	manos	2	Ev2	1	1	Ev2-027	600.w.9.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+RRC	0	manos	2	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	manos	2	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	0	manos	2	Ev8	1	2	Ev8-002	4a.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	0	manos	2	Ev8	2	2	Ev8-003	4a.6	40	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	0	manos	3	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	0	manos	3	Aa7	1	1	Ar7-078	6.1.f.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+RRC	0	manos	3	Ab4	1	1	Av4-036	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+RRC	0	manos	3	Bv5	1	3	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	manos	3	Bv5	2	3	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	0	manos	3	Bv5	3	3	Bb5-009	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	0	manos	3	Er7	1	1	Er7-008	50.6	10	8	9	-	BM	-	0	te henua / te rima
+RRC	0	manos	3	Er7	1	1	Er7-011	50.6	13	12	13	-	BM	-	0	te henua / te rima
+RRC	0	manos	3	Er7	1	1	Er7-014	50.6	17	16	17	-	BM	-	0	te henua / te rima
+RRC	0	manos	3	Er8	1	1	Er8-012	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+RRC	0	manos	3	Ev2	1	1	Ev2-027	600.w.9.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+RRC	0	manos	3	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	0	manos	3	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	0	manos	3	Ev8	1	2	Ev8-002	4a.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	0	manos	3	Ev8	2	2	Ev8-003	4a.6	40	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	1	base	1	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	base	1	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	base	1	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	base	1	Ev6	1	2	Ev6-037	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	base	1	Ev6	2	2	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	base	2	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	base	2	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	base	2	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	base	2	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	base	2	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	1	base	3	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	base	3	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	base	3	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	base	3	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	base	3	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	1	amplio	1	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	amplio	1	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	amplio	1	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	amplio	1	Ev6	1	2	Ev6-037	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	amplio	1	Ev6	2	2	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	amplio	2	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	amplio	2	Aa7	1	1	Ar7-079	1.f.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+RRC	1	amplio	2	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	amplio	2	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	amplio	2	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	amplio	2	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	1	amplio	3	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	amplio	3	Aa7	1	1	Ar7-079	1.f.6	98	96	97	BM	BM	1	0	ko te henua / kua oho te rima
+RRC	1	amplio	3	Bv5	1	2	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	amplio	3	Bv5	2	2	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	amplio	3	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	amplio	3	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	1	manos	1	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	manos	1	Aa7	1	1	Ar7-078	6.1.f.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+RRC	1	manos	1	Ab4	1	1	Av4-036	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+RRC	1	manos	1	Bv5	1	3	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	manos	1	Bv5	2	3	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	manos	1	Bv5	3	3	Bb5-009	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	manos	1	Er7	1	1	Er7-011	50.6	13	12	13	-	BM	-	0	te henua / te rima
+RRC	1	manos	1	Er7	1	1	Er7-014	50.6	17	16	17	-	BM	-	0	te henua / te rima
+RRC	1	manos	1	Er8	1	1	Er8-012	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+RRC	1	manos	1	Ev2	1	1	Ev2-027	600.w.9.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+RRC	1	manos	1	Ev6	1	2	Ev6-037	6.1	2	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	manos	1	Ev6	2	2	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	manos	1	Ev8	1	2	Ev8-002	4a.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	1	manos	1	Ev8	2	2	Ev8-003	4a.6	40	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	1	manos	2	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	manos	2	Aa7	1	1	Ar7-078	6.1.f.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+RRC	1	manos	2	Ab4	1	1	Av4-036	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+RRC	1	manos	2	Bv5	1	3	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	manos	2	Bv5	2	3	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	manos	2	Bv5	3	3	Bb5-009	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	manos	2	Er7	1	1	Er7-008	50.6	10	8	9	-	BM	-	0	te henua / te rima
+RRC	1	manos	2	Er7	1	1	Er7-011	50.6	13	12	13	-	BM	-	0	te henua / te rima
+RRC	1	manos	2	Er7	1	1	Er7-014	50.6	17	16	17	-	BM	-	0	te henua / te rima
+RRC	1	manos	2	Er8	1	1	Er8-012	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+RRC	1	manos	2	Ev2	1	1	Ev2-027	600.w.9.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+RRC	1	manos	2	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	manos	2	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	1	manos	2	Ev8	1	2	Ev8-002	4a.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	1	manos	2	Ev8	2	2	Ev8-003	4a.6	40	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	1	manos	3	Aa4	1	1	Ar4-040	1.6	45	45	46	BM	BM	1	0	ko te henua / ma to rima
+RRC	1	manos	3	Aa7	1	1	Ar7-078	6.1.f.6	97	96	97	-	BM	-	0	ko te henua / kua oho te rima
+RRC	1	manos	3	Ab4	1	1	Av4-036	6	43	42	43	-	BM	-	1	ki te henua ko mata tuna vai / ma te rima
+RRC	1	manos	3	Bv5	1	3	Bb5-010	1.h.6	12	11	12	BM	MB	0	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	manos	3	Bv5	2	3	Bb5-010	1.h.6	12	12	13	BM	BM	1	1	mai tae te vere ki te henua / ko te rima e oho ki to kava
+RRC	1	manos	3	Bv5	3	3	Bb5-009	27.6	11	11	12	-	MB	-	1	mai tae oho te rima / mai tae te vere ki te henua
+RRC	1	manos	3	Er7	1	1	Er7-008	50.6	10	8	9	-	BM	-	0	te henua / te rima
+RRC	1	manos	3	Er7	1	1	Er7-011	50.6	13	12	13	-	BM	-	0	te henua / te rima
+RRC	1	manos	3	Er7	1	1	Er7-014	50.6	17	16	17	-	BM	-	0	te henua / te rima
+RRC	1	manos	3	Er8	1	1	Er8-012	6	16	16	17	-	BM	-	0	ko raua ku tutu i te henua / te rima
+RRC	1	manos	3	Ev2	1	1	Ev2-027	600.w.9.6	4	3	4	-	MB	-	0	manu ragi rima / kiore henua
+RRC	1	manos	3	Ev6	1	1	Ev6-038	6.1	1	1	2	MB	BM	0	0	te henua / kua vere te rima
+RRC	1	manos	3	Ev6	1	1	Ev6-037	6.1	2	3	4	MB	MB	1	0	rima / henua
+RRC	1	manos	3	Ev8	1	2	Ev8-002	4a.6	41	40	41	-	BM	-	0	te henua / te rima tu ua
+RRC	1	manos	3	Ev8	2	2	Ev8-003	4a.6	40	40	41	-	BM	-	0	te henua / te rima tu ua
