@@ -1,0 +1,713 @@
+c	filtro	id	W	X	oho	pred	ac	texto	refs
+T	sinDobles	Aa1	23	rima	0	-	0	e hetuu mau i te rima kua noho te marama	-
+T	sinDobles	Aa2	14	rima	0	-	0	ki te rima	-
+T	sinDobles	Aa2	53	vae	0	-	0	ma te nuku vae	-
+T	sinDobles	Aa2	73	rima	0	rima	1	i vai o rima	Aa2#71
+T	sinDobles	Aa2	77	rima	0	rima	1	kua tuu te rima	Aa2#74
+T	sinDobles	Aa3	2	vae	0	vae	1	ko te vae	Aa3#2
+T	sinDobles	Aa3	4	vae	0	vae	1	ki te vae ma to maro	Aa3#4
+T	sinDobles	Aa3	72	rima	0	rima	1	ko te rima	Aa3#64
+T	sinDobles	Aa4	39	vae	1	-	0	kua oho te vae	-
+T	sinDobles	Aa4	46	rima	0	rima	1	ma to rima	Aa4#40
+T	sinDobles	Aa5	19	vae	0	-	0	kua ihi te vae	-
+T	sinDobles	Aa5	28	vae	0	-	0	e te tagata vae ihi	-
+T	sinDobles	Aa5	32	vae	0	-	0	ki te henua vae rorua	-
+T	sinDobles	Aa5	34	vae	0	-	0	ki to vae rua	-
+T	sinDobles	Aa5	65	rima	0	-	0	kua hiri te rima o agaagata	-
+T	sinDobles	Aa5	78	vae	0	-	0	kua here i te vae	-
+T	sinDobles	Aa6	48	rima	0	-	0	kua hoko te rima	-
+T	sinDobles	Aa7	7	rima	0	-	0	kua mau ia i te nuku i te rima	-
+T	sinDobles	Aa7	20	vae	0	-	0	ma te tagata vae ihi	-
+T	sinDobles	Aa7	69	vae	1	vae	1	kua oho te vae o te tagata	Aa7#56
+T	sinDobles	Aa7	95	rima	0	-	0	to heu kua iri te rima	-
+T	sinDobles	Aa7	97	rima	1	rima	1	kua oho te rima	Aa7#81
+T	sinDobles	Aa8	10	rima	1	-	0	ko te tagata rima oho ki te henua	-
+T	sinDobles	Aa8	102	vae	1	vae	1	ko te vae kua oho	Aa8#84
+T	sinDobles	Ab1	31	rima	1	-	0	rima oho	-
+T	sinDobles	Ab2	4	vae	0	-	0	ki te tagata vae e ihi ki te hetuu	-
+T	sinDobles	Ab2	14	vae	0	-	0	te tagata vae rua mmoho	-
+T	sinDobles	Ab2	19	rima	0	vae	0	e na rima matua neanea	Ab2#20
+T	sinDobles	Ab2	24	rima	0	vae	0	na rima tuhi henua	Ab2#23
+T	sinDobles	Ab2	27	rima	0	vae	0	na rima na roaroa tahaga	Ab2#25
+T	sinDobles	Ab3	39	vae	0	-	0	e tagata vae kore	-
+T	sinDobles	Ab3	56	rima	0	-	0	ko te rima ui ki te taoraa	-
+T	sinDobles	Ab3	93	vae	0	-	0	ma te vae rei	-
+T	sinDobles	Ab3	104	vae	0	rima	0	ka rei i te vae	Ab3#79
+T	sinDobles	Ab4	43	rima	0	rima	1	ma te rima	Ab4#36
+T	sinDobles	Ab4	46	rima	0	-	0	ko te tagata rima roturotu	-
+T	sinDobles	Ab4	70	vae	0	-	0	i te vae	-
+T	sinDobles	Ab4	81	vae	0	vae	1	e vae etahi a te tagata	Ab4#68
+T	sinDobles	Ab5	23	vae	0	-	0	ko te nuku vae	-
+T	sinDobles	Ab5	25	vae	0	vae	1	o te vae	Ab5#20
+T	sinDobles	Ab5	26	vae	1	vae	1	ko te vae oho	Ab5#21
+T	sinDobles	Ab5	81	rima	0	-	0	ma te rima	-
+T	sinDobles	Ab5	93	rima	0	rima	1	ko te rima	Ab5#75
+T	sinDobles	Ab6	6	rima	0	-	0	ma te rima	-
+T	sinDobles	Ab6	8	vae	0	rima	0	ko te tagata vae kore	Ab6#6
+T	sinDobles	Ab6	46	rima	0	-	0	i tona rima	-
+T	sinDobles	Ab6	48	rima	0	rima	1	i tona rima	Ab6#38
+T	sinDobles	Ab6	68	rima	0	-	0	mau i te rima	-
+T	sinDobles	Ab7	7	vae	0	-	0	ko te tagata vae kore	-
+T	sinDobles	Ab7	63	rima	1	-	0	kua oho te rima	-
+T	sinDobles	Ab7	72	vae	0	vae	1	ma te vae	Ab7#64
+T	sinDobles	Ab7	94	vae	0	vae	1	ki te vae	Ab7#82
+T	sinDobles	Ab8	30	rima	0	-	0	ki tona rima	-
+T	sinDobles	Ab8	73	rima	0	-	0	toga rima	-
+T	sinDobles	Ca1	4	rima	0	-	0	te rima te hau tea	-
+T	sinDobles	Ca2	12	rima	0	rima	1	kua hua te rima	Ca2#13
+T	sinDobles	Ca3	21	rima	0	-	0	tagata rima iri	-
+T	sinDobles	Ca3	25	rima	0	-	0	tagata tuu rima ki ruga	-
+T	sinDobles	Ca5	24	rima	0	-	0	tuu te rima i ruga	-
+T	sinDobles	Ca5	29	rima	0	-	0	haro rima i ruga	-
+T	sinDobles	Ca6	2	rima	0	rima	1	i te henua i te rima	Ca6#3
+T	sinDobles	Ca6	5	rima	0	-	0	te henua ma te rima	-
+T	sinDobles	Ca6	7	rima	0	rima	1	te henua te rima	Ca6#8
+T	sinDobles	Ca6	14	rima	0	-	0	i te henua ma te rima	-
+T	sinDobles	Ca6	15	rima	1	rima	1	tagata oho rima	Ca6#18
+T	sinDobles	Ca6	19	rima	0	-	0	kua ka te ahi i te rima aueue	-
+T	sinDobles	Ca7	1	vae	0	-	0	kua rei te vae	-
+T	sinDobles	Ca7	7	rima	0	-	0	e rima rave i te ika	-
+T	sinDobles	Ca7	27	rima	0	-	0	te ahi i te rima aueue	-
+T	sinDobles	Ca8	5	rima	0	-	0	ko te ahi kua ka i te rima aueue	-
+T	sinDobles	Ca8	14	rima	0	-	0	te ahi ka i te rima kaueue	-
+T	sinDobles	Ca8	22	rima	0	-	0	te ahi ki te rima aueue	-
+T	sinDobles	Ca9	6	rima	0	-	0	e rima no ona	-
+T	sinDobles	Ca9	15	rima	0	rima	1	e rima ki te henua	Ca9#16
+T	sinDobles	Ca10	5	rima	1	-	0	kua oho te rima kua kai	-
+T	sinDobles	Ca10	18	rima	0	rima	1	rima heu ki te vai	Ca10#18
+T	sinDobles	Ca11	11	rima	0	-	0	hakahagana hia to rima	-
+T	sinDobles	Ca12	3	rima	0	rima	1	rima o kava	Ca12#3
+T	sinDobles	Ca12	9	vae	1	vae	1	oho te vae	Ca12#9
+T	sinDobles	Ca12	14	vae	1	vae	1	oho te vae	Ca12#13
+T	sinDobles	Ca12	17	vae	1	vae	1	oho te vae	Ca12#16
+T	sinDobles	Ca12	19	vae	1	vae	1	oho te vae	Ca12#18
+T	sinDobles	Ca12	26	vae	0	vae	1	te vae paupau	Ca12#25
+T	sinDobles	Ca12	28	rima	1	-	0	oho te rima o te niu	-
+T	sinDobles	Ca13	20	vae	1	vae	1	oho te vae	Ca13#16
+T	sinDobles	Ca14	29	rima	0	-	0	te rima	-
+T	sinDobles	Cb1	20	rima	0	-	0	e ka hua ra tona rima	-
+T	sinDobles	Cb1	21	rima	0	-	0	koia kua iri i ruga o te rima	-
+T	sinDobles	Cb1	27	rima	0	rima	1	ko te rima	Cb1#28
+T	sinDobles	Cb3	1	vae	0	-	0	e vae ra	-
+T	sinDobles	Cb3	8	rima	0	-	0	te rima	-
+T	sinDobles	Cb5	22	rima	0	rima	1	erua rima noho i te harepure	Cb5#20
+T	sinDobles	Cb5	23	rima	0	-	0	rima ma te hua	-
+T	sinDobles	Cb7	27	rima	1	-	0	tagata rima oho ki te kihikihi	-
+T	sinDobles	Cb9	16	vae	1	vae	1	oho te vae	Cb9#15
+T	sinDobles	Cb9	18	vae	1	vae	1	oho te vae	Cb9#17
+T	sinDobles	Cb9	20	vae	1	vae	1	oho te vae	Cb9#19
+T	sinDobles	Cb10	11	rima	1	rima	1	ko te rima kua oho	Cb10#9
+T	sinDobles	Cb10	25	rima	0	rima	1	te kihikihi i te rima o te tagata	Cb10#17
+T	sinDobles	Cb12	6	vae	1	vae	1	oho te vae	Cb12#6
+T	sinDobles	Cb12	27	rima	0	-	0	kua noho te tagata rima etahi	-
+T	sinDobles	Cb13	27	vae	1	vae	1	oho te vae	Cb13#27
+T	sinDobles	Cb14	10	rima	0	-	0	kua haro te rima	-
+T	sinDobles	Br2	16	rima	1	rima	1	ko te rima kua oho	Br2#14
+T	sinDobles	Br2	38	rima	1	rima	1	kua oho te rima	Br2#34
+T	sinDobles	Br3	20	rima	0	-	0	o te rima	-
+T	sinDobles	Br4	3	rima	0	rima	1	o to rima	Br4#2
+T	sinDobles	Br5	20	rima	0	rima	1	e tagata rima e tahi kua noho oia ki te henua	Br5#26
+T	sinDobles	Br5	29	rima	0	rima	1	ko te rima kua noho	Br5#37
+T	sinDobles	Br5	31	rima	1	rima	1	kua oho te rima ki te hare pure	Br5#38
+T	sinDobles	Br6	39	rima	0	-	0	i te rima	-
+T	sinDobles	Br7	34	vae	0	-	0	ko to vae kua rei	-
+T	sinDobles	Br8	24	vae	1	vae	1	kua oho to vae	Br8#23
+T	sinDobles	Br8	39	rima	1	rima	1	eko te tagata rima oho	Br8#37
+T	sinDobles	Bv1	16	rima	0	-	0	mai tae rere te manu ki te mea maa i te rima	-
+T	sinDobles	Bv1	30	vae	1	vae	1	vae oho	Bv1#27
+T	sinDobles	Bv2	27	rima	0	rima	1	ka rotu i te rima	Bv2#21
+T	sinDobles	Bv2	29	rima	1	-	0	e tagata rima oho	-
+T	sinDobles	Bv2	31	vae	1	-	0	ka oho mai te vae	-
+T	sinDobles	Bv2	36	vae	1	vae	1	oho mai te vae	Bv2#30|Bv2#27
+T	sinDobles	Bv4	19	vae	1	vae	1	ki to vae oho	Bv4#14
+T	sinDobles	Bv4	25	vae	1	vae	1	vae oho	Bv4#19
+T	sinDobles	Bv5	11	rima	1	rima	1	mai tae oho te rima	Bv5#9
+T	sinDobles	Bv5	13	rima	1	rima	1	ko te rima e oho ki to kava	Bv5#10
+T	sinDobles	Bv5	35	rima	1	rima	1	e kua oho te rima	Bv5#30
+T	sinDobles	Bv7	7	rima	1	-	0	mai tae oho atu ki te rima	-
+T	sinDobles	Bv8	35	rima	1	-	0	kua oho te rima ki te henua	-
+T	sinDobles	Bv8	49	rima	0	?	0	ko te rima kua hakamata ia ki te kupega	Bv8#36|-
+T	sinDobles	Bv8	53	vae	0	?	0	o te vae	-|Bv8#36
+T	sinDobles	Bv9	2	vae	0	vae	1	ki to vae	Bv9#2
+T	sinDobles	Bv9	7	rima	1	rima	1	ku oho mai ki to rima	Bv9#8
+T	sinDobles	Bv9	32	rima	0	-	0	ma to rima	-
+T	sinDobles	Bv9	60	rima	0	-	0	ko te tagata itiiti mau rima ra	-
+T	sinDobles	Bv10	40	rima	0	rima	1	ka tuu i to rima	Bv10#37
+T	sinDobles	Bv11	26	rima	0	-	0	ki te rima	-
+T	sinDobles	Bv12	11	rima	0	-	0	e tagata rima piri ki te puoko	-
+T	sinDobles	Bv12	17	rima	1	rima	1	mai tae oho te rima	Bv12#12
+T	sinDobles	Bv12	25	rima	0	-	0	e rima	-
+T	sinDobles	Bv12	28	rima	1	rima	1	e rima oho	Bv12#20
+T	sinDobles	Bv12	36	vae	1	vae	1	e tagata vae oho	Bv12#26
+T	sinDobles	Bv12	37	rima	0	rima	1	ki te rima	Bv12#27
+T	sinDobles	Bv12	56	rima	0	rima	1	ki te rima	Bv12#39
+T	sinDobles	Er3	20	vae	0	vae	1	ko te vae	Er3#17
+T	sinDobles	Er4	27	rima	0	rima	1	te rima	Er4#20
+T	sinDobles	Er5	29	rima	1	-	0	tagata rima oho	-
+T	sinDobles	Er7	9	rima	0	rima	1	te rima	Er7#9
+T	sinDobles	Er7	13	rima	0	rima	1	te rima	Er7#12
+T	sinDobles	Er7	17	rima	0	rima	1	te rima	Er7#15
+T	sinDobles	Er8	5	rima	0	-	0	rima	-
+T	sinDobles	Er8	6	rima	0	-	0	ko te rima	-
+T	sinDobles	Er8	17	rima	0	rima	1	te rima	Er8#12
+T	sinDobles	Er9	3	vae	1	vae	1	oho te vae	Er9#3
+T	sinDobles	Er9	5	vae	1	-	0	kua oho te vae	-
+T	sinDobles	Ev1	2	rima	0	-	0	i te rima	-
+T	sinDobles	Ev1	5	rima	0	-	0	te rima	-
+T	sinDobles	Ev1	14	rima	0	-	0	te rima	-
+T	sinDobles	Ev1	30	rima	0	-	0	e rima o te ariki	-
+T	sinDobles	Ev2	3	rima	0	rima	1	manu ragi rima	Ev2#27
+T	sinDobles	Ev2	23	rima	0	-	0	te rima	-
+T	sinDobles	Ev3	34	rima	0	rima	1	te rima	Ev3#14
+T	sinDobles	Ev3	36	rima	0	rima	1	rima	Ev3#12
+T	sinDobles	Ev3	38	rima	0	-	0	rima hakarava hia	-
+T	sinDobles	Ev3	40	vae	0	-	0	tarai hia te vae o te vaka	-
+T	sinDobles	Ev3	41	rima	0	-	0	e tagata aro ki te rima	-
+T	sinDobles	Ev4	47	rima	0	-	0	e rima	-
+T	sinDobles	Ev5	26	rima	0	rima	1	te rima kua tu	Ev5#17
+T	sinDobles	Ev5	30	rima	0	-	0	te rima kua haga i te henua kaoa o te heke	-
+T	sinDobles	Ev6	2	rima	0	rima	1	kua vere te rima	Ev6#39
+T	sinDobles	Ev6	3	rima	0	rima	1	rima	Ev6#38
+T	sinDobles	Ev6	15	rima	0	-	0	rima ma te maitaki	-
+T	sinDobles	Ev6	26	rima	0	-	0	ka hakatu ma te rima	-
+T	sinDobles	Ev6	38	rima	0	rima	1	te rima haga rave hia	Ev6#8
+T	sinDobles	Ev8	8	rima	0	-	0	ihe rima	-
+T	sinDobles	Ev8	9	rima	0	-	0	tagata iri rima ki te puoko	-
+T	sinDobles	Ev8	22	rima	0	-	0	te rima to kava	-
+T	sinDobles	Ev8	26	rima	0	rima	1	te rima hakatu ua	Ev8#18
+T	sinDobles	Ev8	38	rima	0	rima	1	ku rave te rima	Ev8#5
+T	sinDobles	Ev8	41	rima	0	rima	1	te rima tu ua	Ev8#2
+D1	sinDobles	Aa1	23	rima	0	-	0	e hetuu mau i te rima kua noho te marama	-
+D1	sinDobles	Aa2	14	rima	0	-	0	ki te rima	-
+D1	sinDobles	Aa2	53	vae	0	-	0	ma te nuku vae	-
+D1	sinDobles	Aa2	73	rima	0	rima	1	i vai o rima	Aa2#71
+D1	sinDobles	Aa2	77	rima	0	rima	1	kua tuu te rima	Aa2#74
+D1	sinDobles	Aa3	2	vae	0	vae	1	ko te vae	Aa3#2
+D1	sinDobles	Aa3	4	vae	0	vae	1	ki te vae ma to maro	Aa3#4
+D1	sinDobles	Aa3	72	rima	0	rima	1	ko te rima	Aa3#64
+D1	sinDobles	Aa4	39	vae	1	-	0	kua oho te vae	-
+D1	sinDobles	Aa4	46	rima	0	rima	1	ma to rima	Aa4#40
+D1	sinDobles	Aa5	19	vae	0	-	0	kua ihi te vae	-
+D1	sinDobles	Aa5	28	vae	0	-	0	e te tagata vae ihi	-
+D1	sinDobles	Aa5	32	vae	0	-	0	ki te henua vae rorua	-
+D1	sinDobles	Aa5	34	vae	0	-	0	ki to vae rua	-
+D1	sinDobles	Aa5	65	rima	0	-	0	kua hiri te rima o agaagata	-
+D1	sinDobles	Aa5	78	vae	0	-	0	kua here i te vae	-
+D1	sinDobles	Aa6	48	rima	0	-	0	kua hoko te rima	-
+D1	sinDobles	Aa7	7	rima	0	-	0	kua mau ia i te nuku i te rima	-
+D1	sinDobles	Aa7	20	vae	0	-	0	ma te tagata vae ihi	-
+D1	sinDobles	Aa7	69	vae	1	vae	1	kua oho te vae o te tagata	Aa7#56
+D1	sinDobles	Aa7	95	rima	0	-	0	to heu kua iri te rima	-
+D1	sinDobles	Aa7	97	rima	1	rima	1	kua oho te rima	Aa7#81
+D1	sinDobles	Aa8	10	rima	1	-	0	ko te tagata rima oho ki te henua	-
+D1	sinDobles	Aa8	102	vae	1	vae	1	ko te vae kua oho	Aa8#84
+D1	sinDobles	Ab1	31	rima	1	-	0	rima oho	-
+D1	sinDobles	Ab2	4	vae	0	-	0	ki te tagata vae e ihi ki te hetuu	-
+D1	sinDobles	Ab2	14	vae	0	-	0	te tagata vae rua mmoho	-
+D1	sinDobles	Ab2	19	rima	0	vae	0	e na rima matua neanea	Ab2#20
+D1	sinDobles	Ab2	24	rima	0	vae	0	na rima tuhi henua	Ab2#23
+D1	sinDobles	Ab2	27	rima	0	vae	0	na rima na roaroa tahaga	Ab2#25
+D1	sinDobles	Ab3	39	vae	0	-	0	e tagata vae kore	-
+D1	sinDobles	Ab3	56	rima	0	-	0	ko te rima ui ki te taoraa	-
+D1	sinDobles	Ab3	93	vae	0	-	0	ma te vae rei	-
+D1	sinDobles	Ab3	104	vae	0	rima	0	ka rei i te vae	Ab3#79
+D1	sinDobles	Ab4	43	rima	0	rima	1	ma te rima	Ab4#36
+D1	sinDobles	Ab4	46	rima	0	-	0	ko te tagata rima roturotu	-
+D1	sinDobles	Ab4	70	vae	0	-	0	i te vae	-
+D1	sinDobles	Ab4	81	vae	0	vae	1	e vae etahi a te tagata	Ab4#68
+D1	sinDobles	Ab5	23	vae	0	-	0	ko te nuku vae	-
+D1	sinDobles	Ab5	25	vae	0	vae	1	o te vae	Ab5#20
+D1	sinDobles	Ab5	26	vae	1	vae	1	ko te vae oho	Ab5#21
+D1	sinDobles	Ab5	81	rima	0	-	0	ma te rima	-
+D1	sinDobles	Ab5	93	rima	0	rima	1	ko te rima	Ab5#75
+D1	sinDobles	Ab6	6	rima	0	-	0	ma te rima	-
+D1	sinDobles	Ab6	8	vae	0	rima	0	ko te tagata vae kore	Ab6#6
+D1	sinDobles	Ab6	46	rima	0	-	0	i tona rima	-
+D1	sinDobles	Ab6	48	rima	0	rima	1	i tona rima	Ab6#38
+D1	sinDobles	Ab6	68	rima	0	-	0	mau i te rima	-
+D1	sinDobles	Ab7	7	vae	0	-	0	ko te tagata vae kore	-
+D1	sinDobles	Ab7	63	rima	1	-	0	kua oho te rima	-
+D1	sinDobles	Ab7	72	vae	0	vae	1	ma te vae	Ab7#64
+D1	sinDobles	Ab7	94	vae	0	vae	1	ki te vae	Ab7#82
+D1	sinDobles	Ab8	30	rima	0	-	0	ki tona rima	-
+D1	sinDobles	Ab8	73	rima	0	-	0	toga rima	-
+D1	sinDobles	Ca1	4	rima	0	-	0	te rima te hau tea	-
+D1	sinDobles	Ca2	12	rima	0	rima	1	kua hua te rima	Ca2#13
+D1	sinDobles	Ca3	21	rima	0	-	0	tagata rima iri	-
+D1	sinDobles	Ca3	25	rima	0	-	0	tagata tuu rima ki ruga	-
+D1	sinDobles	Ca5	24	rima	0	-	0	tuu te rima i ruga	-
+D1	sinDobles	Ca5	29	rima	0	-	0	haro rima i ruga	-
+D1	sinDobles	Ca6	2	rima	0	rima	1	i te henua i te rima	Ca6#3
+D1	sinDobles	Ca6	5	rima	0	-	0	te henua ma te rima	-
+D1	sinDobles	Ca6	7	rima	0	rima	1	te henua te rima	Ca6#8
+D1	sinDobles	Ca6	14	rima	0	-	0	i te henua ma te rima	-
+D1	sinDobles	Ca6	15	rima	1	rima	1	tagata oho rima	Ca6#18
+D1	sinDobles	Ca6	19	rima	0	-	0	kua ka te ahi i te rima aueue	-
+D1	sinDobles	Ca7	1	vae	0	-	0	kua rei te vae	-
+D1	sinDobles	Ca7	7	rima	0	-	0	e rima rave i te ika	-
+D1	sinDobles	Ca7	27	rima	0	-	0	te ahi i te rima aueue	-
+D1	sinDobles	Ca8	5	rima	0	-	0	ko te ahi kua ka i te rima aueue	-
+D1	sinDobles	Ca8	14	rima	0	-	0	te ahi ka i te rima kaueue	-
+D1	sinDobles	Ca8	22	rima	0	-	0	te ahi ki te rima aueue	-
+D1	sinDobles	Ca9	6	rima	0	-	0	e rima no ona	-
+D1	sinDobles	Ca9	15	rima	0	rima	1	e rima ki te henua	Ca9#16
+D1	sinDobles	Ca10	5	rima	1	-	0	kua oho te rima kua kai	-
+D1	sinDobles	Ca10	18	rima	0	rima	1	rima heu ki te vai	Ca10#18
+D1	sinDobles	Ca11	11	rima	0	-	0	hakahagana hia to rima	-
+D1	sinDobles	Ca12	3	rima	0	rima	1	rima o kava	Ca12#3
+D1	sinDobles	Ca12	9	vae	1	vae	1	oho te vae	Ca12#9
+D1	sinDobles	Ca12	14	vae	1	vae	1	oho te vae	Ca12#13
+D1	sinDobles	Ca12	17	vae	1	vae	1	oho te vae	Ca12#16
+D1	sinDobles	Ca12	19	vae	1	vae	1	oho te vae	Ca12#18
+D1	sinDobles	Ca12	26	vae	0	vae	1	te vae paupau	Ca12#25
+D1	sinDobles	Ca12	28	rima	1	-	0	oho te rima o te niu	-
+D1	sinDobles	Ca13	20	vae	1	vae	1	oho te vae	Ca13#16
+D1	sinDobles	Ca14	29	rima	0	-	0	te rima	-
+D1	sinDobles	Cb1	20	rima	0	-	0	e ka hua ra tona rima	-
+D1	sinDobles	Cb1	21	rima	0	rima	1	koia kua iri i ruga o te rima	Cb1#22
+D1	sinDobles	Cb1	27	rima	0	rima	1	ko te rima	Cb1#28
+D1	sinDobles	Cb3	1	vae	0	rima	0	e vae ra	Cb3#2
+D1	sinDobles	Cb3	8	rima	0	-	0	te rima	-
+D1	sinDobles	Cb5	22	rima	0	rima	1	erua rima noho i te harepure	Cb5#20
+D1	sinDobles	Cb5	23	rima	0	-	0	rima ma te hua	-
+D1	sinDobles	Cb7	27	rima	1	-	0	tagata rima oho ki te kihikihi	-
+D1	sinDobles	Cb9	16	vae	1	vae	1	oho te vae	Cb9#15
+D1	sinDobles	Cb9	18	vae	1	vae	1	oho te vae	Cb9#17
+D1	sinDobles	Cb9	20	vae	1	vae	1	oho te vae	Cb9#19
+D1	sinDobles	Cb10	11	rima	1	rima	1	ko te rima kua oho	Cb10#9
+D1	sinDobles	Cb10	25	rima	0	rima	1	te kihikihi i te rima o te tagata	Cb10#17
+D1	sinDobles	Cb12	6	vae	1	vae	1	oho te vae	Cb12#6
+D1	sinDobles	Cb12	27	rima	0	-	0	kua noho te tagata rima etahi	-
+D1	sinDobles	Cb13	27	vae	1	vae	1	oho te vae	Cb13#27
+D1	sinDobles	Cb14	10	rima	0	-	0	kua haro te rima	-
+D1	sinDobles	Br2	16	rima	1	rima	1	ko te rima kua oho	Br2#14
+D1	sinDobles	Br2	38	rima	1	rima	1	kua oho te rima	Br2#34
+D1	sinDobles	Br3	20	rima	0	-	0	o te rima	-
+D1	sinDobles	Br4	3	rima	0	rima	1	o to rima	Br4#2
+D1	sinDobles	Br5	20	rima	0	rima	1	e tagata rima e tahi kua noho oia ki te henua	Br5#26
+D1	sinDobles	Br5	29	rima	0	rima	1	ko te rima kua noho	Br5#37
+D1	sinDobles	Br5	31	rima	1	rima	1	kua oho te rima ki te hare pure	Br5#38
+D1	sinDobles	Br6	39	rima	0	-	0	i te rima	-
+D1	sinDobles	Br7	34	vae	0	-	0	ko to vae kua rei	-
+D1	sinDobles	Br8	24	vae	1	vae	1	kua oho to vae	Br8#23
+D1	sinDobles	Br8	39	rima	1	rima	1	eko te tagata rima oho	Br8#37
+D1	sinDobles	Bv1	16	rima	0	-	0	mai tae rere te manu ki te mea maa i te rima	-
+D1	sinDobles	Bv1	30	vae	1	vae	1	vae oho	Bv1#27
+D1	sinDobles	Bv2	27	rima	0	rima	1	ka rotu i te rima	Bv2#21
+D1	sinDobles	Bv2	29	rima	1	-	0	e tagata rima oho	-
+D1	sinDobles	Bv2	31	vae	1	-	0	ka oho mai te vae	-
+D1	sinDobles	Bv2	36	vae	1	vae	1	oho mai te vae	Bv2#30|Bv2#27
+D1	sinDobles	Bv4	19	vae	1	vae	1	ki to vae oho	Bv4#14
+D1	sinDobles	Bv4	25	vae	1	vae	1	vae oho	Bv4#19
+D1	sinDobles	Bv5	11	rima	1	rima	1	mai tae oho te rima	Bv5#9
+D1	sinDobles	Bv5	13	rima	1	rima	1	ko te rima e oho ki to kava	Bv5#10
+D1	sinDobles	Bv5	35	rima	1	rima	1	e kua oho te rima	Bv5#30
+D1	sinDobles	Bv7	7	rima	1	-	0	mai tae oho atu ki te rima	-
+D1	sinDobles	Bv8	35	rima	1	-	0	kua oho te rima ki te henua	-
+D1	sinDobles	Bv8	49	rima	0	?	0	ko te rima kua hakamata ia ki te kupega	Bv8#36|-
+D1	sinDobles	Bv8	53	vae	0	?	0	o te vae	-|Bv8#36
+D1	sinDobles	Bv9	2	vae	0	vae	1	ki to vae	Bv9#2
+D1	sinDobles	Bv9	7	rima	1	rima	1	ku oho mai ki to rima	Bv9#8
+D1	sinDobles	Bv9	32	rima	0	-	0	ma to rima	-
+D1	sinDobles	Bv9	60	rima	0	-	0	ko te tagata itiiti mau rima ra	-
+D1	sinDobles	Bv10	40	rima	0	rima	1	ka tuu i to rima	Bv10#37
+D1	sinDobles	Bv11	26	rima	0	rima	1	ki te rima	Bv11#23
+D1	sinDobles	Bv12	11	rima	0	-	0	e tagata rima piri ki te puoko	-
+D1	sinDobles	Bv12	17	rima	1	rima	1	mai tae oho te rima	Bv12#12
+D1	sinDobles	Bv12	25	rima	0	-	0	e rima	-
+D1	sinDobles	Bv12	28	rima	1	rima	1	e rima oho	Bv12#20
+D1	sinDobles	Bv12	36	vae	1	vae	1	e tagata vae oho	Bv12#26
+D1	sinDobles	Bv12	37	rima	0	rima	1	ki te rima	Bv12#27
+D1	sinDobles	Bv12	56	rima	0	rima	1	ki te rima	Bv12#39
+D1	sinDobles	Er3	20	vae	0	vae	1	ko te vae	Er3#17
+D1	sinDobles	Er4	27	rima	0	rima	1	te rima	Er4#20
+D1	sinDobles	Er5	29	rima	1	-	0	tagata rima oho	-
+D1	sinDobles	Er7	9	rima	0	rima	1	te rima	Er7#9
+D1	sinDobles	Er7	13	rima	0	rima	1	te rima	Er7#12
+D1	sinDobles	Er7	17	rima	0	rima	1	te rima	Er7#15
+D1	sinDobles	Er8	5	rima	0	-	0	rima	-
+D1	sinDobles	Er8	6	rima	0	-	0	ko te rima	-
+D1	sinDobles	Er8	17	rima	0	rima	1	te rima	Er8#12
+D1	sinDobles	Er9	3	vae	1	vae	1	oho te vae	Er9#3
+D1	sinDobles	Er9	5	vae	1	-	0	kua oho te vae	-
+D1	sinDobles	Ev1	2	rima	0	-	0	i te rima	-
+D1	sinDobles	Ev1	5	rima	0	-	0	te rima	-
+D1	sinDobles	Ev1	14	rima	0	-	0	te rima	-
+D1	sinDobles	Ev1	30	rima	0	-	0	e rima o te ariki	-
+D1	sinDobles	Ev2	3	rima	0	rima	1	manu ragi rima	Ev2#27
+D1	sinDobles	Ev2	23	rima	0	-	0	te rima	-
+D1	sinDobles	Ev3	34	rima	0	rima	1	te rima	Ev3#14
+D1	sinDobles	Ev3	36	rima	0	rima	1	rima	Ev3#12
+D1	sinDobles	Ev3	38	rima	0	-	0	rima hakarava hia	-
+D1	sinDobles	Ev3	40	vae	0	-	0	tarai hia te vae o te vaka	-
+D1	sinDobles	Ev3	41	rima	0	-	0	e tagata aro ki te rima	-
+D1	sinDobles	Ev4	47	rima	0	-	0	e rima	-
+D1	sinDobles	Ev5	26	rima	0	rima	1	te rima kua tu	Ev5#17
+D1	sinDobles	Ev5	30	rima	0	-	0	te rima kua haga i te henua kaoa o te heke	-
+D1	sinDobles	Ev6	2	rima	0	rima	1	kua vere te rima	Ev6#39
+D1	sinDobles	Ev6	3	rima	0	rima	1	rima	Ev6#38
+D1	sinDobles	Ev6	15	rima	0	-	0	rima ma te maitaki	-
+D1	sinDobles	Ev6	26	rima	0	-	0	ka hakatu ma te rima	-
+D1	sinDobles	Ev6	38	rima	0	rima	1	te rima haga rave hia	Ev6#8
+D1	sinDobles	Ev8	8	rima	0	-	0	ihe rima	-
+D1	sinDobles	Ev8	9	rima	0	-	0	tagata iri rima ki te puoko	-
+D1	sinDobles	Ev8	22	rima	0	-	0	te rima to kava	-
+D1	sinDobles	Ev8	26	rima	0	rima	1	te rima hakatu ua	Ev8#18
+D1	sinDobles	Ev8	38	rima	0	rima	1	ku rave te rima	Ev8#5
+D1	sinDobles	Ev8	41	rima	0	rima	1	te rima tu ua	Ev8#2
+D2	sinDobles	Aa1	23	rima	0	-	0	e hetuu mau i te rima kua noho te marama	-
+D2	sinDobles	Aa2	14	rima	0	-	0	ki te rima	-
+D2	sinDobles	Aa2	53	vae	0	-	0	ma te nuku vae	-
+D2	sinDobles	Aa2	73	rima	0	rima	1	i vai o rima	Aa2#71
+D2	sinDobles	Aa2	77	rima	0	rima	1	kua tuu te rima	Aa2#74
+D2	sinDobles	Aa3	2	vae	0	vae	1	ko te vae	Aa3#2
+D2	sinDobles	Aa3	4	vae	0	vae	1	ki te vae ma to maro	Aa3#4
+D2	sinDobles	Aa3	72	rima	0	rima	1	ko te rima	Aa3#64
+D2	sinDobles	Aa4	39	vae	1	-	0	kua oho te vae	-
+D2	sinDobles	Aa4	46	rima	0	rima	1	ma to rima	Aa4#40
+D2	sinDobles	Aa5	19	vae	0	-	0	kua ihi te vae	-
+D2	sinDobles	Aa5	28	vae	0	-	0	e te tagata vae ihi	-
+D2	sinDobles	Aa5	32	vae	0	-	0	ki te henua vae rorua	-
+D2	sinDobles	Aa5	34	vae	0	-	0	ki to vae rua	-
+D2	sinDobles	Aa5	65	rima	0	-	0	kua hiri te rima o agaagata	-
+D2	sinDobles	Aa5	78	vae	0	vae	1	kua here i te vae	Aa5#71
+D2	sinDobles	Aa6	48	rima	0	-	0	kua hoko te rima	-
+D2	sinDobles	Aa7	7	rima	0	-	0	kua mau ia i te nuku i te rima	-
+D2	sinDobles	Aa7	20	vae	0	-	0	ma te tagata vae ihi	-
+D2	sinDobles	Aa7	69	vae	1	vae	1	kua oho te vae o te tagata	Aa7#56
+D2	sinDobles	Aa7	95	rima	0	-	0	to heu kua iri te rima	-
+D2	sinDobles	Aa7	97	rima	1	rima	1	kua oho te rima	Aa7#79
+D2	sinDobles	Aa8	10	rima	1	-	0	ko te tagata rima oho ki te henua	-
+D2	sinDobles	Aa8	102	vae	1	vae	1	ko te vae kua oho	Aa8#81
+D2	sinDobles	Ab1	31	rima	1	rima	1	rima oho	Ab1#30
+D2	sinDobles	Ab2	4	vae	0	-	0	ki te tagata vae e ihi ki te hetuu	-
+D2	sinDobles	Ab2	14	vae	0	-	0	te tagata vae rua mmoho	-
+D2	sinDobles	Ab2	19	rima	0	vae	0	e na rima matua neanea	Ab2#20
+D2	sinDobles	Ab2	24	rima	0	vae	0	na rima tuhi henua	Ab2#23
+D2	sinDobles	Ab2	27	rima	0	vae	0	na rima na roaroa tahaga	Ab2#25
+D2	sinDobles	Ab3	39	vae	0	-	0	e tagata vae kore	-
+D2	sinDobles	Ab3	56	rima	0	-	0	ko te rima ui ki te taoraa	-
+D2	sinDobles	Ab3	93	vae	0	-	0	ma te vae rei	-
+D2	sinDobles	Ab3	104	vae	0	rima	0	ka rei i te vae	Ab3#80
+D2	sinDobles	Ab4	43	rima	0	rima	1	ma te rima	Ab4#36
+D2	sinDobles	Ab4	46	rima	0	-	0	ko te tagata rima roturotu	-
+D2	sinDobles	Ab4	70	vae	0	-	0	i te vae	-
+D2	sinDobles	Ab4	81	vae	0	vae	1	e vae etahi a te tagata	Ab4#69
+D2	sinDobles	Ab5	23	vae	0	vae	1	ko te nuku vae	Ab5#19
+D2	sinDobles	Ab5	25	vae	0	vae	1	o te vae	Ab5#20
+D2	sinDobles	Ab5	26	vae	1	-	0	ko te vae oho	-
+D2	sinDobles	Ab5	81	rima	0	-	0	ma te rima	-
+D2	sinDobles	Ab5	93	rima	0	rima	1	ko te rima	Ab5#74
+D2	sinDobles	Ab6	6	rima	0	?	0	ma te rima	Ab6#6|-
+D2	sinDobles	Ab6	8	vae	0	?	0	ko te tagata vae kore	-|Ab6#6
+D2	sinDobles	Ab6	46	rima	0	-	0	i tona rima	-
+D2	sinDobles	Ab6	48	rima	0	rima	1	i tona rima	Ab6#39
+D2	sinDobles	Ab6	68	rima	0	-	0	mau i te rima	-
+D2	sinDobles	Ab7	7	vae	0	-	0	ko te tagata vae kore	-
+D2	sinDobles	Ab7	63	rima	1	-	0	kua oho te rima	-
+D2	sinDobles	Ab7	72	vae	0	vae	1	ma te vae	Ab7#65
+D2	sinDobles	Ab7	94	vae	0	vae	1	ki te vae	Ab7#83
+D2	sinDobles	Ab8	30	rima	0	-	0	ki tona rima	-
+D2	sinDobles	Ab8	73	rima	0	-	0	toga rima	-
+D2	sinDobles	Ca1	4	rima	0	-	0	te rima te hau tea	-
+D2	sinDobles	Ca2	12	rima	0	rima	1	kua hua te rima	Ca2#14
+D2	sinDobles	Ca3	21	rima	0	-	0	tagata rima iri	-
+D2	sinDobles	Ca3	25	rima	0	-	0	tagata tuu rima ki ruga	-
+D2	sinDobles	Ca5	24	rima	0	-	0	tuu te rima i ruga	-
+D2	sinDobles	Ca5	29	rima	0	-	0	haro rima i ruga	-
+D2	sinDobles	Ca6	2	rima	0	rima	1	i te henua i te rima	Ca6#3
+D2	sinDobles	Ca6	5	rima	0	rima	1	te henua ma te rima	Ca6#7
+D2	sinDobles	Ca6	7	rima	0	rima	1	te henua te rima	Ca6#11
+D2	sinDobles	Ca6	14	rima	0	-	0	i te henua ma te rima	-
+D2	sinDobles	Ca6	15	rima	1	rima	1	tagata oho rima	Ca6#18
+D2	sinDobles	Ca6	19	rima	0	-	0	kua ka te ahi i te rima aueue	-
+D2	sinDobles	Ca7	1	vae	0	-	0	kua rei te vae	-
+D2	sinDobles	Ca7	7	rima	0	-	0	e rima rave i te ika	-
+D2	sinDobles	Ca7	27	rima	0	-	0	te ahi i te rima aueue	-
+D2	sinDobles	Ca8	5	rima	0	-	0	ko te ahi kua ka i te rima aueue	-
+D2	sinDobles	Ca8	14	rima	0	-	0	te ahi ka i te rima kaueue	-
+D2	sinDobles	Ca8	22	rima	0	-	0	te ahi ki te rima aueue	-
+D2	sinDobles	Ca9	6	rima	0	-	0	e rima no ona	-
+D2	sinDobles	Ca9	15	rima	0	rima	1	e rima ki te henua	Ca9#16
+D2	sinDobles	Ca10	5	rima	1	-	0	kua oho te rima kua kai	-
+D2	sinDobles	Ca10	18	rima	0	rima	1	rima heu ki te vai	Ca10#18
+D2	sinDobles	Ca11	11	rima	0	-	0	hakahagana hia to rima	-
+D2	sinDobles	Ca12	3	rima	0	rima	1	rima o kava	Ca12#3
+D2	sinDobles	Ca12	9	vae	1	vae	1	oho te vae	Ca12#9
+D2	sinDobles	Ca12	14	vae	1	vae	1	oho te vae	Ca12#13
+D2	sinDobles	Ca12	17	vae	1	vae	1	oho te vae	Ca12#16
+D2	sinDobles	Ca12	19	vae	1	vae	1	oho te vae	Ca12#18
+D2	sinDobles	Ca12	26	vae	0	vae	1	te vae paupau	Ca12#24
+D2	sinDobles	Ca12	28	rima	1	-	0	oho te rima o te niu	-
+D2	sinDobles	Ca13	20	vae	1	vae	1	oho te vae	Ca13#17
+D2	sinDobles	Ca14	29	rima	0	-	0	te rima	-
+D2	sinDobles	Cb1	20	rima	0	-	0	e ka hua ra tona rima	-
+D2	sinDobles	Cb1	21	rima	0	-	0	koia kua iri i ruga o te rima	-
+D2	sinDobles	Cb1	27	rima	0	rima	1	ko te rima	Cb1#26
+D2	sinDobles	Cb3	1	vae	0	rima	0	e vae ra	Cb3#2
+D2	sinDobles	Cb3	8	rima	0	-	0	te rima	-
+D2	sinDobles	Cb5	22	rima	0	rima	1	erua rima noho i te harepure	Cb5#20
+D2	sinDobles	Cb5	23	rima	0	-	0	rima ma te hua	-
+D2	sinDobles	Cb7	27	rima	1	-	0	tagata rima oho ki te kihikihi	-
+D2	sinDobles	Cb9	16	vae	1	vae	1	oho te vae	Cb9#15
+D2	sinDobles	Cb9	18	vae	1	vae	1	oho te vae	Cb9#17
+D2	sinDobles	Cb9	20	vae	1	vae	1	oho te vae	Cb9#19
+D2	sinDobles	Cb10	11	rima	1	rima	1	ko te rima kua oho	Cb10#9
+D2	sinDobles	Cb10	25	rima	0	rima	1	te kihikihi i te rima o te tagata	Cb10#17
+D2	sinDobles	Cb12	6	vae	1	vae	1	oho te vae	Cb12#6
+D2	sinDobles	Cb12	27	rima	0	-	0	kua noho te tagata rima etahi	-
+D2	sinDobles	Cb13	27	vae	1	vae	1	oho te vae	Cb13#27
+D2	sinDobles	Cb14	10	rima	0	-	0	kua haro te rima	-
+D2	sinDobles	Br2	16	rima	1	rima	1	ko te rima kua oho	Ba2#14
+D2	sinDobles	Br2	38	rima	1	rima	1	kua oho te rima	Ba2#35
+D2	sinDobles	Br3	20	rima	0	rima	1	o te rima	Ba3#17
+D2	sinDobles	Br4	3	rima	0	rima	1	o to rima	Ba4#2
+D2	sinDobles	Br5	20	rima	0	rima	1	e tagata rima e tahi kua noho oia ki te henua	Ba5#26
+D2	sinDobles	Br5	29	rima	0	rima	1	ko te rima kua noho	Ba5#37
+D2	sinDobles	Br5	31	rima	1	rima	1	kua oho te rima ki te hare pure	Ba5#38
+D2	sinDobles	Br6	39	rima	0	-	0	i te rima	-
+D2	sinDobles	Br7	34	vae	0	-	0	ko to vae kua rei	-
+D2	sinDobles	Br8	24	vae	1	vae	1	kua oho to vae	Ba8#23
+D2	sinDobles	Br8	39	rima	1	rima	1	eko te tagata rima oho	Ba8#37
+D2	sinDobles	Bv1	16	rima	0	-	0	mai tae rere te manu ki te mea maa i te rima	-
+D2	sinDobles	Bv1	30	vae	1	vae	1	vae oho	Bb1#27
+D2	sinDobles	Bv2	27	rima	0	rima	1	ka rotu i te rima	Bb2#21
+D2	sinDobles	Bv2	29	rima	1	-	0	e tagata rima oho	-
+D2	sinDobles	Bv2	31	vae	1	-	0	ka oho mai te vae	-
+D2	sinDobles	Bv2	36	vae	1	vae	1	oho mai te vae	Bb2#31
+D2	sinDobles	Bv4	19	vae	1	vae	1	ki to vae oho	Bb4#14
+D2	sinDobles	Bv4	25	vae	1	vae	1	vae oho	Bb4#19
+D2	sinDobles	Bv5	11	rima	1	rima	1	mai tae oho te rima	Bb5#9
+D2	sinDobles	Bv5	13	rima	1	rima	1	ko te rima e oho ki to kava	Bb5#10
+D2	sinDobles	Bv5	35	rima	1	rima	1	e kua oho te rima	Bb5#30
+D2	sinDobles	Bv7	7	rima	1	-	0	mai tae oho atu ki te rima	-
+D2	sinDobles	Bv8	35	rima	1	rima	1	kua oho te rima ki te henua	Bb8#23
+D2	sinDobles	Bv8	49	rima	0	-	0	ko te rima kua hakamata ia ki te kupega	-
+D2	sinDobles	Bv8	53	vae	0	vae	1	o te vae	Bb8#36
+D2	sinDobles	Bv9	2	vae	0	vae	1	ki to vae	Bb9#2
+D2	sinDobles	Bv9	7	rima	1	rima	1	ku oho mai ki to rima	Bb9#7
+D2	sinDobles	Bv9	32	rima	0	-	0	ma to rima	-
+D2	sinDobles	Bv9	60	rima	0	-	0	ko te tagata itiiti mau rima ra	-
+D2	sinDobles	Bv10	40	rima	0	rima	1	ka tuu i to rima	Bb10#37
+D2	sinDobles	Bv11	26	rima	0	rima	1	ki te rima	Bb11#23
+D2	sinDobles	Bv12	11	rima	0	-	0	e tagata rima piri ki te puoko	-
+D2	sinDobles	Bv12	17	rima	1	rima	1	mai tae oho te rima	Bb12#12
+D2	sinDobles	Bv12	25	rima	0	-	0	e rima	-
+D2	sinDobles	Bv12	28	rima	1	rima	1	e rima oho	Bb12#20
+D2	sinDobles	Bv12	36	vae	1	vae	1	e tagata vae oho	Bb12#26
+D2	sinDobles	Bv12	37	rima	0	rima	1	ki te rima	Bb12#27
+D2	sinDobles	Bv12	56	rima	0	rima	1	ki te rima	Bb12#40
+D2	sinDobles	Er3	20	vae	0	vae	1	ko te vae	Ea3#15
+D2	sinDobles	Er4	27	rima	0	rima	1	te rima	Ea4#21
+D2	sinDobles	Er5	29	rima	1	-	0	tagata rima oho	-
+D2	sinDobles	Er7	9	rima	0	rima	1	te rima	Ea7#8
+D2	sinDobles	Er7	13	rima	0	rima	1	te rima	Ea7#11
+D2	sinDobles	Er7	17	rima	0	rima	1	te rima	Ea7#14
+D2	sinDobles	Er8	5	rima	0	-	0	rima	-
+D2	sinDobles	Er8	6	rima	0	-	0	ko te rima	-
+D2	sinDobles	Er8	17	rima	0	rima	1	te rima	Ea8#12
+D2	sinDobles	Er9	3	vae	1	vae	1	oho te vae	Ea9#3
+D2	sinDobles	Er9	5	vae	1	-	0	kua oho te vae	-
+D2	sinDobles	Ev1	2	rima	0	-	0	i te rima	-
+D2	sinDobles	Ev1	5	rima	0	rima	1	te rima	Eb1#35
+D2	sinDobles	Ev1	14	rima	0	rima	1	te rima	Eb1#25
+D2	sinDobles	Ev1	30	rima	0	-	0	e rima o te ariki	-
+D2	sinDobles	Ev2	3	rima	0	rima	1	manu ragi rima	Eb2#26
+D2	sinDobles	Ev2	23	rima	0	-	0	te rima	-
+D2	sinDobles	Ev3	34	rima	0	rima	1	te rima	Eb3#15
+D2	sinDobles	Ev3	36	rima	0	rima	1	rima	Eb3#13
+D2	sinDobles	Ev3	38	rima	0	-	0	rima hakarava hia	-
+D2	sinDobles	Ev3	40	vae	0	-	0	tarai hia te vae o te vaka	-
+D2	sinDobles	Ev3	41	rima	0	-	0	e tagata aro ki te rima	-
+D2	sinDobles	Ev4	47	rima	0	-	0	e rima	-
+D2	sinDobles	Ev5	26	rima	0	rima	1	te rima kua tu	Eb5#16
+D2	sinDobles	Ev5	30	rima	0	-	0	te rima kua haga i te henua kaoa o te heke	-
+D2	sinDobles	Ev6	2	rima	0	rima	1	kua vere te rima	Eb6#38
+D2	sinDobles	Ev6	3	rima	0	rima	1	rima	Eb6#37
+D2	sinDobles	Ev6	15	rima	0	-	0	rima ma te maitaki	-
+D2	sinDobles	Ev6	26	rima	0	-	0	ka hakatu ma te rima	-
+D2	sinDobles	Ev6	38	rima	0	-	0	te rima haga rave hia	-
+D2	sinDobles	Ev8	8	rima	0	-	0	ihe rima	-
+D2	sinDobles	Ev8	9	rima	0	-	0	tagata iri rima ki te puoko	-
+D2	sinDobles	Ev8	22	rima	0	?	0	te rima to kava	Eb8#18|-
+D2	sinDobles	Ev8	26	rima	0	?	0	te rima hakatu ua	-|Eb8#18
+D2	sinDobles	Ev8	38	rima	0	rima	1	ku rave te rima	Eb8#5
+D2	sinDobles	Ev8	41	rima	0	rima	1	te rima tu ua	Eb8#2
+RRC	sinDobles	Aa1	23	rima	0	-	0	e hetuu mau i te rima kua noho te marama	-
+RRC	sinDobles	Aa2	14	rima	0	rima	1	ki te rima	Ar2-013
+RRC	sinDobles	Aa2	53	vae	0	-	0	ma te nuku vae	-
+RRC	sinDobles	Aa2	73	rima	0	rima	1	i vai o rima	Ar2-071
+RRC	sinDobles	Aa2	77	rima	0	rima	1	kua tuu te rima	Ar2-074
+RRC	sinDobles	Aa3	2	vae	0	vae	1	ko te vae	Ar3-003
+RRC	sinDobles	Aa3	4	vae	0	vae	1	ki te vae ma to maro	Ar3-005
+RRC	sinDobles	Aa3	72	rima	0	-	0	ko te rima	-
+RRC	sinDobles	Aa4	39	vae	1	-	0	kua oho te vae	-
+RRC	sinDobles	Aa4	46	rima	0	rima	1	ma to rima	Ar4-040
+RRC	sinDobles	Aa5	19	vae	0	-	0	kua ihi te vae	-
+RRC	sinDobles	Aa5	28	vae	0	-	0	e te tagata vae ihi	-
+RRC	sinDobles	Aa5	32	vae	0	-	0	ki te henua vae rorua	-
+RRC	sinDobles	Aa5	34	vae	0	-	0	ki to vae rua	-
+RRC	sinDobles	Aa5	65	rima	0	rima	1	kua hiri te rima o agaagata	Ar5-056
+RRC	sinDobles	Aa5	78	vae	0	-	0	kua here i te vae	-
+RRC	sinDobles	Aa6	48	rima	0	rima	1	kua hoko te rima	Ar6-048
+RRC	sinDobles	Aa7	7	rima	0	-	0	kua mau ia i te nuku i te rima	-
+RRC	sinDobles	Aa7	20	vae	0	-	0	ma te tagata vae ihi	-
+RRC	sinDobles	Aa7	69	vae	1	vae	1	kua oho te vae o te tagata	Ar7-057
+RRC	sinDobles	Aa7	95	rima	0	-	0	to heu kua iri te rima	-
+RRC	sinDobles	Aa7	97	rima	1	rima	1	kua oho te rima	Ar7-079
+RRC	sinDobles	Aa8	10	rima	1	-	0	ko te tagata rima oho ki te henua	-
+RRC	sinDobles	Aa8	102	vae	1	vae	1	ko te vae kua oho	Ar8-083
+RRC	sinDobles	Ab1	31	rima	1	rima	1	rima oho	Av1-030
+RRC	sinDobles	Ab2	4	vae	0	-	0	ki te tagata vae e ihi ki te hetuu	-
+RRC	sinDobles	Ab2	14	vae	0	-	0	te tagata vae rua mmoho	-
+RRC	sinDobles	Ab2	19	rima	0	vae	0	e na rima matua neanea	Av2-020
+RRC	sinDobles	Ab2	24	rima	0	vae	0	na rima tuhi henua	Av2-023
+RRC	sinDobles	Ab2	27	rima	0	vae	0	na rima na roaroa tahaga	Av2-025
+RRC	sinDobles	Ab3	39	vae	0	-	0	e tagata vae kore	-
+RRC	sinDobles	Ab3	56	rima	0	rima	1	ko te rima ui ki te taoraa	Av3-044
+RRC	sinDobles	Ab3	93	vae	0	-	0	ma te vae rei	-
+RRC	sinDobles	Ab3	104	vae	0	rima	0	ka rei i te vae	Av3-080
+RRC	sinDobles	Ab4	43	rima	0	rima	1	ma te rima	Av4-036
+RRC	sinDobles	Ab4	46	rima	0	rima	1	ko te tagata rima roturotu	Av4-038
+RRC	sinDobles	Ab4	70	vae	0	-	0	i te vae	-
+RRC	sinDobles	Ab4	81	vae	0	vae	1	e vae etahi a te tagata	Av4-069
+RRC	sinDobles	Ab5	23	vae	0	vae	1	ko te nuku vae	Av5-019
+RRC	sinDobles	Ab5	25	vae	0	vae	1	o te vae	Av5-020
+RRC	sinDobles	Ab5	26	vae	1	-	0	ko te vae oho	-
+RRC	sinDobles	Ab5	81	rima	0	-	0	ma te rima	-
+RRC	sinDobles	Ab5	93	rima	0	rima	1	ko te rima	Av5-074
+RRC	sinDobles	Ab6	6	rima	0	?	0	ma te rima	Av6-006|-
+RRC	sinDobles	Ab6	8	vae	0	?	0	ko te tagata vae kore	-|Av6-006
+RRC	sinDobles	Ab6	46	rima	0	rima	1	i tona rima	Av6-035
+RRC	sinDobles	Ab6	48	rima	0	rima	1	i tona rima	Av6-039
+RRC	sinDobles	Ab6	68	rima	0	-	0	mau i te rima	-
+RRC	sinDobles	Ab7	7	vae	0	-	0	ko te tagata vae kore	-
+RRC	sinDobles	Ab7	63	rima	1	-	0	kua oho te rima	-
+RRC	sinDobles	Ab7	72	vae	0	vae	1	ma te vae	Av7-065
+RRC	sinDobles	Ab7	94	vae	0	vae	1	ki te vae	Av7-083
+RRC	sinDobles	Ab8	30	rima	0	-	0	ki tona rima	-
+RRC	sinDobles	Ab8	73	rima	0	-	0	toga rima	-
+RRC	sinDobles	Ca1	4	rima	0	-	0	te rima te hau tea	-
+RRC	sinDobles	Ca2	12	rima	0	rima	1	kua hua te rima	Cr2-014
+RRC	sinDobles	Ca3	21	rima	0	-	0	tagata rima iri	-
+RRC	sinDobles	Ca3	25	rima	0	-	0	tagata tuu rima ki ruga	-
+RRC	sinDobles	Ca5	24	rima	0	-	0	tuu te rima i ruga	-
+RRC	sinDobles	Ca5	29	rima	0	-	0	haro rima i ruga	-
+RRC	sinDobles	Ca6	2	rima	0	rima	1	i te henua i te rima	Cr6-003
+RRC	sinDobles	Ca6	5	rima	0	rima	1	te henua ma te rima	Cr6-007
+RRC	sinDobles	Ca6	7	rima	0	rima	1	te henua te rima	Cr6-011
+RRC	sinDobles	Ca6	14	rima	0	-	0	i te henua ma te rima	-
+RRC	sinDobles	Ca6	15	rima	1	rima	1	tagata oho rima	Cr6-018
+RRC	sinDobles	Ca6	19	rima	0	-	0	kua ka te ahi i te rima aueue	-
+RRC	sinDobles	Ca7	1	vae	0	-	0	kua rei te vae	-
+RRC	sinDobles	Ca7	7	rima	0	-	0	e rima rave i te ika	-
+RRC	sinDobles	Ca7	27	rima	0	-	0	te ahi i te rima aueue	-
+RRC	sinDobles	Ca8	5	rima	0	-	0	ko te ahi kua ka i te rima aueue	-
+RRC	sinDobles	Ca8	14	rima	0	-	0	te ahi ka i te rima kaueue	-
+RRC	sinDobles	Ca8	22	rima	0	-	0	te ahi ki te rima aueue	-
+RRC	sinDobles	Ca9	6	rima	0	-	0	e rima no ona	-
+RRC	sinDobles	Ca9	15	rima	0	rima	1	e rima ki te henua	Cr9-016
+RRC	sinDobles	Ca10	5	rima	1	-	0	kua oho te rima kua kai	-
+RRC	sinDobles	Ca10	18	rima	0	-	0	rima heu ki te vai	-
+RRC	sinDobles	Ca11	11	rima	0	-	0	hakahagana hia to rima	-
+RRC	sinDobles	Ca12	3	rima	0	-	0	rima o kava	-
+RRC	sinDobles	Ca12	9	vae	1	vae	1	oho te vae	Cr12-009
+RRC	sinDobles	Ca12	14	vae	1	vae	1	oho te vae	Cr12-013
+RRC	sinDobles	Ca12	17	vae	1	vae	1	oho te vae	Cr12-016
+RRC	sinDobles	Ca12	19	vae	1	vae	1	oho te vae	Cr12-018
+RRC	sinDobles	Ca12	26	vae	0	vae	1	te vae paupau	Cr12-024
+RRC	sinDobles	Ca12	28	rima	1	rima	1	oho te rima o te niu	Cr12-025
+RRC	sinDobles	Ca13	20	vae	1	vae	1	oho te vae	Cr13-017
+RRC	sinDobles	Ca14	29	rima	0	rima	1	te rima	Cr14-031
+RRC	sinDobles	Cb1	20	rima	0	rima	1	e ka hua ra tona rima	Cv1-020
+RRC	sinDobles	Cb1	21	rima	0	-	0	koia kua iri i ruga o te rima	-
+RRC	sinDobles	Cb1	27	rima	0	-	0	ko te rima	-
+RRC	sinDobles	Cb3	1	vae	0	-	0	e vae ra	-
+RRC	sinDobles	Cb3	8	rima	0	-	0	te rima	-
+RRC	sinDobles	Cb5	22	rima	0	rima	1	erua rima noho i te harepure	Cv5-021
+RRC	sinDobles	Cb5	23	rima	0	vae	0	rima ma te hua	Cv5-022
+RRC	sinDobles	Cb7	27	rima	1	rima	1	tagata rima oho ki te kihikihi	Cv7-025
+RRC	sinDobles	Cb9	16	vae	1	vae	1	oho te vae	Cv9-015
+RRC	sinDobles	Cb9	18	vae	1	vae	1	oho te vae	Cv9-017
+RRC	sinDobles	Cb9	20	vae	1	vae	1	oho te vae	Cv9-019
+RRC	sinDobles	Cb10	11	rima	1	rima	1	ko te rima kua oho	Cv10-009
+RRC	sinDobles	Cb10	25	rima	0	-	0	te kihikihi i te rima o te tagata	-
+RRC	sinDobles	Cb12	6	vae	1	vae	1	oho te vae	Cv12-006
+RRC	sinDobles	Cb12	27	rima	0	-	0	kua noho te tagata rima etahi	-
+RRC	sinDobles	Cb13	27	vae	1	vae	1	oho te vae	Cv13-027
+RRC	sinDobles	Cb14	10	rima	0	vae	0	kua haro te rima	Cv14-007
+RRC	sinDobles	Br2	16	rima	1	rima	1	ko te rima kua oho	Ba2-014
+RRC	sinDobles	Br2	38	rima	1	rima	1	kua oho te rima	Ba2-035
+RRC	sinDobles	Br3	20	rima	0	?	0	o te rima	Ba3-021|Ba3-017
+RRC	sinDobles	Br4	3	rima	0	rima	1	o to rima	Ba4-002
+RRC	sinDobles	Br5	20	rima	0	rima	1	e tagata rima e tahi kua noho oia ki te henua	Ba5-024
+RRC	sinDobles	Br5	29	rima	0	rima	1	ko te rima kua noho	Ba5-038
+RRC	sinDobles	Br5	31	rima	1	vae	0	kua oho te rima ki te hare pure	Ba5-043
+RRC	sinDobles	Br6	39	rima	0	-	0	i te rima	-
+RRC	sinDobles	Br7	34	vae	0	-	0	ko to vae kua rei	-
+RRC	sinDobles	Br8	24	vae	1	vae	1	kua oho to vae	Ba8-023
+RRC	sinDobles	Br8	39	rima	1	rima	1	eko te tagata rima oho	Ba8-037
+RRC	sinDobles	Bv1	16	rima	0	-	0	mai tae rere te manu ki te mea maa i te rima	-
+RRC	sinDobles	Bv1	30	vae	1	vae	1	vae oho	Bb1-027
+RRC	sinDobles	Bv2	27	rima	0	rima	1	ka rotu i te rima	Bb2-021
+RRC	sinDobles	Bv2	29	rima	1	-	0	e tagata rima oho	-
+RRC	sinDobles	Bv2	31	vae	1	-	0	ka oho mai te vae	-
+RRC	sinDobles	Bv2	36	vae	1	vae	1	oho mai te vae	Bb2-031
+RRC	sinDobles	Bv4	19	vae	1	vae	1	ki to vae oho	Bb4-014
+RRC	sinDobles	Bv4	25	vae	1	rima	0	vae oho	Bb4-020
+RRC	sinDobles	Bv5	11	rima	1	rima	1	mai tae oho te rima	Bb5-009
+RRC	sinDobles	Bv5	13	rima	1	rima	1	ko te rima e oho ki to kava	Bb5-010
+RRC	sinDobles	Bv5	35	rima	1	rima	1	e kua oho te rima	Bb5-029
+RRC	sinDobles	Bv7	7	rima	1	rima	1	mai tae oho atu ki te rima	Bb7-007
+RRC	sinDobles	Bv8	35	rima	1	rima	1	kua oho te rima ki te henua	Bb8-023
+RRC	sinDobles	Bv8	49	rima	0	-	0	ko te rima kua hakamata ia ki te kupega	-
+RRC	sinDobles	Bv8	53	vae	0	vae	1	o te vae	Bb8-036
+RRC	sinDobles	Bv9	2	vae	0	vae	1	ki to vae	Bb9-002
+RRC	sinDobles	Bv9	7	rima	1	rima	1	ku oho mai ki to rima	Bb9-007
+RRC	sinDobles	Bv9	32	rima	0	-	0	ma to rima	-
+RRC	sinDobles	Bv9	60	rima	0	-	0	ko te tagata itiiti mau rima ra	-
+RRC	sinDobles	Bv10	40	rima	0	rima	1	ka tuu i to rima	Bb10-037
+RRC	sinDobles	Bv11	26	rima	0	rima	1	ki te rima	Bb11-023
+RRC	sinDobles	Bv12	11	rima	0	-	0	e tagata rima piri ki te puoko	-
+RRC	sinDobles	Bv12	17	rima	1	rima	1	mai tae oho te rima	Bb12-013
+RRC	sinDobles	Bv12	25	rima	0	rima	1	e rima	Bb12-019
+RRC	sinDobles	Bv12	28	rima	1	rima	1	e rima oho	Bb12-021
+RRC	sinDobles	Bv12	36	vae	1	vae	1	e tagata vae oho	Bb12-027
+RRC	sinDobles	Bv12	37	rima	0	rima	1	ki te rima	Bb12-028
+RRC	sinDobles	Bv12	56	rima	0	rima	1	ki te rima	Bb12-041
+RRC	sinDobles	Er3	20	vae	0	vae	1	ko te vae	Er3-015
+RRC	sinDobles	Er4	27	rima	0	rima	1	te rima	Er4-021
+RRC	sinDobles	Er5	29	rima	1	-	0	tagata rima oho	-
+RRC	sinDobles	Er7	9	rima	0	rima	1	te rima	Er7-008
+RRC	sinDobles	Er7	13	rima	0	rima	1	te rima	Er7-011
+RRC	sinDobles	Er7	17	rima	0	rima	1	te rima	Er7-014
+RRC	sinDobles	Er8	5	rima	0	-	0	rima	-
+RRC	sinDobles	Er8	6	rima	0	rima	1	ko te rima	Er8-005
+RRC	sinDobles	Er8	17	rima	0	rima	1	te rima	Er8-012
+RRC	sinDobles	Er9	3	vae	1	vae	1	oho te vae	Er9-001
+RRC	sinDobles	Er9	5	vae	1	vae	1	kua oho te vae	Er9-003
+RRC	sinDobles	Ev1	2	rima	0	-	0	i te rima	-
+RRC	sinDobles	Ev1	5	rima	0	-	0	te rima	-
+RRC	sinDobles	Ev1	14	rima	0	rima	1	te rima	Ev1-025
+RRC	sinDobles	Ev1	30	rima	0	rima	1	e rima o te ariki	Ev1-011
+RRC	sinDobles	Ev2	3	rima	0	rima	1	manu ragi rima	Ev2-027
+RRC	sinDobles	Ev2	23	rima	0	-	0	te rima	-
+RRC	sinDobles	Ev3	34	rima	0	rima	1	te rima	Ev3-015
+RRC	sinDobles	Ev3	36	rima	0	rima	1	rima	Ev3-013
+RRC	sinDobles	Ev3	38	rima	0	-	0	rima hakarava hia	-
+RRC	sinDobles	Ev3	40	vae	0	-	0	tarai hia te vae o te vaka	-
+RRC	sinDobles	Ev3	41	rima	0	-	0	e tagata aro ki te rima	-
+RRC	sinDobles	Ev4	47	rima	0	-	0	e rima	-
+RRC	sinDobles	Ev5	26	rima	0	rima	1	te rima kua tu	Ev5-016
+RRC	sinDobles	Ev5	30	rima	0	-	0	te rima kua haga i te henua kaoa o te heke	-
+RRC	sinDobles	Ev6	2	rima	0	rima	1	kua vere te rima	Ev6-038
+RRC	sinDobles	Ev6	3	rima	0	rima	1	rima	Ev6-037
+RRC	sinDobles	Ev6	15	rima	0	-	0	rima ma te maitaki	-
+RRC	sinDobles	Ev6	26	rima	0	rima	1	ka hakatu ma te rima	Ev6-016
+RRC	sinDobles	Ev6	38	rima	0	-	0	te rima haga rave hia	-
+RRC	sinDobles	Ev8	8	rima	0	-	0	ihe rima	-
+RRC	sinDobles	Ev8	9	rima	0	-	0	tagata iri rima ki te puoko	-
+RRC	sinDobles	Ev8	22	rima	0	-	0	te rima to kava	-
+RRC	sinDobles	Ev8	26	rima	0	rima	1	te rima hakatu ua	Ev8-018
+RRC	sinDobles	Ev8	38	rima	0	rima	1	ku rave te rima	Ev8-005
+RRC	sinDobles	Ev8	41	rima	0	rima	1	te rima tu ua	Ev8-002
