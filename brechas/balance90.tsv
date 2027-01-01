@@ -1,0 +1,16 @@
+c	alcance	n	con	sin	contrastes	conMismoInicio
+RRC	todos	379	12	367	3	1
+RRC	baston	308	12	296	3	1
+RRC	fueraI	71	0	71	0	0
+RRCn	todos	379	12	367	3	1
+RRCn	baston	308	12	296	3	1
+RRCn	fueraI	71	0	71	0	0
+T	todos	399	14	385	3	1
+T	baston	364	14	350	3	1
+T	fueraI	35	0	35	0	0
+D1	todos	400	14	386	3	1
+D1	baston	365	14	351	3	1
+D1	fueraI	35	0	35	0	0
+D2	todos	397	15	382	3	1
+D2	baston	348	14	334	3	1
+D2	fueraI	49	1	48	0	0
