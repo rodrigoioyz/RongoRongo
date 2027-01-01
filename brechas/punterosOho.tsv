@@ -1,0 +1,88 @@
+c	x	id	W	label	texto	ref
+T	300	Aa3	33	1	oho rei	Aa3#30|Aa3#31
+T	300	Aa3	34	1	ka oho	Aa3#30|Aa3#31
+T	300	Aa3	36	1	koia ka oho	Aa3#31
+T	300	Aa6	59	1	mai tae pu ia mai tae oho	Aa6#56
+T	300	Ab1	14	1	ko te rei oho ia mai	Ab1#12
+T	300	Ab2	10	1	te ura oho	Ab2#9
+T	300	Br6	47	1	eko te tagata kua oho	Br6#39
+T	300	Br6	52	1	ko te tagata kua oho	Br6#43
+T	300	Bv4	13	1	kua oho mai i te maro	Bv4#11
+T	300	Bv5	21	1	kua oho ia	Bv5#17
+T	300	Bv5	25	1	koia ra kua oho ki tona mea hakavari oona	Bv5#21
+T	300	Bv5	28	1	mai tae e oho ki te vaha toga	Bv5#21|Bv5#24
+T	300	Bv5	30	1	mai tae oho te tagata	Bv5#24
+T	300	Er1	10	1	kua oho ki te marama	Er1#10
+T	300	Er1	21	1	kua oho ki toona o te marama	Er1#20
+T	300	Er1	23	1	ka oho koe	Er1#20|Er1#21|Er1#22
+T	300	Er1	34	1	kua oho i mua kia ia	Er1#31
+T	300	Er2	10	1	kua oho ki te marama	Er2#9|Er2#11
+T	300	Er2	11	1	e tagata oho era	Er2#9|Er2#11
+T	300	Er2	27	1	e tagata oho era	Er2#23|Er2#25
+T	300	Er2	29	1	kua oho koe	Er2#25
+T	300	Er2	44	1	oho ki to vai	Er2#39
+T	300	Er3	13	1	kua oho	Er3#13
+T	300	Er4	5	1	kua oho	Er4#3|Er4#4
+T	300	Er6	9	1	oho	Er6#8
+D1	300	Aa3	33	1	oho rei	Aa3#30|Aa3#31
+D1	300	Aa3	34	1	ka oho	Aa3#30|Aa3#31
+D1	300	Aa3	36	1	koia ka oho	Aa3#31
+D1	300	Aa6	59	1	mai tae pu ia mai tae oho	Aa6#56
+D1	300	Ab1	14	1	ko te rei oho ia mai	Ab1#12
+D1	300	Ab2	10	1	te ura oho	Ab2#9
+D1	300	Br6	47	1	eko te tagata kua oho	Br6#39
+D1	300	Br6	52	1	ko te tagata kua oho	Br6#43
+D1	300	Bv4	13	1	kua oho mai i te maro	Bv4#11
+D1	300	Bv5	21	1	kua oho ia	Bv5#17
+D1	300	Bv5	25	1	koia ra kua oho ki tona mea hakavari oona	Bv5#21
+D1	300	Bv5	28	1	mai tae e oho ki te vaha toga	Bv5#21|Bv5#24
+D1	300	Bv5	30	1	mai tae oho te tagata	Bv5#24
+D1	300	Er1	10	1	kua oho ki te marama	Er1#10
+D1	300	Er1	21	1	kua oho ki toona o te marama	Er1#20
+D1	300	Er1	23	1	ka oho koe	Er1#20|Er1#21|Er1#22
+D1	300	Er1	34	1	kua oho i mua kia ia	Er1#31
+D1	300	Er2	10	1	kua oho ki te marama	Er2#9|Er2#11
+D1	300	Er2	11	1	e tagata oho era	Er2#9|Er2#11
+D1	300	Er2	27	1	e tagata oho era	Er2#23|Er2#25
+D1	300	Er2	29	1	kua oho koe	Er2#25
+D1	300	Er2	44	1	oho ki to vai	Er2#39
+D1	300	Er3	13	1	kua oho	Er3#13
+D1	300	Er4	5	1	kua oho	Er4#3|Er4#4
+D1	300	Er6	9	1	oho	Er6#6|Er6#8
+D2	326	Ab4	88	1	tagata oho	Ab4#74
+D2	326	Ab6	9	1	kua oho ia	Ab6#9
+D2	326	Ca12	11	1	kua oho ra	Ca12#11
+D2	326	Bv6	43	1	kua oho te tagata	Bb6#37|Bb6#38
+D2	326	Bv6	44	1	kua oho ki mua kia ia	Bb6#37|Bb6#38
+D2	326	Bv6	45	1	kai tae e oho	Bb6#37|Bb6#38
+D2	326	Bv11	33	1	kua oho ia i te henua	Bb11#26|Bb11#27
+D2	326	Ev3	45	1	oho mai kia ia	Eb3#5
+RRC	226	Aa3	39	1	e rei oho	Ar3-037
+RRC	226	Aa3	42	1	kua oho ia tona hanau	Ar3-041
+RRC	226	Aa3	73	1	kua oho te harehare matagi	Ar3-066
+RRC	226	Aa4	24	1	te ahine oho	Ar4-023
+RRC	226	Aa5	60	1	kua moe kua oho	Ar5-052
+RRC	226	Aa6	12	1	kua rere kua oho mai	Ar6-014
+RRC	226	Aa6	59	1	mai tae pu ia mai tae oho	Ar6-059
+RRC	226	Ab4	88	1	tagata oho	Av4-074
+RRC	226	Ab6	9	1	kua oho ia	Av6-009
+RRC	226	Ca2	4	1	tagata oho ki tona huaga	Cr2-002|Cr2-004
+RRC	226	Ca2	5	1	kua oho	Cr2-004|Cr2-007
+RRC	226	Ca2	8	1	tagata oho	Cr2-007
+RRC	226	Ca2	13	1	tagata oho	Cr2-015
+RRC	226	Ca12	11	1	kua oho ra	Cr12-011
+RRC	226	Ca13	5	1	koia ra kua oho	Cr13-004|Cr13-005|Cr13-006
+RRC	226	Br1	19	1	kua oho ia ki te henua	Ba1-021
+RRC	226	Br1	21	1	ka oho koe	Ba1-021
+RRC	226	Br7	17	1	e tagata oho era	Ba7-014
+RRC	226	Bv6	43	1	kua oho te tagata	Bb6-037|Bb6-038
+RRC	226	Bv6	44	1	kua oho ki mua kia ia	Bb6-037|Bb6-038
+RRC	226	Bv6	45	1	kai tae e oho	Bb6-037|Bb6-038
+RRC	226	Bv7	39	1	kua oho kua moe	Bb7-029
+RRC	226	Bv10	24	1	koia kua oho	Bb10-021
+RRC	226	Bv11	18	1	e tagata oho era	Bb11-016
+RRC	226	Bv11	20	1	ka oho te rei	Bb11-016
+RRC	226	Bv11	33	1	kua oho ia i te henua	Bb11-026|Bb11-027
+RRC	226	Er5	1	1	tagata oho	Er5-001
+RRC	226	Ev3	45	1	oho mai kia ia	Ev3-005
+RRC	226	Ev8	10	1	kua oho mai	Ev8-036
