@@ -1,0 +1,70 @@
+n	ref	raw	conf	muestra	unico	simple	u	v	acuerdo	clase	cod	visual	catalogo
+1	Av8-062	25.256	4	A	1	0	D	D	1	D	D	iri	iri
+2	Ar5-070	200.25.256.25.256	5	A	0	0	D	D	1	X	X	-	-
+3	Bb11-042	256.32	4	B	1	0	D	D	1	D	D	iri	iri
+4	Av1-037	4.256.4	4	A	1	0	X	X	1	X	D	-	iri
+5	Ba10-026	256	4	B	1	1	D	D	1	D	D	iri	iri
+6	Ya3-004	256.62	1	control	1	1	P	P	1	P	P	hoi hatu / hoi haatu	hoi hatu / hoi haatu
+7	Ar2-027	256	3	A	1	1	D	D	1	D	D	iri	iri
+8	Ev7-029	256	-	E	1	1	D	D	1	D	D	iri	iri
+9	Pv8-035	256.62	5	control	1	1	P	P	1	P	P	hoi hatu / hoi haatu	hoi hatu / hoi haatu
+10	Pr7-007	256.63	5	control	1	1	C	C	1	C	C	toki	toki
+11	Ar6-052	256	-	A	1	1	D	D	1	D	D	iri	iri
+12	Av8-057	450.256	4	A	1	0	D	D	1	D	D	iri	iri
+13	Av4-059	3u.256.10	4	A	1	0	X	P	0	X	D	-	iri
+14	Ar3-049	256	-	A	1	1	D	D	1	D	D	iri	iri
+15	Av4-030	22f.256.63	4	A	1	0	C	C	1	C	C	toki	toki
+16	Ba10-005	256	4	B	1	1	D	D	1	D	D	iri	iri
+17	Bb10-035	256.4.6	4	B	1	0	X	X	1	X	D	-	iri
+18	Ar7-046	10.256.711	1	A	1	0	D	D	1	D	D	iri	iri
+19	Oa8-050	256.62	1	control	1	1	X	D	0	X	P	-	hoi hatu / hoi haatu
+20	Av3-011	256.3	4	A	1	0	D	D	1	D	D	iri	iri
+21	Ar5-062	256.10	4	A	1	0	X	P	0	X	D	-	iri
+22	Ev2-002	256	4	E	1	1	D	D	1	D	D	iri	iri
+23	Ar5-063	256.50	2	A	1	0	D	D	1	D	D	iri	iri
+24	Ar8-078	256.28	4	A	1	0	X	X	1	X	D	-	iri
+25	Av8-005	8.256.8	5	A	1	0	X	X	1	X	D	-	iri
+26	Da6-014	256.63	3	control	1	1	X	X	1	X	C	-	toki
+27	Ar8-042	10.256.63	2	A	1	0	C	C	1	C	C	toki	toki
+28	Av3-009	256.3	3	A	1	0	D	D	1	D	D	iri	iri
+29	Av4-034	22f.256.63	4	A	1	0	C	C	1	C	C	toki	toki
+30	Av8-007	8.256.8	5	A	1	0	X	X	1	X	D	-	iri
+31	Av2-045	22f.256.63	4	A	1	0	C	C	1	C	C	toki	toki
+32	Ar4-036	1.79.256	4	A	1	0	D	D	1	D	D	iri	iri
+33	Ar4-047	256	4	A	1	1	D	D	1	D	D	iri	iri
+34	Ba8-021	10.256	1	B	1	0	D	P	0	X	D	-	iri
+35	Bb8-041	256.39	2	B	1	0	X	X	1	X	D	-	iri
+36	Ar5-077	256.48.62	4	A	1	0	X	X	1	X	P	-	hoi hatu / hoi haatu
+37	Ev6-008	256.spike	1	E	1	0	D	D	1	D	D	iri	iri
+38	Ar4-008	256.79	3	A	1	0	D	D	1	D	D	iri	iri
+39	Av8-002	256.670.9.f	1	A	1	0	X	X	1	X	D	-	iri
+40	Ar4-055	256	-	A	1	1	D	D	1	D	D	iri	iri
+41	Ar4-061	256	-	A	1	1	D	D	1	D	D	iri	iri
+42	Ev3-028	256.22f	2	E	1	0	X	X	1	X	D	-	iri
+43	Av3-065	256	-	A	1	1	D	D	1	D	D	iri	iri
+44	Ba6-043	256	3	B	1	1	D	D	1	D	D	iri	iri
+45	Ev8-033	79.256	3	E	1	0	D	D	1	D	D	iri	iri
+46	Hv6-056	256.62	5	control	1	1	X	P	0	X	P	-	hoi hatu / hoi haatu
+47	Ar4-009	256	-	A	1	1	D	D	1	D	D	iri	iri
+48	Ev6-020	256.10.79	2	E	1	0	X	X	1	X	D	-	iri
+49	Ar7-057	256.60.711	4	A	1	0	X	X	1	X	D	-	iri
+50	Av8-014	600.w.w2.62.256.381	1	A	1	0	P	P	1	P	P	hoi hatu / hoi haatu	hoi hatu / hoi haatu
+51	Ar8-047	256.381	1	A	1	0	D	C	0	X	D	-	iri
+52	Ar7-022	381.256.3.f	1	A	1	0	D	D	1	D	D	iri	iri
+53	Bb1-017	22.256	4	B	1	0	D	D	1	D	D	iri	iri
+54	Ar4-028	256.2b.6	4	A	1	0	D	D	1	D	D	iri	iri
+55	Ev1-036	256	2	E	1	1	D	D	1	D	D	iri	iri
+56	Av2-047	22f.256.63	4	A	1	0	C	C	1	C	C	toki	toki
+57	Ar7-067	381.256	1	A	1	0	D	D	1	D	D	iri	iri
+58	Ar2-075	22f.256.63	4	A	1	0	C	C	1	C	C	toki	toki
+59	Bb12-012	256.27	4	B	1	0	X	X	1	X	D	-	iri
+60	Bb4-037	256.79	4	B	1	0	D	D	1	D	D	iri	iri
+61	Av8-049	256	-	A	1	1	D	D	1	D	D	iri	iri
+62	Ar8-022	256.1	4	A	1	0	X	X	1	X	D	-	iri
+63	Av4-060	256	-	A	1	1	D	P	0	X	D	-	iri
+64	Er8-018	256.10	3	E	1	0	X	X	1	X	D	-	iri
+65	Ba10-006	256.62	4	B	1	1	P	P	1	P	P	hoi hatu / hoi haatu	hoi hatu / hoi haatu
+66	Ar7-032	10.256	2	A	1	0	D	D	1	D	D	iri	iri
+67	Ar7-016	381.256.711	1	A	1	0	D	D	1	D	D	iri	iri
+68	Ev2-022	256.6	1	E	1	1	D	C	0	X	D	-	iri
+69	Ar8-019	10.256.10	3	A	1	0	X	P	0	X	D	-	iri
