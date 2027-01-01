@@ -1,0 +1,11 @@
+c	restriccion	largos	con600	mascaraParcial	cero	unFlanco	dosFlancos	ambosExternos
+RRC	distintas	89	3	6	1	1	1	0
+RRC	libre	142	3	7	3	1	1	0
+RRCn	distintas	94	3	5	1	1	1	0
+RRCn	libre	149	3	7	3	1	1	0
+T	distintas	69	2	0	1	1	1	0
+T	libre	130	2	0	2	1	1	0
+D1	distintas	69	2	0	1	1	1	0
+D1	libre	130	2	0	2	1	1	0
+D2	distintas	79	3	0	1	1	0	0
+D2	libre	139	3	0	2	1	0	0
