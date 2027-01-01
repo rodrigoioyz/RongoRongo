@@ -1,0 +1,64 @@
+id	ref	n	raw	unico	simple	clase	cod	anclas	antes	despues	q	lineal	lineaP	lineaC	lineaD	localP	localC	localD	voz
+Aa2	Ar2-027	7	256	1	1	D	D	1	inicio@0	Ar2-031@32	27.871	28	-	79	-	-	-	-	27=koia / 28=ka rogo ia
+Aa2	Ar2-075	58	22f.256.63	1	0	C	C	2	Ar2-072@74	Ar2-080@84	77.75	78	-	79	-	-	-	-	77=kua tuu te rima / 78=i te tapamea
+Aa3	Ar3-049	14	256	1	1	D	D	2	Ar3-042@48	Ar3-053@61	56.2727	52	-	31	43	-	-	-	56=a ika oho / 57=ki te tagata
+Aa4	Ar4-008	38	256.79	1	0	D	D	1	inicio@0	Ar4-013@14	8.6154	9	-	-	-	-	-	-	8=oona / 9=kua taha kua moe
+Aa4	Ar4-009	47	256	1	1	D	D	1	inicio@0	Ar4-013@14	9.6923	10	-	-	-	-	-	-	9=kua taha kua moe / 10=ki te tagata
+Aa4	Ar4-028	54	256.2b.6	1	0	D	D	2	Ar4-018@19	Ar4-034@38	30.875	32	-	-	-	-	-	-	30=ko te tagata mata e tahi / 31=kua moe ki te magoa
+Aa4	Ar4-036	32	1.79.256	1	0	D	D	2	Ar4-034@38	Ar4-038@43	40.5	41	-	-	-	-	-	-	40=ku totohu / 41=i tona henua
+Aa4	Ar4-047	33	256	1	1	D	D	2	Ar4-046@53	Ar4-054@61	54	53	-	-	-	-	-	-	53=te hau tea / 54=to tino to tino / 55=ka hanau
+Aa4	Ar4-055	40	256	1	1	D	D	2	Ar4-054@61	Ar4-070@82	62.3125	62	-	-	-	-	-	-	62=ko te tagata / 63=kua rere ki te manu
+Aa4	Ar4-061	41	256	1	1	D	D	2	Ar4-054@61	Ar4-070@82	70.1875	69	-	-	-	-	-	-	70=e hanau / 71=ki to ihe
+Aa5	Ar5-062	21	256.10	1	0	X	D	2	Ar5-036@38	Ar5-075@82	67.3333	69	-	-	-	-	-	-	67=ma to ihe / 68=i te ahi
+Aa5	Ar5-063	23	256.50	1	0	D	D	2	Ar5-036@38	Ar5-075@82	68.4615	71	-	-	-	-	-	-	68=i te ahi / 69=ko to ahi
+Aa5	Ar5-070	2	200.25.256.25.256	0	0	X	X	2	Ar5-036@38	Ar5-075@82	76.359	78	-	-	-	-	-	-	76=kua here ia kua oho / 77=ki to hakarava
+Aa5	Ar5-077	36	256.48.62	1	0	X	P	2	Ar5-075@82	Ar5-082@91	84.5714	86	-	-	-	-	-	-	84=a ia hanau mai / 85=o mauga tuu tara
+Aa6	Ar6-052	11	256	1	1	D	D	2	Ar6-023@27	Ar6-062@63	53.7692	53	-	18 54 62	-	-	54	-	53=i te toga / 54=rere te toki
+Aa7	Ar7-016	67	381.256.711	1	0	D	D	1	inicio@0	Ar7-061@74	19.4098	20	-	-	95	-	-	-	19=ki te ragi / 20=ma te tagata vae ihi
+Aa7	Ar7-022	52	381.256.3.f	1	0	D	D	1	inicio@0	Ar7-061@74	26.6885	27	-	-	95	-	-	-	26=ko te marama / 27=ka noho i te ragi
+Aa7	Ar7-032	66	10.256	1	0	D	D	1	inicio@0	Ar7-061@74	38.8197	40	-	-	95	-	-	-	38=i to ragi / 39=ko te ika vaha ihi
+Aa7	Ar7-046	18	10.256.711	1	0	D	D	1	inicio@0	Ar7-061@74	55.8033	57	-	-	95	-	-	-	55=ka piri te ragi ura te ragi kaa / 56=ku hanau ki tona ika
+Aa7	Ar7-057	49	256.60.711	1	0	X	D	1	inicio@0	Ar7-061@74	69.1475	71	-	-	95	-	-	-	69=kua oho te vae o te tagata / 70=tui ika
+Aa7	Ar7-067	57	381.256	1	0	D	D	2	Ar7-061@74	Ar7-076@93	81.6	83	-	-	95	-	-	-	81=kua hanau ia / 82=ki toona herehua
+Aa8	Ar8-019	69	10.256.10	1	0	X	D	2	Ar8-018@20	Ar8-033@39	21.2667	23	-	45	-	-	-	-	21=ira kaini / 22=ira manava te kaini
+Aa8	Ar8-022	62	256.1	1	0	X	D	2	Ar8-018@20	Ar8-033@39	25.0667	27	-	45	-	-	-	-	25=ira kau tehito / 26=ira te henua
+Aa8	Ar8-042	27	10.256.63	1	0	C	C	2	Ar8-033@39	Ar8-043@52	50.7	51	-	45	-	-	-	-	50=kua hanau ia ki te ariki / 51=ki tona tamaiti
+Aa8	Ar8-047	51	256.381	1	0	X	D	2	Ar8-043@52	Ar8-052@63	56.8889	57	-	45	-	-	-	-	56=ma te aa / 57=ki te henua kua maga ia ki te henua
+Aa8	Ar8-078	24	256.28	1	0	X	D	2	Ar8-077@94	Ar8-081@100	95.5	94	-	45	-	-	-	-	95=e nuku mata / 96=mai tae hanau hia
+Ab1	Av1-037	4	4.256.4	1	0	X	D	2	Av1-033@35	Av1-038@38	37.4	37	-	-	-	-	-	-	37=ki te ragi / 38=e ariki tarupu ia ki te ika mo hagai o to ariki
+Ab2	Av2-045	31	22f.256.63	1	0	C	C	2	Av2-032@34	Av2-048@51	47.8125	48	-	-	-	-	-	-	47=e uhi tapamea / 48=tae ai ihe tagata tua i te henua
+Ab2	Av2-047	56	22f.256.63	1	0	C	C	2	Av2-032@34	Av2-048@51	49.9375	50	-	-	-	-	-	-	49=e tapamea / 50=no te tagata
+Ab3	Av3-009	28	256.3	1	0	D	D	1	inicio@0	Av3-030@43	12.9	12	-	-	-	-	-	-	12=ki te maro / 13=ma te mata o te nuku nui
+Ab3	Av3-011	20	256.3	1	0	D	D	1	inicio@0	Av3-030@43	15.7667	14	-	-	-	-	-	-	15=o te manu ariga tia tu / 16=tagata noho hia
+Ab3	Av3-065	43	256	1	1	D	D	2	Av3-030@43	Av3-072@96	87.1667	84	-	-	-	-	-	-	87=kana mea / 88=te rei
+Ab4	Av4-030	15	22f.256.63	1	0	C	C	2	Av4-019@20	Av4-041@48	34	36	-	35	-	-	35	-	33=hua i te tai / 34=ma te tapa mea / 35=ko te toki
+Ab4	Av4-034	29	22f.256.63	1	0	C	C	2	Av4-019@20	Av4-041@48	39.0909	41	-	35	-	-	-	-	39=mai hiva / 40=mai marae hea tau ua i hao ai te maro
+Ab4	Av4-059	13	3u.256.10	1	0	X	D	2	Av4-057@67	Av4-062@73	69.4	71	-	35	-	-	-	-	69=ko te maro here / 70=i te vae
+Ab4	Av4-060	63	256	1	1	X	D	2	Av4-057@67	Av4-062@73	70.6	72	-	35	-	-	-	-	70=i te vae / 71=ko te tagata
+Ab8	Av8-002	39	256.670.9.f	1	0	X	D	2	Av8-001@4	Av8-021@22	4.9	2	-	-	-	-	-	-	4=ku pipiri te hetuu / 5=ko te ariki
+Ab8	Av8-005	25	8.256.8	1	0	X	D	2	Av8-001@4	Av8-021@22	7.6	6	-	-	-	-	-	-	7=ko te maitaki / 8=ko te tagata
+Ab8	Av8-007	30	8.256.8	1	0	X	D	2	Av8-001@4	Av8-021@22	9.4	8	-	-	-	-	-	-	9=ko te moa tegetege / 10=ko te manu noi mai
+Ab8	Av8-014	50	600.w.w2.62.256.381	1	0	P	P	2	Av8-001@4	Av8-021@22	15.7	16	-	-	-	-	-	-	15=niriga pea / 16=ma to hua
+Ab8	Av8-049	61	256	1	1	D	D	2	Av8-047@50	Av8-052@56	52.4	55	-	-	-	-	-	-	52=ki te ragi / 53=kua noho ia
+Ab8	Av8-057	12	450.256	1	0	D	D	2	Av8-056@60	Av8-059@63	61	64	-	-	-	-	-	-	60=ka oho mai koe ki te ika / 61=o te manu / 62=ki te ariki
+Ab8	Av8-062	1	25.256	1	0	D	D	2	Av8-059@63	Av8-063@70	68.25	69	-	-	-	-	-	-	68=kua pure ia / 69=ki tona nohoga
+Br6	Ba6-043	44	256	1	1	D	D	1	Ba6-012@16	fin@61	54.75	55	-	15 17 19 21 23 25 27 29 31 33 35 37 40 42 54	-	-	54	-	54=o to toki / 55=kua hanau ia
+Br8	Ba8-021	34	10.256	1	0	X	D	2	Ba8-014@13	Ba8-027@28	21.0769	23	-	-	-	-	-	-	21=kua rere koia / 22=e tagata rere hura era ki te huraga
+Br10	Ba10-005	16	256	1	1	D	D	2	Ba10-003@3	Ba10-010@10	5	5	-	-	-	-	-	-	4=kua puu ko te henua / 5=kua hakaora ia raua / 6=kua hora koia
+Br10	Ba10-006	65	256.62	1	1	P	P	2	Ba10-003@3	Ba10-010@10	6	7	-	-	-	-	-	-	5=kua hakaora ia raua / 6=kua hora koia / 7=kua hakatetea ko raua
+Br10	Ba10-026	5	256	1	1	D	D	1	Ba10-023@25	fin@37	28.2727	28	-	-	-	-	-	-	28=kua maa / 29=ko koe
+Bv1	Bb1-017	53	22.256	1	0	D	D	2	Bb1-001@1	Bb1-018@20	18.8824	19	-	-	-	-	-	-	18=mai tae hokohuki / 19=ia koia ra
+Bv4	Bb4-037	60	256.79	1	0	D	D	2	Bb4-028@36	Bb4-041@54	48.4615	48	-	-	-	-	-	-	48=kua hakaroa / 49=ki te tagata haga i tona ohoga
+Bv8	Bb8-041	35	256.39	1	0	X	D	1	Bb8-039@56	fin@62	59	59	-	-	-	-	-	-	58=ka hua ia / 59=mai tae atu ki te tagata / 60=hupee hia
+Bv10	Bb10-035	17	256.4.6	1	0	X	D	1	Bb10-029@31	fin@46	37.4286	37	16	-	-	-	-	-	37=e rei vage huki / 38=e tagata tuu ra i te toga
+Bv11	Bb11-042	3	256.32	1	0	D	D	1	Bb11-028@32	fin@55	50.9412	51	-	-	-	-	-	-	50=ihe haki tua pu / 51=ma to rutu
+Bv12	Bb12-012	59	256.27	1	0	X	D	1	inicio@0	Bb12-029@39	16.1379	16	-	-	-	-	-	-	16=mai tae rutu hia i te pahu / 17=mai tae oho te rima
+Er8	Er8-018	64	256.10	1	0	X	D	1	Er8-009@13	fin@48	25.1154	25	-	-	-	-	-	-	25=te hau tea / 26=tagata tu
+Ev1	Ev1-036	55	256	1	1	D	D	1	inicio@0	Ev1-027@12	4.2857	5	-	25 27	-	-	-	-	4=vanaga hia / 5=te rima
+Ev2	Ev2-022	68	256.6	1	1	X	D	1	inicio@0	Ev2-019@14	10.1818	12	-	-	-	-	-	-	10=o te henua / 11=kiore
+Ev2	Ev2-002	22	256	1	1	D	D	1	Ev2-019@14	fin@46	42.6316	43	-	-	-	-	-	-	42=te henua / 43=te huki
+Ev3	Ev3-028	42	256.22f	1	0	X	D	2	Ev3-035@6	Ev3-024@18	13.6364	16	-	-	-	-	-	-	13=te henua / 14=te kiore
+Ev6	Ev6-020	48	256.10.79	1	0	X	D	2	Ev6-024@20	Ev6-006@41	24.6667	22	14	-	-	-	-	-	24=henua / 25=hakapeka hia te tagata
+Ev6	Ev6-008	37	256.spike	1	0	D	D	2	Ev6-024@20	Ev6-006@41	38.6667	37	14	-	-	-	-	-	38=te rima haga rave hia / 39=te tagata
+Ev7	Ev7-029	8	256	1	1	D	D	2	Ev7-038@8	Ev7-027@19	17	16	-	-	-	-	-	-	16=te kihikihi / 17=tagata / 18=te vaha
+Ev8	Ev8-033	45	79.256	1	0	D	D	1	inicio@0	Ev8-024@19	10.45	11	-	-	9 17	-	-	-	10=kua oho mai / 11=hokohuki
