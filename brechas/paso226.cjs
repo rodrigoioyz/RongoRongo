@@ -2,7 +2,7 @@
 // B964. Comparar posturas dentro de una cabeza con una sola asignación por W y por G.
 const {A}=require('./cabezas226.cjs'),{D,voz}=require('./marcos226.cjs')
 const {datos}=require('./cierresIhe.cjs'),{tabla,assert}=require('./base.cjs'),{ed}=require('./tercera003.cjs'),{optimos}=require('./juntasTrama.cjs')
-const T=[],M=[],N=[],otros=new Set()
+const T=[],M=[]
 for(const c of ed)for(const {id,g,y}of datos(c)){
  const G=[]
  for(const t of g){

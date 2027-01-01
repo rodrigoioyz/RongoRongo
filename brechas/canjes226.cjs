@@ -1,13 +1,11 @@
 'use strict'
 // B967. Un único componente distinto, conservando los límites del grupo y sus vecinos.
 const {tabla,assert}=require('./base.cjs'),{S}=require('./tupu.cjs'),{D,voz}=require('./marcos226.cjs')
-const {numero}=require('./tercera003.cjs')
-const lineas=[],H=new Map(),P=[],R=[],V=[]
+const H=new Map(),P=[],R=[],V=[]
 for(const {id,g,y}of D)for(const t of g)V.push([t.ref,{id,W:t.W,ventana:y.slice(Math.max(0,t.W-3),t.W+2).map(voz).join(' / ')}])
 const map=new Map(V)
 for(const [id,a] of S.RRC){
  const g=a.filter(t=>t.k===1)
- lineas.push(g)
  for(const [j,t]of g.entries())for(const [i,u]of t.raw.split('.').entries()){
   const x=+(/^(\d+)[a-zA-Z]*$/.exec(u)?.[1]||0)
   if(!x||x===128||x>=999)continue

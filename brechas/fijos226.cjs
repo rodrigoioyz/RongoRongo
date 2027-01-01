@@ -1,7 +1,7 @@
 'use strict'
 // B959. La selección se hace por voz en B958. Un pasaje repetido no se cuenta dos veces.
-const {P,D}=require('./marcos226.cjs'),{datos,emparejar}=require('./cierresIhe.cjs')
-const {glosa}=require('./tupu.cjs'),{ed}=require('./tercera003.cjs'),{tabla,assert}=require('./base.cjs')
+const {P}=require('./marcos226.cjs'),{datos}=require('./cierresIhe.cjs')
+const {ed}=require('./tercera003.cjs'),{tabla,assert}=require('./base.cjs')
 const L=new Map(),I=[],A=[]
 for(const t of P.filter(t=>t.oho))for(const u of ['A','B']){
  const k=t[u],[id,w]=k.split('#'),W=+w,voz=t['texto'+u],fin=W+ +voz.includes(' / '),v=u==='A'?t.x:t.y

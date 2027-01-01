@@ -3,7 +3,7 @@
 const {D,voz}=require('./marcos226.cjs'),{tabla,assert}=require('./base.cjs')
 const {imagen,git}=require('./calcosMoko.cjs'),{m}=require('./basesAccion.cjs')
 const refs=["Bb4-025","Bb4-026","Bb4-027","Bb4-028","Bb4-029","Bb4-030","Bb5-028","Bb5-029","Bb5-030","Bb5-031","Bb5-032","Bb5-033","Bb11-024","Bb11-025","Bb11-026","Bb11-027","Bb11-028","Bb11-029","Bb11-030","Bb11-031","Ar6-043","Ar6-044","Ar6-045","Ar6-046","Ev8-034","Ev8-035","Ev8-036","Ev8-037","Ev8-038","Av4-064","Cr2-001","Cr2-002","Cr2-003","Cr2-004","Cr2-005","Cr2-006","Cr2-007","Cr2-008","Cr2-009","Cr2-010","Cr2-011","Cr2-012","Cr2-013","Cr2-014","Cr2-015","Cr2-016","Ba1-020","Ba1-021"]
-tabla('muestras79',refs.map(ref=>({ref,raw:m[ref].transliteration,git:git(imagen(ref))})))
+if(require.main===module)tabla('muestras79',refs.map(ref=>({ref,raw:m[ref].transliteration,git:git(imagen(ref))})))
 // L y R son W asignados a los dos bordes externos, ambos de uno. Puede agruparse un par.
 function repartir(l,L,r,R,min,max,visita,par=0){
  const w=[],G=Array.from({length:r-l-1},(_,j)=>l+1+j).filter(t=>t!==par+1||!par)
