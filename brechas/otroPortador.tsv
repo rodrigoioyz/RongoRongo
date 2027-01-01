@@ -1,0 +1,625 @@
+nivel	clave	c	r	id	ref	raw	base	x	W	voz	mau	maU	ambos	rave	amo	rima	hoi	hh
+corpus	*/1.H	T	0	Aa4	Aa4#40	001.006	1.H	6	45	ko te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Ab1	Ab1#28	001.006	1.H	6	28	e hau tui ika	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Ab5	Ab5#71	001.006	1.H	6	87	ma te inoino	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Ca6	Ca6#3	1.6	1.H	6	3	kua hau te hau o to hau tea	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Ca6	Ca6#8	1.6	1.H	6	7	te henua te rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	0	Ca6	Ca6#12	1.6	1.H	6	10	ki te vai	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Ca6	Ca6#18	1.6	1.H	6	16	ki te marama	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Cb1	Cb1#14	1.62	1.H	62	14	kua rere ga manu	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Cb12	Cb12#4	1.62	1.H	62	4	te henua ma te hua	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Bv4	Bv4#24	1.6	1.H	6	31	kua vere ki te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Bv10	Bv10#22	1.62	1.H	62	24	koia kua oho	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Ev4	Ev4#19	1.62	1.H	62	30	henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	0	Ev8	Ev8#3	1.6	1.H	6	40	te henua	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	0	Bv4	Bv4#2	6.1	H.1	6	2	ko te maro	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	0	Bv8	Bv8#22	6.1	H.1	6	31	ma te hoko	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	0	Bv9	Bv9#45	62.1	H.1	62	53	kua moe i te ragi	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	0	Ev6	Ev6#39	6.1	H.1	6	1	te henua	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	0	Ev6	Ev6#38	6.1	H.1	6	2	kua vere te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	0	Ca6	Ca6#3	1.6	1.H	6	3	kua hau te hau o to hau tea	0	0	0	0	0	0	0	0
+pieza	C/1.H	T	0	Ca6	Ca6#8	1.6	1.H	6	7	te henua te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	0	Ca6	Ca6#12	1.6	1.H	6	10	ki te vai	0	0	0	0	0	0	0	0
+pieza	C/1.H	T	0	Ca6	Ca6#18	1.6	1.H	6	16	ki te marama	0	0	0	0	0	0	0	0
+pieza	C/1.H	T	0	Cb1	Cb1#14	1.62	1.H	62	14	kua rere ga manu	0	0	0	0	0	0	0	0
+pieza	C/1.H	T	0	Cb12	Cb12#4	1.62	1.H	62	4	te henua ma te hua	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	0	Bv4	Bv4#2	6.1	H.1	6	2	ko te maro	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	0	Bv8	Bv8#22	6.1	H.1	6	31	ma te hoko	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	0	Bv9	Bv9#45	62.1	H.1	62	53	kua moe i te ragi	0	0	0	0	0	0	0	0
+pieza	B/1.H	T	0	Bv4	Bv4#24	1.6	1.H	6	31	kua vere ki te henua	0	0	0	0	0	0	0	0
+pieza	B/1.H	T	0	Bv10	Bv10#22	1.62	1.H	62	24	koia kua oho	0	0	0	0	0	0	0	0
+pieza	E/1.H	T	0	Ev4	Ev4#19	1.62	1.H	62	30	henua	0	0	0	0	0	0	0	0
+pieza	E/1.H	T	0	Ev8	Ev8#3	1.6	1.H	6	40	te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	1	Aa4	Aa4#40	001.006	1.H	6	45	ki uta ki te pito o te henua / ko te henua / ma to rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	1	Ab1	Ab1#28	001.006	1.H	6	28	no te ariki / e hau tui ika / mo te rangi	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	1	Ab5	Ab5#71	001.006	1.H	6	87	ma te matariki / ma te inoino / ka hora te poporo ka maraga te poporo	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	1	Ca6	Ca6#3	1.6	1.H	6	3	i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	1	Ca6	Ca6#8	1.6	1.H	6	7	etoru kiore / te henua te rima / te heheu ke	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	1	Ca6	Ca6#12	1.6	1.H	6	10	te niu kua huri / ki te vai / manu teketeke ki ruga	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	1	Ca6	Ca6#18	1.6	1.H	6	16	tagata oho rima / ki te marama / koia kua oho	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	1	Cb1	Cb1#14	1.62	1.H	62	14	manu rere / kua rere ga manu / ki te ragi	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	1	Cb12	Cb12#4	1.62	1.H	62	4	te ika / te henua ma te hua / vai o maro hia	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	1	Bv4	Bv4#24	1.6	1.H	6	31	e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi	1	0	1	0	0	0	0	0
+corpus	*/1.H	T	1	Bv10	Bv10#22	1.62	1.H	62	24	ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko	0	0	0	1	0	0	0	0
+corpus	*/1.H	T	1	Ev4	Ev4#19	1.62	1.H	62	30	te ariki / henua / hoi atu	0	0	0	0	0	0	1	0
+corpus	*/1.H	T	1	Ev8	Ev8#3	1.6	1.H	6	40	ku tu ua / te henua / te rima tu ua	0	0	0	0	0	1	0	0
+corpus	*/H.1	T	1	Bv4	Bv4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	1	Bv8	Bv8#22	6.1	H.1	6	31	ku hou ua / ma te hoko / kua pu te ariki	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	1	Bv9	Bv9#45	62.1	H.1	62	53	kua moe mai kia ia / kua moe i te ragi / kua hua ia mai	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	1	Ev6	Ev6#39	6.1	H.1	6	1	te henua / kua vere te rima	0	0	0	0	0	1	0	0
+corpus	*/H.1	T	1	Ev6	Ev6#38	6.1	H.1	6	2	te henua / kua vere te rima / rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	1	Ca6	Ca6#3	1.6	1.H	6	3	i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	1	Ca6	Ca6#8	1.6	1.H	6	7	etoru kiore / te henua te rima / te heheu ke	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	1	Ca6	Ca6#12	1.6	1.H	6	10	te niu kua huri / ki te vai / manu teketeke ki ruga	0	0	0	0	0	0	0	0
+pieza	C/1.H	T	1	Ca6	Ca6#18	1.6	1.H	6	16	tagata oho rima / ki te marama / koia kua oho	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	1	Cb1	Cb1#14	1.62	1.H	62	14	manu rere / kua rere ga manu / ki te ragi	0	0	0	0	0	0	0	0
+pieza	C/1.H	T	1	Cb12	Cb12#4	1.62	1.H	62	4	te ika / te henua ma te hua / vai o maro hia	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	1	Bv4	Bv4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	1	Bv8	Bv8#22	6.1	H.1	6	31	ku hou ua / ma te hoko / kua pu te ariki	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	1	Bv9	Bv9#45	62.1	H.1	62	53	kua moe mai kia ia / kua moe i te ragi / kua hua ia mai	0	0	0	0	0	0	0	0
+pieza	B/1.H	T	1	Bv4	Bv4#24	1.6	1.H	6	31	e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi	1	0	1	0	0	0	0	0
+pieza	B/1.H	T	1	Bv10	Bv10#22	1.62	1.H	62	24	ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko	0	0	0	1	0	0	0	0
+pieza	E/1.H	T	1	Ev4	Ev4#19	1.62	1.H	62	30	te ariki / henua / hoi atu	0	0	0	0	0	0	1	0
+pieza	E/1.H	T	1	Ev8	Ev8#3	1.6	1.H	6	40	ku tu ua / te henua / te rima tu ua	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	2	Aa4	Aa4#40	001.006	1.H	6	45	ki te henua / ki uta ki te pito o te henua / ko te henua / ma to rima / kua mau i te ika	1	0	1	0	0	1	0	0
+corpus	*/1.H	T	2	Ab1	Ab1#28	001.006	1.H	6	28	nuku hakapiri te aha / no te ariki / e hau tui ika / mo te rangi / mo te manu	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	2	Ab5	Ab5#71	001.006	1.H	6	87	ma te hahe ia / ma te matariki / ma te inoino / ka hora te poporo ka maraga te poporo / i toona o te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	2	Ca6	Ca6#3	1.6	1.H	6	3	erua hau tea / i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu / te henua ma te rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	2	Ca6	Ca6#8	1.6	1.H	6	7	te henua ma te rima / etoru kiore / te henua te rima / te heheu ke / te niu kua huri	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	2	Ca6	Ca6#12	1.6	1.H	6	10	te heheu ke / te niu kua huri / ki te vai / manu teketeke ki ruga / takaure	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	2	Ca6	Ca6#18	1.6	1.H	6	16	i te henua ma te rima / tagata oho rima / ki te marama / koia kua oho / ki te marama kua moe	0	0	0	0	0	1	0	0
+corpus	*/1.H	T	2	Cb1	Cb1#14	1.62	1.H	62	14	ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu / ki te ragi / eaha te nuku erua	0	0	0	0	0	0	1	0
+corpus	*/1.H	T	2	Cb12	Cb12#4	1.62	1.H	62	4	te ua / te ika / te henua ma te hua / vai o maro hia / oho te vae	0	0	0	0	0	0	0	0
+corpus	*/1.H	T	2	Bv4	Bv4#24	1.6	1.H	6	31	ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi / kua hua ki te verega o te maitaki	1	0	1	0	0	0	0	0
+corpus	*/1.H	T	2	Bv10	Bv10#22	1.62	1.H	62	24	ka hahau hia / ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko / ka oho ka rere ki te manu vaero rua ma te hokohuki	0	0	0	1	0	0	0	0
+corpus	*/1.H	T	2	Ev4	Ev4#19	1.62	1.H	62	30	henua / te ariki / henua / hoi atu / tagata	0	0	0	0	0	0	1	0
+corpus	*/1.H	T	2	Ev8	Ev8#3	1.6	1.H	6	40	ku rave te rima / ku tu ua / te henua / te rima tu ua / e tagata haha rei	0	0	0	1	0	1	0	0
+corpus	*/H.1	T	2	Bv4	Bv4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere / a uta	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	2	Bv8	Bv8#22	6.1	H.1	6	31	kua haga te kai i te maro / ku hou ua / ma te hoko / kua pu te ariki / i mua kia ia	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	2	Bv9	Bv9#45	62.1	H.1	62	53	o tagata itiiti / kua moe mai kia ia / kua moe i te ragi / kua hua ia mai / ki te henua	0	0	0	0	0	0	0	0
+corpus	*/H.1	T	2	Ev6	Ev6#39	6.1	H.1	6	1	te henua / kua vere te rima / rima	0	0	0	0	0	1	0	0
+corpus	*/H.1	T	2	Ev6	Ev6#38	6.1	H.1	6	2	te henua / kua vere te rima / rima / henua	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	2	Ca6	Ca6#3	1.6	1.H	6	3	erua hau tea / i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu / te henua ma te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	2	Ca6	Ca6#8	1.6	1.H	6	7	te henua ma te rima / etoru kiore / te henua te rima / te heheu ke / te niu kua huri	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	2	Ca6	Ca6#12	1.6	1.H	6	10	te heheu ke / te niu kua huri / ki te vai / manu teketeke ki ruga / takaure	0	0	0	0	0	0	0	0
+pieza	C/1.H	T	2	Ca6	Ca6#18	1.6	1.H	6	16	i te henua ma te rima / tagata oho rima / ki te marama / koia kua oho / ki te marama kua moe	0	0	0	0	0	1	0	0
+pieza	C/1.H	T	2	Cb1	Cb1#14	1.62	1.H	62	14	ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu / ki te ragi / eaha te nuku erua	0	0	0	0	0	0	1	0
+pieza	C/1.H	T	2	Cb12	Cb12#4	1.62	1.H	62	4	te ua / te ika / te henua ma te hua / vai o maro hia / oho te vae	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	2	Bv4	Bv4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere / a uta	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	2	Bv8	Bv8#22	6.1	H.1	6	31	kua haga te kai i te maro / ku hou ua / ma te hoko / kua pu te ariki / i mua kia ia	0	0	0	0	0	0	0	0
+pieza	B/H.1	T	2	Bv9	Bv9#45	62.1	H.1	62	53	o tagata itiiti / kua moe mai kia ia / kua moe i te ragi / kua hua ia mai / ki te henua	0	0	0	0	0	0	0	0
+pieza	B/1.H	T	2	Bv4	Bv4#24	1.6	1.H	6	31	ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi / kua hua ki te verega o te maitaki	1	0	1	0	0	0	0	0
+pieza	B/1.H	T	2	Bv10	Bv10#22	1.62	1.H	62	24	ka hahau hia / ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko / ka oho ka rere ki te manu vaero rua ma te hokohuki	0	0	0	1	0	0	0	0
+pieza	E/1.H	T	2	Ev4	Ev4#19	1.62	1.H	62	30	henua / te ariki / henua / hoi atu / tagata	0	0	0	0	0	0	1	0
+pieza	E/1.H	T	2	Ev8	Ev8#3	1.6	1.H	6	40	ku rave te rima / ku tu ua / te henua / te rima tu ua / e tagata haha rei	0	0	0	1	0	1	0	0
+corpus	*/1.H	D1	0	Aa1	Aa1#84	1.6	1.H	6	95	ko te tagata	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Aa4	Aa4#32	1.6	1.H	6	36	i tona henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Aa4	Aa4#40	1.6	1.H	6	45	ko te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Aa7	Aa7#81	1.6	1.H	6	97	kua oho te rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	0	Ab1	Ab1#28	1.6	1.H	6	28	e hau tui ika	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Ab5	Ab5#71	1.6	1.H	6	87	ma te inoino	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Ab8	Ab8#78	1.6	1.H	6	92	ki te henua amo hia	0	0	0	0	1	0	0	0
+corpus	*/1.H	D1	0	Ca6	Ca6#3	1.6	1.H	6	3	kua hau te hau o to hau tea	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Ca6	Ca6#8	1.6	1.H	6	7	te henua te rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	0	Ca6	Ca6#12	1.6	1.H	6	10	ki te vai	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Ca6	Ca6#18	1.6	1.H	6	16	ki te marama	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Cb1	Cb1#14	1.62	1.H	62	14	kua rere ga manu	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Cb3	Cb3#17	1.62	1.H	62	24	henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Cb3	Cb3#19	1.62	1.H	62	27	o te henua kua hoi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	0	Cb3	Cb3#20	1.62	1.H	62	28	ko te henua kua vero te ahi	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Cb12	Cb12#4	1.62	1.H	62	4	te henua ma te hua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Bv4	Bv4#24	1.6	1.H	6	31	kua vere ki te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Bv7	Bv7#20	1.62	1.H	62	27	kua moe	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Bv10	Bv10#22	1.62	1.H	62	24	koia kua oho	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Ev4	Ev4#19	1.62	1.H	62	30	henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	0	Ev8	Ev8#3	1.6	1.H	6	40	te henua	0	0	0	0	0	0	0	0
+corpus	*/2.H	D1	0	Aa7	Aa7#84	2.62	2.H	62	101	kua hua te hue	0	0	0	0	0	0	0	0
+corpus	*/2.H	D1	0	Ab6	Ab6#38	2.6	2.H	6	48	i tona rima	0	0	0	0	0	1	0	0
+corpus	*/2.H	D1	0	Ab6	Ab6#40	2.6	2.H	6	51	kua vaha	0	0	0	0	0	0	0	0
+corpus	*/2.H	D1	0	Cb11	Cb11#25	2.62	2.H	62	27	ka hoi ia	0	0	0	0	0	0	1	0
+corpus	*/H.3	D1	0	Ab3	Ab3#1	62.3	H.3	62	1	no te moa tea	0	0	0	0	0	0	0	0
+corpus	*/H.3	D1	0	Ev3	Ev3#16	6.3	H.3	6	30	tama	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	0	Bv4	Bv4#2	6.1	H.1	6	2	ko te maro	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	0	Bv8	Bv8#22	6.1	H.1	6	31	ma te hoko	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	0	Bv9	Bv9#45	62.1	H.1	62	53	kua moe i te ragi	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	0	Ev6	Ev6#39	6.1	H.1	6	1	te henua	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	0	Ev6	Ev6#38	6.1	H.1	6	2	kua vere te rima	0	0	0	0	0	1	0	0
+pieza	A/2.H	D1	0	Aa7	Aa7#84	2.62	2.H	62	101	kua hua te hue	0	0	0	0	0	0	0	0
+pieza	A/2.H	D1	0	Ab6	Ab6#38	2.6	2.H	6	48	i tona rima	0	0	0	0	0	1	0	0
+pieza	A/2.H	D1	0	Ab6	Ab6#40	2.6	2.H	6	51	kua vaha	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	0	Ca6	Ca6#3	1.6	1.H	6	3	kua hau te hau o to hau tea	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	0	Ca6	Ca6#8	1.6	1.H	6	7	te henua te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	D1	0	Ca6	Ca6#12	1.6	1.H	6	10	ki te vai	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	0	Ca6	Ca6#18	1.6	1.H	6	16	ki te marama	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	0	Cb1	Cb1#14	1.62	1.H	62	14	kua rere ga manu	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	0	Cb3	Cb3#17	1.62	1.H	62	24	henua	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	0	Cb3	Cb3#19	1.62	1.H	62	27	o te henua kua hoi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D1	0	Cb3	Cb3#20	1.62	1.H	62	28	ko te henua kua vero te ahi	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	0	Cb12	Cb12#4	1.62	1.H	62	4	te henua ma te hua	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	0	Bv4	Bv4#2	6.1	H.1	6	2	ko te maro	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	0	Bv8	Bv8#22	6.1	H.1	6	31	ma te hoko	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	0	Bv9	Bv9#45	62.1	H.1	62	53	kua moe i te ragi	0	0	0	0	0	0	0	0
+pieza	B/1.H	D1	0	Bv4	Bv4#24	1.6	1.H	6	31	kua vere ki te henua	0	0	0	0	0	0	0	0
+pieza	B/1.H	D1	0	Bv7	Bv7#20	1.62	1.H	62	27	kua moe	0	0	0	0	0	0	0	0
+pieza	B/1.H	D1	0	Bv10	Bv10#22	1.62	1.H	62	24	koia kua oho	0	0	0	0	0	0	0	0
+pieza	E/1.H	D1	0	Ev4	Ev4#19	1.62	1.H	62	30	henua	0	0	0	0	0	0	0	0
+pieza	E/1.H	D1	0	Ev8	Ev8#3	1.6	1.H	6	40	te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Aa1	Aa1#84	1.6	1.H	6	95	e inoino / ko te tagata / kua ui	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Aa4	Aa4#32	1.6	1.H	6	36	ko te tagata kua ui / i tona henua / kua moe ia kua huru ia	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Aa4	Aa4#40	1.6	1.H	6	45	ki uta ki te pito o te henua / ko te henua / ma to rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	1	Aa7	Aa7#81	1.6	1.H	6	97	ko te henua / kua oho te rima / ma to ihe	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	1	Ab1	Ab1#28	1.6	1.H	6	28	no te ariki / e hau tui ika / mo te rangi	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Ab5	Ab5#71	1.6	1.H	6	87	ma te matariki / ma te inoino / ka hora te poporo ka maraga te poporo	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Ab8	Ab8#78	1.6	1.H	6	92	ma te ua roa / ki te henua amo hia / ki te tagata ariga erua	0	0	0	0	1	0	0	0
+corpus	*/1.H	D1	1	Ca6	Ca6#3	1.6	1.H	6	3	i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	1	Ca6	Ca6#8	1.6	1.H	6	7	etoru kiore / te henua te rima / te heheu ke	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	1	Ca6	Ca6#12	1.6	1.H	6	10	te niu kua huri / ki te vai / manu teketeke ki ruga	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Ca6	Ca6#18	1.6	1.H	6	16	tagata oho rima / ki te marama / koia kua oho	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	1	Cb1	Cb1#14	1.62	1.H	62	14	manu rere / kua rere ga manu / ki te ragi	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Cb3	Cb3#17	1.62	1.H	62	24	kiore / henua / henua kua hoi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	1	Cb3	Cb3#19	1.62	1.H	62	27	kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	1	Cb3	Cb3#20	1.62	1.H	62	28	o te henua kua hoi / ko te henua kua vero te ahi / kiore	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	1	Cb12	Cb12#4	1.62	1.H	62	4	te ika / te henua ma te hua / vai o maro hia	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Bv4	Bv4#24	1.6	1.H	6	31	e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi	1	0	1	0	0	0	0	0
+corpus	*/1.H	D1	1	Bv7	Bv7#20	1.62	1.H	62	27	i to hou / kua moe / i to maro	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	1	Bv10	Bv10#22	1.62	1.H	62	24	ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko	0	0	0	1	0	0	0	0
+corpus	*/1.H	D1	1	Ev4	Ev4#19	1.62	1.H	62	30	te ariki / henua / hoi atu	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	1	Ev8	Ev8#3	1.6	1.H	6	40	ku tu ua / te henua / te rima tu ua	0	0	0	0	0	1	0	0
+corpus	*/2.H	D1	1	Aa7	Aa7#84	2.62	2.H	62	101	maitaki / kua hua te hue / i to maro	0	0	0	0	0	0	0	0
+corpus	*/2.H	D1	1	Ab6	Ab6#38	2.6	2.H	6	48	maitaki o te inoino / i tona rima / i vai tau ihe	0	0	0	0	0	1	0	0
+corpus	*/2.H	D1	1	Ab6	Ab6#40	2.6	2.H	6	51	ka hora tona henua / kua vaha / kua ki	0	0	0	0	0	0	0	0
+corpus	*/2.H	D1	1	Cb11	Cb11#25	2.62	2.H	62	27	te inoino / ka hoi ia / ku hurihia mai te tagata	0	0	0	0	0	0	1	0
+corpus	*/H.3	D1	1	Ab3	Ab3#1	62.3	H.3	62	1	no te moa tea / i haga te maro	0	0	0	0	0	0	0	0
+corpus	*/H.3	D1	1	Ev3	Ev3#16	6.3	H.3	6	30	reva ika / tama / kua reva te ika	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	1	Bv4	Bv4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	1	Bv8	Bv8#22	6.1	H.1	6	31	ku hou ua / ma te hoko / kua pu te ariki	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	1	Bv9	Bv9#45	62.1	H.1	62	53	kua moe mai kia ia / kua moe i te ragi / kua hua ia mai	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	1	Ev6	Ev6#39	6.1	H.1	6	1	te henua / kua vere te rima	0	0	0	0	0	1	0	0
+corpus	*/H.1	D1	1	Ev6	Ev6#38	6.1	H.1	6	2	te henua / kua vere te rima / rima	0	0	0	0	0	1	0	0
+pieza	A/2.H	D1	1	Aa7	Aa7#84	2.62	2.H	62	101	maitaki / kua hua te hue / i to maro	0	0	0	0	0	0	0	0
+pieza	A/2.H	D1	1	Ab6	Ab6#38	2.6	2.H	6	48	maitaki o te inoino / i tona rima / i vai tau ihe	0	0	0	0	0	1	0	0
+pieza	A/2.H	D1	1	Ab6	Ab6#40	2.6	2.H	6	51	ka hora tona henua / kua vaha / kua ki	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	1	Ca6	Ca6#3	1.6	1.H	6	3	i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu	0	0	0	0	0	1	0	0
+pieza	C/1.H	D1	1	Ca6	Ca6#8	1.6	1.H	6	7	etoru kiore / te henua te rima / te heheu ke	0	0	0	0	0	1	0	0
+pieza	C/1.H	D1	1	Ca6	Ca6#12	1.6	1.H	6	10	te niu kua huri / ki te vai / manu teketeke ki ruga	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	1	Ca6	Ca6#18	1.6	1.H	6	16	tagata oho rima / ki te marama / koia kua oho	0	0	0	0	0	1	0	0
+pieza	C/1.H	D1	1	Cb1	Cb1#14	1.62	1.H	62	14	manu rere / kua rere ga manu / ki te ragi	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	1	Cb3	Cb3#17	1.62	1.H	62	24	kiore / henua / henua kua hoi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D1	1	Cb3	Cb3#19	1.62	1.H	62	27	kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D1	1	Cb3	Cb3#20	1.62	1.H	62	28	o te henua kua hoi / ko te henua kua vero te ahi / kiore	0	0	0	0	0	0	1	0
+pieza	C/1.H	D1	1	Cb12	Cb12#4	1.62	1.H	62	4	te ika / te henua ma te hua / vai o maro hia	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	1	Bv4	Bv4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	1	Bv8	Bv8#22	6.1	H.1	6	31	ku hou ua / ma te hoko / kua pu te ariki	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	1	Bv9	Bv9#45	62.1	H.1	62	53	kua moe mai kia ia / kua moe i te ragi / kua hua ia mai	0	0	0	0	0	0	0	0
+pieza	B/1.H	D1	1	Bv4	Bv4#24	1.6	1.H	6	31	e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi	1	0	1	0	0	0	0	0
+pieza	B/1.H	D1	1	Bv7	Bv7#20	1.62	1.H	62	27	i to hou / kua moe / i to maro	0	0	0	0	0	0	0	0
+pieza	B/1.H	D1	1	Bv10	Bv10#22	1.62	1.H	62	24	ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko	0	0	0	1	0	0	0	0
+pieza	E/1.H	D1	1	Ev4	Ev4#19	1.62	1.H	62	30	te ariki / henua / hoi atu	0	0	0	0	0	0	1	0
+pieza	E/1.H	D1	1	Ev8	Ev8#3	1.6	1.H	6	40	ku tu ua / te henua / te rima tu ua	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	2	Aa1	Aa1#84	1.6	1.H	6	95	tata / e inoino / ko te tagata / kua ui / ki tona henua amoamo hia	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	2	Aa4	Aa4#32	1.6	1.H	6	36	i te henua / ko te tagata kua ui / i tona henua / kua moe ia kua huru ia / i tona henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	2	Aa4	Aa4#40	1.6	1.H	6	45	ki te henua / ki uta ki te pito o te henua / ko te henua / ma to rima / kua mau i te ika	1	0	1	0	0	1	0	0
+corpus	*/1.H	D1	2	Aa7	Aa7#81	1.6	1.H	6	97	to heu kua iri te rima / ko te henua / kua oho te rima / ma to ihe / ko te henua	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	2	Ab1	Ab1#28	1.6	1.H	6	28	nuku hakapiri te aha / no te ariki / e hau tui ika / mo te rangi / mo te manu	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	2	Ab5	Ab5#71	1.6	1.H	6	87	ma te hahe ia / ma te matariki / ma te inoino / ka hora te poporo ka maraga te poporo / i toona o te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	2	Ab8	Ab8#78	1.6	1.H	6	92	ihe ihe tau / ma te ua roa / ki te henua amo hia / ki te tagata ariga erua	0	0	0	0	1	0	0	0
+corpus	*/1.H	D1	2	Ca6	Ca6#3	1.6	1.H	6	3	erua hau tea / i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu / te henua ma te rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	2	Ca6	Ca6#8	1.6	1.H	6	7	te henua ma te rima / etoru kiore / te henua te rima / te heheu ke / te niu kua huri	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	2	Ca6	Ca6#12	1.6	1.H	6	10	te heheu ke / te niu kua huri / ki te vai / manu teketeke ki ruga / takaure	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	2	Ca6	Ca6#18	1.6	1.H	6	16	i te henua ma te rima / tagata oho rima / ki te marama / koia kua oho / ki te marama kua moe	0	0	0	0	0	1	0	0
+corpus	*/1.H	D1	2	Cb1	Cb1#14	1.62	1.H	62	14	ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu / ki te ragi / eaha te nuku erua	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	2	Cb3	Cb3#17	1.62	1.H	62	24	tagata hanau hia / kiore / henua / henua kua hoi / kua ka te ahi o te henua	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	2	Cb3	Cb3#19	1.62	1.H	62	27	henua kua hoi / kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi / kiore	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	2	Cb3	Cb3#20	1.62	1.H	62	28	kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi / kiore / henua	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	2	Cb12	Cb12#4	1.62	1.H	62	4	te ua / te ika / te henua ma te hua / vai o maro hia / oho te vae	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	2	Bv4	Bv4#24	1.6	1.H	6	31	ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi / kua hua ki te verega o te maitaki	1	0	1	0	0	0	0	0
+corpus	*/1.H	D1	2	Bv7	Bv7#20	1.62	1.H	62	27	kua maga / i to hou / kua moe / i to maro / ku vero	0	0	0	0	0	0	0	0
+corpus	*/1.H	D1	2	Bv10	Bv10#22	1.62	1.H	62	24	ka hahau hia / ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko / ka oho ka rere ki te manu vaero rua ma te hokohuki	0	0	0	1	0	0	0	0
+corpus	*/1.H	D1	2	Ev4	Ev4#19	1.62	1.H	62	30	henua / te ariki / henua / hoi atu / tagata	0	0	0	0	0	0	1	0
+corpus	*/1.H	D1	2	Ev8	Ev8#3	1.6	1.H	6	40	ku rave te rima / ku tu ua / te henua / te rima tu ua / e tagata haha rei	0	0	0	1	0	1	0	0
+corpus	*/2.H	D1	2	Aa7	Aa7#84	2.62	2.H	62	101	ko te henua / maitaki / kua hua te hue / i to maro / te hau tea	0	0	0	0	0	0	0	0
+corpus	*/2.H	D1	2	Ab6	Ab6#38	2.6	2.H	6	48	i tona rima / maitaki o te inoino / i tona rima / i vai tau ihe / ka hora tona henua	0	0	0	0	0	1	0	0
+corpus	*/2.H	D1	2	Ab6	Ab6#40	2.6	2.H	6	51	i vai tau ihe / ka hora tona henua / kua vaha / kua ki / ki tona henua	0	0	0	0	0	0	0	0
+corpus	*/2.H	D1	2	Cb11	Cb11#25	2.62	2.H	62	27	henua kihikihi / te inoino / ka hoi ia / ku hurihia mai te tagata / tagata iri	0	0	0	0	0	0	1	0
+corpus	*/H.3	D1	2	Ab3	Ab3#1	62.3	H.3	62	1	no te moa tea / i haga te maro / o te moa tea	0	0	0	0	0	0	0	0
+corpus	*/H.3	D1	2	Ev3	Ev3#16	6.3	H.3	6	30	kiore / reva ika / tama / kua reva te ika / kua moe	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	2	Bv4	Bv4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere / a uta	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	2	Bv8	Bv8#22	6.1	H.1	6	31	kua haga te kai i te maro / ku hou ua / ma te hoko / kua pu te ariki / i mua kia ia	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	2	Bv9	Bv9#45	62.1	H.1	62	53	o tagata itiiti / kua moe mai kia ia / kua moe i te ragi / kua hua ia mai / ki te henua	0	0	0	0	0	0	0	0
+corpus	*/H.1	D1	2	Ev6	Ev6#39	6.1	H.1	6	1	te henua / kua vere te rima / rima	0	0	0	0	0	1	0	0
+corpus	*/H.1	D1	2	Ev6	Ev6#38	6.1	H.1	6	2	te henua / kua vere te rima / rima / henua	0	0	0	0	0	1	0	0
+pieza	A/2.H	D1	2	Aa7	Aa7#84	2.62	2.H	62	101	ko te henua / maitaki / kua hua te hue / i to maro / te hau tea	0	0	0	0	0	0	0	0
+pieza	A/2.H	D1	2	Ab6	Ab6#38	2.6	2.H	6	48	i tona rima / maitaki o te inoino / i tona rima / i vai tau ihe / ka hora tona henua	0	0	0	0	0	1	0	0
+pieza	A/2.H	D1	2	Ab6	Ab6#40	2.6	2.H	6	51	i vai tau ihe / ka hora tona henua / kua vaha / kua ki / ki tona henua	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	2	Ca6	Ca6#3	1.6	1.H	6	3	erua hau tea / i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu / te henua ma te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	D1	2	Ca6	Ca6#8	1.6	1.H	6	7	te henua ma te rima / etoru kiore / te henua te rima / te heheu ke / te niu kua huri	0	0	0	0	0	1	0	0
+pieza	C/1.H	D1	2	Ca6	Ca6#12	1.6	1.H	6	10	te heheu ke / te niu kua huri / ki te vai / manu teketeke ki ruga / takaure	0	0	0	0	0	0	0	0
+pieza	C/1.H	D1	2	Ca6	Ca6#18	1.6	1.H	6	16	i te henua ma te rima / tagata oho rima / ki te marama / koia kua oho / ki te marama kua moe	0	0	0	0	0	1	0	0
+pieza	C/1.H	D1	2	Cb1	Cb1#14	1.62	1.H	62	14	ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu / ki te ragi / eaha te nuku erua	0	0	0	0	0	0	1	0
+pieza	C/1.H	D1	2	Cb3	Cb3#17	1.62	1.H	62	24	tagata hanau hia / kiore / henua / henua kua hoi / kua ka te ahi o te henua	0	0	0	0	0	0	1	0
+pieza	C/1.H	D1	2	Cb3	Cb3#19	1.62	1.H	62	27	henua kua hoi / kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi / kiore	0	0	0	0	0	0	1	0
+pieza	C/1.H	D1	2	Cb3	Cb3#20	1.62	1.H	62	28	kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi / kiore / henua	0	0	0	0	0	0	1	0
+pieza	C/1.H	D1	2	Cb12	Cb12#4	1.62	1.H	62	4	te ua / te ika / te henua ma te hua / vai o maro hia / oho te vae	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	2	Bv4	Bv4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere / a uta	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	2	Bv8	Bv8#22	6.1	H.1	6	31	kua haga te kai i te maro / ku hou ua / ma te hoko / kua pu te ariki / i mua kia ia	0	0	0	0	0	0	0	0
+pieza	B/H.1	D1	2	Bv9	Bv9#45	62.1	H.1	62	53	o tagata itiiti / kua moe mai kia ia / kua moe i te ragi / kua hua ia mai / ki te henua	0	0	0	0	0	0	0	0
+pieza	B/1.H	D1	2	Bv4	Bv4#24	1.6	1.H	6	31	ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi / kua hua ki te verega o te maitaki	1	0	1	0	0	0	0	0
+pieza	B/1.H	D1	2	Bv7	Bv7#20	1.62	1.H	62	27	kua maga / i to hou / kua moe / i to maro / ku vero	0	0	0	0	0	0	0	0
+pieza	B/1.H	D1	2	Bv10	Bv10#22	1.62	1.H	62	24	ka hahau hia / ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko / ka oho ka rere ki te manu vaero rua ma te hokohuki	0	0	0	1	0	0	0	0
+pieza	E/1.H	D1	2	Ev4	Ev4#19	1.62	1.H	62	30	henua / te ariki / henua / hoi atu / tagata	0	0	0	0	0	0	1	0
+pieza	E/1.H	D1	2	Ev8	Ev8#3	1.6	1.H	6	40	ku rave te rima / ku tu ua / te henua / te rima tu ua / e tagata haha rei	0	0	0	1	0	1	0	0
+corpus	*/1.H	D2	0	Aa1	Aa1#86	1.6	1.H	6	96	kua ui	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Aa4	Aa4#32	1.6	1.H	6	36	i tona henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Aa4	Aa4#40	1.6	1.H	6	45	ko te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Aa7	Aa7#79	1.6	1.H	6	98	ma to ihe	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Ab1	Ab1#30	1.6	1.H	6	30	mo te manu	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Ab5	Ab5#70	1.6	1.H	6	87	ma te inoino	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Ab8	Ab8#82	1.6	1.H	6	92	ki te henua amo hia	0	0	0	0	1	0	0	0
+corpus	*/1.H	D2	0	Ca6	Ca6#3	1.6	1.H	6	3	kua hau te hau o to hau tea	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Ca6	Ca6#11	1.6	1.H	6	9	te niu kua huri	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Ca6	Ca6#18	1.6	1.H	6	15	tagata oho rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	0	Cb1	Cb1#13	1.62	1.H	62	13	manu rere	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Cb3	Cb3#17	1.62	1.H	62	23	kiore	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Cb3	Cb3#19	1.62	1.H	62	26	kua ka te ahi o te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Cb3	Cb3#20	1.62	1.H	62	27	o te henua kua hoi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	0	Cb12	Cb12#4	1.62	1.H	62	4	te henua ma te hua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Bv4	Bb4#23	1.6	1.H	6	30	e tagata mau i te maro e	1	0	1	0	0	0	0	0
+corpus	*/1.H	D2	0	Bv7	Bb7#20	1.62	1.H	62	27	kua moe	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Bv10	Bb10#22	1.62	1.H	62	24	koia kua oho	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	0	Ev4	Eb4#19	1.62	1.H	62	31	hoi atu	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	0	Ev8	Eb8#3	1.6	1.H	6	40	te henua	0	0	0	0	0	0	0	0
+corpus	*/H.3	D2	0	Ab3	Ab3#1	62.3	H.3	62	1	no te moa tea	0	0	0	0	0	0	0	0
+corpus	*/H.3	D2	0	Ev3	Eb3#17	6.3	H.3	6	29	reva ika	0	0	0	0	0	0	0	0
+corpus	*/2.H	D2	0	Ab6	Ab6#39	2.6	2.H	6	49	i vai tau ihe	0	0	0	0	0	0	0	0
+corpus	*/2.H	D2	0	Ab6	Ab6#41	2.6	2.H	6	51	kua vaha	0	0	0	0	0	0	0	0
+corpus	*/2.H	D2	0	Cb11	Cb11#25	2.62	2.H	62	27	ka hoi ia	0	0	0	0	0	0	1	0
+corpus	*/H.1	D2	0	Bv4	Bb4#2	6.1	H.1	6	2	ko te maro	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	0	Bv8	Bb8#22	6.1	H.1	6	32	kua pu te ariki	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	0	Bv9	Bb9#44	62.1	H.1	62	54	kua hua ia mai	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	0	Ev6	Eb6#37	6.1	H.1	6	2	kua vere te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	0	Ca6	Ca6#3	1.6	1.H	6	3	kua hau te hau o to hau tea	0	0	0	0	0	0	0	0
+pieza	C/1.H	D2	0	Ca6	Ca6#11	1.6	1.H	6	9	te niu kua huri	0	0	0	0	0	0	0	0
+pieza	C/1.H	D2	0	Ca6	Ca6#18	1.6	1.H	6	15	tagata oho rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	0	Cb1	Cb1#13	1.62	1.H	62	13	manu rere	0	0	0	0	0	0	0	0
+pieza	C/1.H	D2	0	Cb3	Cb3#17	1.62	1.H	62	23	kiore	0	0	0	0	0	0	0	0
+pieza	C/1.H	D2	0	Cb3	Cb3#19	1.62	1.H	62	26	kua ka te ahi o te henua	0	0	0	0	0	0	0	0
+pieza	C/1.H	D2	0	Cb3	Cb3#20	1.62	1.H	62	27	o te henua kua hoi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D2	0	Cb12	Cb12#4	1.62	1.H	62	4	te henua ma te hua	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	0	Bv4	Bb4#2	6.1	H.1	6	2	ko te maro	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	0	Bv8	Bb8#22	6.1	H.1	6	32	kua pu te ariki	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	0	Bv9	Bb9#44	62.1	H.1	62	54	kua hua ia mai	0	0	0	0	0	0	0	0
+pieza	B/1.H	D2	0	Bv4	Bb4#23	1.6	1.H	6	30	e tagata mau i te maro e	1	0	1	0	0	0	0	0
+pieza	B/1.H	D2	0	Bv7	Bb7#20	1.62	1.H	62	27	kua moe	0	0	0	0	0	0	0	0
+pieza	B/1.H	D2	0	Bv10	Bb10#22	1.62	1.H	62	24	koia kua oho	0	0	0	0	0	0	0	0
+pieza	E/1.H	D2	0	Ev4	Eb4#19	1.62	1.H	62	31	hoi atu	0	0	0	0	0	0	1	0
+pieza	E/1.H	D2	0	Ev8	Eb8#3	1.6	1.H	6	40	te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	1	Aa1	Aa1#86	1.6	1.H	6	96	ko te tagata / kua ui / ki tona henua amoamo hia	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	1	Aa4	Aa4#32	1.6	1.H	6	36	ko te tagata kua ui / i tona henua / kua moe ia kua huru ia	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	1	Aa4	Aa4#40	1.6	1.H	6	45	ki uta ki te pito o te henua / ko te henua / ma to rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	1	Aa7	Aa7#79	1.6	1.H	6	98	kua oho te rima / ma to ihe / ko te henua	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	1	Ab1	Ab1#30	1.6	1.H	6	30	mo te rangi / mo te manu / rima oho	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	1	Ab5	Ab5#70	1.6	1.H	6	87	ma te matariki / ma te inoino / ka hora te poporo ka maraga te poporo	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	1	Ab8	Ab8#82	1.6	1.H	6	92	ma te ua roa / ki te henua amo hia / ki te tagata ariga erua	0	0	0	0	1	0	0	0
+corpus	*/1.H	D2	1	Ca6	Ca6#3	1.6	1.H	6	3	i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	1	Ca6	Ca6#11	1.6	1.H	6	9	te heheu ke / te niu kua huri / ki te vai	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	1	Ca6	Ca6#18	1.6	1.H	6	15	i te henua ma te rima / tagata oho rima / ki te marama	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	1	Cb1	Cb1#13	1.62	1.H	62	13	ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	1	Cb3	Cb3#17	1.62	1.H	62	23	tagata hanau hia / kiore / henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	1	Cb3	Cb3#19	1.62	1.H	62	26	henua kua hoi / kua ka te ahi o te henua / o te henua kua hoi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	1	Cb3	Cb3#20	1.62	1.H	62	27	kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	1	Cb12	Cb12#4	1.62	1.H	62	4	te ika / te henua ma te hua / vai o maro hia	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	1	Bv4	Bb4#23	1.6	1.H	6	30	ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua	1	0	1	0	0	0	0	0
+corpus	*/1.H	D2	1	Bv7	Bb7#20	1.62	1.H	62	27	i to hou / kua moe / i to maro	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	1	Bv10	Bb10#22	1.62	1.H	62	24	ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko	0	0	0	1	0	0	0	0
+corpus	*/1.H	D2	1	Ev4	Eb4#19	1.62	1.H	62	31	henua / hoi atu / tagata	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	1	Ev8	Eb8#3	1.6	1.H	6	40	ku tu ua / te henua / te rima tu ua	0	0	0	0	0	1	0	0
+corpus	*/H.3	D2	1	Ab3	Ab3#1	62.3	H.3	62	1	no te moa tea / i haga te maro	0	0	0	0	0	0	0	0
+corpus	*/H.3	D2	1	Ev3	Eb3#17	6.3	H.3	6	29	kiore / reva ika / tama	0	0	0	0	0	0	0	0
+corpus	*/2.H	D2	1	Ab6	Ab6#39	2.6	2.H	6	49	i tona rima / i vai tau ihe / ka hora tona henua	0	0	0	0	0	1	0	0
+corpus	*/2.H	D2	1	Ab6	Ab6#41	2.6	2.H	6	51	ka hora tona henua / kua vaha / kua ki	0	0	0	0	0	0	0	0
+corpus	*/2.H	D2	1	Cb11	Cb11#25	2.62	2.H	62	27	te inoino / ka hoi ia / ku hurihia mai te tagata	0	0	0	0	0	0	1	0
+corpus	*/H.1	D2	1	Bv4	Bb4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	1	Bv8	Bb8#22	6.1	H.1	6	32	ma te hoko / kua pu te ariki / i mua kia ia	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	1	Bv9	Bb9#44	62.1	H.1	62	54	kua moe i te ragi / kua hua ia mai / ki te henua	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	1	Ev6	Eb6#37	6.1	H.1	6	2	te henua / kua vere te rima / rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	1	Ca6	Ca6#3	1.6	1.H	6	3	i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	1	Ca6	Ca6#11	1.6	1.H	6	9	te heheu ke / te niu kua huri / ki te vai	0	0	0	0	0	0	0	0
+pieza	C/1.H	D2	1	Ca6	Ca6#18	1.6	1.H	6	15	i te henua ma te rima / tagata oho rima / ki te marama	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	1	Cb1	Cb1#13	1.62	1.H	62	13	ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu	0	0	0	0	0	0	1	0
+pieza	C/1.H	D2	1	Cb3	Cb3#17	1.62	1.H	62	23	tagata hanau hia / kiore / henua	0	0	0	0	0	0	0	0
+pieza	C/1.H	D2	1	Cb3	Cb3#19	1.62	1.H	62	26	henua kua hoi / kua ka te ahi o te henua / o te henua kua hoi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D2	1	Cb3	Cb3#20	1.62	1.H	62	27	kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D2	1	Cb12	Cb12#4	1.62	1.H	62	4	te ika / te henua ma te hua / vai o maro hia	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	1	Bv4	Bb4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	1	Bv8	Bb8#22	6.1	H.1	6	32	ma te hoko / kua pu te ariki / i mua kia ia	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	1	Bv9	Bb9#44	62.1	H.1	62	54	kua moe i te ragi / kua hua ia mai / ki te henua	0	0	0	0	0	0	0	0
+pieza	B/1.H	D2	1	Bv4	Bb4#23	1.6	1.H	6	30	ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua	1	0	1	0	0	0	0	0
+pieza	B/1.H	D2	1	Bv7	Bb7#20	1.62	1.H	62	27	i to hou / kua moe / i to maro	0	0	0	0	0	0	0	0
+pieza	B/1.H	D2	1	Bv10	Bb10#22	1.62	1.H	62	24	ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko	0	0	0	1	0	0	0	0
+pieza	E/1.H	D2	1	Ev4	Eb4#19	1.62	1.H	62	31	henua / hoi atu / tagata	0	0	0	0	0	0	1	0
+pieza	E/1.H	D2	1	Ev8	Eb8#3	1.6	1.H	6	40	ku tu ua / te henua / te rima tu ua	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	2	Aa1	Aa1#86	1.6	1.H	6	96	e inoino / ko te tagata / kua ui / ki tona henua amoamo hia / ka tere koe	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	2	Aa4	Aa4#32	1.6	1.H	6	36	i te henua / ko te tagata kua ui / i tona henua / kua moe ia kua huru ia / i tona henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	2	Aa4	Aa4#40	1.6	1.H	6	45	ki te henua / ki uta ki te pito o te henua / ko te henua / ma to rima / kua mau i te ika	1	0	1	0	0	1	0	0
+corpus	*/1.H	D2	2	Aa7	Aa7#79	1.6	1.H	6	98	ko te henua / kua oho te rima / ma to ihe / ko te henua / maitaki	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	2	Ab1	Ab1#30	1.6	1.H	6	30	e hau tui ika / mo te rangi / mo te manu / rima oho / e paia	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	2	Ab5	Ab5#70	1.6	1.H	6	87	ma te hahe ia / ma te matariki / ma te inoino / ka hora te poporo ka maraga te poporo / i toona o te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	2	Ab8	Ab8#82	1.6	1.H	6	92	ihe ihe tau / ma te ua roa / ki te henua amo hia / ki te tagata ariga erua	0	0	0	0	1	0	0	0
+corpus	*/1.H	D2	2	Ca6	Ca6#3	1.6	1.H	6	3	erua hau tea / i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu / te henua ma te rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	2	Ca6	Ca6#11	1.6	1.H	6	9	te henua te rima / te heheu ke / te niu kua huri / ki te vai / manu teketeke ki ruga	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	2	Ca6	Ca6#18	1.6	1.H	6	15	kua aha te takaure / i te henua ma te rima / tagata oho rima / ki te marama / koia kua oho	0	0	0	0	0	1	0	0
+corpus	*/1.H	D2	2	Cb1	Cb1#13	1.62	1.H	62	13	hiko o tea / ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu / ki te ragi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	2	Cb3	Cb3#17	1.62	1.H	62	23	manu rere / tagata hanau hia / kiore / henua / henua kua hoi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	2	Cb3	Cb3#19	1.62	1.H	62	26	henua / henua kua hoi / kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	2	Cb3	Cb3#20	1.62	1.H	62	27	henua kua hoi / kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi / kiore	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	2	Cb12	Cb12#4	1.62	1.H	62	4	te ua / te ika / te henua ma te hua / vai o maro hia / oho te vae	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	2	Bv4	Bb4#23	1.6	1.H	6	30	e tagata haati era / ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi	1	0	1	0	0	0	0	0
+corpus	*/1.H	D2	2	Bv7	Bb7#20	1.62	1.H	62	27	kua maga / i to hou / kua moe / i to maro / ku vero	0	0	0	0	0	0	0	0
+corpus	*/1.H	D2	2	Bv10	Bb10#22	1.62	1.H	62	24	ka hahau hia / ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko / ka oho ka rere ki te manu vaero rua ma te hokohuki	0	0	0	1	0	0	0	0
+corpus	*/1.H	D2	2	Ev4	Eb4#19	1.62	1.H	62	31	te ariki / henua / hoi atu / tagata / te rakau	0	0	0	0	0	0	1	0
+corpus	*/1.H	D2	2	Ev8	Eb8#3	1.6	1.H	6	40	ku rave te rima / ku tu ua / te henua / te rima tu ua / e tagata haha rei	0	0	0	1	0	1	0	0
+corpus	*/H.3	D2	2	Ab3	Ab3#1	62.3	H.3	62	1	no te moa tea / i haga te maro / o te moa tea	0	0	0	0	0	0	0	0
+corpus	*/H.3	D2	2	Ev3	Eb3#17	6.3	H.3	6	29	henua / kiore / reva ika / tama / kua reva te ika	0	0	0	0	0	0	0	0
+corpus	*/2.H	D2	2	Ab6	Ab6#39	2.6	2.H	6	49	maitaki o te inoino / i tona rima / i vai tau ihe / ka hora tona henua / kua vaha	0	0	0	0	0	1	0	0
+corpus	*/2.H	D2	2	Ab6	Ab6#41	2.6	2.H	6	51	i vai tau ihe / ka hora tona henua / kua vaha / kua ki / ki tona henua	0	0	0	0	0	0	0	0
+corpus	*/2.H	D2	2	Cb11	Cb11#25	2.62	2.H	62	27	henua kihikihi / te inoino / ka hoi ia / ku hurihia mai te tagata / tagata iri	0	0	0	0	0	0	1	0
+corpus	*/H.1	D2	2	Bv4	Bb4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere / a uta	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	2	Bv8	Bb8#22	6.1	H.1	6	32	ku hou ua / ma te hoko / kua pu te ariki / i mua kia ia / mai tae puhi i te ahi	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	2	Bv9	Bb9#44	62.1	H.1	62	54	kua moe mai kia ia / kua moe i te ragi / kua hua ia mai / ki te henua / kua hua ko te poporo	0	0	0	0	0	0	0	0
+corpus	*/H.1	D2	2	Ev6	Eb6#37	6.1	H.1	6	2	te henua / kua vere te rima / rima / henua	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	2	Ca6	Ca6#3	1.6	1.H	6	3	erua hau tea / i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu / te henua ma te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	2	Ca6	Ca6#11	1.6	1.H	6	9	te henua te rima / te heheu ke / te niu kua huri / ki te vai / manu teketeke ki ruga	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	2	Ca6	Ca6#18	1.6	1.H	6	15	kua aha te takaure / i te henua ma te rima / tagata oho rima / ki te marama / koia kua oho	0	0	0	0	0	1	0	0
+pieza	C/1.H	D2	2	Cb1	Cb1#13	1.62	1.H	62	13	hiko o tea / ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu / ki te ragi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D2	2	Cb3	Cb3#17	1.62	1.H	62	23	manu rere / tagata hanau hia / kiore / henua / henua kua hoi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D2	2	Cb3	Cb3#19	1.62	1.H	62	26	henua / henua kua hoi / kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi	0	0	0	0	0	0	1	0
+pieza	C/1.H	D2	2	Cb3	Cb3#20	1.62	1.H	62	27	henua kua hoi / kua ka te ahi o te henua / o te henua kua hoi / ko te henua kua vero te ahi / kiore	0	0	0	0	0	0	1	0
+pieza	C/1.H	D2	2	Cb12	Cb12#4	1.62	1.H	62	4	te ua / te ika / te henua ma te hua / vai o maro hia / oho te vae	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	2	Bv4	Bb4#2	6.1	H.1	6	2	kua huki / ko te maro / ko te vere / a uta	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	2	Bv8	Bb8#22	6.1	H.1	6	32	ku hou ua / ma te hoko / kua pu te ariki / i mua kia ia / mai tae puhi i te ahi	0	0	0	0	0	0	0	0
+pieza	B/H.1	D2	2	Bv9	Bb9#44	62.1	H.1	62	54	kua moe mai kia ia / kua moe i te ragi / kua hua ia mai / ki te henua / kua hua ko te poporo	0	0	0	0	0	0	0	0
+pieza	B/1.H	D2	2	Bv4	Bb4#23	1.6	1.H	6	30	e tagata haati era / ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua / mai tae hua tu ki te verega o te ragi	1	0	1	0	0	0	0	0
+pieza	B/1.H	D2	2	Bv7	Bb7#20	1.62	1.H	62	27	kua maga / i to hou / kua moe / i to maro / ku vero	0	0	0	0	0	0	0	0
+pieza	B/1.H	D2	2	Bv10	Bb10#22	1.62	1.H	62	24	ka hahau hia / ma te maitaki / koia kua oho / kua rave i to henua te moa gutu pikopiko / ka oho ka rere ki te manu vaero rua ma te hokohuki	0	0	0	1	0	0	0	0
+pieza	E/1.H	D2	2	Ev4	Eb4#19	1.62	1.H	62	31	te ariki / henua / hoi atu / tagata / te rakau	0	0	0	0	0	0	1	0
+pieza	E/1.H	D2	2	Ev8	Eb8#3	1.6	1.H	6	40	ku rave te rima / ku tu ua / te henua / te rima tu ua / e tagata haha rei	0	0	0	1	0	1	0	0
+corpus	*/1.H	RRC	0	Aa1	Ar1-087	1.6	1.H	6	97	ki tona henua amoamo hia	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Aa4	Ar4-040	1.6	1.H	6	45	ko te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Ab1	Av1-030	1.6	1.H	6	30	mo te manu	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Ab5	Av5-070	1.6	1.H	6	87	ma te inoino	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Ab8	Av8-082	1.6	1.H	6	92	ki te henua amo hia	0	0	0	0	1	0	0	0
+corpus	*/1.H	RRC	0	Ca6	Cr6-003	1.6	1.H	6	3	kua hau te hau o to hau tea	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Ca6	Cr6-007	1.6	1.H	6	6	etoru kiore	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Ca6	Cr6-011	1.6	1.H	6	9	te niu kua huri	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Ca6	Cr6-018	1.6	1.H	6	15	tagata oho rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	0	Cb1	Cv1-013	1.62	1.H	62	13	manu rere	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Cb12	Cv12-004	1.62	1.H	62	4	te henua ma te hua	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Bv4	Bb4-023	1.6	1.H	6	29	ki te kava e kua huri ko to hatu	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	0	Ev4	Ev4-019	1.62	1.H	62	32	tagata	0	0	0	0	0	0	0	0
+corpus	*/420.H	RRC	0	Aa2	Ar2-011	420.62	420.H	62	11	e tai	0	0	0	0	0	0	0	0
+corpus	*/420.H	RRC	0	Aa5	Ar5-076	420.6	420.H	6	85	o mauga tuu tara	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	0	Aa2	Ar2-026	290.6	290.H	6	27	koia	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	0	Cb7	Cv7-025	290.6	290.H	6	28	ki te ragi	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	0	Bv5	Bb5-007	290.62	290.H	62	9	kua kake ko apareha	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	0	Ev5	Ev5-008	290.62	290.H	62	35	koia kua hoi	0	0	0	0	0	0	1	0
+corpus	*/200.H	RRC	0	Aa2	Ar2-066	200.6	200.H	6	68	ki te honu	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	0	Aa6	Ar6-010	200.6	200.H	6	10	ko te nahe pugapuga	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	0	Aa7	Ar7-006	200.62	200.H	62	7	kua mau ia i te nuku i te rima	1	0	1	0	0	1	0	0
+corpus	*/200.H	RRC	0	Cb9	Cv9-002	200.62	200.H	62	2	kua tere	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	0	Cb9	Cv9-004	200.62	200.H	62	4	kua oho	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	0	Br1	Ba1-032	200.6	200.H	6	31	haga	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	0	Bv1	Bb1-008	200.6	200.H	6	9	manu ka rere ia	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	0	Bv1	Bb1-015	200.62	200.H	62	17	kua rere ia ki te veveke	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	0	Bv6	Bb6-036	200.6	200.H	6	42	ko te manu kua mau i te poporo	1	0	1	0	0	0	0	0
+corpus	*/200.H	RRC	0	Bv7	Bb7-007	200.6	200.H	6	9	ku hakatepe ia	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	0	Er6	Er6-014	200.6	200.H	6	17	ko koe	0	0	0	0	0	0	0	0
+corpus	*/200.H.3	RRC	0	Aa2	Ar2-070	200.6.3	200.H.3	6	72	ma te maro	0	0	0	0	0	0	0	0
+corpus	*/200.H.3	RRC	0	Ab2	Av2-041	200.6.3	200.H.3	6	43	tagata maú	0	1	1	0	0	0	0	0
+corpus	*/200.H.3	RRC	0	Bv12	Bb12-022	200.62.3	200.H.3	62	29	ki te tagata	0	0	0	0	0	0	0	0
+corpus	*/200.H.3	RRC	0	Ev1	Ev1-011	200.6.3	200.H.3	6	31	vai oka hia	0	0	0	0	0	0	0	0
+corpus	*/H.3	RRC	0	Ab3	Av3-001	62.3	H.3	62	1	no te moa tea	0	0	0	0	0	0	0	0
+corpus	*/H.3	RRC	0	Ev3	Ev3-017	6.3	H.3	6	29	reva ika	0	0	0	0	0	0	0	0
+corpus	*/2.H	RRC	0	Ab6	Av6-039	2.6	2.H	6	49	i vai tau ihe	0	0	0	0	0	0	0	0
+corpus	*/2.H	RRC	0	Cb11	Cv11-025	2.62	2.H	62	27	ka hoi ia	0	0	0	0	0	0	1	0
+corpus	*/2b.H	RRC	0	Br4	Ba4-002	2b.6	2b.H	6	2	ki to mata	0	0	0	0	0	0	0	0
+corpus	*/2b.H	RRC	0	Br6	Ba6-033	2b.6	2b.H	6	42	e kura rere te manu ki te toki	0	0	0	0	0	0	0	0
+corpus	*/2b.H	RRC	0	Bv6	Bb6-007	2b.62	2b.H	62	8	ki to maitaki	0	0	0	0	0	0	0	0
+corpus	*/H.9	RRC	0	Br5	Ba5-037	6.9	H.9	6	28	ki te nuku	0	0	0	0	0	0	0	0
+corpus	*/H.9	RRC	0	Ev7	Ev7-031	62.9	H.9	62	14	te koka	0	0	0	0	0	0	0	0
+corpus	*/256.H	RRC	0	Br10	Ba10-006	256.62	256.H	62	7	kua hakatetea ko raua	0	0	0	0	0	0	0	0
+corpus	*/256.H	RRC	0	Ev2	Ev2-022	256.6	256.H	6	12	aveave te kahi	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	0	Bv4	Bb4-002	6.1	H.1	6	1	kua huki	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	0	Bv8	Bb8-022	6.1	H.1	6	32	kua pu te ariki	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	0	Bv9	Bb9-044	62.1	H.1	62	53	kua moe i te ragi	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	0	Ev6	Ev6-038	6.1	H.1	6	1	te henua	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	0	Ev6	Ev6-037	6.1	H.1	6	2	kua vere te rima	0	0	0	0	0	1	0	0
+corpus	*/22.H	RRC	0	Ev1	Ev1-032	22.6	22.H	6	9	ka tu i te toga te manu	0	0	0	0	0	0	0	0
+corpus	*/22.H	RRC	0	Ev1	Ev1-025	22.6	22.H	6	16	kava haaati	0	0	0	0	0	0	0	0
+corpus	*/22.H	RRC	0	Ev6	Ev6-030	22.62	22.H	62	11	e ihe hio rua te hokohuki	0	0	0	0	0	0	0	0
+pieza	A/420.H	RRC	0	Aa2	Ar2-011	420.62	420.H	62	11	e tai	0	0	0	0	0	0	0	0
+pieza	A/420.H	RRC	0	Aa5	Ar5-076	420.6	420.H	6	85	o mauga tuu tara	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	0	Aa2	Ar2-066	200.6	200.H	6	68	ki te honu	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	0	Aa6	Ar6-010	200.6	200.H	6	10	ko te nahe pugapuga	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	0	Aa7	Ar7-006	200.62	200.H	62	7	kua mau ia i te nuku i te rima	1	0	1	0	0	1	0	0
+pieza	C/1.H	RRC	0	Ca6	Cr6-003	1.6	1.H	6	3	kua hau te hau o to hau tea	0	0	0	0	0	0	0	0
+pieza	C/1.H	RRC	0	Ca6	Cr6-007	1.6	1.H	6	6	etoru kiore	0	0	0	0	0	0	0	0
+pieza	C/1.H	RRC	0	Ca6	Cr6-011	1.6	1.H	6	9	te niu kua huri	0	0	0	0	0	0	0	0
+pieza	C/1.H	RRC	0	Ca6	Cr6-018	1.6	1.H	6	15	tagata oho rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	RRC	0	Cb1	Cv1-013	1.62	1.H	62	13	manu rere	0	0	0	0	0	0	0	0
+pieza	C/1.H	RRC	0	Cb12	Cv12-004	1.62	1.H	62	4	te henua ma te hua	0	0	0	0	0	0	0	0
+pieza	B/200.H	RRC	0	Br1	Ba1-032	200.6	200.H	6	31	haga	0	0	0	0	0	0	0	0
+pieza	B/200.H	RRC	0	Bv1	Bb1-008	200.6	200.H	6	9	manu ka rere ia	0	0	0	0	0	0	0	0
+pieza	B/200.H	RRC	0	Bv1	Bb1-015	200.62	200.H	62	17	kua rere ia ki te veveke	0	0	0	0	0	0	0	0
+pieza	B/200.H	RRC	0	Bv6	Bb6-036	200.6	200.H	6	42	ko te manu kua mau i te poporo	1	0	1	0	0	0	0	0
+pieza	B/200.H	RRC	0	Bv7	Bb7-007	200.6	200.H	6	9	ku hakatepe ia	0	0	0	0	0	0	0	0
+pieza	B/2b.H	RRC	0	Br4	Ba4-002	2b.6	2b.H	6	2	ki to mata	0	0	0	0	0	0	0	0
+pieza	B/2b.H	RRC	0	Br6	Ba6-033	2b.6	2b.H	6	42	e kura rere te manu ki te toki	0	0	0	0	0	0	0	0
+pieza	B/2b.H	RRC	0	Bv6	Bb6-007	2b.62	2b.H	62	8	ki to maitaki	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	0	Bv4	Bb4-002	6.1	H.1	6	1	kua huki	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	0	Bv8	Bb8-022	6.1	H.1	6	32	kua pu te ariki	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	0	Bv9	Bb9-044	62.1	H.1	62	53	kua moe i te ragi	0	0	0	0	0	0	0	0
+pieza	E/22.H	RRC	0	Ev1	Ev1-032	22.6	22.H	6	9	ka tu i te toga te manu	0	0	0	0	0	0	0	0
+pieza	E/22.H	RRC	0	Ev1	Ev1-025	22.6	22.H	6	16	kava haaati	0	0	0	0	0	0	0	0
+pieza	E/22.H	RRC	0	Ev6	Ev6-030	22.62	22.H	62	11	e ihe hio rua te hokohuki	0	0	0	0	0	0	0	0
+linea	Bv1/200.H	RRC	0	Bv1	Bb1-008	200.6	200.H	6	9	manu ka rere ia	0	0	0	0	0	0	0	0
+linea	Bv1/200.H	RRC	0	Bv1	Bb1-015	200.62	200.H	62	17	kua rere ia ki te veveke	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	1	Aa1	Ar1-087	1.6	1.H	6	97	kua ui / ki tona henua amoamo hia / ka tere koe	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	1	Aa4	Ar4-040	1.6	1.H	6	45	ki uta ki te pito o te henua / ko te henua / ma to rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	1	Ab1	Av1-030	1.6	1.H	6	30	mo te rangi / mo te manu / rima oho	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	1	Ab5	Av5-070	1.6	1.H	6	87	ma te matariki / ma te inoino / ka hora te poporo ka maraga te poporo	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	1	Ab8	Av8-082	1.6	1.H	6	92	ma te ua roa / ki te henua amo hia / ki te tagata ariga erua	0	0	0	0	1	0	0	0
+corpus	*/1.H	RRC	1	Ca6	Cr6-003	1.6	1.H	6	3	i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	1	Ca6	Cr6-007	1.6	1.H	6	6	te henua ma te rima / etoru kiore / te henua te rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	1	Ca6	Cr6-011	1.6	1.H	6	9	te heheu ke / te niu kua huri / ki te vai	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	1	Ca6	Cr6-018	1.6	1.H	6	15	i te henua ma te rima / tagata oho rima / ki te marama	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	1	Cb1	Cv1-013	1.62	1.H	62	13	ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu	0	0	0	0	0	0	1	0
+corpus	*/1.H	RRC	1	Cb12	Cv12-004	1.62	1.H	62	4	te ika / te henua ma te hua / vai o maro hia	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	1	Bv4	Bb4-023	1.6	1.H	6	29	e tagata haati era / ki te kava e kua huri ko to hatu / e tagata mau i te maro e	1	0	1	0	0	0	0	0
+corpus	*/1.H	RRC	1	Ev4	Ev4-019	1.62	1.H	62	32	hoi atu / tagata / te rakau	0	0	0	0	0	0	1	0
+corpus	*/420.H	RRC	1	Aa2	Ar2-011	420.62	420.H	62	11	ka pu i te tamaiti / e tai / ka hora	0	0	0	0	0	0	0	0
+corpus	*/420.H	RRC	1	Aa5	Ar5-076	420.6	420.H	6	85	a ia hanau mai / o mauga tuu tara / e kua moe te goe e hiko	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	1	Aa2	Ar2-026	290.6	290.H	6	27	ko te tuu o te toga / koia / ka rogo ia	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	1	Cb7	Cv7-025	290.6	290.H	6	28	tagata rima oho ki te kihikihi / ki te ragi / koia ra kua mau	1	0	1	0	0	1	0	0
+corpus	*/290.H	RRC	1	Bv5	Bb5-007	290.62	290.H	62	9	kua kake ko reha / kua kake ko apareha / mai tae tuki to haga	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	1	Ev5	Ev5-008	290.62	290.H	62	35	te toka i haga hia / koia kua hoi / ko te rei	0	0	0	0	0	0	1	0
+corpus	*/200.H	RRC	1	Aa2	Ar2-066	200.6	200.H	6	68	ka rogo / ki te honu / no te henua	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	1	Aa6	Ar6-010	200.6	200.H	6	10	ma to ua / ko te nahe pugapuga / mea roa te tai o te henua	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	1	Aa7	Ar7-006	200.62	200.H	62	7	ma to ragi / kua mau ia i te nuku i te rima / moa kai hia ki te tagata	1	0	1	0	0	1	0	0
+corpus	*/200.H	RRC	1	Cb9	Cv9-002	200.62	200.H	62	2	vai o ero hia / kua tere / ki te marama	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	1	Cb9	Cv9-004	200.62	200.H	62	4	ki te marama / kua oho / ki te rei	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	1	Br1	Ba1-032	200.6	200.H	6	31	ko te tagata / haga / i te moa	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	1	Bv1	Bb1-008	200.6	200.H	6	9	kua mau i te ahi / manu ka rere ia / ki te tagata	1	0	1	0	0	0	0	0
+corpus	*/200.H	RRC	1	Bv1	Bb1-015	200.62	200.H	62	17	mai tae rere te manu ki te mea maa i te rima / kua rere ia ki te veveke / mai tae hokohuki	0	0	0	0	0	1	0	0
+corpus	*/200.H	RRC	1	Bv6	Bb6-036	200.6	200.H	6	42	mau i te poporo / ko te manu kua mau i te poporo / kua oho te tagata	1	0	1	0	0	0	0	0
+corpus	*/200.H	RRC	1	Bv7	Bb7-007	200.6	200.H	6	9	o to haga mama ia / ku hakatepe ia / ki to maitaki	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	1	Er6	Er6-014	200.6	200.H	6	17	mauga / ko koe / henua	0	0	0	0	0	0	0	0
+corpus	*/200.H.3	RRC	1	Aa2	Ar2-070	200.6.3	200.H.3	6	72	ka ero nei ia / ma te maro / i vai o rima	0	0	0	0	0	1	0	0
+corpus	*/200.H.3	RRC	1	Ab2	Av2-041	200.6.3	200.H.3	6	43	i te ragi / tagata maú / maro	0	1	1	0	0	0	0	0
+corpus	*/200.H.3	RRC	1	Bv12	Bb12-022	200.62.3	200.H.3	62	29	e rima oho / ki te tagata / hahau i to maro	0	0	0	0	0	1	0	0
+corpus	*/200.H.3	RRC	1	Ev1	Ev1-011	200.6.3	200.H.3	6	31	e rima o te ariki / vai oka hia / te kihikihi	0	0	0	0	0	1	0	0
+corpus	*/H.3	RRC	1	Ab3	Av3-001	62.3	H.3	62	1	no te moa tea / i haga te maro	0	0	0	0	0	0	0	0
+corpus	*/H.3	RRC	1	Ev3	Ev3-017	6.3	H.3	6	29	kiore / reva ika / tama	0	0	0	0	0	0	0	0
+corpus	*/2.H	RRC	1	Ab6	Av6-039	2.6	2.H	6	49	i tona rima / i vai tau ihe / ka hora tona henua	0	0	0	0	0	1	0	0
+corpus	*/2.H	RRC	1	Cb11	Cv11-025	2.62	2.H	62	27	te inoino / ka hoi ia / ku hurihia mai te tagata	0	0	0	0	0	0	1	0
+corpus	*/2b.H	RRC	1	Br4	Ba4-002	2b.6	2b.H	6	2	kua rere te tagata / ki to mata / o to rima	0	0	0	0	0	1	0	0
+corpus	*/2b.H	RRC	1	Br6	Ba6-033	2b.6	2b.H	6	42	ki te manu / e kura rere te manu ki te toki / kua topa te kovare	0	0	0	0	0	0	0	0
+corpus	*/2b.H	RRC	1	Bv6	Bb6-007	2b.62	2b.H	62	8	koia kua huki / ki to maitaki / e mai tae harehare matagi	0	0	0	0	0	0	0	0
+corpus	*/H.9	RRC	1	Br5	Ba5-037	6.9	H.9	6	28	e niu tapatuu ko te pa kua pa / ki te nuku / ko te rima kua noho	0	0	0	0	0	1	0	0
+corpus	*/H.9	RRC	1	Ev7	Ev7-031	62.9	H.9	62	14	te hokohuki / te koka / hagahaga mai o te ragi	0	0	0	0	0	0	0	0
+corpus	*/256.H	RRC	1	Br10	Ba10-006	256.62	256.H	62	7	kua hora koia / kua hakatetea ko raua / ki to ihe	0	0	0	0	0	0	0	0
+corpus	*/256.H	RRC	1	Ev2	Ev2-022	256.6	256.H	6	12	kiore / aveave te kahi / hokohuki	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	1	Bv4	Bb4-002	6.1	H.1	6	1	kua huki / ko te maro	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	1	Bv8	Bb8-022	6.1	H.1	6	32	ma te hoko / kua pu te ariki / i mua kia ia	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	1	Bv9	Bb9-044	62.1	H.1	62	53	kua moe mai kia ia / kua moe i te ragi / kua hua ia mai	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	1	Ev6	Ev6-038	6.1	H.1	6	1	te henua / kua vere te rima	0	0	0	0	0	1	0	0
+corpus	*/H.1	RRC	1	Ev6	Ev6-037	6.1	H.1	6	2	te henua / kua vere te rima / rima	0	0	0	0	0	1	0	0
+corpus	*/22.H	RRC	1	Ev1	Ev1-032	22.6	22.H	6	9	hua te vaero / ka tu i te toga te manu / ka viri e taka	0	0	0	0	0	0	0	0
+corpus	*/22.H	RRC	1	Ev1	Ev1-025	22.6	22.H	6	16	hokohuki / kava haaati / tapamea	0	0	0	0	0	0	0	0
+corpus	*/22.H	RRC	1	Ev6	Ev6-030	22.62	22.H	62	11	kua huki / e ihe hio rua te hokohuki / ihe hoko	0	0	0	0	0	0	0	0
+pieza	A/420.H	RRC	1	Aa2	Ar2-011	420.62	420.H	62	11	ka pu i te tamaiti / e tai / ka hora	0	0	0	0	0	0	0	0
+pieza	A/420.H	RRC	1	Aa5	Ar5-076	420.6	420.H	6	85	a ia hanau mai / o mauga tuu tara / e kua moe te goe e hiko	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	1	Aa2	Ar2-066	200.6	200.H	6	68	ka rogo / ki te honu / no te henua	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	1	Aa6	Ar6-010	200.6	200.H	6	10	ma to ua / ko te nahe pugapuga / mea roa te tai o te henua	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	1	Aa7	Ar7-006	200.62	200.H	62	7	ma to ragi / kua mau ia i te nuku i te rima / moa kai hia ki te tagata	1	0	1	0	0	1	0	0
+pieza	C/1.H	RRC	1	Ca6	Cr6-003	1.6	1.H	6	3	i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu	0	0	0	0	0	1	0	0
+pieza	C/1.H	RRC	1	Ca6	Cr6-007	1.6	1.H	6	6	te henua ma te rima / etoru kiore / te henua te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	RRC	1	Ca6	Cr6-011	1.6	1.H	6	9	te heheu ke / te niu kua huri / ki te vai	0	0	0	0	0	0	0	0
+pieza	C/1.H	RRC	1	Ca6	Cr6-018	1.6	1.H	6	15	i te henua ma te rima / tagata oho rima / ki te marama	0	0	0	0	0	1	0	0
+pieza	C/1.H	RRC	1	Cb1	Cv1-013	1.62	1.H	62	13	ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu	0	0	0	0	0	0	1	0
+pieza	C/1.H	RRC	1	Cb12	Cv12-004	1.62	1.H	62	4	te ika / te henua ma te hua / vai o maro hia	0	0	0	0	0	0	0	0
+pieza	B/200.H	RRC	1	Br1	Ba1-032	200.6	200.H	6	31	ko te tagata / haga / i te moa	0	0	0	0	0	0	0	0
+pieza	B/200.H	RRC	1	Bv1	Bb1-008	200.6	200.H	6	9	kua mau i te ahi / manu ka rere ia / ki te tagata	1	0	1	0	0	0	0	0
+pieza	B/200.H	RRC	1	Bv1	Bb1-015	200.62	200.H	62	17	mai tae rere te manu ki te mea maa i te rima / kua rere ia ki te veveke / mai tae hokohuki	0	0	0	0	0	1	0	0
+pieza	B/200.H	RRC	1	Bv6	Bb6-036	200.6	200.H	6	42	mau i te poporo / ko te manu kua mau i te poporo / kua oho te tagata	1	0	1	0	0	0	0	0
+pieza	B/200.H	RRC	1	Bv7	Bb7-007	200.6	200.H	6	9	o to haga mama ia / ku hakatepe ia / ki to maitaki	0	0	0	0	0	0	0	0
+pieza	B/2b.H	RRC	1	Br4	Ba4-002	2b.6	2b.H	6	2	kua rere te tagata / ki to mata / o to rima	0	0	0	0	0	1	0	0
+pieza	B/2b.H	RRC	1	Br6	Ba6-033	2b.6	2b.H	6	42	ki te manu / e kura rere te manu ki te toki / kua topa te kovare	0	0	0	0	0	0	0	0
+pieza	B/2b.H	RRC	1	Bv6	Bb6-007	2b.62	2b.H	62	8	koia kua huki / ki to maitaki / e mai tae harehare matagi	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	1	Bv4	Bb4-002	6.1	H.1	6	1	kua huki / ko te maro	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	1	Bv8	Bb8-022	6.1	H.1	6	32	ma te hoko / kua pu te ariki / i mua kia ia	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	1	Bv9	Bb9-044	62.1	H.1	62	53	kua moe mai kia ia / kua moe i te ragi / kua hua ia mai	0	0	0	0	0	0	0	0
+pieza	E/22.H	RRC	1	Ev1	Ev1-032	22.6	22.H	6	9	hua te vaero / ka tu i te toga te manu / ka viri e taka	0	0	0	0	0	0	0	0
+pieza	E/22.H	RRC	1	Ev1	Ev1-025	22.6	22.H	6	16	hokohuki / kava haaati / tapamea	0	0	0	0	0	0	0	0
+pieza	E/22.H	RRC	1	Ev6	Ev6-030	22.62	22.H	62	11	kua huki / e ihe hio rua te hokohuki / ihe hoko	0	0	0	0	0	0	0	0
+linea	Bv1/200.H	RRC	1	Bv1	Bb1-008	200.6	200.H	6	9	kua mau i te ahi / manu ka rere ia / ki te tagata	1	0	1	0	0	0	0	0
+linea	Bv1/200.H	RRC	1	Bv1	Bb1-015	200.62	200.H	62	17	mai tae rere te manu ki te mea maa i te rima / kua rere ia ki te veveke / mai tae hokohuki	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	2	Aa1	Ar1-087	1.6	1.H	6	97	ko te tagata / kua ui / ki tona henua amoamo hia / ka tere koe / e ahine poopouo	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	2	Aa4	Ar4-040	1.6	1.H	6	45	ki te henua / ki uta ki te pito o te henua / ko te henua / ma to rima / kua mau i te ika	1	0	1	0	0	1	0	0
+corpus	*/1.H	RRC	2	Ab1	Av1-030	1.6	1.H	6	30	e hau tui ika / mo te rangi / mo te manu / rima oho / e paia	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	2	Ab5	Av5-070	1.6	1.H	6	87	ma te hahe ia / ma te matariki / ma te inoino / ka hora te poporo ka maraga te poporo / i toona o te henua	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	2	Ab8	Av8-082	1.6	1.H	6	92	ihe ihe tau / ma te ua roa / ki te henua amo hia / ki te tagata ariga erua	0	0	0	0	1	0	0	0
+corpus	*/1.H	RRC	2	Ca6	Cr6-003	1.6	1.H	6	3	erua hau tea / i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu / te henua ma te rima	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	2	Ca6	Cr6-007	1.6	1.H	6	6	kua hipu koia etoru hipu / te henua ma te rima / etoru kiore / te henua te rima / te heheu ke	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	2	Ca6	Cr6-011	1.6	1.H	6	9	te henua te rima / te heheu ke / te niu kua huri / ki te vai / manu teketeke ki ruga	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	2	Ca6	Cr6-018	1.6	1.H	6	15	kua aha te takaure / i te henua ma te rima / tagata oho rima / ki te marama / koia kua oho	0	0	0	0	0	1	0	0
+corpus	*/1.H	RRC	2	Cb1	Cv1-013	1.62	1.H	62	13	hiko o tea / ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu / ki te ragi	0	0	0	0	0	0	1	0
+corpus	*/1.H	RRC	2	Cb12	Cv12-004	1.62	1.H	62	4	te ua / te ika / te henua ma te hua / vai o maro hia / oho te vae	0	0	0	0	0	0	0	0
+corpus	*/1.H	RRC	2	Bv4	Bb4-023	1.6	1.H	6	29	koia kua mau i te maro / e tagata haati era / ki te kava e kua huri ko to hatu / e tagata mau i te maro e / kua vere ki te henua	1	0	1	0	0	0	0	0
+corpus	*/1.H	RRC	2	Ev4	Ev4-019	1.62	1.H	62	32	henua / hoi atu / tagata / te rakau / te rakau	0	0	0	0	0	0	1	0
+corpus	*/420.H	RRC	2	Aa2	Ar2-011	420.62	420.H	62	11	i te mahigo / ka pu i te tamaiti / e tai / ka hora / ka tetea	0	0	0	0	0	0	0	0
+corpus	*/420.H	RRC	2	Aa5	Ar5-076	420.6	420.H	6	85	ku vovou mai / a ia hanau mai / o mauga tuu tara / e kua moe te goe e hiko / ko te mauga	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	2	Aa2	Ar2-026	290.6	290.H	6	27	koia / ko te tuu o te toga / koia / ka rogo ia / ki toga	0	0	0	0	0	0	0	0
+corpus	*/290.H	RRC	2	Cb7	Cv7-025	290.6	290.H	6	28	tagata ka pau / tagata rima oho ki te kihikihi / ki te ragi / koia ra kua mau / i te ahi	1	0	1	0	0	1	0	0
+corpus	*/290.H	RRC	2	Bv5	Bb5-007	290.62	290.H	62	9	kua kake o manava te kahini / kua kake ko reha / kua kake ko apareha / mai tae tuki to haga / mai tae oho te rima	0	0	0	0	0	1	0	0
+corpus	*/290.H	RRC	2	Ev5	Ev5-008	290.62	290.H	62	35	te henua / te toka i haga hia / koia kua hoi / ko te rei / henua	0	0	0	0	0	0	1	0
+corpus	*/200.H	RRC	2	Aa2	Ar2-066	200.6	200.H	6	68	ki te hoga / ka rogo / ki te honu / no te henua / ka hua nei te poporo	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	2	Aa6	Ar6-010	200.6	200.H	6	10	kua rere te moa erua / ma to ua / ko te nahe pugapuga / mea roa te tai o te henua / kua rere kua oho mai	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	2	Aa7	Ar7-006	200.62	200.H	62	7	ihe tao mau / ma to ragi / kua mau ia i te nuku i te rima / moa kai hia ki te tagata / ki te maitaki oona	1	0	1	0	0	1	0	0
+corpus	*/200.H	RRC	2	Cb9	Cv9-002	200.62	200.H	62	2	vai o ero hia / kua tere / ki te marama / kua oho	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	2	Cb9	Cv9-004	200.62	200.H	62	4	kua tere / ki te marama / kua oho / ki te rei / ku mata kuku	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	2	Br1	Ba1-032	200.6	200.H	6	31	i te henua / ko te tagata / haga / i te moa / kua tuu	0	0	0	0	0	0	0	0
+corpus	*/200.H	RRC	2	Bv1	Bb1-008	200.6	200.H	6	9	i te ika / kua mau i te ahi / manu ka rere ia / ki te tagata / ka rere ki te huaga	1	0	1	0	0	0	0	0
+corpus	*/200.H	RRC	2	Bv1	Bb1-015	200.62	200.H	62	17	e kua hakaagana ko te ariki / mai tae rere te manu ki te mea maa i te rima / kua rere ia ki te veveke / mai tae hokohuki / ia koia ra	0	0	0	0	0	1	0	0
+corpus	*/200.H	RRC	2	Bv6	Bb6-036	200.6	200.H	6	42	kua rere te manu / mau i te poporo / ko te manu kua mau i te poporo / kua oho te tagata / kua oho ki mua kia ia	1	0	1	0	0	0	0	0
+corpus	*/200.H	RRC	2	Bv7	Bb7-007	200.6	200.H	6	9	mai tae oho atu ki te rima / o to haga mama ia / ku hakatepe ia / ki to maitaki / ko agaagata hagu atu ki te tokerau	0	0	0	0	0	1	0	0
+corpus	*/200.H	RRC	2	Er6	Er6-014	200.6	200.H	6	17	hakatupu / mauga / ko koe / henua / tagata	0	0	0	0	0	0	0	0
+corpus	*/200.H.3	RRC	2	Aa2	Ar2-070	200.6.3	200.H.3	6	72	ka hua nei te poporo / ka ero nei ia / ma te maro / i vai o rima / ma te nuku	0	0	0	0	0	1	0	0
+corpus	*/200.H.3	RRC	2	Ab2	Av2-041	200.6.3	200.H.3	6	43	noho / i te ragi / tagata maú / maro / ki te vai i puna rua	0	1	1	0	0	0	0	0
+corpus	*/200.H.3	RRC	2	Bv12	Bb12-022	200.62.3	200.H.3	62	29	mai tae rutu hia te pahu / e rima oho / ki te tagata / hahau i to maro / ka rere te manu	0	0	0	0	0	1	0	0
+corpus	*/200.H.3	RRC	2	Ev1	Ev1-011	200.6.3	200.H.3	6	31	tagata haga i te kihikihi / e rima o te ariki / vai oka hia / te kihikihi / te tagata	0	0	0	0	0	1	0	0
+corpus	*/H.3	RRC	2	Ab3	Av3-001	62.3	H.3	62	1	no te moa tea / i haga te maro / o te moa tea	0	0	0	0	0	0	0	0
+corpus	*/H.3	RRC	2	Ev3	Ev3-017	6.3	H.3	6	29	henua / kiore / reva ika / tama / kua reva te ika	0	0	0	0	0	0	0	0
+corpus	*/2.H	RRC	2	Ab6	Av6-039	2.6	2.H	6	49	maitaki o te inoino / i tona rima / i vai tau ihe / ka hora tona henua / kua vaha	0	0	0	0	0	1	0	0
+corpus	*/2.H	RRC	2	Cb11	Cv11-025	2.62	2.H	62	27	henua kihikihi / te inoino / ka hoi ia / ku hurihia mai te tagata / tagata iri	0	0	0	0	0	0	1	0
+corpus	*/2b.H	RRC	2	Br4	Ba4-002	2b.6	2b.H	6	2	kua rere te tagata / ki to mata / o to rima / eko hoko	0	0	0	0	0	1	0	0
+corpus	*/2b.H	RRC	2	Br6	Ba6-033	2b.6	2b.H	6	42	kua rere te toki / ki te manu / e kura rere te manu ki te toki / kua topa te kovare / ko te tagata oho	0	0	0	0	0	0	0	0
+corpus	*/2b.H	RRC	2	Bv6	Bb6-007	2b.62	2b.H	62	8	ki to maro / koia kua huki / ki to maitaki / e mai tae harehare matagi / ku kikiu	0	0	0	0	0	0	0	0
+corpus	*/H.9	RRC	2	Br5	Ba5-037	6.9	H.9	6	28	kia atua mago / e niu tapatuu ko te pa kua pa / ki te nuku / ko te rima kua noho / ki te ragi kua o ki to pure	0	0	0	0	0	1	0	0
+corpus	*/H.9	RRC	2	Ev7	Ev7-031	62.9	H.9	62	14	kua rere te veveke / te hokohuki / te koka / hagahaga mai o te ragi / te kihikihi	0	0	0	0	0	0	0	0
+corpus	*/256.H	RRC	2	Br10	Ba10-006	256.62	256.H	62	7	kua hakaora ia raua / kua hora koia / kua hakatetea ko raua / ki to ihe / kua rere ki ruga	0	0	0	0	0	0	0	0
+corpus	*/256.H	RRC	2	Ev2	Ev2-022	256.6	256.H	6	12	o te henua / kiore / aveave te kahi / hokohuki / mata tata te kahi	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	2	Bv4	Bb4-002	6.1	H.1	6	1	kua huki / ko te maro / ko te vere	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	2	Bv8	Bb8-022	6.1	H.1	6	32	ku hou ua / ma te hoko / kua pu te ariki / i mua kia ia / mai tae puhi i te ahi	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	2	Bv9	Bb9-044	62.1	H.1	62	53	o tagata itiiti / kua moe mai kia ia / kua moe i te ragi / kua hua ia mai / ki te henua	0	0	0	0	0	0	0	0
+corpus	*/H.1	RRC	2	Ev6	Ev6-038	6.1	H.1	6	1	te henua / kua vere te rima / rima	0	0	0	0	0	1	0	0
+corpus	*/H.1	RRC	2	Ev6	Ev6-037	6.1	H.1	6	2	te henua / kua vere te rima / rima / henua	0	0	0	0	0	1	0	0
+corpus	*/22.H	RRC	2	Ev1	Ev1-032	22.6	22.H	6	9	tagata puoko kore / hua te vaero / ka tu i te toga te manu / ka viri e taka / ka viri ka taka	0	0	0	0	0	0	0	0
+corpus	*/22.H	RRC	2	Ev1	Ev1-025	22.6	22.H	6	16	te rima / hokohuki / kava haaati / tapamea / te hau tea	0	0	0	0	0	1	0	0
+corpus	*/22.H	RRC	2	Ev6	Ev6-030	22.62	22.H	62	11	te manu / kua huki / e ihe hio rua te hokohuki / ihe hoko / tagata	0	0	0	0	0	0	0	0
+pieza	A/420.H	RRC	2	Aa2	Ar2-011	420.62	420.H	62	11	i te mahigo / ka pu i te tamaiti / e tai / ka hora / ka tetea	0	0	0	0	0	0	0	0
+pieza	A/420.H	RRC	2	Aa5	Ar5-076	420.6	420.H	6	85	ku vovou mai / a ia hanau mai / o mauga tuu tara / e kua moe te goe e hiko / ko te mauga	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	2	Aa2	Ar2-066	200.6	200.H	6	68	ki te hoga / ka rogo / ki te honu / no te henua / ka hua nei te poporo	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	2	Aa6	Ar6-010	200.6	200.H	6	10	kua rere te moa erua / ma to ua / ko te nahe pugapuga / mea roa te tai o te henua / kua rere kua oho mai	0	0	0	0	0	0	0	0
+pieza	A/200.H	RRC	2	Aa7	Ar7-006	200.62	200.H	62	7	ihe tao mau / ma to ragi / kua mau ia i te nuku i te rima / moa kai hia ki te tagata / ki te maitaki oona	1	0	1	0	0	1	0	0
+pieza	C/1.H	RRC	2	Ca6	Cr6-003	1.6	1.H	6	3	erua hau tea / i te henua i te rima / kua hau te hau o to hau tea / kua hipu koia etoru hipu / te henua ma te rima	0	0	0	0	0	1	0	0
+pieza	C/1.H	RRC	2	Ca6	Cr6-007	1.6	1.H	6	6	kua hipu koia etoru hipu / te henua ma te rima / etoru kiore / te henua te rima / te heheu ke	0	0	0	0	0	1	0	0
+pieza	C/1.H	RRC	2	Ca6	Cr6-011	1.6	1.H	6	9	te henua te rima / te heheu ke / te niu kua huri / ki te vai / manu teketeke ki ruga	0	0	0	0	0	1	0	0
+pieza	C/1.H	RRC	2	Ca6	Cr6-018	1.6	1.H	6	15	kua aha te takaure / i te henua ma te rima / tagata oho rima / ki te marama / koia kua oho	0	0	0	0	0	1	0	0
+pieza	C/1.H	RRC	2	Cb1	Cv1-013	1.62	1.H	62	13	hiko o tea / ka higa te ao ko te henua ra ma te hoi atua / manu rere / kua rere ga manu / ki te ragi	0	0	0	0	0	0	1	0
+pieza	C/1.H	RRC	2	Cb12	Cv12-004	1.62	1.H	62	4	te ua / te ika / te henua ma te hua / vai o maro hia / oho te vae	0	0	0	0	0	0	0	0
+pieza	B/200.H	RRC	2	Br1	Ba1-032	200.6	200.H	6	31	i te henua / ko te tagata / haga / i te moa / kua tuu	0	0	0	0	0	0	0	0
+pieza	B/200.H	RRC	2	Bv1	Bb1-008	200.6	200.H	6	9	i te ika / kua mau i te ahi / manu ka rere ia / ki te tagata / ka rere ki te huaga	1	0	1	0	0	0	0	0
+pieza	B/200.H	RRC	2	Bv1	Bb1-015	200.62	200.H	62	17	e kua hakaagana ko te ariki / mai tae rere te manu ki te mea maa i te rima / kua rere ia ki te veveke / mai tae hokohuki / ia koia ra	0	0	0	0	0	1	0	0
+pieza	B/200.H	RRC	2	Bv6	Bb6-036	200.6	200.H	6	42	kua rere te manu / mau i te poporo / ko te manu kua mau i te poporo / kua oho te tagata / kua oho ki mua kia ia	1	0	1	0	0	0	0	0
+pieza	B/200.H	RRC	2	Bv7	Bb7-007	200.6	200.H	6	9	mai tae oho atu ki te rima / o to haga mama ia / ku hakatepe ia / ki to maitaki / ko agaagata hagu atu ki te tokerau	0	0	0	0	0	1	0	0
+pieza	B/2b.H	RRC	2	Br4	Ba4-002	2b.6	2b.H	6	2	kua rere te tagata / ki to mata / o to rima / eko hoko	0	0	0	0	0	1	0	0
+pieza	B/2b.H	RRC	2	Br6	Ba6-033	2b.6	2b.H	6	42	kua rere te toki / ki te manu / e kura rere te manu ki te toki / kua topa te kovare / ko te tagata oho	0	0	0	0	0	0	0	0
+pieza	B/2b.H	RRC	2	Bv6	Bb6-007	2b.62	2b.H	62	8	ki to maro / koia kua huki / ki to maitaki / e mai tae harehare matagi / ku kikiu	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	2	Bv4	Bb4-002	6.1	H.1	6	1	kua huki / ko te maro / ko te vere	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	2	Bv8	Bb8-022	6.1	H.1	6	32	ku hou ua / ma te hoko / kua pu te ariki / i mua kia ia / mai tae puhi i te ahi	0	0	0	0	0	0	0	0
+pieza	B/H.1	RRC	2	Bv9	Bb9-044	62.1	H.1	62	53	o tagata itiiti / kua moe mai kia ia / kua moe i te ragi / kua hua ia mai / ki te henua	0	0	0	0	0	0	0	0
+pieza	E/22.H	RRC	2	Ev1	Ev1-032	22.6	22.H	6	9	tagata puoko kore / hua te vaero / ka tu i te toga te manu / ka viri e taka / ka viri ka taka	0	0	0	0	0	0	0	0
+pieza	E/22.H	RRC	2	Ev1	Ev1-025	22.6	22.H	6	16	te rima / hokohuki / kava haaati / tapamea / te hau tea	0	0	0	0	0	1	0	0
+pieza	E/22.H	RRC	2	Ev6	Ev6-030	22.62	22.H	62	11	te manu / kua huki / e ihe hio rua te hokohuki / ihe hoko / tagata	0	0	0	0	0	0	0	0
+linea	Bv1/200.H	RRC	2	Bv1	Bb1-008	200.6	200.H	6	9	i te ika / kua mau i te ahi / manu ka rere ia / ki te tagata / ka rere ki te huaga	1	0	1	0	0	0	0	0
+linea	Bv1/200.H	RRC	2	Bv1	Bb1-015	200.62	200.H	62	17	e kua hakaagana ko te ariki / mai tae rere te manu ki te mea maa i te rima / kua rere ia ki te veveke / mai tae hokohuki / ia koia ra	0	0	0	0	0	1	0	0

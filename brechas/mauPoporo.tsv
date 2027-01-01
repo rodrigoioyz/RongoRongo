@@ -1,0 +1,25 @@
+c	id	W	voz	G	g6	g62	g74	g32	g34
+T	Bv4	42	e tagata mau / i te poporo	31=700.69 32=32 33=200.32 34=91.32	0	0	0	1	0
+T	Bv4	44	e tamaheka / kua mau i te poporo	33=200.32 34=91.32 35=739.3 36=739	0	0	0	1	0
+T	Bv6	41	kua rere te manu / mau i te poporo	33=2 34=600.32 35=600.32 36=206 37=326	0	0	0	1	0
+T	Bv6	42	mau i te poporo / ko te manu kua mau i te poporo	34=600.32 35=600.32 36=206 37=326 38=326	0	0	0	1	0
+T	Bv12	46	ko te manu / mau i te poporo	32=400.32 33=? 34=400.32	0	0	0	1	0
+T	Bv12	49	manu / mau i te poporo	34=400.32 35=2.3 36=445y.3	0	0	0	1	0
+D1	Bv4	42	e tagata mau / i te poporo	31=700.69 32=32 33=200.32 34=91.32	0	0	0	1	0
+D1	Bv4	44	e tamaheka / kua mau i te poporo	33=200.32 34=91.32 35=739.3 36=739	0	0	0	1	0
+D1	Bv6	41	kua rere te manu / mau i te poporo	33=2 34=600.32 35=600.32 36=206 37=326	0	0	0	1	0
+D1	Bv6	42	mau i te poporo / ko te manu kua mau i te poporo	34=600.32 35=600.32 36=206 37=326 38=326	0	0	0	1	0
+D1	Bv12	46	ko te manu / mau i te poporo	32=400.32 33=0 34=400.32	0	0	0	1	0
+D1	Bv12	49	manu / mau i te poporo	34=400.32 35=2.3 36=445.3	0	0	0	1	0
+D2	Bv4	42	e tagata mau / i te poporo	31=32 32=200.32 33=91.32 34=739.3	0	0	0	1	0
+D2	Bv4	44	e tamaheka / kua mau i te poporo	32=200.32 33=91.32 34=739.3 35=739	0	0	0	1	0
+D2	Bv6	41	kua rere te manu / mau i te poporo	33=2 34=600.32 35=600.32 36=206 37=326	0	0	0	1	0
+D2	Bv6	42	mau i te poporo / ko te manu kua mau i te poporo	34=600.32 35=600.32 36=206 37=326 38=326	0	0	0	1	0
+D2	Bv12	46	ko te manu / mau i te poporo	32=14 33=400.32 34=0 35=400.32	0	0	0	1	0
+D2	Bv12	49	manu / mau i te poporo	35=400.32 36=2.3 37=445.3	0	0	0	1	0
+RRC	Bv4	42	e tagata mau / i te poporo	31=32 32=200.32 33=90a.32 34=739.3	0	0	0	1	0
+RRC	Bv4	44	e tamaheka / kua mau i te poporo	33=90a.32 34=739.3 35=739	0	0	0	1	0
+RRC	Bv6	41	kua rere te manu / mau i te poporo	33=2b 34=600.32 35=600. 36=200.6 37=226	1	0	0	1	0
+RRC	Bv6	42	mau i te poporo / ko te manu kua mau i te poporo	34=600.32 35=600. 36=200.6 37=226 38=226	1	0	0	1	0
+RRC	Bv12	46	ko te manu / mau i te poporo	33=14 34=600.32 35=83 36=600.32	0	0	0	1	0
+RRC	Bv12	49	manu / mau i te poporo	35=83 36=600.32 37=2.3 38=10.670.3	0	0	0	1	0
