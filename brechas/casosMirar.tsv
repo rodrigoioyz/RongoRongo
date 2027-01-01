@@ -1,0 +1,817 @@
+c	id	modo	radio	W	verbo	persona	ki	valor	refs	texto
+T	Aa1	puro	2	1	ui	1	1	-	-	tagata ui
+T	Aa1	puro	2	96	ui	0	1	-	-	kua ui
+T	Aa1	puro	2	101	oho	0	0	-	-	kua oho
+T	Aa3	puro	2	3	oho	0	1	-	-	kua oho koia
+T	Aa3	puro	2	33	oho	0	0	-	-	oho rei
+T	Aa3	puro	2	34	oho	0	0	-	-	ka oho
+T	Aa3	puro	2	36	oho	0	0	-	-	koia ka oho
+T	Aa3	puro	2	39	oho	0	1	-	-	e rei oho
+T	Aa3	puro	2	42	oho	0	0	-	-	kua oho ia tona hanau
+T	Aa3	puro	2	53	ui	0	1	301	Aa3#49	kua ui
+T	Aa3	puro	2	56	oho	0	1	-	-	a ika oho
+T	Aa3	puro	2	73	oho	0	0	-	-	kua oho te harehare matagi
+T	Aa4	puro	2	22	oho	0	0	-	-	kua oho oia
+T	Aa4	puro	2	23	oho	0	0	-	-	kua oho
+T	Aa4	puro	2	24	oho	0	0	-	-	te ahine oho
+T	Aa4	puro	2	35	ui	1	0	-	-	ko te tagata kua ui
+T	Aa4	puro	2	39	oho	0	0	-	-	kua oho te vae
+T	Aa4	puro	2	59	ui	0	1	-	-	ko te manu ui
+T	Aa5	puro	2	25	ui	1	0	-	-	ko te tagata kua ui
+T	Aa5	puro	2	60	oho	0	1	-	-	kua moe kua oho
+T	Aa5	puro	2	76	oho	0	1	-	-	kua here ia kua oho
+T	Aa5	puro	2	90	ui	1	1	-	-	ko te tagata ui
+T	Aa6	puro	2	12	oho	0	1	-	-	kua rere kua oho mai
+T	Aa6	puro	2	30	oho	0	1	-	-	mai tae oho mai
+T	Aa6	puro	2	59	oho	0	1	-	-	mai tae pu ia mai tae oho
+T	Aa6	puro	2	66	ui	1	0	-	-	kua ui i te tagata tegatega i mua i moe ai
+T	Aa6	puro	2	68	ui	1	1	-	-	ko te tagata kua ui
+T	Aa6	puro	2	86	oho	0	1	-	-	mai tae oho ki te marama
+T	Aa7	puro	2	1	oho	0	1	-	-	kua oho kia ia
+T	Aa7	puro	2	36	ui	1	0	-	-	rere te tagata ui
+T	Aa7	puro	2	42	oho	1	0	-	-	kua oho te tagata
+T	Aa7	puro	2	69	oho	1	0	-	-	kua oho te vae o te tagata
+T	Aa7	puro	2	97	oho	0	0	-	-	kua oho te rima
+T	Aa7	puro	2	105	oho	0	1	-	-	kua oho ia
+T	Aa8	puro	2	10	oho	1	1	-	-	ko te tagata rima oho ki te henua
+T	Aa8	puro	2	12	oho	0	1	-	-	oho ki te ragi
+T	Aa8	puro	2	52	oho	0	1	-	-	kua oho ia ki tona henua
+T	Aa8	puro	2	61	oho	0	0	-	-	kua oho ia te maitaki
+T	Aa8	puro	2	102	oho	0	1	-	-	ko te vae kua oho
+T	Aa8	puro	2	105	ui	0	0	-	-	mai tae e ui hia mai
+T	Aa8	puro	2	106	oho	1	1	-	-	kua oho te tagata
+T	Ab1	puro	2	14	oho	0	0	-	-	ko te rei oho ia mai
+T	Ab1	puro	2	31	oho	0	0	-	-	rima oho
+T	Ab2	puro	2	10	oho	0	0	-	-	te ura oho
+T	Ab2	puro	2	55	ui	0	1	-	-	ui ki te henua
+T	Ab2	puro	2	76	ui	0	0	-	-	ui maitaki
+T	Ab3	puro	2	43	ui	0	1	-	-	ko te manu ka ui
+T	Ab3	puro	2	56	ui	0	1	-	-	ko te rima ui ki te taoraa
+T	Ab3	puro	2	95	ui	0	0	-	-	te ui mai
+T	Ab3	puro	2	102	ui	0	1	-	-	e henua ui ki te vai
+T	Ab4	puro	2	88	oho	1	1	-	-	tagata oho
+T	Ab5	puro	2	26	oho	0	0	-	-	ko te vae oho
+T	Ab5	puro	2	30	ui	1	1	-	-	o te tagata ui ki te tahana
+T	Ab6	puro	2	9	oho	0	0	-	-	kua oho ia
+T	Ab6	puro	2	20	oho	1	1	-	-	e tagata kua oho
+T	Ab6	puro	2	26	oho	0	1	-	-	kua oho ki te ua roa
+T	Ab6	puro	2	30	ui	0	1	-	-	kua ui ki tona rei
+T	Ab6	puro	2	114	ui	0	1	-	-	ka ui ki te inoino
+T	Ab7	puro	2	47	oho	1	1	-	-	kua oho ki te tagata hanau ia
+T	Ab7	puro	2	49	oho	0	1	-	-	kua oho ki tona moa
+T	Ab7	puro	2	51	ui	0	1	-	-	kua ui ki tona manu
+T	Ab7	puro	2	63	oho	0	0	-	-	kua oho te rima
+T	Ab7	puro	2	73	ui	0	0	-	-	i ui
+T	Ab7	puro	2	82	ui	0	1	-	-	kua ui ki te hetuu
+T	Ab7	puro	2	87	ui	0	1	-	-	ui ki te henua
+T	Ab7	puro	2	89	ui	0	1	-	-	kua ui ki tona rona
+T	Ab8	puro	2	19	ui	0	1	-	-	ko te ui ki te hetu
+T	Ab8	puro	2	60	oho	0	1	-	-	ka oho mai koe ki te ika
+T	Ca2	puro	2	4	oho	1	1	-	-	tagata oho ki tona huaga
+T	Ca2	puro	2	5	oho	0	0	-	-	kua oho
+T	Ca2	puro	2	8	oho	1	1	-	-	tagata oho
+T	Ca2	puro	2	10	oho	1	1	-	-	tagata oho ki roto o to vai
+T	Ca2	puro	2	13	oho	1	1	-	-	tagata oho
+T	Ca6	puro	2	15	oho	1	1	-	-	tagata oho rima
+T	Ca6	puro	2	17	oho	0	1	-	-	koia kua oho
+T	Ca8	puro	2	2	oho	1	0	-	-	tagata oho marama
+T	Ca8	puro	2	10	oho	1	0	-	-	tagata oho marama
+T	Ca9	puro	2	2	oho	0	1	-	-	koia kua oho
+T	Ca10	puro	2	5	oho	0	0	-	-	kua oho te rima kua kai
+T	Ca10	puro	2	19	oho	0	0	-	-	te moko oho mai
+T	Ca12	puro	2	9	oho	0	1	-	-	oho te vae
+T	Ca12	puro	2	11	oho	0	0	-	-	kua oho ra
+T	Ca12	puro	2	14	oho	0	0	-	-	oho te vae
+T	Ca12	puro	2	17	oho	0	0	-	-	oho te vae
+T	Ca12	puro	2	19	oho	0	0	-	-	oho te vae
+T	Ca12	puro	2	28	oho	0	0	-	-	oho te rima o te niu
+T	Ca13	puro	2	5	oho	0	0	-	-	koia ra kua oho
+T	Ca13	puro	2	20	oho	0	0	-	-	oho te vae
+T	Cb3	puro	2	2	oho	0	1	-	-	ka oho
+T	Cb7	puro	2	27	oho	1	1	-	-	tagata rima oho ki te kihikihi
+T	Cb9	puro	2	4	oho	0	1	-	-	kua oho
+T	Cb9	puro	2	16	oho	0	0	-	-	oho te vae
+T	Cb9	puro	2	18	oho	0	0	-	-	oho te vae
+T	Cb9	puro	2	20	oho	0	0	-	-	oho te vae
+T	Cb9	puro	2	33	oho	1	0	-	-	tagata oho maitaki
+T	Cb10	puro	2	11	oho	0	0	-	-	ko te rima kua oho
+T	Cb10	puro	2	15	oho	0	0	-	-	ka oho te kihikihi o te henua
+T	Cb12	puro	2	6	oho	0	0	-	-	oho te vae
+T	Cb12	puro	2	8	oho	1	0	-	-	tagata oho
+T	Cb12	puro	2	9	oho	1	0	-	-	te hau tea ka oho te tagata
+T	Cb13	puro	2	27	oho	0	0	-	-	oho te vae
+T	Br1	puro	2	19	oho	0	1	-	-	kua oho ia ki te henua
+T	Br1	puro	2	21	oho	0	0	-	-	ka oho koe
+T	Br2	puro	2	16	oho	0	1	-	-	ko te rima kua oho
+T	Br2	puro	2	38	oho	0	1	-	-	kua oho te rima
+T	Br3	puro	2	12	oho	0	1	-	-	e kua oho tona tahina ki mua
+T	Br3	puro	2	18	oho	0	0	-	-	kua oho kua ara
+T	Br3	puro	2	34	oho	0	1	-	-	ki vai tagi rua koia kua oho
+T	Br3	puro	2	36	oho	1	1	-	-	ko te tagata kua oho
+T	Br3	puro	2	37	oho	1	1	-	-	ki te tauuru ko te tagata kua oho
+T	Br3	puro	2	39	oho	1	1	-	-	ko te tagata kua oho ki tona agaaga
+T	Br4	puro	2	6	oho	1	1	-	-	e tagata oho
+T	Br4	puro	2	11	oho	1	0	-	-	eko te tagata kua oho
+T	Br4	puro	2	14	oho	1	1	-	-	e tagata aha e rua mai tae e oho ki te tagata
+T	Br4	puro	2	21	oho	0	1	-	-	e kua tuu ko te vaero kua oho
+T	Br5	puro	2	13	oho	0	1	-	-	eko te manu kua oho ki te toa
+T	Br5	puro	2	18	oho	0	1	-	-	rere ki uta eko te toki kua oho ki te ravarava
+T	Br5	puro	2	23	oho	0	0	-	-	mai tae oho te manu rere
+T	Br5	puro	2	31	oho	0	1	-	-	kua oho te rima ki te hare pure
+T	Br6	puro	2	44	oho	1	1	-	-	ko te tagata oho
+T	Br6	puro	2	46	oho	0	1	-	-	kua oho koe ki te raa e ki te va roa
+T	Br6	puro	2	47	oho	1	1	-	-	eko te tagata kua oho
+T	Br6	puro	2	52	oho	1	1	-	-	ko te tagata kua oho
+T	Br7	puro	2	9	oho	0	1	381	Br7#8	e manu oho era
+T	Br7	puro	2	17	oho	1	1	-	-	e tagata oho era
+T	Br7	puro	2	46	oho	1	0	-	-	e tagata oho era
+T	Br8	puro	2	1	oho	0	1	-	-	kua oho ki te nuku honu
+T	Br8	puro	2	24	oho	0	1	-	-	kua oho to vae
+T	Br8	puro	2	25	oho	1	1	-	-	ki te tagata oho i mua
+T	Br8	puro	2	39	oho	1	0	-	-	eko te tagata rima oho
+T	Bv1	puro	2	4	oho	1	1	-	-	na te tagata kua oho
+T	Bv1	puro	2	30	oho	0	0	-	-	vae oho
+T	Bv2	puro	2	29	oho	1	1	-	-	e tagata rima oho
+T	Bv2	puro	2	31	oho	0	0	-	-	ka oho mai te vae
+T	Bv2	puro	2	36	oho	0	0	-	-	oho mai te vae
+T	Bv4	puro	2	13	oho	0	0	-	-	kua oho mai i te maro
+T	Bv4	puro	2	19	oho	0	1	-	-	ki to vae oho
+T	Bv4	puro	2	25	oho	0	0	-	-	vae oho
+T	Bv5	puro	2	11	oho	0	0	-	-	mai tae oho te rima
+T	Bv5	puro	2	13	oho	0	1	-	-	ko te rima e oho ki to kava
+T	Bv5	puro	2	18	ui	0	1	-	-	kua ui ki te maitaki
+T	Bv5	puro	2	21	oho	0	1	-	-	kua oho ia
+T	Bv5	puro	2	25	oho	0	1	-	-	koia ra kua oho ki tona mea hakavari oona
+T	Bv5	puro	2	28	oho	0	1	-	-	mai tae e oho ki te vaha toga
+T	Bv5	puro	2	30	oho	1	1	-	-	mai tae oho te tagata
+T	Bv5	puro	2	32	ui	1	1	-	-	e tagata ui ki to maitaki
+T	Bv5	puro	2	35	oho	0	1	-	-	e kua oho te rima
+T	Bv5	puro	2	37	oho	0	1	-	-	ko te vai kua oho ki te mea
+T	Bv5	puro	2	38	oho	1	1	-	-	ko te tagata kua oho
+T	Bv5	puro	2	41	oho	1	1	-	-	e tagata oho e
+T	Bv5	puro	2	47	oho	1	1	-	-	ko te tagata kua oho kua hakapura ia
+T	Bv6	puro	2	37	oho	1	0	-	-	kua oho te tagata
+T	Bv6	puro	2	43	oho	1	0	-	-	kua oho te tagata
+T	Bv6	puro	2	44	oho	0	1	-	-	kua oho ki mua kia ia
+T	Bv6	puro	2	45	oho	0	0	-	-	kai tae e oho
+T	Bv7	puro	2	7	oho	0	1	-	-	mai tae oho atu ki te rima
+T	Bv7	puro	2	17	oho	1	0	381	Bv7#13	ko te tagata oho ia
+T	Bv7	puro	2	18	oho	0	0	-	-	ka oho oia
+T	Bv7	puro	2	39	oho	0	0	-	-	kua oho kua moe
+T	Bv8	puro	2	35	oho	0	1	-	-	kua oho te rima ki te henua
+T	Bv8	puro	2	36	oho	0	1	-	-	koia kua oho ki te henua
+T	Bv9	puro	2	7	oho	0	1	-	-	ku oho mai ki to rima
+T	Bv9	puro	2	11	oho	1	0	-	-	ko te tagata kua oho
+T	Bv10	puro	2	24	oho	0	0	-	-	koia kua oho
+T	Bv10	puro	2	26	oho	0	1	-	-	ka oho ka rere ki te manu vaero rua ma te hokohuki
+T	Bv10	puro	2	42	oho	0	1	-	-	mai tae oho ki to toga
+T	Bv11	puro	2	11	oho	1	0	-	-	e tagata rua kua oho kua hua
+T	Bv11	puro	2	16	oho	0	1	-	-	kua oho ki te henua
+T	Bv11	puro	2	18	oho	1	1	-	-	e tagata oho era
+T	Bv11	puro	2	20	oho	0	0	-	-	ka oho te rei
+T	Bv11	puro	2	25	oho	0	1	-	-	kua oho
+T	Bv11	puro	2	33	oho	0	0	-	-	kua oho ia i te henua
+T	Bv11	puro	2	36	oho	0	0	-	-	ka oho
+T	Bv11	puro	2	39	oho	0	1	-	-	ka oho korua
+T	Bv12	puro	2	8	ui	0	1	-	-	ui ki te mata mai tae e haga hia
+T	Bv12	puro	2	14	oho	1	1	-	-	ko te tagata kua oho
+T	Bv12	puro	2	17	oho	0	1	-	-	mai tae oho te rima
+T	Bv12	puro	2	28	oho	0	1	-	-	e rima oho
+T	Bv12	puro	2	36	oho	1	1	-	-	e tagata vae oho
+T	Er1	puro	2	10	oho	0	1	-	-	kua oho ki te marama
+T	Er1	puro	2	21	oho	0	1	-	-	kua oho ki toona o te marama
+T	Er1	puro	2	23	oho	0	1	-	-	ka oho koe
+T	Er1	puro	2	34	oho	0	0	-	-	kua oho i mua kia ia
+T	Er2	puro	2	10	oho	0	1	-	-	kua oho ki te marama
+T	Er2	puro	2	11	oho	1	1	-	-	e tagata oho era
+T	Er2	puro	2	27	oho	1	1	-	-	e tagata oho era
+T	Er2	puro	2	29	oho	0	1	-	-	kua oho koe
+T	Er2	puro	2	44	oho	0	1	-	-	oho ki to vai
+T	Er3	puro	2	13	oho	0	1	-	-	kua oho
+T	Er4	puro	2	5	oho	0	0	-	-	kua oho
+T	Er5	puro	2	1	oho	1	0	-	-	tagata oho
+T	Er5	puro	2	29	oho	1	0	-	-	tagata rima oho
+T	Er6	puro	2	1	oho	0	0	-	-	kua oho mai kua hokohuki mai
+T	Er6	puro	2	9	oho	0	0	-	-	oho
+T	Er9	puro	2	3	oho	0	0	-	-	oho te vae
+T	Er9	puro	2	5	oho	0	0	-	-	kua oho te vae
+T	Ev1	puro	2	6	oho	0	0	-	-	oho hukiga
+T	Ev2	puro	2	21	oho	1	1	-	-	tagata oho
+T	Ev2	puro	2	39	oho	0	0	-	-	kua oho
+T	Ev3	puro	2	45	oho	0	0	-	-	oho mai kia ia
+T	Ev5	puro	2	39	oho	0	0	-	-	kua oho mai koe
+T	Ev7	puro	2	9	oho	0	0	-	-	kua oho mai kua hua
+T	Ev8	puro	2	10	oho	0	0	-	-	kua oho mai
+T	Ev8	puro	2	36	oho	0	0	-	-	kua oho ku tutu
+D1	Aa1	puro	2	1	ui	1	1	-	-	tagata ui
+D1	Aa1	puro	2	96	ui	0	1	-	-	kua ui
+D1	Aa1	puro	2	101	oho	0	0	-	-	kua oho
+D1	Aa3	puro	2	3	oho	0	1	-	-	kua oho koia
+D1	Aa3	puro	2	33	oho	0	0	-	-	oho rei
+D1	Aa3	puro	2	34	oho	0	0	-	-	ka oho
+D1	Aa3	puro	2	36	oho	0	0	-	-	koia ka oho
+D1	Aa3	puro	2	39	oho	0	1	-	-	e rei oho
+D1	Aa3	puro	2	42	oho	0	0	-	-	kua oho ia tona hanau
+D1	Aa3	puro	2	53	ui	0	1	301	Aa3#49	kua ui
+D1	Aa3	puro	2	56	oho	0	1	-	-	a ika oho
+D1	Aa3	puro	2	73	oho	0	0	-	-	kua oho te harehare matagi
+D1	Aa4	puro	2	22	oho	0	0	-	-	kua oho oia
+D1	Aa4	puro	2	23	oho	0	0	-	-	kua oho
+D1	Aa4	puro	2	24	oho	0	0	-	-	te ahine oho
+D1	Aa4	puro	2	35	ui	1	0	-	-	ko te tagata kua ui
+D1	Aa4	puro	2	39	oho	0	0	-	-	kua oho te vae
+D1	Aa4	puro	2	59	ui	0	1	-	-	ko te manu ui
+D1	Aa5	puro	2	25	ui	1	0	-	-	ko te tagata kua ui
+D1	Aa5	puro	2	60	oho	0	1	-	-	kua moe kua oho
+D1	Aa5	puro	2	76	oho	0	1	-	-	kua here ia kua oho
+D1	Aa5	puro	2	90	ui	1	1	-	-	ko te tagata ui
+D1	Aa6	puro	2	12	oho	0	1	-	-	kua rere kua oho mai
+D1	Aa6	puro	2	30	oho	0	1	-	-	mai tae oho mai
+D1	Aa6	puro	2	59	oho	0	1	-	-	mai tae pu ia mai tae oho
+D1	Aa6	puro	2	66	ui	1	0	-	-	kua ui i te tagata tegatega i mua i moe ai
+D1	Aa6	puro	2	68	ui	1	1	-	-	ko te tagata kua ui
+D1	Aa6	puro	2	86	oho	0	1	-	-	mai tae oho ki te marama
+D1	Aa7	puro	2	1	oho	0	1	-	-	kua oho kia ia
+D1	Aa7	puro	2	36	ui	1	0	-	-	rere te tagata ui
+D1	Aa7	puro	2	42	oho	1	0	-	-	kua oho te tagata
+D1	Aa7	puro	2	69	oho	1	0	-	-	kua oho te vae o te tagata
+D1	Aa7	puro	2	97	oho	0	0	-	-	kua oho te rima
+D1	Aa7	puro	2	105	oho	0	1	-	-	kua oho ia
+D1	Aa8	puro	2	10	oho	1	1	-	-	ko te tagata rima oho ki te henua
+D1	Aa8	puro	2	12	oho	0	1	-	-	oho ki te ragi
+D1	Aa8	puro	2	52	oho	0	1	-	-	kua oho ia ki tona henua
+D1	Aa8	puro	2	61	oho	0	0	-	-	kua oho ia te maitaki
+D1	Aa8	puro	2	102	oho	0	1	-	-	ko te vae kua oho
+D1	Aa8	puro	2	105	ui	0	0	-	-	mai tae e ui hia mai
+D1	Aa8	puro	2	106	oho	1	1	-	-	kua oho te tagata
+D1	Ab1	puro	2	14	oho	0	0	-	-	ko te rei oho ia mai
+D1	Ab1	puro	2	31	oho	0	0	-	-	rima oho
+D1	Ab2	puro	2	10	oho	0	0	-	-	te ura oho
+D1	Ab2	puro	2	55	ui	0	1	-	-	ui ki te henua
+D1	Ab2	puro	2	76	ui	0	0	-	-	ui maitaki
+D1	Ab3	puro	2	43	ui	0	1	-	-	ko te manu ka ui
+D1	Ab3	puro	2	56	ui	0	1	-	-	ko te rima ui ki te taoraa
+D1	Ab3	puro	2	95	ui	0	0	-	-	te ui mai
+D1	Ab3	puro	2	102	ui	0	1	-	-	e henua ui ki te vai
+D1	Ab4	puro	2	88	oho	1	1	-	-	tagata oho
+D1	Ab5	puro	2	26	oho	0	0	-	-	ko te vae oho
+D1	Ab5	puro	2	30	ui	1	1	-	-	o te tagata ui ki te tahana
+D1	Ab6	puro	2	9	oho	0	0	-	-	kua oho ia
+D1	Ab6	puro	2	20	oho	1	1	-	-	e tagata kua oho
+D1	Ab6	puro	2	26	oho	0	1	-	-	kua oho ki te ua roa
+D1	Ab6	puro	2	30	ui	0	1	-	-	kua ui ki tona rei
+D1	Ab6	puro	2	114	ui	0	1	-	-	ka ui ki te inoino
+D1	Ab7	puro	2	47	oho	1	1	-	-	kua oho ki te tagata hanau ia
+D1	Ab7	puro	2	49	oho	0	1	-	-	kua oho ki tona moa
+D1	Ab7	puro	2	51	ui	0	1	-	-	kua ui ki tona manu
+D1	Ab7	puro	2	63	oho	0	0	-	-	kua oho te rima
+D1	Ab7	puro	2	73	ui	0	0	-	-	i ui
+D1	Ab7	puro	2	82	ui	0	1	-	-	kua ui ki te hetuu
+D1	Ab7	puro	2	87	ui	0	1	-	-	ui ki te henua
+D1	Ab7	puro	2	89	ui	0	1	-	-	kua ui ki tona rona
+D1	Ab8	puro	2	19	ui	0	1	-	-	ko te ui ki te hetu
+D1	Ab8	puro	2	60	oho	0	1	-	-	ka oho mai koe ki te ika
+D1	Ca2	puro	2	4	oho	1	1	-	-	tagata oho ki tona huaga
+D1	Ca2	puro	2	5	oho	0	0	-	-	kua oho
+D1	Ca2	puro	2	8	oho	1	1	-	-	tagata oho
+D1	Ca2	puro	2	10	oho	1	1	-	-	tagata oho ki roto o to vai
+D1	Ca2	puro	2	13	oho	1	1	-	-	tagata oho
+D1	Ca6	puro	2	15	oho	1	1	-	-	tagata oho rima
+D1	Ca6	puro	2	17	oho	0	1	-	-	koia kua oho
+D1	Ca8	puro	2	2	oho	1	0	-	-	tagata oho marama
+D1	Ca8	puro	2	10	oho	1	0	-	-	tagata oho marama
+D1	Ca9	puro	2	2	oho	0	1	-	-	koia kua oho
+D1	Ca10	puro	2	5	oho	0	0	-	-	kua oho te rima kua kai
+D1	Ca10	puro	2	19	oho	0	0	-	-	te moko oho mai
+D1	Ca12	puro	2	9	oho	0	1	-	-	oho te vae
+D1	Ca12	puro	2	11	oho	0	0	-	-	kua oho ra
+D1	Ca12	puro	2	14	oho	0	0	-	-	oho te vae
+D1	Ca12	puro	2	17	oho	0	0	-	-	oho te vae
+D1	Ca12	puro	2	19	oho	0	0	-	-	oho te vae
+D1	Ca12	puro	2	28	oho	0	0	-	-	oho te rima o te niu
+D1	Ca13	puro	2	5	oho	0	0	-	-	koia ra kua oho
+D1	Ca13	puro	2	20	oho	0	0	-	-	oho te vae
+D1	Cb3	puro	2	2	oho	0	1	-	-	ka oho
+D1	Cb7	puro	2	27	oho	1	1	-	-	tagata rima oho ki te kihikihi
+D1	Cb9	puro	2	4	oho	0	1	-	-	kua oho
+D1	Cb9	puro	2	16	oho	0	0	-	-	oho te vae
+D1	Cb9	puro	2	18	oho	0	0	-	-	oho te vae
+D1	Cb9	puro	2	20	oho	0	0	-	-	oho te vae
+D1	Cb9	puro	2	33	oho	1	0	-	-	tagata oho maitaki
+D1	Cb10	puro	2	11	oho	0	0	-	-	ko te rima kua oho
+D1	Cb10	puro	2	15	oho	0	0	-	-	ka oho te kihikihi o te henua
+D1	Cb12	puro	2	6	oho	0	0	-	-	oho te vae
+D1	Cb12	puro	2	8	oho	1	0	-	-	tagata oho
+D1	Cb12	puro	2	9	oho	1	0	-	-	te hau tea ka oho te tagata
+D1	Cb13	puro	2	27	oho	0	0	-	-	oho te vae
+D1	Br1	puro	2	19	oho	0	1	-	-	kua oho ia ki te henua
+D1	Br1	puro	2	21	oho	0	0	-	-	ka oho koe
+D1	Br2	puro	2	16	oho	0	1	-	-	ko te rima kua oho
+D1	Br2	puro	2	38	oho	0	1	-	-	kua oho te rima
+D1	Br3	puro	2	12	oho	0	1	-	-	e kua oho tona tahina ki mua
+D1	Br3	puro	2	18	oho	0	0	-	-	kua oho kua ara
+D1	Br3	puro	2	34	oho	0	1	-	-	ki vai tagi rua koia kua oho
+D1	Br3	puro	2	36	oho	1	1	-	-	ko te tagata kua oho
+D1	Br3	puro	2	37	oho	1	1	-	-	ki te tauuru ko te tagata kua oho
+D1	Br3	puro	2	39	oho	1	1	-	-	ko te tagata kua oho ki tona agaaga
+D1	Br4	puro	2	6	oho	1	1	-	-	e tagata oho
+D1	Br4	puro	2	11	oho	1	0	-	-	eko te tagata kua oho
+D1	Br4	puro	2	14	oho	1	1	-	-	e tagata aha e rua mai tae e oho ki te tagata
+D1	Br4	puro	2	21	oho	0	1	-	-	e kua tuu ko te vaero kua oho
+D1	Br5	puro	2	13	oho	0	1	-	-	eko te manu kua oho ki te toa
+D1	Br5	puro	2	18	oho	0	1	-	-	rere ki uta eko te toki kua oho ki te ravarava
+D1	Br5	puro	2	23	oho	0	0	-	-	mai tae oho te manu rere
+D1	Br5	puro	2	31	oho	0	1	-	-	kua oho te rima ki te hare pure
+D1	Br6	puro	2	44	oho	1	1	-	-	ko te tagata oho
+D1	Br6	puro	2	46	oho	0	1	-	-	kua oho koe ki te raa e ki te va roa
+D1	Br6	puro	2	47	oho	1	1	-	-	eko te tagata kua oho
+D1	Br6	puro	2	52	oho	1	1	-	-	ko te tagata kua oho
+D1	Br7	puro	2	9	oho	0	1	381	Br7#8	e manu oho era
+D1	Br7	puro	2	17	oho	1	1	-	-	e tagata oho era
+D1	Br7	puro	2	46	oho	1	0	-	-	e tagata oho era
+D1	Br8	puro	2	1	oho	0	1	-	-	kua oho ki te nuku honu
+D1	Br8	puro	2	24	oho	0	1	-	-	kua oho to vae
+D1	Br8	puro	2	25	oho	1	1	-	-	ki te tagata oho i mua
+D1	Br8	puro	2	39	oho	1	0	-	-	eko te tagata rima oho
+D1	Bv1	puro	2	4	oho	1	1	-	-	na te tagata kua oho
+D1	Bv1	puro	2	30	oho	0	0	-	-	vae oho
+D1	Bv2	puro	2	29	oho	1	1	-	-	e tagata rima oho
+D1	Bv2	puro	2	31	oho	0	0	-	-	ka oho mai te vae
+D1	Bv2	puro	2	36	oho	0	0	-	-	oho mai te vae
+D1	Bv4	puro	2	13	oho	0	0	-	-	kua oho mai i te maro
+D1	Bv4	puro	2	19	oho	0	1	-	-	ki to vae oho
+D1	Bv4	puro	2	25	oho	0	0	-	-	vae oho
+D1	Bv5	puro	2	11	oho	0	0	-	-	mai tae oho te rima
+D1	Bv5	puro	2	13	oho	0	1	-	-	ko te rima e oho ki to kava
+D1	Bv5	puro	2	18	ui	0	1	-	-	kua ui ki te maitaki
+D1	Bv5	puro	2	21	oho	0	1	-	-	kua oho ia
+D1	Bv5	puro	2	25	oho	0	1	-	-	koia ra kua oho ki tona mea hakavari oona
+D1	Bv5	puro	2	28	oho	0	1	-	-	mai tae e oho ki te vaha toga
+D1	Bv5	puro	2	30	oho	1	1	-	-	mai tae oho te tagata
+D1	Bv5	puro	2	32	ui	1	1	-	-	e tagata ui ki to maitaki
+D1	Bv5	puro	2	35	oho	0	1	-	-	e kua oho te rima
+D1	Bv5	puro	2	37	oho	0	1	-	-	ko te vai kua oho ki te mea
+D1	Bv5	puro	2	38	oho	1	1	-	-	ko te tagata kua oho
+D1	Bv5	puro	2	41	oho	1	1	-	-	e tagata oho e
+D1	Bv5	puro	2	47	oho	1	1	-	-	ko te tagata kua oho kua hakapura ia
+D1	Bv6	puro	2	37	oho	1	0	-	-	kua oho te tagata
+D1	Bv6	puro	2	43	oho	1	0	-	-	kua oho te tagata
+D1	Bv6	puro	2	44	oho	0	1	-	-	kua oho ki mua kia ia
+D1	Bv6	puro	2	45	oho	0	0	-	-	kai tae e oho
+D1	Bv7	puro	2	7	oho	0	1	-	-	mai tae oho atu ki te rima
+D1	Bv7	puro	2	17	oho	1	0	381	Bv7#13	ko te tagata oho ia
+D1	Bv7	puro	2	18	oho	0	0	-	-	ka oho oia
+D1	Bv7	puro	2	39	oho	0	0	-	-	kua oho kua moe
+D1	Bv8	puro	2	35	oho	0	1	-	-	kua oho te rima ki te henua
+D1	Bv8	puro	2	36	oho	0	1	-	-	koia kua oho ki te henua
+D1	Bv9	puro	2	7	oho	0	1	-	-	ku oho mai ki to rima
+D1	Bv9	puro	2	11	oho	1	0	-	-	ko te tagata kua oho
+D1	Bv10	puro	2	24	oho	0	0	-	-	koia kua oho
+D1	Bv10	puro	2	26	oho	0	1	-	-	ka oho ka rere ki te manu vaero rua ma te hokohuki
+D1	Bv10	puro	2	42	oho	0	1	-	-	mai tae oho ki to toga
+D1	Bv11	puro	2	11	oho	1	0	-	-	e tagata rua kua oho kua hua
+D1	Bv11	puro	2	16	oho	0	1	-	-	kua oho ki te henua
+D1	Bv11	puro	2	18	oho	1	1	-	-	e tagata oho era
+D1	Bv11	puro	2	20	oho	0	0	-	-	ka oho te rei
+D1	Bv11	puro	2	25	oho	0	1	-	-	kua oho
+D1	Bv11	puro	2	33	oho	0	0	-	-	kua oho ia i te henua
+D1	Bv11	puro	2	36	oho	0	0	-	-	ka oho
+D1	Bv11	puro	2	39	oho	0	1	-	-	ka oho korua
+D1	Bv12	puro	2	8	ui	0	1	-	-	ui ki te mata mai tae e haga hia
+D1	Bv12	puro	2	14	oho	1	1	-	-	ko te tagata kua oho
+D1	Bv12	puro	2	17	oho	0	1	-	-	mai tae oho te rima
+D1	Bv12	puro	2	28	oho	0	1	-	-	e rima oho
+D1	Bv12	puro	2	36	oho	1	1	-	-	e tagata vae oho
+D1	Er1	puro	2	10	oho	0	1	-	-	kua oho ki te marama
+D1	Er1	puro	2	21	oho	0	1	-	-	kua oho ki toona o te marama
+D1	Er1	puro	2	23	oho	0	1	-	-	ka oho koe
+D1	Er1	puro	2	34	oho	0	0	-	-	kua oho i mua kia ia
+D1	Er2	puro	2	10	oho	0	1	-	-	kua oho ki te marama
+D1	Er2	puro	2	11	oho	1	1	-	-	e tagata oho era
+D1	Er2	puro	2	27	oho	1	1	-	-	e tagata oho era
+D1	Er2	puro	2	29	oho	0	1	-	-	kua oho koe
+D1	Er2	puro	2	44	oho	0	1	-	-	oho ki to vai
+D1	Er3	puro	2	13	oho	0	1	-	-	kua oho
+D1	Er4	puro	2	5	oho	0	0	-	-	kua oho
+D1	Er5	puro	2	1	oho	1	0	-	-	tagata oho
+D1	Er5	puro	2	29	oho	1	0	-	-	tagata rima oho
+D1	Er6	puro	2	1	oho	0	0	-	-	kua oho mai kua hokohuki mai
+D1	Er6	puro	2	9	oho	0	0	-	-	oho
+D1	Er9	puro	2	3	oho	0	0	-	-	oho te vae
+D1	Er9	puro	2	5	oho	0	0	-	-	kua oho te vae
+D1	Ev1	puro	2	6	oho	0	0	-	-	oho hukiga
+D1	Ev2	puro	2	21	oho	1	1	-	-	tagata oho
+D1	Ev2	puro	2	39	oho	0	0	-	-	kua oho
+D1	Ev3	puro	2	45	oho	0	0	-	-	oho mai kia ia
+D1	Ev5	puro	2	39	oho	0	0	-	-	kua oho mai koe
+D1	Ev7	puro	2	9	oho	0	0	-	-	kua oho mai kua hua
+D1	Ev8	puro	2	10	oho	0	0	-	-	kua oho mai
+D1	Ev8	puro	2	36	oho	0	0	-	-	kua oho ku tutu
+D2	Aa1	puro	2	1	ui	1	1	-	-	tagata ui
+D2	Aa1	puro	2	96	ui	0	1	-	-	kua ui
+D2	Aa1	puro	2	101	oho	0	0	-	-	kua oho
+D2	Aa3	puro	2	3	oho	0	1	-	-	kua oho koia
+D2	Aa3	puro	2	33	oho	0	0	-	-	oho rei
+D2	Aa3	puro	2	34	oho	0	0	-	-	ka oho
+D2	Aa3	puro	2	36	oho	0	0	-	-	koia ka oho
+D2	Aa3	puro	2	39	oho	0	1	-	-	e rei oho
+D2	Aa3	puro	2	42	oho	0	0	-	-	kua oho ia tona hanau
+D2	Aa3	puro	2	53	ui	0	1	301	Aa3#49	kua ui
+D2	Aa3	puro	2	56	oho	0	1	-	-	a ika oho
+D2	Aa3	puro	2	73	oho	0	0	-	-	kua oho te harehare matagi
+D2	Aa4	puro	2	22	oho	0	0	-	-	kua oho oia
+D2	Aa4	puro	2	23	oho	0	0	-	-	kua oho
+D2	Aa4	puro	2	24	oho	0	0	-	-	te ahine oho
+D2	Aa4	puro	2	35	ui	1	0	-	-	ko te tagata kua ui
+D2	Aa4	puro	2	39	oho	0	0	-	-	kua oho te vae
+D2	Aa4	puro	2	59	ui	0	1	-	-	ko te manu ui
+D2	Aa5	puro	2	25	ui	1	0	-	-	ko te tagata kua ui
+D2	Aa5	puro	2	60	oho	0	1	-	-	kua moe kua oho
+D2	Aa5	puro	2	76	oho	0	1	-	-	kua here ia kua oho
+D2	Aa5	puro	2	90	ui	1	1	-	-	ko te tagata ui
+D2	Aa6	puro	2	12	oho	0	1	-	-	kua rere kua oho mai
+D2	Aa6	puro	2	30	oho	0	1	-	-	mai tae oho mai
+D2	Aa6	puro	2	59	oho	0	1	-	-	mai tae pu ia mai tae oho
+D2	Aa6	puro	2	66	ui	1	0	-	-	kua ui i te tagata tegatega i mua i moe ai
+D2	Aa6	puro	2	68	ui	1	1	-	-	ko te tagata kua ui
+D2	Aa6	puro	2	86	oho	0	1	-	-	mai tae oho ki te marama
+D2	Aa7	puro	2	1	oho	0	1	-	-	kua oho kia ia
+D2	Aa7	puro	2	36	ui	1	0	-	-	rere te tagata ui
+D2	Aa7	puro	2	42	oho	1	0	-	-	kua oho te tagata
+D2	Aa7	puro	2	69	oho	1	0	-	-	kua oho te vae o te tagata
+D2	Aa7	puro	2	97	oho	0	0	-	-	kua oho te rima
+D2	Aa7	puro	2	105	oho	0	1	-	-	kua oho ia
+D2	Aa8	puro	2	10	oho	1	1	-	-	ko te tagata rima oho ki te henua
+D2	Aa8	puro	2	12	oho	0	1	-	-	oho ki te ragi
+D2	Aa8	puro	2	52	oho	0	1	-	-	kua oho ia ki tona henua
+D2	Aa8	puro	2	61	oho	0	0	-	-	kua oho ia te maitaki
+D2	Aa8	puro	2	102	oho	0	1	-	-	ko te vae kua oho
+D2	Aa8	puro	2	105	ui	0	0	-	-	mai tae e ui hia mai
+D2	Aa8	puro	2	106	oho	1	1	-	-	kua oho te tagata
+D2	Ab1	puro	2	14	oho	0	0	-	-	ko te rei oho ia mai
+D2	Ab1	puro	2	31	oho	0	0	-	-	rima oho
+D2	Ab2	puro	2	10	oho	0	0	-	-	te ura oho
+D2	Ab2	puro	2	55	ui	0	1	-	-	ui ki te henua
+D2	Ab2	puro	2	76	ui	0	0	-	-	ui maitaki
+D2	Ab3	puro	2	43	ui	0	1	-	-	ko te manu ka ui
+D2	Ab3	puro	2	56	ui	0	1	-	-	ko te rima ui ki te taoraa
+D2	Ab3	puro	2	95	ui	0	0	-	-	te ui mai
+D2	Ab3	puro	2	102	ui	0	1	-	-	e henua ui ki te vai
+D2	Ab4	puro	2	88	oho	1	1	-	-	tagata oho
+D2	Ab5	puro	2	26	oho	0	0	-	-	ko te vae oho
+D2	Ab5	puro	2	30	ui	1	1	-	-	o te tagata ui ki te tahana
+D2	Ab6	puro	2	9	oho	0	0	-	-	kua oho ia
+D2	Ab6	puro	2	20	oho	1	1	-	-	e tagata kua oho
+D2	Ab6	puro	2	26	oho	0	1	-	-	kua oho ki te ua roa
+D2	Ab6	puro	2	30	ui	0	1	-	-	kua ui ki tona rei
+D2	Ab6	puro	2	114	ui	0	1	-	-	ka ui ki te inoino
+D2	Ab7	puro	2	47	oho	1	1	-	-	kua oho ki te tagata hanau ia
+D2	Ab7	puro	2	49	oho	0	1	-	-	kua oho ki tona moa
+D2	Ab7	puro	2	51	ui	0	1	-	-	kua ui ki tona manu
+D2	Ab7	puro	2	63	oho	0	0	-	-	kua oho te rima
+D2	Ab7	puro	2	73	ui	0	0	-	-	i ui
+D2	Ab7	puro	2	82	ui	0	1	-	-	kua ui ki te hetuu
+D2	Ab7	puro	2	87	ui	0	1	-	-	ui ki te henua
+D2	Ab7	puro	2	89	ui	0	1	-	-	kua ui ki tona rona
+D2	Ab8	puro	2	19	ui	0	1	-	-	ko te ui ki te hetu
+D2	Ab8	puro	2	60	oho	0	1	-	-	ka oho mai koe ki te ika
+D2	Ca2	puro	2	4	oho	1	1	-	-	tagata oho ki tona huaga
+D2	Ca2	puro	2	5	oho	0	0	-	-	kua oho
+D2	Ca2	puro	2	8	oho	1	1	-	-	tagata oho
+D2	Ca2	puro	2	10	oho	1	1	-	-	tagata oho ki roto o to vai
+D2	Ca2	puro	2	13	oho	1	1	-	-	tagata oho
+D2	Ca6	puro	2	15	oho	1	1	-	-	tagata oho rima
+D2	Ca6	puro	2	17	oho	0	1	-	-	koia kua oho
+D2	Ca8	puro	2	2	oho	1	0	-	-	tagata oho marama
+D2	Ca8	puro	2	10	oho	1	0	-	-	tagata oho marama
+D2	Ca9	puro	2	2	oho	0	1	-	-	koia kua oho
+D2	Ca10	puro	2	5	oho	0	0	-	-	kua oho te rima kua kai
+D2	Ca10	puro	2	19	oho	0	0	-	-	te moko oho mai
+D2	Ca12	puro	2	9	oho	0	1	-	-	oho te vae
+D2	Ca12	puro	2	11	oho	0	0	-	-	kua oho ra
+D2	Ca12	puro	2	14	oho	0	0	-	-	oho te vae
+D2	Ca12	puro	2	17	oho	0	0	-	-	oho te vae
+D2	Ca12	puro	2	19	oho	0	0	-	-	oho te vae
+D2	Ca12	puro	2	28	oho	0	0	-	-	oho te rima o te niu
+D2	Ca13	puro	2	5	oho	0	0	-	-	koia ra kua oho
+D2	Ca13	puro	2	20	oho	0	0	-	-	oho te vae
+D2	Cb3	puro	2	2	oho	0	1	-	-	ka oho
+D2	Cb7	puro	2	27	oho	1	1	-	-	tagata rima oho ki te kihikihi
+D2	Cb9	puro	2	4	oho	0	1	-	-	kua oho
+D2	Cb9	puro	2	16	oho	0	0	-	-	oho te vae
+D2	Cb9	puro	2	18	oho	0	0	-	-	oho te vae
+D2	Cb9	puro	2	20	oho	0	0	-	-	oho te vae
+D2	Cb9	puro	2	33	oho	1	0	-	-	tagata oho maitaki
+D2	Cb10	puro	2	11	oho	0	0	-	-	ko te rima kua oho
+D2	Cb10	puro	2	15	oho	0	0	-	-	ka oho te kihikihi o te henua
+D2	Cb12	puro	2	6	oho	0	0	-	-	oho te vae
+D2	Cb12	puro	2	8	oho	1	0	-	-	tagata oho
+D2	Cb12	puro	2	9	oho	1	0	-	-	te hau tea ka oho te tagata
+D2	Cb13	puro	2	27	oho	0	0	-	-	oho te vae
+D2	Br1	puro	2	19	oho	0	1	?	Ba1#21|-	kua oho ia ki te henua
+D2	Br1	puro	2	21	oho	0	0	?	-|Ba1#21	ka oho koe
+D2	Br2	puro	2	16	oho	0	1	-	-	ko te rima kua oho
+D2	Br2	puro	2	38	oho	0	1	-	-	kua oho te rima
+D2	Br3	puro	2	12	oho	0	1	-	-	e kua oho tona tahina ki mua
+D2	Br3	puro	2	18	oho	0	0	-	-	kua oho kua ara
+D2	Br3	puro	2	34	oho	0	1	-	-	ki vai tagi rua koia kua oho
+D2	Br3	puro	2	36	oho	1	1	-	-	ko te tagata kua oho
+D2	Br3	puro	2	37	oho	1	1	-	-	ki te tauuru ko te tagata kua oho
+D2	Br3	puro	2	39	oho	1	1	-	-	ko te tagata kua oho ki tona agaaga
+D2	Br4	puro	2	6	oho	1	1	-	-	e tagata oho
+D2	Br4	puro	2	11	oho	1	0	-	-	eko te tagata kua oho
+D2	Br4	puro	2	14	oho	1	1	-	-	e tagata aha e rua mai tae e oho ki te tagata
+D2	Br4	puro	2	21	oho	0	1	-	-	e kua tuu ko te vaero kua oho
+D2	Br5	puro	2	13	oho	0	1	-	-	eko te manu kua oho ki te toa
+D2	Br5	puro	2	18	oho	0	1	-	-	rere ki uta eko te toki kua oho ki te ravarava
+D2	Br5	puro	2	23	oho	0	0	-	-	mai tae oho te manu rere
+D2	Br5	puro	2	31	oho	0	1	-	-	kua oho te rima ki te hare pure
+D2	Br6	puro	2	44	oho	1	1	-	-	ko te tagata oho
+D2	Br6	puro	2	46	oho	0	1	-	-	kua oho koe ki te raa e ki te va roa
+D2	Br6	puro	2	47	oho	1	1	-	-	eko te tagata kua oho
+D2	Br6	puro	2	52	oho	1	1	-	-	ko te tagata kua oho
+D2	Br7	puro	2	9	oho	0	1	381	Ba7#9	e manu oho era
+D2	Br7	puro	2	17	oho	1	1	-	-	e tagata oho era
+D2	Br7	puro	2	46	oho	1	0	-	-	e tagata oho era
+D2	Br8	puro	2	1	oho	0	1	-	-	kua oho ki te nuku honu
+D2	Br8	puro	2	24	oho	0	1	-	-	kua oho to vae
+D2	Br8	puro	2	25	oho	1	1	-	-	ki te tagata oho i mua
+D2	Br8	puro	2	39	oho	1	0	-	-	eko te tagata rima oho
+D2	Bv1	puro	2	4	oho	1	1	-	-	na te tagata kua oho
+D2	Bv1	puro	2	30	oho	0	0	-	-	vae oho
+D2	Bv2	puro	2	29	oho	1	1	-	-	e tagata rima oho
+D2	Bv2	puro	2	31	oho	0	0	-	-	ka oho mai te vae
+D2	Bv2	puro	2	36	oho	0	0	-	-	oho mai te vae
+D2	Bv4	puro	2	13	oho	0	0	-	-	kua oho mai i te maro
+D2	Bv4	puro	2	19	oho	0	1	381	Bb4#13	ki to vae oho
+D2	Bv4	puro	2	25	oho	0	0	-	-	vae oho
+D2	Bv5	puro	2	11	oho	0	0	-	-	mai tae oho te rima
+D2	Bv5	puro	2	13	oho	0	1	-	-	ko te rima e oho ki to kava
+D2	Bv5	puro	2	18	ui	0	1	-	-	kua ui ki te maitaki
+D2	Bv5	puro	2	21	oho	0	1	-	-	kua oho ia
+D2	Bv5	puro	2	25	oho	0	1	-	-	koia ra kua oho ki tona mea hakavari oona
+D2	Bv5	puro	2	28	oho	0	1	-	-	mai tae e oho ki te vaha toga
+D2	Bv5	puro	2	30	oho	1	1	-	-	mai tae oho te tagata
+D2	Bv5	puro	2	32	ui	1	1	-	-	e tagata ui ki to maitaki
+D2	Bv5	puro	2	35	oho	0	1	-	-	e kua oho te rima
+D2	Bv5	puro	2	37	oho	0	1	-	-	ko te vai kua oho ki te mea
+D2	Bv5	puro	2	38	oho	1	1	-	-	ko te tagata kua oho
+D2	Bv5	puro	2	41	oho	1	1	-	-	e tagata oho e
+D2	Bv5	puro	2	47	oho	1	1	-	-	ko te tagata kua oho kua hakapura ia
+D2	Bv6	puro	2	37	oho	1	0	-	-	kua oho te tagata
+D2	Bv6	puro	2	43	oho	1	0	-	-	kua oho te tagata
+D2	Bv6	puro	2	44	oho	0	1	-	-	kua oho ki mua kia ia
+D2	Bv6	puro	2	45	oho	0	0	-	-	kai tae e oho
+D2	Bv7	puro	2	7	oho	0	1	-	-	mai tae oho atu ki te rima
+D2	Bv7	puro	2	17	oho	1	0	381	Bb7#13	ko te tagata oho ia
+D2	Bv7	puro	2	18	oho	0	0	-	-	ka oho oia
+D2	Bv7	puro	2	39	oho	0	0	-	-	kua oho kua moe
+D2	Bv8	puro	2	35	oho	0	1	-	-	kua oho te rima ki te henua
+D2	Bv8	puro	2	36	oho	0	1	-	-	koia kua oho ki te henua
+D2	Bv9	puro	2	7	oho	0	1	-	-	ku oho mai ki to rima
+D2	Bv9	puro	2	11	oho	1	0	-	-	ko te tagata kua oho
+D2	Bv10	puro	2	24	oho	0	0	-	-	koia kua oho
+D2	Bv10	puro	2	26	oho	0	1	-	-	ka oho ka rere ki te manu vaero rua ma te hokohuki
+D2	Bv10	puro	2	42	oho	0	1	-	-	mai tae oho ki to toga
+D2	Bv11	puro	2	11	oho	1	0	-	-	e tagata rua kua oho kua hua
+D2	Bv11	puro	2	16	oho	0	1	-	-	kua oho ki te henua
+D2	Bv11	puro	2	18	oho	1	1	-	-	e tagata oho era
+D2	Bv11	puro	2	20	oho	0	0	-	-	ka oho te rei
+D2	Bv11	puro	2	25	oho	0	1	-	-	kua oho
+D2	Bv11	puro	2	33	oho	0	0	-	-	kua oho ia i te henua
+D2	Bv11	puro	2	36	oho	0	0	-	-	ka oho
+D2	Bv11	puro	2	39	oho	0	1	-	-	ka oho korua
+D2	Bv12	puro	2	8	ui	0	1	-	-	ui ki te mata mai tae e haga hia
+D2	Bv12	puro	2	14	oho	1	1	-	-	ko te tagata kua oho
+D2	Bv12	puro	2	17	oho	0	1	-	-	mai tae oho te rima
+D2	Bv12	puro	2	28	oho	0	1	-	-	e rima oho
+D2	Bv12	puro	2	36	oho	1	1	-	-	e tagata vae oho
+D2	Er1	puro	2	10	oho	0	1	-	-	kua oho ki te marama
+D2	Er1	puro	2	21	oho	0	1	-	-	kua oho ki toona o te marama
+D2	Er1	puro	2	23	oho	0	1	-	-	ka oho koe
+D2	Er1	puro	2	34	oho	0	0	-	-	kua oho i mua kia ia
+D2	Er2	puro	2	10	oho	0	1	-	-	kua oho ki te marama
+D2	Er2	puro	2	11	oho	1	1	-	-	e tagata oho era
+D2	Er2	puro	2	27	oho	1	1	-	-	e tagata oho era
+D2	Er2	puro	2	29	oho	0	1	-	-	kua oho koe
+D2	Er2	puro	2	44	oho	0	1	-	-	oho ki to vai
+D2	Er3	puro	2	13	oho	0	1	-	-	kua oho
+D2	Er4	puro	2	5	oho	0	0	-	-	kua oho
+D2	Er5	puro	2	1	oho	1	0	-	-	tagata oho
+D2	Er5	puro	2	29	oho	1	0	-	-	tagata rima oho
+D2	Er6	puro	2	1	oho	0	0	-	-	kua oho mai kua hokohuki mai
+D2	Er6	puro	2	9	oho	0	0	-	-	oho
+D2	Er9	puro	2	3	oho	0	0	-	-	oho te vae
+D2	Er9	puro	2	5	oho	0	0	-	-	kua oho te vae
+D2	Ev1	puro	2	6	oho	0	0	-	-	oho hukiga
+D2	Ev2	puro	2	21	oho	1	1	-	-	tagata oho
+D2	Ev2	puro	2	39	oho	0	0	-	-	kua oho
+D2	Ev3	puro	2	45	oho	0	0	-	-	oho mai kia ia
+D2	Ev5	puro	2	39	oho	0	0	-	-	kua oho mai koe
+D2	Ev7	puro	2	9	oho	0	0	-	-	kua oho mai kua hua
+D2	Ev8	puro	2	10	oho	0	0	-	-	kua oho mai
+D2	Ev8	puro	2	36	oho	0	0	-	-	kua oho ku tutu
+RRC	Aa1	puro	2	1	ui	1	1	-	-	tagata ui
+RRC	Aa1	puro	2	96	ui	0	1	381	Ar1-086	kua ui
+RRC	Aa1	puro	2	101	oho	0	0	-	-	kua oho
+RRC	Aa3	puro	2	3	oho	0	1	-	-	kua oho koia
+RRC	Aa3	puro	2	33	oho	0	0	-	-	oho rei
+RRC	Aa3	puro	2	34	oho	0	0	-	-	ka oho
+RRC	Aa3	puro	2	36	oho	0	0	-	-	koia ka oho
+RRC	Aa3	puro	2	39	oho	0	1	-	-	e rei oho
+RRC	Aa3	puro	2	42	oho	0	0	226	Ar3-041	kua oho ia tona hanau
+RRC	Aa3	puro	2	53	ui	0	1	226	Ar3-050	kua ui
+RRC	Aa3	puro	2	56	oho	0	1	-	-	a ika oho
+RRC	Aa3	puro	2	73	oho	0	0	-	-	kua oho te harehare matagi
+RRC	Aa4	puro	2	22	oho	0	0	-	-	kua oho oia
+RRC	Aa4	puro	2	23	oho	0	0	-	-	kua oho
+RRC	Aa4	puro	2	24	oho	0	0	-	-	te ahine oho
+RRC	Aa4	puro	2	35	ui	1	0	-	-	ko te tagata kua ui
+RRC	Aa4	puro	2	39	oho	0	0	381	Ar4-035	kua oho te vae
+RRC	Aa4	puro	2	59	ui	0	1	-	-	ko te manu ui
+RRC	Aa5	puro	2	25	ui	1	0	-	-	ko te tagata kua ui
+RRC	Aa5	puro	2	60	oho	0	1	-	-	kua moe kua oho
+RRC	Aa5	puro	2	76	oho	0	1	-	-	kua here ia kua oho
+RRC	Aa5	puro	2	90	ui	1	1	-	-	ko te tagata ui
+RRC	Aa6	puro	2	12	oho	0	1	-	-	kua rere kua oho mai
+RRC	Aa6	puro	2	30	oho	0	1	-	-	mai tae oho mai
+RRC	Aa6	puro	2	59	oho	0	1	-	-	mai tae pu ia mai tae oho
+RRC	Aa6	puro	2	66	ui	1	0	-	-	kua ui i te tagata tegatega i mua i moe ai
+RRC	Aa6	puro	2	68	ui	1	1	-	-	ko te tagata kua ui
+RRC	Aa6	puro	2	86	oho	0	1	-	-	mai tae oho ki te marama
+RRC	Aa7	puro	2	1	oho	0	1	-	-	kua oho kia ia
+RRC	Aa7	puro	2	36	ui	1	0	-	-	rere te tagata ui
+RRC	Aa7	puro	2	42	oho	1	0	-	-	kua oho te tagata
+RRC	Aa7	puro	2	69	oho	1	0	-	-	kua oho te vae o te tagata
+RRC	Aa7	puro	2	97	oho	0	0	-	-	kua oho te rima
+RRC	Aa7	puro	2	105	oho	0	1	-	-	kua oho ia
+RRC	Aa8	puro	2	10	oho	1	1	?	Ar8-009|-	ko te tagata rima oho ki te henua
+RRC	Aa8	puro	2	12	oho	0	1	?	-|Ar8-009	oho ki te ragi
+RRC	Aa8	puro	2	52	oho	0	1	-	-	kua oho ia ki tona henua
+RRC	Aa8	puro	2	61	oho	0	0	-	-	kua oho ia te maitaki
+RRC	Aa8	puro	2	102	oho	0	1	-	-	ko te vae kua oho
+RRC	Aa8	puro	2	105	ui	0	0	-	-	mai tae e ui hia mai
+RRC	Aa8	puro	2	106	oho	1	1	-	-	kua oho te tagata
+RRC	Ab1	puro	2	14	oho	0	0	-	-	ko te rei oho ia mai
+RRC	Ab1	puro	2	31	oho	0	0	-	-	rima oho
+RRC	Ab2	puro	2	10	oho	0	0	-	-	te ura oho
+RRC	Ab2	puro	2	55	ui	0	1	-	-	ui ki te henua
+RRC	Ab2	puro	2	76	ui	0	0	-	-	ui maitaki
+RRC	Ab3	puro	2	43	ui	0	1	-	-	ko te manu ka ui
+RRC	Ab3	puro	2	56	ui	0	1	-	-	ko te rima ui ki te taoraa
+RRC	Ab3	puro	2	95	ui	0	0	-	-	te ui mai
+RRC	Ab3	puro	2	102	ui	0	1	-	-	e henua ui ki te vai
+RRC	Ab4	puro	2	88	oho	1	1	-	-	tagata oho
+RRC	Ab5	puro	2	26	oho	0	0	-	-	ko te vae oho
+RRC	Ab5	puro	2	30	ui	1	1	-	-	o te tagata ui ki te tahana
+RRC	Ab6	puro	2	9	oho	0	0	-	-	kua oho ia
+RRC	Ab6	puro	2	20	oho	1	1	-	-	e tagata kua oho
+RRC	Ab6	puro	2	26	oho	0	1	381	Av6-019	kua oho ki te ua roa
+RRC	Ab6	puro	2	30	ui	0	1	381	Av6-025	kua ui ki tona rei
+RRC	Ab6	puro	2	114	ui	0	1	381	Av6-090	ka ui ki te inoino
+RRC	Ab7	puro	2	47	oho	1	1	-	-	kua oho ki te tagata hanau ia
+RRC	Ab7	puro	2	49	oho	0	1	-	-	kua oho ki tona moa
+RRC	Ab7	puro	2	51	ui	0	1	-	-	kua ui ki tona manu
+RRC	Ab7	puro	2	63	oho	0	0	-	-	kua oho te rima
+RRC	Ab7	puro	2	73	ui	0	0	-	-	i ui
+RRC	Ab7	puro	2	82	ui	0	1	-	-	kua ui ki te hetuu
+RRC	Ab7	puro	2	87	ui	0	1	-	-	ui ki te henua
+RRC	Ab7	puro	2	89	ui	0	1	-	-	kua ui ki tona rona
+RRC	Ab8	puro	2	19	ui	0	1	-	-	ko te ui ki te hetu
+RRC	Ab8	puro	2	60	oho	0	1	-	-	ka oho mai koe ki te ika
+RRC	Ca2	puro	2	4	oho	1	1	226	Cr2-002	tagata oho ki tona huaga
+RRC	Ca2	puro	2	5	oho	0	0	226	Cr2-004	kua oho
+RRC	Ca2	puro	2	8	oho	1	1	226	Cr2-007	tagata oho
+RRC	Ca2	puro	2	10	oho	1	1	-	-	tagata oho ki roto o to vai
+RRC	Ca2	puro	2	13	oho	1	1	226	Cr2-015	tagata oho
+RRC	Ca6	puro	2	15	oho	1	1	-	-	tagata oho rima
+RRC	Ca6	puro	2	17	oho	0	1	-	-	koia kua oho
+RRC	Ca8	puro	2	2	oho	1	0	-	-	tagata oho marama
+RRC	Ca8	puro	2	10	oho	1	0	-	-	tagata oho marama
+RRC	Ca9	puro	2	2	oho	0	1	-	-	koia kua oho
+RRC	Ca10	puro	2	5	oho	0	0	-	-	kua oho te rima kua kai
+RRC	Ca10	puro	2	19	oho	0	0	-	-	te moko oho mai
+RRC	Ca12	puro	2	9	oho	0	1	-	-	oho te vae
+RRC	Ca12	puro	2	11	oho	0	0	226	Cr12-011	kua oho ra
+RRC	Ca12	puro	2	14	oho	0	0	-	-	oho te vae
+RRC	Ca12	puro	2	17	oho	0	0	-	-	oho te vae
+RRC	Ca12	puro	2	19	oho	0	0	381	Cr12-020	oho te vae
+RRC	Ca12	puro	2	28	oho	0	0	-	-	oho te rima o te niu
+RRC	Ca13	puro	2	5	oho	0	0	226	Cr13-006	koia ra kua oho
+RRC	Ca13	puro	2	20	oho	0	0	-	-	oho te vae
+RRC	Cb3	puro	2	2	oho	0	1	-	-	ka oho
+RRC	Cb7	puro	2	27	oho	1	1	-	-	tagata rima oho ki te kihikihi
+RRC	Cb9	puro	2	4	oho	0	1	-	-	kua oho
+RRC	Cb9	puro	2	16	oho	0	0	-	-	oho te vae
+RRC	Cb9	puro	2	18	oho	0	0	-	-	oho te vae
+RRC	Cb9	puro	2	20	oho	0	0	-	-	oho te vae
+RRC	Cb9	puro	2	33	oho	1	0	-	-	tagata oho maitaki
+RRC	Cb10	puro	2	11	oho	0	0	-	-	ko te rima kua oho
+RRC	Cb10	puro	2	15	oho	0	0	-	-	ka oho te kihikihi o te henua
+RRC	Cb12	puro	2	6	oho	0	0	-	-	oho te vae
+RRC	Cb12	puro	2	8	oho	1	0	-	-	tagata oho
+RRC	Cb12	puro	2	9	oho	1	0	-	-	te hau tea ka oho te tagata
+RRC	Cb13	puro	2	27	oho	0	0	-	-	oho te vae
+RRC	Br1	puro	2	19	oho	0	1	-	-	kua oho ia ki te henua
+RRC	Br1	puro	2	21	oho	0	0	226	Ba1-021	ka oho koe
+RRC	Br2	puro	2	16	oho	0	1	-	-	ko te rima kua oho
+RRC	Br2	puro	2	38	oho	0	1	-	-	kua oho te rima
+RRC	Br3	puro	2	12	oho	0	1	-	-	e kua oho tona tahina ki mua
+RRC	Br3	puro	2	18	oho	0	0	-	-	kua oho kua ara
+RRC	Br3	puro	2	34	oho	0	1	381	Ba3-031	ki vai tagi rua koia kua oho
+RRC	Br3	puro	2	36	oho	1	1	-	-	ko te tagata kua oho
+RRC	Br3	puro	2	37	oho	1	1	-	-	ki te tauuru ko te tagata kua oho
+RRC	Br3	puro	2	39	oho	1	1	-	-	ko te tagata kua oho ki tona agaaga
+RRC	Br4	puro	2	6	oho	1	1	381	Ba4-005	e tagata oho
+RRC	Br4	puro	2	11	oho	1	0	381	Ba4-011	eko te tagata kua oho
+RRC	Br4	puro	2	14	oho	1	1	381	Ba4-014	e tagata aha e rua mai tae e oho ki te tagata
+RRC	Br4	puro	2	21	oho	0	1	-	-	e kua tuu ko te vaero kua oho
+RRC	Br5	puro	2	13	oho	0	1	-	-	eko te manu kua oho ki te toa
+RRC	Br5	puro	2	18	oho	0	1	-	-	rere ki uta eko te toki kua oho ki te ravarava
+RRC	Br5	puro	2	23	oho	0	0	-	-	mai tae oho te manu rere
+RRC	Br5	puro	2	31	oho	0	1	-	-	kua oho te rima ki te hare pure
+RRC	Br6	puro	2	44	oho	1	1	-	-	ko te tagata oho
+RRC	Br6	puro	2	46	oho	0	1	-	-	kua oho koe ki te raa e ki te va roa
+RRC	Br6	puro	2	47	oho	1	1	-	-	eko te tagata kua oho
+RRC	Br6	puro	2	52	oho	1	1	-	-	ko te tagata kua oho
+RRC	Br7	puro	2	9	oho	0	1	381	Ba7-009	e manu oho era
+RRC	Br7	puro	2	17	oho	1	1	-	-	e tagata oho era
+RRC	Br7	puro	2	46	oho	1	0	381	Ba7-041	e tagata oho era
+RRC	Br8	puro	2	1	oho	0	1	-	-	kua oho ki te nuku honu
+RRC	Br8	puro	2	24	oho	0	1	-	-	kua oho to vae
+RRC	Br8	puro	2	25	oho	1	1	-	-	ki te tagata oho i mua
+RRC	Br8	puro	2	39	oho	1	0	-	-	eko te tagata rima oho
+RRC	Bv1	puro	2	4	oho	1	1	-	-	na te tagata kua oho
+RRC	Bv1	puro	2	30	oho	0	0	-	-	vae oho
+RRC	Bv2	puro	2	29	oho	1	1	-	-	e tagata rima oho
+RRC	Bv2	puro	2	31	oho	0	0	-	-	ka oho mai te vae
+RRC	Bv2	puro	2	36	oho	0	0	-	-	oho mai te vae
+RRC	Bv4	puro	2	13	oho	0	0	-	-	kua oho mai i te maro
+RRC	Bv4	puro	2	19	oho	0	1	-	-	ki to vae oho
+RRC	Bv4	puro	2	25	oho	0	0	-	-	vae oho
+RRC	Bv5	puro	2	11	oho	0	0	-	-	mai tae oho te rima
+RRC	Bv5	puro	2	13	oho	0	1	-	-	ko te rima e oho ki to kava
+RRC	Bv5	puro	2	18	ui	0	1	-	-	kua ui ki te maitaki
+RRC	Bv5	puro	2	21	oho	0	1	-	-	kua oho ia
+RRC	Bv5	puro	2	25	oho	0	1	-	-	koia ra kua oho ki tona mea hakavari oona
+RRC	Bv5	puro	2	28	oho	0	1	-	-	mai tae e oho ki te vaha toga
+RRC	Bv5	puro	2	30	oho	1	1	-	-	mai tae oho te tagata
+RRC	Bv5	puro	2	32	ui	1	1	-	-	e tagata ui ki to maitaki
+RRC	Bv5	puro	2	35	oho	0	1	-	-	e kua oho te rima
+RRC	Bv5	puro	2	37	oho	0	1	-	-	ko te vai kua oho ki te mea
+RRC	Bv5	puro	2	38	oho	1	1	-	-	ko te tagata kua oho
+RRC	Bv5	puro	2	41	oho	1	1	-	-	e tagata oho e
+RRC	Bv5	puro	2	47	oho	1	1	-	-	ko te tagata kua oho kua hakapura ia
+RRC	Bv6	puro	2	37	oho	1	0	-	-	kua oho te tagata
+RRC	Bv6	puro	2	43	oho	1	0	226	Bb6-037	kua oho te tagata
+RRC	Bv6	puro	2	44	oho	0	1	226	Bb6-038	kua oho ki mua kia ia
+RRC	Bv6	puro	2	45	oho	0	0	-	-	kai tae e oho
+RRC	Bv7	puro	2	7	oho	0	1	-	-	mai tae oho atu ki te rima
+RRC	Bv7	puro	2	17	oho	1	0	381	Bb7-013	ko te tagata oho ia
+RRC	Bv7	puro	2	18	oho	0	0	-	-	ka oho oia
+RRC	Bv7	puro	2	39	oho	0	0	-	-	kua oho kua moe
+RRC	Bv8	puro	2	35	oho	0	1	-	-	kua oho te rima ki te henua
+RRC	Bv8	puro	2	36	oho	0	1	-	-	koia kua oho ki te henua
+RRC	Bv9	puro	2	7	oho	0	1	-	-	ku oho mai ki to rima
+RRC	Bv9	puro	2	11	oho	1	0	-	-	ko te tagata kua oho
+RRC	Bv10	puro	2	24	oho	0	0	226	Bb10-021	koia kua oho
+RRC	Bv10	puro	2	26	oho	0	1	-	-	ka oho ka rere ki te manu vaero rua ma te hokohuki
+RRC	Bv10	puro	2	42	oho	0	1	-	-	mai tae oho ki to toga
+RRC	Bv11	puro	2	11	oho	1	0	-	-	e tagata rua kua oho kua hua
+RRC	Bv11	puro	2	16	oho	0	1	-	-	kua oho ki te henua
+RRC	Bv11	puro	2	18	oho	1	1	-	-	e tagata oho era
+RRC	Bv11	puro	2	20	oho	0	0	-	-	ka oho te rei
+RRC	Bv11	puro	2	25	oho	0	1	-	-	kua oho
+RRC	Bv11	puro	2	33	oho	0	0	226	Bb11-027	kua oho ia i te henua
+RRC	Bv11	puro	2	36	oho	0	0	-	-	ka oho
+RRC	Bv11	puro	2	39	oho	0	1	-	-	ka oho korua
+RRC	Bv12	puro	2	8	ui	0	1	-	-	ui ki te mata mai tae e haga hia
+RRC	Bv12	puro	2	14	oho	1	1	-	-	ko te tagata kua oho
+RRC	Bv12	puro	2	17	oho	0	1	-	-	mai tae oho te rima
+RRC	Bv12	puro	2	28	oho	0	1	-	-	e rima oho
+RRC	Bv12	puro	2	36	oho	1	1	-	-	e tagata vae oho
+RRC	Er1	puro	2	10	oho	0	1	-	-	kua oho ki te marama
+RRC	Er1	puro	2	21	oho	0	1	-	-	kua oho ki toona o te marama
+RRC	Er1	puro	2	23	oho	0	1	-	-	ka oho koe
+RRC	Er1	puro	2	34	oho	0	0	-	-	kua oho i mua kia ia
+RRC	Er2	puro	2	10	oho	0	1	-	-	kua oho ki te marama
+RRC	Er2	puro	2	11	oho	1	1	-	-	e tagata oho era
+RRC	Er2	puro	2	27	oho	1	1	-	-	e tagata oho era
+RRC	Er2	puro	2	29	oho	0	1	-	-	kua oho koe
+RRC	Er2	puro	2	44	oho	0	1	-	-	oho ki to vai
+RRC	Er3	puro	2	13	oho	0	1	-	-	kua oho
+RRC	Er4	puro	2	5	oho	0	0	-	-	kua oho
+RRC	Er5	puro	2	1	oho	1	0	226	Er5-001	tagata oho
+RRC	Er5	puro	2	29	oho	1	0	-	-	tagata rima oho
+RRC	Er6	puro	2	1	oho	0	0	-	-	kua oho mai kua hokohuki mai
+RRC	Er6	puro	2	9	oho	0	0	-	-	oho
+RRC	Er9	puro	2	3	oho	0	0	-	-	oho te vae
+RRC	Er9	puro	2	5	oho	0	0	226	Er9-005	kua oho te vae
+RRC	Ev1	puro	2	6	oho	0	0	-	-	oho hukiga
+RRC	Ev2	puro	2	21	oho	1	1	-	-	tagata oho
+RRC	Ev2	puro	2	39	oho	0	0	-	-	kua oho
+RRC	Ev3	puro	2	45	oho	0	0	226	Ev3-005	oho mai kia ia
+RRC	Ev5	puro	2	39	oho	0	0	-	-	kua oho mai koe
+RRC	Ev7	puro	2	9	oho	0	0	-	-	kua oho mai kua hua
+RRC	Ev8	puro	2	10	oho	0	0	226	Ev8-036	kua oho mai
+RRC	Ev8	puro	2	36	oho	0	0	-	-	kua oho ku tutu
