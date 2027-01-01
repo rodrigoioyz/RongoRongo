@@ -1,0 +1,43 @@
+id	ref	raw	p	centro	W	tipo	opciones	texto
+Aa3	Ar3-021	6.200.6	J	22	0	-	1	-
+Aa3	Ar3-026	6.200.6	J	27	0	-	1	-
+Aa8	Ar8-050	2b.760	X	61	60	tau	1	tanu hia e te tau moko o tona pure
+Aa8	Ar8-051	2b.760	X	62	62	tau	1	te banuga o te tau moko o tona pure
+Ab2	Av2-086	6.200.6	J	91	0	-	1	-
+Ca4	Cr4-005	4.760	X	5	7	moko	1	te hokohuki i te moko
+Ca4	Cr4-011	760	X	12	13	moko	1	te moko
+Ca4	Cr4-023	760	X	25	27	moko	1	te moko
+Ca5	Cr5-025	760	J	23	24	ruga	1	tuu te rima i ruga
+Ca5	Cr5-031	1.760	J	28	29	ruga	1	haro rima i ruga
+Ca10	Cr10-008	760	X	9	9	moko	1	te moko
+Ca10	Cr10-016	760	X	17	19	moko	1	te moko oho mai
+Ca10	Cr10-023	760	X	25	25	moko	1	te moko
+Ca11	Cr11-005	760	X	4	5	moko	1	te moko
+Ca11	Cr11-016	760	X	14	14	moko	1	te moko
+Ca11	Cr11-023	760	X	20	21	moko	1	te moko
+Ca11	Cr11-027	760	X	24	24	moko	1	te moko
+Ca11	Cr11-031	4.760.u	X	27	27	moko	1	kua haga te mata o te moko
+Ca12	Cr12-001	760.u	X	1	1	moko	1	te moko
+Cb6	Cv6-012	760.4	X	11	13	moko	1	te moko
+Cb6	Cv6-019	760.4	X	18	20	moko	1	te moko e te hokohuki
+Cb6	Cv6-027	760	X	25	26	moko	1	te moko e te hokohuki
+Cb7	Cv7-002	760	X	2	2	moko	1	te moko
+Cb7	Cv7-006	760	X	7	7	moko	1	te moko
+Cb7	Cv7-010	760	X	11	11	moko	1	te moko tu
+Cb7	Cv7-015	760.u	X	17	16	moko	1	te moko tanu
+Cb7	Cv7-022	760	X	24	24	moko	1	te moko
+Cb8	Cv8-005	760	X	5	4	moko	1	te moko
+Cb10	Cv10-016	760	X	22	22	moko	1	te moko
+Cb11	Cv11-015	760.670	U	16	16	moko	1	te moko ariga moe
+Cb11	Cv11-016	760.670	U	17	17	moko	1	moko moe
+Br5	Ba5-044	44.760	U	33	0	-	1	-
+Br8	Ba8-019	760	X	21	0	-	1	-
+Br8	Ba8-020	760	X	22	0	-	1	-
+Br8	Ba8-043	200.dislocate.760	U	46	46	tau	1	tanu ki te tau moko
+Bv5	Bb5-003	760.u	X	4	3	tau	1	mai tae tanu hia te tau moko
+Bv11	Bb11-001	760.381	U	1	0	-	1	-
+Bv11	Bb11-002	260.760	X	2	0	-	1	-
+Er9	Er9-014	760	X	16	0	-	1	-
+Ev3	Ev3-038	760	X	4	3	tagata	1	tagata moko
+Ev3	Ev3-035	760	X	7	6	tagata	1	te tagata moko
+Ev3	Ev3-008	40.6.200.6	U	40	0	-	1	-
