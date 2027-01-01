@@ -1,0 +1,391 @@
+c	ruta	n	id	ref	raw	centro	sup	W	prev	voz
+T	1	1	Aa2	Aa2#35	011	36	11	37	ma te	ma te henua
+T	1	1	Aa2	Aa2#43	011	44	11	44	ki te	ki te henua i ruga te ragi
+T	1	1	Aa2	Aa2#50	011.670	52	11	51	ki te	ki te henua
+T	1	1	Aa2	Aa2#54	011	56	11	56	i te	i te henua
+T	1	1	Aa2	Aa2#60	011	62	11	62	ko te	ko te henua
+T	1	1	Aa2	Aa2#68	001V	70	L	69	no te	no te henua
+T	1	1	Aa2	Aa2#79	011	82	11	83	ko te	ko te henua
+T	1	1	Aa3	Aa3#8	001.063	9	L	8	o to	o to henua
+T	1	1	Aa3	Aa3#11	011	12	11	13	i to	i to henua
+T	1	1	Aa3	Aa3#14	001	15	L	16	ko te	ko te henua
+T	1	2	Aa5	Aa5#3	001	3	L	2	i te	i te henua
+T	1	2	Aa5	Aa5#31	001	34	L	33	i te	i te henua
+T	1	2	Aa5	Aa5#33	001	36	L	36	i te	i te henua
+T	1	2	Aa5	Aa5#35	001	38	L	38	i te	i te henua
+T	1	2	Aa5	Aa5#43	001f	47	L	45	no te	no te henua
+T	1	2	Aa5	Aa5#46	011.010	50	11	49	i te	i te henua
+T	1	2	Aa5	Aa5#84	001a	92	L	91	ki tona	ki tona henua erua
+T	2	2	Aa5	Aa5#3	001	3	L	2	i te	i te henua
+T	2	2	Aa5	Aa5#31	001	34	L	33	i te	i te henua
+T	2	2	Aa5	Aa5#33	001	36	L	36	i te	i te henua
+T	2	2	Aa5	Aa5#35	001	38	L	38	i te	i te henua
+T	2	2	Aa5	Aa5#39	200.200.011	43	11	45	no te	no te henua
+T	2	2	Aa5	Aa5#46	011.010	50	11	49	i te	i te henua
+T	2	2	Aa5	Aa5#84	001a	92	L	91	ki tona	ki tona henua erua
+T	1	1	Aa6	Aa6#9	001.069	9	L	11	o te	mea roa te tai o te henua
+T	1	1	Aa6	Aa6#24	001	25	L	27	te	te henua
+T	1	1	Aa6	Aa6#61	410.011	62	11	64	ko te	ko te henua kua tuu i te toga
+T	1	2	Aa8	Aa8#9	011	11	11	11	e	e henua
+T	1	2	Aa8	Aa8#21	242.001c	25	L	26	ira te	ira te henua
+T	1	2	Aa8	Aa8#33	001a	40	L	39	o te	o te henua
+T	1	2	Aa8	Aa8#37	011t	45	11	45	ki te	ki te toki kua rere te toki ki te henua
+T	1	2	Aa8	Aa8#74	001	90	L	91	i te	i te henua
+T	1	2	Aa8	Aa8#88	001	107	L	107	ki te	ki te henua
+T	2	2	Aa8	Aa8#9	011	11	11	11	e	e henua
+T	2	2	Aa8	Aa8#21	242.001c	25	L	26	ira te	ira te henua
+T	2	2	Aa8	Aa8#33	001a	40	L	41	no te	no te henua
+T	2	2	Aa8	Aa8#37	011t	45	11	45	ki te	ki te toki kua rere te toki ki te henua
+T	2	2	Aa8	Aa8#74	001	90	L	91	i te	i te henua
+T	2	2	Aa8	Aa8#88	001	107	L	107	ki te	ki te henua
+T	1	1	Ab2	Ab2#46	001.010	48	L	48	i te	tae ai ihe tagata tua i te henua
+T	1	1	Ab2	Ab2#50	001	52	L	53	kau te	ka kau te henua
+T	1	1	Ab2	Ab2#52	061x.001	54	L	55	ki te	ui ki te henua
+T	1	1	Ab2	Ab2#62	001	65	L	63	ki te	ki te henua
+T	1	1	Ab8	Ab8#34	001	40	L	40	ko te	ko te henua ma te hua
+T	1	1	Ab8	Ab8#46	001.009:005t	54	L	54	i tona	i tona henua
+T	1	1	Ab8	Ab8#61	001	72	L	70	i tona	i tona henua
+T	1	1	Ab8	Ab8#78	001.006y	92	L	92	ki te	ki te henua amo hia
+T	1	1	Ca1	Ca1#1	1	1	L	3	ki te	ki te henua
+T	1	1	Ca1	Ca1#7	1.208.69	6	L	6	ki te	ki te henua
+T	1	1	Ca1	Ca1#11	1	10	L	10	manu te	te manu te henua
+T	1	1	Ca1	Ca1#15	001	14	L	13	te	te henua
+T	1	1	Ca1	Ca1#17	1	15	L	15	te	te henua
+T	1	1	Ca1	Ca1#19	220.11	17	11	17	ki te	koia ki te henua
+T	1	1	Ca1	Ca1#20	380.11	18	11	19	te	te henua
+T	1	1	Ca1	Ca1#27	1	24	L	23	te	te henua
+T	1	1	Ca9	Ca9#16	6.11	15	11	15	ki te	e rima ki te henua
+T	1	1	Cb6	Cb6#32	11	29	11	29	te	te henua
+T	1	1	Br7	Br7#39	1	45	L	45	ki te	ki te henua
+T	1	1	Bv5	Bv5#10	11.6	12	11	12	ki te	mai tae te vere ki te henua
+T	1	1	Bv5	Bv5#36	1.63	45	L	45	ki te	ki te henua
+T	1	1	Bv5	Bv5#38	11	47	11	48	ki te	ki te henua
+T	1	1	Bv6	Bv6#1	1	1	L	1	ki te	ki te henua
+T	1	1	Bv6	Bv6#2	1V	2	L	2	ko te	ko te henua
+T	1	1	Bv6	Bv6#11	1	13	L	12	ki te	ki te henua
+T	1	1	Bv6	Bv6#15	1.300	17	L	16	ki te	ki te henua
+T	1	1	Bv6	Bv6#23	11.209a	27	11	26	ki te	ki te henua
+T	1	1	Bv12	Bv12#29	11.3	40	11	40	i te	i te henua
+T	1	1	Er8	Er8#33	11.208	44	11	44	te	te henua
+T	1	3	Ev5	Ev5#30	380.1	9	L	9	te	te henua
+T	1	3	Ev5	Ev5#26	380.1	14	L	13	te	te henua
+T	1	3	Ev5	Ev5#22	380.1	19	L	19	te	te henua
+T	1	3	Ev5	Ev5#19	380.1	22	L	24	te	te henua
+T	1	3	Ev5	Ev5#13	1.61	29	L	29	te	te henua
+T	1	3	Ev5	Ev5#10	380.1	32	L	30	i te	te rima kua haga i te henua kaoa o te heke
+T	1	3	Ev5	Ev5#9	1t.63	34	L	33	te	te henua
+T	1	3	Ev5	Ev5#6	1	37	L	37		henua
+T	1	3	Ev5	Ev5#3	308.1	41	L	41		henua
+T	2	3	Ev5	Ev5#30	380.1	9	L	9	te	te henua
+T	2	3	Ev5	Ev5#26	380.1	14	L	13	te	te henua
+T	2	3	Ev5	Ev5#22	380.1	19	L	19	te	te henua
+T	2	3	Ev5	Ev5#19	380.1	22	L	24	te	te henua
+T	2	3	Ev5	Ev5#14	380.1	28	L	29	te	te henua
+T	2	3	Ev5	Ev5#13	1.61	29	L	30	i te	te rima kua haga i te henua kaoa o te heke
+T	2	3	Ev5	Ev5#9	1t.63	34	L	33	te	te henua
+T	2	3	Ev5	Ev5#6	1	37	L	37		henua
+T	2	3	Ev5	Ev5#3	308.1	41	L	41		henua
+T	3	3	Ev5	Ev5#30	380.1	9	L	9	te	te henua
+T	3	3	Ev5	Ev5#26	380.1	14	L	13	te	te henua
+T	3	3	Ev5	Ev5#22	380.1	19	L	19	te	te henua
+T	3	3	Ev5	Ev5#19	380.1	22	L	24	te	te henua
+T	3	3	Ev5	Ev5#14	380.1	28	L	29	te	te henua
+T	3	3	Ev5	Ev5#13	1.61	29	L	30	i te	te rima kua haga i te henua kaoa o te heke
+T	3	3	Ev5	Ev5#10	380.1	32	L	33	te	te henua
+T	3	3	Ev5	Ev5#6	1	37	L	37		henua
+T	3	3	Ev5	Ev5#3	308.1	41	L	41		henua
+T	1	1	Ev8	Ev8#23	590.1	19	L	20	te	te henua
+T	1	1	Ev8	Ev8#16	1	27	L	28	te	te henua
+T	1	1	Ev8	Ev8#3	1.6	40	L	40	te	te henua
+D1	1	1	Aa2	Aa2#35	11	36	11	37	ma te	ma te henua
+D1	1	1	Aa2	Aa2#43	11	44	11	44	ki te	ki te henua i ruga te ragi
+D1	1	1	Aa2	Aa2#50	11.670	52	11	51	ki te	ki te henua
+D1	1	1	Aa2	Aa2#54	11	56	11	56	i te	i te henua
+D1	1	1	Aa2	Aa2#60	11	62	11	62	ko te	ko te henua
+D1	1	1	Aa2	Aa2#68	1	70	L	69	no te	no te henua
+D1	1	1	Aa2	Aa2#79	11	82	11	83	ko te	ko te henua
+D1	1	1	Aa3	Aa3#8	1.63	9	L	8	o to	o to henua
+D1	1	1	Aa3	Aa3#11	11	12	11	13	i to	i to henua
+D1	1	1	Aa3	Aa3#14	1	15	L	16	ko te	ko te henua
+D1	1	2	Aa5	Aa5#3	1	3	L	2	i te	i te henua
+D1	1	2	Aa5	Aa5#31	1	34	L	33	i te	i te henua
+D1	1	2	Aa5	Aa5#33	1	36	L	36	i te	i te henua
+D1	1	2	Aa5	Aa5#35	1	38	L	38	i te	i te henua
+D1	1	2	Aa5	Aa5#43	1	47	L	45	no te	no te henua
+D1	1	2	Aa5	Aa5#46	11.10	50	11	49	i te	i te henua
+D1	1	2	Aa5	Aa5#84	1	92	L	91	ki tona	ki tona henua erua
+D1	2	2	Aa5	Aa5#3	1	3	L	2	i te	i te henua
+D1	2	2	Aa5	Aa5#31	1	34	L	33	i te	i te henua
+D1	2	2	Aa5	Aa5#33	1	36	L	36	i te	i te henua
+D1	2	2	Aa5	Aa5#35	1	38	L	38	i te	i te henua
+D1	2	2	Aa5	Aa5#39	200.200.11	43	11	45	no te	no te henua
+D1	2	2	Aa5	Aa5#46	11.10	50	11	49	i te	i te henua
+D1	2	2	Aa5	Aa5#84	1	92	L	91	ki tona	ki tona henua erua
+D1	1	1	Aa6	Aa6#9	1.69	9	L	11	o te	mea roa te tai o te henua
+D1	1	1	Aa6	Aa6#24	1	25	L	27	te	te henua
+D1	1	1	Aa6	Aa6#61	410.11	62	11	64	ko te	ko te henua kua tuu i te toga
+D1	1	2	Aa8	Aa8#9	11	11	11	11	e	e henua
+D1	1	2	Aa8	Aa8#21	242.1	25	L	26	ira te	ira te henua
+D1	1	2	Aa8	Aa8#33	1	40	L	39	o te	o te henua
+D1	1	2	Aa8	Aa8#37	11	45	11	45	ki te	ki te toki kua rere te toki ki te henua
+D1	1	2	Aa8	Aa8#74	1	90	L	91	i te	i te henua
+D1	1	2	Aa8	Aa8#88	1	107	L	107	ki te	ki te henua
+D1	2	2	Aa8	Aa8#9	11	11	11	11	e	e henua
+D1	2	2	Aa8	Aa8#21	242.1	25	L	26	ira te	ira te henua
+D1	2	2	Aa8	Aa8#33	1	40	L	41	no te	no te henua
+D1	2	2	Aa8	Aa8#37	11	45	11	45	ki te	ki te toki kua rere te toki ki te henua
+D1	2	2	Aa8	Aa8#74	1	90	L	91	i te	i te henua
+D1	2	2	Aa8	Aa8#88	1	107	L	107	ki te	ki te henua
+D1	1	1	Ab2	Ab2#46	1.10	48	L	48	i te	tae ai ihe tagata tua i te henua
+D1	1	1	Ab2	Ab2#50	1	52	L	53	kau te	ka kau te henua
+D1	1	1	Ab2	Ab2#52	61.1	54	L	55	ki te	ui ki te henua
+D1	1	1	Ab2	Ab2#62	1	65	L	63	ki te	ki te henua
+D1	1	1	Ab8	Ab8#34	1	40	L	40	ko te	ko te henua ma te hua
+D1	1	1	Ab8	Ab8#46	1.9.5	54	L	54	i tona	i tona henua
+D1	1	1	Ab8	Ab8#61	1	72	L	70	i tona	i tona henua
+D1	1	1	Ab8	Ab8#78	1.6	92	L	92	ki te	ki te henua amo hia
+D1	1	1	Ca1	Ca1#1	1	1	L	3	ki te	ki te henua
+D1	1	1	Ca1	Ca1#7	1.208.69	6	L	6	ki te	ki te henua
+D1	1	1	Ca1	Ca1#11	1	10	L	10	manu te	te manu te henua
+D1	1	1	Ca1	Ca1#15	1	14	L	13	te	te henua
+D1	1	1	Ca1	Ca1#17	1	15	L	15	te	te henua
+D1	1	1	Ca1	Ca1#19	220.11	17	11	17	ki te	koia ki te henua
+D1	1	1	Ca1	Ca1#20	380.11	18	11	19	te	te henua
+D1	1	1	Ca1	Ca1#27	1	24	L	23	te	te henua
+D1	1	1	Ca9	Ca9#16	6.11	15	11	15	ki te	e rima ki te henua
+D1	1	1	Cb6	Cb6#32	11	29	11	29	te	te henua
+D1	1	1	Br7	Br7#39	1	45	L	45	ki te	ki te henua
+D1	1	1	Bv5	Bv5#10	11.6	12	11	12	ki te	mai tae te vere ki te henua
+D1	1	1	Bv5	Bv5#36	1.63	45	L	45	ki te	ki te henua
+D1	1	1	Bv5	Bv5#38	11	47	11	48	ki te	ki te henua
+D1	1	1	Bv6	Bv6#1	1	1	L	1	ki te	ki te henua
+D1	1	1	Bv6	Bv6#2	1	2	L	2	ko te	ko te henua
+D1	1	1	Bv6	Bv6#11	1	13	L	12	ki te	ki te henua
+D1	1	1	Bv6	Bv6#15	1.300	17	L	16	ki te	ki te henua
+D1	1	1	Bv6	Bv6#23	11.209	27	11	26	ki te	ki te henua
+D1	1	1	Bv12	Bv12#29	11.3	40	11	40	i te	i te henua
+D1	1	1	Er8	Er8#33	11.208	44	11	44	te	te henua
+D1	1	3	Ev5	Ev5#30	380.1	9	L	9	te	te henua
+D1	1	3	Ev5	Ev5#26	380.1	14	L	13	te	te henua
+D1	1	3	Ev5	Ev5#22	380.1	19	L	19	te	te henua
+D1	1	3	Ev5	Ev5#19	380.1	22	L	24	te	te henua
+D1	1	3	Ev5	Ev5#13	1.61	29	L	29	te	te henua
+D1	1	3	Ev5	Ev5#10	380.1	32	L	30	i te	te rima kua haga i te henua kaoa o te heke
+D1	1	3	Ev5	Ev5#9	1.63	34	L	33	te	te henua
+D1	1	3	Ev5	Ev5#6	1	37	L	37		henua
+D1	1	3	Ev5	Ev5#3	308.1	41	L	41		henua
+D1	2	3	Ev5	Ev5#30	380.1	9	L	9	te	te henua
+D1	2	3	Ev5	Ev5#26	380.1	14	L	13	te	te henua
+D1	2	3	Ev5	Ev5#22	380.1	19	L	19	te	te henua
+D1	2	3	Ev5	Ev5#19	380.1	22	L	24	te	te henua
+D1	2	3	Ev5	Ev5#14	380.1	28	L	29	te	te henua
+D1	2	3	Ev5	Ev5#13	1.61	29	L	30	i te	te rima kua haga i te henua kaoa o te heke
+D1	2	3	Ev5	Ev5#9	1.63	34	L	33	te	te henua
+D1	2	3	Ev5	Ev5#6	1	37	L	37		henua
+D1	2	3	Ev5	Ev5#3	308.1	41	L	41		henua
+D1	3	3	Ev5	Ev5#30	380.1	9	L	9	te	te henua
+D1	3	3	Ev5	Ev5#26	380.1	14	L	13	te	te henua
+D1	3	3	Ev5	Ev5#22	380.1	19	L	19	te	te henua
+D1	3	3	Ev5	Ev5#19	380.1	22	L	24	te	te henua
+D1	3	3	Ev5	Ev5#14	380.1	28	L	29	te	te henua
+D1	3	3	Ev5	Ev5#13	1.61	29	L	30	i te	te rima kua haga i te henua kaoa o te heke
+D1	3	3	Ev5	Ev5#10	380.1	32	L	33	te	te henua
+D1	3	3	Ev5	Ev5#6	1	37	L	37		henua
+D1	3	3	Ev5	Ev5#3	308.1	41	L	41		henua
+D1	1	1	Ev8	Ev8#23	590.1	19	L	20	te	te henua
+D1	1	1	Ev8	Ev8#16	1	27	L	28	te	te henua
+D1	1	1	Ev8	Ev8#3	1.6	40	L	40	te	te henua
+D2	1	1	Aa2	Aa2#35	11	36	11	37	ma te	ma te henua
+D2	1	1	Aa2	Aa2#43	11	44	11	44	ki te	ki te henua i ruga te ragi
+D2	1	1	Aa2	Aa2#50	11.670	52	11	51	ki te	ki te henua
+D2	1	1	Aa2	Aa2#54	11	56	11	56	i te	i te henua
+D2	1	1	Aa2	Aa2#60	11	62	11	62	ko te	ko te henua
+D2	1	1	Aa2	Aa2#68	1	70	L	69	no te	no te henua
+D2	1	1	Aa2	Aa2#79	11	82	11	83	ko te	ko te henua
+D2	1	1	Aa3	Aa3#8	1.63	9	L	8	o to	o to henua
+D2	1	1	Aa3	Aa3#11	11	12	11	13	i to	i to henua
+D2	1	1	Aa3	Aa3#14	1	15	L	16	ko te	ko te henua
+D2	1	1	Aa5	Aa5#3	1	3	L	2	i te	i te henua
+D2	1	1	Aa5	Aa5#31	1.58	35	L	33	i te	i te henua
+D2	1	1	Aa5	Aa5#32	1.58	36	L	36	i te	i te henua
+D2	1	1	Aa5	Aa5#33	1.58	37	L	38	i te	i te henua
+D2	1	1	Aa5	Aa5#40	1	45	L	45	no te	no te henua
+D2	1	1	Aa5	Aa5#43	11.10	49	11	49	i te	i te henua
+D2	1	1	Aa5	Aa5#81	1	92	L	91	ki tona	ki tona henua erua
+D2	1	1	Aa6	Aa6#9	1.69	9	L	11	o te	mea roa te tai o te henua
+D2	1	1	Aa6	Aa6#61	11.4	63	11	64	ko te	ko te henua kua tuu i te toga
+D2	1	2	Aa8	Aa8#9	11	11	11	11	e	e henua
+D2	1	2	Aa8	Aa8#21	242.1	26	L	26	ira te	ira te henua
+D2	1	2	Aa8	Aa8#32	1	40	L	39	o te	o te henua
+D2	1	2	Aa8	Aa8#36	11	45	11	45	ki te	ki te toki kua rere te toki ki te henua
+D2	1	2	Aa8	Aa8#71	1	88	L	87	i te	kua noho i te henua
+D2	1	2	Aa8	Aa8#86	1	107	L	107	ki te	ki te henua
+D2	2	2	Aa8	Aa8#9	11	11	11	11	e	e henua
+D2	2	2	Aa8	Aa8#21	242.1	26	L	26	ira te	ira te henua
+D2	2	2	Aa8	Aa8#32	1	40	L	41	no te	no te henua
+D2	2	2	Aa8	Aa8#36	11	45	11	45	ki te	ki te toki kua rere te toki ki te henua
+D2	2	2	Aa8	Aa8#71	1	88	L	87	i te	kua noho i te henua
+D2	2	2	Aa8	Aa8#86	1	107	L	107	ki te	ki te henua
+D2	1	1	Ab2	Ab2#44	1.10	47	L	48	i te	tae ai ihe tagata tua i te henua
+D2	1	1	Ab2	Ab2#48	1	51	L	53	kau te	ka kau te henua
+D2	1	1	Ab2	Ab2#50	61.1	53	L	55	ki te	ui ki te henua
+D2	1	1	Ab2	Ab2#60	1	63	L	63	ki te	ki te henua
+D2	1	2	Ab8	Ab8#21	1	23	L	22	ko te	ko te henua
+D2	1	2	Ab8	Ab8#34	1	38	L	36	i te	i te henua
+D2	1	2	Ab8	Ab8#48	1.9.5	54	L	54	i tona	i tona henua
+D2	1	2	Ab8	Ab8#63	1	71	L	70	i tona	i tona henua
+D2	1	2	Ab8	Ab8#82	1.6	92	L	92	ki te	ki te henua amo hia
+D2	2	2	Ab8	Ab8#21	1	23	L	22	ko te	ko te henua
+D2	2	2	Ab8	Ab8#34	1	38	L	40	ko te	ko te henua ma te hua
+D2	2	2	Ab8	Ab8#48	1.9.5	54	L	54	i tona	i tona henua
+D2	2	2	Ab8	Ab8#63	1	71	L	70	i tona	i tona henua
+D2	2	2	Ab8	Ab8#82	1.6	92	L	92	ki te	ki te henua amo hia
+D2	1	1	Ca1	Ca1#1	1.9	1	L	3	ki te	ki te henua
+D2	1	1	Ca1	Ca1#6	1.291.69	6	L	6	ki te	ki te henua
+D2	1	1	Ca1	Ca1#10	1	10	L	10	manu te	te manu te henua
+D2	1	1	Ca1	Ca1#14	1	14	L	13	te	te henua
+D2	1	1	Ca1	Ca1#16	1	16	L	15	te	te henua
+D2	1	1	Ca1	Ca1#18	220.11	18	11	17	ki te	koia ki te henua
+D2	1	1	Ca1	Ca1#19	380.11	19	11	19	te	te henua
+D2	1	1	Ca1	Ca1#24	1	24	L	23	te	te henua
+D2	1	1	Ca9	Ca9#16	6.11	15	11	15	ki te	e rima ki te henua
+D2	1	1	Cb6	Cb6#31	11	29	11	29	te	te henua
+D2	1	1	Bv5	Bb5#10	11.6	12	11	12	ki te	mai tae te vere ki te henua
+D2	1	1	Bv5	Bb5#36	1.63	45	L	45	ki te	ki te henua
+D2	1	1	Bv5	Bb5#38	11	47	11	48	ki te	ki te henua
+D2	1	1	Bv6	Bb6#1	1	1	L	1	ki te	ki te henua
+D2	1	1	Bv6	Bb6#2	1	2	L	2	ko te	ko te henua
+D2	1	1	Bv6	Bb6#11	1	13	L	12	ki te	ki te henua
+D2	1	1	Bv6	Bb6#15	1.300	17	L	16	ki te	ki te henua
+D2	1	1	Bv6	Bb6#23	11.209	27	11	26	ki te	ki te henua
+D2	1	1	Bv12	Bb12#29	11.3	40	11	40	i te	i te henua
+D2	1	1	Er8	Ea8#32	11.208	44	11	44	te	te henua
+D2	1	1	Ev5	Eb5#29	380.1	9	L	9	te	te henua
+D2	1	1	Ev5	Eb5#25	380.1	14	L	13	te	te henua
+D2	1	1	Ev5	Eb5#21	380.1	19	L	19	te	te henua
+D2	1	1	Ev5	Eb5#18	380.1	23	L	24	te	te henua
+D2	1	1	Ev5	Eb5#13	1.61	29	L	29	te	te henua
+D2	1	1	Ev5	Eb5#10	380.1	32	L	30	i te	te rima kua haga i te henua kaoa o te heke
+D2	1	1	Ev5	Eb5#9	1.63	33	L	33	te	te henua
+D2	1	1	Ev5	Eb5#6	1	37	L	37		henua
+D2	1	1	Ev5	Eb5#3	380.1	41	L	41		henua
+D2	1	2	Ev8	Eb8#23	590.1	19	L	20	te	te henua
+D2	1	2	Ev8	Eb8#16	1	26	L	24	te	te henua
+D2	1	2	Ev8	Eb8#3	1.6	40	L	40	te	te henua
+D2	2	2	Ev8	Eb8#23	590.1	19	L	20	te	te henua
+D2	2	2	Ev8	Eb8#16	1	26	L	28	te	te henua
+D2	2	2	Ev8	Eb8#3	1.6	40	L	40	te	te henua
+RRC	1	2	Aa2	Ar2-036	1.h	37	P	37	ma te	ma te henua
+RRC	1	2	Aa2	Ar2-044	1.h	46	P	45	ko te	ko te henua
+RRC	1	2	Aa2	Ar2-050	1.h.670	52	P	51	ki te	ki te henua
+RRC	1	2	Aa2	Ar2-054	1.h	56	P	56	i te	i te henua
+RRC	1	2	Aa2	Ar2-060	1.h	62	P	62	ko te	ko te henua
+RRC	1	2	Aa2	Ar2-068	1v	70	L	69	no te	no te henua
+RRC	1	2	Aa2	Ar2-079	1.h	82	P	83	ko te	ko te henua
+RRC	2	2	Aa2	Ar2-036	1.h	37	P	37	ma te	ma te henua
+RRC	2	2	Aa2	Ar2-044	1.h	46	P	45	ko te	ko te henua
+RRC	2	2	Aa2	Ar2-048	532.1v	50	L	51	ki te	ki te henua
+RRC	2	2	Aa2	Ar2-054	1.h	56	P	56	i te	i te henua
+RRC	2	2	Aa2	Ar2-060	1.h	62	P	62	ko te	ko te henua
+RRC	2	2	Aa2	Ar2-068	1v	70	L	69	no te	no te henua
+RRC	2	2	Aa2	Ar2-079	1.h	82	P	83	ko te	ko te henua
+RRC	1	1	Aa3	Ar3-009	1.63	9	L	8	o to	o to henua
+RRC	1	1	Aa3	Ar3-012	1.h	12	P	13	i to	i to henua
+RRC	1	1	Aa3	Ar3-015	1	15	L	16	ko te	ko te henua
+RRC	1	1	Aa5	Ar5-004	1	4	L	2	i te	i te henua
+RRC	1	1	Aa5	Ar5-032	1.75	36	L	36	i te	i te henua
+RRC	1	1	Aa5	Ar5-034	1.75	38	L	38	i te	i te henua
+RRC	1	1	Aa5	Ar5-044	1.h.10	49	P	49	i te	i te henua
+RRC	1	1	Aa5	Ar5-082	1v	92	L	91	ki tona	ki tona henua erua
+RRC	1	1	Aa6	Ar6-009	1.69	9	L	11	o te	mea roa te tai o te henua
+RRC	1	1	Aa8	Ar8-003	1.5.9	4	L	2	ki te	ki te henua
+RRC	1	1	Aa8	Ar8-008	1.5.9	10	L	8	ki te	ki te henua
+RRC	1	1	Aa8	Ar8-010	1.h	12	P	10	ki te	ko te tagata rima oho ki te henua
+RRC	1	1	Aa8	Ar8-011	1.5.9	13	L	11	e	e henua
+RRC	1	1	Aa8	Ar8-016	1.5.9	19	L	17	eko te	eko te henua kua noho
+RRC	1	1	Aa8	Ar8-022	256.1	27	L	26	ira te	ira te henua
+RRC	1	1	Aa8	Ar8-033	1	40	L	39	o te	o te henua
+RRC	1	1	Aa8	Ar8-035	1.5.9	42	L	41	no te	no te henua
+RRC	1	1	Aa8	Ar8-037	1.h	45	P	45	ki te	ki te toki kua rere te toki ki te henua
+RRC	1	1	Aa8	Ar8-040	1.5.9	49	L	48	ko te	ko te henua kua moe
+RRC	1	1	Aa8	Ar8-043	1	52	L	52	ki tona	kua oho ia ki tona henua
+RRC	1	1	Aa8	Ar8-056	1.5.9	68	L	70	ki te	ki te henua
+RRC	1	1	Aa8	Ar8-073	1	87	L	87	i te	kua noho i te henua
+RRC	1	1	Aa8	Ar8-088	1	106	L	107	ki te	ki te henua
+RRC	1	1	Ab2	Av2-044	1.10	47	L	48	i te	tae ai ihe tagata tua i te henua
+RRC	1	1	Ab2	Av2-048	1	51	L	53	kau te	ka kau te henua
+RRC	1	1	Ab2	Av2-050	381.1	53	L	55	ki te	ui ki te henua
+RRC	1	1	Ab2	Av2-060	1	63	L	63	ki te	ki te henua
+RRC	1	2	Ab4	Av4-002	w2.1.h	2	P	2	i te	i te henua
+RRC	1	2	Ab4	Av4-033	1.3u	40	L	42	ki te	ki te henua ko mata tuna vai
+RRC	1	2	Ab4	Av4-043	1.52u	52	L	51	ma te	ma te henua
+RRC	1	2	Ab4	Av4-048	1.52u	58	L	57	ki te	kake ki te henua
+RRC	1	2	Ab4	Av4-063	1.52u	76	L	74	ki te	e vero ki te henua
+RRC	2	2	Ab4	Av4-002	w2.1.h	2	P	2	i te	i te henua
+RRC	2	2	Ab4	Av4-033	1.3u	40	L	42	ki te	ki te henua ko mata tuna vai
+RRC	2	2	Ab4	Av4-043	1.52u	52	L	53	ki te	ki te henua
+RRC	2	2	Ab4	Av4-048	1.52u	58	L	57	ki te	kake ki te henua
+RRC	2	2	Ab4	Av4-063	1.52u	76	L	74	ki te	e vero ki te henua
+RRC	1	2	Ab8	Av8-021	1	23	L	22	ko te	ko te henua
+RRC	1	2	Ab8	Av8-034	1	38	L	36	i te	i te henua
+RRC	1	2	Ab8	Av8-048	1.5.9	54	L	54	i tona	i tona henua
+RRC	1	2	Ab8	Av8-063	1	71	L	70	i tona	i tona henua
+RRC	1	2	Ab8	Av8-082	1.6	92	L	92	ki te	ki te henua amo hia
+RRC	2	2	Ab8	Av8-021	1	23	L	22	ko te	ko te henua
+RRC	2	2	Ab8	Av8-034	1	38	L	40	ko te	ko te henua ma te hua
+RRC	2	2	Ab8	Av8-048	1.5.9	54	L	54	i tona	i tona henua
+RRC	2	2	Ab8	Av8-063	1	71	L	70	i tona	i tona henua
+RRC	2	2	Ab8	Av8-082	1.6	92	L	92	ki te	ki te henua amo hia
+RRC	1	1	Ca1	Cr1-001	1.5.9	1	L	3	ki te	ki te henua
+RRC	1	1	Ca1	Cr1-006	1.200.200.w.69	6	L	6	ki te	ki te henua
+RRC	1	1	Ca1	Cr1-010	1	10	L	10	manu te	te manu te henua
+RRC	1	1	Ca1	Cr1-014	1	14	L	13	te	te henua
+RRC	1	1	Ca1	Cr1-016	1	16	L	15	te	te henua
+RRC	1	1	Ca1	Cr1-018	226.1.h	18	P	17	ki te	koia ki te henua
+RRC	1	1	Ca1	Cr1-019	381.1	19	L	19	te	te henua
+RRC	1	1	Ca9	Cr9-016	6.1.hh	15	X	15	ki te	e rima ki te henua
+RRC	1	1	Cb1	Cv1-004	1	4	L	4	ki te	ki te henua
+RRC	1	1	Cb1	Cv1-012	3u.1.h	12	P	12	ko te	ka higa te ao ko te henua ra ma te hoi atua
+RRC	1	1	Cb6	Cv6-031	1.hh	29	X	29	te	te henua
+RRC	1	1	Br7	Ba7-040	1	45	L	45	ki te	ki te henua
+RRC	1	1	Bv5	Bb5-010	1.h.6	12	P	12	ki te	mai tae te vere ki te henua
+RRC	1	1	Bv5	Bb5-036	1.63	45	L	45	ki te	ki te henua
+RRC	1	1	Bv5	Bb5-038	1.h	47	P	48	ki te	ki te henua
+RRC	1	1	Bv6	Bb6-001	1	1	L	1	ki te	ki te henua
+RRC	1	1	Bv6	Bb6-002	1v	2	L	2	ko te	ko te henua
+RRC	1	1	Bv6	Bb6-011	1	13	L	12	ki te	ki te henua
+RRC	1	1	Bv6	Bb6-015	1.200	17	L	16	ki te	ki te henua
+RRC	1	1	Bv6	Bb6-023	1.h.200.200	27	P	26	ki te	ki te henua
+RRC	1	1	Bv12	Bb12-030	1.h.3	40	P	40	i te	i te henua
+RRC	1	1	Er8	Er8-003	1	4	L	3	te	te henua
+RRC	1	1	Er8	Er8-010	69.70.1	14	L	16	i te	ko raua ku tutu i te henua
+RRC	1	1	Er8	Er8-032	1.h.200.200	44	P	44	te	te henua
+RRC	1	3	Ev5	Ev5-029	381.1	10	L	9	te	te henua
+RRC	1	3	Ev5	Ev5-028	260.69.1.h	12	P	13	te	te henua
+RRC	1	3	Ev5	Ev5-021	381.1	20	L	19	te	te henua
+RRC	1	3	Ev5	Ev5-018	381.1	23	L	24	te	te henua
+RRC	1	3	Ev5	Ev5-013	1.381	29	L	29	te	te henua
+RRC	1	3	Ev5	Ev5-010	381.1	32	L	30	i te	te rima kua haga i te henua kaoa o te heke
+RRC	1	3	Ev5	Ev5-009	1.63	34	L	33	te	te henua
+RRC	1	3	Ev5	Ev5-006	1	37	L	37		henua
+RRC	1	3	Ev5	Ev5-003	381.1	41	L	41		henua
+RRC	2	3	Ev5	Ev5-029	381.1	10	L	9	te	te henua
+RRC	2	3	Ev5	Ev5-028	260.69.1.h	12	P	13	te	te henua
+RRC	2	3	Ev5	Ev5-021	381.1	20	L	19	te	te henua
+RRC	2	3	Ev5	Ev5-018	381.1	23	L	24	te	te henua
+RRC	2	3	Ev5	Ev5-014	381.1	28	L	29	te	te henua
+RRC	2	3	Ev5	Ev5-013	1.381	29	L	30	i te	te rima kua haga i te henua kaoa o te heke
+RRC	2	3	Ev5	Ev5-009	1.63	34	L	33	te	te henua
+RRC	2	3	Ev5	Ev5-006	1	37	L	37		henua
+RRC	2	3	Ev5	Ev5-003	381.1	41	L	41		henua
+RRC	3	3	Ev5	Ev5-029	381.1	10	L	9	te	te henua
+RRC	3	3	Ev5	Ev5-028	260.69.1.h	12	P	13	te	te henua
+RRC	3	3	Ev5	Ev5-021	381.1	20	L	19	te	te henua
+RRC	3	3	Ev5	Ev5-018	381.1	23	L	24	te	te henua
+RRC	3	3	Ev5	Ev5-014	381.1	28	L	29	te	te henua
+RRC	3	3	Ev5	Ev5-013	1.381	29	L	30	i te	te rima kua haga i te henua kaoa o te heke
+RRC	3	3	Ev5	Ev5-010	381.1	32	L	33	te	te henua
+RRC	3	3	Ev5	Ev5-006	1	37	L	37		henua
+RRC	3	3	Ev5	Ev5-003	381.1	41	L	41		henua
+RRC	1	1	Ev8	Ev8-023	200.9.1	21	L	20	te	te henua
+RRC	1	1	Ev8	Ev8-004	1.h	39	P	40	te	te henua
