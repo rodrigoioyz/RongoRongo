@@ -1,0 +1,49 @@
+ref	grupo	anterior	posterior	unoAntes	unoDespues
+Da6-005:2	1.63.6	Da6-005:1=1	Da6-005:3=6	unido	otro
+Da6-014:2	256.63	Da6-014:1=256	-	otro	sin dato
+Da7-010:3	200.9.63	Da7-010:2=9	-	otro	sin dato
+Db4-001:2	381.63	Db4-001:1=381	Db4-002:1=381	otro	otro
+Db4-002:2	381.63	Db4-002:1=381	-	otro	sin dato
+Db4-004:2	1.63	Db4-004:1=1	Db4-005:1=1	unido	separado
+Db4-005:2	1.63	Db4-005:1=1	Db4-006:1=7	unido	otro
+Db4-011:2	280.63	Db4-011:1=280	-	otro	sin dato
+Gr2-001:2	200.63.1	Gr2-001:1=200	Gr2-001:3=1	otro	unido
+Hr2-014:2	1.63	Hr2-014:1=1	Hr2-015:1=70	unido	otro
+Hr4-039:2	1.63	Hr4-039:1=1	-	unido	sin dato
+Hr6-063:2	200.63.1	Hr6-063:1=200	Hr6-063:3=1	otro	unido
+Hr7-019:2	200.63	Hr7-019:1=200	Hr7-020:1=90f	otro	otro
+Hr7-038:3	22f.256.63	Hr7-038:2=256	Hr7-039:1=5	otro	otro
+Hr8-008:3	22f.256.63	Hr8-008:2=256	Hr8-009:1=1	otro	separado
+Hr9-023:2	76.63	Hr9-023:1=76	Hr9-024:1=4	otro	otro
+Hv3-032:2	200.63	Hv3-032:1=200	Hv3-033:1=256	otro	otro
+Hv5-013:2	2b.63	Hv5-013:1=2b	Hv5-014:1=2b	otro	otro
+Hv6-009:2	200.63	Hv6-009:1=200	Hv6-010:1=2b	otro	otro
+Ia1-106:1	63	Ia1-105:1=47	Ia1-107:1=522	otro	otro
+Ia8-096:2	55.63	Ia8-096:1=55	Ia8-097:1=32a	otro	otro
+Kr2-011:2	200.63	Kr2-011:1=200	Kr2-012:1=4a	otro	otro
+Kv5-013:3	6u.2b.63.109	Kv5-013:2=2b	Kv5-013:4=109	otro	otro
+Ma10-001:2	2b.63	Ma10-001:1=2b	Ma10-002:1=14	otro	otro
+Ma2-027:1	63	Ma2-026:1=700	Ma2-028:1=4	otro	otro
+Ma3-020:1	63	Ma3-019:2=74	Ma3-021:1=670	otro	otro
+Ma6-006:1	63	Ma6-005:3=711	Ma6-007:1=63	otro	otro
+Ma6-007:1	63	Ma6-006:1=63	Ma6-008:1=6	otro	otro
+Oa3-008:1	63	Oa3-007:1=28	-	otro	sin dato
+Pr2-007:2	1.63	Pr2-007:1=1	Pr2-008:1=70	unido	otro
+Pr6-027:2	200.63	Pr6-027:1=200	Pr6-028:1=27	otro	otro
+Pr6-051:2	522.63	Pr6-051:1=522	Pr6-052:1=90f	otro	otro
+Pr7-007:2	256.63	Pr7-007:1=256	Pr7-008:1=5	otro	otro
+Pr7-016:3	600.600.63	Pr7-016:2=600	Pr7-017:1=600	otro	otro
+Pr8-014:2	600.63	Pr8-014:1=600	Pr8-015:1=256	otro	otro
+Pv7-006:2	2b.63	Pv7-006:1=2b	Pv7-007:1=44	otro	otro
+Pv7-047:2	200.63.1	Pv7-047:1=200	Pv7-047:3=1	otro	unido
+Qr4-020:2	1.63	Qr4-020:1=1	-	unido	sin dato
+Qr6-028:2	200.63	Qr6-028:1=200	Qr6-029:1=27	otro	otro
+Qr7-007:2	200.63	Qr7-007:1=200	Qr7-008:1=90f	otro	otro
+Qr7-025:3	22f.256.63	Qr7-025:2=256	Qr7-026:1=5	otro	otro
+Qr9-019:2	76.63	Qr9-019:1=76	Qr9-020:1=4	otro	otro
+Qv6-028:2	200.63	Qv6-028:1=200	Qv6-029:1=256	otro	otro
+Sv2-011:2	15.63.3	Sv2-011:1=15	Sv2-011:3=3	otro	otro
+Sv3-018:3	22f.256.63	Sv3-018:2=256	Sv3-019:1=27	otro	otro
+Sv5-026:2	2b.63	Sv5-026:1=2b	Sv5-027:1=62	otro	otro
+Sv6-002:1	63	Sv6-001:1=200	Sv6-003:1=532	otro	otro
+Ur2-008:2	1.63	Ur2-008:1=1	Ur2-009:1=600	unido	otro
