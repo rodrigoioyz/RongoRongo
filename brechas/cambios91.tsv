@@ -1,0 +1,87 @@
+c	x	marco	separacion	serie	dif	entre	soportes	lugares	papel	confianzaRRC
+RRC	60	1 10 22 700 2b 1 _ 461 86	-	0	1	0	HP	Hr10-022:1 | Pr9-034:1>Pr9-035:1	inicial | vacio	2 | 5>2
+RRC	62	90a 5 5 62 59 5 _ 200 200	-	0	1	0	HPQ	Hr11-031:2 | Pv1-013:2 | Qv2-034:1>Qv2-035:1	final | final | vacio	5 | 4 | ->-
+RRC	37	2b 1 63 70 200 62 _ 62 381	-	0	1	0	HP	Hr2-016:3 | Pr2-009:2>Pr2-010:1	final | vacio	3 | 3>5
+RRC	10	1 3 70 60 226 5 _ 256 711	-	0	1	0	HP	Hr3-005:1 | Pr2-060:1>Pr2-060:2	inicial | vacio	3 | 3>3
+RRC	3	3 60 3 95 3 256 _ 95 3	1+1	1	1	0	HPQ	Hr3-036:2 | Qr3-024:2 | Pr3-029:3>Pr3-029:4	final | final | vacio	4 | 4 | 4>4
+RRC	3	600 3 381 10 3 670 _ 99 7	2+1	1	1	0	HQ	Qr3-038:2 | Hr3-050:1>Hr3-051:1	final | vacio	4 | 4>4
+RRC	69	60 55 420 69 60 1 _ 60 69	-	0	1	0	HP	Hr5-004:2 | Pr4-045:1>Pr4-046:1	final | vacio	5 | 5>-
+RRC	62	44 4 6 200 62 290 _ 200 8	-	0	1	0	HPQ	Pr4-060:2 | Hr5-018:1>Hr5-019:1 | Qr5-008:1>Qr5-009:1	final | vacio | vacio	4 | 4>4 | 4>3
+RRC	1	6 200 6 2 200 63 _ 27 90o	-	0	1	0	HPQ	Hr6-063:3 | Pr6-027:2>Pr6-028:1 | Qr6-028:2>Qr6-029:1	final | vacio | vacio	1 | 4>4 | 4>4
+RRC	71	532 40 522 69 62 200 _ 532 10	-	0	1	0	HP	Pr6-056:1 | Hr7-024:2>Hr7-025:1	inicial | vacio	3 | 4>3
+RRC	63	5 10 5 52u 22f 256 _ 1 4	-	0	1	0	HPQ	Hr8-008:3 | Pr7-028:2>Pr7-029:1 | Qr7-047:2>Qr7-048:1	final | vacio | vacio	4 | 5>5 | 5>5
+RRC	600	1 4 52 381 22f 256 _ 50a 77	-	0	1	0	HP	Pr7-033:1 | Hr8-012:2>Hr8-013:1	inicial | vacio	5 | 5>4
+RRC	2b	50 10 451 9 2b 760 _ 50 2b	-	0	1	0	HP	Hr8-029:1 | Pr7-050:1>Pr7-050:2	inicial | vacio	5 | 4>4
+RRC	6	5 9 4 2b 600 660 _ 600 600	-	0	1	0	HP	Pr8-013:1 | Hr8-045:1>Hr8-046:1	inicial | vacio	5 | 4>-
+RRC	6	1 6 6 200 6 1 _ 600 755	1+1	1	1	0	HPQ	Pr9-010:1 | Hr9-039:4>Hr9-040:1 | Qr9-035:1>Qr9-036:1	inicial | vacio | vacio	4 | 1>5 | 5>4
+RRC	22	141 22 50a 62 22 2b _ 50a 7	2+1	1	1	0	HP	Hv10-037:1 | Pv11-050:1>Pv11-051:1	suelto | vacio	- | ->4
+RRC	37	59 730 381 6 74 226 _ 600 79	-	0	1	0	HP	Pv11-057:1 | Hv10-043:1>Hv10-044:1	inicial | vacio	3 | 4>4
+RRC	76	600 79 381 381 79 461 _ 381 7	-	0	1	0	HP	Pv11-062:2 | Hv10-047:1>Hv10-048:1	final | vacio	3 | 4>-
+RRC	226	34 4 522 700 600 59 _ 4 6	-	0	1	1	HR	Hv12-039:1 | Rv6-017:1>Rv6-018:1	inicial | vacio	4 | ->-
+RRC	69	200 8 50 450 52u 256 _ 34 27	-	0	1	0	HPQ	Hv2-033:4 | Pv4-043:4 | Qv5-017:3>Qv5-018:1	final | final | vacio	4 | 4 | 2>2
+RRC	60	34 27 290 8 50 450 _ 200 730	-	0	1	0	HPQ	Pv4-049:1 | Qv5-023:1 | Hv2-038:1>Hv2-039:1	suelto | suelto | vacio	1 | 3 | 4>2
+RRC	260	10 10 450 10 59 9 _ 670 8	-	0	1	0	HPQ	Pv5-022:1 | Hv3-016:1>Hv3-017:1 | Qv6-005:1>Qv6-006:1	inicial | vacio | vacio	4 | ->4 | ->4
+RRC	381	44 451 200 6 256 730 _ 95 256	-	0	1	0	HP	Hv3-024:2 | Pv5-028:4>Pv5-028:5	interior | vacio	4 | 4>4
+RRC	600	200 200 62 522 256 226 _ 15 226	-	0	1	0	HPQ	Qv6-022:1 | Hv3-028:1>Hv3-029:1 | Pv5-032:1>Pv5-033:1	suelto | vacio | vacio	- | 4>- | 4>-
+RRC	2b	230 8 2b 10 2b 63 _ 44 739	1+1	1	1	0	HP	Hv5-014:1 | Pv7-006:2>Pv7-007:1	suelto | vacio	- | 5>4
+RRC	1	200 200 280 59 200 63 _ 2b 9	-	0	1	0	HP	Pv7-047:3 | Hv6-009:2>Hv6-010:1	final | vacio	3 | 5>-
+RRC	10	8 22 52u 2b 10 2b _ 59 710	-	0	1	0	HPQ	Hv6-026:2 | Pv8-005:2 | Qv9-012:1>Qv9-013:1	final | final | vacio	- | - | 3>-
+RRC	381	2b 10 2b 10 59 710 _ 670 8	-	0	1	0	HP	Pv8-008:1 | Hv6-028:1>Hv6-029:1	inicial | vacio	1 | ->4
+RRC	260	8 69 49 2b 52u 10 _ 670 4	-	0	1	0	HQ	Hv6-034:2 | Qv9-022:1>Qv9-022:2	interior | vacio	2 | 3>3
+RRC	10	60 450 200 200 30a 290 _ 256 45	-	0	1	0	HP	Pv8-027:1 | Hv6-047:1>Hv6-048:1	inicial | vacio	2 | ->-
+RRC	141	55 45 280 600 6 75 _ 280 600	-	0	1	0	HP	Hv7-009:1 | Pv8-043:3>Pv8-044:1	suelto | vacio	4 | 1>4
+RRC	381	83 600 461 74 200 200 _ 532 280	-	0	1	0	HP	Pv9-010:1 | Hv7-039:2>Hv7-040:1	inicial | vacio	1 | 4>5
+RRC	1	3 256 10 1 256 48 _ 270 76	-	0	1	0	HP	Hv7-045:1 | Pv9-014:1>Pv9-015:1	suelto | vacio	5 | 5>1
+RRC	6	62 1 34 230 10 290 _ 256 200	-	0	1	0	HP	Pv10-019:2 | Hv8-051:1>Hv8-052:1	interior | vacio	2 | ->-
+RRC	6	2b 67 44 67 450 230 _ 67 14	-	0	1	0	PQ	Qv2-007:2 | Pr11-018:1>Pr11-019:1	final | vacio	4 | 4>-
+RRC	10	3 70 60 226 5 256 _ 711 69	-	0	1	0	PQ	Qr2-036:4 | Pr2-060:2>Pr2-060:3	interior | vacio	5 | 3>3
+RRC	6	450 52u 8 381 3 600 _ 3 381	-	0	1	0	PQ	Pr3-039:2 | Qr3-036:1>Qr3-036:2	interior | vacio	4 | 4>4
+RRC	60	60 55 420 69 60 1 _ 69 4	3+1	1	1	0	PQ	Pr4-046:1 | Qr4-042:2>Qr4-042:3	suelto | vacio	- | 4>4
+RRC	6u	44 48 8 6u 200 6 _ 600 600	-	0	1	0	PQ	Pv3-026:4 | Qv4-012:3>Qv4-013:1	final | vacio	2 | 1>3
+RRCn	60	1 10 22 700 2 1 _ 461 86	-	0	1	0	HP	Hr10-022:1 | Pr9-034:1>Pr9-035:1	inicial | vacio	2 | 5>2
+RRCn	62	90 5 5 62 59 5 _ 200 200	-	0	1	0	HPQ	Hr11-031:2 | Pv1-013:2 | Qv2-034:1>Qv2-035:1	final | final | vacio	5 | 4 | ->-
+RRCn	37	2 1 63 70 200 62 _ 62 381	-	0	1	0	HP	Hr2-016:3 | Pr2-009:2>Pr2-010:1	final | vacio	3 | 3>5
+RRCn	10	1 3 70 60 226 5 _ 256 711	-	0	1	0	HP	Hr3-005:1 | Pr2-060:1>Pr2-060:2	inicial | vacio	3 | 3>3
+RRCn	3	3 60 3 95 3 256 _ 95 3	1+1	1	1	0	HPQ	Hr3-036:2 | Qr3-024:2 | Pr3-029:3>Pr3-029:4	final | final | vacio	4 | 4 | 4>4
+RRCn	3	600 3 381 10 3 670 _ 99 7	2+1	1	1	0	HQ	Qr3-038:2 | Hr3-050:1>Hr3-051:1	final | vacio	4 | 4>4
+RRCn	69	60 55 420 69 60 1 _ 60 69	-	0	1	0	HP	Hr5-004:2 | Pr4-045:1>Pr4-046:1	final | vacio	5 | 5>-
+RRCn	62	44 4 6 200 62 290 _ 200 8	-	0	1	0	HPQ	Pr4-060:2 | Hr5-018:1>Hr5-019:1 | Qr5-008:1>Qr5-009:1	final | vacio | vacio	4 | 4>4 | 4>3
+RRCn	1	6 200 6 2 200 63 _ 27 90	-	0	1	0	HPQ	Hr6-063:3 | Pr6-027:2>Pr6-028:1 | Qr6-028:2>Qr6-029:1	final | vacio | vacio	1 | 4>4 | 4>4
+RRCn	71	532 40 522 69 62 200 _ 532 10	-	0	1	0	HP	Pr6-056:1 | Hr7-024:2>Hr7-025:1	inicial | vacio	3 | 4>3
+RRCn	63	5 10 5 52 22 256 _ 1 4	-	0	1	0	HPQ	Hr8-008:3 | Pr7-028:2>Pr7-029:1 | Qr7-047:2>Qr7-048:1	final | vacio | vacio	4 | 5>5 | 5>5
+RRCn	600	1 4 52 381 22 256 _ 50 77	-	0	1	0	HP	Pr7-033:1 | Hr8-012:2>Hr8-013:1	inicial | vacio	5 | 5>4
+RRCn	2	50 10 451 9 2 760 _ 50 2	-	0	1	0	HP	Hr8-029:1 | Pr7-050:1>Pr7-050:2	inicial | vacio	5 | 4>4
+RRCn	6	5 9 4 2 600 660 _ 600 600	-	0	1	0	HP	Pr8-013:1 | Hr8-045:1>Hr8-046:1	inicial | vacio	5 | 4>-
+RRCn	6	1 6 6 200 6 1 _ 600 755	1+1	1	1	0	HPQ	Pr9-010:1 | Hr9-039:4>Hr9-040:1 | Qr9-035:1>Qr9-036:1	inicial | vacio | vacio	4 | 1>5 | 5>4
+RRCn	22	141 22 50 62 22 2 _ 50 7	2+1	1	1	0	HP	Hv10-037:1 | Pv11-050:1>Pv11-051:1	suelto | vacio	- | ->4
+RRCn	37	59 730 381 6 74 226 _ 600 79	-	0	1	0	HP	Pv11-057:1 | Hv10-043:1>Hv10-044:1	inicial | vacio	3 | 4>4
+RRCn	76	600 79 381 381 79 461 _ 381 7	-	0	1	0	HP	Pv11-062:2 | Hv10-047:1>Hv10-048:1	final | vacio	3 | 4>-
+RRCn	226	34 4 522 700 600 59 _ 4 6	-	0	1	1	HR	Hv12-039:1 | Rv6-017:1>Rv6-018:1	inicial | vacio	4 | ->-
+RRCn	69	200 8 50 450 52 256 _ 34 27	-	0	1	0	HPQ	Hv2-033:4 | Pv4-043:4 | Qv5-017:3>Qv5-018:1	final | final | vacio	4 | 4 | 2>2
+RRCn	60	34 27 290 8 50 450 _ 200 730	-	0	1	0	HPQ	Pv4-049:1 | Qv5-023:1 | Hv2-038:1>Hv2-039:1	suelto | suelto | vacio	1 | 3 | 4>2
+RRCn	260	10 10 450 10 59 9 _ 670 8	-	0	1	0	HPQ	Pv5-022:1 | Hv3-016:1>Hv3-017:1 | Qv6-005:1>Qv6-006:1	inicial | vacio | vacio	4 | ->4 | ->4
+RRCn	381	44 451 200 6 256 730 _ 95 256	-	0	1	0	HP	Hv3-024:2 | Pv5-028:4>Pv5-028:5	interior | vacio	4 | 4>4
+RRCn	600	200 200 62 522 256 226 _ 15 226	-	0	1	0	HPQ	Qv6-022:1 | Hv3-028:1>Hv3-029:1 | Pv5-032:1>Pv5-033:1	suelto | vacio | vacio	- | 4>- | 4>-
+RRCn	2	230 8 2 10 2 63 _ 44 739	1+1	1	1	0	HP	Hv5-014:1 | Pv7-006:2>Pv7-007:1	suelto | vacio	- | 5>4
+RRCn	1	200 200 280 59 200 63 _ 2 9	-	0	1	0	HP	Pv7-047:3 | Hv6-009:2>Hv6-010:1	final | vacio	3 | 5>-
+RRCn	10	8 22 52 2 10 2 _ 59 710	-	0	1	0	HPQ	Hv6-026:2 | Pv8-005:2 | Qv9-012:1>Qv9-013:1	final | final | vacio	- | - | 3>-
+RRCn	381	2 10 2 10 59 710 _ 670 8	-	0	1	0	HP	Pv8-008:1 | Hv6-028:1>Hv6-029:1	inicial | vacio	1 | ->4
+RRCn	260	8 69 49 2 52 10 _ 670 4	-	0	1	0	HQ	Hv6-034:2 | Qv9-022:1>Qv9-022:2	interior | vacio	2 | 3>3
+RRCn	10	60 450 200 200 30 290 _ 256 45	-	0	1	0	HP	Pv8-027:1 | Hv6-047:1>Hv6-048:1	inicial | vacio	2 | ->-
+RRCn	141	55 45 280 600 6 75 _ 280 600	-	0	1	0	HP	Hv7-009:1 | Pv8-043:3>Pv8-044:1	suelto | vacio	4 | 1>4
+RRCn	381	83 600 461 74 200 200 _ 532 280	-	0	1	0	HP	Pv9-010:1 | Hv7-039:2>Hv7-040:1	inicial | vacio	1 | 4>5
+RRCn	1	3 256 10 1 256 48 _ 270 76	-	0	1	0	HP	Hv7-045:1 | Pv9-014:1>Pv9-015:1	suelto | vacio	5 | 5>1
+RRCn	6	62 1 34 230 10 290 _ 256 200	-	0	1	0	HP	Pv10-019:2 | Hv8-051:1>Hv8-052:1	interior | vacio	2 | ->-
+RRCn	6	2 67 44 67 450 230 _ 67 14	-	0	1	0	PQ	Qv2-007:2 | Pr11-018:1>Pr11-019:1	final | vacio	4 | 4>-
+RRCn	10	3 70 60 226 5 256 _ 711 69	-	0	1	0	PQ	Qr2-036:4 | Pr2-060:2>Pr2-060:3	interior | vacio	5 | 3>3
+RRCn	6	450 52 8 381 3 600 _ 3 381	-	0	1	0	PQ	Pr3-039:2 | Qr3-036:1>Qr3-036:2	interior | vacio	4 | 4>4
+RRCn	60	60 55 420 69 60 1 _ 69 4	3+1	1	1	0	PQ	Pr4-046:1 | Qr4-042:2>Qr4-042:3	suelto | vacio	- | 4>4
+T	3	3 600 3 385 3 670 _ 99 7	1+1	1	1	0	HQ	Qr3#38:2 | Hr3#50:1>Hr3#51:1	final | vacio	- | ->-
+T	62	91 5 5 62 144 5 _ 200 200	-	0	1	0	HQ	Hr11#31:2 | Qv2#35:1>Qv2#36:1	final | vacio	- | ->-
+D1	3	3 600 3 385 3 670 _ 99 7	1+1	1	1	0	HQ	Qr3#38:2 | Hr3#50:1>Hr3#51:1	final | vacio	- | ->-
+D1	62	91 5 5 62 144 5 _ 200 200	-	0	1	0	HQ	Hr11#31:2 | Qv2#35:1>Qv2#36:1	final | vacio	- | ->-
+D2	315	5 6 10 380 1 3 _ 380 1	-	0	1	0	GK	Ga4#8:1 | Ka5#4:1>Ka5#5:1	suelto | vacio	- | ->-
+D2	3	380 1 3 315 380 1 _ 90 1	-	0	1	0	GK	Ga4#9:3 | Ka5#7:2>Ka5#8:1	final | vacio	- | ->-
+D2	3	3 600 3 385 3 670 _ 99 7	1+1	1	1	0	HQ	Qa3#38:2 | Ha3#50:1>Ha3#51:1	final | vacio	- | ->-
+D2	62	91 5 5 62 144 5 _ 200 200	-	0	1	0	HQ	Ha11#30:2 | Qb2#33:1>Qb2#34:1	final | vacio	- | ->-
+D2	220	34 4 522 700 600 59 _ 4 64	-	0	1	1	HR	Hb12#38:1 | Rb6#15:1>Rb6#16:1	inicial | vacio	- | ->-
