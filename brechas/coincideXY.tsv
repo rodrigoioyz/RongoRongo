@@ -1,0 +1,43 @@
+c	id	ref	fin	uno	dos	pos1	pos2	W1	W2	antes	a	entre	b	nombre	delta
+T	Ab5	Ab5#37	Ab5#40	4	2	47	49	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	22
+T	Ab5	Ab5#38	Ab5#41	2	4	48	50	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	21
+T	Ab5	Ab5#39	Ab5#42	4	2	49	52	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	20
+T	Ab6	Ab6#50	Ab6#53	451	74	65	67	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	2
+T	Ab6	Ab6#86	Ab6#89	741	2	111	113	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	48
+T	Cb4	Cb4#13	Cb4#16	660.5	64h	16	18	15	17	kiore henua	manu pao i te hau tea	kua tu	manu rere ki te hau tea	hau tea	1
+T	Cb4	Cb4#14	Cb4#17	64h	660.5	17	19	15	17	kiore henua	manu pao i te hau tea	kua tu	manu rere ki te hau tea	hau tea	2
+T	Cb8	Cb8#13	Cb8#16	4	2	14	16	9	11	te hokohuki	ma te maro	te hokohuki ma te maro	ka ke te manu ki te maro	maro	5
+D1	Aa6	Aa6#37	Aa6#40	97	69	39	41	77	79	e mago	e moa te ika hagai i te ariki	o to ua	ko te kai hagai o te ariki	ariki	38
+D1	Aa6	Aa6#38	Aa6#41	69	97	40	42	77	79	e mago	e moa te ika hagai i te ariki	o to ua	ko te kai hagai o te ariki	ariki	37
+D1	Ab3	Ab3#9	Ab3#12	254.3	93.3	13	16	62	64	o te manu	gahu o te maro	o te tagata gao takoa	ki te maro	maro	49
+D1	Ab3	Ab3#9	Ab3#12	254.3	93.3	13	16	64	66	o te tagata gao takoa	ki te maro	atua mago	 i te maro	maro	51
+D1	Ab5	Ab5#37	Ab5#40	4	2	47	49	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	22
+D1	Ab5	Ab5#38	Ab5#41	2	4	48	50	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	21
+D1	Ab5	Ab5#39	Ab5#42	4	2	49	52	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	20
+D1	Ab6	Ab6#50	Ab6#53	451	74	65	67	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	2
+D1	Ab6	Ab6#86	Ab6#89	741	2	111	113	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	48
+D1	Cb4	Cb4#13	Cb4#16	660.5	64	16	18	15	17	kiore henua	manu pao i te hau tea	kua tu	manu rere ki te hau tea	hau tea	1
+D1	Cb4	Cb4#14	Cb4#17	64	660.5	17	19	15	17	kiore henua	manu pao i te hau tea	kua tu	manu rere ki te hau tea	hau tea	2
+D1	Cb8	Cb8#13	Cb8#16	4	2	14	16	9	11	te hokohuki	ma te maro	te hokohuki ma te maro	ka ke te manu ki te maro	maro	5
+D2	Aa6	Aa6#36	Aa6#39	97	69	38	40	77	79	e mago	e moa te ika hagai i te ariki	o to ua	ko te kai hagai o te ariki	ariki	39
+D2	Aa6	Aa6#37	Aa6#40	69	97	39	41	77	79	e mago	e moa te ika hagai i te ariki	o to ua	ko te kai hagai o te ariki	ariki	38
+D2	Ab3	Ab3#9	Ab3#12	254.3	93.3	13	15	62	64	o te manu	gahu o te maro	o te tagata gao takoa	ki te maro	maro	49
+D2	Ab3	Ab3#9	Ab3#12	254.3	93.3	13	15	64	66	o te tagata gao takoa	ki te maro	atua mago	 i te maro	maro	51
+D2	Ab5	Ab5#36	Ab5#39	4	2	46	49	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	23
+D2	Ab5	Ab5#37	Ab5#40	2	4	47	50	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	22
+D2	Ab5	Ab5#38	Ab5#41	4	2	49	51	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	20
+D2	Ab6	Ab6#51	Ab6#54	451	74	65	67	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	2
+D2	Ab6	Ab6#63	Ab6#66	70	2	80	82	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	17
+D2	Ab6	Ab6#88	Ab6#91	741	2	111	113	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	48
+D2	Cb8	Cb8#13	Cb8#16	4	2	14	16	9	11	te hokohuki	ma te maro	te hokohuki ma te maro	ka ke te manu ki te maro	maro	5
+RRC	Aa6	Ar6-036	Ar6-039	47	69	38	40	77	79	e mago	e moa te ika hagai i te ariki	o to ua	ko te kai hagai o te ariki	ariki	39
+RRC	Aa6	Ar6-037	Ar6-040	69	47	39	41	77	79	e mago	e moa te ika hagai i te ariki	o to ua	ko te kai hagai o te ariki	ariki	38
+RRC	Ab3	Av3-009	Av3-012	256.3	95.3	13	15	62	64	o te manu	gahu o te maro	o te tagata gao takoa	ki te maro	maro	49
+RRC	Ab3	Av3-009	Av3-012	256.3	95.3	13	15	64	66	o te tagata gao takoa	ki te maro	atua mago	 i te maro	maro	51
+RRC	Ab5	Av5-036	Av5-039	4	2	46	49	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	23
+RRC	Ab5	Av5-037	Av5-040	2	4	47	50	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	22
+RRC	Ab5	Av5-038	Av5-041	4	2	49	51	69	71	ka hoko te taoraha	ma te matariki	ka noho ariki matua	i te matariki	matariki	20
+RRC	Ab6	Av6-051	Av6-054	451	74	65	67	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	2
+RRC	Ab6	Av6-063	Av6-066	70	2b	80	82	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	17
+RRC	Ab6	Av6-088	Av6-091	381	2	111	113	63	65	hakaturou	ki te hue	kua hakaturou	ma te hue	hue	48
+RRC	Cb8	Cv8-013	Cv8-016	4	2	14	16	9	11	te hokohuki	ma te maro	te hokohuki ma te maro	ka ke te manu ki te maro	maro	5

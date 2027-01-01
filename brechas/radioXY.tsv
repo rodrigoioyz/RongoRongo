@@ -1,0 +1,21 @@
+c	radio	motivos	alternancias	pares	lineas	ejemplos
+T	0	31	18	0	0	-
+T	1	31	18	1	1	Cb4#13~15=hau tea
+T	2	31	18	3	2	Ab6#50~63=hue|Cb4#13~15=hau tea|Cb4#14~15=hau tea
+T	3	31	18	3	2	Ab6#50~63=hue|Cb4#13~15=hau tea|Cb4#14~15=hau tea
+T	5	31	18	4	3	Ab6#50~63=hue|Cb4#13~15=hau tea|Cb4#14~15=hau tea|Cb8#13~9=maro
+D1	0	37	18	0	0	-
+D1	1	37	18	1	1	Cb4#13~15=hau tea
+D1	2	37	18	3	2	Ab6#50~63=hue|Cb4#13~15=hau tea|Cb4#14~15=hau tea
+D1	3	37	18	3	2	Ab6#50~63=hue|Cb4#13~15=hau tea|Cb4#14~15=hau tea
+D1	5	37	18	4	3	Ab6#50~63=hue|Cb4#13~15=hau tea|Cb4#14~15=hau tea|Cb8#13~9=maro
+D2	0	34	18	0	0	-
+D2	1	34	18	0	0	-
+D2	2	34	18	1	1	Ab6#51~63=hue
+D2	3	34	18	1	1	Ab6#51~63=hue
+D2	5	34	18	2	2	Ab6#51~63=hue|Cb8#13~9=maro
+RRC	0	33	18	0	0	-
+RRC	1	33	18	0	0	-
+RRC	2	33	18	1	1	Av6-051~63=hue
+RRC	3	33	18	1	1	Av6-051~63=hue
+RRC	5	33	18	2	2	Av6-051~63=hue|Cv8-013~9=maro
