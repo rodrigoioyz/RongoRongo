@@ -1,0 +1,16 @@
+# B998 · ¿Se puede anticipar la voz de otra tablilla con el cuerpo 256?
+
+[Etapa anterior](guia81.md) · [Observación de origen en Ca3](seriesHatu.md) · [Primeros juicios visuales sobre Ca3](extremosHoi.md)
+
+Mamari C queda excluida por completo del contraste externo. En Ca3 se asociaron los extremos cerrados con *hoi hatu*, los acodados con *toki* y los dedos abiertos con *iri*. Es una hipótesis nacida en cinco intervalos, sin validación externa. B990 y B996 ya midieron la proximidad a 062 sin fijar el cuerpo. No se repetirá ese análisis como prueba de estas tres reglas.
+
+## Decisiones antes de cruzar las predicciones y las palabras
+
+- Unidad gráfica. Todos los grupos RRC con 256 en las líneas recitadas de Tahua A, Aruku Kurenga B y Keiti E. Un grupo con más de un 256 se documenta y queda fuera de la prueba principal. Se mantienen las otras ligaduras y se indica también el subconjunto limitado a 256 y sus posibles 062, 063 o 006. Se conserva el sentido invertido de Ev de los estudios anteriores.
+- Prueba visual principal. Dos inspecciones de IA separadas sobre calcos anónimos. El orden se obtiene por SHA-256 de B998/ seguido del identificador RRC. A los 63 objetivos se añaden seis controles sin recitado de otros soportes con dos componentes, 256 y 062 o 063. Solo se puntúan los dictámenes coincidentes con el cuerpo pertinente visible. Se registran también los desacuerdos.
+- Un puño o botón cerrado sin gancho predice *hoi hatu* o *hoi haatu* dentro de un mismo segmento. Un gancho lateral sin puño predice la palabra *toki*. Los dedos abiertos sin ninguno de los extremos anteriores predicen *iri*. Si coexisten dedos y puño o gancho se privilegia el extremo distintivo, como en Ca3. Si coexisten puño y gancho, o la figura es ilegible, se registra abstención. No se presupone que todo 256 sin sufijo tenga dedos visibles.
+- Segundo contraste, de catálogo. Se usa la presencia explícita de 062 o 063 en el mismo grupo que un único 256. La ausencia de los dos solo será un control de la hipótesis de dedos abiertos. No se deduce la imagen del número. Las demás transcripciones sirven para medir discrepancias, no como lecturas independientes.
+- Primero se comprobará si las expresiones están en la línea. Luego se usará la interpolación de B981 entre otras familias con banda cuatro y un margen de un segmento W sin redondear. Se comparará el cálculo proporcional de B875 y el margen de dos W. No se admiten compuestos léxicos ni sinónimos como aciertos. Se indicará si un W se reutiliza. Los resultados se separan por tablilla. Una combinación ausente no es un fallo de lectura.
+- Controles. Comparar las tres palabras entre las clases visuales con el cuerpo fijo, inspeccionar repeticiones y emparejamientos alternativos, y localizar los términos por la dirección inversa cuando el gesto no los prediga. Los ensayos derivados se presentan como exploración. El recitado y algunos pasajes son conocidos por investigaciones anteriores. Solo los dictámenes de imágenes se hacen a ciegas y la lista de pronósticos se fijará antes del cruce de esta serie.
+
+Una coincidencia permitiría anticipar parte de una descripción de Metoro. Para defender una lectura de la escritura se necesitarán pruebas independientes de esa tradición.
