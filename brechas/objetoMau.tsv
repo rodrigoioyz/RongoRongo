@@ -1,0 +1,128 @@
+id	W	pos	x	verbo	construccion	siguiente	nom	Wnom	voz	despues	cercanos	proyeccion
+Aa1	23	3	64	mau	i te	rima	rima	23	e hetuu mau i te rima kua noho te marama	e uhi tapamea	rima	-
+Aa1	68	2	64	mau	i tona	o	-	-	kua mau	i tona o te ahi	-	-
+Aa1	84	4	64	mau	i tona	matagi	-	-	e tagata kua mau i tona matagi	e vaero rua	-	Ar1-077=461.6
+Aa2	48	3	64	mau	i te	kaiga	-	-	koia kua mau	i te kaiga	-	-
+Aa2	79	5	64	mau	i te	toki	toki	79	tae ai ihe tagata mau i te toki hiti	tua tino i hiti	toki	Ar2-074=45.6
+Aa3	21	1	64	mau	contiguo	rei	rei	21	mau rei	ko te tagata hakahora	rei	Ar3-021=6.200.6
+Aa3	31	4	64	mau	contiguo	toki	toki	31	ko te manu mau toki	ko te manu	toki	-
+Aa3	64	6	64	mau	ki	mua	-	-	e kua rere ko te mau	ki mua kia ia	-	-
+Aa4	47	2	64	mau	i te	ika	ika	47	kua mau i te ika	i te henua	ika	Ar4-040=1.6
+Aa4	80	1	64	mau	i te	rei	rei	80	mau i te rei	ko te matariki	rei	-
+Aa5	16	5	64	mau	ki te	hau	-	-	ko te tagata kua mau	ki te hau tea	-	-
+Aa5	55	2	64	mau	ki te	maro	maro	55	i mau ki te maro	ma te kupega o maro	maro	-
+Aa6	4	2	64	mau	i tona	hau	-	-	kua mau i tona hau tea	eaha te manu pao	-	-
+Aa6	15	5	226	rave	contiguo	kua	-	-	e te tagata kua rave kua mau i te ika	ko te tagata kua tupu toona mea i raro	ika	-
+Aa6	15	7	64	mau	i te	ika	ika	15	e te tagata kua rave kua mau i te ika	ko te tagata kua tupu toona mea i raro	ika	-
+Aa6	52	6	64	mau	i te	toga	-	-	mai tae tuki te tagata mau	i te toga	-	-
+Aa6	89	4	64	mau	i te	ua	-	-	ko te tagata mau i te ua	ko te tagata	-	-
+Aa7	5	3	64	mau	contiguo	ma	-	-	ihe tao mau	ma to ragi	-	Ar7-006=200.62
+Aa7	7	2	64	mau	ia i te	nuku	-	-	kua mau ia i te nuku i te rima	moa kai hia ki te tagata	-	Ar7-006=200.62
+Aa7	11	1	64	mau	i te	heheu	-	-	mau i te heheu ana	o te maitaki	-	-
+Aa7	91	1	64	mau	contiguo	tao	-	-	mau tao hia	ihe ihe tau	-	Ar7-074=200.62.1
+Aa7	106	4	64	mau	contiguo	eko	-	-	ki te tao mau	eko to ihe	-	-
+Aa8	32	1	64	mau	contiguo	uau	-	-	mau uau	kua viri	-	-
+Aa8	64	5	64	mau	ia i tona	mea	-	-	o te tagata kua mau ia	i tona mea	-	-
+Aa8	85	2	64	mau	contiguo	te	-	-	kua mau te manu	i to ika	ika	Ar8-069=600.6.711
+Ab1	22	3	801	maú	ia	e	-	-	e ragi maú ia	e ruku te manu	-	-
+Ab1	68	4	801	maú	i te	rei	rei	68	i te manu maú i te rei	no gagata	rei	Av1-070=200.6.711
+Ab1	71	3	226	rave	i te	ika	ika	71	te tagata rave i te ika	mo te ariki	ika	Av1-070=200.6.711
+Ab2	7	1	801	maú	ia	ka	-	-	maú ia	ka haúa ia	-	-
+Ab2	43	2	801	maú	contiguo	maro	maro	44	tagata maú	maro	maro	Av2-041=200.6.3
+Ab2	51	1	801	maú	i te	fenua	-	-	maú i te fenua	ka hora te fenua	-	Av2-049=700.6
+Ab2	62	2	801	maú	contiguo	te	-	-	i maú te vai	ki te henua	-	Av2-061=200.2b.6.109.h
+Ab2	79	3	801	maú	i te	maro	maro	79	e manu maú i te maro	mo te tagata	maro	-
+Ab3	19	1	801	maú	contiguo	maro	maro	19	maú maro	ma te tagata	maro	-
+Ab3	21	1	801	maú	contiguo	maro	maro	21	maú maro	e nuku hoi	maro	-
+Ab3	32	2	64	mau	i te	maro	maro	32	kua mau i te maro	ko te manu	maro	-
+Ab3	46	1	801	maú	contiguo	maro	maro	46	maú maro	te rei vage	maro rei	-
+Ab3	54	1	801	maú	i te	henua	-	-	maú i te henua	ki te ragi	-	-
+Ab3	66	1	801	maú	i te	maro	maro	66	maú i te maro	kai akau ia	maro	-
+Ab3	98	2	801	maú	i te	tao	-	-	ka maú i te tao	ki te vai	-	-
+Ab4	75	4	801	maú	i te	maro	maro	76	no te tagata maú	i te maro	maro	Av4-064=200.55.6.3
+Ab5	14	3	801	maú	i te	ihe	-	-	ki tona maú i te ihe	ko te marama mau i te maro erua	-	-
+Ab5	15	4	64	mau	i te	maro	maro	15	ko te marama mau i te maro erua	ihe vai tau	maro	-
+Ab5	45	1	64	mau	i te	maro	maro	45	mau i te maro	o te ariki	maro	-
+Ab5	49	1	64	mau	contiguo	rei	rei	49	mau rei	ma te manu	rei	-
+Ab5	63	1	64	mau	i tana	ika	ika	63	mau i tana ika	ko te tagata	ika	-
+Ab5	94	1	64	mau	i te	tagata	-	-	mau i te tagata	ki tona henua	-	Av5-074=6
+Ab6	11	1	64	mau	ki te	ika	ika	11	mau ki te ika	no te vaha	ika	-
+Ab6	19	4	64	mau	contiguo	e	-	-	e tagata mea mau	e tagata kua oho	-	-
+Ab6	22	5	64	mau	contiguo	ana	-	-	ki te tagata e mau ana	e tagata moe ki raro	-	Av6-018=381f.62
+Ab6	68	1	64	mau	i te	rima	rima	68	mau i te rima	e te hue e	rima hue	Av6-054=74
+Ab6	82	2	64	mau	i te	matariki	-	-	tagata mau	i te matariki	-	-
+Ab6	99	2	64	mau	contiguo	uke	-	-	ka mau uke i tana mea	ko te henua	-	-
+Ab7	14	5	64	mau	i tona	maro	maro	14	ki te manu kua mau i tona maro	kua hua ia	maro hua	Av7-012=600.6.74
+Ab7	26	2	64	mau	ia i tona	hue	hue	27	kua mau ia	i tona hue	hue	Av7-025=290.6.45
+Ab7	41	3	801	maú	contiguo	te	-	-	ma te maú te hau tea	te ihe tau	-	-
+Ab7	54	4	64	mau	i te	marama	-	-	ko te tagata mau	i te marama	-	Av7-048=381.62
+Ab7	68	2	64	mau	i te	mea	-	-	tagata mau i te mea erua	ma te nuku	-	Av7-061=62.200.62
+Ab7	75	2	64	mau	ia i te	vaha	-	-	ka mau ia i te vaha	e moa tegetege	-	-
+Ab7	84	4	64	mau	i tona	maitaki	-	-	ko te tagata mau	i tona maitaki	-	-
+Ab7	90	4	64	mau	i tona	purega	-	-	ko te tagata mau	i tona purega	-	-
+Ca3	8	3	64	mau	contiguo	toki	toki	8	e tagata mau toki ki te henua	e hokohuki mau ki te matagi	toki	-
+Ca3	9	3	64	mau	ki te	matagi	-	-	e hokohuki mau ki te matagi	kiore i te henua	-	-
+Ca7	7	3	226	rave	i te	ika	ika	7	e rima rave i te ika	marama	ika	-
+Ca7	18	1	226	rave	i te	ika	ika	18	rave i te ika	te kava	ika	-
+Ca9	19	2	64	mau	i te	inoino	-	-	ka mau	i te inoino	-	-
+Cb3	10	3	226	rave	contiguo	ika	ika	10	i haga rave ika	ku kikiu	ika	Cv3-009=u.74.420
+Cb4	10	2	64	mau	contiguo	kai	-	-	manu mau kai	rere ki te kai	-	-
+Cb5	6	2	64	mau	contiguo	matagi	-	-	tagata mau matagi	ihe toga maa	-	-
+Cb5	9	2	801	maú	contiguo	kihikihi	-	-	tagata maú kihikihi erua	te hokohuki	-	-
+Cb5	21	4	64	mau	ki toona	mea	-	-	koia ra kua mau ki toona mea	erua rima noho i te harepure	rima	Cv5-018=10.200.6.79 Cv5-021=6.74
+Cb7	18	4	226	rave	contiguo	hia	-	-	e haga o rave hia	te rau hei	-	-
+Cb7	29	4	64	mau	i te	ahi	-	-	koia ra kua mau	i te ahi	-	Cv7-025=290.6
+Cb12	11	2	64	mau	contiguo	maro	maro	11	tagata mau maro	te hokohuki	maro	-
+Cb14	6	3	64	mau	contiguo	hia	-	-	vai o mau hia	manu noi	-	Cv14-006=200.670.6
+Br2	11	3	64	mau	i te	tapa	-	-	koia kua mau i te tapa mea	mai tae tuki te moa	-	-
+Br2	20	5	64	mau	i te	tao	-	-	ko te tagata kua mau	i te tao hia	-	-
+Br3	13	8	64	mau	ki te	mea	-	-	o te henua eko te tagata kua mau	ki te mea ke mai ruga	-	-
+Br4	33	8	64	mau	contiguo	toki	toki	33	e tagata rere toki iti e tagata mau toki iti	e kua tuu	toki	-
+Br6	6	5	64	mau	i to	ihe	-	-	e to ika kua mau	i to ihe	-	-
+Br6	49	4	64	mau	ki te	hokohuki	-	-	koia ra kua mau	ki te hokohuki	-	Ba6-040=200.22.68.74
+Br6	58	3	64	mau	i te	vaha	-	-	e tagata mau	i te vaha mea	-	Ba6-045=4.6
+Br7	5	5	64	mau	i te	ika	ika	6	ko te tao kua mau	i te ika	ika	-
+Br8	14	4	64	mau	i te	tao	-	-	koia ra kua mau	i te tao hia	-	-
+Br9	37	3	226	rave	i to	haga	-	-	e kua rave i to haga	e tagata e	-	-
+Br9	39	1	226	rave	contiguo	ra	-	-	rave ra	ki te nuku kai	-	-
+Br9	55	5	64	mau	ki tona	tuura	-	-	ko te ariki kua mau ki tona tuura	e manu itiiti era e	-	Ba9-049=230.62.u
+Bv1	6	3	226	rave	contiguo	ra	-	-	e tagata rave ra	i te ika	ika	-
+Bv1	8	2	64	mau	i te	ahi	-	-	kua mau i te ahi	manu ka rere ia	-	Bb1-008=200.6 Bb1-009=6.74
+Bv1	23	5	64	mau	ki to	ahi	-	-	eko te manu kua mau	ki to ahi	-	-
+Bv1	32	2	64	mau	ia ki to	vero	-	-	kua mau ia	ki to vero	-	-
+Bv2	45	5	64	mau	i te	vaha	-	-	e tagata itiiti mea mau	i te vaha	-	-
+Bv4	27	3	64	mau	i te	maro	maro	27	koia kua mau i te maro	e tagata haati era	maro	Bb4-020=200.69.6.3.3 Bb4-021=200.6.3.2 Bb4-022=200.6.3.3 Bb4-023=1.6
+Bv4	30	3	64	mau	i te	maro	maro	30	e tagata mau i te maro e	kua vere ki te henua	maro	Bb4-022=200.6.3.3 Bb4-023=1.6 Bb4-024=9.6 Bb4-025=5.6
+Bv4	41	3	64	mau	i te	poporo	poporo	42	e tagata mau	i te poporo	poporo	Bb4-031=32 Bb4-032=200.32 Bb4-033=90a.32
+Bv4	44	2	64	mau	i te	poporo	poporo	44	kua mau i te poporo	te ika vaha mea kua mau	poporo ika	Bb4-033=90a.32
+Bv4	45	6	64	mau	i to	maro	maro	46	te ika vaha mea kua mau	i to maro	maro	Bb4-033=90a.32
+Bv5	37	9	801	maú	contiguo	ko	-	-	ko te vai kua oho ki te mea maú	ko te tagata kua oho	-	Bb5-029=70.69.6.74 Bb5-030=6.28.62
+Bv6	24	8	226	rave	contiguo	e	-	-	kua rere te manu ki haga o rave	e rave ika	ika	Bb6-021=27.6
+Bv6	25	2	226	rave	contiguo	ika	ika	25	e rave ika	ki te henua	ika	Bb6-021=27.6
+Bv6	34	4	64	mau	i to	maro	maro	35	ki te tagata mau	i to maro	maro	-
+Bv6	36	3	64	mau	contiguo	huki	-	-	e tagata mau huki	kua oho te tagata	-	-
+Bv6	38	1	64	mau	contiguo	veveke	-	-	mau veveke	ko te maitaki	-	Bb6-034=600.32
+Bv6	41	1	64	mau	i te	poporo	poporo	41	mau i te poporo	ko te manu kua mau i te poporo	poporo	Bb6-034=600.32 Bb6-036=200.6
+Bv6	42	5	64	mau	i te	poporo	poporo	42	ko te manu kua mau i te poporo	kua oho te tagata	poporo	Bb6-034=600.32 Bb6-036=200.6
+Bv7	19	2	64	mau	i te	maro	maro	19	ka mau i te maro mai tae hokohuki	kua haati	maro	-
+Bv8	6	1	64	mau	contiguo	maro	maro	6	mau maro	mai tae tuu mai ki te pa	maro	-
+Bv9	60	5	64	mau	contiguo	rima	rima	60	ko te tagata itiiti mau rima ra	eaha te manu iti pepepepe	rima	-
+Bv9	62	1	64	mau	i te	hokohuki	-	-	mau i te hokohuki	erua ika	ika	-
+Bv10	25	2	226	rave	i to	henua	-	-	kua rave i to henua te moa gutu pikopiko	ka oho ka rere ki te manu vaero rua ma te hokohuki	-	-
+Bv10	28	4	226	rave	contiguo	ta	-	-	ka hoko ka rave	ta au o te ika	ika	-
+Bv12	15	4	226	rave	contiguo	hia	-	-	ki haga o rave hia	mai tae rutu hia i te pahu	-	Bb12-013=4a.6
+Bv12	33	3	64	mau	contiguo	a	-	-	erua hokohuki mau a ana	ma te kava haga i ruga ia ia	-	Bb12-023=600.62.3
+Bv12	38	1	226	rave	contiguo	ika	ika	38	rave ika	kua noho ko te honu	ika	Bb12-028=6u.700
+Bv12	46	1	64	mau	i te	poporo	poporo	46	mau i te poporo	kua tupu ko te maga	poporo	Bb12-034=600.32 Bb12-036=600.32
+Bv12	49	1	64	mau	i te	poporo	poporo	49	mau i te poporo	ma te maitaki	poporo	Bb12-036=600.32
+Er1	2	2	64	mau	ki te	hukiga	-	-	kua mau ki te hukiga	rere te toki rere ki uta	toki	-
+Er2	33	2	64	mau	koe i te	tao	-	-	ka mau koe i te tao	e tagata tu ara i te toki	-	Er2-028=79.62
+Er2	36	3	64	mau	contiguo	e	-	-	e tagata mau e toki erua e	ka rere te toki	toki	Er2-034=44.6
+Er3	19	2	64	mau	contiguo	toki	toki	19	tagata mau toki	ko te vae	toki	-
+Er4	25	4	226	rave	contiguo	hia	-	-	ki haga o rave hia	te vaha	-	-
+Er6	24	2	64	mau	contiguo	moa	-	-	tagata mau	moa	-	-
+Er8	18	2	226	rave	ia	ia	-	-	ku rave ia ia	te hokohuki	-	Er8-012=6
+Er9	7	2	64	mau	contiguo	ko	-	-	kua mau ko te rapa	tere nehe ki roto	-	-
+Ev1	41	2	64	mau	contiguo	kupega	-	-	tagata mau kupega	-	-	-
+Ev6	38	4	226	rave	contiguo	hia	-	-	te rima haga rave hia	te tagata	-	-
+Ev8	38	2	226	rave	contiguo	te	-	-	ku rave te rima	ku tu ua	rima	Ev8-005=4a.6 Ev8-003=4a.6
