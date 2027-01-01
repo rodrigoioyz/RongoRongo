@@ -1,0 +1,13 @@
+# B957 · Qué tendría que cambiar si 226 fuera un verbo
+
+1 de enero de 2027 · [Etapa anterior](guia78.md) · Punto de partida 11d8eb05
+
+En [B950–951](aislar226.md) se seleccionó el 226 de RRC por proximidad a *oho*. [B952](gesto226.md) anotó la pierna, los dedos y la aleta. [B953](mismoPar226.md) comparó tres pares repetidos. Esos resultados sirven de antecedentes. Esta serie no repite el barrido ni cuenta las diferentes transcripciones como réplicas.
+
+1. Buscar primero en la voz dos cláusulas con el mismo grupo nominal de sujeto, la misma meta con *ki* y cambio de predicado. Distinguir un mismo sujeto referencial, el mismo nombre común y la mera repetición de un pronombre. Priorizar un W completo. Permitir por separado unir un W siguiente que comienza con la preposición. Conservar artículo y posesivo. Separar lugar con *i* de meta con *ki*. Marcar cualquier reducción de la frase.
+2. Contrastar *oho* con otras acciones de desplazamiento, en particular *rere*, y por separado con *noho* y *moe*, que admiten permanencia o reposo. *Tu* y *tuu* son ambiguos. No sumar automáticamente esas formas a las posturas. Usar como comprobación externa relatos que mantengan personaje y lugar. Una postura dibujada no tiene por qué corresponder a un verbo de postura.
+3. Cuando falten pares completos, hacer explícito qué se relaja. Mantener solo el sujeto léxico o solo la meta y contrastar las alternativas próximas al 226 en cada caso. Para que la identidad personal sea comprobable se necesita un referente reconocible más allá de la palabra *tagata*. Examinar también si el signo acompaña a una clase de figura, distinguiendo ese resultado de un nombre propio.
+4. Revisar las concordancias de 326 con 226 por vecinos independientes del número ordinal. Buscar sustituciones gráficas de 226 entre vecinos iguales en todo RRC y separar los paralelos extensos de las coincidencias cortas. El inventario gráfico permitirá examinar rasgos omitidos en B952 sin volver a medir la pierna.
+5. G corresponde a un grupo de la transcripción, W a una unidad del recitado cotejado. Usar la proyección proporcional de B875 con radio principal de dos W y mostrar la sensibilidad a centros más estrictos. Los análisis son retrospectivos. La falta de casos comparables impide decidir entre hipótesis por eliminación.
+
+La prueba decisiva de movimiento requiere que el signo cambie con el predicado, manteniendo sujeto y destino verificables. Una asociación con la forma del cuerpo necesita variar la figura dentro de un mismo contexto. Para identidad se requiere conservar al referente bajo cambios de acción y distinguirlo de otros referentes que hagan lo mismo.
