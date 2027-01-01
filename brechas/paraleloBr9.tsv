@@ -1,0 +1,81 @@
+c	id	G	grupo	dist	W	formula	centro
+T	Br9	13	54	-4	18	kua huri ko to hatu	15
+T	Br9	14	66	-3	19	kua tupu ko to toa	16
+T	Br9	15	95x	-2	20	koia ra ki te nuku	17
+T	Br9	16	66	-1	21	e kua tupu i te tauuru	18
+T	Br9	17	301	0	22	e tagata ui ra	19
+T	Br9	18	6.74f	1	23	ki te huaga	21
+T	Br9	19	307	2	24	kua rere ko te manu	22
+T	Br9	20	66	3	25	ki to toa ko to toa	23
+T	Br9	21	22f	4	26	kua haga ki te marama	24
+T	Br9	22	66	5	27	kua tupu te toa	25
+T	Bv3	11	54	-4	12	haati kava	13
+T	Bv3	12	66	-3	13	mai tae tuki to tauuru	14
+T	Bv3	13	95x	-2	14	nuku	15
+T	Bv3	14	66	-1	15	te uru papageti	16
+T	Bv3	15	381	0	16	tagata oho	17
+T	Bv3	16	6.74f	1	17	ki te huaga	18
+T	Bv3	17	307	2	18	tagata oho	20
+T	Bv3	18	66	3	19	ki to toa	21
+T	Bv3	19	22f	4	20	ko te marama kua haga i ruga ia ia	22
+T	Bv3	20	66	5	21	ko te toa	23
+D1	Br9	13	54	-4	18	kua huri ko to hatu	15
+D1	Br9	14	66	-3	19	kua tupu ko to toa	16
+D1	Br9	15	95	-2	20	koia ra ki te nuku	17
+D1	Br9	16	66	-1	21	e kua tupu i te tauuru	18
+D1	Br9	17	301	0	22	e tagata ui ra	19
+D1	Br9	18	6.74	1	23	ki te huaga	21
+D1	Br9	19	307	2	24	kua rere ko te manu	22
+D1	Br9	20	66	3	25	ki to toa ko to toa	23
+D1	Br9	21	22	4	26	kua haga ki te marama	24
+D1	Br9	22	66	5	27	kua tupu te toa	25
+D1	Bv3	11	54	-4	12	haati kava	13
+D1	Bv3	12	66	-3	13	mai tae tuki to tauuru	14
+D1	Bv3	13	95	-2	14	nuku	15
+D1	Bv3	14	66	-1	15	te uru papageti	16
+D1	Bv3	15	381	0	16	tagata oho	17
+D1	Bv3	16	6.74	1	17	ki te huaga	18
+D1	Bv3	17	307	2	18	tagata oho	20
+D1	Bv3	18	66	3	19	ki to toa	21
+D1	Bv3	19	22	4	20	ko te marama kua haga i ruga ia ia	22
+D1	Bv3	20	66	5	21	ko te toa	23
+D2	Br9	13	54	-4	18	kua huri ko to hatu	15
+D2	Br9	14	66	-3	19	kua tupu ko to toa	16
+D2	Br9	15	95	-2	20	koia ra ki te nuku	17
+D2	Br9	16	66	-1	21	e kua tupu i te tauuru	18
+D2	Br9	17	301	0	22	e tagata ui ra	19
+D2	Br9	18	6.74	1	23	ki te huaga	21
+D2	Br9	19	307	2	24	kua rere ko te manu	22
+D2	Br9	20	66	3	25	ki to toa ko to toa	23
+D2	Br9	21	22	4	26	kua haga ki te marama	24
+D2	Br9	22	66	5	27	kua tupu te toa	25
+D2	Bv3	9	54	-4	12	haati kava	11
+D2	Bv3	10	66	-3	13	mai tae tuki to tauuru	12
+D2	Bv3	11	95	-2	14	nuku	13
+D2	Bv3	12	66	-1	15	te uru papageti	14
+D2	Bv3	13	381	0	16	tagata oho	16
+D2	Bv3	14	6.74	1	17	ki te huaga	17
+D2	Bv3	15	307	2	18	tagata oho	18
+D2	Bv3	16	66	3	19	ki to toa	19
+D2	Bv3	17	22	4	20	ko te marama kua haga i ruga ia ia	21
+D2	Bv3	18	66	5	21	ko te toa	22
+RRC	Br9	13	77	-4	18	kua huri ko to hatu	15
+RRC	Br9	14	65	-3	19	kua tupu ko to toa	16
+RRC	Br9	15	95.u	-2	20	koia ra ki te nuku	17
+RRC	Br9	16	65	-1	21	e kua tupu i te tauuru	18
+RRC	Br9	17	226	0	22	e tagata ui ra	19
+RRC	Br9	18	6.74	1	23	ki te huaga	21
+RRC	Br9	19	200.w	2	24	kua rere ko te manu	22
+RRC	Br9	20	65	3	25	ki to toa ko to toa	23
+RRC	Br9	21	22f	4	26	kua haga ki te marama	24
+RRC	Br9	22	65	5	27	kua tupu te toa	25
+RRC	Bv3	9	77	-4	12	haati kava	11
+RRC	Bv3	10	65	-3	13	mai tae tuki to tauuru	12
+RRC	Bv3	11	95.u	-2	14	nuku	13
+RRC	Bv3	12	65	-1	15	te uru papageti	14
+RRC	Bv3	13	381	0	16	tagata oho	15
+RRC	Bv3	14	6.74	1	17	ki te huaga	17
+RRC	Bv3	15	200.w	2	18	tagata oho	18
+RRC	Bv3	16	65	3	19	ki to toa	19
+RRC	Bv3	17	22f	4	20	ko te marama kua haga i ruga ia ia	20
+RRC	Bv3	18	65	5	21	ko te toa	21
