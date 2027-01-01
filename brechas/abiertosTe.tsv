@@ -1,0 +1,111 @@
+c	tipo	marco	id	pref	n	h	d	empate	ac	puestos	refs	voces
+T	M	literal	Aa2	ko te	6	3	0	1	1	62	Aa2#60	ko te henua
+T	M	literal	Aa2	ma te	5	1	1	1	1	37	Aa2#35	ma te henua
+T	M	literal	Aa2	i te	5	1	0	1	1	56	Aa2#54	i te henua
+T	M	literal	Aa2	ki te	4	1	1	1	1	51	Aa2#50	ki te henua
+T	M	literal	Aa3	ki te	3	0	1	1	0	40	Aa3#38	ki te hipu
+T	M	literal	Aa5	i te	7	6	1	1	1	49	Aa5#46	i te henua
+T	M	literal	Aa5	te	3	0	2	1	0	48	Aa5#46	te tagata
+T	M	literal	Aa5	ka pu i te	3	0	0	1	0	43	Aa5#39	ka pu i te toromiro
+T	M	literal	Aa5	o te	3	0	1	1	0	44	Aa5#39	o te hetu
+T	M	literal	Aa6	o te	2	0	1	1	0	63	Aa6#61	o te manu
+T	M	literal	Aa8	ki te	14	4	1	1	0	44	Aa8#37	ki te rei
+T	M	literal	Aa8	ko te	2	0	1	1	0	46	Aa8#37	ko te moa
+T	M	literal	Ab2	ki te	11	2	1	1	0	40	Ab2#39	ki te tagata
+T	M	literal	Ab2	i te	4	1	1	1	0	42	Ab2#39	i te ragi
+T	M	literal	Ab3	ma te	13	0	0	1	0	49	Ab3#37	ma te tagata
+T	M	literal	Ab8	i te	3	1	1	1	0	55	Ab8#48	i te ura
+T	M	literal	Ab8	ma te	2	0	2	1	0	58	Ab8#48	ma te tapamea
+T	M	literal	Ca1	te	9	4	1	1	1	19	Ca1#20	te henua
+T	M	literal	Cb6	te	7	1	0	1	1	29	Cb6#32	te henua
+T	M	literal	Br7	mai tae atu ki te	2	0	1	1	0	23	Br7#21	mai tae atu ki te marama
+T	M	literal	Bv5	ki te	4	2	1	1	1	48	Bv5#38	ki te henua
+T	M	literal	Bv5	mai tae oho te	2	0	1	1	0	11	Bv5#10	mai tae oho te rima
+T	M	literal	Bv6	ki te	4	4	1	1	1	26	Bv6#23	ki te henua
+T	M	literal	Bv12	i te	2	1	0	1	1	40	Bv12#29	i te henua
+T	M	literal	Er8	te	14	2	0	1	1	44	Er8#33	te henua
+T	M	literal	Ev5	te	15	6	1	1	1	9	Ev5#29	te henua
+T	M	literal	Ev8	te	10	4	1	1	1	40	Ev8#4	te henua
+D1	M	literal	Aa2	ko te	6	3	0	1	1	62	Aa2#60	ko te henua
+D1	M	literal	Aa2	ma te	5	1	1	1	1	37	Aa2#35	ma te henua
+D1	M	literal	Aa2	i te	5	1	0	1	1	56	Aa2#54	i te henua
+D1	M	literal	Aa2	ki te	4	1	1	1	1	51	Aa2#50	ki te henua
+D1	M	literal	Aa3	ki te	3	0	1	1	0	40	Aa3#38	ki te hipu
+D1	M	literal	Aa5	i te	7	6	1	1	1	49	Aa5#46	i te henua
+D1	M	literal	Aa5	te	3	0	2	1	0	48	Aa5#46	te tagata
+D1	M	literal	Aa5	ka pu i te	3	0	0	1	0	43	Aa5#39	ka pu i te toromiro
+D1	M	literal	Aa5	o te	3	0	1	1	0	44	Aa5#39	o te hetu
+D1	M	literal	Aa6	o te	2	0	1	1	0	63	Aa6#61	o te manu
+D1	M	literal	Aa8	ki te	14	4	1	1	0	44	Aa8#37	ki te rei
+D1	M	literal	Aa8	ko te	2	0	1	1	0	46	Aa8#37	ko te moa
+D1	M	literal	Ab2	ki te	11	2	1	1	0	40	Ab2#39	ki te tagata
+D1	M	literal	Ab2	i te	4	1	1	1	0	42	Ab2#39	i te ragi
+D1	M	literal	Ab3	ma te	13	0	0	1	0	49	Ab3#37	ma te tagata
+D1	M	literal	Ab8	i te	3	1	1	1	0	55	Ab8#48	i te ura
+D1	M	literal	Ab8	ma te	2	0	2	1	0	58	Ab8#48	ma te tapamea
+D1	M	literal	Ca1	te	9	4	1	1	1	19	Ca1#20	te henua
+D1	M	literal	Cb6	te	7	1	0	1	1	29	Cb6#32	te henua
+D1	M	literal	Br7	mai tae atu ki te	2	0	1	1	0	23	Br7#21	mai tae atu ki te marama
+D1	M	literal	Bv5	ki te	4	2	1	1	1	48	Bv5#38	ki te henua
+D1	M	literal	Bv5	mai tae oho te	2	0	1	1	0	11	Bv5#10	mai tae oho te rima
+D1	M	literal	Bv6	ki te	4	4	1	1	1	26	Bv6#23	ki te henua
+D1	M	literal	Bv12	i te	2	1	0	1	1	40	Bv12#29	i te henua
+D1	M	literal	Er8	te	14	2	0	1	1	44	Er8#33	te henua
+D1	M	literal	Ev5	te	15	6	1	1	1	9	Ev5#29	te henua
+D1	M	literal	Ev8	te	10	4	1	1	1	40	Ev8#4	te henua
+D2	M	literal	Aa2	ko te	6	3	0	1	1	62	Aa2#60	ko te henua
+D2	M	literal	Aa2	ma te	5	1	1	1	1	37	Aa2#35	ma te henua
+D2	M	literal	Aa2	i te	5	1	0	1	1	56	Aa2#54	i te henua
+D2	M	literal	Aa2	ki te	4	1	1	1	1	51	Aa2#50	ki te henua
+D2	M	literal	Aa3	ki te	3	0	1	1	0	40	Aa3#38	ki te hipu
+D2	M	literal	Aa5	i te	7	6	0	1	1	49	Aa5#43	i te henua
+D2	M	literal	Aa5	te	3	0	1	1	0	48	Aa5#43	te tagata
+D2	M	literal	Aa5	ka pu i te	3	0	0	1	0	41	Aa5#36	ka pu i te niu
+D2	M	literal	Aa6	ko te	3	0	2	1	0	65	Aa6#61	ko te manu
+D2	M	literal	Aa6	o te	2	0	0	1	0	63	Aa6#61	o te manu
+D2	M	literal	Aa8	ki te	14	4	1	1	0	44	Aa8#36	ki te rei
+D2	M	literal	Aa8	ko te	2	0	1	1	0	46	Aa8#36	ko te moa
+D2	M	literal	Ab2	ki te	11	2	0	1	0	40	Ab2#38	ki te tagata
+D2	M	literal	Ab2	i te	4	1	2	1	0	42	Ab2#38	i te ragi
+D2	M	literal	Ab3	ki te	9	0	2	1	0	53	Ab3#39	ki te tagata
+D2	M	literal	Ab3	ma te	13	0	1	1	0	50	Ab3#39	ma te hatuhuri
+D2	M	literal	Ab8	i te	3	1	1	1	0	55	Ab8#50	i te ura
+D2	M	literal	Ab8	ma te	2	0	2	1	0	58	Ab8#50	ma te tapamea
+D2	M	literal	Ca1	te	9	4	0	1	1	19	Ca1#19	te henua
+D2	M	literal	Cb6	te	7	1	0	1	1	29	Cb6#31	te henua
+D2	M	literal	Bv5	ki te	4	2	1	1	1	48	Bb5#38	ki te henua
+D2	M	literal	Bv5	mai tae oho te	2	0	1	1	0	11	Bb5#10	mai tae oho te rima
+D2	M	literal	Bv6	ki te	4	4	1	1	1	26	Bb6#23	ki te henua
+D2	M	literal	Bv12	i te	2	1	0	1	1	40	Bb12#29	i te henua
+D2	M	literal	Er8	te	14	2	0	1	1	44	Ea8#32	te henua
+D2	M	literal	Ev5	te	15	6	2	2	2	9/13	Eb5#28|Eb5#28	te henua|te henua
+D2	M	literal	Ev8	te	10	4	1	1	1	40	Eb8#4	te henua
+RRC	M	literal	Aa2	ko te	6	3	0	1	1	62	Ar2-060	ko te henua
+RRC	M	literal	Aa2	no te	2	1	2	1	1	69	Ar2-069	no te henua
+RRC	M	literal	Aa2	ma te	5	1	0	1	1	37	Ar2-036	ma te henua
+RRC	M	literal	Aa2	i te	5	1	0	1	1	56	Ar2-054	i te henua
+RRC	M	literal	Aa2	ki te	4	1	1	1	1	51	Ar2-050	ki te henua
+RRC	M	literal	Aa3	ki te	3	0	1	1	0	40	Ar3-039	ki te hipu
+RRC	M	literal	Aa5	i te	7	6	0	1	1	49	Ar5-044	i te henua
+RRC	M	literal	Aa5	te	3	0	1	1	0	48	Ar5-044	te tagata
+RRC	M	literal	Aa5	ka pu i te	3	0	0	1	0	41	Ar5-037	ka pu i te niu
+RRC	M	literal	Aa6	o te	2	0	2	1	0	63	Ar6-060	o te manu
+RRC	M	literal	Aa8	ki te	14	4	1	1	0	44	Ar8-037	ki te rei
+RRC	M	literal	Aa8	ko te	2	0	1	1	0	46	Ar8-037	ko te moa
+RRC	M	literal	Ab2	ki te	11	2	0	1	0	40	Av2-038	ki te tagata
+RRC	M	literal	Ab2	i te	4	1	2	1	0	42	Av2-038	i te ragi
+RRC	M	literal	Ab3	ki te	9	0	2	1	0	53	Av3-039	ki te tagata
+RRC	M	literal	Ab3	ma te	13	0	1	1	0	50	Av3-039	ma te hatuhuri
+RRC	M	literal	Ab4	i te	4	1	0	1	1	2	Av4-002	i te henua
+RRC	M	literal	Ab8	i te	3	1	1	1	0	55	Av8-050	i te ura
+RRC	M	literal	Ab8	ma te	2	0	2	1	0	58	Av8-050	ma te tapamea
+RRC	M	literal	Ca1	te	9	4	1	1	1	19	Cr1-018	te henua
+RRC	M	literal	Cb6	te	7	1	0	1	1	29	Cv6-031	te henua
+RRC	M	literal	Br7	mai tae atu ki te	2	0	2	1	0	23	Ba7-022	mai tae atu ki te marama
+RRC	M	literal	Bv5	ki te	4	2	1	1	1	48	Bb5-038	ki te henua
+RRC	M	literal	Bv5	mai tae oho te	2	0	1	1	0	11	Bb5-010	mai tae oho te rima
+RRC	M	literal	Bv6	ki te	4	4	1	1	1	26	Bb6-023	ki te henua
+RRC	M	literal	Bv12	i te	2	1	0	1	1	40	Bb12-030	i te henua
+RRC	M	literal	Er8	te	14	2	0	1	1	44	Er8-032	te henua
+RRC	M	literal	Ev5	te	15	6	1	1	1	13	Ev5-028	te henua
+RRC	M	literal	Ev8	te	10	4	1	1	1	40	Ev8-004	te henua
