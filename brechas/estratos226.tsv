@@ -1,0 +1,63 @@
+corte	tipo	clave	n	m	si	otros	casos
+tagata	reposo	A	10	4	1	3	Aa1#3=noho*|Aa1#81=noho*|Aa1#83=moe|Aa4#29=moe*|Aa5#13=moe|Aa7#42=oho|Aa8#106=oho|Ab4#88=oho*|Ab6#20=oho|Ab6#23=moe
+tagata	reposo	C	7	5	3	0	Ca2#4=oho*|Ca2#8=oho*|Ca2#10=oho|Ca2#13=oho*|Cb4#23=noho|Cb11#2=moe|Cb12#8=oho
+tagata	reposo	B	25	19	3	1	Br3#29=moe|Br3#36=oho|Br3#39=oho|Br4#6=oho|Br4#11=oho|Br6#44=oho|Br6#47=oho|Br6#52=oho|Br7#17=oho*|Br7#46=oho|Br9#45=moe|Bv2#44=moe|Bv3#16=oho|Bv3#18=oho|Bv5#30=oho|Bv5#38=oho|Bv5#41=oho|Bv6#37=oho|Bv6#43=oho*|Bv7#44=noho*|Bv9#11=oho|Bv11#4=moe|Bv11#18=oho*|Bv12#14=oho|Bv12#58=moe
+tagata	reposo	E	6	4	1	0	Er2#11=oho|Er2#27=oho|Er4#1=moe|Er4#3=moe|Er5#1=oho*|Ev2#21=oho
+tagata	rere	A	5	4	1	0	Aa4#11=rere|Aa7#42=oho|Aa8#106=oho|Ab4#88=oho*|Ab6#20=oho
+tagata	rere	C	7	5	3	0	Ca2#4=oho*|Ca2#8=oho*|Ca2#10=oho|Ca2#13=oho*|Ca3#4=rere|Cb8#2=rere|Cb12#8=oho
+tagata	rere	B	27	19	3	2	Br3#36=oho|Br3#39=oho|Br4#1=rere|Br4#6=oho|Br4#11=oho|Br6#14=rere|Br6#44=oho|Br6#47=oho|Br6#52=oho|Br7#17=oho*|Br7#46=oho|Bv2#47=rere|Bv2#51=rere*|Bv3#16=oho|Bv3#18=oho|Bv5#30=oho|Bv5#38=oho|Bv5#41=oho|Bv6#22=rere|Bv6#37=oho|Bv6#43=oho*|Bv7#31=rere*|Bv8#18=rere|Bv9#11=oho|Bv9#48=rere|Bv11#18=oho*|Bv12#14=oho
+tagata	rere	E	6	4	1	1	Er2#11=oho|Er2#27=oho|Er4#42=rere*|Er5#1=oho*|Er7#27=rere|Ev2#21=oho
+tagata	conjunto	A	11	4	1	3	Aa1#3=noho*|Aa1#81=noho*|Aa1#83=moe|Aa4#11=rere|Aa4#29=moe*|Aa5#13=moe|Aa7#42=oho|Aa8#106=oho|Ab4#88=oho*|Ab6#20=oho|Ab6#23=moe
+tagata	conjunto	C	9	5	3	0	Ca2#4=oho*|Ca2#8=oho*|Ca2#10=oho|Ca2#13=oho*|Ca3#4=rere|Cb4#23=noho|Cb8#2=rere|Cb11#2=moe|Cb12#8=oho
+tagata	conjunto	B	33	19	3	3	Br3#29=moe|Br3#36=oho|Br3#39=oho|Br4#1=rere|Br4#6=oho|Br4#11=oho|Br6#14=rere|Br6#44=oho|Br6#47=oho|Br6#52=oho|Br7#17=oho*|Br7#46=oho|Br9#45=moe|Bv2#44=moe|Bv2#47=rere|Bv2#51=rere*|Bv3#16=oho|Bv3#18=oho|Bv5#30=oho|Bv5#38=oho|Bv5#41=oho|Bv6#22=rere|Bv6#37=oho|Bv6#43=oho*|Bv7#31=rere*|Bv7#44=noho*|Bv8#18=rere|Bv9#11=oho|Bv9#48=rere|Bv11#4=moe|Bv11#18=oho*|Bv12#14=oho|Bv12#58=moe
+tagata	conjunto	E	8	4	1	1	Er2#11=oho|Er2#27=oho|Er4#1=moe|Er4#3=moe|Er4#42=rere*|Er5#1=oho*|Er7#27=rere|Ev2#21=oho
+mismoMarco	reposo	ko te tagata kua _	7	5	0	1	Aa1#81=noho*|Aa5#13=moe|Br3#36=oho|Br6#52=oho|Bv5#38=oho|Bv9#11=oho|Bv12#14=oho
+mismoMarco	reposo	tagata _	11	8	4	0	Ab4#88=oho*|Ca2#8=oho*|Ca2#13=oho*|Cb11#2=moe|Cb12#8=oho|Bv3#16=oho|Bv3#18=oho|Er4#1=moe|Er4#3=moe|Er5#1=oho*|Ev2#21=oho
+mismoMarco	reposo	e tagata _	3	1	0	1	Br4#6=oho|Bv7#44=noho*|Bv12#58=moe
+mismoMarco	rere	kua _ te tagata	7	4	1	1	Aa7#42=oho|Aa8#106=oho|Br4#1=rere|Bv2#51=rere*|Bv6#22=rere|Bv6#37=oho|Bv6#43=oho*
+mismoMarco	rere	tagata _	10	8	4	1	Ab4#88=oho*|Ca2#8=oho*|Ca2#13=oho*|Cb12#8=oho|Bv3#16=oho|Bv3#18=oho|Er4#42=rere*|Er5#1=oho*|Er7#27=rere|Ev2#21=oho
+mismoMarco	rere	e tagata _	3	1	0	0	Br4#6=oho|Bv8#18=rere|Bv9#48=rere
+mismoMarco	conjunto	ko te tagata kua _	7	5	0	1	Aa1#81=noho*|Aa5#13=moe|Br3#36=oho|Br6#52=oho|Bv5#38=oho|Bv9#11=oho|Bv12#14=oho
+mismoMarco	conjunto	kua _ te tagata	7	4	1	1	Aa7#42=oho|Aa8#106=oho|Br4#1=rere|Bv2#51=rere*|Bv6#22=rere|Bv6#37=oho|Bv6#43=oho*
+mismoMarco	conjunto	tagata _	13	8	4	1	Ab4#88=oho*|Ca2#8=oho*|Ca2#13=oho*|Cb11#2=moe|Cb12#8=oho|Bv3#16=oho|Bv3#18=oho|Er4#1=moe|Er4#3=moe|Er4#42=rere*|Er5#1=oho*|Er7#27=rere|Ev2#21=oho
+mismoMarco	conjunto	e tagata _	5	1	0	1	Br4#6=oho|Bv7#44=noho*|Bv8#18=rere|Bv9#48=rere|Bv12#58=moe
+mismoMarcoLinea	rere	Bv6 kua _ te tagata	3	2	1	0	Bv6#22=rere|Bv6#37=oho|Bv6#43=oho*
+mismoMarcoLinea	conjunto	Bv6 kua _ te tagata	3	2	1	0	Bv6#22=rere|Bv6#37=oho|Bv6#43=oho*
+mismoKi	reposo	ki te moa	2	1	0	0	Aa1#8=noho|Br2#16=oho
+mismoKi	reposo	ki te ragi	7	1	0	2	Aa3#51=moe*|Aa4#29=moe*|Aa8#12=oho|Aa8#48=moe|Ab1#63=noho|Ab8#20=noho|Br5#14=noho
+mismoKi	reposo	ki te tagata	4	3	0	0	Aa3#56=oho|Aa4#9=moe|Br4#14=oho|Bv12#28=oho
+mismoKi	reposo	ki to ihe	2	1	0	0	Aa4#76=moe|Bv12#17=oho
+mismoKi	reposo	ki te marama	6	4	0	0	Aa6#86=oho|Ca6#15=oho|Cb13#15=moe|Br7#42=noho|Er1#10=oho|Er2#10=oho
+mismoKi	reposo	ki te mauga	2	1	0	0	Aa7#1=oho|Bv12#58=moe
+mismoKi	reposo	ki te henua	14	10	1	0	Aa7#18=noho|Aa8#10=oho|Aa8#106=oho|Cb3#2=oho|Br1#19=oho*|Br3#34=oho|Br3#37=oho|Br5#20=noho|Bv5#47=oho|Bv8#35=oho|Bv8#36=oho|Bv10#11=moe|Bv11#16=oho|Er9#25=moe
+mismoKi	reposo	ki te maro	2	1	1	0	Ab4#88=oho*|Bv7#3=moe
+mismoKi	reposo	ki te ariki	4	1	0	0	Cb11#2=moe|Br2#38=oho|Br9#53=noho|Bv8#38=noho
+mismoKi	rere	ki te tagata	5	3	0	1	Aa3#56=oho|Br4#14=oho|Br8#44=rere|Bv1#9=rere*|Bv12#28=oho
+mismoKi	rere	ki mua kia ia	2	1	1	0	Aa3#64=rere|Bv6#44=oho*
+mismoKi	rere	ki te ragi	7	1	0	0	Aa4#32=rere|Aa4#65=rere|Aa8#12=oho|Ab3#100=rere|Cb1#14=rere|Cb8#2=rere|Br9#2=rere
+mismoKi	rere	ki te marama	8	4	0	0	Aa6#86=oho|Ca6#15=oho|Ca9#9=rere|Er1#8=rere|Er1#10=oho|Er1#18=rere|Er2#8=rere|Er2#10=oho
+mismoKi	rere	ki te mauga	3	1	0	0	Aa7#1=oho|Bv5#4=rere|Bv12#61=rere
+mismoKi	rere	ki te henua	16	10	1	0	Aa8#10=oho|Aa8#45=rere|Aa8#106=oho|Ab2#71=rere|Cb3#2=oho|Br1#19=oho*|Br3#34=oho|Br3#37=oho|Br6#25=rere|Br6#29=rere|Bv5#47=oho|Bv8#35=oho|Bv8#36=oho|Bv9#42=rere|Bv11#16=oho|Er2#18=rere
+mismoKi	rere	ki tona maro	2	1	0	0	Ab5#11=rere|Bv5#21=oho
+mismoKi	rere	ki te huaga	3	1	0	2	Bv1#11=rere*|Bv2#51=rere*|Bv3#16=oho
+mismoKi	conjunto	ki te moa	2	1	0	0	Aa1#8=noho|Br2#16=oho
+mismoKi	conjunto	ki te ragi	13	1	0	2	Aa3#51=moe*|Aa4#29=moe*|Aa4#32=rere|Aa4#65=rere|Aa8#12=oho|Aa8#48=moe|Ab1#63=noho|Ab3#100=rere|Ab8#20=noho|Cb1#14=rere|Cb8#2=rere|Br5#14=noho|Br9#2=rere
+mismoKi	conjunto	ki te tagata	6	3	0	1	Aa3#56=oho|Aa4#9=moe|Br4#14=oho|Br8#44=rere|Bv1#9=rere*|Bv12#28=oho
+mismoKi	conjunto	ki mua kia ia	2	1	1	0	Aa3#64=rere|Bv6#44=oho*
+mismoKi	conjunto	ki to ihe	2	1	0	0	Aa4#76=moe|Bv12#17=oho
+mismoKi	conjunto	ki te marama	10	4	0	0	Aa6#86=oho|Ca6#15=oho|Ca9#9=rere|Cb13#15=moe|Br7#42=noho|Er1#8=rere|Er1#10=oho|Er1#18=rere|Er2#8=rere|Er2#10=oho
+mismoKi	conjunto	ki te mauga	4	1	0	0	Aa7#1=oho|Bv5#4=rere|Bv12#58=moe|Bv12#61=rere
+mismoKi	conjunto	ki te henua	20	10	1	0	Aa7#18=noho|Aa8#10=oho|Aa8#45=rere|Aa8#106=oho|Ab2#71=rere|Cb3#2=oho|Br1#19=oho*|Br3#34=oho|Br3#37=oho|Br5#20=noho|Br6#25=rere|Br6#29=rere|Bv5#47=oho|Bv8#35=oho|Bv8#36=oho|Bv9#42=rere|Bv10#11=moe|Bv11#16=oho|Er2#18=rere|Er9#25=moe
+mismoKi	conjunto	ki te maro	2	1	1	0	Ab4#88=oho*|Bv7#3=moe
+mismoKi	conjunto	ki tona maro	2	1	0	0	Ab5#11=rere|Bv5#21=oho
+mismoKi	conjunto	ki te ariki	4	1	0	0	Cb11#2=moe|Br2#38=oho|Br9#53=noho|Bv8#38=noho
+mismoKi	conjunto	ki te huaga	3	1	0	2	Bv1#11=rere*|Bv2#51=rere*|Bv3#16=oho
+mismoKiInterno	reposo	ki te ragi	5	1	0	2	Aa3#51=moe*|Aa4#29=moe*|Aa8#12=oho|Ab1#63=noho|Br5#14=noho
+mismoKiInterno	reposo	ki te marama	4	3	0	0	Aa6#86=oho|Cb13#15=moe|Er1#10=oho|Er2#10=oho
+mismoKiInterno	reposo	ki te henua	7	5	1	0	Aa7#18=noho|Aa8#10=oho|Br1#19=oho*|Br5#20=noho|Bv8#35=oho|Bv8#36=oho|Bv11#16=oho
+mismoKiInterno	rere	ki te ragi	4	1	0	0	Aa4#32=rere|Aa8#12=oho|Cb8#2=rere|Br9#2=rere
+mismoKiInterno	rere	ki te marama	5	3	0	0	Aa6#86=oho|Er1#8=rere|Er1#10=oho|Er2#8=rere|Er2#10=oho
+mismoKiInterno	rere	ki te henua	6	5	1	0	Aa8#10=oho|Aa8#45=rere|Br1#19=oho*|Bv8#35=oho|Bv8#36=oho|Bv11#16=oho
+mismoKiInterno	conjunto	ki te ragi	8	1	0	2	Aa3#51=moe*|Aa4#29=moe*|Aa4#32=rere|Aa8#12=oho|Ab1#63=noho|Cb8#2=rere|Br5#14=noho|Br9#2=rere
+mismoKiInterno	conjunto	ki te marama	6	3	0	0	Aa6#86=oho|Cb13#15=moe|Er1#8=rere|Er1#10=oho|Er2#8=rere|Er2#10=oho
+mismoKiInterno	conjunto	ki te henua	8	5	1	0	Aa7#18=noho|Aa8#10=oho|Aa8#45=rere|Br1#19=oho*|Br5#20=noho|Bv8#35=oho|Bv8#36=oho|Bv11#16=oho
