@@ -1,0 +1,205 @@
+id	c	l	a	r	b	min	max	n	todos	iz	de	W	G	aciertos	solos	texto
+Br6	RRC	38	45	42	54	1	2	0	0	200.8=ki te raa	200.27.63=o to toki	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	42	54	0	2	0	0	200.8=ki te raa	200.27.63=o to toki	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	42	54	1	3	3	0	200.8=ki te raa	200.27.63=o to toki	48 50 51	40 41 41	1 0 2	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	42	54	0	3	3	0	200.8=ki te raa	200.27.63=o to toki	48 50 51	40 41 41	1 0 2	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	43	55	1	2	0	0	200.8=ki te raa	256=kua hanau ia	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	43	55	0	2	0	0	200.8=ki te raa	256=kua hanau ia	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	43	55	1	3	16	6	200.8=ki te raa	256=kua hanau ia	48 50 51	40 41 41	9 8 14	1 0 2	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	43	55	0	3	20	7	200.8=ki te raa	256=kua hanau ia	48 50 51	40 41 41	10 10 16	1 0 2	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	44	56	1	2	1	1	200.8=ki te raa	39=ki te hupe o ruga	48 50 51	40 41 41	1 1 1	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	44	56	0	2	1	1	200.8=ki te raa	39=ki te hupe o ruga	48 50 51	40 41 41	1 1 1	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	44	56	1	3	51	16	200.8=ki te raa	39=ki te hupe o ruga	48 50 51	40 41 41	32 33 33	6 6 6	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	44	56	0	3	101	23	200.8=ki te raa	39=ki te hupe o ruga	48 50 51	40 41 41	50 53 53	6 6 6	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	45	57	1	2	6	3	200.8=ki te raa	4.6=kua tuu huki ia ki te toga	48 50 51	40 41 41	6 6 3	1 1 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	45	57	0	2	6	3	200.8=ki te raa	4.6=kua tuu huki ia ki te toga	48 50 51	40 41 41	6 6 3	1 1 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	45	57	1	3	126	30	200.8=ki te raa	4.6=kua tuu huki ia ki te toga	48 50 51	40 41 41	80 81 59	19 21 12	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	38	45	45	57	0	3	456	84	200.8=ki te raa	4.6=kua tuu huki ia ki te toga	48 50 51	40 41 41	217 220 188	31 30 24	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	42	54	1	2	0	0	53=kua oho koe ki te raa e ki te va roa	200.27.63=o to toki	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	42	54	0	2	0	0	53=kua oho koe ki te raa e ki te va roa	200.27.63=o to toki	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	42	54	1	3	0	0	53=kua oho koe ki te raa e ki te va roa	200.27.63=o to toki	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	42	54	0	3	0	0	53=kua oho koe ki te raa e ki te va roa	200.27.63=o to toki	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	43	55	1	2	0	0	53=kua oho koe ki te raa e ki te va roa	256=kua hanau ia	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	43	55	0	2	0	0	53=kua oho koe ki te raa e ki te va roa	256=kua hanau ia	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	43	55	1	3	3	3	53=kua oho koe ki te raa e ki te va roa	256=kua hanau ia	48 50 51	40 41 41	3 3 3	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	43	55	0	3	3	3	53=kua oho koe ki te raa e ki te va roa	256=kua hanau ia	48 50 51	40 41 41	3 3 3	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	44	56	1	2	0	0	53=kua oho koe ki te raa e ki te va roa	39=ki te hupe o ruga	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	44	56	0	2	0	0	53=kua oho koe ki te raa e ki te va roa	39=ki te hupe o ruga	48 50 51	40 41 41	0 0 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	44	56	1	3	16	8	53=kua oho koe ki te raa e ki te va roa	39=ki te hupe o ruga	48 50 51	40 41 41	13 14 8	0 2 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	44	56	0	3	20	10	53=kua oho koe ki te raa e ki te va roa	39=ki te hupe o ruga	48 50 51	40 41 41	16 16 10	0 2 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	45	57	1	2	1	0	53=kua oho koe ki te raa e ki te va roa	4.6=kua tuu huki ia ki te toga	48 50 51	40 41 41	1 1 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	45	57	0	2	1	0	53=kua oho koe ki te raa e ki te va roa	4.6=kua tuu huki ia ki te toga	48 50 51	40 41 41	1 1 0	0 0 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	45	57	1	3	51	15	53=kua oho koe ki te raa e ki te va roa	4.6=kua tuu huki ia ki te toga	48 50 51	40 41 41	35 36 15	0 7 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br6	RRC	39	46	45	57	0	3	101	36	53=kua oho koe ki te raa e ki te va roa	4.6=kua tuu huki ia ki te toga	48 50 51	40 41 41	71 66 36	0 10 0	200.22.68.74=ki te hokohuki kua hua ia i raro / 381.22.77=ki te hokohuki / 381.22.77=kua ati ia mai ko te kava
+Br8	RRC	39	41	42	44	1	2	1	1	8=kua ka ko te raa	600=kua rere ko te manu	43	41	1	1	6.74=mai tae hua ia
+Br8	RRC	39	41	42	44	0	2	3	2	8=kua ka ko te raa	600=kua rere ko te manu	43	41	2	1	6.74=mai tae hua ia
+Br8	RRC	39	41	42	44	1	3	1	1	8=kua ka ko te raa	600=kua rere ko te manu	43	41	1	1	6.74=mai tae hua ia
+Br8	RRC	39	41	42	44	0	3	3	2	8=kua ka ko te raa	600=kua rere ko te manu	43	41	2	1	6.74=mai tae hua ia
+Br8	RRC	39	41	43	46	1	2	3	2	8=kua ka ko te raa	200.dislocate.760=tanu ki te tau moko	43	41	2	1	6.74=mai tae hua ia
+Br8	RRC	39	41	43	46	0	2	6	3	8=kua ka ko te raa	200.dislocate.760=tanu ki te tau moko	43	41	3	1	6.74=mai tae hua ia
+Br8	RRC	39	41	43	46	1	3	3	2	8=kua ka ko te raa	200.dislocate.760=tanu ki te tau moko	43	41	2	1	6.74=mai tae hua ia
+Br8	RRC	39	41	43	46	0	3	12	5	8=kua ka ko te raa	200.dislocate.760=tanu ki te tau moko	43	41	5	1	6.74=mai tae hua ia
+Br8	RRC	40	42	42	44	1	2	1	1	49=kua haga i tona mea ke	600=kua rere ko te manu	43	41	1	1	6.74=mai tae hua ia
+Br8	RRC	40	42	42	44	0	2	1	1	49=kua haga i tona mea ke	600=kua rere ko te manu	43	41	1	1	6.74=mai tae hua ia
+Br8	RRC	40	42	42	44	1	3	1	1	49=kua haga i tona mea ke	600=kua rere ko te manu	43	41	1	1	6.74=mai tae hua ia
+Br8	RRC	40	42	42	44	0	3	1	1	49=kua haga i tona mea ke	600=kua rere ko te manu	43	41	1	1	6.74=mai tae hua ia
+Br8	RRC	40	42	43	46	1	2	2	2	49=kua haga i tona mea ke	200.dislocate.760=tanu ki te tau moko	43	41	2	1	6.74=mai tae hua ia
+Br8	RRC	40	42	43	46	0	2	2	2	49=kua haga i tona mea ke	200.dislocate.760=tanu ki te tau moko	43	41	2	1	6.74=mai tae hua ia
+Br8	RRC	40	42	43	46	1	3	2	2	49=kua haga i tona mea ke	200.dislocate.760=tanu ki te tau moko	43	41	2	1	6.74=mai tae hua ia
+Br8	RRC	40	42	43	46	0	3	4	3	49=kua haga i tona mea ke	200.dislocate.760=tanu ki te tau moko	43	41	3	1	6.74=mai tae hua ia
+Bv8	T	39	56	42	59	1	2	1	1	8=ai ka topa te raa	240.545=mai tae atu ki te tagata	57 58	40 41	1 1	1 1	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	42	59	0	2	3	1	8=ai ka topa te raa	240.545=mai tae atu ki te tagata	57 58	40 41	2 2	1 1	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	42	59	1	3	1	1	8=ai ka topa te raa	240.545=mai tae atu ki te tagata	57 58	40 41	1 1	1 1	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	42	59	0	3	3	1	8=ai ka topa te raa	240.545=mai tae atu ki te tagata	57 58	40 41	2 2	1 1	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	43	61	1	2	3	2	8=ai ka topa te raa	4.64=ka tuu i te toga	57 58	40 41	3 2	2 1	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	43	61	0	2	6	2	8=ai ka topa te raa	4.64=ka tuu i te toga	57 58	40 41	5 3	2 1	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	43	61	1	3	3	2	8=ai ka topa te raa	4.64=ka tuu i te toga	57 58	40 41	3 2	2 1	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	43	61	0	3	12	3	8=ai ka topa te raa	4.64=ka tuu i te toga	57 58	40 41	9 5	4 1	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	0	62	1	2	4	3	8=ai ka topa te raa	fin	57 58	40 41	4 3	3 2	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	0	62	0	2	16	5	8=ai ka topa te raa	fin	57 58	40 41	13 7	6 2	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	0	62	1	3	4	3	8=ai ka topa te raa	fin	57 58	40 41	4 3	3 2	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	T	39	56	0	62	0	3	40	9	8=ai ka topa te raa	fin	57 58	40 41	28 16	12 4	22=i te hokohuki / 6.74f=ka hua ia
+Bv8	RRC	39	56	41	59	1	2	1	1	8=ai ka topa te raa	256.39=mai tae atu ki te tagata	57 58	40 40	1 1	0 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	41	59	0	2	1	1	8=ai ka topa te raa	256.39=mai tae atu ki te tagata	57 58	40 40	1 1	0 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	41	59	1	3	1	1	8=ai ka topa te raa	256.39=mai tae atu ki te tagata	57 58	40 40	1 1	0 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	41	59	0	3	1	1	8=ai ka topa te raa	256.39=mai tae atu ki te tagata	57 58	40 40	1 1	0 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	42	61	1	2	1	1	8=ai ka topa te raa	4.6=ka tuu i te toga	57 58	40 40	1 1	0 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	42	61	0	2	1	1	8=ai ka topa te raa	4.6=ka tuu i te toga	57 58	40 40	1 1	0 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	42	61	1	3	3	2	8=ai ka topa te raa	4.6=ka tuu i te toga	57 58	40 40	3 2	1 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	42	61	0	3	3	2	8=ai ka topa te raa	4.6=ka tuu i te toga	57 58	40 40	3 2	1 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	0	62	1	2	3	2	8=ai ka topa te raa	fin	57 58	40 40	3 2	1 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	0	62	0	2	3	2	8=ai ka topa te raa	fin	57 58	40 40	3 2	1 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	0	62	1	3	6	3	8=ai ka topa te raa	fin	57 58	40 40	6 3	3 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Bv8	RRC	39	56	0	62	0	3	12	7	8=ai ka topa te raa	fin	57 58	40 40	10 7	3 0	22.6.74=i te hokohuki / 22.6.74=ka hua ia
+Ca2	RRC	16	14	21	18	1	2	0	0	70=ki te vai	70=te vai	16	19	0	0	74.62=ki te huaga o te hoi hatu
+Ca2	RRC	16	14	21	18	0	2	16	5	70=ki te vai	70=te vai	16	19	5	2	74.62=ki te huaga o te hoi hatu
+Ca2	RRC	16	14	21	18	1	3	0	0	70=ki te vai	70=te vai	16	19	0	0	74.62=ki te huaga o te hoi hatu
+Ca2	RRC	16	14	21	18	0	3	20	6	70=ki te vai	70=te vai	16	19	6	2	74.62=ki te huaga o te hoi hatu
+Ca2	RRC	16	14	23	20	1	2	0	0	70=ki te vai	7=te rei	16	19	0	0	74.62=ki te huaga o te hoi hatu
+Ca2	RRC	16	14	23	20	0	2	126	33	70=ki te vai	7=te rei	16	19	33	14	74.62=ki te huaga o te hoi hatu
+Ca2	RRC	16	14	23	20	1	3	0	0	70=ki te vai	7=te rei	16	19	0	0	74.62=ki te huaga o te hoi hatu
+Ca2	RRC	16	14	23	20	0	3	216	54	70=ki te vai	7=te rei	16	19	54	20	74.62=ki te huaga o te hoi hatu
+Ca3	RRC	10	10	16	15	1	2	0	0	381.1=kiore i te henua	381.1=kiore i te henua	13	14	0	0	74=kua hua
+Ca3	RRC	10	10	16	15	0	2	45	15	381.1=kiore i te henua	381.1=kiore i te henua	13	14	15	6	74=kua hua
+Ca3	RRC	10	10	16	15	1	3	0	0	381.1=kiore i te henua	381.1=kiore i te henua	13	14	0	0	74=kua hua
+Ca3	RRC	10	10	16	15	0	3	65	19	381.1=kiore i te henua	381.1=kiore i te henua	13	14	19	6	74=kua hua
+Ca3	RRC	10	10	17	16	1	2	0	0	381.1=kiore i te henua	22f=tapamea	13	14	0	0	74=kua hua
+Ca3	RRC	10	10	17	16	0	2	126	39	381.1=kiore i te henua	22f=tapamea	13	14	39	18	74=kua hua
+Ca3	RRC	10	10	17	16	1	3	0	0	381.1=kiore i te henua	22f=tapamea	13	14	0	0	74=kua hua
+Ca3	RRC	10	10	17	16	0	3	216	54	381.1=kiore i te henua	22f=tapamea	13	14	54	18	74=kua hua
+Ca3	RRC	13	12	16	15	1	2	1	1	29=ki te pa	381.1=kiore i te henua	13	14	1	1	74=kua hua
+Ca3	RRC	13	12	16	15	0	2	3	2	29=ki te pa	381.1=kiore i te henua	13	14	2	1	74=kua hua
+Ca3	RRC	13	12	16	15	1	3	1	1	29=ki te pa	381.1=kiore i te henua	13	14	1	1	74=kua hua
+Ca3	RRC	13	12	16	15	0	3	3	2	29=ki te pa	381.1=kiore i te henua	13	14	2	1	74=kua hua
+Ca3	RRC	13	12	17	16	1	2	1	1	29=ki te pa	22f=tapamea	13	14	1	1	74=kua hua
+Ca3	RRC	13	12	17	16	0	2	7	5	29=ki te pa	22f=tapamea	13	14	5	3	74=kua hua
+Ca3	RRC	13	12	17	16	1	3	1	1	29=ki te pa	22f=tapamea	13	14	1	1	74=kua hua
+Ca3	RRC	13	12	17	16	0	3	10	6	29=ki te pa	22f=tapamea	13	14	6	3	74=kua hua
+Aa8	RRC	44	53	48	57	1	2	1	1	22f=o te tapamea	50.10=ki te henua kua maga ia ki te henua	55	46	1	1	74.6=kua hua ia
+Aa8	RRC	44	53	48	57	0	2	7	3	22f=o te tapamea	50.10=ki te henua kua maga ia ki te henua	55	46	3	1	74.6=kua hua ia
+Aa8	RRC	44	53	48	57	1	3	1	1	22f=o te tapamea	50.10=ki te henua kua maga ia ki te henua	55	46	1	1	74.6=kua hua ia
+Aa8	RRC	44	53	48	57	0	3	10	4	22f=o te tapamea	50.10=ki te henua kua maga ia ki te henua	55	46	4	1	74.6=kua hua ia
+Aa8	RRC	44	53	50	59	1	2	1	1	22f=o te tapamea	2b.760=ki te maitaki	55	46	1	1	74.6=kua hua ia
+Aa8	RRC	44	53	50	59	0	2	51	20	22f=o te tapamea	2b.760=ki te maitaki	55	46	20	7	74.6=kua hua ia
+Aa8	RRC	44	53	50	59	1	3	1	1	22f=o te tapamea	2b.760=ki te maitaki	55	46	1	1	74.6=kua hua ia
+Aa8	RRC	44	53	50	59	0	3	101	35	22f=o te tapamea	2b.760=ki te maitaki	55	46	35	10	74.6=kua hua ia
+Aa8	RRC	45	54	48	57	1	2	1	1	29=i to vai	50.10=ki te henua kua maga ia ki te henua	55	46	1	1	74.6=kua hua ia
+Aa8	RRC	45	54	48	57	0	2	3	2	29=i to vai	50.10=ki te henua kua maga ia ki te henua	55	46	2	1	74.6=kua hua ia
+Aa8	RRC	45	54	48	57	1	3	1	1	29=i to vai	50.10=ki te henua kua maga ia ki te henua	55	46	1	1	74.6=kua hua ia
+Aa8	RRC	45	54	48	57	0	3	3	2	29=i to vai	50.10=ki te henua kua maga ia ki te henua	55	46	2	1	74.6=kua hua ia
+Aa8	RRC	45	54	50	59	1	2	1	1	29=i to vai	2b.760=ki te maitaki	55	46	1	1	74.6=kua hua ia
+Aa8	RRC	45	54	50	59	0	2	19	13	29=i to vai	2b.760=ki te maitaki	55	46	13	7	74.6=kua hua ia
+Aa8	RRC	45	54	50	59	1	3	1	1	29=i to vai	2b.760=ki te maitaki	55	46	1	1	74.6=kua hua ia
+Aa8	RRC	45	54	50	59	0	3	31	19	29=i to vai	2b.760=ki te maitaki	55	46	19	10	74.6=kua hua ia
+Ab6	RRC	50	61	55	66	1	2	1	1	29=kua vaha	96=i te nuku rua	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	55	66	0	2	19	2	29=kua vaha	96=i te nuku rua	63 64 65	52 53 54	8 8 13	3 3 7	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	55	66	1	3	1	1	29=kua vaha	96=i te nuku rua	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	55	66	0	3	31	2	29=kua vaha	96=i te nuku rua	63 64 65	52 53 54	11 11 19	3 3 10	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	56	67	1	2	1	1	29=kua vaha	451=hakaturou	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	56	67	0	2	51	4	29=kua vaha	451=hakaturou	63 64 65	52 53 54	20 21 20	7 9 7	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	56	67	1	3	1	1	29=kua vaha	451=hakaturou	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	56	67	0	3	101	4	29=kua vaha	451=hakaturou	63 64 65	52 53 54	35 31 35	10 9 10	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	57	68	1	2	1	1	29=kua vaha	6=mau i te rima	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	57	68	0	2	141	10	29=kua vaha	6=mau i te rima	63 64 65	52 53 54	54 53 53	19 21 21	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	57	68	1	3	1	1	29=kua vaha	6=mau i te rima	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	50	61	57	68	0	3	336	12	29=kua vaha	6=mau i te rima	63 64 65	52 53 54	112 99 99	31 30 30	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	55	66	1	2	1	1	451=hakaturou	96=i te nuku rua	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	55	66	0	2	7	1	451=hakaturou	96=i te nuku rua	63 64 65	52 53 54	5 3 5	3 1 3	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	55	66	1	3	1	1	451=hakaturou	96=i te nuku rua	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	55	66	0	3	10	1	451=hakaturou	96=i te nuku rua	63 64 65	52 53 54	6 4 6	3 1 3	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	56	67	1	2	1	1	451=hakaturou	451=hakaturou	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	56	67	0	2	19	2	451=hakaturou	451=hakaturou	63 64 65	52 53 54	13 8 8	7 3 3	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	56	67	1	3	1	1	451=hakaturou	451=hakaturou	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	56	67	0	3	31	2	451=hakaturou	451=hakaturou	63 64 65	52 53 54	19 11 11	10 3 3	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	57	68	1	2	1	1	451=hakaturou	6=mau i te rima	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	57	68	0	2	51	5	451=hakaturou	6=mau i te rima	63 64 65	52 53 54	35 20 21	19 7 9	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	57	68	1	3	1	1	451=hakaturou	6=mau i te rima	63 64 65	52 53 54	1 1 1	1 1 1	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Ab6	RRC	51	62	57	68	0	3	101	6	451=hakaturou	6=mau i te rima	63 64 65	52 53 54	61 35 31	31 10 9	74=ki te hue / 451=kua hakaturou / 74=ma te hue
+Er4	RRC	34	49	38	52	1	2	0	0	720=ravaraga ika	1=te henua	51	36	0	0	74=te hipuga e ariki puo hau ra
+Er4	RRC	34	49	38	52	0	2	6	2	720=ravaraga ika	1=te henua	51	36	2	1	74=te hipuga e ariki puo hau ra
+Er4	RRC	34	49	38	52	1	3	0	0	720=ravaraga ika	1=te henua	51	36	0	0	74=te hipuga e ariki puo hau ra
+Er4	RRC	34	49	38	52	0	3	6	2	720=ravaraga ika	1=te henua	51	36	2	1	74=te hipuga e ariki puo hau ra
+Er4	RRC	34	49	39	53	1	2	0	0	720=ravaraga ika	5=te hau tea	51	36	0	0	74=te hipuga e ariki puo hau ra
+Er4	RRC	34	49	39	53	0	2	16	5	720=ravaraga ika	5=te hau tea	51	36	5	2	74=te hipuga e ariki puo hau ra
+Er4	RRC	34	49	39	53	1	3	0	0	720=ravaraga ika	5=te hau tea	51	36	0	0	74=te hipuga e ariki puo hau ra
+Er4	RRC	34	49	39	53	0	3	20	6	720=ravaraga ika	5=te hau tea	51	36	6	2	74=te hipuga e ariki puo hau ra
+Er4	RRC	35	50	38	52	1	2	0	0	600.600.10=erua age ra manu	1=te henua	51	36	0	0	74=te hipuga e ariki puo hau ra
+Er4	RRC	35	50	38	52	0	2	2	1	600.600.10=erua age ra manu	1=te henua	51	36	1	1	74=te hipuga e ariki puo hau ra
+Er4	RRC	35	50	38	52	1	3	0	0	600.600.10=erua age ra manu	1=te henua	51	36	0	0	74=te hipuga e ariki puo hau ra
+Er4	RRC	35	50	38	52	0	3	2	1	600.600.10=erua age ra manu	1=te henua	51	36	1	1	74=te hipuga e ariki puo hau ra
+Er4	RRC	35	50	39	53	1	2	0	0	600.600.10=erua age ra manu	5=te hau tea	51	36	0	0	74=te hipuga e ariki puo hau ra
+Er4	RRC	35	50	39	53	0	2	6	3	600.600.10=erua age ra manu	5=te hau tea	51	36	3	2	74=te hipuga e ariki puo hau ra
+Er4	RRC	35	50	39	53	1	3	0	0	600.600.10=erua age ra manu	5=te hau tea	51	36	0	0	74=te hipuga e ariki puo hau ra
+Er4	RRC	35	50	39	53	0	3	6	3	600.600.10=erua age ra manu	5=te hau tea	51	36	3	2	74=te hipuga e ariki puo hau ra
+Ev7	RRC	38	8	36	10	1	2	1	1	755=te tara hoi	92=te takaure	9	37	1	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	36	10	0	2	1	1	755=te tara hoi	92=te takaure	9	37	1	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	36	10	1	3	1	1	755=te tara hoi	92=te takaure	9	37	1	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	36	10	0	3	1	1	755=te tara hoi	92=te takaure	9	37	1	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	35	11	1	2	1	1	755=te tara hoi	90f=te makere	9	37	1	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	35	11	0	2	3	2	755=te tara hoi	90f=te makere	9	37	2	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	35	11	1	3	1	1	755=te tara hoi	90f=te makere	9	37	1	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	35	11	0	3	3	2	755=te tara hoi	90f=te makere	9	37	2	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	34	12	1	2	1	1	755=te tara hoi	92=kua rere te veveke	9	37	1	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	34	12	0	2	7	5	755=te tara hoi	92=kua rere te veveke	9	37	5	3	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	34	12	1	3	1	1	755=te tara hoi	92=kua rere te veveke	9	37	1	1	381.74=kua oho mai kua hua
+Ev7	RRC	38	8	34	12	0	3	10	6	755=te tara hoi	92=kua rere te veveke	9	37	6	3	381.74=kua oho mai kua hua
+Ev7	RRC	4	42	1	45	1	2	1	1	70=te vai okahega	290.69.381=te tagata puo pouo	44	2	1	1	74=kua hua te hipu
+Ev7	RRC	4	42	1	45	0	2	3	2	70=te vai okahega	290.69.381=te tagata puo pouo	44	2	2	1	74=kua hua te hipu
+Ev7	RRC	4	42	1	45	1	3	1	1	70=te vai okahega	290.69.381=te tagata puo pouo	44	2	1	1	74=kua hua te hipu
+Ev7	RRC	4	42	1	45	0	3	3	2	70=te vai okahega	290.69.381=te tagata puo pouo	44	2	2	1	74=kua hua te hipu
+Ev7	RRC	3	43	1	45	1	2	1	1	35=ka tu te rakau	290.69.381=te tagata puo pouo	44	2	1	1	74=kua hua te hipu
+Ev7	RRC	3	43	1	45	0	2	1	1	35=ka tu te rakau	290.69.381=te tagata puo pouo	44	2	1	1	74=kua hua te hipu
+Ev7	RRC	3	43	1	45	1	3	1	1	35=ka tu te rakau	290.69.381=te tagata puo pouo	44	2	1	1	74=kua hua te hipu
+Ev7	RRC	3	43	1	45	0	3	1	1	35=ka tu te rakau	290.69.381=te tagata puo pouo	44	2	1	1	74=kua hua te hipu
+Bv11	RRC	8	8	12	12	1	2	1	1	68=kua ati ia te kava	4=ma to ihe	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	8	8	12	12	0	2	7	5	68=kua ati ia te kava	4=ma to ihe	11	11	5	3	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	8	8	12	12	1	3	1	1	68=kua ati ia te kava	4=ma to ihe	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	8	8	12	12	0	3	10	6	68=kua ati ia te kava	4=ma to ihe	11	11	6	3	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	8	8	13	13	1	2	1	1	68=kua ati ia te kava	8=e i raa	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	8	8	13	13	0	2	19	8	68=kua ati ia te kava	8=e i raa	11	11	8	3	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	8	8	13	13	1	3	1	1	68=kua ati ia te kava	8=e i raa	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	8	8	13	13	0	3	31	11	68=kua ati ia te kava	8=e i raa	11	11	11	3	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	10	10	12	12	1	2	1	1	68=kua haaati ia a kava	4=ma to ihe	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	10	10	12	12	0	2	1	1	68=kua haaati ia a kava	4=ma to ihe	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	10	10	12	12	1	3	1	1	68=kua haaati ia a kava	4=ma to ihe	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	10	10	12	12	0	3	1	1	68=kua haaati ia a kava	4=ma to ihe	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	10	10	13	13	1	2	1	1	68=kua haaati ia a kava	8=e i raa	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	10	10	13	13	0	2	3	2	68=kua haaati ia a kava	8=e i raa	11	11	2	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	10	10	13	13	1	3	1	1	68=kua haaati ia a kava	8=e i raa	11	11	1	1	10.290.55.74=e tagata rua kua oho kua hua
+Bv11	RRC	10	10	13	13	0	3	3	2	68=kua haaati ia a kava	8=e i raa	11	11	2	1	10.290.55.74=e tagata rua kua oho kua hua
+Er4	RRC	23	30	26	37	1	2	0	0	4.430=kiore kikiu	4.8=hokohuki	36	25	0	0	10.200.47.74=kua hua
+Er4	RRC	23	30	26	37	0	2	0	0	4.430=kiore kikiu	4.8=hokohuki	36	25	0	0	10.200.47.74=kua hua
+Er4	RRC	23	30	26	37	1	3	1	1	4.430=kiore kikiu	4.8=hokohuki	36	25	1	0	10.200.47.74=kua hua
+Er4	RRC	23	30	26	37	0	3	1	1	4.430=kiore kikiu	4.8=hokohuki	36	25	1	0	10.200.47.74=kua hua
+Er4	RRC	23	30	27	39	1	2	0	0	4.430=kiore kikiu	49=mauga tu	36	25	0	0	10.200.47.74=kua hua
+Er4	RRC	23	30	27	39	0	2	0	0	4.430=kiore kikiu	49=mauga tu	36	25	0	0	10.200.47.74=kua hua
+Er4	RRC	23	30	27	39	1	3	3	1	4.430=kiore kikiu	49=mauga tu	36	25	1	0	10.200.47.74=kua hua
+Er4	RRC	23	30	27	39	0	3	3	1	4.430=kiore kikiu	49=mauga tu	36	25	1	0	10.200.47.74=kua hua
+Er4	RRC	24	33	26	37	1	2	0	0	22.381=ku kikiu	4.8=hokohuki	36	25	0	0	10.200.47.74=kua hua
+Er4	RRC	24	33	26	37	0	2	0	0	22.381=ku kikiu	4.8=hokohuki	36	25	0	0	10.200.47.74=kua hua
+Er4	RRC	24	33	26	37	1	3	1	1	22.381=ku kikiu	4.8=hokohuki	36	25	1	0	10.200.47.74=kua hua
+Er4	RRC	24	33	26	37	0	3	1	1	22.381=ku kikiu	4.8=hokohuki	36	25	1	0	10.200.47.74=kua hua
+Er4	RRC	24	33	27	39	1	2	0	0	22.381=ku kikiu	49=mauga tu	36	25	0	0	10.200.47.74=kua hua
+Er4	RRC	24	33	27	39	0	2	0	0	22.381=ku kikiu	49=mauga tu	36	25	0	0	10.200.47.74=kua hua
+Er4	RRC	24	33	27	39	1	3	2	1	22.381=ku kikiu	49=mauga tu	36	25	1	0	10.200.47.74=kua hua
+Er4	RRC	24	33	27	39	0	3	2	1	22.381=ku kikiu	49=mauga tu	36	25	1	0	10.200.47.74=kua hua
