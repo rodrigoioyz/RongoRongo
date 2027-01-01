@@ -1,0 +1,99 @@
+id	W	texto	l	a	r	b	min	max	n	ac	gs	iz	de
+Ca2	4	tagata oho ki tona huaga	0	0	8	6	1	2	0	0	-	inicio	600=manu rere
+Ca2	4	tagata oho ki tona huaga	0	0	8	6	0	2	266	101	2=226(5)|3=1(22)|4=226(46)|5=1(68)|6=381.109(75)|7=226(50)	inicio	600=manu rere
+Ca2	4	tagata oho ki tona huaga	0	0	9	7	1	2	0	0	-	inicio	755=e tara tua
+Ca2	4	tagata oho ki tona huaga	0	0	9	7	0	2	784	300	2=226(21)|3=1(85)|4=226(158)|5=1(204)|6=381.109(195)|7=226(121)	inicio	755=e tara tua
+Ca2	4	tagata oho ki tona huaga	0	0	11	9	1	2	0	0	-	inicio	770=ki te kea
+Ca2	4	tagata oho ki tona huaga	0	0	11	9	0	2	6765	2562	2=226(266)|3=1(959)|4=226(1520)|5=1(1650)|6=381.109(1335)|7=226(776)|8=600(259)	inicio	770=ki te kea
+Ca2	4	tagata oho ki tona huaga	3	3	8	6	1	2	0	0	-	1=te henua	600=manu rere
+Ca2	4	tagata oho ki tona huaga	3	3	8	6	0	2	10	5	4=226(4)|5=1(3)|6=381.109(2)|7=226(1)	1=te henua	600=manu rere
+Ca2	4	tagata oho ki tona huaga	3	3	9	7	1	2	0	0	-	1=te henua	755=e tara tua
+Ca2	4	tagata oho ki tona huaga	3	3	9	7	0	2	30	16	4=226(14)|5=1(9)|6=381.109(5)|7=226(2)	1=te henua	755=e tara tua
+Ca2	4	tagata oho ki tona huaga	3	3	11	9	1	2	0	0	-	1=te henua	770=ki te kea
+Ca2	4	tagata oho ki tona huaga	3	3	11	9	0	2	266	153	4=226(140)|5=1(75)|6=381.109(35)|7=226(13)|8=600(3)	1=te henua	770=ki te kea
+Ca2	8	tagata oho	8	6	11	9	1	2	1	0	10=200.hug(1)	600=manu rere	770=ki te kea
+Ca2	8	tagata oho	8	6	11	9	0	2	3	0	9=755(1)|10=200.hug(2)	600=manu rere	770=ki te kea
+Ca2	8	tagata oho	8	6	13	11	1	2	1	0	10=200.hug(1)	600=manu rere	770=kua noho te kea
+Ca2	8	tagata oho	8	6	13	11	0	2	19	0	9=755(6)|10=200.hug(8)|11=770(5)	600=manu rere	770=kua noho te kea
+Ca2	8	tagata oho	8	6	14	12	1	2	1	0	10=200.hug(1)	600=manu rere	4a.6=kua hua te rima
+Ca2	8	tagata oho	8	6	14	12	0	2	51	0	9=755(16)|10=200.hug(20)|11=770(12)|12=270.70(3)	600=manu rere	4a.6=kua hua te rima
+Ca2	8	tagata oho	9	7	11	9	1	2	1	0	10=200.hug(1)	755=e tara tua	770=ki te kea
+Ca2	8	tagata oho	9	7	11	9	0	2	1	0	10=200.hug(1)	755=e tara tua	770=ki te kea
+Ca2	8	tagata oho	9	7	13	11	1	2	1	0	10=200.hug(1)	755=e tara tua	770=kua noho te kea
+Ca2	8	tagata oho	9	7	13	11	0	2	7	0	10=200.hug(5)|11=770(2)	755=e tara tua	770=kua noho te kea
+Ca2	8	tagata oho	9	7	14	12	1	2	1	0	10=200.hug(1)	755=e tara tua	4a.6=kua hua te rima
+Ca2	8	tagata oho	9	7	14	12	0	2	19	0	10=200.hug(13)|11=770(5)|12=270.70(1)	755=e tara tua	4a.6=kua hua te rima
+Ca2	8	tagata oho	3	3	11	9	1	2	0	0	-	1=te henua	770=ki te kea
+Ca2	8	tagata oho	3	3	11	9	0	2	266	13	6=381.109(3)|7=226(13)|8=600(35)|9=755(75)|10=200.hug(140)	1=te henua	770=ki te kea
+Ca2	8	tagata oho	3	3	13	11	1	2	0	0	-	1=te henua	770=kua noho te kea
+Ca2	8	tagata oho	3	3	13	11	0	2	2304	225	6=381.109(69)|7=226(225)|8=600(426)|9=755(585)|10=200.hug(600)|11=770(399)	1=te henua	770=kua noho te kea
+Ca2	8	tagata oho	3	3	14	12	1	2	0	0	-	1=te henua	4a.6=kua hua te rima
+Ca2	8	tagata oho	3	3	14	12	0	2	6765	776	6=381.109(259)|7=226(776)|8=600(1335)|9=755(1650)|10=200.hug(1520)|11=770(959)|12=270.70(266)	1=te henua	4a.6=kua hua te rima
+Ca2	10	tagata oho ki roto o to vai	9	7	13	11	1	2	1	0	12=270.70(1)	755=e tara tua	770=kua noho te kea
+Ca2	10	tagata oho ki roto o to vai	9	7	13	11	0	2	7	0	11=770(2)|12=270.70(5)	755=e tara tua	770=kua noho te kea
+Ca2	10	tagata oho ki roto o to vai	9	7	14	12	1	2	1	0	12=270.70(1)	755=e tara tua	4a.6=kua hua te rima
+Ca2	10	tagata oho ki roto o to vai	9	7	14	12	0	2	19	0	11=770(5)|12=270.70(8)|13=770(6)	755=e tara tua	4a.6=kua hua te rima
+Ca2	10	tagata oho ki roto o to vai	9	7	16	14	1	2	1	0	12=270.70(1)	755=e tara tua	70=ki te vai
+Ca2	10	tagata oho ki roto o to vai	9	7	16	14	0	2	141	0	11=770(42)|12=270.70(53)|13=770(36)|14=4a.6(10)	755=e tara tua	70=ki te vai
+Ca2	10	tagata oho ki roto o to vai	11	9	13	11	1	2	1	0	12=270.70(1)	770=ki te kea	770=kua noho te kea
+Ca2	10	tagata oho ki roto o to vai	11	9	13	11	0	2	1	0	12=270.70(1)	770=ki te kea	770=kua noho te kea
+Ca2	10	tagata oho ki roto o to vai	11	9	14	12	1	2	1	0	12=270.70(1)	770=ki te kea	4a.6=kua hua te rima
+Ca2	10	tagata oho ki roto o to vai	11	9	14	12	0	2	3	0	12=270.70(2)|13=770(1)	770=ki te kea	4a.6=kua hua te rima
+Ca2	10	tagata oho ki roto o to vai	11	9	16	14	1	2	1	0	12=270.70(1)	770=ki te kea	70=ki te vai
+Ca2	10	tagata oho ki roto o to vai	11	9	16	14	0	2	19	0	12=270.70(13)|13=770(5)|14=4a.6(1)	770=ki te kea	70=ki te vai
+Ca2	13	tagata oho	11	9	16	14	1	2	1	1	15=226(1)	770=ki te kea	70=ki te vai
+Ca2	13	tagata oho	11	9	16	14	0	2	19	13	13=770(1)|14=4a.6(5)|15=226(13)	770=ki te kea	70=ki te vai
+Ca2	13	tagata oho	11	9	19	16	1	2	0	0	-	770=ki te kea	74.62=ki te huaga o te hoi hatu
+Ca2	13	tagata oho	11	9	19	16	0	2	357	99	13=770(15)|14=4a.6(58)|15=226(99)|16=70(110)|17=90a(75)	770=ki te kea	74.62=ki te huaga o te hoi hatu
+Ca2	13	tagata oho	13	11	16	14	1	2	1	1	15=226(1)	770=kua noho te kea	70=ki te vai
+Ca2	13	tagata oho	13	11	16	14	0	2	3	2	14=4a.6(1)|15=226(2)	770=kua noho te kea	70=ki te vai
+Ca2	13	tagata oho	13	11	19	16	1	2	0	0	-	770=kua noho te kea	74.62=ki te huaga o te hoi hatu
+Ca2	13	tagata oho	13	11	19	16	0	2	45	15	14=4a.6(10)|15=226(15)|16=70(13)|17=90a(7)	770=kua noho te kea	74.62=ki te huaga o te hoi hatu
+Ca2	13	tagata oho	14	12	16	14	1	2	1	1	15=226(1)	4a.6=kua hua te rima	70=ki te vai
+Ca2	13	tagata oho	14	12	16	14	0	2	1	1	15=226(1)	4a.6=kua hua te rima	70=ki te vai
+Ca2	13	tagata oho	14	12	19	16	1	2	0	0	-	4a.6=kua hua te rima	74.62=ki te huaga o te hoi hatu
+Ca2	13	tagata oho	14	12	19	16	0	2	16	9	15=226(9)|16=70(5)|17=90a(2)	4a.6=kua hua te rima	74.62=ki te huaga o te hoi hatu
+Aa3	39	e rei oho	32	37	39	45	1	2	6	0	33=5(1)|34=7.10(5)	200.7=te rei	1.h=ki tona henua
+Aa3	39	e rei oho	32	37	39	45	0	2	126	0	33=5(51)|34=7.10(51)|35=7(21)|36=200.200.8(3)	200.7=te rei	1.h=ki tona henua
+Aa3	39	e rei oho	32	37	40	46	1	2	7	0	33=5(1)|34=7.10(6)	200.7=te rei	2b=ma te maitaki
+Aa3	39	e rei oho	32	37	40	46	0	2	357	0	33=5(141)|34=7.10(141)|35=7(62)|36=200.200.8(13)	200.7=te rei	2b=ma te maitaki
+Aa3	39	e rei oho	33	38	39	45	1	2	5	0	34=7.10(5)	5=ma te hau tea	1.h=ki tona henua
+Aa3	39	e rei oho	33	38	39	45	0	2	45	0	34=7.10(35)|35=7(9)|36=200.200.8(1)	5=ma te hau tea	1.h=ki tona henua
+Aa3	39	e rei oho	33	38	40	46	1	2	6	0	34=7.10(6)	5=ma te hau tea	2b=ma te maitaki
+Aa3	39	e rei oho	33	38	40	46	0	2	126	0	34=7.10(96)|35=7(26)|36=200.200.8(4)	5=ma te hau tea	2b=ma te maitaki
+Aa3	42	kua oho ia tona hanau	33	38	39	45	1	2	5	2	36=200.200.8(3)|37=226.10(2)	5=ma te hau tea	1.h=ki tona henua
+Aa3	42	kua oho ia tona hanau	33	38	39	45	0	2	45	20	35=7(6)|36=200.200.8(19)|37=226.10(20)	5=ma te hau tea	1.h=ki tona henua
+Aa3	42	kua oho ia tona hanau	33	38	40	46	1	2	6	3	36=200.200.8(3)|37=226.10(3)	5=ma te hau tea	2b=ma te maitaki
+Aa3	42	kua oho ia tona hanau	33	38	40	46	0	2	126	47	35=7(16)|36=200.200.8(47)|37=226.10(47)|38=bug.9(16)	5=ma te hau tea	2b=ma te maitaki
+Aa3	42	kua oho ia tona hanau	35	41	39	45	1	2	1	0	36=200.200.8(1)	7=eko te rei	1.h=ki tona henua
+Aa3	42	kua oho ia tona hanau	35	41	39	45	0	2	7	2	36=200.200.8(5)|37=226.10(2)	7=eko te rei	1.h=ki tona henua
+Aa3	42	kua oho ia tona hanau	35	41	40	46	1	2	1	0	36=200.200.8(1)	7=eko te rei	2b=ma te maitaki
+Aa3	42	kua oho ia tona hanau	35	41	40	46	0	2	19	5	36=200.200.8(13)|37=226.10(5)|38=bug.9(1)	7=eko te rei	2b=ma te maitaki
+Aa3	49	kua tuu kua moe	40	46	53	61	1	2	66	0	42=53(21)|43=670(45)	2b=ma te maitaki	95=ko te nuku hoi
+Aa3	49	kua tuu kua moe	40	46	53	61	0	2	58278	3123	42=53(25653)|43=670(20241)|44=w.200(9240)|45=226.9(2688)|46=226(435)|47=200.200(21)	2b=ma te maitaki	95=ko te nuku hoi
+Aa3	49	kua tuu kua moe	40	46	55	63	1	2	91	0	42=53(25)|43=670(66)	2b=ma te maitaki	755=ma te hokohuki
+Aa3	49	kua tuu kua moe	40	46	55	63	0	2	502593	34118	42=53(212941)|43=670(171479)|44=w.200(83250)|45=226.9(27888)|46=226(6230)|47=200.200(777)|48=8(28)	2b=ma te maitaki	755=ma te hokohuki
+Aa3	49	kua tuu kua moe	45	48	53	61	1	2	21	21	46=226(21)	226.9=ma te ua roa	95=ko te nuku hoi
+Aa3	49	kua tuu kua moe	45	48	53	61	0	2	28	27	46=226(27)|47=200.200(1)	226.9=ma te ua roa	95=ko te nuku hoi
+Aa3	49	kua tuu kua moe	45	48	55	63	1	2	126	126	46=226(126)	226.9=ma te ua roa	755=ma te hokohuki
+Aa3	49	kua tuu kua moe	45	48	55	63	0	2	414	378	46=226(378)|47=200.200(35)|48=8(1)	226.9=ma te ua roa	755=ma te hokohuki
+Aa3	51	kua moe ki te ragi	40	46	53	61	1	2	66	28	43=670(3)|44=w.200(35)|45=226.9(28)	2b=ma te maitaki	95=ko te nuku hoi
+Aa3	51	kua moe ki te ragi	40	46	53	61	0	2	58278	23893	43=670(12324)|44=w.200(19850)|45=226.9(16093)|46=226(7800)|47=200.200(2050)|48=8(161)	2b=ma te maitaki	95=ko te nuku hoi
+Aa3	51	kua moe ki te ragi	40	46	55	63	1	2	91	45	43=670(3)|44=w.200(43)|45=226.9(45)	2b=ma te maitaki	755=ma te hokohuki
+Aa3	51	kua moe ki te ragi	40	46	55	63	0	2	502593	208953	43=670(101027)|44=w.200(162268)|45=226.9(135873)|46=226(73080)|47=200.200(25270)|48=8(4809)|49=256(266)	2b=ma te maitaki	755=ma te hokohuki
+Aa3	51	kua moe ki te ragi	45	48	53	61	1	2	21	0	47=200.200(20)|48=8(1)	226.9=ma te ua roa	95=ko te nuku hoi
+Aa3	51	kua moe ki te ragi	45	48	53	61	0	2	28	0	47=200.200(25)|48=8(3)	226.9=ma te ua roa	95=ko te nuku hoi
+Aa3	51	kua moe ki te ragi	45	48	55	63	1	2	126	0	47=200.200(105)|48=8(21)	226.9=ma te ua roa	755=ma te hokohuki
+Aa3	51	kua moe ki te ragi	45	48	55	63	0	2	414	0	47=200.200(315)|48=8(93)|49=256(6)	226.9=ma te ua roa	755=ma te hokohuki
+Aa3	73	kua oho te harehare matagi	64	69	67	74	1	2	1	1	66=226.52u(1)	381.10=te huki hoi ko te manu	2b=e ku maitaki
+Aa3	73	kua oho te harehare matagi	64	69	67	74	0	2	1	1	66=226.52u(1)	381.10=te huki hoi ko te manu	2b=e ku maitaki
+Aa3	73	kua oho te harehare matagi	64	69	72	79	1	2	21	1	66=226.52u(1)|67=2b(14)|68=290(6)	381.10=te huki hoi ko te manu	2b=ta ku maitaki
+Aa3	73	kua oho te harehare matagi	64	69	72	79	0	2	266	51	66=226.52u(51)|67=2b(118)|68=290(81)|69=69(16)	381.10=te huki hoi ko te manu	2b=ta ku maitaki
+Aa3	73	kua oho te harehare matagi	64	69	74	81	1	2	36	1	66=226.52u(1)|67=2b(20)|68=290(15)	381.10=te huki hoi ko te manu	8.8=ka pipiri te hetuu tau
+Aa3	73	kua oho te harehare matagi	64	69	74	81	0	2	2304	393	66=226.52u(393)|67=2b(912)|68=290(705)|69=69(264)|70=92.522(30)	381.10=te huki hoi ko te manu	8.8=ka pipiri te hetuu tau
+Aa3	73	kua oho te harehare matagi	65	72	67	74	1	2	1	1	66=226.52u(1)	55=ko te rima	2b=e ku maitaki
+Aa3	73	kua oho te harehare matagi	65	72	67	74	0	2	1	1	66=226.52u(1)	55=ko te rima	2b=e ku maitaki
+Aa3	73	kua oho te harehare matagi	65	72	72	79	1	2	1	1	66=226.52u(1)	55=ko te rima	2b=ta ku maitaki
+Aa3	73	kua oho te harehare matagi	65	72	72	79	0	2	141	96	66=226.52u(96)|67=2b(35)|68=290(9)|69=69(1)	55=ko te rima	2b=ta ku maitaki
+Aa3	73	kua oho te harehare matagi	65	72	74	81	1	2	1	1	66=226.52u(1)	55=ko te rima	8.8=ka pipiri te hetuu tau
+Aa3	73	kua oho te harehare matagi	65	72	74	81	0	2	1107	750	66=226.52u(750)|67=2b(267)|68=290(75)|69=69(14)|70=92.522(1)	55=ko te rima	8.8=ka pipiri te hetuu tau
