@@ -1,0 +1,207 @@
+id	W	i	x	p	d	kiEnW	kiAntes	artPos	kaKua	voz
+Aa2	7	4	ipu	te	pu	0	0	1	0	ka pu te ipu
+Aa2	34	3	hua	kua	koia	0	0	0	1	koia kua hua
+Aa2	50	2	hua	kua	-	0	0	0	1	kua hua ma te hokohuki
+Aa2	70	2	hua	ka	-	0	0	0	1	ka hua nei te poporo
+Aa2	75	2	hua	kua	-	0	0	0	1	kua hua ia
+Aa2	76	3	ipu	to	ma	0	0	1	0	ma to ipu
+Aa3	40	3	hipu	te	ki	1	1	1	0	ki te hipu
+Aa4	52	2	hua	kua	-	0	0	0	1	kua hua te maitaki
+Aa4	74	2	hua	kua	-	0	0	0	1	kua hua ia
+Aa4	86	2	hua	kua	-	0	0	0	1	kua hua te kahui
+Aa4	86	4	kahui	te	hua	0	0	1	0	kua hua te kahui
+Aa4	88	5	kahui	te	topa	0	0	1	0	e kua topa te kahui
+Aa6	14	3	hua	to	ma	0	0	1	0	ma to hua
+Aa6	61	2	hua	ka	-	0	0	0	1	ka hua na mo to ihe
+Aa7	64	7	haga	purega	te	1	0	0	0	i tuu ia ki te purega haga
+Aa7	101	2	hua	kua	-	0	0	0	1	kua hua te hue
+Aa7	101	4	hue	te	hua	0	0	1	0	kua hua te hue
+Aa8	16	4	haga	kua	tagata	0	0	0	1	e tagata kua haga kua kai
+Aa8	19	2	hua	kua	-	0	0	0	1	kua hua ko te kahi
+Aa8	38	2	hua	e	-	0	0	0	0	e hua o te pua
+Aa8	55	2	hua	kua	-	0	0	0	1	kua hua ia
+Ab2	17	4	hua	tagata	te	1	0	0	0	ki te tagata hua
+Ab2	20	2	haga	i	-	0	0	0	0	i haga te maro
+Ab2	25	2	haga	i	-	0	0	0	0	i haga te maro
+Ab2	28	2	haga	i	-	0	0	0	0	i haga te manu gutu pikopiko
+Ab2	30	2	haga	i	-	0	0	0	0	i haga te maro
+Ab2	65	1	haga	-	-	0	0	0	0	haga i te rei
+Ab3	2	2	haga	i	-	0	0	0	0	i haga te maro
+Ab3	4	2	haga	i	-	0	0	0	0	i haga te maro
+Ab3	8	2	haga	i	-	0	0	0	0	i haga te maro
+Ab3	34	2	haga	kua	-	0	0	0	1	kua haga i te maro
+Ab3	68	3	hua	tara	tau	0	0	0	0	tau tara hua ia
+Ab3	75	2	haga	i	-	0	0	0	0	i haga te maro
+Ab3	77	2	hipu	e	-	0	0	0	0	e hipu te kapa
+Ab3	90	3	haga	tagata	te	0	0	0	0	te tagata haga
+Ab4	33	1	hua	-	-	0	0	0	0	hua i te tai
+Ab6	31	2	hua	kua	-	0	0	0	1	kua hua te ipu
+Ab6	31	4	ipu	te	hua	0	0	1	0	kua hua te ipu
+Ab6	63	3	hue	te	ki	1	1	1	0	ki te hue
+Ab6	65	3	hue	te	ma	0	0	1	0	ma te hue
+Ab6	69	3	hue	te	e	0	0	1	0	e te hue e
+Ab7	12	4	hua	manu	te	0	0	0	0	i te manu hua
+Ab7	15	2	hua	kua	-	0	0	0	1	kua hua ia
+Ab7	27	3	hue	tona	i	0	0	1	0	i tona hue
+Ab7	64	2	hua	kua	-	0	0	0	1	kua hua ia
+Ab8	16	3	hua	to	ma	0	0	1	0	ma to hua
+Ab8	40	6	hua	te	ma	0	0	1	0	ko te henua ma te hua
+Ca1	5	1	haga	-	-	0	0	0	0	haga i te mea ke
+Ca1	16	3	hua	ka	koia	0	0	0	1	koia ka hua
+Ca1	26	4	huaga	te	ki	1	1	1	0	kiore ki te huaga
+Ca2	4	5	huaga	tona	ki	1	1	1	0	tagata oho ki tona huaga
+Ca2	12	2	hua	kua	-	0	0	0	1	kua hua te rima
+Ca2	16	3	huaga	te	ki	1	1	1	0	ki te huaga o te hoi hatu
+Ca3	13	2	hua	kua	-	0	0	0	1	kua hua
+Ca4	18	2	hua	mauga	-	0	0	0	0	mauga hua
+Ca5	1	2	hua	e	-	1	0	0	0	e hua ki te henua
+Ca5	5	2	hua	kua	-	0	0	0	1	kua hua
+Ca5	14	2	haga	kua	-	0	0	0	1	kua haga te mea ke
+Ca6	4	2	hipu	kua	-	0	0	0	1	kua hipu koia etoru hipu
+Ca6	4	5	hipu	etoru	koia	0	0	0	0	kua hipu koia etoru hipu
+Ca6	21	4	hua	kua	marama	0	0	0	1	te marama kua hua
+Ca7	9	2	hua	kua	-	0	0	0	1	kua hua
+Ca9	21	4	hua	ka	iri	0	0	0	1	ka iri ka hua i te inoino
+Ca10	2	2	hua	kua	-	0	0	0	1	kua hua te vai
+Ca11	3	2	haga	kua	-	0	0	0	1	kua haga
+Ca11	27	2	haga	kua	-	0	0	0	1	kua haga te mata o te moko
+Ca12	20	4	haga	kua	ra	0	0	0	1	koia ra kua haga hia
+Ca13	1	2	haga	kua	-	0	0	0	1	kua haga te tagata
+Ca13	2	2	haga	kua	-	0	0	0	1	kua haga
+Ca14	12	2	haga	kua	-	0	0	0	1	kua haga hia
+Cb1	20	3	hua	ka	e	0	0	0	1	e ka hua ra tona rima
+Cb3	10	2	haga	i	-	0	0	0	0	i haga rave ika
+Cb3	15	2	hua	kua	-	0	0	0	1	kua hua te tagata
+Cb5	20	3	huaga	te	ki	1	1	1	0	ki te huaga
+Cb5	23	4	hua	te	ma	0	0	1	0	rima ma te hua
+Cb6	1	2	haga	e	-	0	0	0	0	e haga o tere hia
+Cb7	18	2	haga	e	-	0	0	0	0	e haga o rave hia
+Cb7	21	3	huaga	te	ma	0	0	1	0	ma te huaga
+Cb8	21	2	haga	kua	-	0	0	0	1	kua haga ia
+Cb8	26	2	hua	kua	-	0	0	0	1	kua hua te kahi
+Cb8	28	3	huaga	te	ki	1	1	1	0	ki te huaga
+Cb9	14	2	hua	ka	-	0	0	0	1	ka hua roa
+Cb11	10	2	hua	tagata	-	0	0	0	0	tagata hua hakahitihiti
+Cb12	4	5	hua	te	ma	0	0	1	0	te henua ma te hua
+Cb12	10	6	haga	hiku	ravarava	0	0	0	0	ka moe te ravarava hiku haga hia
+Cb12	25	1	haga	-	-	0	0	0	0	haga ko to vero
+Br1	31	1	haga	-	-	0	0	0	0	haga
+Br1	43	3	hua	te	ki	1	1	1	0	ki te hua rae
+Br3	22	3	hua	tae	mai	0	0	0	0	mai tae hua ia e ariki noho
+Br3	31	2	haga	i	-	0	0	0	0	i haga o huki
+Br5	19	2	hua	kua	-	1	0	0	1	kua hua ia ki te mea ke
+Br6	12	3	haga	tagata	e	0	0	0	0	e tagata haga
+Br6	20	2	haga	e	-	0	0	0	0	e haga tara hia mai tae rere
+Br6	48	5	hua	kua	hokohuki	1	0	0	1	ki te hokohuki kua hua ia i raro
+Br6	53	3	haga	te	ki	1	1	1	0	ki te haga
+Br7	14	2	haga	kua	-	0	0	0	1	kua haga ko te makere
+Br7	40	2	haga	kua	-	0	0	0	1	kua haga ia ko te kava
+Br8	20	3	haga	tae	mai	0	0	0	0	mai tae haga hia tona maa
+Br8	42	2	haga	kua	-	0	0	0	1	kua haga i tona mea ke
+Br8	43	3	hua	tae	mai	0	0	0	0	mai tae hua ia
+Br9	5	5	haga	kua	tagata	0	0	0	1	ko te tagata kua haga
+Br9	9	1	hua	-	-	0	0	0	0	hua ia
+Br9	14	2	haga	kua	-	0	0	0	1	kua haga ia i te ika
+Br9	16	3	huaaga	te	ki	1	1	1	0	ki te huaaga
+Br9	23	3	huaga	te	ki	1	1	1	0	ki te huaga
+Br9	26	2	haga	kua	-	1	0	0	1	kua haga ki te marama
+Br9	29	2	haga	kua	-	1	0	0	1	kua haga ia ki te toa
+Br9	37	6	haga	to	i	0	0	1	0	e kua rave i to haga
+Br9	44	2	haga	kua	-	1	0	0	1	kua haga ki te mea ke
+Br9	49	3	haga	kua	e	0	0	0	1	e kua haga hia i to topa
+Br9	52	2	hua	kua	-	0	0	0	1	kua hua hia mai
+Br10	26	3	haga	tagata	e	1	0	0	0	e tagata haga era ki te mea ke
+Br10	31	3	haga	tagata	e	0	0	0	0	e tagata haga
+Bv1	5	3	haga	to	ki	1	1	1	0	ki to haga
+Bv1	11	5	huaga	te	ki	1	1	1	0	ka rere ki te huaga
+Bv1	12	4	haga	tagata	te	0	0	0	0	eaha te tagata haga
+Bv1	21	7	hua	tae	mai	1	0	0	0	rere ki te hetu mai tae hua ia
+Bv1	22	2	haga	kua	-	1	0	0	1	kua haga ia ki te mea o tona hare pure
+Bv1	25	2	haga	kua	-	0	0	0	1	kua haga
+Bv1	34	2	haga	kua	-	0	0	0	1	kua haga i te mea ke
+Bv2	4	2	hua	kua	-	0	0	0	1	kua hua ko te kava
+Bv2	22	4	kahui	te	hao	0	0	1	0	kua hao te kahui
+Bv2	39	2	haga	i	-	0	0	0	0	i haga
+Bv2	52	3	huaga	te	ki	1	1	1	0	ki te huaga
+Bv2	53	3	kahui	te	o	0	0	1	0	o te kahui
+Bv2	54	3	hua	tagata	e	0	0	0	0	e tagata hua era e
+Bv3	5	1	hua	-	-	0	0	0	0	hua ra
+Bv3	17	3	huaga	te	ki	1	1	1	0	ki te huaga
+Bv3	20	5	haga	kua	marama	0	0	0	1	ko te marama kua haga i ruga ia ia
+Bv3	25	5	haga	to	ko	0	0	1	0	kua tere ko to haga
+Bv3	26	4	haga	tagata	te	1	0	0	0	ki te tagata haga
+Bv3	28	6	haga	te	ki	1	1	1	0	kua oho koia ki te haga
+Bv3	30	2	haga	kua	-	0	0	0	1	kua haga i tona mea ke
+Bv3	31	5	haga	kua	marama	0	0	0	1	ko te marama kua haga i tona mea ke
+Bv3	33	3	haga	kua	koia	0	0	0	1	koia kua haga i to kava
+Bv3	36	5	haga	kua	marama	0	0	0	1	ko te marama kua haga i tona mea ke
+Bv3	39	3	hipu	te	ki	1	1	1	0	ki te hipu
+Bv4	32	3	hua	tae	mai	1	0	0	0	mai tae hua tu ki te verega o te ragi
+Bv4	33	2	hua	kua	-	1	0	0	1	kua hua ki te verega o te maitaki
+Bv4	35	5	hua	kua	tagata	1	0	0	1	ko te tagata kua hua ki te huaga o te poporo
+Bv4	35	8	huaga	te	ki	1	1	1	0	ko te tagata kua hua ki te huaga o te poporo
+Bv4	37	2	hua	kua	-	1	0	0	1	kua hua ki te poporo
+Bv4	39	2	haga	kua	-	1	0	0	1	kua haga ki tona hagahaga
+Bv4	49	4	haga	tagata	te	1	0	0	0	ki te tagata haga i tona ohoga
+Bv5	10	5	haga	to	tuki	0	0	1	0	mai tae tuki to haga
+Bv5	16	2	haga	i	-	0	0	0	0	i haga o tere
+Bv5	34	2	hua	kua	-	0	0	0	1	kua hua koia
+Bv5	39	3	huaga	te	ki	1	1	1	0	ki te huaga o te poporo
+Bv5	44	5	haga	te	tuki	0	0	1	0	mai tae tuki te haga
+Bv6	13	2	haga	ku	-	0	0	0	0	ku haga ia ko to nuku
+Bv6	14	3	haga	nuku	e	0	0	0	0	e nuku haga e
+Bv6	24	6	haga	ki	manu	1	0	0	0	kua rere te manu ki haga o rave
+Bv6	29	2	haga	e	-	0	0	0	0	e haga tere hia
+Bv7	8	3	haga	to	o	0	0	1	0	o to haga mama ia
+Bv7	21	3	huaga	te	ki	1	1	1	0	ki te huaga
+Bv7	43	1	hua	-	-	0	0	0	0	hua era
+Bv7	51	5	haga	kua	huki	0	0	0	1	i to huki kua haga
+Bv8	1	2	hua	kua	-	0	0	0	1	kua hua ia
+Bv8	29	2	haga	kua	-	0	0	0	1	kua haga te kai i te maro
+Bv8	58	2	hua	ka	-	0	0	0	1	ka hua ia
+Bv9	20	3	haga	i	mai	0	0	0	0	mai i haga ia
+Bv9	26	2	hua	kua	-	0	0	0	1	kua hua ia i raro
+Bv9	46	2	haga	kua	-	0	0	0	1	kua haga i te mea ke
+Bv9	50	2	haga	kua	-	0	0	0	1	kua haga ko te mea ke
+Bv9	54	2	hua	kua	-	0	0	0	1	kua hua ia mai
+Bv9	56	2	hua	kua	-	0	0	0	1	kua hua ko te poporo
+Bv11	4	7	huaga	te	ki	1	1	1	0	e tagata moe ra ki te huaga e
+Bv11	7	2	haga	kua	-	0	0	0	1	kua haga
+Bv11	9	5	haga	kua	tapamea	0	0	0	1	ma te tapamea kua haga
+Bv11	11	7	hua	kua	oho	0	0	0	1	e tagata rua kua oho kua hua
+Bv11	14	4	haga	te	i	0	0	1	0	e i te haga era
+Bv11	35	2	haga	kua	-	0	0	0	1	kua haga hopu hia ra
+Bv11	42	2	haga	kua	-	1	0	0	1	kua haga ki to mea
+Bv12	8	8	haga	e	tae	1	0	0	0	ui ki te mata mai tae e haga hia
+Bv12	13	2	haga	i	-	0	0	0	0	i haga opua hia
+Bv12	15	2	haga	ki	-	1	0	0	0	ki haga o rave hia
+Bv12	34	4	haga	kava	te	0	0	0	0	ma te kava haga i ruga ia ia
+Bv12	41	2	haga	kua	-	0	0	0	1	kua haga i te maro
+Bv12	51	1	hua	-	-	0	0	0	0	hua haga i te maro
+Bv12	51	2	haga	hua	-	0	0	0	0	hua haga i te maro
+Er2	30	2	haga	ki	-	1	0	0	0	ki haga o tere hia
+Er4	25	2	haga	ki	-	1	0	0	0	ki haga o rave hia
+Er4	36	2	hua	kua	-	0	0	0	1	kua hua
+Er4	51	2	hipuga	te	-	0	0	1	0	te hipuga e ariki puo hau ra
+Er7	24	5	huaga	te	ki	1	1	1	0	kua hakarava ki te huaga
+Er8	4	2	haga	tagata	-	0	0	0	0	tagata haga
+Er8	14	2	haga	kua	-	0	0	0	1	kua haga
+Er8	23	2	haga	ku	-	0	0	0	0	ku haga koe
+Er8	29	2	haga	ka	-	0	0	0	1	ka haga koe i te ragi
+Er8	34	2	haga	tagata	-	0	0	0	0	tagata haga
+Er8	39	2	ipu	te	-	0	0	1	0	te ipu gutu hua
+Er8	39	4	hua	gutu	ipu	0	0	0	0	te ipu gutu hua
+Er9	33	2	hua	kua	-	0	0	0	1	kua hua
+Ev1	8	1	hua	-	-	0	0	0	0	hua te vaero
+Ev1	29	2	haga	tagata	-	0	0	0	0	tagata haga i te kihikihi
+Ev2	7	2	haga	tagata	-	0	0	0	0	tagata haga
+Ev2	29	4	haga	a	rapai	0	0	0	0	ko rapai a haga
+Ev5	30	4	haga	kua	rima	0	0	0	1	te rima kua haga i te henua kaoa o te heke
+Ev5	34	4	haga	i	toka	0	0	0	0	te toka i haga hia
+Ev6	19	2	hua	kua	-	0	0	0	1	kua hua te maitaki
+Ev6	22	2	hua	kua	-	0	0	0	1	kua hua te maitaki
+Ev6	38	3	haga	rima	te	0	0	0	0	te rima haga rave hia
+Ev7	9	5	hua	kua	mai	0	0	0	1	kua oho mai kua hua
+Ev7	35	2	hua	kua	-	0	0	0	1	kua hua
+Ev7	44	2	hua	kua	-	0	0	0	1	kua hua te hipu
+Ev7	44	4	hipu	te	hua	0	0	1	0	kua hua te hipu
