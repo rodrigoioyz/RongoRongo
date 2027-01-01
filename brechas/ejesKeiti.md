@@ -1,0 +1,28 @@
+# B931 · Dos controles en Keiti y un par en P
+
+[Programa](ejesKeiti.cjs) · [Bordes gráficos](entre092.tsv) · [Bordes orales](entrePepe.tsv) · [Cortes en Ev6](cortesEv6.tsv) · [Inventario de manos con 050](manos050.tsv) · [Huellas de calcos adicionales](calcosExtraTrama.tsv)
+
+## Er7, cambiar el soporte de la mano
+
+En las 83 líneas se buscó 092 simple y 670 simple separados por un grupo cuyo contenido se ocultó. En el recitado se buscó *pepe* seguido dentro de los cinco W siguientes por un W entero *hakamoe*, *moea* o *moe*. Son bordes escogidos a posteriori. Ambas búsquedas recuperan exclusivamente Er7. Tomando el primer cierre de cada inicio se obtiene esto.
+
+| 092 | Interior gráfico | 670 | Interior oral |
+|---|---|---|---|
+| [![Er7-007](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-007.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-007.png) | [![Er7-008](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-008.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-008.png) | [![Er7-009](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-009.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-009.png) | W8–9, *te henua / te rima* |
+| [![Er7-010](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-010.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-010.png) | [![Er7-011](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-011.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-011.png) | [![Er7-012](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-012.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-012.png) | W12–13, *te henua / te rima* |
+| [![Er7-013](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-013.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-013.png) | [![Er7-014](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-014.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-014.png) | [![Er7-015](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-015.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/E/Er7-015.png) | W16–17, *te henua / te rima* |
+
+Los cuatro registros dan **050.006** las tres veces. W20 es otro cierre posible para W15. Si se permite expandir cualquiera de los flancos, la asignación exacta de las dos palabras al centro deja de ser obligatoria. La serie completa sigue sin exigir 001 ni 011. Es una fórmula repetida en una sola línea. El [cotejo previo de Er7, p. 197](../articulos/metoro/cotejo/revisionCE.json) y las [correcciones](../articulos/metoro/replica/correcciones_recitado.json) restituyen cuatro W que faltan en la extracción de texto de [Barthel](https://kohaumotu.org/Rongorongo/Barthel/Barthel_169-225.pdf#page=29). El campo léxico 802 está vacío en la primera columna de formas y se recupera *moea* de la alternativa documentada. [Otra transcripción](https://forschungskontor.hier-im-netz.de/8-Alt-Rapanui%20V8-1.4.pdf#page=53) también conserva la serie. Usando solo la versión corta quedan dos pares orales. La posición ya fue propuesta en [Keiti a7](https://helulf.se/Rongorongo/Keiti/Keiti-a7-8.htm). Este control comprueba la exclusividad del entorno.
+
+## Ev6, conservar el soporte
+
+Los dos grupos anteriores al primer 053 en orden de recitado corresponden a los cuatro W anteriores al primer *ua* si se acepta este borde. Hay tres cortes posibles con al menos un W por grupo. Solo el corte central proporciona un *henua* y un *rima* a cada figura. Obliga al orden contrario entre las dos descripciones. T, D1 y RRC dan dos 6.1, D2 da 6 y 6.1. El borde favorece la localización pero no decide el corte. Ninguno de los cuatro W lleva *ki*.
+
+## Pv10, control sin palabras
+
+| G13 | G14 |
+|---|---|
+| [![Pv10-013](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv10-013.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv10-013.png) | [![Pv10-014](https://raw.githubusercontent.com/gpblaney/rongorongo/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv10-014.png)](https://github.com/gpblaney/rongorongo/blob/9311a34d7955ca6037dcc998c7e604af3cee4fc6/data/RRC-64%25/P/Pv10-014.png) |
+| 6.50 en T/D, 381.50 en RRC | 6.1 |
+
+En los dos calcos, el brazo curvado con dedos queda a la izquierda. Cambia la terminación del soporte a la derecha. La discrepancia del primer código impide descartar esta comparación buscando solo 006 en RRC. La yuxtaposición admite que las dos formas fueran contrastivas. P no tiene recitado de Metoro para decidir si llamaba *henua* a ambas.
