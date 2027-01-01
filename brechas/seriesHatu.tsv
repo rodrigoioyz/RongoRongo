@@ -1,0 +1,21 @@
+c	serie	G	grupos	W	voz	n256	n062	n063	hatu	toki	iri
+T	1	2 3 4	22f / 254.63 / 5t	3-5	tapamea / tagata rere ki te toki / te hau tea	0	0	1	0	1	0
+T	2	6 7 8 9	22f / 243 / 1t / 4.52x	7-9	ihe tapamea / e tagata mau toki ki te henua / e hokohuki mau ki te matagi	0	0	0	0	1	0
+T	3	11 12 13 14	22f.254 / 29 / 74? / 17	11-14	tapamea tagata kua iri / ki te pa / kua hua / ki te kotiga	0	0	0	0	0	1
+T	4	16 17	022f.252 / 252f	16-18	tapamea / tagata hoi hatu / ki te ariki	0	0	0	1	0	0
+T	5	19 20 21	22f.254 / 50.10 / 79	20-23	tapamea / tagata rima iri / te henua te hokohuki / te kava	0	0	0	0	0	1
+D1	1	2 3 4	22 / 254.63 / 5	3-5	tapamea / tagata rere ki te toki / te hau tea	0	0	1	0	1	0
+D1	2	6 7 8 9	22 / 243 / 1 / 4.52	7-9	ihe tapamea / e tagata mau toki ki te henua / e hokohuki mau ki te matagi	0	0	0	0	1	0
+D1	3	11 12 13 14	22.254 / 29 / 0 / 17	11-14	tapamea tagata kua iri / ki te pa / kua hua / ki te kotiga	0	0	0	0	0	1
+D1	4	16 17	22.252 / 252	16-18	tapamea / tagata hoi hatu / ki te ariki	0	0	0	1	0	0
+D1	5	19 20 21	22.254 / 50.10 / 79	20-23	tapamea / tagata rima iri / te henua te hokohuki / te kava	0	0	0	0	0	1
+D2	1	2 3 4	22 / 254.63 / 5	3-5	tapamea / tagata rere ki te toki / te hau tea	0	0	1	0	1	0
+D2	2	6 7 8 9	22 / 243 / 1 / 4.52	7-9	ihe tapamea / e tagata mau toki ki te henua / e hokohuki mau ki te matagi	0	0	0	0	1	0
+D2	3	11 12 13 14 15	22 / 254 / 29 / 0 / 17	11-14	tapamea tagata kua iri / ki te pa / kua hua / ki te kotiga	0	0	0	0	0	1
+D2	4	17 18 19	22 / 252 / 522	16-18	tapamea / tagata hoi hatu / ki te ariki	0	0	0	1	0	0
+D2	5	21 22 23	22.254 / 50.10 / 79	20-23	tapamea / tagata rima iri / te henua te hokohuki / te kava	0	0	0	0	0	1
+RRC	1	2 3 4	22f / 256.63 / 5	3-5	tapamea / tagata rere ki te toki / te hau tea	1	0	1	0	1	0
+RRC	2	6 7 8 9	22f / 256.63 / 1 / 4.53	7-9	ihe tapamea / e tagata mau toki ki te henua / e hokohuki mau ki te matagi	1	0	1	0	1	0
+RRC	3	11 12 13 14 15	22f / 256 / 29 / 74 / shells	11-14	tapamea tagata kua iri / ki te pa / kua hua / ki te kotiga	1	0	0	0	0	1
+RRC	4	17 18 19	22f / 62.256.62 / 522	16-18	tapamea / tagata hoi hatu / ki te ariki	1	2	0	1	0	0
+RRC	5	21 22 23	22f.256.381 / 50.10 / 79.u	20-23	tapamea / tagata rima iri / te henua te hokohuki / te kava	1	0	0	0	0	1
