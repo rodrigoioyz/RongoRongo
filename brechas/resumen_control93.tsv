@@ -1,0 +1,8 @@
+serie	primeros	media_puesto	mediana_puesto	media_margen_max	mediana_margen_max	media_z	sorteos_desde_1
+empateD1	4	3.5000	2.5000	-14.0546	-15.4674	1.7863	2,5,7,8
+empateD2	5	4.0833	2.0000	-13.2810	-5.6953	1.7559	5,7,8,10,12
+bloquesD1	3	4.6667	3.0000	-20.0173	-20.5610	1.7114	8,9,11
+ganancia_bloquesD1	1	16.2500	15.0000	-42.4610	-36.5483	0.4455	1
+bloquesD2	1	5.5833	4.5000	-24.8384	-20.1583	1.4638	7
+ganancia_bloquesD2	1	14.0833	6.5000	-40.3733	-31.1859	0.7131	6
+reserva	10	1.1667	1.0000	3.4024	3.9339	3.7800	1,2,4,5,6,7,8,9,11,12
