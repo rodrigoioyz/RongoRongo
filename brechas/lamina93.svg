@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="934" viewBox="0 0 1200 934">
+<title>Rongorongo. Sensibilidad del resultado con Q y dos controles de orden.</title>
+<desc>Arriba se indica en cuáles de los doce sorteos gana la referencia de Fonck. Abajo se compara el puntaje promedio del original con los dos tipos de barajado.</desc>
+<rect width="1200" height="934" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="42" y="38" fill="#00766a" font-size="16" font-weight="700" text-anchor="start">RONGORONGO    /    SERIE 93</text>
+<text x="42" y="87" fill="#122e45" font-size="36" font-weight="700" text-anchor="start">¿Qué hace cambiar el resultado con Q?</text>
+<text x="42" y="122" fill="#405e72" font-size="19" font-weight="400" text-anchor="start">Museo Fonck, con variantes de mano. Cada punto verde indica que la referencia superó a sus 39 controles.</text>
+<text x="489" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">1</text>
+<text x="532" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">2</text>
+<text x="575" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">3</text>
+<text x="618" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">4</text>
+<text x="661" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">5</text>
+<text x="704" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<text x="747" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">7</text>
+<text x="790" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">8</text>
+<text x="833" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">9</text>
+<text x="876" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">10</text>
+<text x="919" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">11</text>
+<text x="962" y="169" fill="#405e72" font-size="16" font-weight="600" text-anchor="middle">12</text>
+<text x="42" y="169" fill="#405e72" font-size="17" font-weight="700" text-anchor="start">Cambio evaluado</text>
+<text x="1060" y="169" fill="#405e72" font-size="17" font-weight="700" text-anchor="middle">Total</text>
+<path d="M42 182h1116" fill="none" stroke="#e3eaf0" stroke-width="1"/>
+<text x="42" y="215" fill="#122e45" font-size="19" font-weight="700" text-anchor="start">D1 inicial</text>
+<circle cx="489" cy="209" r="10" fill="#00766a"/>
+<circle cx="532" cy="209" r="6" fill="#e3eaf0"/>
+<circle cx="575" cy="209" r="10" fill="#00766a"/>
+<circle cx="618" cy="209" r="6" fill="#e3eaf0"/>
+<circle cx="661" cy="209" r="6" fill="#e3eaf0"/>
+<circle cx="704" cy="209" r="6" fill="#e3eaf0"/>
+<circle cx="747" cy="209" r="10" fill="#00766a"/>
+<circle cx="790" cy="209" r="6" fill="#e3eaf0"/>
+<circle cx="833" cy="209" r="6" fill="#e3eaf0"/>
+<circle cx="876" cy="209" r="10" fill="#00766a"/>
+<circle cx="919" cy="209" r="10" fill="#00766a"/>
+<circle cx="962" cy="209" r="6" fill="#e3eaf0"/>
+<text x="1060" y="216" fill="#122e45" font-size="20" font-weight="700" text-anchor="middle">5 / 12</text>
+<text x="42" y="254" fill="#122e45" font-size="19" font-weight="400" text-anchor="start">Cambiar solo Q a D2</text>
+<circle cx="489" cy="248" r="10" fill="#00766a"/>
+<circle cx="532" cy="248" r="6" fill="#e3eaf0"/>
+<circle cx="575" cy="248" r="10" fill="#00766a"/>
+<circle cx="618" cy="248" r="6" fill="#e3eaf0"/>
+<circle cx="661" cy="248" r="6" fill="#e3eaf0"/>
+<circle cx="704" cy="248" r="6" fill="#e3eaf0"/>
+<circle cx="747" cy="248" r="10" fill="#00766a"/>
+<circle cx="790" cy="248" r="6" fill="#e3eaf0"/>
+<circle cx="833" cy="248" r="6" fill="#e3eaf0"/>
+<circle cx="876" cy="248" r="6" fill="#e3eaf0"/>
+<circle cx="919" cy="248" r="10" fill="#00766a"/>
+<circle cx="962" cy="248" r="6" fill="#e3eaf0"/>
+<text x="1060" y="255" fill="#122e45" font-size="20" font-weight="700" text-anchor="middle">4 / 12</text>
+<text x="42" y="293" fill="#122e45" font-size="19" font-weight="400" text-anchor="start">Cambiar los otros nueve a D2</text>
+<circle cx="489" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="532" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="575" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="618" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="661" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="704" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="747" cy="287" r="10" fill="#00766a"/>
+<circle cx="790" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="833" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="876" cy="287" r="6" fill="#e3eaf0"/>
+<circle cx="919" cy="287" r="10" fill="#00766a"/>
+<circle cx="962" cy="287" r="6" fill="#e3eaf0"/>
+<text x="1060" y="294" fill="#122e45" font-size="20" font-weight="700" text-anchor="middle">2 / 12</text>
+<text x="42" y="332" fill="#122e45" font-size="19" font-weight="400" text-anchor="start">Añadir los nueve soportes de D2</text>
+<circle cx="489" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="532" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="575" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="618" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="661" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="704" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="747" cy="326" r="10" fill="#00766a"/>
+<circle cx="790" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="833" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="876" cy="326" r="6" fill="#e3eaf0"/>
+<circle cx="919" cy="326" r="10" fill="#00766a"/>
+<circle cx="962" cy="326" r="6" fill="#e3eaf0"/>
+<text x="1060" y="333" fill="#122e45" font-size="20" font-weight="700" text-anchor="middle">2 / 12</text>
+<path d="M42 345h1116" fill="none" stroke="#e3eaf0" stroke-width="1"/>
+<text x="42" y="371" fill="#122e45" font-size="19" font-weight="400" text-anchor="start">D1 con 400 en lugar de 067</text>
+<circle cx="489" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="532" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="575" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="618" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="661" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="704" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="747" cy="365" r="10" fill="#00766a"/>
+<circle cx="790" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="833" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="876" cy="365" r="6" fill="#e3eaf0"/>
+<circle cx="919" cy="365" r="10" fill="#00766a"/>
+<circle cx="962" cy="365" r="6" fill="#e3eaf0"/>
+<text x="1060" y="372" fill="#122e45" font-size="20" font-weight="700" text-anchor="middle">2 / 12</text>
+<text x="42" y="410" fill="#122e45" font-size="19" font-weight="400" text-anchor="start">D1 con lista y orden de D2</text>
+<circle cx="489" cy="404" r="10" fill="#00766a"/>
+<circle cx="532" cy="404" r="6" fill="#e3eaf0"/>
+<circle cx="575" cy="404" r="6" fill="#e3eaf0"/>
+<circle cx="618" cy="404" r="6" fill="#e3eaf0"/>
+<circle cx="661" cy="404" r="6" fill="#e3eaf0"/>
+<circle cx="704" cy="404" r="6" fill="#e3eaf0"/>
+<circle cx="747" cy="404" r="10" fill="#00766a"/>
+<circle cx="790" cy="404" r="6" fill="#e3eaf0"/>
+<circle cx="833" cy="404" r="6" fill="#e3eaf0"/>
+<circle cx="876" cy="404" r="6" fill="#e3eaf0"/>
+<circle cx="919" cy="404" r="10" fill="#00766a"/>
+<circle cx="962" cy="404" r="6" fill="#e3eaf0"/>
+<text x="1060" y="411" fill="#122e45" font-size="20" font-weight="700" text-anchor="middle">3 / 12</text>
+<path d="M42 423h1116" fill="none" stroke="#e3eaf0" stroke-width="1"/>
+<text x="42" y="449" fill="#122e45" font-size="19" font-weight="700" text-anchor="start">D2 completa</text>
+<circle cx="489" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="532" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="575" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="618" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="661" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="704" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="747" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="790" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="833" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="876" cy="443" r="6" fill="#e3eaf0"/>
+<circle cx="919" cy="443" r="10" fill="#00766a"/>
+<circle cx="962" cy="443" r="6" fill="#e3eaf0"/>
+<text x="1060" y="450" fill="#122e45" font-size="20" font-weight="700" text-anchor="middle">1 / 12</text>
+<text x="42" y="488" fill="#122e45" font-size="19" font-weight="400" text-anchor="start">D2 con 304 en lugar de 073</text>
+<circle cx="489" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="532" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="575" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="618" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="661" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="704" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="747" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="790" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="833" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="876" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="919" cy="482" r="6" fill="#e3eaf0"/>
+<circle cx="962" cy="482" r="6" fill="#e3eaf0"/>
+<text x="1060" y="489" fill="#122e45" font-size="20" font-weight="700" text-anchor="middle">0 / 12</text>
+<path d="M42 515h1116" fill="none" stroke="#122e45" stroke-width="2"/>
+<text x="42" y="564" fill="#122e45" font-size="29" font-weight="700" text-anchor="start">Cuánto cambia el puntaje al alterar el orden</text>
+<text x="42" y="597" fill="#405e72" font-size="18" font-weight="400" text-anchor="start">Promedio de doce sorteos por edición. Los dos controles usan 39 barajados con extremos fijos.</text>
+<circle cx="50" cy="632" r="7" fill="#122e45"/>
+<text x="67" y="638" fill="#122e45" font-size="17" font-weight="600" text-anchor="start">Original</text>
+<circle cx="234" cy="632" r="7" fill="#9d4615"/>
+<text x="251" y="638" fill="#9d4615" font-size="17" font-weight="600" text-anchor="start">Grupos completos</text>
+<circle cx="530" cy="632" r="7" fill="#00766a"/>
+<text x="547" y="638" fill="#00766a" font-size="17" font-weight="600" text-anchor="start">Componentes sueltos</text>
+<text x="360" y="677" fill="#405e72" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M360 686v164" stroke="#e3eaf0"/>
+<text x="547" y="677" fill="#405e72" font-size="16" font-weight="400" text-anchor="middle">100</text>
+<path d="M547 686v164" stroke="#e3eaf0"/>
+<text x="734" y="677" fill="#405e72" font-size="16" font-weight="400" text-anchor="middle">200</text>
+<path d="M734 686v164" stroke="#e3eaf0"/>
+<text x="921" y="677" fill="#405e72" font-size="16" font-weight="400" text-anchor="middle">300</text>
+<path d="M921 686v164" stroke="#e3eaf0"/>
+<text x="1108" y="677" fill="#405e72" font-size="16" font-weight="400" text-anchor="middle">400</text>
+<path d="M1108 686v164" stroke="#e3eaf0"/>
+<text x="42" y="712" fill="#122e45" font-size="19" font-weight="600" text-anchor="start">Fonck  ·  D1</text>
+<path d="M360 706h748" fill="none" stroke="#e3eaf0" stroke-width="2"/>
+<circle cx="378.272705" cy="706" r="7" fill="#00766a"/>
+<text x="391.272705" y="712" fill="#00766a" font-size="17" font-weight="700" text-anchor="start">9,8</text>
+<circle cx="857.739583" cy="706" r="7" fill="#9d4615"/>
+<text x="870.739583" y="712" fill="#9d4615" font-size="17" font-weight="700" text-anchor="start">266,2</text>
+<circle cx="1019.5953760000001" cy="706" r="7" fill="#122e45"/>
+<text x="1032.5953760000002" y="712" fill="#122e45" font-size="17" font-weight="700" text-anchor="start">352,7</text>
+<text x="42" y="753" fill="#122e45" font-size="19" font-weight="600" text-anchor="start">Fonck  ·  D2</text>
+<path d="M360 747h748" fill="none" stroke="#e3eaf0" stroke-width="2"/>
+<circle cx="374.127663" cy="747" r="7" fill="#00766a"/>
+<text x="387.127663" y="753" fill="#00766a" font-size="17" font-weight="700" text-anchor="start">7,6</text>
+<circle cx="778.786874" cy="747" r="7" fill="#9d4615"/>
+<text x="791.786874" y="753" fill="#9d4615" font-size="17" font-weight="700" text-anchor="start">224,0</text>
+<circle cx="944.1687390000001" cy="747" r="7" fill="#122e45"/>
+<text x="957.1687390000001" y="753" fill="#122e45" font-size="17" font-weight="700" text-anchor="start">312,4</text>
+<text x="42" y="794" fill="#122e45" font-size="19" font-weight="600" text-anchor="start">Mineduc  ·  D1</text>
+<path d="M360 788h748" fill="none" stroke="#e3eaf0" stroke-width="2"/>
+<circle cx="370.504912" cy="788" r="7" fill="#00766a"/>
+<text x="383.504912" y="794" fill="#00766a" font-size="17" font-weight="700" text-anchor="start">5,6</text>
+<circle cx="813.092772" cy="788" r="7" fill="#9d4615"/>
+<text x="826.092772" y="794" fill="#9d4615" font-size="17" font-weight="700" text-anchor="start">242,3</text>
+<circle cx="899.157091" cy="788" r="7" fill="#122e45"/>
+<text x="912.157091" y="794" fill="#122e45" font-size="17" font-weight="700" text-anchor="start">288,3</text>
+<text x="42" y="835" fill="#122e45" font-size="19" font-weight="600" text-anchor="start">Mineduc  ·  D2</text>
+<path d="M360 829h748" fill="none" stroke="#e3eaf0" stroke-width="2"/>
+<circle cx="371.617188" cy="829" r="7" fill="#00766a"/>
+<text x="384.617188" y="835" fill="#00766a" font-size="17" font-weight="700" text-anchor="start">6,2</text>
+<circle cx="747.955062" cy="829" r="7" fill="#9d4615"/>
+<text x="760.955062" y="835" fill="#9d4615" font-size="17" font-weight="700" text-anchor="start">207,5</text>
+<circle cx="885.8142670000001" cy="829" r="7" fill="#122e45"/>
+<text x="898.8142670000001" y="835" fill="#122e45" font-size="17" font-weight="700" text-anchor="start">281,2</text>
+<path d="M42 869h1116" fill="none" stroke="#e3eaf0" stroke-width="1"/>
+<text x="42" y="905" fill="#405e72" font-size="17" font-weight="400" text-anchor="start">Las cifras son puntajes del modelo. Los sorteos comparten inscripciones y cantos. Ninguno equivale a una lectura.</text>
+</g></svg>
