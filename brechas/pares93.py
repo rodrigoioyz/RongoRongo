@@ -30,7 +30,8 @@ def distribucion(v,x,y):
     if len(v)<2:return (1,)
     m=v[1:-1]
     a=m.count(x);b=m.count(y)
-    if (not a and v[0]!=x) or (not b and v[-1]!=y):return (1,)
+    if (not a and v[0]!=x) or (not b and v[-1]!=y):
+        return (comb(len(m),a)*comb(len(m)-a,b),)
     return caminos(a,b,len(m)-a-b,v[0]==x,v[-1]==y)
 def contar(v,x,y):return sum(a==x and b==y for a,b in zip(v,v[1:]))
 def control():
