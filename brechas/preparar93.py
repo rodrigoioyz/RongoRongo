@@ -68,14 +68,14 @@ def referencias(tag):
 previos={'local000','local111'}
 def nuevos():
     return {k:a for k,id_,t,a in cruces() if k==id_ and k not in previos}
-def filas(tipo):
+def filas(tipo,generador=aleatorios):
     if tipo=='fact':
         refs=referencias('fonck')
         for nom,a in nuevos().items():
             for j,(D,g) in enumerate(refs):
                 for h in range(40):yield nom,j,0,h,a,D,g
     elif tipo=='orden':
-        alt={(ed,b):a for ed,b,a in aleatorios()}
+        alt={(ed,b):a for ed,b,a in generador()}
         for tag in ['fonck','riu']:
             refs=referencias(tag)
             for ed in ['D1','D2']:
@@ -83,13 +83,13 @@ def filas(tipo):
                     for b in range(1,40):yield tag+ed,j,b,0,alt[ed,b],D,g
                     for h in range(1,40):yield tag+ed,j,1,h,alt[ed,1],D,g
     else:raise ValueError(tipo)
-def preparar(tipo,carpeta):
+def preparar(tipo,carpeta,generador=aleatorios):
     n=480*len(nuevos()) if tipo=='fact' else 4*12*78
     carpeta.mkdir(exist_ok=True,parents=True)
     destino=carpeta/'ajustes.bin'; vistos=set()
     with destino.open('xb') as w:
         w.write(struct.pack('<i',n))
-        for nom,j,b,h,(C,E,f,t),D,g in filas(tipo):
+        for nom,j,b,h,(C,E,f,t),D,g in filas(tipo,generador):
             r=np.random.default_rng([SEED,8,j,h])
             M=asociacion(D[:,r.permutation(55)] if h else D,g)
             P=inicios(g,f,r)

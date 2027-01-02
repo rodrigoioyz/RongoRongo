@@ -20,7 +20,7 @@ def puntos(tipo,src):
         if tipo=='fact':
             for etiqueta,v in zip(nuevos(),y[:,-1].reshape(-1,12,40),strict=True):
                 for j,x in enumerate(v):r.append([etiqueta,j,*x])
-        elif tipo=='orden':
+        elif tipo in ('orden','bloques'):
             di=y[:,-1].reshape(2,2,12,78)
             for it,tag in enumerate(['fonck','riu']):
                 for ie,ed in enumerate(['D1','D2']):
@@ -77,7 +77,7 @@ def procesar(tipo,src):
         piezas.update({'local000':anterior('fonck','D1'),'local111':anterior('fonck','D2')})
         x={nom:piezas[id_] for nom,id_,_,_ in cruces()}
         camino(x,check)
-    elif tipo=='orden':
+    elif tipo in ('orden','bloques'):
         x=piezas.copy()
         c=[['serie','media_original','media_39','ventaja_media','min_media_control','max_media_control','puesto_de_la_media','n_sorteos_primero']]
         for tag in ('fonck','riu'):
@@ -87,7 +87,7 @@ def procesar(tipo,src):
                 a=t.mean(0); d=a[1:]
                 c.append([k,*map(num,(a[0],d.mean(),a[0]-d.mean(),d.min(),d.max())),rango(a),sum(rango(t)==1)])
                 x[k+'_original']=u
-        tabla('orden93.tsv',c,check)
+        tabla(tipo+'93.tsv',c,check)
     else:
         x=piezas
         assert len(x)==15 and set(x)=={e+'_'+p+'_'+m for e,p,m,L in textos()}|{'orden_aleatorio','interno','reservado'}
@@ -102,6 +102,6 @@ def procesar(tipo,src):
     print('OK',tipo,len(res)-1)
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('tipo',choices=['fact','orden','citas'])
+    p.add_argument('tipo',choices=['fact','orden','citas','bloques'])
     p.add_argument('--origen',type=Path)
     a=p.parse_args();procesar(a.tipo,a.origen)
