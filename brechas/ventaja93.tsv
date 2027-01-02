@@ -1,0 +1,5 @@
+serie	primeros	media_puesto	mediana_puesto	media_margen_max	mediana_margen_max	media_z	sorteos_desde_1	media_ganancia_real	media_ganancia_39	dif_medias	controles_con_ganancia_positiva_de_468	sorteos_reales_con_ganancia	cuantos_superan_media_controles
+fonckD1	3	6.0833	4.5000	-37.5829	-42.3439	1.4143	3,7,11	354.1836	283.6727	70.5109	468	12	12
+fonckD2	2	9.0000	7.0000	-51.3217	-69.1537	1.0556	7,11	326.9565	279.2321	47.7244	468	12	11
+riuD1	0	9.3333	8.0000	-64.8985	-53.0719	0.8893	-	293.1434	246.3235	46.8200	468	12	12
+riuD2	1	7.6667	7.0000	-51.7482	-49.3168	1.0561	7	297.5911	244.4994	53.0917	468	12	12
