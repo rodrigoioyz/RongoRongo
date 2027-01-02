@@ -1,0 +1,8 @@
+prueba	n	p_menor_005	media_p	ventaja_declarada	acierto_declarado
+D1 sigma 0.05	12	0	0.30417	0.74	-
+D1 sigma 0.1	12	3	0.25	0.97	-
+D2 sigma 0.05	12	0	0.225	0.94	-
+D2 sigma 0.1	12	2	0.1375	1.29	-
+simulado rapanui difícil	12	12	0.025	8.06	-
+simulado rapanui fácil	12	12	0.025	17.37	0.897
+Fornander / prosa hawaiana difícil	60	47	0.0525	4.83	0.421
